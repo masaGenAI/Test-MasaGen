@@ -339,6 +339,20 @@ const HUB_STATIONS = [
     Comp: Station_SAA,
   },
   {
+    id: "aip",
+    official: "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+    code: "AIP-C01",
+    ja: "AWS Certified Generative AI Developer - Professional",
+    en: "AWS Certified Generative AI Developer - Professional",
+    descJa: "Bedrock 中心に生成 AI アプリの実装・統合・安全性・運用を問う AWS 認定",
+    descEn: "Tests building, integrating, securing and operating GenAI apps on AWS, centered on Bedrock",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_AIP,
+  },
+  {
     id: "ccaf",
     official: "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
     code: "CCA-F",
@@ -531,6 +545,20 @@ const HUB_STATIONS = [
     vendor: "Google Cloud",
     category: "googlecloud",
     Comp: Station_ADP,
+  },
+  {
+    id: "gail",
+    official: "https://cloud.google.com/learn/certification/generative-ai-leader",
+    code: "GAIL",
+    ja: "Generative AI Leader（Google Cloud 認定 生成 AI リーダー）",
+    en: "Generative AI Leader",
+    descJa: "Google Cloud の生成 AI の基礎・製品・出力改善・導入戦略を問う認定",
+    descEn: "Covers gen AI basics, Google Cloud offerings, output improvement, and business strategy.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_GAIL,
   },
   {
     id: "agwa",
@@ -759,6 +787,8 @@ const CERT_LEVEL = {
   cisa: "professional", // CISA Certified Information Systems Auditor（ISACA）
   // Professional / Expert（上級・アーキテクト）
   ab100: "professional", // AB-100 Agentic AI Business Solutions Architect
+  aip: "professional", // AIP-C01 AWS Certified Generative AI Developer - Professional
+  gail: "fundamentals", // GAIL Generative AI Leader
 };
 const LEVEL_RANK = { fundamentals: 0, associate: 1, professional: 2 };
 const LEVEL_META = {
@@ -940,6 +970,8 @@ const CERT_CHECK = {
   aaism: ["ok", "改定・廃止の告知なし。公式の3分野と比率（31・31・38%）はこのページと一致。", "No change or retirement notice. The three official domains and weights (31/31/38%) match this station.", "2026-11-02"],
   aair: ["ok", "改定・廃止の告知なし。公式の比率は D1 37%・D2 21%・D3 42%。このページの比率（約34・33・33%）は誤りだったので、公式の値に直した。", "No change or retirement notice. Official weights are D1 37%, D2 21%, D3 42%; this station had about 34/33/33%, now corrected.", "2026-11-02"],
   aaia: ["ok", "改定・廃止の告知なし。公式の3分野と比率（33・46・21%）はこのページと一致。", "No change or retirement notice. The three official domains and weights (33/46/21%) match this station.", "2026-11-02"],
+  aip: ["changed", "2026-11-29 に公式の試験ガイドで確認（3時間・75問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：問題数75のうち採点対象は65問、残り10問は採点されない（どれかは受験者に分からない）。合格はスケールスコア750以上で、補償型（試験全体で合否を判定し、分野ごとの合格は不要）。単一選択（正解1・誤答3）と複数選択（5択以上から2つ以上を選ぶ。全部選ばないと得点にならない）の2形式。未回答は不正解扱いで、誤答の減点はない。対象は実務で生成 AI ソリューションを実装する開発者で、モデルの開発・訓練、高度な ML 手法、データ・特徴量エンジニアリングは範囲外。公式ページに改定・廃止の予定の記載はない。試験ガイドは公式ページから辿った docs.aws.amazon.com の ai-professional-01 の各分野ページで確認した。", "Checked against the official exam guide on 2026-11-29 (180 min, 75 questions, passing 750). See the official notes.", "2026-11-29"],
+  gail: ["changed", "2026-11-29 に公式の試験ガイドで確認（90分・50〜60問・99 USD（別途税））。公式の注記：日本語の試験ガイドは公式ページに見当たらず（ガイドは英語版 PDF のみ）、分野名・小項目の日本語は意味を変えない訳。公式ページに改定・廃止の予定は記載なし（認定の有効期間は3年、更新は Google Skills の学習パス）。合格ラインは公式ページに記載なし。比率は試験ガイドの「約30%・35%・20%・15%」で合計100%。試験ガイドでは Vertex AI を Agent Platform（Gemini Enterprise Agent Platform）、Vertex AI Search を Agent Search と表記する（2026年の改名）。Gems は個人アカウントでスキルへ移行予定（2026年11月開始と Gemini ヘルプに記載）。", "Checked against the official exam guide on 2026-11-29 (90 min, 50〜60 questions). See the official notes.", "2026-11-29"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -970,7 +1002,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }

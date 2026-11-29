@@ -12,6 +12,8 @@ const CERT_EXAM_TIME = {
   cism: { min: 240, q: 150, qText: "150" }, cisa: { min: 240, q: 150, qText: "150" },
   aaism: { min: 150, q: 90, qText: "90" }, aair: { min: 150, q: 90, qText: "90" }, aaia: { min: 150, q: 90, qText: "90" },
   pl900: { min: 45, q: 50, qText: "40〜60" }, sc900: { min: 45, q: 50, qText: "40〜60" }, dp900: { min: 45, q: 50, qText: "40〜60" },
+  aip: { min: 180, q: 75, qText: "75" },
+  gail: { min: 90, q: 55, qText: "50〜60" },
 };
 const certExamSeconds = (id, n) => { const t = CERT_EXAM_TIME[id]; if (!t || !n) return Math.max(600, (n || 0) * 60); return Math.max(300, Math.round((t.min * 60 * n) / t.q)); };
 
