@@ -14,6 +14,8 @@ const CERT_EXAM_TIME = {
   pl900: { min: 45, q: 50, qText: "40〜60" }, sc900: { min: 45, q: 50, qText: "40〜60" }, dp900: { min: 45, q: 50, qText: "40〜60" },
   aip: { min: 180, q: 75, qText: "75" },
   gail: { min: 90, q: 55, qText: "50〜60" },
+  aib: { min: 130, q: 85, qText: "85" },
+  aif: { min: 90, q: 65, qText: "65（採点対象 50 問＋採点対象外 15 問）" },
 };
 const certExamSeconds = (id, n) => { const t = CERT_EXAM_TIME[id]; if (!t || !n) return Math.max(600, (n || 0) * 60); return Math.max(300, Math.round((t.min * 60 * n) / t.q)); };
 

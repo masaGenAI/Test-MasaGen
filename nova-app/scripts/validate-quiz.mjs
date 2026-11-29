@@ -59,6 +59,8 @@ const STATIONS = [
   { name: 'Station_AGWA', arrays: [['AGWA_BANK','obj'],['AGWA_HARD','obj']] },
   { name: 'Station_AIP', arrays: [['AIP_BANK','obj'],['AIP_HARD','obj']] },
   { name: 'Station_GAIL', arrays: [['GAIL_BANK','obj'],['GAIL_HARD','obj']] },
+  { name: 'Station_AIB', arrays: [['AIB_BANK','obj'],['AIB_HARD','obj']] },
+  { name: 'Station_AIF', arrays: [['AIF_BANK','obj'],['AIF_HARD','obj']] },
 ];
 
 // 各行を {q, opts:[...], correct:<idx|number[]|null>} に正規化

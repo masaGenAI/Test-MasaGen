@@ -353,6 +353,34 @@ const HUB_STATIONS = [
     Comp: Station_AIP,
   },
   {
+    id: "aib",
+    official: "https://aws.amazon.com/certification/certified-ai-business-strategist/",
+    code: "AIB-C01",
+    ja: "AWS Certified AI Business Strategist",
+    en: "AWS Certified AI Business Strategist",
+    descJa: "AI の基礎・戦略・責任ある AI・組織変革を、事業の視点で問う資格",
+    descEn: "Tests business leaders on AI basics, strategy, responsible AI, and AI transformation.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_AIB,
+  },
+  {
+    id: "aif",
+    official: "https://aws.amazon.com/certification/certified-ai-practitioner/",
+    code: "AIF-C01",
+    ja: "AWS Certified AI Practitioner",
+    en: "AWS Certified AI Practitioner",
+    descJa: "AWS の AI・生成 AI の基礎と、責任ある安全な活用を問う入門資格。",
+    descEn: "Foundational AI, ML and generative AI knowledge on AWS, with responsible and secure use.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_AIF,
+  },
+  {
     id: "ccaf",
     official: "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
     code: "CCA-F",
@@ -789,6 +817,8 @@ const CERT_LEVEL = {
   ab100: "professional", // AB-100 Agentic AI Business Solutions Architect
   aip: "professional", // AIP-C01 AWS Certified Generative AI Developer - Professional
   gail: "fundamentals", // GAIL Generative AI Leader
+  aib: "fundamentals", // AIB-C01 AWS Certified AI Business Strategist
+  aif: "fundamentals", // AIF-C01 AWS Certified AI Practitioner
 };
 const LEVEL_RANK = { fundamentals: 0, associate: 1, professional: 2 };
 const LEVEL_META = {
@@ -972,6 +1002,8 @@ const CERT_CHECK = {
   aaia: ["ok", "改定・廃止の告知なし。公式の3分野と比率（33・46・21%）はこのページと一致。", "No change or retirement notice. The three official domains and weights (33/46/21%) match this station.", "2026-11-02"],
   aip: ["changed", "2026-11-29 に公式の試験ガイドで確認（3時間・75問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：問題数75のうち採点対象は65問、残り10問は採点されない（どれかは受験者に分からない）。合格はスケールスコア750以上で、補償型（試験全体で合否を判定し、分野ごとの合格は不要）。単一選択（正解1・誤答3）と複数選択（5択以上から2つ以上を選ぶ。全部選ばないと得点にならない）の2形式。未回答は不正解扱いで、誤答の減点はない。対象は実務で生成 AI ソリューションを実装する開発者で、モデルの開発・訓練、高度な ML 手法、データ・特徴量エンジニアリングは範囲外。公式ページに改定・廃止の予定の記載はない。試験ガイドは公式ページから辿った docs.aws.amazon.com の ai-professional-01 の各分野ページで確認した。", "Checked against the official exam guide on 2026-11-29 (180 min, 75 questions, passing 750). See the official notes.", "2026-11-29"],
   gail: ["changed", "2026-11-29 に公式の試験ガイドで確認（90分・50〜60問・99 USD（別途税））。公式の注記：日本語の試験ガイドは公式ページに見当たらず（ガイドは英語版 PDF のみ）、分野名・小項目の日本語は意味を変えない訳。公式ページに改定・廃止の予定は記載なし（認定の有効期間は3年、更新は Google Skills の学習パス）。合格ラインは公式ページに記載なし。比率は試験ガイドの「約30%・35%・20%・15%」で合計100%。試験ガイドでは Vertex AI を Agent Platform（Gemini Enterprise Agent Platform）、Vertex AI Search を Agent Search と表記する（2026年の改名）。Gems は個人アカウントでスキルへ移行予定（2026年11月開始と Gemini ヘルプに記載）。", "Checked against the official exam guide on 2026-11-29 (90 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  aib: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・85問・合格 700（100〜1,000 のスケールスコア）・50 USD（ベータ価格。通常価格は 100 USD））。公式の注記：2026-11-29 時点、ベータ試験（登録受付中）。認定ページは 170 分・85 問・50 USD（ベータ価格、通常 100 USD）、試験ガイドは 130 分・合格 700 と記載し、試験時間が食い違う（本ファイルはガイドの 130 分、問題数は認定ページの 85 問）。ガイドは問題数・分野ごとの出題数を示さない。分野の比率は試験ガイド本体の 24/28/24/24（合計100%）。ベータ試験に合格し 2027-02-15 までに認定を取得すると Early Adopter バッジが付与される。試験の終了・廃止の予定は記載なし。", "Checked against the official exam guide on 2026-11-29 (130 min, 85 questions, passing 700). See the official notes.", "2026-11-29"],
+  aif: ["changed", "2026-11-29 に公式の試験ガイドで確認（90分・65（採点対象 50 問＋採点対象外 15 問）問・合格 700（100〜1,000 のスケールスコア）・100 USD）。公式の注記：試験ガイドは AIF-C01 の最新版（改訂 v1.2、2026-10-29 公開）。比率の合計は 100%。公式ページに、ドイツ語・イタリア語の試験は 2026-10-15 以降に終了すると記載があるため、受験言語から除いた。日本語名は公式の日本語版ガイドを開いて確かめておらず、意味を変えない訳として付けた。試験時間・問題数・受験料・言語は認定ページ、合格スコア・採点対象数は試験ガイドの記載による。", "Checked against the official exam guide on 2026-11-29 (90 min, 65（採点対象 50 問＋採点対象外 15 問） questions, passing 700). See the official notes.", "2026-11-29"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -1002,7 +1034,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }
