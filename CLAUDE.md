@@ -41,6 +41,10 @@ GitHub Pages に公開している（`.github/workflows/deploy-pages.yml`。公�
 `.claude/skills/quiz-authoring/` の規約に従う（最低100問、長さの偏り、簡体字混入、重複判定など）。
 差し込む前に `node .claude/skills/quiz-authoring/check-batch.mjs <new.json>` を通す。
 
+## Certification Hub に資格の対策キットを追加するとき
+`.claude/skills/cert-kit-builder/` の手順に従う（公式の試験ガイドと公式ドキュメントの事実カードだけを根拠に、標準キット AGWA と同じ内容・ボリュームで作る）。
+仕事ごとに `check_job.mjs`、組み立てで `assemble.mjs`（check-batch つき）を通し、`build.mjs` で画面ファイルを作って `wire.mjs` で登録する。画面ファイルは手で直さない。
+
 ## Book-Summary の flier 書籍要約を作る・直すとき
 `.claude/skills/flier-summary-authoring/` の手順と品質基準に従う（PDF だけを根拠に、合計1,500〜1,900字・要点6〜9個、要約者レビューと著者の主張を書き分ける）。
 差し込む前に `check_summary.py` のエラーを 0 にし、本を追加したら下の整合性点検も行う。
