@@ -39,6 +39,32 @@ export function checkJob(dir, name, opts = {}) {
   };
   // 平均の長さ：標準のキット（AGWA）の実測値の8割を下限にする（ボリュームを既存キットにそろえる）
   const AVG = { bank: { q: 68, o: 34, e: 70 }, hard: { q: 160, o: 47, e: 116 }, written: { q: 44, a: 46, e: 80 }, scen: { q: 108, a: 45, e: 118 } };
+  // 長さを稼ぐための定型句を止める：同じ書き出し・同じ締めの繰り返し、出典への言及（AGWA は書き出し5%以下・締め2%以下）
+  const FILLER = /公式資料|公式の記述|公式ドキュメントの記述|カードの記述|資料の記述|に沿った内容である|試験対策として|試験では[^。]{0,20}問われ|設問の条件を[^。]{0,20}照ら/;
+  const templCheck = (kind, rows) => {
+    const n = rows.length; if (n < 20) return;
+    const top = (xs) => { const c = new Map(); for (const x of xs) c.set(x, (c.get(x) || 0) + 1); return [...c.entries()].sort((a, b) => b[1] - a[1])[0] || ["", 0]; };
+    const [qp, qn] = top(rows.map((r) => String(r.q || "").slice(0, 8)));
+    const [es, en] = top(rows.map((r) => String(r.e || "").slice(-10)));
+    stat["top_q_start_" + kind] = Math.round((qn / n) * 100);
+    stat["top_e_end_" + kind] = Math.round((en / n) * 100);
+    if (kind !== "scen" && qn / n > 0.15) E(`${kind} の設問の ${Math.round((qn / n) * 100)}% が同じ書き出し「${qp}…」（15%以下にする。前置きの定型句で長さを稼がない）`);
+    if (en / n > 0.08) E(`${kind} の解説の ${Math.round((en / n) * 100)}% が同じ締め「…${es}」（8%以下にする。締めの決まり文句で長さを稼がない）`);
+    let k = 0;
+    rows.forEach((r, i) => {
+      for (const f of ["q", "a", "e"]) if (FILLER.test(String(r[f] || ""))) { if (k++ < 5) E(`${kind}[${i}].${f}: 長さを稼ぐ定型句・出典への言及がある（「${String(r[f]).match(FILLER)[0]}」）`); }
+    });
+    if (k > 5) E(`${kind}: ほかに定型句・出典への言及が ${k - 5} 件`);
+    // 隣のカードの事実を「関連して、」でつないで長さを稼ぐのを止める
+    const rel = rows.filter((r) => /関連して[、,]/.test(String(r.e || "") + String(r.a || ""))).length;
+    if (rel > Math.max(3, n * 0.05)) E(`${kind}: 「関連して、」で別の事実をつないだ解説・答えが ${rel} 件（5%まで。解説はその問題の答えの理由と違いを書く）`);
+    // 同じ文（12字以上。「…どれか。」などの問いの文は除く）が多くの設問・答え・解説に入っていないか（差し込んだ決まり文句）
+    const sc = new Map();
+    rows.forEach((r) => { for (const f of ["q", "a", "e"]) for (const t of new Set(String(r[f] || "").split(/(?<=[。？])/).map((x) => x.trim()).filter((x) => x.length >= 12 && !/か[。？]$/.test(x)))) sc.set(t, (sc.get(t) || 0) + 1); });
+    const lim = Math.max(4, Math.ceil(n * 0.04));
+    const reps = [...sc.entries()].filter(([, c]) => c > lim).sort((x, y) => y[1] - x[1]);
+    for (const [t, c] of reps.slice(0, 3)) E(`${kind}: 同じ文が ${c} 件に入っている「${t.slice(0, 40)}」（${lim} 件まで。決まり文句で長さを稼がない）`);
+  };
   const avgCheck = (kind, rows, get) => {
     for (const [f, base] of Object.entries(AVG[kind])) {
       const xs = rows.flatMap((r) => (f === "o" ? (r.o || []).map(L) : [L(get(r, f))]));
@@ -97,6 +123,7 @@ export function checkJob(dir, name, opts = {}) {
     });
     partsCheck(items);
     avgCheck(job.kind, items, (r, f) => r[f]);
+    templCheck(job.kind, items);
     const rate = items.length ? ties / items.length : 0;
     stat.tieRate = Math.round(rate * 100) + "%";
     if (items.length >= 20 && (rate < 0.12 || rate > 0.4)) E(`正解と最長の誤りが同じ文字数の問題が ${stat.tieRate}（15〜35% にする）`);
@@ -113,6 +140,7 @@ export function checkJob(dir, name, opts = {}) {
     });
     partsCheck(items);
     avgCheck("written", items, (r, f) => r[f]);
+    templCheck("written", items);
   } else if (job.kind === "misc") {
     const sc = out.scen || [], cf = out.confuse || [], cp = out.compare || [];
     const wantS = job.scen, gotS = {};
@@ -125,6 +153,7 @@ export function checkJob(dir, name, opts = {}) {
     });
     for (const d of domIds) if ((gotS[d] || 0) !== (wantS[d] || 0)) E(`scen の分野 ${d} が ${gotS[d] || 0} 件（${wantS[d] || 0} 件）`);
     avgCheck("scen", sc, (r, f) => r[f]);
+    templCheck("scen", sc);
     if (cf.length !== job.confuse) E(`confuse が ${cf.length} 件（${job.confuse} 件）`);
     const seenP = new Set();
     cf.forEach((it, i) => {
