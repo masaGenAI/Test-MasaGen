@@ -94,7 +94,10 @@ export default defineConfig(({ mode }) => {
         // values: ポータルが読む静的プロパティ（そのまま埋め込む）／byLang: (en) => 値 の関数（日英の結果を埋め込む）
         // key はハブの id（URL の #<id>）にそろえる。name は読み込み中・失敗時の案内に出す名前（ポータルの表示名）
         { decl: "MegaTechHubModule", key: "megatech", name: "TechHub", values: ["TAB_COUNT", "MASTERY_COUNTS"], byLang: ["PORTAL_INDEX"] },
-        { decl: "CertHubModule", key: "certification", name: "Certification Hub", values: [], byLang: ["PORTAL_INDEX"] },
+        { decl: "CertHubModule", key: "certification", name: "Certification Hub", values: [], byLang: ["PORTAL_INDEX"],
+          // 資格ごとのキット（Station_*）も別ファイルにし、開いた資格のものだけ読み込む。CLF・SAA はハブの一覧・ポータルが中身
+          // （WEAK_TABLE・GLOSSARY）を読むので切り出さない
+          nested: { match: "^Station_", skip: ["Station_CLF", "Station_SAA"], minBytes: 100 * 1024, keyPrefix: "cert-" } },
         // WEAK_KEYS：弱点レーダーが読む保存キーと見出し
         { decl: "FinanceHubModule", key: "finance", name: "Finance Hub", values: ["WEAK_KEYS"], byLang: ["PORTAL_INDEX"] },
         { decl: "ConsultingHubModule", key: "consulting", name: "Consulting Hub", values: [], byLang: ["PORTAL_INDEX"] },

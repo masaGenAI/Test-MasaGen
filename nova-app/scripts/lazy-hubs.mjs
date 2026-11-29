@@ -14,6 +14,9 @@
 //      → 共通部品・React は本体と同じものを使い、ハブの中身は読み込んだときに1回だけ評価される。
 //   4. 本体では、その宣言を novaLazyHub({...})（ProjectNova.jsx で定義）に置き換える。これは読み込み中の表示・失敗時の案内を出し、
 //      読み込めたら本物のハブを描く React コンポーネント。
+//   4b. ハブの設定に nested があれば（Certification Hub）、そのハブの中の `const Station_X = (function () { ... })();` も同じやり方で
+//      1つずつ別ファイル nova-hub-cert-<x>-<hash>.js にし、ハブの中で novaLazyHub({...}) に置き換える。資格ハブを開いても、
+//      開いた資格のキットだけを読み込むようになる（ハブの外やほかのキットから中身を読まれているキットは skip に書いて切り出さない）。
 //   5. ポータルの最初の描画で使う値（ハブの静的プロパティ。例：TechHub のタブ数・Mastery Track の件数・横断検索の項目）は、
 //      元の ProjectNova.jsx を CommonJS に変換して別プロセスの Node で実行し（scripts/lazy-hubs-probe.cjs）、ビルド時に計算して
 //      置き換えた宣言に埋め込む。
@@ -254,15 +257,62 @@ export function novaLazyHubs(opts) {
     }
     if (problems.length) throw new Error("lazy-hubs:\n" + problems.join("\n"));
 
+    // ハブの中のキットの切り出し。返り値は、ハブの本文（node.start からの位置）への置き換え [開始, 終了, 置き換える文]
+    async function splitNested(h, node) {
+      if (!h.nested) return [];
+      const fn = node.declarations[0].init && node.declarations[0].init.callee;
+      if (!fn || fn.type !== "FunctionExpression" || !fn.body || !Array.isArray(fn.body.body)) throw new Error(`${h.decl} は (function () { ... })() の形ではないので、中のキットを切り出せません`);
+      const inner = topLevelBindings({ body: fn.body.body });
+      const match = new RegExp(h.nested.match), skip = new Set(h.nested.skip || []), minBytes = h.nested.minBytes || 0;
+      const edits = [];
+      await Promise.all(fn.body.body.map(async (st) => {
+        if (st.type !== "VariableDeclaration" || st.kind !== "const" || st.declarations.length !== 1) return;
+        const d = st.declarations[0];
+        if (d.id.type !== "Identifier" || !match.test(d.id.name) || skip.has(d.id.name)) return;
+        if (!d.init || d.init.type !== "CallExpression" || !d.init.callee || d.init.callee.type !== "FunctionExpression") return;
+        if (Buffer.byteLength(code.slice(st.start, st.end)) < minBytes) return;
+        const name = d.id.name;
+        const seen = new Set();
+        walkRefs(d.init, (nm) => { if (nm !== null) seen.add(nm); });
+        const kindOf = (x) => inner.get(x) || top.get(x);
+        const sdeps = [...seen].filter((x) => (inner.has(x) || top.has(x)) && x !== name && isIdentifier(x)).sort();
+        const bad = sdeps.filter((x) => kindOf(x) === "let" || kindOf(x) === "var");
+        if (bad.length) throw new Error(`${h.decl} の ${name} が let/var（${bad.join(", ")}）を読んでいます。別ファイルには読み込み時の値しか渡せないので、const にするか skip に入れてください`);
+        const key = h.nested.keyPrefix + name.replace(/^Station_/, "").toLowerCase();
+        const wrapped =
+          `(window.__NOVA_HUB_CHUNKS__ = window.__NOVA_HUB_CHUNKS__ || {})[${JSON.stringify(key)}] = function (__novaDeps) {\n"use strict";\n` +
+          `const { ${["__nvH", "__nvF", ...sdeps].join(", ")} } = __novaDeps;\n${code.slice(st.start, st.end)}\nreturn ${name};\n};\n`;
+        const out = await transformWithEsbuild(wrapped, entryPath, {
+          loader: "jsx", jsx: "transform", jsxFactory: "__nvH", jsxFragment: "__nvF",
+          minify: true, charset: "utf8", legalComments: "none", target, sourcemap: false, logLevel: "silent",
+          define: { ...define, "process.env.NODE_ENV": '"production"' },
+        });
+        const hash = crypto.createHash("sha256").update(out.code).digest("hex").slice(0, 10);
+        const file = `nova-hub-${key}-${hash}.js`;
+        const pieces = splitIntoPieces(out.code, `${key}-${hash}`, file, maxFileBytes);
+        chunks.push({ decl: `${h.decl}/${name}`, nested: true, file, code: out.code, deps: sdeps.length, pieces });
+        const repl =
+          `const ${name} = ${loader}({ key: ${JSON.stringify(key)}, name: ${JSON.stringify(name.replace(/^Station_/, ""))}, file: ${JSON.stringify(pieces ? pieces.files[0].file : file)}, ` +
+          (pieces ? `pieces: ${JSON.stringify({ id: pieces.id, files: pieces.files.map((p) => p.file) })}, ` : "") +
+          `deps: () => ({ __nvH, __nvF, ${sdeps.join(", ")} }), statics: {}, byLang: {} });`;
+        edits.push([st.start - node.start, st.end - node.start, repl]);
+      }));
+      return edits;
+    }
+
     // 切り出した中身を、共通部品を引数で受け取る関数にして別ファイルへ
     const depsOf = new Map();
     await Promise.all(hubs.map(async (h) => {
       const node = blocks.get(h.decl);
+      // ハブの中のキット（nested）を別ファイルに切り出し、ハブの本文では読み込み用の部品に置き換える
+      const nestedEdits = await splitNested(h, node);
+      if (nestedEdits.length) refs.get(h.decl).add(loader);
       const deps = [...refs.get(h.decl)].filter((x) => top.has(x) && x !== h.decl).sort();
       const bad = deps.filter((x) => top.get(x) === "let" || top.get(x) === "var");
       if (bad.length) throw new Error(`${h.decl} がトップレベルの let/var（${bad.join(", ")}）を読んでいます。別ファイルには読み込み時の値しか渡せないので、const にするか、関数経由で読んでください`);
       depsOf.set(h.decl, deps);
-      const body = code.slice(node.start, node.end);
+      let body = code.slice(node.start, node.end);
+      for (const [a, b, text] of nestedEdits.sort((x, y) => y[0] - x[0])) body = body.slice(0, a) + text + body.slice(b);
       const wrapped =
         `(window.__NOVA_HUB_CHUNKS__ = window.__NOVA_HUB_CHUNKS__ || {})[${JSON.stringify(h.key)}] = function (__novaDeps) {\n"use strict";\n` +
         `const { ${["__nvH", "__nvF", ...deps].join(", ")} } = __novaDeps;\n${body}\nreturn ${h.decl};\n};\n`;
@@ -277,7 +327,8 @@ export function novaLazyHubs(opts) {
       chunks.push({ decl: h.decl, file, code: out.code, deps: deps.length, pieces: splitIntoPieces(out.code, `${h.key}-${hash}`, file, maxFileBytes) });
     }));
 
-    chunks.sort((a, b) => hubs.findIndex((h) => h.decl === a.decl) - hubs.findIndex((h) => h.decl === b.decl));
+    const rank = (c) => (c.nested ? hubs.length + 1 : hubs.findIndex((h) => h.decl === c.decl));
+    chunks.sort((a, b) => rank(a) - rank(b) || (a.decl < b.decl ? -1 : a.decl > b.decl ? 1 : 0));
     const probed = await probe;
     let main = code;
     const order = hubs.slice().sort((a, b) => blocks.get(b.decl).start - blocks.get(a.decl).start);
@@ -298,7 +349,9 @@ export function novaLazyHubs(opts) {
     }
     main = `import { createElement as __novaLazyH, Fragment as __novaLazyF } from "react";\n` + main;
     const kb = (n) => (n / 1024 / 1024).toFixed(1) + " MB";
-    logger?.info(`[nova-lazy-hubs] split ${chunks.map((c) => `${c.decl} → ${c.file} (${kb(Buffer.byteLength(c.code))}${c.pieces ? `, ${c.pieces.files.length} pieces` : ""}, ${c.deps} deps)`).join(", ")} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+    const nestedN = chunks.filter((c) => c.nested), nestedMB = nestedN.reduce((t, c) => t + Buffer.byteLength(c.code), 0);
+    if (nestedN.length) logger?.info(`[nova-lazy-hubs] nested: ${nestedN.length} kits split out of their hubs (${(nestedMB / 1024 / 1024).toFixed(1)} MB in total, largest ${(Math.max(...nestedN.map((c) => Buffer.byteLength(c.code))) / 1024 / 1024).toFixed(1)} MB)`);
+    logger?.info(`[nova-lazy-hubs] split ${chunks.filter((c) => !c.nested).map((c) => `${c.decl} → ${c.file} (${kb(Buffer.byteLength(c.code))}${c.pieces ? `, ${c.pieces.files.length} pieces` : ""}, ${c.deps} deps)`).join(", ")} in ${((Date.now() - t0) / 1000).toFixed(1)}s`);
     return { code: main, map: null };
   }
 }
