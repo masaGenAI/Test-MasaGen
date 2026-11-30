@@ -137,8 +137,8 @@ const NOVA_STATIONS = [
     ja: "Book-Summary",
     en: "Book-Summary",
     // 公開版には中身を入れていない（docs/publication-scope.md）
-    get tagJa() { return NOVA_PUBLIC_BUILD ? "ローカル版のみ" : `flier・Kindle・YouTube・note・Instagram 要約${nf(novaStats().books)}件`; },
-    get tagEn() { return NOVA_PUBLIC_BUILD ? "Local build only" : `flier · Kindle · YouTube · note · Instagram · ${nf(novaStats().books)} summaries`; },
+    get tagJa() { return NOVA_PUBLIC_BUILD ? "ログインが要るサイトで開く" : `flier・Kindle・YouTube・note・Instagram 要約${nf(novaStats().books)}件`; },
+    get tagEn() { return NOVA_PUBLIC_BUILD ? "Opens on the private site" : `flier · Kindle · YouTube · note · Instagram · ${nf(novaStats().books)} summaries`; },
   },
   {
     id: "tracker",

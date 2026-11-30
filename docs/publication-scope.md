@@ -8,7 +8,7 @@
 |---|---|---|
 | 作り方 | `npm run build:public` | `npm run build` |
 | 使う場面 | GitHub Pages に出す（`.github/workflows/deploy-pages.yml`） | 自分の PC で開く |
-| Book-Summary | **入れない**（開くと「公開版には入れていません」と出る） | 入る |
+| Book-Summary | **入れない**（開くと「公開版には入れていません」と、ログインが要るサイトへのリンクが出る） | 入る |
 | 外すもの | `booksummaryhub.html`・`booksummary-*.js`・`kindle-figs/`・横断検索の書名索引 | なし |
 | それ以外のハブ | 同じ | 同じ |
 
@@ -31,7 +31,7 @@ Book-Summary には、有料・会員制のサービスや市販の本をもと�
 1. **リポジトリを非公開にする**：GitHub のリポジトリ画面 → Settings → General → いちばん下の Danger Zone → Change repository visibility → Make private。履歴ごと非公開になる。
 2. **公開サイトをどうするか選ぶ**（下の表）。
 
-**2026-11-27 に B を選んだ**（スマホは不要だが、Android タブレットと PC のブラウザでは Book-Summary を開きたい、という希望による）。
+**2026-11-27 に B を選び、2026-12-01 に設定を終えて公開した**（<https://project-nova-7o1.pages.dev/>。本人のメールアドレスだけがログインできる）（スマホは不要だが、Android タブレットと PC のブラウザでは Book-Summary を開きたい、という希望による）。
 準備の手順は [`private-site-setup.md`](private-site-setup.md)。公開サイト（A）は公開版のまま並行して残る。
 
 | 選び方 | できること | 必要なもの |
