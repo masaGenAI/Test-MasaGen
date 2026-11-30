@@ -68,6 +68,12 @@ const STATIONS = [
   { name: 'Station_SCS', arrays: [['SCS_BANK','obj'],['SCS_HARD','obj']] },
   { name: 'Station_SOA', arrays: [['SOA_BANK','obj'],['SOA_HARD','obj']] },
   { name: 'Station_SAP', arrays: [['SAP_BANK','obj'],['SAP_HARD','obj']] },
+  { name: 'Station_ACE', arrays: [['ACE_BANK','obj'],['ACE_HARD','obj']] },
+  { name: 'Station_CDL', arrays: [['CDL_BANK','obj'],['CDL_HARD','obj']] },
+  { name: 'Station_PAA', arrays: [['PAA_BANK','obj'],['PAA_HARD','obj']] },
+  { name: 'Station_PCA', arrays: [['PCA_BANK','obj'],['PCA_HARD','obj']] },
+  { name: 'Station_PCD', arrays: [['PCD_BANK','obj'],['PCD_HARD','obj']] },
+  { name: 'Station_PCDB', arrays: [['PCDB_BANK','obj'],['PCDB_HARD','obj']] },
 ];
 
 // 各行を {q, opts:[...], correct:<idx|number[]|null>} に正規化
@@ -98,7 +104,9 @@ const skewExtra = []; // 定数でない形（buildQuestions など）のバン�
 const log = (s) => process.stdout.write(s + '\n');
 
 for (const st of STATIONS) {
-  const anchor = text.indexOf('const ' + st.name);
+  // 名前の続きが英数字でない位置だけを採る（Station_PCD が Station_PCDB に当たらないように）
+  const am = new RegExp('const ' + st.name + '(?![A-Za-z0-9_$])').exec(text);
+  const anchor = am ? am.index : -1;
   if (anchor < 0) { log(`✗ ${st.name}: station not found`); hardFail++; continue; }
   // その資格ページの中だけを探す（以前は先を探し続けたため、同名の配列を別の資格から拾うことがあった）
   const nextSt = text.indexOf('\nconst Station_', anchor + 1);
