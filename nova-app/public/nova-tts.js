@@ -20,7 +20,7 @@
 
   const synth = window.speechSynthesis;
   const supported = !!(synth && window.SpeechSynthesisUtterance);
-  const RATES = [1, 1.25, 1.5, 1.75, 2];
+  const RATES = [1, 1.25, 1.5, 1.75, 2, 2.5, 3];
   const RATE_KEY = "nova_tts_rate_v1";
   const JA = /[぀-ヿ㐀-鿿ｦ-ﾟ]/;
   const SKIP = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEMPLATE", "TEXTAREA", "INPUT", "SELECT", "OPTION", "CANVAS", "IFRAME", "PRE", "svg", "SVG", "MATH"]);
@@ -74,6 +74,18 @@
   const shortName = (n) => String(n || "").replace(/^Microsoft\s+/i, "").replace(/\s*Online\s*\(Natural\)/i, "").replace(/\s+-\s+.*$/, "").trim();
 
   // ---- 文に区切る ----
+  // 短い文は1回の発話にまとめる（発話の切れ目ごとに入る間を減らす）。1回が長すぎると Chrome の一部の声が
+  // 途中で止まることがあるので、日本語 80 字・英語 200 字までにする
+  const PACK_JA = 80, PACK_EN = 200;
+  const pack = (parts) => {
+    const out = [];
+    for (const t of parts) {
+      const lang = langOf(t), ja = lang === "ja-JP", last = out[out.length - 1];
+      if (last && last.lang === lang && last.text.length + t.length + 1 <= (ja ? PACK_JA : PACK_EN)) last.text += (ja ? "" : " ") + t;
+      else out.push({ text: t, lang });
+    }
+    return out;
+  };
   // 画面の記号（▼ ✓ → など）は読ませない。文字も数字も無いかけらは読まない
   const GLYPHS = /[\u2190-\u21ff\u2300-\u23ff\u25a0-\u25ff\u2600-\u27bf\u2b00-\u2bff\u{1f300}-\u{1faff}\ufe0f]/gu;
   const HAS_WORD = /[\p{L}\p{N}]/u;
@@ -236,7 +248,7 @@
     queue = []; segs = [];
     if (sel) {
       source = "selection";
-      for (const t of splitText(sel)) queue.push({ text: t, lang: langOf(t), seg: null });
+      for (const p of pack(splitText(sel))) queue.push({ text: p.text, lang: p.lang, seg: null });
       return 0;
     }
     source = "page";
@@ -244,9 +256,8 @@
     segs = collect(doc);
     let start = 0;
     segs.forEach((seg, si) => {
-      const parts = splitText(seg.text);
       seg.first = queue.length;
-      for (const t of parts) queue.push({ text: t, lang: langOf(t), seg, si });
+      for (const p of pack(splitText(seg.text))) queue.push({ text: p.text, lang: p.lang, seg, si });
     });
     // 今のスクロール位置から：画面の上端より下で始まる最初の段落。ただし上で始まって画面の半分以上を
     // 占める長い段落を読んでいる途中なら、その段落から
@@ -268,7 +279,7 @@
     queue = []; segs = collect(doc); source = "click";
     segs.forEach((seg, si) => {
       seg.first = queue.length;
-      for (const t of splitText(seg.text)) queue.push({ text: t, lang: langOf(t), seg, si });
+      for (const p of pack(splitText(seg.text))) queue.push({ text: p.text, lang: p.lang, seg, si });
     });
     if (!queue.length) { flash("読み上げる文章が見つかりませんでした。"); return; }
     let si = -1;
@@ -399,6 +410,7 @@
   .nvtts-pick[aria-pressed=true]{background:#E0F2FE;border:1px solid #0369A1;color:#075985}
   .nvtts-pick:disabled{opacity:.4;cursor:default}
   .nvtts-rates span{font-size:11.5px;color:#475569;margin-right:2px;white-space:nowrap}
+  .nvtts-rates .nvtts-rate{font-size:11px;padding:5px 0;letter-spacing:-.02em;min-width:0}
   .nvtts-rate,.nvtts-gbtn{flex:1;border:1px solid #CBD5E1;background:#fff;color:#0F172A;border-radius:7px;padding:5px 0;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
   .nvtts-rate[aria-pressed=true],.nvtts-gbtn[aria-pressed=true]{background:#0369A1;border-color:#0369A1;color:#fff}
   .nvtts-hint{font-size:11px;color:#64748B;margin-top:8px;line-height:1.5}
