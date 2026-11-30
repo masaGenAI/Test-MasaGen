@@ -73,6 +73,11 @@ Book-Summary の原稿は `nova-app/public/booksummaryhub.html` の1ファイル
 ## 更新内容を一覧にするとき
 `.claude/skills/update-digest/` の手順に従う（`scripts/changes.py` でコミットを画面の場所＝ハブ › タブ／資格ごとに整理し、Pages の公開状況まで確かめる）。
 
+## YouTube・note・Instagram の新着を月に1度足すとき（月次）
+`.claude/skills/monthly-source-refresh/` の手順に従う（台帳 `data/source-refresh/registry.json` で対象と期間を決め、集める→書く→検査→差し込み→全体確認→記録→反映）。
+note は `notes_bs.py`（Book-Summary）、TechHub「実務論点マップ」は `notes_th.py`、YouTube・Instagram の Book-Summary 分は youtube-summary-authoring の道具で、検査に合格したものだけ入れる。
+定期実行は毎月1日（スケジュールされたタスク「Project Nova 月次ソース更新」）。集められないソースは回避せず `registry.py record … --carry` で持ち越す。
+
 ## 正解の番号を、正解を伏せて解き直して確かめるとき
 `.claude/skills/quiz-key-audit/` の手順に従う（`export.py` で正解を伏せた問題を書き出し、解答役が解いた結果を `compare.py` で突き合わせ、食い違った問題だけを読んで確かめる）。
 
