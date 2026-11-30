@@ -1,6 +1,10 @@
 # 非公開サイトの準備（タブレットや PC のブラウザで、自分だけが開ける全部入りの版）
 
-2026-11-27 作成。Book-Summary を含む**全部入りの版**を、ログインが要る置き場所に置くための手順。
+2026-11-27 作成。2026-12-01 に実際の Cloudflare アカウントで設定を終え、公開した（下の「設定の記録」）。
+Book-Summary を含む**全部入りの版**を、ログインが要る置き場所に置くための手順。
+
+**いまのアドレス：<https://project-nova-7o1.pages.dev/>**（`project-nova` の名前が先に使われていたため、末尾に `-7o1` が付いた）。
+公開サイトの Book-Summary の案内からも、このアドレスへのリンクを出している（`nova-app/src/parts/60-embedded/010-html-loader.jsx` の `NOVA_PRIVATE_SITE`）。
 公開サイト（GitHub Pages）には Book-Summary の中身を出さないことにしたので（[`publication-scope.md`](publication-scope.md)）、
 Book-Summary を Android タブレットや PC のブラウザで読むには、こちらを使う。
 
@@ -24,6 +28,8 @@ Cloudflare は無料プランで足りる。上限は1ファイル 25MiB・20,00
 
 [Cloudflare のダッシュボード](https://dash.cloudflare.com/)でアカウントを作る（無料）。ドメインの購入や追加は要らない。
 
+**Zero Trust（Access）を初めて使うときは、Free プラン（$0）でも支払い方法の登録を求められる**（2026-12-01 の画面。PayPal・Google Pay・カードなど）。これは本人が行う。
+
 ### 2. GitHub に2つの値を登録して、1回目を動かす
 
 1. **API トークンを作る**：[API Tokens](https://dash.cloudflare.com/profile/api-tokens) → **Create Token** → **Custom Token** の **Get started**
@@ -44,6 +50,18 @@ Cloudflare は無料プランで足りる。上限は1ファイル 25MiB・20,00
 ### 3. ログインを必須にする
 
 Cloudflare のダッシュボードで行う。入口が2種類（本番 `project-nova.pages.dev` と、配置ごとの `<8桁>.project-nova.pages.dev`）あり、両方に設定する。
+
+**2026-12-01 の画面では手順が変わっていた。実際に行ったのは次のとおり（下の 1〜6 は旧画面の手順として残す）。**
+
+1. **許可する人の決まりを1つ作る**：Zero Trust → **Access controls** › **Policies** → **Add a policy**。
+   Action は **Allow**、Include に **Emails** で本人のメールアドレスだけを入れる（名前は `Project Nova - owner only`）。
+2. **配置ごとの入口**：Workers & Pages → プロジェクト → **Settings** › **General** › **Preview access** の **Restrict previews**。
+   `*.project-nova-7o1.pages.dev` のアプリができる。できたアプリを開き、1 の決まりを足して、自動で付いた「Allow Members」を外して保存する。
+3. **本番の入口**：Restrict previews は配置ごとの入口しか守らない（画面の注記どおり）。Zero Trust → **Access controls** › **Applications** →
+   **Create new application** › **Self-hosted** で、Public hostname を **Switch to custom input** にして `project-nova-7o1.pages.dev` を入れ、1 の決まりを付けて作る。
+4. 2つのアプリの Policies が、どちらも 1 の決まりだけになっていることを確かめる。
+
+旧画面の手順：
 
 1. **Workers & Pages** → `project-nova` → **Settings** → **Enable access policy**
    （初めて使うときは、チーム名とプランを選ぶ画面が出ることがある。プランは Free を選ぶ）
@@ -87,8 +105,20 @@ Cloudflare のダッシュボードで行う。入口が2種類（本番 `projec
 置く直前に `nova-app/scripts/check-dist.mjs` が、1ファイル 25MiB・20,000 ファイルの上限に収まっているかも確かめる。
 大きいハブ（Certification・TechHub）は、ビルドが 20MiB 以下のファイルに小分けする（`nova-app/scripts/lazy-hubs.mjs`）。
 
-**この手順とワークフローは、公式ドキュメントに沿って作り、Cloudflare 役のにせのサーバーで動作を確かめたもの。
-実際の Cloudflare のアカウントではまだ動かしていない。** 1回目・2回目の実行でつまずいたら、実行ログの文面をそのまま Claude に見せること。
+この手順とワークフローは、公式ドキュメントに沿って作り、Cloudflare 役のにせのサーバーで動作を確かめたうえで、2026-12-01 に実際のアカウントで動かした。
+
+## 設定の記録（2026-12-01）
+
+| 項目 | 内容 |
+|---|---|
+| API トークン | このアカウントだけ・**Cloudflare Pages: Edit** だけ。期限なし。GitHub の secrets `CLOUDFLARE_API_TOKEN` に登録（値は画面とクリップボードの間だけで受け渡し、会話やログには出していない） |
+| アカウントID | GitHub の secrets `CLOUDFLARE_ACCOUNT_ID` に登録 |
+| プロジェクト | `project-nova`（アドレスは `project-nova-7o1.pages.dev`）。1回目の実行で作られ、「準備中」のページだけが置かれた |
+| ログイン | Access のアプリ2つ（本番 `project-nova-7o1.pages.dev`／配置ごと `*.project-nova-7o1.pages.dev`）。どちらも決まり `Project Nova - owner only`（本人のメールアドレスだけ）。ログインはメールに届く確認コード |
+| 2回目の実行 | 「ログインが要ることの確認」が通り、全部入りの版（Book-Summary 入り）を置いた |
+| 外からの確認 | 本番のアドレスを開くと `*.cloudflareaccess.com` のログイン画面に移る（Chrome で確認） |
+
+つまずいたら、実行ログの文面をそのまま Claude に見せること。
 
 ## やめるとき
 

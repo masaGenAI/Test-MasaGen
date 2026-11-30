@@ -8,7 +8,7 @@ const BookSummaryModule = (function () {
   const BSH_STORE_KEY = "bsh:store:v1";
 
   // 公開版には中身を入れていないので、読み込まずに案内だけ出す（ビルドごとに決まる定数なので、フックの順序は変わらない）
-  function BookSummaryPublicNotice() { return <NovaLocalOnly name="Book-Summary" />; }
+  function BookSummaryPublicNotice() { return <NovaLocalOnly name="Book-Summary" route="booksummary" />; }
   if (NOVA_PUBLIC_BUILD) return BookSummaryPublicNotice;
 
   function BookSummaryModule() {
