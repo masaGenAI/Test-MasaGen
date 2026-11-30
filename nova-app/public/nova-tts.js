@@ -28,6 +28,13 @@
 
   let rate = 1;
   try { const v = parseFloat(localStorage.getItem(RATE_KEY)); if (RATES.includes(v)) rate = v; } catch (_) {}
+  // 声：男性／女性（最初は男性）。ja・en に名前があれば、その声を優先する
+  const VOICE_KEY = "nova_tts_voice_v1";
+  let vpref = { g: "male", ja: "", en: "" };
+  try {
+    const o = JSON.parse(localStorage.getItem(VOICE_KEY) || "null");
+    if (o && (o.g === "male" || o.g === "female")) vpref = { g: o.g, ja: String(o.ja || ""), en: String(o.en || "") };
+  } catch (_) {}
 
   let state = "idle"; // idle | playing | paused
   let queue = []; // { text, lang, seg }
@@ -40,15 +47,31 @@
 
   // ---- 声の選び方 ----
   let voices = [];
+  let onVoices = () => {}; // 画面ができたら描き直しに差し替える
   const loadVoices = () => { try { voices = synth.getVoices() || []; } catch (_) { voices = []; } };
-  if (supported) { loadVoices(); try { synth.addEventListener("voiceschanged", loadVoices); } catch (_) { synth.onvoiceschanged = loadVoices; } }
+  const voicesChanged = () => { loadVoices(); onVoices(); };
+  if (supported) { loadVoices(); try { synth.addEventListener("voiceschanged", voicesChanged); } catch (_) { synth.onvoiceschanged = voicesChanged; } }
+  // Web Speech API の声には性別の項目が無いので、名前で見分ける。見分けられない声は「不明」とする
+  const FEMALE_NAMES = /\b(Haruka|Ayumi|Sayaka|Nanami|Aoi|Mayu|Shiori|Kyoko|O-ren|Zira|Hazel|Susan|Aria|Jenny|Michelle|Ana|Emma|Ava|Libby|Sonia|Maisie|Samantha|Victoria|Karen|Moira|Tessa|Fiona|Veena|Allison|Kathy|Vicki|Nicky|Shelley|Sandy|Flo|Grandma|Catherine|Natasha|Clara|Linda|Heera)\b|\bfemale\b|女性|^Google (日本語|US English)$/i;
+  const MALE_NAMES = /\b(Ichiro|Keita|Daichi|Naoki|Otoya|Hattori|David|Mark|Guy|Andrew|Brian|Christopher|Eric|Roger|Steffan|Davis|Jason|Tony|Ryan|Thomas|George|Alex|Daniel|Fred|Tom|Aaron|Arthur|Rishi|Gordon|Lee|Oliver|Ralph|Junior|Albert|Bruce|Reed|Rocko|Eddy|Grandpa)\b|\bmale\b|男性/i;
+  const genderOf = (v) => { const n = (v && v.name) || ""; return FEMALE_NAMES.test(n) ? "female" : MALE_NAMES.test(n) ? "male" : ""; };
+  const vlang = (v) => String(v.lang || "").replace("_", "-").toLowerCase();
+  const keyOf = (lang) => (String(lang).toLowerCase().startsWith("ja") ? "ja" : "en");
+  const QUALITY = /Natural|Neural|Online|Enhanced|Premium|Google/i;
+  const voicesFor = (lang) => { const two = String(lang).slice(0, 2).toLowerCase(); return voices.filter((v) => vlang(v).startsWith(two)); };
   const pickVoice = (lang) => {
-    const two = lang.slice(0, 2);
-    const cands = voices.filter((v) => (v.lang || "").replace("_", "-").toLowerCase().startsWith(two));
+    const cands = voicesFor(lang);
     if (!cands.length) return null;
-    const good = /Google|Natural|Online|Neural|Nanami|Kyoko|O-ren|Otoya|Samantha|Aria|Jenny/i;
-    return cands.find((v) => good.test(v.name) && (v.lang || "").toLowerCase().replace("_", "-") === lang.toLowerCase()) || cands.find((v) => good.test(v.name)) || cands[0];
+    const chosen = vpref[keyOf(lang)];
+    if (chosen) { const c = cands.find((v) => v.name === chosen); if (c) return c; }
+    const L = String(lang).toLowerCase();
+    // 選んだ性別 ＞ 不明（端末の設定しだい）＞ 反対の性別。同じなら言語・地域が一致する声、質の良い声
+    const score = (v) => { const g = genderOf(v); return (g === vpref.g ? 100 : g ? 0 : 40) + (vlang(v) === L ? 20 : 0) + (QUALITY.test(v.name) ? 10 : 0); };
+    let best = cands[0];
+    for (const v of cands) if (score(v) > score(best)) best = v;
+    return best;
   };
+  const shortName = (n) => String(n || "").replace(/^Microsoft\s+/i, "").replace(/\s*Online\s*\(Natural\)/i, "").replace(/\s+-\s+.*$/, "").trim();
 
   // ---- 文に区切る ----
   // 画面の記号（▼ ✓ → など）は読ませない。文字も数字も無いかけらは読まない
@@ -235,6 +258,66 @@
     }
     return Math.min(start, Math.max(0, queue.length - 1));
   };
+  // ---- クリック（タップ）した所から読む ----
+  // 👆 を押している間は、ページのクリックを横取りして（リンクやボタンは動かさない）その段落から読む。
+  // 固定のヘッダー（ポータルへ など）と読み上げのパネルはそのまま押せる
+  let pickMode = false, pickTimer = 0;
+  const hooked = new WeakSet();
+  const readFrom = (doc, target, y) => {
+    if (!supported) return;
+    queue = []; segs = collect(doc); source = "click";
+    segs.forEach((seg, si) => {
+      seg.first = queue.length;
+      for (const t of splitText(seg.text)) queue.push({ text: t, lang: langOf(t), seg, si });
+    });
+    if (!queue.length) { flash("読み上げる文章が見つかりませんでした。"); return; }
+    let si = -1;
+    for (let n = target; n && si < 0; n = n.parentElement) { const el = n; si = segs.findIndex((x) => x.el === el); }
+    if (si < 0) si = segs.findIndex((x) => target.contains(x.el));
+    if (si < 0) si = segs.findIndex((x) => x.el.getBoundingClientRect().bottom >= y);
+    if (si < 0) si = 0;
+    // 記号だけで読む文が無い段落なら、次の読める段落から（first が次の文を指している）
+    state = "playing";
+    restartAt(Math.min(segs[si].first, queue.length - 1));
+  };
+  const onPick = (ev) => {
+    if (!pickMode) return;
+    const t = ev.target && (ev.target.nodeType === 1 ? ev.target : ev.target.parentElement);
+    if (!t || t.closest("[data-nova-tts-ui]")) return;
+    const doc = t.ownerDocument, win = doc.defaultView || window;
+    for (let e = t; e && e !== doc.body && e !== doc.documentElement; e = e.parentElement) {
+      const pos = win.getComputedStyle(e).position;
+      if (pos === "fixed" || pos === "sticky") return;
+    }
+    ev.preventDefault(); ev.stopPropagation(); ev.stopImmediatePropagation();
+    if (ev.type === "click") readFrom(doc, t, ev.clientY);
+  };
+  const onPickKey = (ev) => { if (pickMode && ev.key === "Escape") setPick(false); };
+  const PICK_CSS = "html.nvtts-picking body *{cursor:pointer !important}";
+  const hookDoc = (doc) => {
+    try {
+      if (!hooked.has(doc)) {
+        hooked.add(doc);
+        const win = doc.defaultView || window;
+        // mousedown・pointerdown も止める（押した瞬間に動く部品を動かさない）。touchstart は止めない：
+        // 止めるとタップの click が来なくなり、スクロールもできなくなる
+        for (const ty of ["click", "mousedown", "pointerdown"]) win.addEventListener(ty, onPick, true);
+        win.addEventListener("keydown", onPickKey, true);
+        const st = doc.createElement("style"); st.setAttribute("data-nova-tts-ui", ""); st.textContent = PICK_CSS; (doc.head || doc.documentElement).append(st);
+      }
+      doc.documentElement.classList.toggle("nvtts-picking", pickMode);
+    } catch (_) {}
+  };
+  const setPick = (on) => {
+    pickMode = !!on;
+    const docs = () => [document, ...frameDocs().map((x) => x.doc)];
+    docs().forEach(hookDoc);
+    clearInterval(pickTimer);
+    // ハブを移ると埋め込みページが入れ替わるので、オンの間は新しいページにも付ける
+    if (pickMode) pickTimer = setInterval(() => docs().forEach(hookDoc), 800);
+    render();
+  };
+  api.setPick = setPick;
   const play = () => {
     if (!supported) return;
     if (state === "paused") { state = "playing"; restartAt(idx); return; }
@@ -276,8 +359,21 @@
     try { localStorage.setItem(RATE_KEY, String(r)); } catch (_) {}
     if (state === "playing") restartAt(idx); else render();
   };
-  api.state = () => ({ state, rate, idx, total: queue.length, source, text: queue[idx] ? queue[idx].text : "" });
+  const saveVoice = () => { try { localStorage.setItem(VOICE_KEY, JSON.stringify(vpref)); } catch (_) {} };
+  const setGender = (g) => {
+    vpref = { g: g === "female" ? "female" : "male", ja: "", en: "" };
+    saveVoice();
+    if (state === "playing") restartAt(idx); else render();
+  };
+  const setVoice = (lang, name) => {
+    vpref[keyOf(lang)] = String(name || "");
+    saveVoice();
+    if (state === "playing") restartAt(idx); else render();
+  };
+  const vname = (lang) => { const v = pickVoice(lang); return v ? v.name : ""; };
+  api.state = () => ({ state, rate, idx, total: queue.length, source, text: queue[idx] ? queue[idx].text : "", gender: vpref.g, voiceJa: vname("ja-JP"), voiceEn: vname("en-US") });
   api.play = play; api.pause = pause; api.stop = stop; api.setRate = setRate; api.next = () => jump(1); api.prev = () => jump(-1);
+  api.setGender = setGender; api.setVoice = setVoice;
 
   // 画面が切り替わったら止める（別のハブ・別の資格に移ったとき）
   window.addEventListener("hashchange", () => { if (state !== "idle") stop(); });
@@ -299,14 +395,32 @@
   .nvtts-btn:disabled{opacity:.4;cursor:default}
   .nvtts-main{background:#0F2A4A;color:#fff;border-color:#0F2A4A;flex:1}
   .nvtts-rates{display:flex;gap:4px;margin-top:10px;align-items:center}
+  .nvtts-pick{display:block;width:100%;margin-top:8px;border:1px dashed #94A3B8;background:#F8FAFC;color:#0F172A;border-radius:8px;padding:6px 8px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;text-align:center}
+  .nvtts-pick[aria-pressed=true]{background:#E0F2FE;border:1px solid #0369A1;color:#075985}
+  .nvtts-pick:disabled{opacity:.4;cursor:default}
   .nvtts-rates span{font-size:11.5px;color:#475569;margin-right:2px;white-space:nowrap}
-  .nvtts-rate{flex:1;border:1px solid #CBD5E1;background:#fff;color:#0F172A;border-radius:7px;padding:5px 0;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
-  .nvtts-rate[aria-pressed=true]{background:#0369A1;border-color:#0369A1;color:#fff}
+  .nvtts-rate,.nvtts-gbtn{flex:1;border:1px solid #CBD5E1;background:#fff;color:#0F172A;border-radius:7px;padding:5px 0;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+  .nvtts-rate[aria-pressed=true],.nvtts-gbtn[aria-pressed=true]{background:#0369A1;border-color:#0369A1;color:#fff}
   .nvtts-hint{font-size:11px;color:#64748B;margin-top:8px;line-height:1.5}
-  @media (prefers-color-scheme: dark){.nvtts-panel{background:#0F172A;border-color:#334155;color:#E2E8F0}.nvtts-title{color:#E2E8F0}.nvtts-info,.nvtts-rates span,.nvtts-hint{color:#94A3B8}.nvtts-btn{background:#1E293B;border-color:#334155;color:#E2E8F0}.nvtts-main{background:#0369A1;border-color:#0369A1}.nvtts-rate{background:#0F172A;border-color:#334155;color:#E2E8F0}}
+  .nvtts-vnow{font-size:11px;color:#475569;margin-top:5px;line-height:1.5;overflow-wrap:anywhere}
+  .nvtts-warn{font-size:11px;color:#B45309;margin-top:4px;line-height:1.5}
+  .nvtts-more{margin-top:5px;font-size:11.5px}
+  .nvtts-more summary{cursor:pointer;color:#0369A1;font-weight:700}
+  .nvtts-more label{display:flex;align-items:center;gap:6px;margin-top:5px;color:#475569}
+  .nvtts-more select{flex:1;min-width:0;font:inherit;font-size:12px;padding:4px;border:1px solid #CBD5E1;border-radius:6px;background:#fff;color:#0F172A}
+  @media (prefers-color-scheme: dark){.nvtts-panel{background:#0F172A;border-color:#334155;color:#E2E8F0}.nvtts-title{color:#E2E8F0}.nvtts-info,.nvtts-rates span,.nvtts-hint,.nvtts-vnow,.nvtts-more label{color:#94A3B8}.nvtts-warn{color:#FBBF24}.nvtts-more summary{color:#38BDF8}.nvtts-btn{background:#1E293B;border-color:#334155;color:#E2E8F0}.nvtts-main{background:#0369A1;border-color:#0369A1}.nvtts-pick{background:#1E293B;border-color:#475569;color:#E2E8F0}.nvtts-pick[aria-pressed=true]{background:#0C4A6E;border-color:#38BDF8;color:#E0F2FE}.nvtts-rate,.nvtts-gbtn,.nvtts-more select{background:#0F172A;border-color:#334155;color:#E2E8F0}}
   @media print{.nvtts{display:none}}`;
 
-  let host, msg = "", msgTimer = 0;
+  let host, msg = "", msgTimer = 0, moreOpen = false, heldRender = false;
+  const isAndroid = /Android/i.test(navigator.userAgent || "");
+  const G_LABEL = { male: "男性", female: "女性" };
+  // いま使う声と、その声が選んだ性別に合っているか（true 合う／false 合わない／null 名前で見分けられない）
+  const voiceNow = (lang) => {
+    const v = pickVoice(lang);
+    if (!v) return { name: "", fit: null };
+    const g = genderOf(v);
+    return { name: shortName(v.name), fit: vpref[keyOf(lang)] ? true : g ? g === vpref.g : null };
+  };
   const flash = (m) => { msg = m; clearTimeout(msgTimer); msgTimer = setTimeout(() => { msg = ""; render(); }, 3500); render(); };
   const el = (tag, attrs, ...kids) => {
     const e = document.createElement(tag);
@@ -321,6 +435,10 @@
   };
   const render = () => {
     if (!host) return;
+    // 声の一覧を開いている間は描き直さない（一覧が閉じてしまうため）。選び終わったら描き直す
+    const ae = document.activeElement;
+    if (ae && ae.tagName === "SELECT" && host.contains(ae)) { heldRender = true; return; }
+    heldRender = false;
     host.replaceChildren();
     if (!open) {
       const label = state === "playing" ? "🔊 読み上げ中" : state === "paused" ? "⏸ 一時停止中" : "🔊 読み上げ";
@@ -331,25 +449,58 @@
     const info = !supported
       ? "このブラウザは音声の読み上げに対応していません。"
       : msg || (busy
-        ? `${source === "selection" ? "選んだ文章" : "表示中の画面"} ・ ${Math.min(idx + 1, queue.length)} / ${queue.length}${state === "paused" ? "（一時停止中）" : ""}`
-        : "選んだ文章、またはこの画面を今の位置から読みます。");
+        ? `${{ selection: "選んだ文章", click: "クリックした所から" }[source] || "表示中の画面"} ・ ${Math.min(idx + 1, queue.length)} / ${queue.length}${state === "paused" ? "（一時停止中）" : ""}`
+        : pickMode ? "読み始めたい段落をクリック（タップ）してください。" : "選んだ文章、またはこの画面を今の位置から読みます。");
     const mainLabel = state === "playing" ? "⏸ 一時停止" : state === "paused" ? "▶ 再開" : "▶ 読み上げ";
     host.append(
       el("div", { class: "nvtts-panel", role: "region", "aria-label": "音声読み上げ" },
         el("div", { class: "nvtts-head" },
           el("div", { class: "nvtts-title" }, "🔊 音声読み上げ"),
-          el("button", { class: "nvtts-x", "aria-label": "閉じる（読み上げは続きます）", title: "閉じる（読み上げは続きます）", on: { click: () => { open = false; render(); } } }, "×")),
+          el("button", { class: "nvtts-x", "aria-label": "閉じる（読み上げは続きます）", title: "閉じる（読み上げは続きます）", on: { click: () => { open = false; if (pickMode) setPick(false); else render(); } } }, "×")),
         el("div", { class: "nvtts-info", "aria-live": "polite", title: queue[idx] ? queue[idx].text : "" }, info),
         el("div", { class: "nvtts-row" },
           el("button", { class: "nvtts-btn", title: "前の段落", "aria-label": "前の段落", disabled: !busy, on: { click: () => jump(-1) } }, "⏮"),
           el("button", { class: "nvtts-btn nvtts-main", disabled: !supported, on: { click: () => (state === "playing" ? pause() : play()) } }, mainLabel),
           el("button", { class: "nvtts-btn", title: "次の段落", "aria-label": "次の段落", disabled: !busy, on: { click: () => jump(1) } }, "⏭"),
           el("button", { class: "nvtts-btn", title: "停止", "aria-label": "停止", disabled: !busy, on: { click: stop } }, "■")),
+        el("button", { class: "nvtts-pick", "aria-pressed": String(pickMode), disabled: !supported, title: "押してから段落をクリック（タップ）すると、そこから読みます。もう一度押すか Esc で終わります", on: { click: () => setPick(!pickMode) } },
+          pickMode ? "👆 クリックした所から読む：オン（押すと終了）" : "👆 クリックした所から読む"),
         el("div", { class: "nvtts-rates", role: "group", "aria-label": "読み上げの速度" },
           el("span", {}, "速度"),
           ...RATES.map((r) => el("button", { class: "nvtts-rate", "aria-pressed": String(r === rate), title: `${r}倍速`, on: { click: () => setRate(r) } }, `${r.toFixed(r % 0.5 ? 2 : 1)}×`))),
-        el("div", { class: "nvtts-hint" }, "文章を選んでから ▶ を押すと、その部分だけを読みます。")));
+        ...voiceRows(),
+        el("div", { class: "nvtts-hint" }, "文章を選んでから ▶ を押すと、その部分だけを読みます。👆 をオンにすると、クリック（タップ）した段落から読みます。")));
   };
+  const voiceRows = () => {
+    if (!supported) return [];
+    const ja = voiceNow("ja-JP"), en = voiceNow("en-US");
+    const gl = G_LABEL[vpref.g];
+    const rows = [
+      el("div", { class: "nvtts-rates", role: "group", "aria-label": "声の種類" },
+        el("span", {}, "声"),
+        ...["male", "female"].map((g) => el("button", { class: "nvtts-gbtn", "aria-pressed": String(vpref.g === g && !vpref.ja && !vpref.en), title: `${G_LABEL[g]}の声で読む`, on: { click: () => setGender(g) } }, G_LABEL[g]))),
+      el("div", { class: "nvtts-vnow" }, `日本語：${ja.name || "端末の標準の声"} ・ 英語：${en.name || "端末の標準の声"}`),
+    ];
+    const missing = [ja.fit === false ? "日本語" : "", en.fit === false ? "英語" : ""].filter(Boolean);
+    if (missing.length) rows.push(el("div", { class: "nvtts-warn" }, `この端末・ブラウザには${gl}の${missing.join("・")}の声がありません（いまは別の声で読みます）。`));
+    if (ja.fit === null || en.fit === null) rows.push(el("div", { class: "nvtts-warn" }, isAndroid ? "Android では、声の種類は端末の設定「テキスト読み上げの出力」で選んだ声になります。" : "声の種類は端末の音声設定で決まります。"));
+    const pick = (lang, label) => {
+      const list = voicesFor(lang);
+      const cur = vpref[keyOf(lang)];
+      return el("label", {}, label,
+        el("select", { "aria-label": `${label}の声`, on: { change: (e) => setVoice(lang, e.target.value), blur: () => { if (heldRender) render(); } } },
+          el("option", { value: "" }, `自動（${gl}）`),
+          ...list.map((v) => { const g = genderOf(v); const o = el("option", { value: v.name }, shortName(v.name) + (g ? `（${G_LABEL[g]}）` : "")); if (v.name === cur) o.selected = true; return o; })));
+    };
+    if (voices.length) {
+      const d = el("details", { class: "nvtts-more", on: { toggle: (e) => { moreOpen = e.target.open; } } },
+        el("summary", {}, "声を個別に選ぶ"), pick("ja-JP", "日本語"), pick("en-US", "英語"));
+      if (moreOpen) d.open = true;
+      rows.push(d);
+    }
+    return rows;
+  };
+  onVoices = () => render();
   const mount = () => {
     if (host || !document.body) return;
     const st = document.createElement("style");
