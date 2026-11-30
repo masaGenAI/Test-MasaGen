@@ -29,6 +29,12 @@ const CERT_EXAM_TIME = {
   pca: { min: 120, q: 55, qText: "50〜60" },
   pcd: { min: 120, q: 55, qText: "50〜60" },
   pcdb: { min: 120, q: 55, qText: "50〜60" },
+  pcdo: { min: 120, q: 55, qText: "50〜60" },
+  pcne: { min: 120, q: 55, qText: "50〜60" },
+  pcse: { min: 120, q: 55, qText: "50〜60" },
+  pde: { min: 120, q: 45, qText: "40〜50" },
+  pmle: { min: 120, q: 55, qText: "50〜60" },
+  psoe: { min: 120, q: 55, qText: "50〜60" },
 };
 const certExamSeconds = (id, n) => { const t = CERT_EXAM_TIME[id]; if (!t || !n) return Math.max(600, (n || 0) * 60); return Math.max(300, Math.round((t.min * 60 * n) / t.q)); };
 

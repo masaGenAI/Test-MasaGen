@@ -74,6 +74,12 @@ const STATIONS = [
   { name: 'Station_PCA', arrays: [['PCA_BANK','obj'],['PCA_HARD','obj']] },
   { name: 'Station_PCD', arrays: [['PCD_BANK','obj'],['PCD_HARD','obj']] },
   { name: 'Station_PCDB', arrays: [['PCDB_BANK','obj'],['PCDB_HARD','obj']] },
+  { name: 'Station_PCDO', arrays: [['PCDO_BANK','obj'],['PCDO_HARD','obj']] },
+  { name: 'Station_PCNE', arrays: [['PCNE_BANK','obj'],['PCNE_HARD','obj']] },
+  { name: 'Station_PCSE', arrays: [['PCSE_BANK','obj'],['PCSE_HARD','obj']] },
+  { name: 'Station_PDE', arrays: [['PDE_BANK','obj'],['PDE_HARD','obj']] },
+  { name: 'Station_PMLE', arrays: [['PMLE_BANK','obj'],['PMLE_HARD','obj']] },
+  { name: 'Station_PSOE', arrays: [['PSOE_BANK','obj'],['PSOE_HARD','obj']] },
 ];
 
 // 各行を {q, opts:[...], correct:<idx|number[]|null>} に正規化

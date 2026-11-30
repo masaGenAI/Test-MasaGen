@@ -771,6 +771,90 @@ const HUB_STATIONS = [
     Comp: Station_PCDB,
   },
   {
+    id: "pcdo",
+    official: "https://cloud.google.com/learn/certification/cloud-devops-engineer",
+    code: "PCDOE",
+    ja: "Professional Cloud DevOps Engineer",
+    en: "Professional Cloud DevOps Engineer",
+    descJa: "Google Cloud の CI/CD・SRE・可観測性・コスト最適化を問う DevOps 資格",
+    descEn: "Google Cloud DevOps cert covering CI/CD, SRE, observability, and cost optimization.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCDO,
+  },
+  {
+    id: "pcne",
+    official: "https://cloud.google.com/learn/certification/cloud-network-engineer",
+    code: "PCNE",
+    ja: "Google Cloud Certified - Professional Cloud Network Engineer",
+    en: "Google Cloud Certified - Professional Cloud Network Engineer",
+    descJa: "GCP のネットワーク設計・実装・接続・運用・セキュリティを問う上級資格",
+    descEn: "Pro-level exam on designing, building, connecting and securing Google Cloud networks.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCNE,
+  },
+  {
+    id: "pcse",
+    official: "https://cloud.google.com/learn/certification/cloud-security-engineer",
+    code: "PCSE",
+    ja: "Professional Cloud Security Engineer",
+    en: "Professional Cloud Security Engineer",
+    descJa: "Google Cloud の ID・境界・データ・運用・準拠を安全に設計し実装する力を問う。",
+    descEn: "Designing and implementing secure Google Cloud: access, boundaries, data, operations and compliance.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCSE,
+  },
+  {
+    id: "pde",
+    official: "https://cloud.google.com/learn/certification/data-engineer",
+    code: "PDE",
+    ja: "Google Cloud 認定 Professional Data Engineer",
+    en: "Google Cloud Certified - Professional Data Engineer",
+    descJa: "Google Cloud でデータ処理基盤の設計・構築・運用・保護を行う力を問う上級資格。",
+    descEn: "Tests skills to design, build, secure and operate data processing systems on Google Cloud.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PDE,
+  },
+  {
+    id: "pmle",
+    official: "https://cloud.google.com/learn/certification/machine-learning-engineer",
+    code: "PMLE",
+    ja: "Professional Machine Learning Engineer",
+    en: "Google Cloud Professional Machine Learning Engineer",
+    descJa: "Google Cloud で ML モデルの開発・運用・監視を設計し実装する力を問う資格。",
+    descEn: "Validates the ability to design, build, deploy, and monitor ML solutions on Google Cloud.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PMLE,
+  },
+  {
+    id: "psoe",
+    official: "https://cloud.google.com/learn/certification/security-operations-engineer",
+    code: "PSOE",
+    ja: "Google Cloud 認定 Professional Security Operations Engineer",
+    en: "Google Cloud Certified - Professional Security Operations Engineer",
+    descJa: "Google SecOpsでの検知・調査・対応の運用を、データ管理から可観測性まで問う資格",
+    descEn: "Operate Google SecOps: data ingestion, hunting, detection, response and observability",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PSOE,
+  },
+  {
     id: "agwa",
     official: "https://cloud.google.com/learn/certification/associate-google-workspace-administrator?hl=ja",
     code: "AGWA",
@@ -1014,6 +1098,12 @@ const CERT_LEVEL = {
   pca: "professional", // PCA Google Cloud Professional Cloud Architect
   pcd: "professional", // PCD Google Cloud Certified - Professional Cloud Developer
   pcdb: "professional", // PCDBE Professional Cloud Database Engineer
+  pcdo: "professional", // PCDOE Professional Cloud DevOps Engineer
+  pcne: "professional", // PCNE Google Cloud Certified - Professional Cloud Network Engineer
+  pcse: "professional", // PCSE Professional Cloud Security Engineer
+  pde: "professional", // PDE Google Cloud Certified - Professional Data Engineer
+  pmle: "professional", // PMLE Google Cloud Professional Machine Learning Engineer
+  psoe: "professional", // PSOE Google Cloud Certified - Professional Security Operations Engineer
 };
 const LEVEL_RANK = { fundamentals: 0, associate: 1, professional: 2 };
 const LEVEL_META = {
@@ -1212,6 +1302,12 @@ const CERT_CHECK = {
   pca: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別。地域により税が加わる））。公式の注記：標準試験は2時間・50〜60問（多肢選択・複数選択）、受験料 200 USD、言語は英語と日本語、有効期間2年。合格ラインは公式ページに記載なし。ケーススタディは1回の試験で2件（問題の20〜30%）、試験ガイドが挙げるのは Altostrat Media、Cymbal Retail、EHR Healthcare、KnightMotives Automotive の4社。更新（renewal）試験は別枠（1時間・25問・100 USD、生成AI系ケース1件）。公式ページに改定・廃止の予定の記載なし。ガイドの英語版には v6.1 版（Vertex AI 表記・比率 25/18/19/15/11/12）もあるが、認定ページから辿れる現行版は Gemini Enterprise Agent Platform 表記・比率 25/17.5/17.5/15/12.5/12.5 の版で、日本語版ガイドも同じ構成であるため現行版を採った。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
   pcd: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（別途税））。公式の注記：試験ガイド（英語PDF）の分野の比率は約32%・23%・24%・21%（合計100%）。合格ラインは公式ページに記載がないため null。受験料は公式ページで 200 USD（別途税）、有効期間2年。小項目の英語名・日本語名は試験ガイドの要約から起こしたもので、日本語は訳。改定・廃止の予定は公式ページに記載なし。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
   pcdb: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：2026-11-29 に公式認定ページ（cloud.google.com/learn/certification/cloud-database-engineer）と試験ガイド PDF を開いて確認した。認定ページに試験終了・改定の予定の記載なし。試験は2時間・50〜60問（選択式）・200 USD（税別）・英語と日本語。合格ラインは非公表。分野の比率は試験ガイドの「約」付きの数字（32/25/23/20）で合計100%。小項目の日本語名は意味を変えない訳（日本語版ガイドは未確認）。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pcdo: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（別途税））。公式の注記：2026-11-29 時点の受験版は、公式ページが「11月23日以降の受験者向け」とする更新版の試験ガイド（ファイル名 112326_…）。旧版（professional_cloud_devops_engineer_exam_guide_english.pdf）は11月23日より前の受験向け。比率（約18/30/18/22/12%）の合計は100%。合格ラインは公式ページ・ガイドに公表なし。公式ページの試験領域の順は旧版の並び（インフラ、SRE、CI/CD、オブザーバビリティ）で、更新版ガイドは CI/CD を第2領域、パフォーマンスとコストを第5領域とする。日本語名は更新版ガイドの日本語版が確認できなかったため意味を変えない訳。公式ページに試験終了の予定の記載なし。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pcne: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（別途税））。公式の注記：比率は 21+20+16+16+14+13=100%。試験ガイド PDF は WebFetch の要約経由でのみ確認（日本語版ガイドは未確認のため日本語名は意味を変えない訳）。合格ラインは公式ページに記載なし。更新・廃止の予定は認定ページに記載なし。ガイドの日付コードは 042426。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pcse: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：英語版の公式試験ガイド（services.google.com）の比率（25/22/23/19/11、合計100%）を採用。日本語版の試験ガイドは旧版らしく比率が異なる（25/20/23/20/12）ため使わず、日本語名は意味を変えない訳。公式ページに改定・廃止の予定の記載なし。合格点は非公表。有効期間2年。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pde: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・40〜50問・200 USD（税別。更新試験は 100 USD））。公式の注記：試験ガイド（英語PDF）で分野名・小項目名（英語）と比率（約22/25/20/15/18%）を確認。日本語版ガイドでは 4.2 が2つあり（AI と ML のためのデータの準備／データの共有）、ここでは 4.1〜4.3 と振り直した。比率は日本語版ガイドでは「以下」表記。認定ページには更新試験（1時間・20問・100 USD）もあり、廃止や新版の予定の記載は無かった。合格点は非公表。", "Checked against the official exam guide on 2026-11-29 (120 min, 40〜50 questions). See the official notes.", "2026-11-29"],
+  pmle: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：セクション比率の合計は 101%（ガイドの「約」付き数字のまま記載）。2026-11 時点の試験ガイドは Vertex AI から Gemini Enterprise Agent Platform への移行を反映した新版。合格ラインは非公表。認定の有効期間は 2 年。公式ページに終了予定の記載なし。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  psoe: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：試験ガイドの小項目（1.1〜6.2）の文言は、公式PDFを要約して取得した英語表記に基づく。日本語名は意味を変えない訳（日本語版の試験ガイドは未確認）。合格ラインは公式ページ・試験ガイドに記載がないため null。受験資格なし、有効期間2年、更新はGoogle Skillsの指定コース・スキルバッジで1年延長。公式ページに試験終了・改定の予定は書かれていない。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -1242,7 +1338,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1", ace: "ace_study_v1", cdl: "cdl_study_v1", paa: "paa_study_v1", pca: "pca_study_v1", pcd: "pcd_study_v1", pcdb: "pcdb_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1", ace: "ace_study_v1", cdl: "cdl_study_v1", paa: "paa_study_v1", pca: "pca_study_v1", pcd: "pcd_study_v1", pcdb: "pcdb_study_v1", pcdo: "pcdo_study_v1", pcne: "pcne_study_v1", pcse: "pcse_study_v1", pde: "pde_study_v1", pmle: "pmle_study_v1", psoe: "psoe_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }
