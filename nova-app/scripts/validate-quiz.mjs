@@ -62,6 +62,12 @@ const STATIONS = [
   { name: 'Station_AIB', arrays: [['AIB_BANK','obj'],['AIB_HARD','obj']] },
   { name: 'Station_AIF', arrays: [['AIF_BANK','obj'],['AIF_HARD','obj']] },
   { name: 'Station_DEA', arrays: [['DEA_BANK','obj'],['DEA_HARD','obj']] },
+  { name: 'Station_DVA', arrays: [['DVA_BANK','obj'],['DVA_HARD','obj']] },
+  { name: 'Station_MLA', arrays: [['MLA_BANK','obj'],['MLA_HARD','obj']] },
+  { name: 'Station_DOP', arrays: [['DOP_BANK','obj'],['DOP_HARD','obj']] },
+  { name: 'Station_SCS', arrays: [['SCS_BANK','obj'],['SCS_HARD','obj']] },
+  { name: 'Station_SOA', arrays: [['SOA_BANK','obj'],['SOA_HARD','obj']] },
+  { name: 'Station_SAP', arrays: [['SAP_BANK','obj'],['SAP_HARD','obj']] },
 ];
 
 // 各行を {q, opts:[...], correct:<idx|number[]|null>} に正規化

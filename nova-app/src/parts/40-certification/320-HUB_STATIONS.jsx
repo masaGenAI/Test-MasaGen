@@ -395,6 +395,90 @@ const HUB_STATIONS = [
     Comp: Station_DEA,
   },
   {
+    id: "dva",
+    official: "https://aws.amazon.com/certification/certified-developer-associate/",
+    code: "DVA-C03",
+    ja: "AWS Certified Developer - Associate",
+    en: "AWS Certified Developer - Associate",
+    descJa: "AWS 上のアプリ開発・セキュリティ・デプロイ・運用の実践力を問う資格",
+    descEn: "Tests skills to develop, secure, deploy, and troubleshoot applications on AWS.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_DVA,
+  },
+  {
+    id: "mla",
+    official: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+    code: "MLA-C02",
+    ja: "AWS Certified Machine Learning Engineer - Associate",
+    en: "AWS Certified Machine Learning Engineer - Associate",
+    descJa: "AWS 上で ML・生成 AI のデータ準備から運用までを実装する力を問う",
+    descEn: "Tests skills to build, deploy, monitor and secure ML and generative AI workloads on AWS.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_MLA,
+  },
+  {
+    id: "dop",
+    official: "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+    code: "DOP-C02",
+    ja: "AWS Certified DevOps Engineer - Professional",
+    en: "AWS Certified DevOps Engineer - Professional",
+    descJa: "CI/CD・IaC・監視・障害対応・セキュリティの自動化を問う上級資格。",
+    descEn: "Professional-level AWS exam on CI/CD, IaC, monitoring, incident response and security automation.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_DOP,
+  },
+  {
+    id: "scs",
+    official: "https://aws.amazon.com/certification/certified-security-specialty/",
+    code: "SCS-C03",
+    ja: "AWS Certified Security - Specialty",
+    en: "AWS Certified Security - Specialty",
+    descJa: "AWS のセキュリティ検出・対応・防御・IAM・暗号化・統制を設計し運用する力を問う資格",
+    descEn: "Validates AWS security skills in detection, response, IAM, data protection and governance.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_SCS,
+  },
+  {
+    id: "soa",
+    official: "https://aws.amazon.com/certification/certified-cloudops-engineer-associate/",
+    code: "SOA-C03",
+    ja: "AWS Certified CloudOps Engineer - Associate",
+    en: "AWS Certified CloudOps Engineer - Associate",
+    descJa: "AWS 上の監視・信頼性・自動化・セキュリティ・ネットワーク運用の実務を問う",
+    descEn: "Tests AWS CloudOps skills: monitoring, reliability, automation, security, and networking operations.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_SOA,
+  },
+  {
+    id: "sap",
+    official: "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
+    code: "SAP-C03",
+    ja: "AWS Certified Solutions Architect - Professional",
+    en: "AWS Certified Solutions Architect - Professional",
+    descJa: "複雑な AWS の要件に対し、設計・セキュリティ・コスト・移行・運用を判断する力を問う。",
+    descEn: "Advanced AWS architecture: design, security, cost, migration and operations.",
+    accent: "#FF9900",
+    deep: "#232F3E",
+    vendor: "AWS",
+    category: "aws",
+    Comp: Station_SAP,
+  },
+  {
     id: "ccaf",
     official: "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
     code: "CCA-F",
@@ -834,6 +918,12 @@ const CERT_LEVEL = {
   aib: "fundamentals", // AIB-C01 AWS Certified AI Business Strategist
   aif: "fundamentals", // AIF-C01 AWS Certified AI Practitioner
   dea: "associate", // DEA-C01 AWS Certified Data Engineer - Associate
+  dva: "associate", // DVA-C03 AWS Certified Developer - Associate
+  mla: "associate", // MLA-C02 AWS Certified Machine Learning Engineer - Associate
+  dop: "professional", // DOP-C02 AWS Certified DevOps Engineer - Professional
+  scs: "professional", // SCS-C03 AWS Certified Security - Specialty
+  soa: "associate", // SOA-C03 AWS Certified CloudOps Engineer - Associate
+  sap: "professional", // SAP-C03 AWS Certified Solutions Architect - Professional
 };
 const LEVEL_RANK = { fundamentals: 0, associate: 1, professional: 2 };
 const LEVEL_META = {
@@ -1020,6 +1110,12 @@ const CERT_CHECK = {
   aib: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・85問・合格 700（100〜1,000 のスケールスコア）・50 USD（ベータ価格。通常価格は 100 USD））。公式の注記：2026-11-29 時点、ベータ試験（登録受付中）。認定ページは 170 分・85 問・50 USD（ベータ価格、通常 100 USD）、試験ガイドは 130 分・合格 700 と記載し、試験時間が食い違う（本ファイルはガイドの 130 分、問題数は認定ページの 85 問）。ガイドは問題数・分野ごとの出題数を示さない。分野の比率は試験ガイド本体の 24/28/24/24（合計100%）。ベータ試験に合格し 2027-02-15 までに認定を取得すると Early Adopter バッジが付与される。試験の終了・廃止の予定は記載なし。", "Checked against the official exam guide on 2026-11-29 (130 min, 85 questions, passing 700). See the official notes.", "2026-11-29"],
   aif: ["changed", "2026-11-29 に公式の試験ガイドで確認（90分・65（採点対象 50 問＋採点対象外 15 問）問・合格 700（100〜1,000 のスケールスコア）・100 USD）。公式の注記：試験ガイドは AIF-C01 の最新版（改訂 v1.2、2026-10-29 公開）。比率の合計は 100%。公式ページに、ドイツ語・イタリア語の試験は 2026-10-15 以降に終了すると記載があるため、受験言語から除いた。日本語名は公式の日本語版ガイドを開いて確かめておらず、意味を変えない訳として付けた。試験時間・問題数・受験料・言語は認定ページ、合格スコア・採点対象数は試験ガイドの記載による。", "Checked against the official exam guide on 2026-11-29 (90 min, 65（採点対象 50 問＋採点対象外 15 問） questions, passing 700). See the official notes.", "2026-11-29"],
   dea: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・65（採点対象50＋採点対象外15）問・合格 720（100〜1,000 のスケールスコア）・150 USD）。公式の注記：試験ガイド v1.1（2025-12-12 公開）の内容。採点対象は50問で、ほかに採点対象外15問が含まれる（公式ガイドの記載）。合格ラインは試験ガイドの記載（720）。公式の認定ページには合格ラインの記載がなく、試験時間・受験料・言語は認定ページの記載。改定・廃止の予定は公式ページに記載なし。", "Checked against the official exam guide on 2026-11-29 (130 min, 65（採点対象50＋採点対象外15） questions, passing 720). See the official notes.", "2026-11-29"],
+  dva: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・65（採点対象50問＋採点対象外15問）問・合格 720（100〜1,000 のスケールスコア）・150 USD）。公式の注記：2026-11-29 時点: DVA-C03 の登録は 2026-10-27 に開始済み。旧版 DVA-C02 を受けられる最終日は 2026-11-30（試験ガイドページの記載）。したがって C03 を採用。各分野は 3 つの Task Statement（1.1〜4.3）で構成。採点対象は 50 問、ほかに採点対象外 15 問を含む。", "Checked against the official exam guide on 2026-11-29 (130 min, 65（採点対象50問＋採点対象外15問） questions, passing 720). See the official notes.", "2026-11-29"],
+  mla: ["changed", "2026-11-29 に公式の試験ガイドで確認（170分・85問・合格 720（100〜1,000 のスケールスコア。ベータ版では合否判定は適用されない）・75 USD（ベータ価格））。公式の注記：2026-11-29 時点の公式ページでは、MLA-C01 の英語版の受験最終日は 2026-09-28、更新版 MLA-C02 のベータは 2026-09-01 に登録開始・2026-09-29 に提供開始で、一般提供日は未定（TBD）。C01 の日本語・韓国語・簡体字中国語版は C02 の一般提供まで受験できる。認定ページの表では C02 ベータの試験コードは ME1-C02、試験時間 170 分・85 問・75 USD（ベータ価格）・英語のみ。試験ガイドは 50 問の採点対象と 15 問の採点対象外（計 65 問）と記し、試験時間は記していない。ベータ版は統計評価用の追加問題を含み、ガイドは合格スコア 720 を示すがベータ版には合否判定は適用されないと書く。分野の比率は採点対象コンテンツに対する値で合計 100%。受験できる版として C02 を使った。受験できるのは英語のみの C02 ベータであり、一般提供時に問題数・料金・言語が変わる可能性がある。", "Checked against the official exam guide on 2026-11-29 (170 min, 85 questions, passing 720). See the official notes.", "2026-11-29"],
+  dop: ["changed", "2026-11-29 に公式の試験ガイドで確認（3時間・75問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：問題は75問（採点対象65問・採点対象外10問で区別不可）。多肢選択（正解1つ・誤答3つ）と複数選択（5つ以上の選択肢から2つ以上）がある。比率は採点対象の内容に対する割合で合計100%。補償型スコアリングで、分野ごとではなく試験全体で合格する。公式ページによると、韓国語の試験は2026年12月31日以降に終了する。新バージョンの発表はない。passPct は 750/1,000 の換算値（75%）で、実際の合否はスケールスコアで決まる。", "Checked against the official exam guide on 2026-11-29 (180 min, 75 questions, passing 750). See the official notes.", "2026-11-29"],
+  scs: ["changed", "2026-11-29 に公式の試験ガイドで確認（170分・65（採点対象50問＋採点対象外15問）問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：C03 が現行版（認定ページに SCS-C03 のみ記載）。ドメイン比率の合計は100%。試験ガイドの各ドメインページに比率の記載はなく、ガイド本体ページの表の数字を採用。日本語版の試験ガイド本文は未確認のため nameJa/ja は意味を変えない訳。中国語（簡体字）・スペイン語（中南米）・ポルトガル語（ブラジル）版は2026-12-31 以降に提供終了の予定。", "Checked against the official exam guide on 2026-11-29 (170 min, 65（採点対象50問＋採点対象外15問） questions, passing 750). See the official notes.", "2026-11-29"],
+  soa: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・65（採点対象50問＋採点されない15問）問・合格 720（100〜1,000 のスケールスコア）・150 USD）。公式の注記：旧称 AWS Certified SysOps Administrator - Associate。新名称は SOA-C03 の合格者に適用される。日本語の公式名・日本語版の試験ガイドは確認できず、訳は本係による。比率の合計は100%。公式ページ上、韓国語版と簡体字中国語版は2026年11月19日以降に終了。試験自体の終了予定の記載は無し。", "Checked against the official exam guide on 2026-11-29 (130 min, 65（採点対象50問＋採点されない15問） questions, passing 720). See the official notes.", "2026-11-29"],
+  sap: ["changed", "2026-11-29 に公式の試験ガイドで確認（3時間・75（採点対象65問＋採点対象外10問）問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：2026-11-29 時点の受験版は SAP-C03（公式の比較ページに「SAP-C02 は 2026-11-16 まで、SAP-C03 は 2026-11-17 から」とある）。比率は 25/25/15/15/20 で合計100%。問題数は採点対象65問＋採点対象外10問の計75問。公式ガイドに日本語版は確認できていないため nameJa・ja は意味を変えない訳。", "Checked against the official exam guide on 2026-11-29 (180 min, 75（採点対象65問＋採点対象外10問） questions, passing 750). See the official notes.", "2026-11-29"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -1050,7 +1146,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }
