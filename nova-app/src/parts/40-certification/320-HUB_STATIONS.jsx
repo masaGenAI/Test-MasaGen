@@ -1385,6 +1385,19 @@ function HubApp() {
   };
   // 取得済みにした資格（実装キットは除く）
   const doneList = HUB_STATIONS.filter((s) => s.kind !== "kit" && done[s.id]);
+  // ベンダー（区分）ごとの開閉。閉じた区分だけを { aws: true } の形で端末内に保存する
+  const [collapsed, setCollapsed] = useState({});
+  useEffect(() => {
+    (async () => {
+      try {
+        const r = await window.storage.get("hub_cert_collapsed_v1");
+        if (r && r.value) setCollapsed(JSON.parse(r.value) || {});
+      } catch (e) {}
+    })();
+  }, []);
+  const saveCollapsed = (next) => { try { window.storage.set("hub_cert_collapsed_v1", JSON.stringify(next)); } catch (_) {} return next; };
+  const toggleCat = (id) => setCollapsed((prev) => { const next = { ...prev }; if (next[id]) delete next[id]; else next[id] = true; return saveCollapsed(next); });
+  const setAllCats = (close) => setCollapsed(() => saveCollapsed(close ? Object.fromEntries(HUB_CATEGORIES.map((c) => [c.id, true])) : {}));
 
   if (active) {
     const st = HUB_STATIONS.find((s) => s.id === active);
@@ -1587,6 +1600,21 @@ function HubApp() {
           </section>
         )}
 
+        <div style={{ display: "flex", justifyContent: "flex-end", gap: 14, marginBottom: 6 }}>
+          {[
+            [false, lang === "ja" ? "すべて開く" : "Expand all"],
+            [true, lang === "ja" ? "すべて閉じる" : "Collapse all"],
+          ].map(([v, label]) => (
+            <button
+              key={label}
+              onClick={() => setAllCats(v)}
+              style={{ background: "transparent", border: "none", color: HUB.sub, fontSize: 12, cursor: "pointer", textDecoration: "underline", padding: 2 }}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
         {HUB_CATEGORIES.map((cat) => {
           const items = HUB_STATIONS.filter((s) => s.category === cat.id)
             .slice()
@@ -1595,16 +1623,32 @@ function HubApp() {
               return LEVEL_RANK[CERT_LEVEL[a.id] || "associate"] - LEVEL_RANK[CERT_LEVEL[b.id] || "associate"];
             });
           if (items.length === 0) return null;
+          const isClosed = !!collapsed[cat.id];
+          const nDone = items.filter((s) => s.kind !== "kit" && done[s.id]).length;
           return (
-            <div key={cat.id} style={{ marginBottom: 20 }}>
-              <div
+            <div key={cat.id} style={{ marginBottom: isClosed ? 10 : 20 }}>
+              <button
+                onClick={() => toggleCat(cat.id)}
+                aria-expanded={!isClosed}
+                aria-controls={`nv-cert-cat-${cat.id}`}
+                title={lang === "ja" ? (isClosed ? "開く" : "閉じる") : isClosed ? "Expand" : "Collapse"}
                 style={{
                   display: "flex",
                   alignItems: "center",
                   gap: 8,
-                  marginBottom: 14,
+                  width: "100%",
+                  background: "transparent",
+                  border: "none",
+                  borderBottom: `1px solid ${isClosed ? HUB.line : "transparent"}`,
+                  padding: "6px 0",
+                  marginBottom: isClosed ? 0 : 8,
+                  cursor: "pointer",
+                  textAlign: "left",
+                  color: HUB.ink,
+                  font: "inherit",
                 }}
               >
+                <span style={{ fontSize: 11, color: HUB.sub, width: 12, display: "inline-block", transition: "transform 0.15s", transform: isClosed ? "rotate(-90deg)" : "none" }}>▼</span>
                 <span
                   style={{
                     width: 8,
@@ -1625,11 +1669,17 @@ function HubApp() {
                   {lang === "ja" ? cat.ja : cat.en}
                 </span>
                 <span style={{ fontSize: 11, color: HUB.sub }}>({items.length})</span>
-              </div>
+                {nDone > 0 && (
+                  <span style={{ fontSize: 10.5, color: "#4ADE80", fontWeight: 700 }}>
+                    {lang === "ja" ? `取得済み ${nDone}` : `${nDone} acquired`}
+                  </span>
+                )}
+              </button>
 
               <div
+                id={`nv-cert-cat-${cat.id}`}
                 style={{
-                  display: "grid",
+                  display: isClosed ? "none" : "grid",
                   gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
                   gap: 12,
                 }}
