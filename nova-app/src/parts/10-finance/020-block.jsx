@@ -62,8 +62,8 @@
         en: "The pricing decision process"
       },
       sub: {
-        ja: "目的から実現・管理までの流れ。タップで詳細。",
-        en: "From objectives to realization and management. Tap for detail."
+        ja: "目的から実現・管理までの流れ。",
+        en: "From objectives to realization and management."
       },
       container: {
         label: {
@@ -147,8 +147,8 @@
         en: "The profit chain around price"
       },
       sub: {
-        ja: "価格が利益に効く経路。タップで詳細。",
-        en: "How price flows through to profit. Tap for detail."
+        ja: "価格が利益に効く経路。",
+        en: "How price flows through to profit."
       },
       container: {
         label: {
@@ -232,8 +232,8 @@
         en: "From creating value to capturing it"
       },
       sub: {
-        ja: "バリューベースの一連の営み。タップで詳細。",
-        en: "The value-based cycle end to end. Tap for detail."
+        ja: "バリューベースの一連の営み。",
+        en: "The value-based cycle end to end."
       },
       container: {
         label: {
@@ -317,8 +317,8 @@
         en: "Three approaches to setting price"
       },
       sub: {
-        ja: "起点の違いで分類。タップで詳細。",
-        en: "Classified by starting point. Tap for detail."
+        ja: "起点の違いで分類。",
+        en: "Classified by starting point."
       },
       container: {
         label: {
@@ -420,8 +420,8 @@
         en: "Types of pricing strategy"
       },
       sub: {
-        ja: "代表的な戦略の地図。タップで詳細。",
-        en: "A map of common strategies. Tap for detail."
+        ja: "代表的な戦略の地図。",
+        en: "A map of common strategies."
       },
       container: {
         label: {
@@ -533,8 +533,8 @@
         en: "Classifying pricing models"
       },
       sub: {
-        ja: "課金の仕組みで分類。タップで詳細。",
-        en: "Classified by how you charge. Tap for detail."
+        ja: "課金の仕組みで分類。",
+        en: "Classified by how you charge."
       },
       container: {
         label: {
@@ -646,8 +646,8 @@
         en: "Behavioral pricing effects"
       },
       sub: {
-        ja: "知覚を左右する主な効果。タップで詳細。",
-        en: "Key effects shaping perception. Tap for detail."
+        ja: "知覚を左右する主な効果。",
+        en: "Key effects shaping perception."
       },
       container: {
         label: {
@@ -759,8 +759,8 @@
         en: "Elements of price management"
       },
       sub: {
-        ja: "利益を守る実行の仕組み。タップで詳細。",
-        en: "Execution levers that protect profit. Tap for detail."
+        ja: "利益を守る実行の仕組み。",
+        en: "Execution levers that protect profit."
       },
       container: {
         label: {
@@ -871,8 +871,8 @@
         en: "Starting point: cost-plus vs value-based"
       },
       sub: {
-        ja: "左=原価から積み上げ、右=顧客価値から逆算。利益ポテンシャルが大きく異なる。タップで詳細。",
-        en: "Left = build up from cost; right = back out from customer value. Profit potential differs greatly. Tap for detail."
+        ja: "左=原価から積み上げ、右=顧客価値から逆算。利益ポテンシャルが大きく異なる。",
+        en: "Left = build up from cost; right = back out from customer value. Profit potential differs greatly."
       },
       left: {
         heading: {
@@ -967,8 +967,8 @@
         en: "Profit leverage: cut vs raise"
       },
       sub: {
-        ja: "左=値下げは必要数量が急増、右=値上げは客数減を許容。価格1%の非対称な威力。タップで詳細。",
-        en: "Left = a cut sharply raises required volume; right = a raise tolerates volume loss. The asymmetric power of price. Tap for detail."
+        ja: "左=値下げは必要数量が急増、右=値上げは客数減を許容。価格1%の非対称な威力。",
+        en: "Left = a cut sharply raises required volume; right = a raise tolerates volume loss. The asymmetric power of price."
       },
       left: {
         heading: {
@@ -1063,8 +1063,8 @@
         en: "The price waterfall: list to pocket"
       },
       sub: {
-        ja: "左=定価から差し引かれる各種控除、右=残ったポケット価格と管理策。利益は実現価格で決まる。タップで詳細。",
-        en: "Left = deductions taken from list; right = the remaining pocket price and controls. Profit is set by realized price. Tap for detail."
+        ja: "左=定価から差し引かれる各種控除、右=残ったポケット価格と管理策。利益は実現価格で決まる。",
+        en: "Left = deductions taken from list; right = the remaining pocket price and controls. Profit is set by realized price."
       },
       left: {
         heading: {
@@ -2383,8 +2383,8 @@ SECTIONS.push({
         en: "End-to-end M&A process"
       },
       sub: {
-        ja: "戦略からPMIまで。各段階をタップ。成否はPMIで決まる。",
-        en: "Strategy to PMI; tap each. Success is decided at PMI."
+        ja: "戦略からPMIまで。成否はPMIで決まる。",
+        en: "Strategy to PMI. Success is decided at PMI."
       },
       container: {
         label: {
@@ -2507,8 +2507,8 @@ SECTIONS.push({
         en: "Four DD pillars into deal terms"
       },
       sub: {
-        ja: "4本柱のDDが、価格調整・表明保証・補償・CPへと成果物に反映される。タップで詳細。",
-        en: "Four DD pillars flow into price, reps, indemnities, and CPs. Tap for detail."
+        ja: "4本柱のDDが、価格調整・表明保証・補償・CPへと成果物に反映される。",
+        en: "Four DD pillars flow into price, reps, indemnities, and CPs."
       },
       container: {
         label: {
@@ -2592,8 +2592,8 @@ SECTIONS.push({
         en: "Deal-structure decision tree"
       },
       sub: {
-        ja: "取得の方法は大きく3系統。各枝の手法をタップ。",
-        en: "Three routes to acquire; tap each method."
+        ja: "取得の方法は大きく3系統。",
+        en: "Three routes to acquire."
       },
       container: {
         label: {
@@ -2725,8 +2725,8 @@ SECTIONS.push({
         en: "Taxonomy of valuation methods"
       },
       sub: {
-        ja: "評価アプローチは3系統。各手法をタップ。",
-        en: "Three valuation approaches; tap each method."
+        ja: "評価アプローチは3系統。",
+        en: "Three valuation approaches."
       },
       container: {
         label: {
@@ -2838,8 +2838,8 @@ SECTIONS.push({
         en: "EV → equity value bridge"
       },
       sub: {
-        ja: "事業全体の価値から株主に帰属する価値へ。各項目をタップ。",
-        en: "From whole-business value to shareholder value; tap each."
+        ja: "事業全体の価値から株主に帰属する価値へ。",
+        en: "From whole-business value to shareholder value."
       },
       container: {
         label: {
@@ -2913,8 +2913,8 @@ SECTIONS.push({
         en: "DCF calculation steps"
       },
       sub: {
-        ja: "予測FCF→WACC→TV→現在価値→EV→株式価値。タップで詳細。",
-        en: "Forecast FCF → WACC → TV → PV → EV → equity. Tap for detail."
+        ja: "予測FCF→WACC→TV→現在価値→EV→株式価値。",
+        en: "Forecast FCF → WACC → TV → PV → EV → equity."
       },
       container: {
         label: {
@@ -2998,8 +2998,8 @@ SECTIONS.push({
         en: "Purchase price allocation (PPA) flow"
       },
       sub: {
-        ja: "対価を時価純資産に配分し、残りがのれん。各項目をタップ。",
-        en: "Allocate consideration to fair-valued net assets; the residual is goodwill. Tap each."
+        ja: "対価を時価純資産に配分し、残りがのれん。",
+        en: "Allocate consideration to fair-valued net assets; the residual is goodwill."
       },
       container: {
         label: {
@@ -3152,8 +3152,8 @@ SECTIONS.push({
         en: "PMI timeline"
       },
       sub: {
-        ja: "Day 1 から1年超まで。統合は時間軸で優先順位が変わる。タップで詳細。",
-        en: "From Day 1 to beyond a year; integration priorities shift over time. Tap for detail."
+        ja: "Day 1 から1年超まで。統合は時間軸で優先順位が変わる。",
+        en: "From Day 1 to beyond a year; integration priorities shift over time."
       },
       container: {
         label: {
@@ -3227,8 +3227,8 @@ SECTIONS.push({
         en: "Choosing the integration operating model"
       },
       sub: {
-        ja: "統合の深さは、価値の源泉によって選ぶ。各選択肢をタップ。",
-        en: "Choose integration depth by where value comes from. Tap each option."
+        ja: "統合の深さは、価値の源泉によって選ぶ。",
+        en: "Choose integration depth by where value comes from."
       },
       container: {
         label: {
@@ -3292,8 +3292,8 @@ SECTIONS.push({
         en: "M&A rationale by objective"
       },
       sub: {
-        ja: "M&Aの目的は4系統。各手法をタップ。",
-        en: "Four strategic purposes for M&A; tap each."
+        ja: "M&Aの目的は4系統。",
+        en: "Four strategic purposes for M&A."
       },
       container: {
         label: {
@@ -4781,8 +4781,8 @@ SECTIONS.push({
         en: "DD process — 6-week phased view"
       },
       sub: {
-        ja: "LOIから約6週間（30〜90日）。各成果物をタップで要点。",
-        en: "~6 weeks (30–90d) from LOI. Tap each deliverable for key points."
+        ja: "LOIから約6週間（30〜90日）。",
+        en: "~6 weeks (30–90d) from LOI."
       },
       container: {
         label: {
@@ -5441,8 +5441,8 @@ SECTIONS.push({
         en: "[Sample] DD data-room structure"
       },
       sub: {
-        ja: "VDR（Datasite/Intralinks/Firmex等）の標準フォルダ。各項目をタップで中身。",
-        en: "Typical VDR folder layout. Tap each item for contents."
+        ja: "VDR（Datasite/Intralinks/Firmex等）の標準フォルダ。",
+        en: "Typical VDR folder layout."
       },
       container: {
         label: {
@@ -5575,8 +5575,8 @@ SECTIONS.push({
       layout: "widget",
       kind: "nested",
       title: {
-        ja: "DDワークストリーム階層（タップで要点）",
-        en: "DD workstream hierarchy (tap for key points)"
+        ja: "DDワークストリーム階層",
+        en: "DD workstream hierarchy"
       },
       sub: {
         ja: "DD＞3系統＞各分野の入れ子。右は別建ての専門DD。",
@@ -5714,12 +5714,12 @@ SECTIONS.push({
       kind: "loop",
       ramp: "teal",
       title: {
-        ja: "DDライフサイクル（循環・タップ）",
-        en: "DD lifecycle (loop · tap)"
+        ja: "DDライフサイクル（循環）",
+        en: "DD lifecycle (loop)"
       },
       sub: {
-        ja: "各ノードをタップ。発見→反映→再検証を回す。",
-        en: "Tap each node. Iterate find → reflect → re-verify."
+        ja: "発見→反映→再検証を回す。",
+        en: "Iterate find → reflect → re-verify."
       },
       nodes: [
         {
@@ -5889,8 +5889,8 @@ SECTIONS.push({
         en: "Key tax-DD risks"
       },
       sub: {
-        ja: "遡及課税は数年分に及ぶことも。各リスクをタップ。",
-        en: "Back-tax exposure can span years. Tap each."
+        ja: "遡及課税は数年分に及ぶことも。",
+        en: "Back-tax exposure can span years."
       },
       container: {
         label: {
@@ -5979,8 +5979,8 @@ SECTIONS.push({
         ]
       },
       foot: {
-        ja: "遡及課税は数年分に及ぶことも。各リスクをタップ。",
-        en: "Back-tax exposure can span years. Tap each."
+        ja: "遡及課税は数年分に及ぶことも。",
+        en: "Back-tax exposure can span years."
       }
     },
     {
@@ -5992,8 +5992,8 @@ SECTIONS.push({
         en: "Legal-DD review areas"
       },
       sub: {
-        ja: "契約・係争・担保が三大論点。各領域をタップ。",
-        en: "Contracts, litigation, liens dominate. Tap each."
+        ja: "契約・係争・担保が三大論点。",
+        en: "Contracts, litigation, liens dominate."
       },
       container: {
         label: {
@@ -6082,8 +6082,8 @@ SECTIONS.push({
         ]
       },
       foot: {
-        ja: "契約・係争・担保が三大論点。各領域をタップ。",
-        en: "Contracts, litigation, liens dominate. Tap each."
+        ja: "契約・係争・担保が三大論点。",
+        en: "Contracts, litigation, liens dominate."
       }
     },
     {
@@ -6095,8 +6095,8 @@ SECTIONS.push({
         en: "Commercial-DD steps"
       },
       sub: {
-        ja: "顧客集中が最速級のディールキラー。各段をタップ。",
-        en: "Customer concentration is a top deal-killer. Tap each."
+        ja: "顧客集中が最速級のディールキラー。",
+        en: "Customer concentration is a top deal-killer."
       },
       container: {
         label: {
@@ -6167,8 +6167,8 @@ SECTIONS.push({
         ]
       },
       foot: {
-        ja: "顧客集中が最速級のディールキラー。各段をタップ。",
-        en: "Customer concentration is a top deal-killer. Tap each."
+        ja: "顧客集中が最速級のディールキラー。",
+        en: "Customer concentration is a top deal-killer."
       }
     },
     {
@@ -6179,8 +6179,8 @@ SECTIONS.push({
         en: "Designing indemnity limits"
       },
       sub: {
-        ja: "左＝買い手保護、右＝売り手保護。＋/−でタップ。",
-        en: "Left = buyer, right = seller. Tap +/−."
+        ja: "左＝買い手保護、右＝売り手保護。",
+        en: "Left = buyer, right = seller."
       },
       left: {
         heading: {
@@ -6276,8 +6276,8 @@ SECTIONS.push({
         en: "The 12 DD workstreams"
       },
       sub: {
-        ja: "買収後に承継するリスクを領域別に総点検。各領域をタップ。",
-        en: "Screen inherited risk by workstream. Tap each."
+        ja: "買収後に承継するリスクを領域別に総点検。",
+        en: "Screen inherited risk by workstream."
       },
       container: {
         label: {
@@ -7904,8 +7904,8 @@ SECTIONS.push({
         en: "3-statement linkage (IS→BS→CF)"
       },
       sub: {
-        ja: "純利益・減価償却・設備投資・借入が3表をつなぐ。各項目をタップで連動先。",
-        en: "NI, D&A, capex, and debt tie the statements. Tap each line for its link."
+        ja: "純利益・減価償却・設備投資・借入が3表をつなぐ。",
+        en: "NI, D&A, capex, and debt tie the statements."
       },
       container: {
         label: {
@@ -8249,16 +8249,16 @@ SECTIONS.push({
       layout: "widget",
       kind: "nested",
       title: {
-        ja: "運転資本サイクル（CCC・循環タップ）",
+        ja: "運転資本サイクル（CCC・循環）",
         en: "Working-capital cycle (CCC · loop)"
       },
       sub: {
-        ja: "CCC＝DIO＋DSO−DPO。各段をタップ。短いほど現金化が速い（サンプル日数）。",
-        en: "CCC = DIO + DSO − DPO. Tap each. Shorter = faster cash (sample days)."
+        ja: "CCC＝DIO＋DSO−DPO。短いほど現金化が速い（サンプル日数）。",
+        en: "CCC = DIO + DSO − DPO. Shorter = faster cash (sample days)."
       },
       container: {
         label: {
-          ja: "運転資本サイクル（CCC・循環タップ）",
+          ja: "運転資本サイクル（CCC・循環）",
           en: "Working-capital cycle (CCC · loop)"
         },
         ramp: "cyan",
@@ -8338,8 +8338,8 @@ SECTIONS.push({
         en: "[Sample] 3-statement model layout"
       },
       sub: {
-        ja: "タブ分割＋入力/計算/チェックの色分けが定石。各タブをタップで役割。",
-        en: "Tabs + input/formula/check color-coding. Tap each tab for its role."
+        ja: "タブ分割＋入力/計算/チェックの色分けが定石。",
+        en: "Tabs + input/formula/check color-coding."
       },
       container: {
         label: {
@@ -8687,12 +8687,12 @@ SECTIONS.push({
       kind: "loop",
       ramp: "indigo",
       title: {
-        ja: "財務モデリングの反復プロセス（タップ）",
-        en: "Financial-modeling iteration loop (tap)"
+        ja: "財務モデリングの反復プロセス",
+        en: "Financial-modeling iteration loop"
       },
       sub: {
-        ja: "各ノードをタップ。整合チェックを回して精度を上げる。",
-        en: "Tap each node. Iterate with tie-out checks to raise quality."
+        ja: "整合チェックを回して精度を上げる。",
+        en: "Iterate with tie-out checks to raise quality."
       },
       nodes: [
         {
@@ -8862,8 +8862,8 @@ SECTIONS.push({
         en: "Three-statement model linkage"
       },
       sub: {
-        ja: "前提→三表連結→補助表→チェック。構築順序でタップ。",
-        en: "Assumptions → linked statements → schedules → checks. Tap in build order."
+        ja: "前提→三表連結→補助表→チェック。",
+        en: "Assumptions → linked statements → schedules → checks."
       },
       container: {
         label: {
@@ -10859,8 +10859,8 @@ SECTIONS.push({
         en: "The DCF workflow"
       },
       sub: {
-        ja: "各ノードをタップで詳細",
-        en: "Tap each node for detail"
+        ja: "",
+        en: ""
       },
       container: {
         label: {

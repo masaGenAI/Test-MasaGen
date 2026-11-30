@@ -1169,7 +1169,7 @@ function figsHTML(e){
 function render(){
   pzHideTip();
   var h = '<div class="eyebrow">LIBERAL ARTS</div><h1>リベラルアーツ</h1>'+
-    '<p class="lead">領域を選ぶと、時代順に人物や、用語・項目が並びます。選ぶと、業績・逸話・雑学・図解と、つながる言葉が出ます。言葉を押すと意味と関連するものへ進めます。</p>';
+    '';
   h += '<div class="dgroups">'+(D.groups||[{id:'all',ja:'領域',note:''}]).map(function(g){
     var ds = D.domains.filter(function(x){ return !D.groups || x.group===g.id; });
     return '<section class="dgroup" aria-label="'+esc(g.ja)+'"><h2>'+esc(g.ja)+'</h2><p class="gnote">'+esc(g.note)+'</p><div class="domains" role="tablist">'+ds.map(function(x){
@@ -1279,7 +1279,7 @@ function drawPrizes(){
   // 見出しと出典
   var head = mk('div', 'panel pz-head');
   head.append(mk('h2', null, '芥川賞・直木賞・本屋大賞の受賞者年表'));
-  head.append(mk('p', 'hint', '芥川賞・直木賞は1935年の第1回から' + Z.y1 + '年までの全回。升目の点が受賞者の数、白い丸が「該当なし」の回で、升目を選ぶとその年の受賞者が下に出ます。その下に本屋大賞の歴代の大賞を並べています。'));
+  head.append(mk('p', 'hint', '芥川賞・直木賞は1935年の第1回から' + Z.y1 + '年までの全回。升目の点が受賞者の数、白い丸が「該当なし」の回です。その下に本屋大賞の歴代の大賞を並べています。'));
   var src = mk('p', 'pz-src');
   var a1 = mk('a', null, '芥川賞受賞者一覧'); a1.href = Z.P.aku.url; a1.target = '_blank'; a1.rel = 'noopener';
   var a2 = mk('a', null, '直木賞受賞者一覧'); a2.href = Z.P.nao.url; a2.target = '_blank'; a2.rel = 'noopener';
@@ -1505,7 +1505,7 @@ function renderExplore(){
     m.innerHTML = seg+'<div class="grid"><div><div class="panel"><h2>'+esc(DM.ils)+'の一覧</h2><div id="ilist"></div></div></div><div><div class="panel card" id="card"></div></div></div>';
     bindSeg(m); drawIList(); drawICard(); return;
   }
-  m.innerHTML = seg+'<div class="grid"><div><div class="panel"><h2>年表（生没年の棒をタップ）</h2><div class="tl-era" id="tlera"></div><div class="tl-wrap" id="tl"></div><div class="hint" style="margin-top:6px">色は時代区分。棒が重なっているのは、同じ時代に生きていた人です。'+(people.some(function(p){ return workMarks(p).length; }) ? '<br>棒の上の<span class="wm-key"></span>は作品（説明に書かれた発表・刊行・完成などの年）、<span class="wm-key wa"></span>は賞を受けた年。点にカーソルを当てると作品名が出ます。' : '')+'</div></div>'+
+  m.innerHTML = seg+'<div class="grid"><div><div class="panel"><h2>年表</h2><div class="tl-era" id="tlera"></div><div class="tl-wrap" id="tl"></div><div class="hint" style="margin-top:6px">色は時代区分。棒が重なっているのは、同じ時代に生きていた人です。'+(people.some(function(p){ return workMarks(p).length; }) ? '<br>棒の上の<span class="wm-key"></span>は作品（説明に書かれた発表・刊行・完成などの年）、<span class="wm-key wa"></span>は賞を受けた年。' : '')+'</div></div>'+
     '<div class="panel" style="margin-top:12px"><h2>時代ごとの一覧</h2><div id="list"></div></div></div><div><div class="panel card" id="card"></div></div></div>';
   bindSeg(m);
   drawTimeline(); drawList(); drawCard();
@@ -1661,7 +1661,7 @@ function drawCard(){
   if(tl.length) h += '<div class="sec">つながる'+esc(DM.pl)+'</div><div class="rel">'+tl.map(function(x){ return '<button class="rchip" style="--kc:'+KIND_COLOR.person+'" data-go="'+x.id+'" title="'+esc(ties[p.id][x.id])+'">'+esc(x.name)+'<span class="hint" style="font-size:10.5px">'+esc(ties[p.id][x.id])+'</span></button>'; }).join('')+'</div>';
   var pi = pInst[p.id]||[];
   if(pi.length) h += '<div class="sec">'+relLabel()+(DM.id==='music'?'の楽器':esc(DM.ils))+'</div><div class="rel">'+pi.map(function(id){ var x = iById[id]; return '<button class="rchip" style="--kc:'+KIND_COLOR.inst+'" data-gi="'+x.id+'">'+esc(x.name)+'</button>'; }).join('')+'</div>';
-  h += '<div class="sec">関連する言葉（タップで意味と、つながるもの）</div><div class="rel">'+(p.related||[]).map(function(w){
+  h += '<div class="sec">関連する言葉</div><div class="rel">'+(p.related||[]).map(function(w){
     var k = kindOf(w); return '<button class="rchip'+(S.word===w?' on':'')+'" style="--kc:'+KIND_COLOR[k]+'" data-w="'+esc(w)+'">'+esc(w)+'</button>';
   }).join('')+'</div>';
   h += legendHTML()+'<div id="word"></div>';
@@ -1694,7 +1694,7 @@ function drawICard(){
   h += trivHTML(x);
   var cs = (iComp[x.id]||[]).map(function(id){return byId[id];});
   if(cs.length) h += '<div class="sec">'+relLabel()+(DM.id==='music'?'の作曲家':'する'+esc(DM.pl))+'</div><div class="rel">'+cs.map(function(p){ return '<button class="rchip" style="--kc:'+KIND_COLOR.person+'" data-go="'+p.id+'">'+esc(p.name)+'</button>'; }).join('')+'</div>';
-  h += '<div class="sec">関連する言葉（タップで意味と、つながるもの）</div><div class="rel">'+(x.related||[]).map(function(w){ var k=kindOf(w); return '<button class="rchip'+(S.word===w?' on':'')+'" style="--kc:'+KIND_COLOR[k]+'" data-w="'+esc(w)+'">'+esc(w)+'</button>'; }).join('')+'</div>';
+  h += '<div class="sec">関連する言葉</div><div class="rel">'+(x.related||[]).map(function(w){ var k=kindOf(w); return '<button class="rchip'+(S.word===w?' on':'')+'" style="--kc:'+KIND_COLOR[k]+'" data-w="'+esc(w)+'">'+esc(w)+'</button>'; }).join('')+'</div>';
   h += legendHTML()+'<div id="word"></div>';
   var pzBtn = D.prizes && DM.id==='lit' && ['akutagawa-naoki','x_akutagawa_postwar','x_naoki_postwar','x_honya'].indexOf(x.id)>=0;
   h += '<div class="btnrow">'+(pzBtn?'<button class="btn" id="pzopen">歴代の受賞者年表を開く</button>':'')+'<button class="btn pri" id="qthis">この'+esc(DM.inoun||'項目')+'でクイズ</button></div>';

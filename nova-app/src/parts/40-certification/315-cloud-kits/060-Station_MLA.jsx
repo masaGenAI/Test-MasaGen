@@ -48,7 +48,7 @@ const T = {
     reviewCount:(n)=>`復習問題：${n}問`, reviewStart:"復習を開始 →", reviewReset:"復習リストをリセット",
     reviewClearConfirm:"復習リストを空にしますか？", reviewMastered:"正解した問題は復習リストから外れます。",
     reviewDone:"復習完了！", reviewRemaining:(n)=>`残り${n}問`, backToReview:"復習トップへ",
-    diagIntro:"各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。",
+    diagIntro: "",
     confuseSearch:"混同ポイントを検索...", judgeAxis:"判断軸", noMatch:"該当なし", glossarySearch:"用語を検索...",
     cancel:"キャンセル", ok:"OK",
     renameNote:"このキットの事実は、公式の試験ガイドとAWS の公式ドキュメントで 2026年11月に確かめたもの。サービスの名前・既定値・上限・料金は変わることがあるので、受験前に公式ドキュメントで確かめ直すこと。",
@@ -79,7 +79,7 @@ const T = {
     reviewCount:(n)=>`Review questions: ${n}`, reviewStart:"Start review →", reviewReset:"Reset review list",
     reviewClearConfirm:"Clear the review list?", reviewMastered:"Questions you answer correctly leave the review list.",
     reviewDone:"Review complete!", reviewRemaining:(n)=>`${n} remaining`, backToReview:"Back to review",
-    diagIntro:"Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge.",
+    diagIntro: "",
     confuseSearch:"Search confusion points...", judgeAxis:"Key axis", noMatch:"No match", glossarySearch:"Search terms...",
     cancel:"Cancel", ok:"OK",
   },
@@ -2418,7 +2418,6 @@ function Compare({ lang, t }) {
 function Diagrams({ lang, t }) {
   return (
     <div>
-      <div style={{ fontSize: 11.5, color: "#5f6478", marginBottom: 10, lineHeight: 1.6 }}>操作できる図解です。ノードをタップすると説明が出ます。キャンバスはドラッグや拡大ができ、レイアウトの切り替えと ▶ で順に表示できます。ノードの説明に出てくる用語は、図の下に用語集へのリンクとして並びます。</div>
       <FlowSection flows={MLA_FIGS} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} />
       <DiagramsInner lang={lang} t={t} />
     </div>
@@ -2437,7 +2436,6 @@ function DiagramsInner({ lang, t }) {
   );
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#6b7076", marginBottom: 10 }}>{t.diagIntro}</div>
       <Section id="domains" badge="比率" title="4ドメインの出題比率"><DomainBars lang={lang} /><DomainDrillPanel domains={DOMAINS} lang={lang} sets={DOMAIN_SETS} /></Section>
       {MLA_TREES.map((tr, i) => (
         <Section key={i} id={"tree" + i} badge={"階層・" + tr.d} title={tr.title + "（展開ツリー）"}><InteractiveTree data={tr.tree} /></Section>

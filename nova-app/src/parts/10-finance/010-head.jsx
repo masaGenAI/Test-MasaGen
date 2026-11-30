@@ -849,7 +849,7 @@ function DiagramsView({ section, lang }) {
       {DIAGRAMS.map((dg) => (
         <div key={dg.id} style={{ background: C.card, border: `1px solid ${C.border}`, borderRadius: 12, padding: "16px 18px", marginBottom: 16 }}>
           <h3 style={{ fontSize: 15, margin: "0 0 4px", color: section.accent }}>{L(dg.title.ja, dg.title.en, lang)}</h3>
-          <p style={{ fontSize: 12.5, color: C.slateLight, margin: "0 0 14px" }}>{L(dg.sub.ja, dg.sub.en, lang)}</p>
+          {(dg.sub.ja || dg.sub.en) ? <p style={{ fontSize: 12.5, color: C.slateLight, margin: "0 0 14px" }}>{L(dg.sub.ja, dg.sub.en, lang)}</p> : <div style={{ height: 10 }} />}
           {dg.layout === "svg"
             ? <SvgDiagram dg={dg} lang={lang} />
             : dg.layout === "widget"
@@ -1219,8 +1219,8 @@ function Empty({ lang }) {
         en: "The accounting cycle"
       },
       sub: {
-        ja: "取引から財務諸表までの流れ。各ノードをタップで詳細。",
-        en: "From transaction to statements. Tap each node for detail."
+        ja: "取引から財務諸表までの流れ。",
+        en: "From transaction to statements."
       },
       nodes: [
         {
@@ -1298,8 +1298,8 @@ function Empty({ lang }) {
         en: "P/L profit stages"
       },
       sub: {
-        ja: "売上から各段階の利益へ。どの利益かを意識する。タップで定義。",
-        en: "From revenue down each profit stage. Tap for definitions."
+        ja: "売上から各段階の利益へ。どの利益かを意識する。",
+        en: "From revenue down each profit stage."
       },
       container: {
         label: {
@@ -1402,7 +1402,7 @@ function Empty({ lang }) {
         en: "Indirect-method cash flow"
       },
       sub: {
-        ja: "利益から営業CFへ。非資金費用の加算と運転資本調整がポイント。タップで詳細。",
+        ja: "利益から営業CFへ。非資金費用の加算と運転資本調整がポイント。",
         en: "From profit to operating CF: add back non-cash items and adjust working capital."
       },
       container: {
@@ -1487,8 +1487,8 @@ function Empty({ lang }) {
         en: "Impairment test flow (JGAAP)"
       },
       sub: {
-        ja: "兆候→認識（割引前CF）→測定（回収可能価額）の2段階。タップで詳細。",
-        en: "Indicator → recognition (undiscounted CF) → measurement. Tap for detail."
+        ja: "兆候→認識（割引前CF）→測定（回収可能価額）の2段階。",
+        en: "Indicator → recognition (undiscounted CF) → measurement."
       },
       container: {
         label: {
@@ -1562,8 +1562,8 @@ function Empty({ lang }) {
         en: "PPA structure"
       },
       sub: {
-        ja: "対価を時価評価した純資産に配分し、残りがのれん。各項目をタップ。",
-        en: "Allocate consideration to fair-valued net assets; the residual is goodwill. Tap each."
+        ja: "対価を時価評価した純資産に配分し、残りがのれん。",
+        en: "Allocate consideration to fair-valued net assets; the residual is goodwill."
       },
       container: {
         label: {
@@ -1655,8 +1655,8 @@ function Empty({ lang }) {
         en: "Tax-effect accounting"
       },
       sub: {
-        ja: "会計と税務のズレ（一時差異）を税効果として調整。各項目をタップ。",
-        en: "Adjust for book-tax timing differences as deferred tax. Tap each."
+        ja: "会計と税務のズレ（一時差異）を税効果として調整。",
+        en: "Adjust for book-tax timing differences as deferred tax."
       },
       container: {
         label: {
@@ -1748,8 +1748,8 @@ function Empty({ lang }) {
         en: "Consolidation steps"
       },
       sub: {
-        ja: "個別財務諸表を合算し、内部要素を消去。タップで詳細。",
-        en: "Sum the separate statements, then eliminate internal items. Tap for detail."
+        ja: "個別財務諸表を合算し、内部要素を消去。",
+        en: "Sum the separate statements, then eliminate internal items."
       },
       container: {
         label: {
@@ -1823,8 +1823,8 @@ function Empty({ lang }) {
         en: "5-step revenue recognition"
       },
       sub: {
-        ja: "契約から収益計上まで。SaaS/AIビジネスで特に重要。タップで詳細。",
-        en: "From contract to revenue. Especially key for SaaS/AI. Tap for detail."
+        ja: "契約から収益計上まで。SaaS/AIビジネスで特に重要。",
+        en: "From contract to revenue. Especially key for SaaS/AI."
       },
       container: {
         label: {
@@ -1908,8 +1908,8 @@ function Empty({ lang }) {
         en: "What goodwill really is (bridge to valuation)"
       },
       sub: {
-        ja: "会計ののれんと、事業価値評価のつながり。各項目をタップ。",
-        en: "How accounting goodwill links to business valuation. Tap each."
+        ja: "会計ののれんと、事業価値評価のつながり。",
+        en: "How accounting goodwill links to business valuation."
       },
       container: {
         label: {
@@ -2001,8 +2001,8 @@ function Empty({ lang }) {
         en: "Enterprise Value vs Equity Value"
       },
       sub: {
-        ja: "財務会計の数値がバリュエーションにどうつながるか。各項目をタップ。",
-        en: "How accounting figures connect to valuation. Tap each."
+        ja: "財務会計の数値がバリュエーションにどうつながるか。",
+        en: "How accounting figures connect to valuation."
       },
       container: {
         label: {
@@ -2093,8 +2093,8 @@ function Empty({ lang }) {
         en: "Structure of the Balance Sheet"
       },
       sub: {
-        ja: "左=資産(資金の使い道)、右=負債+純資産(資金の調達源)。左右は必ず一致。タップで詳細。",
-        en: "Left = assets (uses of funds); right = liabilities + equity (sources). The two sides always equal. Tap for detail."
+        ja: "左=資産(資金の使い道)、右=負債+純資産(資金の調達源)。左右は必ず一致。",
+        en: "Left = assets (uses of funds); right = liabilities + equity (sources). The two sides always equal."
       },
       left: {
         heading: {
@@ -2205,8 +2205,8 @@ function Empty({ lang }) {
         en: "Where working capital sits on the B/S"
       },
       sub: {
-        ja: "流動資産と流動負債の差が運転資本。事業に寝かせる資金。タップで詳細。",
-        en: "Working capital is the gap between current assets and current liabilities. Tap for detail."
+        ja: "流動資産と流動負債の差が運転資本。事業に寝かせる資金。",
+        en: "Working capital is the gap between current assets and current liabilities."
       },
       left: {
         heading: {
@@ -2285,8 +2285,8 @@ function Empty({ lang }) {
         en: "How B/S and P/L connect"
       },
       sub: {
-        ja: "P/Lの当期純利益がB/Sの純資産(利益剰余金)へ流れ込む。タップで詳細。",
-        en: "Net income from the P/L flows into B/S equity (retained earnings). Tap for detail."
+        ja: "P/Lの当期純利益がB/Sの純資産(利益剰余金)へ流れ込む。",
+        en: "Net income from the P/L flows into B/S equity (retained earnings)."
       },
       left: {
         heading: {
@@ -2375,8 +2375,8 @@ function Empty({ lang }) {
         en: "CVP Analysis Flow"
       },
       sub: {
-        ja: "各ノードをタップで詳細",
-        en: "Tap each node for detail"
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -2447,8 +2447,8 @@ function Empty({ lang }) {
         ]
       },
       foot: {
-        ja: "各ノードをタップで詳細",
-        en: "Tap each node for detail"
+        ja: "",
+        en: ""
       }
     },
     {
@@ -2626,8 +2626,8 @@ function Empty({ lang }) {
         en: "Contribution-margin P/L structure"
       },
       sub: {
-        ja: "管理会計は『変動費／固定費』で損益を組み替える。左=段階、右=各段階の意味。タップで詳細。",
-        en: "Managerial accounting recasts the P/L by variable vs. fixed cost. Tap for detail."
+        ja: "管理会計は『変動費／固定費』で損益を組み替える。左=段階、右=各段階の意味。",
+        en: "Managerial accounting recasts the P/L by variable vs. fixed cost."
       },
       left: {
         heading: {
@@ -2771,8 +2771,8 @@ function Empty({ lang }) {
         en: "Standard cost variance hierarchy"
       },
       sub: {
-        ja: "総差異を価格系・数量系に分解する。実務の予実説明の型。タップで詳細。",
-        en: "Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations. Tap for detail."
+        ja: "総差異を価格系・数量系に分解する。実務の予実説明の型。",
+        en: "Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations."
       },
       container: {
         label: {
@@ -2851,8 +2851,8 @@ function Empty({ lang }) {
         ]
       },
       foot: {
-        ja: "総差異を価格系・数量系に分解する。実務の予実説明の型。タップで詳細。",
-        en: "Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations. Tap for detail."
+        ja: "総差異を価格系・数量系に分解する。実務の予実説明の型。",
+        en: "Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations."
       }
     },
     {
@@ -2864,8 +2864,8 @@ function Empty({ lang }) {
         en: "ABC two-stage allocation"
       },
       sub: {
-        ja: "資源→活動→製品の2段階で間接費を跡づける。タップで詳細。",
-        en: "Trace overhead in two stages: resources → activities → products. Tap for detail."
+        ja: "資源→活動→製品の2段階で間接費を跡づける。",
+        en: "Trace overhead in two stages: resources → activities → products."
       },
       container: {
         label: {
@@ -2944,8 +2944,8 @@ function Empty({ lang }) {
         ]
       },
       foot: {
-        ja: "資源→活動→製品の2段階で間接費を跡づける。タップで詳細。",
-        en: "Trace overhead in two stages: resources → activities → products. Tap for detail."
+        ja: "資源→活動→製品の2段階で間接費を跡づける。",
+        en: "Trace overhead in two stages: resources → activities → products."
       }
     },
     {
@@ -2958,8 +2958,8 @@ function Empty({ lang }) {
         en: "Budgeting cycle (annual PDCA)"
       },
       sub: {
-        ja: "方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。タップで詳細。",
-        en: "Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop. Tap for detail."
+        ja: "方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。",
+        en: "Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop."
       },
       nodes: [
         {
@@ -3024,8 +3024,8 @@ function Empty({ lang }) {
         }
       ],
       note: {
-        ja: "方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。タップで詳細。",
-        en: "Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop. Tap for detail."
+        ja: "方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。",
+        en: "Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop."
       }
     },
     {
@@ -3037,8 +3037,8 @@ function Empty({ lang }) {
         en: "Decision accounting: relevant-cost screen"
       },
       sub: {
-        ja: "その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。タップで詳細。",
-        en: "Is a cost relevant to the decision? Sort out sunk and opportunity costs. Tap for detail."
+        ja: "その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。",
+        en: "Is a cost relevant to the decision? Sort out sunk and opportunity costs."
       },
       container: {
         label: {
@@ -3117,8 +3117,8 @@ function Empty({ lang }) {
         ]
       },
       foot: {
-        ja: "その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。タップで詳細。",
-        en: "Is a cost relevant to the decision? Sort out sunk and opportunity costs. Tap for detail."
+        ja: "その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。",
+        en: "Is a cost relevant to the decision? Sort out sunk and opportunity costs."
       }
     },
     {
@@ -3129,8 +3129,8 @@ function Empty({ lang }) {
         en: "ROIC tree (value-creation drivers)"
       },
       sub: {
-        ja: "ROICを利益率系と資本効率系に分解し、現場のドライバーまで降ろす。左=利益率、右=回転。タップで詳細。",
-        en: "Split ROIC into margin and capital-efficiency legs down to floor-level drivers. Left = margin, right = turnover. Tap for detail."
+        ja: "ROICを利益率系と資本効率系に分解し、現場のドライバーまで降ろす。左=利益率、右=回転。",
+        en: "Split ROIC into margin and capital-efficiency legs down to floor-level drivers. Left = margin, right = turnover."
       },
       left: {
         heading: {
@@ -3226,8 +3226,8 @@ function Empty({ lang }) {
         en: "Rolling forecast flow"
       },
       sub: {
-        ja: "固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。タップで詳細。",
-        en: "Always looking 12–18 months ahead to offset the weakness of a fixed annual budget. Tap for detail."
+        ja: "固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。",
+        en: "Always looking 12–18 months ahead to offset the weakness of a fixed annual budget."
       },
       container: {
         label: {
@@ -3288,8 +3288,8 @@ function Empty({ lang }) {
         ]
       },
       foot: {
-        ja: "固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。タップで詳細。",
-        en: "Always looking 12–18 months ahead to offset the weakness of a fixed annual budget. Tap for detail."
+        ja: "固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。",
+        en: "Always looking 12–18 months ahead to offset the weakness of a fixed annual budget."
       }
     },
     {
@@ -3300,8 +3300,8 @@ function Empty({ lang }) {
         en: "KPI management: leading vs lagging"
       },
       sub: {
-        ja: "結果（遅行）だけ見ても手遅れ。原因（先行）を握る。左=先行、右=遅行。タップで詳細。",
-        en: "Watching only results (lagging) is too late; hold the causes (leading). Left = leading, right = lagging. Tap for detail."
+        ja: "結果（遅行）だけ見ても手遅れ。原因（先行）を握る。左=先行、右=遅行。",
+        en: "Watching only results (lagging) is too late; hold the causes (leading). Left = leading, right = lagging."
       },
       left: {
         heading: {
@@ -4445,7 +4445,7 @@ _calc.push(
 ([]).push(
   { id: "d1", layout: "flow",
     title: { ja: "CVP分析の計算フロー", en: "CVP Analysis Flow" },
-    sub: { ja: "各ノードをタップで詳細", en: "Tap each node for detail" },
+    sub: { ja: "", en: "" },
     nodes: [
       { id: "d1n1", label: { ja: "売上高", en: "Sales" }, desc: { ja: "数量×単価。CVPの出発点。", en: "Volume × price; the starting point of CVP." } },
       { id: "d1n2", label: { ja: "−変動費", en: "− Variable cost" }, desc: { ja: "操業度に比例する原価を控除。", en: "Subtract costs that scale with activity." } },
@@ -4470,7 +4470,7 @@ _calc.push(
       { id: "d3n2", label: { ja: "NOPATマージン", en: "NOPAT margin" }, desc: { ja: "税引後営業利益÷売上。収益性の軸。", en: "After-tax operating profit ÷ sales; the profitability axis." } },
       { id: "d3n3", label: { ja: "投下資本回転率", en: "Invested-capital turnover" }, desc: { ja: "売上÷投下資本。資本効率の軸。", en: "Sales ÷ invested capital; the capital-efficiency axis." } },
     ]},
-  {"id":"d4","layout":"box","title":{"ja":"貢献利益方式P/Lの構造（管理会計の損益）","en":"Contribution-margin P/L structure"},"sub":{"ja":"管理会計は『変動費／固定費』で損益を組み替える。左=段階、右=各段階の意味。タップで詳細。","en":"Managerial accounting recasts the P/L by variable vs. fixed cost. Tap for detail."},"left":{"heading":{"ja":"計算の段階","en":"Calculation stages"},"blocks":[{"id":"d4-L0","label":{"ja":"売上高","en":"Sales"},"sub":{"ja":"数量 × 単価","en":"Volume × price"},"desc":{"ja":"出発点。数量と単価に分解しておくと、後の数量差異・価格差異の分析につながる。","en":"The starting point; splitting into volume × price feeds later volume/price variance analysis."},"color":"#0d9488"},{"id":"d4-L1","label":{"ja":"− 変動費","en":"− Variable cost"},"sub":{"ja":"売上に比例","en":"Scales with sales"},"desc":{"ja":"材料費・出来高給・販売手数料など、操業度に比例して動く費用。1単位売るごとに発生する。","en":"Materials, piece-rate wages, sales commissions — costs that move with the activity level, incurred per unit sold."},"color":"#14b8a6"},{"id":"d4-L2","label":{"ja":"= 限界利益","en":"= Contribution margin"},"sub":{"ja":"固定費回収の原資","en":"Covers fixed cost"},"desc":{"ja":"売上 − 変動費。固定費の回収と利益の源泉。限界利益率（=限界利益÷売上）はCVP分析の心臓部。","en":"Sales − variable cost; the source for covering fixed costs and generating profit. The CM ratio is the heart of CVP analysis."},"color":"#0f766e"},{"id":"d4-L3","label":{"ja":"− 固定費","en":"− Fixed cost"},"sub":{"ja":"操業度に無関係","en":"Independent of volume"},"desc":{"ja":"賃借料・減価償却・固定給など、売上が増減しても一定の費用。BEPやレバレッジを左右する。","en":"Rent, depreciation, salaried pay — costs that stay flat regardless of sales, driving the BEP and operating leverage."},"color":"#0891b2"},{"id":"d4-L4","label":{"ja":"= 営業利益","en":"= Operating profit"},"sub":{"ja":"最終段階","en":"Bottom line here"},"desc":{"ja":"限界利益 − 固定費。意思決定では『固定費は短期で動かしにくい』点が判断を分ける。","en":"Contribution margin − fixed cost. In decisions, fixed costs being hard to change short-term often drives the call."},"color":"#1d4ed8"}]},"right":{"heading":{"ja":"なぜこの形か","en":"Why this format"},"blocks":[{"id":"d4-R0","label":{"ja":"全部原価P/Lとの違い","en":"vs. absorption P/L"},"sub":{"ja":"費用の括り方が逆","en":"Costs grouped differently"},"desc":{"ja":"財務会計の全部原価P/Lは『売上−売上原価＝粗利』。管理会計は『売上−変動費＝限界利益』。同じ取引でも段階利益の意味が変わる。","en":"Financial-accounting absorption P/L goes sales − COGS = gross profit; managerial goes sales − variable = contribution. The subtotals mean different things."},"color":"#64748b"},{"id":"d4-R1","label":{"ja":"意思決定に直結","en":"Decision-ready"},"sub":{"ja":"増分思考","en":"Incremental thinking"},"desc":{"ja":"追加受注・撤退・内外製などは『限界利益が増えるか』で判断する。固定費は埋没していることが多く、限界利益方式が判断を速くする。","en":"Extra orders, exit, make-or-buy hinge on whether contribution margin rises. Fixed costs are often sunk, so this format speeds decisions."},"color":"#64748b"}]},"foot":{"ja":"限界利益 = 売上 − 変動費。固定費を回収しきった点がBEP、その先が利益。","en":"Contribution margin = sales − variable cost. Covering all fixed cost reaches the BEP; beyond it is profit."}},{"id":"d5","layout":"tree","title":{"ja":"標準原価差異分析の体系","en":"Standard cost variance hierarchy"},"sub":{"ja":"総差異を価格系・数量系に分解する。実務の予実説明の型。タップで詳細。","en":"Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations. Tap for detail."},"nodes":[{"id":"d5-n0","label":{"ja":"総差異（標準 − 実際）","en":"Total variance (std − actual)"},"desc":{"ja":"標準原価と実際原価の差。プラスは有利差異（節約）、マイナスは不利差異（超過）。まずこれを材料・労務・製造間接費に分ける。","en":"Standard minus actual cost. Positive = favorable, negative = unfavorable. First split it into materials, labor, and overhead."}},{"id":"d5-n1","label":{"ja":"材料費差異","en":"Materials variance"},"desc":{"ja":"価格差異（@の差 × 実際数量）と数量差異（数量の差 × 標準@）に分解。価格差異は調達、数量差異は歩留り・現場が主因。","en":"Split into price variance (rate diff × actual qty) and quantity/usage variance (qty diff × std rate). Price points to procurement; usage to yield/floor."}},{"id":"d5-n2","label":{"ja":"労務費差異","en":"Labor variance"},"desc":{"ja":"賃率差異（@の差 × 実際時間）と作業時間差異（時間の差 × 標準@）。賃率は人事・採用、時間は生産性・段取りが主因。","en":"Rate variance (wage diff × actual hours) and efficiency variance (hours diff × std rate). Rate ties to HR; hours to productivity/setup."}},{"id":"d5-n3","label":{"ja":"製造間接費差異","en":"Overhead variance"},"desc":{"ja":"予算差異・能率差異・操業度差異（3分法）等に分解。固定費の配賦と実際操業度のズレを説明する。生産計画と固定費構造が効く。","en":"Decomposed (3-way) into spending, efficiency, and volume variances — explaining fixed-cost absorption vs. actual activity."}}]},{"id":"d6","layout":"tree","title":{"ja":"ABC（活動基準原価計算）の2段階配賦","en":"ABC two-stage allocation"},"sub":{"ja":"資源→活動→製品の2段階で間接費を跡づける。タップで詳細。","en":"Trace overhead in two stages: resources → activities → products. Tap for detail."},"nodes":[{"id":"d6-n0","label":{"ja":"資源（間接費プール）","en":"Resources (cost pools)"},"desc":{"ja":"給与・減価償却・電力などの間接費を出発点とする。従来配賦はこれをいきなり操業度（時間等）で配るため歪みが生じる。","en":"Overhead like salaries, depreciation, power. Traditional costing spreads these straight by a volume base, causing distortion."}},{"id":"d6-n1","label":{"ja":"第1段階：活動へ集計","en":"Stage 1 → activities"},"desc":{"ja":"資源を『段取り』『検査』『出荷』などの活動（アクティビティ）にリソースドライバーで集計する。何にコストがかかっているかを見える化。","en":"Assign resources to activities (setup, inspection, shipping) via resource drivers, revealing what actually consumes cost."}},{"id":"d6-n2","label":{"ja":"第2段階：製品へ配賦","en":"Stage 2 → products"},"desc":{"ja":"各活動コストを、活動ドライバー（段取り回数・検査時間・出荷件数）で製品に配賦する。少量多品種品の真のコストが浮かび上がる。","en":"Allocate each activity's cost to products by activity drivers (setups, inspection hours, shipments), surfacing the true cost of low-volume, high-variety items."}},{"id":"d6-n3","label":{"ja":"ABM（活動基準管理）へ","en":"→ ABM"},"desc":{"ja":"見えた活動コストをもとに、非付加価値活動の削減・価格改定・製品ミックス見直しへ。原価計算を『管理』に接続するのがABM。","en":"Use the visible activity costs to cut non-value-added work, reprice, or reshape the mix — ABM connects costing to management action."}}]},{"id":"d7","layout":"flow","title":{"ja":"予算編成サイクル（年次PDCA）","en":"Budgeting cycle (annual PDCA)"},"sub":{"ja":"方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。タップで詳細。","en":"Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop. Tap for detail."},"nodes":[{"id":"d7-n0","label":{"ja":"経営方針・前提","en":"Policy & assumptions"},"desc":{"ja":"トップが成長率・投資方針・為替や市況の前提を提示。これが各部門の予算の枠（ガードレール）となる。","en":"Leadership sets growth targets, investment policy, and FX/market assumptions — the guardrails for each unit's budget."}},{"id":"d7-n1","label":{"ja":"部門積上げ","en":"Bottom-up build"},"desc":{"ja":"各部門が売上・費用・投資・人員計画を積み上げる。現場の実行可能性が宿るが、楽観・保守の偏りも入りやすい。","en":"Units build up sales, cost, capex, and headcount plans — grounded in feasibility but prone to optimism or sandbagging."}},{"id":"d7-n2","label":{"ja":"調整・すり合わせ","en":"Negotiation & reconciliation"},"desc":{"ja":"トップダウンの目標とボトムアップの積上げのギャップをFP&Aが埋める。前提の統一、部門間の整合、感応度の確認を行う。","en":"FP&A closes the gap between top-down targets and bottom-up build — aligning assumptions, cross-unit consistency, and sensitivities."}},{"id":"d7-n3","label":{"ja":"承認・確定","en":"Approval & lock"},"desc":{"ja":"取締役会等で承認し、当期の基準（ベースライン）として確定。KPIと責任が各部門に割り当てられる。","en":"The board approves and locks it as the period baseline; KPIs and accountability are assigned to each unit."}},{"id":"d7-n4","label":{"ja":"予実差異分析","en":"Variance analysis"},"desc":{"ja":"月次で予算と実績を比較し、差異を要因（数量・単価・ミックス・タイミング）に分解。『なぜ』を言語化するのがFP&Aの価値。","en":"Monthly actual-vs-budget, decomposing variances by volume, price, mix, and timing. Articulating the 'why' is FP&A's value."}},{"id":"d7-n5","label":{"ja":"是正・見通し更新","en":"Action & reforecast"},"desc":{"ja":"差異を受けて打ち手を実行し、着地見通し（フォーキャスト）を更新。ローリング予測へつながり、次年度方針の入力にもなる。","en":"Act on variances and update the landing forecast — feeding rolling forecasts and next year's policy."}}]},{"id":"d8","layout":"tree","title":{"ja":"意思決定会計：関連原価の判定フロー","en":"Decision accounting: relevant-cost screen"},"sub":{"ja":"その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。タップで詳細。","en":"Is a cost relevant to the decision? Sort out sunk and opportunity costs. Tap for detail."},"nodes":[{"id":"d8-n0","label":{"ja":"将来発生するか？","en":"Is it future?"},"desc":{"ja":"意思決定で動かせるのは将来のキャッシュのみ。すでに支出済みの費用（埋没費用）は、どの案を選んでも変わらないため無視する。","en":"Only future cash can be changed by the decision. Already-spent costs (sunk) don't differ across options and are ignored."}},{"id":"d8-n1","label":{"ja":"案によって差が出るか？","en":"Does it differ by option?"},"desc":{"ja":"将来費用でも、全案で同額なら判断に効かない。案ごとに金額が変わる『差額原価（増分原価）』だけを比較対象とする。","en":"Even future costs that are identical across options don't matter; compare only differential/incremental costs that change by option."}},{"id":"d8-n2","label":{"ja":"機会費用を足したか？","en":"Added opportunity cost?"},"desc":{"ja":"ある案を選ぶと諦めることになる最善の代替案の利益（機会費用）も、見えないコストとして関連原価に含める。遊休能力の有無が鍵。","en":"Include the opportunity cost — the profit of the best forgone alternative — as a hidden relevant cost. Idle capacity is the key swing factor."}},{"id":"d8-n3","label":{"ja":"→ 関連原価で比較","en":"→ Compare on relevant cost"},"desc":{"ja":"残った『将来・差額・機会費用』だけで各案の増分利益を比べる。特別注文・内外製・追加加工・撤退の判断はすべてこの型。","en":"Compare incremental profit using only future, differential, and opportunity costs. Special orders, make-or-buy, further-processing, and exit all use this template."}}]},{"id":"d9","layout":"box","title":{"ja":"ROIC ツリー（価値創造の分解）","en":"ROIC tree (value-creation drivers)"},"sub":{"ja":"ROICを利益率系と資本効率系に分解し、現場のドライバーまで降ろす。左=利益率、右=回転。タップで詳細。","en":"Split ROIC into margin and capital-efficiency legs down to floor-level drivers. Left = margin, right = turnover. Tap for detail."},"left":{"heading":{"ja":"① NOPATマージン","en":"1. NOPAT margin"},"blocks":[{"id":"d9-L0","label":{"ja":"NOPAT ÷ 売上","en":"NOPAT ÷ sales"},"sub":{"ja":"税引後営業利益率","en":"After-tax operating margin"},"desc":{"ja":"NOPAT＝営業利益×(1−税率)。本業の税引後収益力。価格・原価・販管費・ミックスが効く。粗利改善やSG&A効率化のKPIが下にぶら下がる。","en":"NOPAT = EBIT × (1 − tax). After-tax core profitability, driven by price, cost, SG&A, and mix — gross-margin and SG&A-efficiency KPIs sit beneath."},"color":"#0d9488"},{"id":"d9-L1","label":{"ja":"価格 / 原価 / ミックス","en":"Price / cost / mix"},"sub":{"ja":"現場ドライバー","en":"Floor drivers"},"desc":{"ja":"値上げ・歩留り改善・高採算品へのミックスシフトがマージンを動かす。CVPや標準原価差異の打ち手が直結する。","en":"Pricing, yield, and shift toward high-margin products move the margin — directly tied to CVP and standard-cost variance levers."},"color":"#14b8a6"}]},"right":{"heading":{"ja":"② 投下資本回転率","en":"2. Capital turnover"},"blocks":[{"id":"d9-R0","label":{"ja":"売上 ÷ 投下資本","en":"Sales ÷ invested capital"},"sub":{"ja":"資本の使い倒し度","en":"How hard capital works"},"desc":{"ja":"投下資本＝運転資本＋固定資産。同じ売上を少ない資本で稼ぐほど高い。運転資本圧縮と設備の稼働率が効く。","en":"Invested capital = working capital + fixed assets. Earning the same sales with less capital lifts it — working-capital squeeze and asset utilization matter."},"color":"#0891b2"},{"id":"d9-R1","label":{"ja":"運転資本 / 設備効率","en":"Working capital / asset use"},"sub":{"ja":"現場ドライバー","en":"Floor drivers"},"desc":{"ja":"CCC短縮（在庫・売掛圧縮、支払サイト調整）と遊休設備の削減が回転率を上げる。ROICを資本側から押し上げる。","en":"Shortening the CCC (less inventory/receivables, payment-term tuning) and cutting idle assets raise turnover — lifting ROIC from the capital side."},"color":"#06b6d4"}]},"foot":{"ja":"ROIC = NOPATマージン × 投下資本回転率。WACCを上回る分（ROIC − WACC）が価値創造（EVAスプレッド）。","en":"ROIC = NOPAT margin × capital turnover. The excess over WACC (ROIC − WACC) is value creation (the EVA spread)."}},{"id":"d10","layout":"flow","title":{"ja":"ローリング予測（Rolling Forecast）の流れ","en":"Rolling forecast flow"},"sub":{"ja":"固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。タップで詳細。","en":"Always looking 12–18 months ahead to offset the weakness of a fixed annual budget. Tap for detail."},"nodes":[{"id":"d10-n0","label":{"ja":"ドライバー特定","en":"Identify drivers"},"desc":{"ja":"売上を生む少数の主要ドライバー（客数・単価・稼働率・解約率など）を特定。全科目を積上げず、効く変数に絞るのがコツ。","en":"Pin down the few key drivers (traffic, price, utilization, churn). Don't build every line — focus on the variables that move results."}},{"id":"d10-n1","label":{"ja":"実績取込","en":"Ingest actuals"},"desc":{"ja":"締まった月の実績を取り込み、予測の出発点を最新化する。ERP/BIとの連携で鮮度とスピードを確保。","en":"Pull in each closed month's actuals to refresh the forecast's base — ERP/BI integration keeps it fresh and fast."}},{"id":"d10-n2","label":{"ja":"先N期を更新","en":"Roll forward N periods"},"desc":{"ja":"1期進むごとに先を1期足し、常に先12〜18カ月を見る。年度末に向けて視界が狭まる固定予算の弱点を回避する。","en":"Each period elapsed adds one ahead, always seeing 12–18 months — avoiding the fixed budget's shrinking horizon toward year-end."}},{"id":"d10-n3","label":{"ja":"着地見通し→打ち手","en":"Landing view → action"},"desc":{"ja":"更新後の着地見通しを経営に提示し、資源再配分・コスト調整・投資判断につなげる。予測を『当てる』より『動く』ためのもの。","en":"Present the updated landing view to steer reallocation, cost action, and investment — forecasting to act, not just to be accurate."}}]},{"id":"d11","layout":"box","title":{"ja":"KPIマネジメント：先行指標と遅行指標","en":"KPI management: leading vs lagging"},"sub":{"ja":"結果（遅行）だけ見ても手遅れ。原因（先行）を握る。左=先行、右=遅行。タップで詳細。","en":"Watching only results (lagging) is too late; hold the causes (leading). Left = leading, right = lagging. Tap for detail."},"left":{"heading":{"ja":"先行指標（原因・操作可能）","en":"Leading (causes, actionable)"},"blocks":[{"id":"d11-L0","label":{"ja":"活動量・プロセス","en":"Activity / process"},"sub":{"ja":"商談数・歩留り・稼働率","en":"Pipeline, yield, utilization"},"desc":{"ja":"結果が出る前に動かせる指標。商談件数や歩留り、設備稼働率など。ここを管理すれば後の財務結果を先回りで改善できる。","en":"Metrics you can move before results land — pipeline count, yield, utilization. Managing these pre-empts later financial outcomes."},"color":"#0d9488"},{"id":"d11-L1","label":{"ja":"品質・顧客の声","en":"Quality / customer signal"},"sub":{"ja":"NPS・不良率・解約予兆","en":"NPS, defects, churn signals"},"desc":{"ja":"顧客満足や不良率は、将来の売上・解約の先行シグナル。悪化を早期に捉え、遅行指標（売上・利益）が崩れる前に手を打つ。","en":"Satisfaction and defect rates lead future sales and churn — catch deterioration early, before lagging metrics (sales, profit) break."},"color":"#14b8a6"}]},"right":{"heading":{"ja":"遅行指標（結果・説明用）","en":"Lagging (results, reporting)"},"blocks":[{"id":"d11-R0","label":{"ja":"財務結果","en":"Financial results"},"sub":{"ja":"売上・利益・ROIC","en":"Sales, profit, ROIC"},"desc":{"ja":"過去の活動の集大成。説明責任・評価には不可欠だが、見えた時には既に確定済み。改善はできず、原因（先行）に遡る必要がある。","en":"The sum of past activity — essential for accountability but already locked once visible. To improve, trace back to leading causes."},"color":"#0891b2"},{"id":"d11-R1","label":{"ja":"市場シェア・離反","en":"Share / attrition"},"sub":{"ja":"結果としての地位","en":"Resulting position"},"desc":{"ja":"競争の結果として表れる地位。遅行だが戦略の答え合わせになる。先行指標と因果でつなぐと、KPIツリーが意思を持つ。","en":"The competitive standing that results — lagging, but the scorecard for strategy. Linking it causally to leading KPIs gives the KPI tree intent."},"color":"#06b6d4"}]},"foot":{"ja":"良いKPI設計は『先行→遅行』の因果が説明できること。遅行だけのダッシュボードは“バックミラー経営”になる。","en":"Good KPI design can explain the leading→lagging causality. A lagging-only dashboard is 'driving by the rear-view mirror.'"}}
+  {"id":"d4","layout":"box","title":{"ja":"貢献利益方式P/Lの構造（管理会計の損益）","en":"Contribution-margin P/L structure"},"sub":{"ja":"管理会計は『変動費／固定費』で損益を組み替える。左=段階、右=各段階の意味。","en":"Managerial accounting recasts the P/L by variable vs. fixed cost."},"left":{"heading":{"ja":"計算の段階","en":"Calculation stages"},"blocks":[{"id":"d4-L0","label":{"ja":"売上高","en":"Sales"},"sub":{"ja":"数量 × 単価","en":"Volume × price"},"desc":{"ja":"出発点。数量と単価に分解しておくと、後の数量差異・価格差異の分析につながる。","en":"The starting point; splitting into volume × price feeds later volume/price variance analysis."},"color":"#0d9488"},{"id":"d4-L1","label":{"ja":"− 変動費","en":"− Variable cost"},"sub":{"ja":"売上に比例","en":"Scales with sales"},"desc":{"ja":"材料費・出来高給・販売手数料など、操業度に比例して動く費用。1単位売るごとに発生する。","en":"Materials, piece-rate wages, sales commissions — costs that move with the activity level, incurred per unit sold."},"color":"#14b8a6"},{"id":"d4-L2","label":{"ja":"= 限界利益","en":"= Contribution margin"},"sub":{"ja":"固定費回収の原資","en":"Covers fixed cost"},"desc":{"ja":"売上 − 変動費。固定費の回収と利益の源泉。限界利益率（=限界利益÷売上）はCVP分析の心臓部。","en":"Sales − variable cost; the source for covering fixed costs and generating profit. The CM ratio is the heart of CVP analysis."},"color":"#0f766e"},{"id":"d4-L3","label":{"ja":"− 固定費","en":"− Fixed cost"},"sub":{"ja":"操業度に無関係","en":"Independent of volume"},"desc":{"ja":"賃借料・減価償却・固定給など、売上が増減しても一定の費用。BEPやレバレッジを左右する。","en":"Rent, depreciation, salaried pay — costs that stay flat regardless of sales, driving the BEP and operating leverage."},"color":"#0891b2"},{"id":"d4-L4","label":{"ja":"= 営業利益","en":"= Operating profit"},"sub":{"ja":"最終段階","en":"Bottom line here"},"desc":{"ja":"限界利益 − 固定費。意思決定では『固定費は短期で動かしにくい』点が判断を分ける。","en":"Contribution margin − fixed cost. In decisions, fixed costs being hard to change short-term often drives the call."},"color":"#1d4ed8"}]},"right":{"heading":{"ja":"なぜこの形か","en":"Why this format"},"blocks":[{"id":"d4-R0","label":{"ja":"全部原価P/Lとの違い","en":"vs. absorption P/L"},"sub":{"ja":"費用の括り方が逆","en":"Costs grouped differently"},"desc":{"ja":"財務会計の全部原価P/Lは『売上−売上原価＝粗利』。管理会計は『売上−変動費＝限界利益』。同じ取引でも段階利益の意味が変わる。","en":"Financial-accounting absorption P/L goes sales − COGS = gross profit; managerial goes sales − variable = contribution. The subtotals mean different things."},"color":"#64748b"},{"id":"d4-R1","label":{"ja":"意思決定に直結","en":"Decision-ready"},"sub":{"ja":"増分思考","en":"Incremental thinking"},"desc":{"ja":"追加受注・撤退・内外製などは『限界利益が増えるか』で判断する。固定費は埋没していることが多く、限界利益方式が判断を速くする。","en":"Extra orders, exit, make-or-buy hinge on whether contribution margin rises. Fixed costs are often sunk, so this format speeds decisions."},"color":"#64748b"}]},"foot":{"ja":"限界利益 = 売上 − 変動費。固定費を回収しきった点がBEP、その先が利益。","en":"Contribution margin = sales − variable cost. Covering all fixed cost reaches the BEP; beyond it is profit."}},{"id":"d5","layout":"tree","title":{"ja":"標準原価差異分析の体系","en":"Standard cost variance hierarchy"},"sub":{"ja":"総差異を価格系・数量系に分解する。実務の予実説明の型。","en":"Decompose the total variance into price and quantity legs — the template for actual-vs-plan explanations."},"nodes":[{"id":"d5-n0","label":{"ja":"総差異（標準 − 実際）","en":"Total variance (std − actual)"},"desc":{"ja":"標準原価と実際原価の差。プラスは有利差異（節約）、マイナスは不利差異（超過）。まずこれを材料・労務・製造間接費に分ける。","en":"Standard minus actual cost. Positive = favorable, negative = unfavorable. First split it into materials, labor, and overhead."}},{"id":"d5-n1","label":{"ja":"材料費差異","en":"Materials variance"},"desc":{"ja":"価格差異（@の差 × 実際数量）と数量差異（数量の差 × 標準@）に分解。価格差異は調達、数量差異は歩留り・現場が主因。","en":"Split into price variance (rate diff × actual qty) and quantity/usage variance (qty diff × std rate). Price points to procurement; usage to yield/floor."}},{"id":"d5-n2","label":{"ja":"労務費差異","en":"Labor variance"},"desc":{"ja":"賃率差異（@の差 × 実際時間）と作業時間差異（時間の差 × 標準@）。賃率は人事・採用、時間は生産性・段取りが主因。","en":"Rate variance (wage diff × actual hours) and efficiency variance (hours diff × std rate). Rate ties to HR; hours to productivity/setup."}},{"id":"d5-n3","label":{"ja":"製造間接費差異","en":"Overhead variance"},"desc":{"ja":"予算差異・能率差異・操業度差異（3分法）等に分解。固定費の配賦と実際操業度のズレを説明する。生産計画と固定費構造が効く。","en":"Decomposed (3-way) into spending, efficiency, and volume variances — explaining fixed-cost absorption vs. actual activity."}}]},{"id":"d6","layout":"tree","title":{"ja":"ABC（活動基準原価計算）の2段階配賦","en":"ABC two-stage allocation"},"sub":{"ja":"資源→活動→製品の2段階で間接費を跡づける。","en":"Trace overhead in two stages: resources → activities → products."},"nodes":[{"id":"d6-n0","label":{"ja":"資源（間接費プール）","en":"Resources (cost pools)"},"desc":{"ja":"給与・減価償却・電力などの間接費を出発点とする。従来配賦はこれをいきなり操業度（時間等）で配るため歪みが生じる。","en":"Overhead like salaries, depreciation, power. Traditional costing spreads these straight by a volume base, causing distortion."}},{"id":"d6-n1","label":{"ja":"第1段階：活動へ集計","en":"Stage 1 → activities"},"desc":{"ja":"資源を『段取り』『検査』『出荷』などの活動（アクティビティ）にリソースドライバーで集計する。何にコストがかかっているかを見える化。","en":"Assign resources to activities (setup, inspection, shipping) via resource drivers, revealing what actually consumes cost."}},{"id":"d6-n2","label":{"ja":"第2段階：製品へ配賦","en":"Stage 2 → products"},"desc":{"ja":"各活動コストを、活動ドライバー（段取り回数・検査時間・出荷件数）で製品に配賦する。少量多品種品の真のコストが浮かび上がる。","en":"Allocate each activity's cost to products by activity drivers (setups, inspection hours, shipments), surfacing the true cost of low-volume, high-variety items."}},{"id":"d6-n3","label":{"ja":"ABM（活動基準管理）へ","en":"→ ABM"},"desc":{"ja":"見えた活動コストをもとに、非付加価値活動の削減・価格改定・製品ミックス見直しへ。原価計算を『管理』に接続するのがABM。","en":"Use the visible activity costs to cut non-value-added work, reprice, or reshape the mix — ABM connects costing to management action."}}]},{"id":"d7","layout":"flow","title":{"ja":"予算編成サイクル（年次PDCA）","en":"Budgeting cycle (annual PDCA)"},"sub":{"ja":"方針→積上げ→調整→確定→予実→是正の循環。FP&Aの基本動作。","en":"Policy → build-up → negotiation → lock → actuals → correction. The core FP&A loop."},"nodes":[{"id":"d7-n0","label":{"ja":"経営方針・前提","en":"Policy & assumptions"},"desc":{"ja":"トップが成長率・投資方針・為替や市況の前提を提示。これが各部門の予算の枠（ガードレール）となる。","en":"Leadership sets growth targets, investment policy, and FX/market assumptions — the guardrails for each unit's budget."}},{"id":"d7-n1","label":{"ja":"部門積上げ","en":"Bottom-up build"},"desc":{"ja":"各部門が売上・費用・投資・人員計画を積み上げる。現場の実行可能性が宿るが、楽観・保守の偏りも入りやすい。","en":"Units build up sales, cost, capex, and headcount plans — grounded in feasibility but prone to optimism or sandbagging."}},{"id":"d7-n2","label":{"ja":"調整・すり合わせ","en":"Negotiation & reconciliation"},"desc":{"ja":"トップダウンの目標とボトムアップの積上げのギャップをFP&Aが埋める。前提の統一、部門間の整合、感応度の確認を行う。","en":"FP&A closes the gap between top-down targets and bottom-up build — aligning assumptions, cross-unit consistency, and sensitivities."}},{"id":"d7-n3","label":{"ja":"承認・確定","en":"Approval & lock"},"desc":{"ja":"取締役会等で承認し、当期の基準（ベースライン）として確定。KPIと責任が各部門に割り当てられる。","en":"The board approves and locks it as the period baseline; KPIs and accountability are assigned to each unit."}},{"id":"d7-n4","label":{"ja":"予実差異分析","en":"Variance analysis"},"desc":{"ja":"月次で予算と実績を比較し、差異を要因（数量・単価・ミックス・タイミング）に分解。『なぜ』を言語化するのがFP&Aの価値。","en":"Monthly actual-vs-budget, decomposing variances by volume, price, mix, and timing. Articulating the 'why' is FP&A's value."}},{"id":"d7-n5","label":{"ja":"是正・見通し更新","en":"Action & reforecast"},"desc":{"ja":"差異を受けて打ち手を実行し、着地見通し（フォーキャスト）を更新。ローリング予測へつながり、次年度方針の入力にもなる。","en":"Act on variances and update the landing forecast — feeding rolling forecasts and next year's policy."}}]},{"id":"d8","layout":"tree","title":{"ja":"意思決定会計：関連原価の判定フロー","en":"Decision accounting: relevant-cost screen"},"sub":{"ja":"その費用は意思決定に『関連するか』。埋没費用・機会費用を仕分ける。","en":"Is a cost relevant to the decision? Sort out sunk and opportunity costs."},"nodes":[{"id":"d8-n0","label":{"ja":"将来発生するか？","en":"Is it future?"},"desc":{"ja":"意思決定で動かせるのは将来のキャッシュのみ。すでに支出済みの費用（埋没費用）は、どの案を選んでも変わらないため無視する。","en":"Only future cash can be changed by the decision. Already-spent costs (sunk) don't differ across options and are ignored."}},{"id":"d8-n1","label":{"ja":"案によって差が出るか？","en":"Does it differ by option?"},"desc":{"ja":"将来費用でも、全案で同額なら判断に効かない。案ごとに金額が変わる『差額原価（増分原価）』だけを比較対象とする。","en":"Even future costs that are identical across options don't matter; compare only differential/incremental costs that change by option."}},{"id":"d8-n2","label":{"ja":"機会費用を足したか？","en":"Added opportunity cost?"},"desc":{"ja":"ある案を選ぶと諦めることになる最善の代替案の利益（機会費用）も、見えないコストとして関連原価に含める。遊休能力の有無が鍵。","en":"Include the opportunity cost — the profit of the best forgone alternative — as a hidden relevant cost. Idle capacity is the key swing factor."}},{"id":"d8-n3","label":{"ja":"→ 関連原価で比較","en":"→ Compare on relevant cost"},"desc":{"ja":"残った『将来・差額・機会費用』だけで各案の増分利益を比べる。特別注文・内外製・追加加工・撤退の判断はすべてこの型。","en":"Compare incremental profit using only future, differential, and opportunity costs. Special orders, make-or-buy, further-processing, and exit all use this template."}}]},{"id":"d9","layout":"box","title":{"ja":"ROIC ツリー（価値創造の分解）","en":"ROIC tree (value-creation drivers)"},"sub":{"ja":"ROICを利益率系と資本効率系に分解し、現場のドライバーまで降ろす。左=利益率、右=回転。","en":"Split ROIC into margin and capital-efficiency legs down to floor-level drivers. Left = margin, right = turnover."},"left":{"heading":{"ja":"① NOPATマージン","en":"1. NOPAT margin"},"blocks":[{"id":"d9-L0","label":{"ja":"NOPAT ÷ 売上","en":"NOPAT ÷ sales"},"sub":{"ja":"税引後営業利益率","en":"After-tax operating margin"},"desc":{"ja":"NOPAT＝営業利益×(1−税率)。本業の税引後収益力。価格・原価・販管費・ミックスが効く。粗利改善やSG&A効率化のKPIが下にぶら下がる。","en":"NOPAT = EBIT × (1 − tax). After-tax core profitability, driven by price, cost, SG&A, and mix — gross-margin and SG&A-efficiency KPIs sit beneath."},"color":"#0d9488"},{"id":"d9-L1","label":{"ja":"価格 / 原価 / ミックス","en":"Price / cost / mix"},"sub":{"ja":"現場ドライバー","en":"Floor drivers"},"desc":{"ja":"値上げ・歩留り改善・高採算品へのミックスシフトがマージンを動かす。CVPや標準原価差異の打ち手が直結する。","en":"Pricing, yield, and shift toward high-margin products move the margin — directly tied to CVP and standard-cost variance levers."},"color":"#14b8a6"}]},"right":{"heading":{"ja":"② 投下資本回転率","en":"2. Capital turnover"},"blocks":[{"id":"d9-R0","label":{"ja":"売上 ÷ 投下資本","en":"Sales ÷ invested capital"},"sub":{"ja":"資本の使い倒し度","en":"How hard capital works"},"desc":{"ja":"投下資本＝運転資本＋固定資産。同じ売上を少ない資本で稼ぐほど高い。運転資本圧縮と設備の稼働率が効く。","en":"Invested capital = working capital + fixed assets. Earning the same sales with less capital lifts it — working-capital squeeze and asset utilization matter."},"color":"#0891b2"},{"id":"d9-R1","label":{"ja":"運転資本 / 設備効率","en":"Working capital / asset use"},"sub":{"ja":"現場ドライバー","en":"Floor drivers"},"desc":{"ja":"CCC短縮（在庫・売掛圧縮、支払サイト調整）と遊休設備の削減が回転率を上げる。ROICを資本側から押し上げる。","en":"Shortening the CCC (less inventory/receivables, payment-term tuning) and cutting idle assets raise turnover — lifting ROIC from the capital side."},"color":"#06b6d4"}]},"foot":{"ja":"ROIC = NOPATマージン × 投下資本回転率。WACCを上回る分（ROIC − WACC）が価値創造（EVAスプレッド）。","en":"ROIC = NOPAT margin × capital turnover. The excess over WACC (ROIC − WACC) is value creation (the EVA spread)."}},{"id":"d10","layout":"flow","title":{"ja":"ローリング予測（Rolling Forecast）の流れ","en":"Rolling forecast flow"},"sub":{"ja":"固定年度予算の弱点を補う、常に先12〜18カ月を見る運用。","en":"Always looking 12–18 months ahead to offset the weakness of a fixed annual budget."},"nodes":[{"id":"d10-n0","label":{"ja":"ドライバー特定","en":"Identify drivers"},"desc":{"ja":"売上を生む少数の主要ドライバー（客数・単価・稼働率・解約率など）を特定。全科目を積上げず、効く変数に絞るのがコツ。","en":"Pin down the few key drivers (traffic, price, utilization, churn). Don't build every line — focus on the variables that move results."}},{"id":"d10-n1","label":{"ja":"実績取込","en":"Ingest actuals"},"desc":{"ja":"締まった月の実績を取り込み、予測の出発点を最新化する。ERP/BIとの連携で鮮度とスピードを確保。","en":"Pull in each closed month's actuals to refresh the forecast's base — ERP/BI integration keeps it fresh and fast."}},{"id":"d10-n2","label":{"ja":"先N期を更新","en":"Roll forward N periods"},"desc":{"ja":"1期進むごとに先を1期足し、常に先12〜18カ月を見る。年度末に向けて視界が狭まる固定予算の弱点を回避する。","en":"Each period elapsed adds one ahead, always seeing 12–18 months — avoiding the fixed budget's shrinking horizon toward year-end."}},{"id":"d10-n3","label":{"ja":"着地見通し→打ち手","en":"Landing view → action"},"desc":{"ja":"更新後の着地見通しを経営に提示し、資源再配分・コスト調整・投資判断につなげる。予測を『当てる』より『動く』ためのもの。","en":"Present the updated landing view to steer reallocation, cost action, and investment — forecasting to act, not just to be accurate."}}]},{"id":"d11","layout":"box","title":{"ja":"KPIマネジメント：先行指標と遅行指標","en":"KPI management: leading vs lagging"},"sub":{"ja":"結果（遅行）だけ見ても手遅れ。原因（先行）を握る。左=先行、右=遅行。","en":"Watching only results (lagging) is too late; hold the causes (leading). Left = leading, right = lagging."},"left":{"heading":{"ja":"先行指標（原因・操作可能）","en":"Leading (causes, actionable)"},"blocks":[{"id":"d11-L0","label":{"ja":"活動量・プロセス","en":"Activity / process"},"sub":{"ja":"商談数・歩留り・稼働率","en":"Pipeline, yield, utilization"},"desc":{"ja":"結果が出る前に動かせる指標。商談件数や歩留り、設備稼働率など。ここを管理すれば後の財務結果を先回りで改善できる。","en":"Metrics you can move before results land — pipeline count, yield, utilization. Managing these pre-empts later financial outcomes."},"color":"#0d9488"},{"id":"d11-L1","label":{"ja":"品質・顧客の声","en":"Quality / customer signal"},"sub":{"ja":"NPS・不良率・解約予兆","en":"NPS, defects, churn signals"},"desc":{"ja":"顧客満足や不良率は、将来の売上・解約の先行シグナル。悪化を早期に捉え、遅行指標（売上・利益）が崩れる前に手を打つ。","en":"Satisfaction and defect rates lead future sales and churn — catch deterioration early, before lagging metrics (sales, profit) break."},"color":"#14b8a6"}]},"right":{"heading":{"ja":"遅行指標（結果・説明用）","en":"Lagging (results, reporting)"},"blocks":[{"id":"d11-R0","label":{"ja":"財務結果","en":"Financial results"},"sub":{"ja":"売上・利益・ROIC","en":"Sales, profit, ROIC"},"desc":{"ja":"過去の活動の集大成。説明責任・評価には不可欠だが、見えた時には既に確定済み。改善はできず、原因（先行）に遡る必要がある。","en":"The sum of past activity — essential for accountability but already locked once visible. To improve, trace back to leading causes."},"color":"#0891b2"},{"id":"d11-R1","label":{"ja":"市場シェア・離反","en":"Share / attrition"},"sub":{"ja":"結果としての地位","en":"Resulting position"},"desc":{"ja":"競争の結果として表れる地位。遅行だが戦略の答え合わせになる。先行指標と因果でつなぐと、KPIツリーが意思を持つ。","en":"The competitive standing that results — lagging, but the scorecard for strategy. Linking it causally to leading KPIs gives the KPI tree intent."},"color":"#06b6d4"}]},"foot":{"ja":"良いKPI設計は『先行→遅行』の因果が説明できること。遅行だけのダッシュボードは“バックミラー経営”になる。","en":"Good KPI design can explain the leading→lagging causality. A lagging-only dashboard is 'driving by the rear-view mirror.'"}}
 );
 
 /* =========================================================================
@@ -4616,8 +4616,8 @@ _quiz.push(
         en: "ROE DuPont decomposition"
       },
       sub: {
-        ja: "ROEを収益性×効率性×財務構成に分解。左=3要素、右=下位ドライバー。タップで詳細。",
-        en: "Split ROE into profitability × efficiency × structure. Left = three factors, right = lower drivers. Tap for detail."
+        ja: "ROEを収益性×効率性×財務構成に分解。左=3要素、右=下位ドライバー。",
+        en: "Split ROE into profitability × efficiency × structure. Left = three factors, right = lower drivers."
       },
       left: {
         heading: {
@@ -4744,8 +4744,8 @@ _quiz.push(
         en: "The four lenses of financial analysis"
       },
       sub: {
-        ja: "収益性・効率性・安全性・成長性の役割と代表指標。左=稼ぐ力、右=支える力。タップで詳細。",
-        en: "Roles and key ratios of profitability, efficiency, safety, and growth. Left = earning power, right = supporting power. Tap for detail."
+        ja: "収益性・効率性・安全性・成長性の役割と代表指標。左=稼ぐ力、右=支える力。",
+        en: "Roles and key ratios of profitability, efficiency, safety, and growth. Left = earning power, right = supporting power."
       },
       left: {
         heading: {
@@ -4840,8 +4840,8 @@ _quiz.push(
         en: "Sign patterns of the three CF sections"
       },
       sub: {
-        ja: "営業・投資・財務CFの符号でライフサイクルを読む。左=成熟型、右=成長型。タップで詳細。",
-        en: "Read the life-cycle from the signs of operating/investing/financing CF. Left = mature, right = growth. Tap for detail."
+        ja: "営業・投資・財務CFの符号でライフサイクルを読む。左=成熟型、右=成長型。",
+        en: "Read the life-cycle from the signs of operating/investing/financing CF. Left = mature, right = growth."
       },
       left: {
         heading: {
@@ -4937,8 +4937,8 @@ _quiz.push(
         en: "ROIC tree (value-creation drivers)"
       },
       sub: {
-        ja: "ROICを利益率と資本効率に分解し、WACCと比較。タップで詳細。",
-        en: "Split ROIC into margin and capital efficiency, compared to WACC. Tap for detail."
+        ja: "ROICを利益率と資本効率に分解し、WACCと比較。",
+        en: "Split ROIC into margin and capital efficiency, compared to WACC."
       },
       container: {
         label: {
@@ -5031,8 +5031,8 @@ _quiz.push(
         en: "Components of the cash conversion cycle"
       },
       sub: {
-        ja: "仕入の支払から売上回収までの日数を分解。タップで詳細。",
-        en: "Decompose the days from paying suppliers to collecting cash. Tap for detail."
+        ja: "仕入の支払から売上回収までの日数を分解。",
+        en: "Decompose the days from paying suppliers to collecting cash."
       },
       nodes: [
         {
@@ -5090,8 +5090,8 @@ _quiz.push(
         en: "DCF valuation flow"
       },
       sub: {
-        ja: "将来FCFを予測しWACCで割り引く。タップで詳細。",
-        en: "Project future FCF and discount at WACC. Tap for detail."
+        ja: "将来FCFを予測しWACCで割り引く。",
+        en: "Project future FCF and discount at WACC."
       },
       container: {
         label: {
@@ -5165,8 +5165,8 @@ _quiz.push(
         en: "Hierarchy of profitability ratios"
       },
       sub: {
-        ja: "分母(何に対する利益か)で整理する。タップで詳細。",
-        en: "Organized by denominator (return on what). Tap for detail."
+        ja: "分母(何に対する利益か)で整理する。",
+        en: "Organized by denominator (return on what)."
       },
       container: {
         label: {
@@ -5258,8 +5258,8 @@ _quiz.push(
         en: "Pyramid of safety ratios"
       },
       sub: {
-        ja: "短期の流動性から長期の資本構成まで。タップで詳細。",
-        en: "From short-term liquidity to long-term structure. Tap for detail."
+        ja: "短期の流動性から長期の資本構成まで。",
+        en: "From short-term liquidity to long-term structure."
       },
       container: {
         label: {
@@ -5351,8 +5351,8 @@ _quiz.push(
         en: "Earnings-quality check flow"
       },
       sub: {
-        ja: "利益とキャッシュの整合を確認し粉飾・脆弱性を見抜く。タップで詳細。",
-        en: "Reconcile profit with cash to detect fraud or fragility. Tap for detail."
+        ja: "利益とキャッシュの整合を確認し粉飾・脆弱性を見抜く。",
+        en: "Reconcile profit with cash to detect fraud or fragility."
       },
       container: {
         label: {
@@ -5426,8 +5426,8 @@ _quiz.push(
         en: "EV → equity value bridge"
       },
       sub: {
-        ja: "事業全体の価値から株主に帰属する価値へ。タップで詳細。",
-        en: "From whole-business value to shareholders' value. Tap for detail."
+        ja: "事業全体の価値から株主に帰属する価値へ。",
+        en: "From whole-business value to shareholders' value."
       },
       container: {
         label: {
@@ -5519,8 +5519,8 @@ _quiz.push(
         en: "Judging the quality of growth"
       },
       sub: {
-        ja: "増収の中身を分解し、価値ある成長かを問う。タップで詳細。",
-        en: "Decompose revenue growth to ask whether it creates value. Tap for detail."
+        ja: "増収の中身を分解し、価値ある成長かを問う。",
+        en: "Decompose revenue growth to ask whether it creates value."
       },
       container: {
         label: {
@@ -5598,8 +5598,8 @@ _quiz.push(
         en: "Structure of WACC"
       },
       sub: {
-        ja: "株主資本コストと税引後負債コストを資本構成比で加重平均。左=資本の2源泉、右=各コストの決まり方。タップで詳細。",
-        en: "Weighting cost of equity and after-tax debt by structure. Left = two capital sources, right = how each cost is set. Tap for detail."
+        ja: "株主資本コストと税引後負債コストを資本構成比で加重平均。左=資本の2源泉、右=各コストの決まり方。",
+        en: "Weighting cost of equity and after-tax debt by structure. Left = two capital sources, right = how each cost is set."
       },
       left: {
         heading: {
@@ -5694,8 +5694,8 @@ _quiz.push(
         en: "Trade-off theory of capital structure"
       },
       sub: {
-        ja: "負債のメリットとデメリットが釣り合う点で最適資本構成が決まる。左=増やす力、右=抑える力。タップで詳細。",
-        en: "The optimum is where debt's benefits and costs balance. Left = forces for more debt, right = against. Tap for detail."
+        ja: "負債のメリットとデメリットが釣り合う点で最適資本構成が決まる。左=増やす力、右=抑える力。",
+        en: "The optimum is where debt's benefits and costs balance. Left = forces for more debt, right = against."
       },
       left: {
         heading: {
@@ -5790,8 +5790,8 @@ _quiz.push(
         en: "Uses of cash (capital allocation)"
       },
       sub: {
-        ja: "生み出したFCFをどこに配分するか。左=事業への再投資、右=株主・債権者への配分。タップで詳細。",
-        en: "Where to allocate generated FCF. Left = reinvest in the business, right = return to investors. Tap for detail."
+        ja: "生み出したFCFをどこに配分するか。左=事業への再投資、右=株主・債権者への配分。",
+        en: "Where to allocate generated FCF. Left = reinvest in the business, right = return to investors."
       },
       left: {
         heading: {
@@ -5887,8 +5887,8 @@ _quiz.push(
         en: "Time value: present vs future value"
       },
       sub: {
-        ja: "割引と複利は表裏一体。時間軸でお金の価値を換算する。タップで詳細。",
-        en: "Discounting and compounding are two sides of one coin. Tap for detail."
+        ja: "割引と複利は表裏一体。時間軸でお金の価値を換算する。",
+        en: "Discounting and compounding are two sides of one coin."
       },
       container: {
         label: {
@@ -5962,8 +5962,8 @@ _quiz.push(
         en: "Deriving the cost of equity via CAPM"
       },
       sub: {
-        ja: "リスクフリー＋リスクの対価。タップで詳細。",
-        en: "Risk-free plus a reward for risk. Tap for detail."
+        ja: "リスクフリー＋リスクの対価。",
+        en: "Risk-free plus a reward for risk."
       },
       container: {
         label: {
@@ -6037,8 +6037,8 @@ _quiz.push(
         en: "Capital budgeting (NPV) flow"
       },
       sub: {
-        ja: "増分CFを見積り割り引いて価値を判定。タップで詳細。",
-        en: "Estimate, discount, and judge incremental cash flows. Tap for detail."
+        ja: "増分CFを見積り割り引いて価値を判定。",
+        en: "Estimate, discount, and judge incremental cash flows."
       },
       container: {
         label: {
@@ -6112,8 +6112,8 @@ _quiz.push(
         en: "NPV vs IRR: strengths and pitfalls"
       },
       sub: {
-        ja: "金額で見るか率で見るか。タップで詳細。",
-        en: "Currency amount vs. rate. Tap for detail."
+        ja: "金額で見るか率で見るか。",
+        en: "Currency amount vs. rate."
       },
       top: {
         heading: {
@@ -6191,8 +6191,8 @@ _quiz.push(
         en: "Financing order (pecking order)"
       },
       sub: {
-        ja: "情報の非対称性が調達順を決める。タップで詳細。",
-        en: "Information asymmetry sets the order. Tap for detail."
+        ja: "情報の非対称性が調達順を決める。",
+        en: "Information asymmetry sets the order."
       },
       container: {
         label: {
@@ -6266,8 +6266,8 @@ _quiz.push(
         en: "Three valuation approaches"
       },
       sub: {
-        ja: "インカム・マーケット・コストの3つで三角測量。タップで詳細。",
-        en: "Triangulate via income, market, and cost approaches. Tap for detail."
+        ja: "インカム・マーケット・コストの3つで三角測量。",
+        en: "Triangulate via income, market, and cost approaches."
       },
       container: {
         label: {
@@ -6368,8 +6368,8 @@ _quiz.push(
         en: "Key dividend-policy theories"
       },
       sub: {
-        ja: "還元は企業価値に効くのか。タップで詳細。",
-        en: "Does payout affect firm value? Tap for detail."
+        ja: "還元は企業価値に効くのか。",
+        en: "Does payout affect firm value?"
       },
       container: {
         label: {
@@ -6461,8 +6461,8 @@ _quiz.push(
         en: "Types of financial risk and hedging"
       },
       sub: {
-        ja: "リスクを識別し手段で管理する。タップで詳細。",
-        en: "Identify risks and manage them with instruments. Tap for detail."
+        ja: "リスクを識別し手段で管理する。",
+        en: "Identify risks and manage them with instruments."
       },
       container: {
         label: {
@@ -6649,8 +6649,8 @@ _quiz.push(
         en: "The CFO capital-allocation cycle"
       },
       sub: {
-        ja: "生み出した現金をどこに配分するか。各段階をタップで詳細。",
-        en: "Where to allocate generated cash. Tap each step for detail."
+        ja: "生み出した現金をどこに配分するか。",
+        en: "Where to allocate generated cash."
       },
       nodes: [
         {
@@ -6718,7 +6718,7 @@ _quiz.push(
         en: "End-to-end M&A process"
       },
       sub: {
-        ja: "戦略から統合まで。成否は各段階の規律で決まる。タップで詳細。",
+        ja: "戦略から統合まで。成否は各段階の規律で決まる。",
         en: "From strategy to integration; discipline at each step decides success."
       },
       container: {
@@ -6822,7 +6822,7 @@ _quiz.push(
         en: "The FP&A budget PDCA cycle"
       },
       sub: {
-        ja: "計画から改善アクションへ。差異分析が要。タップで詳細。",
+        ja: "計画から改善アクションへ。差異分析が要。",
         en: "From plan to corrective action; variance analysis is the crux."
       },
       container: {
@@ -6897,8 +6897,8 @@ _quiz.push(
         en: "Taxonomy of funding sources"
       },
       sub: {
-        ja: "デット/エクイティ/ハイブリッドで整理。タップで詳細。",
-        en: "Organized into debt, equity, and hybrids. Tap for detail."
+        ja: "デット/エクイティ/ハイブリッドで整理。",
+        en: "Organized into debt, equity, and hybrids."
       },
       container: {
         label: {
@@ -6999,8 +6999,8 @@ _quiz.push(
         en: "Capital-structure theories"
       },
       sub: {
-        ja: "MM→トレードオフ→ペッキングオーダー。タップで詳細。",
-        en: "MM → trade-off → pecking order. Tap for detail."
+        ja: "MM→トレードオフ→ペッキングオーダー。",
+        en: "MM → trade-off → pecking order."
       },
       container: {
         label: {
@@ -7092,7 +7092,7 @@ _quiz.push(
         en: "M&A purchase price allocation (PPA)"
       },
       sub: {
-        ja: "対価を時価純資産に配分し残りがのれん。タップで詳細。",
+        ja: "対価を時価純資産に配分し残りがのれん。",
         en: "Allocate consideration to fair-valued net assets; the residual is goodwill."
       },
       container: {
@@ -7185,8 +7185,8 @@ _quiz.push(
         en: "Treasury financial-risk management"
       },
       sub: {
-        ja: "為替・金利・流動性・信用を階層で。タップで詳細。",
-        en: "FX, rates, liquidity, and credit by layer. Tap for detail."
+        ja: "為替・金利・流動性・信用を階層で。",
+        en: "FX, rates, liquidity, and credit by layer."
       },
       container: {
         label: {
@@ -7269,8 +7269,8 @@ _quiz.push(
         en: "Three valuation methods (triangulation)"
       },
       sub: {
-        ja: "DCF・類似会社・類似取引で妥当レンジを。タップで詳細。",
-        en: "DCF, comps, and precedents frame a reasonable range. Tap for detail."
+        ja: "DCF・類似会社・類似取引で妥当レンジを。",
+        en: "DCF, comps, and precedents frame a reasonable range."
       },
       container: {
         label: {
@@ -7361,8 +7361,8 @@ _quiz.push(
         en: "The capital-allocation map"
       },
       sub: {
-        ja: "左=価値を生む投資、右=株主への還元。基準はROIC>資本コスト。タップで詳細。",
-        en: "Left = value-creating investment, right = returns to shareholders. Rule: ROIC > cost of capital. Tap for detail."
+        ja: "左=価値を生む投資、右=株主への還元。基準はROIC>資本コスト。",
+        en: "Left = value-creating investment, right = returns to shareholders. Rule: ROIC > cost of capital."
       },
       left: {
         heading: {
@@ -7473,8 +7473,8 @@ _quiz.push(
         en: "Decomposing P/B (fixing sub-1×)"
       },
       sub: {
-        ja: "PBR=ROE×PER。左=収益性、右=期待。両輪で1倍割れを脱する。タップで詳細。",
-        en: "P/B = ROE × P/E. Left = profitability, right = expectations. Both lift a sub-1× P/B. Tap for detail."
+        ja: "PBR=ROE×PER。左=収益性、右=期待。両輪で1倍割れを脱する。",
+        en: "P/B = ROE × P/E. Left = profitability, right = expectations. Both lift a sub-1× P/B."
       },
       left: {
         heading: {
@@ -7569,8 +7569,8 @@ _quiz.push(
         en: "Hedging vs. speculation (the line)"
       },
       sub: {
-        ja: "左=既存リスクを相殺する守り、右=新たにリスクを取る攻め。同じ道具でも本質が違う。タップで詳細。",
-        en: "Left = defensive offset of existing risk, right = taking new risk. Same tools, different essence. Tap for detail."
+        ja: "左=既存リスクを相殺する守り、右=新たにリスクを取る攻め。同じ道具でも本質が違う。",
+        en: "Left = defensive offset of existing risk, right = taking new risk. Same tools, different essence."
       },
       left: {
         heading: {
@@ -7723,8 +7723,8 @@ _quiz.push(
         en: "The VC fund capital cycle"
       },
       sub: {
-        ja: "LPの資金が投資先を経てEXITで分配に戻る。タップで詳細。",
-        en: "LP capital flows through startups and returns via exits. Tap for detail."
+        ja: "LPの資金が投資先を経てEXITで分配に戻る。",
+        en: "LP capital flows through startups and returns via exits."
       },
       nodes: [
         {
@@ -7792,8 +7792,8 @@ _quiz.push(
         en: "Progression of investment stages"
       },
       sub: {
-        ja: "シードからEXITまでの成長段階。タップで詳細。",
-        en: "Growth stages from seed to exit. Tap for detail."
+        ja: "シードからEXITまでの成長段階。",
+        en: "Growth stages from seed to exit."
       },
       container: {
         label: {
@@ -7877,8 +7877,8 @@ _quiz.push(
         en: "The deal (investment) process"
       },
       sub: {
-        ja: "案件発掘から投資後支援まで。タップで詳細。",
-        en: "From sourcing to post-investment support. Tap for detail."
+        ja: "案件発掘から投資後支援まで。",
+        en: "From sourcing to post-investment support."
       },
       container: {
         label: {
@@ -7981,8 +7981,8 @@ _quiz.push(
         en: "Players in the startup ecosystem"
       },
       sub: {
-        ja: "資金の出し手を段階で整理。タップで詳細。",
-        en: "Capital providers organized by stage. Tap for detail."
+        ja: "資金の出し手を段階で整理。",
+        en: "Capital providers organized by stage."
       },
       container: {
         label: {
@@ -8094,8 +8094,8 @@ _quiz.push(
         en: "Fund economics and return metrics"
       },
       sub: {
-        ja: "報酬と成績の見方。タップで詳細。",
-        en: "How fees and performance work. Tap for detail."
+        ja: "報酬と成績の見方。",
+        en: "How fees and performance work."
       },
       container: {
         label: {
@@ -8198,8 +8198,8 @@ _quiz.push(
         en: "Startup valuation methods"
       },
       sub: {
-        ja: "ステージで使い分ける。タップで詳細。",
-        en: "Chosen by stage. Tap for detail."
+        ja: "ステージで使い分ける。",
+        en: "Chosen by stage."
       },
       container: {
         label: {
@@ -8301,8 +8301,8 @@ _quiz.push(
         en: "The unit-economics framework"
       },
       sub: {
-        ja: "スケールの健全性を測る。タップで詳細。",
-        en: "Gauging whether scaling is healthy. Tap for detail."
+        ja: "スケールの健全性を測る。",
+        en: "Gauging whether scaling is healthy."
       },
       container: {
         label: {
@@ -8404,8 +8404,8 @@ _quiz.push(
         en: "Exit (harvest) routes"
       },
       sub: {
-        ja: "回収手段の全体像。タップで詳細。",
-        en: "The landscape of exit routes. Tap for detail."
+        ja: "回収手段の全体像。",
+        en: "The landscape of exit routes."
       },
       container: {
         label: {
@@ -8506,8 +8506,8 @@ _quiz.push(
         en: "The liquidation-preference waterfall"
       },
       sub: {
-        ja: "左=低額EXIT(優先権が効く)、右=高額EXIT(転換して上振れ)。同じ条件でも手取りが逆転。タップで詳細。",
-        en: "Left = low exit (preference bites), right = high exit (convert for upside). Same terms, opposite outcomes. Tap for detail."
+        ja: "左=低額EXIT(優先権が効く)、右=高額EXIT(転換して上振れ)。同じ条件でも手取りが逆転。",
+        en: "Left = low exit (preference bites), right = high exit (convert for upside). Same terms, opposite outcomes."
       },
       left: {
         heading: {
@@ -8602,8 +8602,8 @@ _quiz.push(
         en: "The cap table and dilution"
       },
       sub: {
-        ja: "左=ラウンドごとに増える株主、右=創業者持分の推移。パイは大きく、比率は小さく。タップで詳細。",
-        en: "Left = shareholders added each round, right = founder stake over time. Bigger pie, smaller slice. Tap for detail."
+        ja: "左=ラウンドごとに増える株主、右=創業者持分の推移。パイは大きく、比率は小さく。",
+        en: "Left = shareholders added each round, right = founder stake over time. Bigger pie, smaller slice."
       },
       left: {
         heading: {
@@ -8714,8 +8714,8 @@ _quiz.push(
         en: "Comparing exits: IPO vs M&A"
       },
       sub: {
-        ja: "左=IPO(上振れ・独立)、右=M&A(確実・即時)。企業の状況で最適解は変わる。タップで詳細。",
-        en: "Left = IPO (upside/independence), right = M&A (certainty/immediacy). The best route depends on the situation. Tap for detail."
+        ja: "左=IPO(上振れ・独立)、右=M&A(確実・即時)。企業の状況で最適解は変わる。",
+        en: "Left = IPO (upside/independence), right = M&A (certainty/immediacy). The best route depends on the situation."
       },
       left: {
         heading: {

@@ -33,7 +33,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。各カードの解説の下に出る用語を押すと、その場で意味が分かります。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -67,7 +67,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms in a card's explanation are listed under it — tap one for its meaning. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -899,7 +899,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1240,7 +1240,6 @@ function Diagrams({ lang, t }) {
   ,{ h: en ? "Designing multi-agent orchestration" : "マルチエージェントオーケストレーションの設計", b: en ? "Choose among four cooperation patterns — sequential, concurrent, group chat, and handoff — based on task dependencies and risk tolerance. When a single agent grows too complex, redesign it as a set of specialist agents with divided responsibilities." : "シーケンシャル(順次)・コンカレント(並列)・グループチャット(協調)・ハンドオフ(委譲)の4パターンから、タスクの依存関係とリスク許容度に応じて最適な協調方式を選ぶ。単一エージェントで複雑すぎる場合は、責務を分割した専門エージェント群へ再設計する。" },{ h: en ? "Grounding and the RAG pipeline" : "グラウンディングとRAGパイプライン", b: en ? "Index knowledge sources (Dataverse, SharePoint, the web, etc.), retrieve semantically relevant passages for the user's input, then feed them to the model. Choose real-time lookups when freshness matters, or batch indexing when scale and speed matter more." : "ナレッジソース(Dataverse・SharePoint・Web等)をインデックス化し、ユーザー入力に対して意味的に近い情報を検索してからモデルに渡す。鮮度が重要ならリアルタイム参照、規模と速度が重要ならバッチインデックスを選ぶ。" },{ h: en ? "Responsible AI as layered guardrails" : "責任あるAIのガードレール多層防御", b: en ? "Combine Prompt Shields (defense against input attacks), Content Safety (harmful content broadly), hallucination detection, and red teaming so the agent is protected by layered defenses rather than a single control." : "Prompt Shields(入力への攻撃対策)、Content Safety(有害コンテンツ全般)、ハルシネーション検出、レッドチーミングを組み合わせ、単一の対策に依存しない多層防御でエージェントを守る。" },{ h: en ? "Choosing the human-involvement model (HITL/HOTL)" : "人間関与モデルの選択(HITL/HOTL)", b: en ? "Choose approval-before-execution (human-in-the-loop) or post-hoc monitoring (human-on-the-loop) based on how irreversible, high-impact, or regulated the action is — thicken the approval gate as risk rises." : "アクションの不可逆性・影響範囲・規制要件に応じて、実行前承認(Human-in-the-loop)か事後監視(Human-on-the-loop)かを選ぶ。高リスクなアクションほど承認ゲートを厚くする。" },{ h: en ? "Agent ALM and deployment strategy" : "エージェントのALMとデプロイ戦略", b: en ? "Package agents, connectors, and data with solution-aware ALM, and promote them across environments with Power Platform pipelines. Reduce production risk with canary releases and a clear rollback strategy." : "ソリューション対応ALMでエージェント・コネクタ・データをパッケージ化し、Power Platformパイプラインで環境間を昇格。カナリアリリースやロールバック戦略で本番展開のリスクを抑える。" },{ h: en ? "Cost and ROI framework" : "コスト・ROIフレームワーク", b: en ? "Weigh PTU vs PAYG, estimate Copilot Credit consumption, and justify the investment on both TCO and ROI. Track actuals continuously with a consumption monitoring dashboard and reconcile them against the plan." : "PTU/PAYGの選択、Copilotクレジット消費量の見積もり、TCOとROIの両面から投資判断を行う。消費量監視ダッシュボードで実績を継続的に追跡し、計画と実績を照合する。" }];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       {CERT_FLOWS["AB-100"] ? <FlowSection flows={CERT_FLOWS["AB-100"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
       <div style={{ fontSize: 14, fontWeight: 800, color: C.deep, marginBottom: 10 }}>{en ? "Domain weights" : "ドメイン比率"}</div>
       <div style={{ background: "#fff", border: `1px solid ${C.mid}`, borderRadius: 12, padding: 16, marginBottom: 16 }}>

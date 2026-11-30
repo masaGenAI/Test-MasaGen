@@ -25671,8 +25671,8 @@
      "en": "Five elements and their sides"
     },
     "sub": {
-     "ja": "各要素の増加をどちら側に書くか。タップで確認。",
-     "en": "Which side records an increase? Tap each."
+     "ja": "各要素の増加をどちら側に書くか。",
+     "en": "Which side records an increase?"
     },
     "container": {
      "label": {
@@ -26038,8 +26038,8 @@
      "en": "What counts as 'cash'"
     },
     "sub": {
-     "ja": "通貨のほか通貨代用証券も現金。タップで確認。",
-     "en": "Currency plus cash-equivalent instruments. Tap each."
+     "ja": "通貨のほか通貨代用証券も現金。",
+     "en": "Currency plus cash-equivalent instruments."
     },
     "container": {
      "label": {

@@ -597,7 +597,7 @@ function FtOpenProblems({ en }) {
           </div>
         ))}
         <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.6, marginTop: 6 }}>
-          {en ? "Keyword match over the stated problems, so one architecture can land in several themes. Click a bar to read the actual sentences." : "課題文のキーワード一致で数えているため、1件が複数テーマに入ることがある。棒をクリックすると原文が読める。"}
+          {en ? "Keyword match over the stated problems, so one architecture can land in several themes." : "課題文のキーワード一致で数えているため、1件が複数テーマに入ることがある。"}
         </div>
       </div>
       <div style={{ fontSize: 12, fontWeight: 800, color: C.teal, marginBottom: 7 }}>
@@ -833,7 +833,7 @@ function TabArchCases() {
       <FoldSection title={en ? "XIV. HOW TO USE THIS IN A MEETING" : "XIV. 商談での使い方"} color={C.wine}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: 10 }}>
           {[
-            { t: ["層で聞くと会話が進む", "Ask by layer"], d: ["「どのモデルを使っていますか」より「検索はどう権限を効かせていますか」「ログはどこに残していますか」の方が、相手の実装レベルが分かる。層ごとの問い（図の各層をクリック）はそのまま診断の質問票になる", "'How do you apply permissions at retrieval?' and 'where do the logs live?' reveal implementation maturity far better than 'which model?'. The per-layer questions double as an assessment checklist"] },
+            { t: ["層で聞くと会話が進む", "Ask by layer"], d: ["「どのモデルを使っていますか」より「検索はどう権限を効かせていますか」「ログはどこに残していますか」の方が、相手の実装レベルが分かる。層ごとの問いはそのまま診断の質問票になる", "'How do you apply permissions at retrieval?' and 'where do the logs live?' reveal implementation maturity far better than 'which model?'. The per-layer questions double as an assessment checklist"] },
             { t: ["描いて確認する", "Draw it back"], d: ["相手の説明を聞きながらこの7層に落として描き、「この理解で合っていますか」と返す。埋まらない層が、そのまま提案の入口になる", "Sketch what they describe onto the seven layers and hand it back as 'is this right?'. The layers you cannot fill are the opening for the proposal"] },
             { t: ["パターン名で合意する", "Name the pattern"], d: ["「御社がやりたいのは社内ナレッジRAGですね、エージェント型ではなく」と型の名前で合意すると、スコープ議論が一段速くなる", "Agreeing on the pattern name — internal RAG, not an action-taking agent — speeds the scope conversation by a full step"] },
           ].map((m, i) => (
@@ -895,7 +895,6 @@ function XfOperatingModel({ en }) {
           <text x="269" y="178" textAnchor="middle" fill={C.dim} fontSize="8.5">{en ? "a design that changes only technology is not a transformation" : "テクノロジーだけを変えた設計は、変革ではなく置き換えにすぎない"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click an element for what it covers and the question that tests it" : "各要素をクリックすると、扱う範囲と確認の問いが出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: COLS[sel] }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: COLS[sel], marginBottom: 4 }}>{m.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 5 }}>{m.d[en ? 1 : 0]}</div>
@@ -1111,8 +1110,8 @@ function XfTalent({ en }) {
       {refs([7, 1])}
 
       {h(en ? "2. Five steps of analysis — drill down a real case" : "2. 分析の5ステップ — 実例で掘り下げる")}
-      {lead("集計表を眺めて終えず、仮説と比較を足して次の行動まで決める。動画ではカフェのPOSデータ（2〜7月、約3万8,000行）をExcel×Copilotで分析した。段を押して掘り下げてください。",
-        "Don't stop at the pivot table: add a hypothesis and a comparison, and carry it through to the next action. The video analyses a café's POS data (Feb–Jul, about 38,000 rows) with Excel and Copilot. Tap a level to drill down.")}
+      {lead("集計表を眺めて終えず、仮説と比較を足して次の行動まで決める。動画ではカフェのPOSデータ（2〜7月、約3万8,000行）をExcel×Copilotで分析した。",
+        "Don't stop at the pivot table: add a hypothesis and a comparison, and carry it through to the next action. The video analyses a café's POS data (Feb–Jul, about 38,000 rows) with Excel and Copilot.")}
       <div style={{ display: "flex", gap: 4, flexWrap: "wrap", marginBottom: 8 }}>
         {XT_STEPS.map((s, i) => (
           <span key={i} style={{ fontSize: 11, fontWeight: 800, color: i === 2 ? C.gold : C.muted, background: C.surface2, border: `1px solid ${i === 2 ? C.gold : C.line}`, borderRadius: 6, padding: "3px 9px" }}>{i + 1}. {s[en ? 1 : 0]}{i < XT_STEPS.length - 1 ? " →" : ""}</span>
@@ -1126,7 +1125,7 @@ function XfTalent({ en }) {
               style={{ textAlign: "left", marginLeft: `${i * 4}%`, width: `${100 - i * 4}%`, padding: "8px 11px", borderColor: on ? C.gold : C.line, opacity: shown ? 1 : 0.45 }}>
               <div style={{ display: "flex", gap: 10, alignItems: "baseline", flexWrap: "wrap" }}>
                 <span style={{ fontSize: 10.5, color: on ? C.gold : C.dim, fontWeight: 800, minWidth: 120 }}>{d.lv[en ? 1 : 0]}</span>
-                <span style={{ fontSize: 12, color: shown ? C.text : C.dim, lineHeight: 1.55 }}>{shown ? d.v[en ? 1 : 0] : (en ? "tap to drill down" : "押して掘り下げる")}</span>
+                <span style={{ fontSize: 12, color: shown ? C.text : C.dim, lineHeight: 1.55 }}>{shown ? d.v[en ? 1 : 0] : "—"}</span>
               </div>
             </button>
           );
@@ -1167,8 +1166,8 @@ function XfTalent({ en }) {
       {refs([7])}
 
       {h(en ? "4. Certifications — a floor, not the finish" : "4. 資格は足切り、評価は成果物")}
-      {lead("AI資格は取れば評価される加点要素から、持たなければ昇格の土俵に乗れない足切り条件に変わりつつある（話者）。取得負荷は数十時間と低く、差は取得後の業務成果物で決まる。資格を選ぶと要点が出ます。",
-        "AI certificates are shifting from a plus to a threshold — without one you may not be considered for promotion (speaker). They take only tens of hours, so the difference comes from what people deliver afterwards. Pick one to see the essentials.")}
+      {lead("AI資格は取れば評価される加点要素から、持たなければ昇格の土俵に乗れない足切り条件に変わりつつある（話者）。取得負荷は数十時間と低く、差は取得後の業務成果物で決まる。",
+        "AI certificates are shifting from a plus to a threshold — without one you may not be considered for promotion (speaker). They take only tens of hours, so the difference comes from what people deliver afterwards.")}
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 8 }}>
         {XT_CERTS.map((x, i) => (
           <button key={i} className="gh-btn" onClick={() => setCert(i)} aria-pressed={cert === i}
@@ -1330,7 +1329,6 @@ function GfLadder({ en }) {
           <text x="230" y="184" textAnchor="middle" fill={C.dim} fontSize="8">{en ? "pursuit weight rises with every rung" : "段が上がるほど、案件獲得の比重が上がる"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a rung for what it is measured on" : "各段をクリックすると、その段で見られるものが出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: COLS[sel] }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: COLS[sel], marginBottom: 4 }}>{r.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{r.d[en ? 1 : 0]}</div>
@@ -1488,7 +1486,6 @@ function SgTimeline({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a milestone for what it means" : "各項目をクリックすると中身が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: C.gold }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: C.gold, marginBottom: 4 }}>{e.d} — {e.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{e.x[en ? 1 : 0]}</div>
@@ -1550,7 +1547,6 @@ function SgCaseExplorer({ en }) {
           <text x="230" y="116" textAnchor="middle" fill={C.dim} fontSize="8">{`${c.r[en ? 1 : 0]} / ${c.ind[en ? 1 : 0]}`}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Filter by region, then pick a client" : "地域で絞ってから企業名をクリックすると事例が切り替わります"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: c.col }}>
         <div style={{ display: "flex", gap: 8, alignItems: "baseline", flexWrap: "wrap", marginBottom: 5 }}>
           <span style={{ fontSize: 13, fontWeight: 800, color: c.col }}>{thEn(c.co, en)}</span>
@@ -1622,7 +1618,6 @@ function SgPatterns({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a lane for the pattern and its failure mode" : "各レーンをクリックすると、型の中身と落とし穴が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: p.col }}>
         <div style={{ fontSize: 13, fontWeight: 800, color: p.col, marginBottom: 3 }}>{p.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 11, color: C.dim, marginBottom: 5 }}>{en ? "Cases: " : "該当事例: "}{p.who[en ? 1 : 0]}</div>
@@ -3158,8 +3153,8 @@ function BprRoadmap({ en }) {
   return (
     <div>
       <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 8 }}>
-        {en ? "One process, end to end, in about six months — the points from several videos laid out as a single flow. Tap a step to see what to do, the trap or case behind it, and the videos it comes from. Steps 4–6 are the speaker's 'three roads': pave it, drive it, and only then build it."
-            : "1業務を半年でやり切る道筋（各動画の論点を1本の流れに並べたもの）。各ステップを押すと、やること・落とし穴や実例・根拠動画が開きます。4〜6は話者の「三道理論」— 道を整え、走り、最後に作る。"}
+        {en ? "One process, end to end, in about six months — the points from several videos laid out as a single flow. Steps 4–6 are the speaker's 'three roads': pave it, drive it, and only then build it."
+            : "1業務を半年でやり切る道筋（各動画の論点を1本の流れに並べたもの）。4〜6は話者の「三道理論」— 道を整え、走り、最後に作る。"}
       </div>
       <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginBottom: 8 }}>
         {Object.keys(BPR_BAND).map((b) => (
@@ -3693,7 +3688,7 @@ function ItSecGlossary({ en, initLayer = "ALL", initOpen = null }) {
   };
   return (
     <div>
-      <div style={{ fontSize: 11, color: C.dim, marginBottom: 6 }}>{en ? "LAYERS — tap to filter (outside in: devices → people → network → cloud → data → operations → governance)" : "層 — 押すと絞り込み（外側の端末から、人・ネットワーク・クラウド・データ・運用・統治の順）"}</div>
+      <div style={{ fontSize: 11, color: C.dim, marginBottom: 6 }}>{en ? "LAYERS (outside in: devices → people → network → cloud → data → operations → governance)" : "層（外側の端末から、人・ネットワーク・クラウド・データ・運用・統治の順）"}</div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(46%,170px),1fr))", gap: 6, marginBottom: 10 }}>
         <button className="gh-btn" onClick={() => setLayer("ALL")} aria-pressed={layer === "ALL"} style={{ textAlign: "left", borderColor: layer === "ALL" ? C.text : C.line }}>
           <div style={{ fontSize: 12.5, fontWeight: 800 }}>{en ? "All layers" : "すべて"}</div>

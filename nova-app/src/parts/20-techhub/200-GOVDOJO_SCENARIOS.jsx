@@ -625,7 +625,7 @@ function GovTaxonomy({ en, sec = GTX_SEC, gov = GTX_GOV, xref = GTX_XREF, intro,
   return (
     <div>
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 10 }}>
-        {labels ? labels.intro[en ? 1 : 0] : (en ? "The issue taxonomy in two systems — security (technology and threats, S1-S11) and governance (organization, rules and law, G1-G16). Click any topic for its mid-issues, the questions worth asking, and the framework family behind it. The bridge table at the bottom pairs topics that the two systems handle from opposite ends. Framework names are given without version dates here; versions and effective dates move, so check the world-regulation tab and the primary source before quoting any date to a client." : "論点体系を2系統で持つ — セキュリティ（技術・脅威、S1〜S11）とガバナンス（組織・制度・法令、G1〜G16）。各論点をクリックすると中論点・検討すべき問い・参照フレームワーク群が出る。下の対応表は、同じテーマを両系統が逆側から扱う組み合わせ。ここではフレームワーク名を版・日付なしで示す — 版数と適用日は動くため、顧客に日付を伝える前に世界規制タブと一次情報で確認すること。")}
+        {labels ? labels.intro[en ? 1 : 0] : (en ? "The issue taxonomy in two systems — security (technology and threats, S1-S11) and governance (organization, rules and law, G1-G16). The bridge table at the bottom pairs topics that the two systems handle from opposite ends. Framework names are given without version dates here; versions and effective dates move, so check the world-regulation tab and the primary source before quoting any date to a client." : "論点体系を2系統で持つ — セキュリティ（技術・脅威、S1〜S11）とガバナンス（組織・制度・法令、G1〜G16）。下の対応表は、同じテーマを両系統が逆側から扱う組み合わせ。ここではフレームワーク名を版・日付なしで示す — 版数と適用日は動くため、顧客に日付を伝える前に世界規制タブと一次情報で確認すること。")}
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: 12, marginBottom: 10 }}>
         <div>
@@ -720,7 +720,6 @@ function GovTierPyramid({ en, tiers }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a tier for how to treat it" : "各階層をクリックすると扱い方が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: GOVDOJO_TIER[KEYS[sel]] }}>
         <GovTierChip tier={KEYS[sel]} />
         <p style={{ margin: "7px 0 0", fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{tiers[sel][1]}</p>
@@ -903,7 +902,6 @@ function GovIncTimeline({ en, list, sel, onPick, cats = GOVINC_CAT }) {
           <span key={k} style={{ fontSize: 10.5, color: C.muted }}><span style={{ display: "inline-block", width: 8, height: 8, borderRadius: 8, background: v[2], marginRight: 4 }} />{v[en ? 1 : 0]}</span>
         ))}
       </div>
-      <div style={DGM_HINT}>{en ? "Click a dot to open the case" : "点をクリックすると事例が開きます"}</div>
     </div>
   );
 }
@@ -968,7 +966,6 @@ function GovTrifecta({ en, onOpen }) {
         {GOVTRI_LEGS.map((g, i) => <button key={i} onClick={() => toggleCut(i)} aria-pressed={cut[i]} style={{ fontSize: 11.5, padding: "4px 11px", borderRadius: 99, cursor: "pointer", border: `1px solid ${COL[i]}`, background: cut[i] ? COL[i] : "transparent", color: cut[i] ? C.bg : COL[i], fontWeight: 700 }}>✂ {g.t[en ? 1 : 0]}{cut[i] ? (en ? " — cut" : "（断った）") : (en ? " — cut it" : "を断つ")}</button>)}
         {closed ? <button className="gh-btn" onClick={() => setCut([false, false, false])} style={{ fontSize: 11, padding: "3px 10px" }}>{en ? "Restore all" : "元に戻す"}</button> : null}
       </div>
-      <div style={DGM_HINT}>{en ? "Click a circle or the centre, or cut a leg to see the path close" : "円か中央をクリック。足を断つと、経路が閉じる様子が見られる"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: sel === 3 ? (closed ? C.teal : C.wine) : COL[sel] }}>
         {sel === 3 && closed ? (
           <div>
@@ -1072,7 +1069,6 @@ function GovAgentDefense({ en, onOpen }) {
           <Gate i={4} x={20} y={346} w={400} />
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a gold boundary" : "金色の境界をクリック"}</div>
       <div style={DGM_DETAIL}>
         <div style={{ fontWeight: 800, fontSize: 13, color: C.gold, marginBottom: 6 }}>{g.t[en ? 1 : 0]}</div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 7 }}>{g.codes.map((c) => <GovOwaspChip key={c} code={c} en={en} />)}</div>
@@ -1185,13 +1181,13 @@ function GovIRClock({ en, rows: rowsIn, foot, steps: stepsIn }) {
           {t == null ? <div style={{ fontSize: 11, color: C.dim, marginTop: 4 }}>{en ? "Move the slider to see which deadlines have passed at that point and which comes next." : "スライダーを動かすと、その時点で過ぎた期限と、次に来る期限が出る。"}</div> : (
             <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.7, marginTop: 6, background: C.surface, border: `1px solid ${C.line}`, borderRadius: 8, padding: "6px 10px" }}>
               <div><b style={{ color: C.wineInk }}>{en ? `Passed (${passed.length}): ` : `過ぎた期限（${passed.length}）：`}</b>{passed.length ? passed.map((o) => `${o.c.reg[en ? 1 : 0]} ${short(o.m)}`).join(en ? "; " : "／") : (en ? "none yet" : "まだ無い")}</div>
-              <div><b style={{ color: C.gold }}>{en ? "Next: " : "次の期限："}</b>{nextM ? `${nextM.c.reg[en ? 1 : 0]} ${short(nextM.m)}${exact(nextM.m) ? (en ? ` (in about ${fmtH(nextM.m.h - t)})` : `（あと約${fmtH(nextM.m.h - t)}）`) : (en ? " (not counted in plain hours: click the row for how it is counted)" : "（時間では数えられない期限。数え方は行を押して確かめる）")}` : (en ? "none on this chart" : "この図の中には無い")}</div>
-              <div style={{ fontSize: 10.5, color: C.dim, marginTop: 2 }}>{en ? "A rough guide on one shared axis: each rule starts its clock at a different point. Click a row for its trigger." : "同じ軸に並べた目安。期限の起点は規制ごとに違うので、行を押して起点を確かめる。"}</div>
+              <div><b style={{ color: C.gold }}>{en ? "Next: " : "次の期限："}</b>{nextM ? `${nextM.c.reg[en ? 1 : 0]} ${short(nextM.m)}${exact(nextM.m) ? (en ? ` (in about ${fmtH(nextM.m.h - t)})` : `（あと約${fmtH(nextM.m.h - t)}）`) : (en ? " (not counted in plain hours)" : "（時間では数えられない期限）")}` : (en ? "none on this chart" : "この図の中には無い")}</div>
+              <div style={{ fontSize: 10.5, color: C.dim, marginTop: 2 }}>{en ? "A rough guide on one shared axis: each rule starts its clock at a different point." : "同じ軸に並べた目安。期限の起点は規制ごとに違う。"}</div>
             </div>
           )}
           {t != null ? <GvLegend en={en} items={[[C.wine, en ? "passed" : "過ぎた期限"], [C.wine, en ? "still ahead" : "まだ先の期限", true]]} /> : null}
         </div>
-        <div style={DGM_HINT}>{en ? "Log time scale. Click a row for the trigger and recipient" : "時間軸は対数。行をクリックすると起点と報告先が出ます"}</div>
+        <div style={DGM_HINT}>{en ? "Log time scale." : "時間軸は対数。"}</div>
         <div style={{ fontSize: 11, color: C.muted, lineHeight: 1.65, marginTop: 6 }}>
           {foot ? foot[en ? 1 : 0] : (en ? "Japan's AI Promotion Act (enacted May 2025) sets only best-effort duties for businesses and no incident-reporting deadline; the government can investigate rights-infringing cases and give guidance. A personal-data leak through AI still falls under the APPI row above (checked October 2026)."
             : "日本のAI推進法（2025年5月成立）は事業者に努力義務を定めるにとどまり、インシデントの報告期限はない。国は権利利益を侵害する事案を調査し、指導・助言を行う。AI経由の個人データの漏えいは、上の個人情報保護法の行が適用される（2026年10月確認）。")}
@@ -1246,7 +1242,6 @@ function GovLayerGrid({ en, onOpen }) {
           ))}
         </div>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a layer to see, case by case, what failed there and the fix" : "層の名前を押すと、実例ごとに、その層で何が欠けていたかと対策が出る"}</div>
       {lay != null ? (
         <div style={{ ...DGM_DETAIL, borderLeftColor: COL[lay] }}>
           <div style={{ fontWeight: 800, fontSize: 13, color: COL[lay], marginBottom: 6 }}>{en ? `${GOVLAYER_ROWS[lay][0][1]} layer: what failed in the real cases` : `${GOVLAYER_ROWS[lay][0][0]}の層：実例で欠けていたこと`}<span style={{ fontSize: 11, color: C.dim, fontWeight: 500, marginLeft: 6 }}>{en ? `${list.length} cases` : `${list.length}件`}</span></div>
@@ -1284,7 +1279,7 @@ function GovDiagrams({ en, onOpen }) {
         d={en ? "Most 2025-26 data leaks through AI assistants had the same shape. Learn the shape, then cut one leg." : "2025〜26年のAIアシスタント経由の流出は、ほぼ同じ形をしている。形を覚えて、足を1本断つ。"} />
       <GovTrifecta en={en} onOpen={onOpen} />
       <H n="02" t={en ? "Where to stop it — the agent's boundaries" : "どこで止めるか ― エージェントの境界"}
-        d={en ? "Each gold bar is a boundary where a control belongs. Click one to see the threats, the controls and the real cases that broke there." : "金色の帯が統制を置く境界。押すと、その境界の脅威・統制と、そこが破られた実例が出る。"} />
+        d={en ? "Each gold bar is a boundary where a control belongs." : "金色の帯が統制を置く境界。"} />
       <GovAgentDefense en={en} onOpen={onOpen} />
       <GovOwaspNote en={en} />
       <H n="03" t={en ? "When it breaks — response steps and reporting clocks" : "破られたら ― 対応の流れと報告期限"}

@@ -33,7 +33,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。各カードの解説の下に出る用語を押すと、その場で意味が分かります。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -67,7 +67,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms in a card's explanation are listed under it — tap one for its meaning. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -899,7 +899,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1240,7 +1240,6 @@ function Diagrams({ lang, t }) {
   ,{ h: en ? "How a generative conversational agent works" : "生成AIによる会話エージェントの仕組み", b: en ? "User utterance → generative orchestration has the LLM interpret intent → search knowledge sources for grounding (RAG) / run an action / branch to a topic → compose the reply and return it via the channel. Classic topics offer an alternate path that branches directly on trigger phrases." : "ユーザー発話 → 生成オーケストレーションがLLMで意図を判断 → 知識ソースを検索しグラウンディング(RAG)／アクションを実行／トピックへ分岐 → 応答を生成しチャネルへ返す、という流れ。クラシックトピックはトリガーフレーズで直接分岐する代替経路。" },{ h: en ? "The RAG pipeline" : "RAGのパイプライン", b: en ? "Ingest documents → convert them to embeddings → store them in a vector index → convert the user's question to an embedding too and run a similarity search → include the retrieved passages in the prompt sent to the LLM → generate an answer grounded in that evidence." : "文書を取り込み → 埋め込み(Embeddings)に変換 → ベクトルインデックスに格納 → ユーザーの質問も埋め込みに変換し類似度検索 → 見つかった関連箇所をプロンプトに含めてLLMへ渡す → 根拠付きの回答を生成。" },{ h: en ? "Model selection and cost in AI Hub" : "AI Hubでのモデル選択とコスト", b: en ? "Pick a foundation model from the model catalog (weighing task complexity, latency, and cost) → build it as a prompt or custom model → consume it from apps/flows/agents → billed as AI Builder credits in apps/flows (Copilot Credits once those run out) and as Copilot Credits in agents → track and optimize via consumption monitoring." : "モデルカタログから基盤モデルを選択(タスクの複雑さ・レイテンシ・コストで判断) → プロンプト/カスタムモデルとして構築 → アプリ/フロー/エージェントから消費 → アプリ/フローはAI Builderクレジット（尽きたらCopilotクレジット）、エージェントはCopilotクレジットで課金 → 消費状況の監視で追跡・最適化。" },{ h: en ? "Agents, tools, and multi-agent setups" : "エージェント／ツール／マルチエージェント", b: en ? "A single agent can call actions (connectors/flows) directly as tools; you can also 'add another, more specialized agent as a tool,' letting a parent agent's generative orchestration delegate work to the right child agent in a multi-agent setup." : "1つのエージェントはアクション(コネクタ・フロー)を直接ツールとして呼べる／さらに専門化した別のエージェントを『ツールとして追加』し、親エージェントが生成オーケストレーションで適切な子エージェントに処理を委任するマルチエージェント構成も組める。" },{ h: en ? "Guardrails for generative AI (safety & governance)" : "生成AIのガードレール(安全・ガバナンス)", b: en ? "Content moderation blocks harmful input/output / DLP policy prevents connectors and data from mixing / tenant settings and Copilot Studio governance control who can build and publish / audit logs and data residency ensure traceability and data location." : "コンテンツモデレーションで入出力の有害コンテンツを防止 ／ DLPポリシーでコネクタ・データの混在を防止 ／ テナント設定・Copilot Studioガバナンスで作成・公開範囲を制御 ／ 監査ログとデータレジデンシーで追跡性とデータ所在を担保。" },{ h: en ? "The deployment & monitoring lifecycle" : "デプロイと監視のライフサイクル", b: en ? "Build the agent/app/flow in dev and verify with the test chat pane → promote it across environments as a solution (pipeline or manual transport) → publish it out to channels → keep watching operation and cost with Copilot Studio analytics, Monitor, and consumption monitoring." : "開発環境でエージェント/アプリ/フローを構築・テストチャット確認 → ソリューションとして環境間展開(パイプライン/手動移送) → 発行(Publish)してチャネルへ配信 → Copilot Studio分析・Monitor・消費状況の監視で稼働とコストを継続観察。" }];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       {CERT_FLOWS["AB-410"] ? <FlowSection flows={CERT_FLOWS["AB-410"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
       <div style={{ fontSize: 14, fontWeight: 800, color: C.deep, marginBottom: 10 }}>{en ? "Domain weights" : "ドメイン比率"}</div>
       <div style={{ background: "#fff", border: `1px solid ${C.mid}`, borderRadius: 12, padding: 16, marginBottom: 16 }}>

@@ -42,7 +42,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -76,7 +76,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -1058,7 +1058,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1441,7 +1441,6 @@ function Diagrams({ lang, t }) {
   return (
     <div>
       {CERT_FLOWS["GH-300"] ? <FlowSection flows={CERT_FLOWS["GH-300"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       <Section id="weights" cat={t.diagCat.concept} title={en ? "Exam weight by domain" : "ドメインの出題比率"}><DomainBars lang={lang} /><DomainDrillPanel domains={DOMAINS} lang={typeof lang === "undefined" ? "" : lang} sets={typeof DOMAIN_SETS !== "undefined" ? DOMAIN_SETS : (typeof SAA_DOMAIN_SETS !== "undefined" ? SAA_DOMAIN_SETS : null)} /></Section>
       <Section id="map" cat={t.diagCat.hier} title={en ? "Copilot capability map (expandable tree)" : "Copilot 能力マップ（展開ツリー）"}><InteractiveTree data={en ? CS_TREE_EN : CS_TREE} /></Section>
       <Section id="lifecycle" cat={t.diagCat.flow} title={en ? "Code suggestion lifecycle" : "コード候補のライフサイクル"}><Flow steps={lifecycle} /></Section>

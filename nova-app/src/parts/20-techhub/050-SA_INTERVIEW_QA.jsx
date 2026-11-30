@@ -220,8 +220,8 @@ function ArchDiagram({ diagram, selected, onSelect, positions, onDrag, lang, con
       <div style={{ fontSize: 10.5, color: C.dim, marginTop: 6, lineHeight: 1.6, minHeight: 28 }}>
         {hoverRole
           ? <span><span style={{ color: C.teal }}>{nodeName(hoverNode)}</span>：{hoverRole}</span>
-          : (en ? "Arrows show which component calls which. Hover a node for its role, click for details. Use focus mode to keep only what it touches, number the flow for the order, and ＋ / drag to enlarge and move."
-                : "矢印は「どこがどこを呼ぶか」の向きです。ノードに触れると役割、クリックで詳細が出ます。「関連だけ強調」で周辺だけに絞り、「流れに番号」で処理順が出ます。＋で拡大・ドラッグで移動できます。")}
+          : (en ? "Arrows show which component calls which. Use focus mode to keep only what it touches, number the flow for the order."
+                : "矢印は「どこがどこを呼ぶか」の向きです。「関連だけ強調」で周辺だけに絞り、「流れに番号」で処理順が出ます。")}
       </div>
     </div>
   );
@@ -232,7 +232,7 @@ function EvidenceLinks({ refs }) {
   if (!refs || refs.length === 0) return null;
   return (
     <div style={{ marginTop: 12, borderTop: `1px solid ${C.line}`, paddingTop: 10 }}>
-      <div style={{ fontSize: 10.5, color: C.teal, letterSpacing: ".15em", marginBottom: 6 }}>出典・一次情報（クリックで開く）</div>
+      <div style={{ fontSize: 10.5, color: C.teal, letterSpacing: ".15em", marginBottom: 6 }}>出典・一次情報</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
         {refs.map((rk) => {
           const src = SOURCES[rk];
@@ -1668,7 +1668,7 @@ function McqView() {
           if (rs.length <= 1) return null;
           return (
             <>
-              <div style={{ fontSize: 11, color: C.gold, marginTop: 12, marginBottom: 6 }}>{lang === "en" ? "Range — tap to start (shorter sessions)" : "出題範囲を押すと開始（1回分を短く区切る）"}</div>
+              <div style={{ fontSize: 11, color: C.gold, marginTop: 12, marginBottom: 6 }}>{lang === "en" ? "Range (shorter sessions)" : "出題範囲（1回分を短く区切る）"}</div>
               <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                 <button className="gh-btn" onClick={() => choosePart("all")}
                         style={{ ...(part === "all" ? { background: C.wine, borderColor: C.wine, color: "#fff", fontWeight: 700 } : {}) }}>
@@ -2080,7 +2080,7 @@ let AI_PENDING = { system: "", messages: [] };
 async function callClaude(system, messages, opts) {
   AI_PENDING = { system, messages };
   const key = aiKeyRead();
-  if (!key && opts && opts.quiet) throw new Error(aiEn() ? "AI is not connected (press retry to use Claude)" : "AI 未接続（再試行を押すと Claude で続けられます）");
+  if (!key && opts && opts.quiet) throw new Error(aiEn() ? "AI is not connected" : "AI 未接続");
   if (key) {
     if (opts && opts.quiet) return callClaudeApi(key, system, messages);
     try { return await callClaudeApi(key, system, messages); }
@@ -5499,7 +5499,7 @@ function DiagByCloud() {
           );
         })}
       </div>
-      <p style={{ fontSize: 13, color: "var(--color-text-tertiary)", margin: "0 0 14px" }}>{cloud} — {cdT(en, d.tag)}{en ? " / Tap a card to see what each service does" : "　／　カードをタップすると各サービスの説明が開きます"}</p>
+      <p style={{ fontSize: 13, color: "var(--color-text-tertiary)", margin: "0 0 14px" }}>{cloud} — {cdT(en, d.tag)}</p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: 10 }}>
         {cats.map(([cat, services]) => {
           const open = openCat === cat;
@@ -5552,7 +5552,7 @@ function DiagByFeature() {
           );
         })}
       </div>
-      <p style={{ fontSize: 13, color: "var(--color-text-tertiary)", margin: "0 0 14px" }}>{en ? <>Comparing “{cdT(en, feat)}” across the four providers / Tap a card to see what each service does</> : <>「{feat}」を4社で横並び比較　／　カードをタップすると各サービスの説明が開きます</>}</p>
+      <p style={{ fontSize: 13, color: "var(--color-text-tertiary)", margin: "0 0 14px" }}>{en ? <>Comparing “{cdT(en, feat)}” across the four providers</> : <>「{feat}」を4社で横並び比較</>}</p>
 
       {/* 4社カード（横並び） */}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", gap: 10 }}>
@@ -6385,7 +6385,7 @@ function IxAZ() {
   const serviceUp = aliveCount > 0;
   return (
     <div>
-      <h3 style={{ fontSize: 16, fontWeight: 500, margin: "0 0 10px", color: BLUE.deep }}>{en ? "⑧ Region / AZ " : "⑧ リージョン / AZ "}<span style={{ fontSize: 12, color: "var(--color-text-tertiary)", fontWeight: 400 }}>{en ? "(tap an AZ to cause an outage)" : "（AZをタップして障害を起こしてみる）"}</span></h3>
+      <h3 style={{ fontSize: 16, fontWeight: 500, margin: "0 0 10px", color: BLUE.deep }}>{en ? "⑧ Region / AZ " : "⑧ リージョン / AZ "}</h3>
       <div style={{ display: "flex", gap: 8, marginBottom: 14, flexWrap: "wrap" }}>
         {[[en ? "Single AZ" : "単一AZ", false], [en ? "Multi-AZ" : "マルチAZ", true]].map(([name, v]) => {
           const on = v === multiAZ;
@@ -6946,7 +6946,7 @@ function IxDiff() {
   const order = [["AWS", "#BA7517", "#FAEEDA", "#854F0B"], ["Azure", "#185FA5", "#E6F1FB", "#0C447C"], ["GCP", "#3B6D11", "#EAF3DE", "#27500A"], ["OCI", "#A32D2D", "#FCEBEB", "#791F1F"]];
   return (
     <div>
-      <h3 style={{ fontSize: 16, fontWeight: 500, margin: "0 0 10px", color: BLUE.deep }}>{en ? "⑱ Provider differences at a glance " : "⑱ 4社の違い早見 "}<span style={{ fontSize: 12, color: "var(--color-text-tertiary)", fontWeight: 400 }}>{en ? "(pick a topic to see the four providers side by side)" : "（テーマを選ぶと4社の差が並ぶ）"}</span></h3>
+      <h3 style={{ fontSize: 16, fontWeight: 500, margin: "0 0 10px", color: BLUE.deep }}>{en ? "⑱ Provider differences at a glance " : "⑱ 4社の違い早見 "}</h3>
       <div style={{ display: "flex", gap: 6, marginBottom: 14, flexWrap: "wrap" }}>
         {topics.map((t) => {
           const on = t === topic;
@@ -10911,7 +10911,6 @@ function TabDojo() {
               {drill ? t(dlang, "oral_off") : t(dlang, "oral_on")}
             </button>
           </div>
-          <div style={{ fontSize: 11, color: C.dim, marginBottom: 8 }}>{t(dlang, "dg_draghint")}</div>
           <Card>
             <div style={{ fontSize: 12, color: C.muted, marginBottom: 8 }}>{dlang === "en" ? (d.subEn || d.sub) : d.sub}</div>
             <ArchDiagram diagram={d} selected={sel} positions={layouts[key]} onDrag={dragNode} lang={dlang} controls

@@ -626,7 +626,7 @@ function HomePanel({goto}){
       <div style={{background:"#fff",borderRadius:16,padding:"18px 20px",marginBottom:16,boxShadow:"0 2px 12px rgba(0,0,0,.06)"}}>
         <div style={{fontSize:15,fontWeight:800,color:"#2b2b2b",marginBottom:6}}>{tx("語学学習ダッシュボード","Language learning dashboard")}</div>
         <div style={{fontSize:12.5,color:"#666",lineHeight:1.6}}>
-          {tx("3言語×4セクションの進捗を一目で確認できます。カードをタップすると該当セクションへ移動します。","See your progress across the 3 languages at a glance. Tap a card to open that section.")}
+          {tx("3言語×4セクションの進捗を一目で確認できます。","See your progress across the 3 languages at a glance.")}
         </div>
       </div>
 
@@ -1390,9 +1390,8 @@ function ComparePanel({lang,voicePrefs}){
     <div>
       <div style={{background:"#fff",borderRadius:14,padding:"14px 18px",marginBottom:16,
         boxShadow:"0 2px 10px rgba(0,0,0,.05)",fontSize:13,lineHeight:1.7,color:"#444"}}>
-        {UI_EN ? <>Compare Spanish, German and French side by side, grouped by part of speech and topic. Tap a heading to open or close it. Tap a word to hear it (the selected language, <b style={{color:LANGS[lang].primary}}>{LANGS[lang].nameEn}</b>, is highlighted). Meanings are given in Japanese.</> : <>
-        品詞・種別ごとにスペイン語・ドイツ語・フランス語を横並びで比較できます。見出しをタップすると開閉します。
-        単語の🔊で発音を確認できます（選択中の <b style={{color:LANGS[lang].primary}}>{LANGS[lang].name}</b> は強調表示）。
+        {UI_EN ? <>Compare Spanish, German and French side by side, grouped by part of speech and topic. The selected language, <b style={{color:LANGS[lang].primary}}>{LANGS[lang].nameEn}</b>, is highlighted. Meanings are given in Japanese.</> : <>
+        品詞・種別ごとにスペイン語・ドイツ語・フランス語を横並びで比較できます。選択中の <b style={{color:LANGS[lang].primary}}>{LANGS[lang].name}</b> は強調表示します。
         </>}
       </div>
 
@@ -1469,9 +1468,6 @@ function ComparePanel({lang,voicePrefs}){
         })}
       </div>
 
-      <div style={{marginTop:18,fontSize:11,opacity:.5,textAlign:"center",lineHeight:1.7}}>
-        {quizMode? tx("🔒をタップすると答えが表示されます（発音も流れます）。","Tap 🔒 to reveal the answer (and hear it)."):tx("表内の単語をタップすると発音を確認できます（対応ブラウザのみ）。","Tap a word in the table to hear it (supported browsers only).")}
-      </div>
     </div>
   );
 }

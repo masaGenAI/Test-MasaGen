@@ -82,7 +82,7 @@
       if (dg.layout === "box" && (!dg.left || !dg.right) && Array.isArray(dg.nodes)) dg.layout = "flow";
       // the engine unconditionally reads dg.sub.ja — guarantee it exists
       if (!(dg.sub && typeof dg.sub === "object" && "ja" in dg.sub)) {
-        dg.sub = { ja: "各要素をタップで詳細を表示", en: "Tap each item to expand details" };
+        dg.sub = { ja: "", en: "" };
       }
       // avoid blank expand panels: converted nodes with no desc fall back to their label
       if (Array.isArray(dg.nodes)) dg.nodes.forEach(function (n) {

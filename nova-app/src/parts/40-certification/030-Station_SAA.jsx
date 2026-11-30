@@ -43,7 +43,7 @@ const T = {
     wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     questionNo: (n, tt) => `第${n}問 / ${tt}`,
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。",
+    diagIntro: "",
     compareSearch: "比較表を検索...", compareIntro: "サービスの違いを表で整理。検索でフィルタできます。",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...", multiSelect: (n) => `${n}つ選べ`, scoreBtn: "採点する",
@@ -74,7 +74,7 @@ const T = {
     wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     questionNo: (n, tt) => `Q${n} / ${tt}`,
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge.",
+    diagIntro: "",
     compareSearch: "Search comparison tables...", compareIntro: "Service differences laid out in tables. Filter with search.",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...", multiSelect: (n) => `Choose ${n}`, scoreBtn: "Score",
@@ -1174,7 +1174,6 @@ function Diagrams({ lang, t }) {
   );
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#7b6d62", marginBottom: 10 }}>{t.diagIntro}</div>
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 14 }}>
         {CATS.map(([k, label]) => (
           <button key={k} onClick={() => setCat(k)}
@@ -1417,7 +1416,7 @@ function DefenseLayers({ lang }) {
   ];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#6b5d52", marginBottom: 10 }}>{en ? "Outer to inner: each layer backs up the others. Tap a layer." : "外側から内側へ、各層が互いを補完。層をタップ。"}</div>
+      <div style={{ fontSize: 12, color: "#6b5d52", marginBottom: 10 }}>{en ? "Outer to inner: each layer backs up the others." : "外側から内側へ、各層が互いを補完。"}</div>
       {layers.map(([label, hue, desc], i) => (
         <div key={i} onClick={() => setSel(sel === i ? null : i)}
           style={{ marginBottom: 6, marginLeft: i * 14, marginRight: i * 14, background: hue, color: nvInk("#ffffff", hue), borderRadius: 10, padding: "12px 14px", cursor: "pointer", textAlign: "center", boxShadow: sel === i ? "0 0 0 3px rgba(255,153,0,.4)" : "none" }}>
@@ -1726,7 +1725,7 @@ function CachingLayers({ lang }) {
   ];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#6b5d52", marginBottom: 10 }}>{en ? "Closer to the user = faster & cheaper to serve. Tap a layer." : "利用者に近いほど高速・低コスト。層をタップ。"}</div>
+      <div style={{ fontSize: 12, color: "#6b5d52", marginBottom: 10 }}>{en ? "Closer to the user = faster & cheaper to serve." : "利用者に近いほど高速・低コスト。"}</div>
       {layers.map(([label, hue, desc], i) => (
         <div key={i} onClick={() => setSel(sel === i ? null : i)}
           style={{ marginBottom: 6, marginLeft: i * 16, background: hue, color: nvInk("#ffffff", hue), borderRadius: 10, padding: "11px 14px", cursor: "pointer", boxShadow: sel === i ? "0 0 0 3px rgba(255,153,0,.4)" : "none" }}>

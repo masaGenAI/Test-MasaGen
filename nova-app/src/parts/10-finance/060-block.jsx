@@ -44424,7 +44424,7 @@
           en: "Taxonomy of costing methods"
         },
         sub: {
-          ja: "生産形態・目的で使い分ける。タップで確認。",
+          ja: "生産形態・目的で使い分ける。",
           en: "Chosen by production type and purpose."
         },
         container: {
@@ -44771,7 +44771,7 @@
           en: "Steps to consolidate"
         },
         sub: {
-          ja: "単純合算から相殺・消去へ。タップで確認。",
+          ja: "単純合算から相殺・消去へ。",
           en: "From simple sum to eliminations."
         },
         container: {

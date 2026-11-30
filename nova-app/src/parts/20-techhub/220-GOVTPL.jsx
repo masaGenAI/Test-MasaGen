@@ -108,7 +108,7 @@ function GovRegTimeline({ en, list, sel, onPick }) {
     <div style={DGM_WRAP}>
       <GvLegend en={en} items={[[GV_COL.law, L(GV_BIND_L.law)], [GV_COL.gov, L(GV_BIND_L.gov)], [GV_COL.soft, L(GV_BIND_L.soft)], [C.muted, en ? "hollow = scheduled (after today)" : "白抜き＝予定（今日より後）", true]]} />
       <div style={{ minHeight: 34, fontSize: 12, color: C.muted, lineHeight: 1.5, marginBottom: 4 }}>
-        {info && info.ev ? <><span style={{ fontFamily: "ui-monospace,monospace", color: govDay(info.d) > today ? C.gold : C.teal }}>{info.d}</span>　<b style={{ color: C.text }}>{L(info.x.short || info.x.name)}</b>：{L(info.ev)}{govDay(info.d) > today ? (en ? " (scheduled)" : "（予定）") : ""}</> : (en ? "Hover or tap a point to read it; tap to open the entry below." : "点に合わせると内容が出る。押すと下に詳細を開く。")}
+        {info && info.ev ? <><span style={{ fontFamily: "ui-monospace,monospace", color: govDay(info.d) > today ? C.gold : C.teal }}>{info.d}</span>　<b style={{ color: C.text }}>{L(info.x.short || info.x.name)}</b>：{L(info.ev)}{govDay(info.d) > today ? (en ? " (scheduled)" : "（予定）") : ""}</> : null}
       </div>
       <div className="gh-figscroll">
         <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={en ? "Timeline of AI regulations by jurisdiction" : "法域ごとのAI規制の年表"} style={{ display: "block" }}>
@@ -143,7 +143,7 @@ function GovRegCompare({ en, onPick }) {
   const byId = (id) => GOVREG_ITEMS.find((x) => x.id === id);
   return (
     <div>
-      <GV_SUB>{en ? "Eight jurisdictions side by side. Each cell is drawn only from the entries on this map; tap a cell to see which entries it rests on." : "8つの法域を横に並べた。各マスはこの地図の項目だけから書いた。マスを押すと、根拠の項目が出る。"}</GV_SUB>
+      <GV_SUB>{en ? "Eight jurisdictions side by side. Each cell is drawn only from the entries on this map." : "8つの法域を横に並べた。各マスはこの地図の項目だけから書いた。"}</GV_SUB>
       <div className="gh-figscroll">
         <div style={{ minWidth: 980, display: "grid", gridTemplateColumns: `130px repeat(${R.cols.length},minmax(0,1fr))`, gap: 3 }}>
           <div />
@@ -243,7 +243,7 @@ function GovRegMap({ en, deep }) {
     <div ref={side} className={view === "map" ? "gv-side" : undefined}>
       {cur ? (
         <>
-          {!sel ? <div style={{ fontSize: 10.5, color: C.dim, margin: "2px 0 -4px" }}>{en ? "Preview — click to pin" : "プレビュー（押すと固定）"}</div> : (
+          {!sel ? <div style={{ fontSize: 10.5, color: C.dim, margin: "2px 0 -4px" }}>{en ? "Preview" : "プレビュー"}</div> : (
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: -6 }}>
               <span style={{ fontSize: 10.5, color: C.gold }}>{en ? "Pinned" : "固定中"}</span>
               <button className="gh-btn" onClick={() => setSel(null)} style={{ fontSize: 11, padding: "2px 9px" }}>{en ? "Close ×" : "閉じる ×"}</button>
@@ -251,7 +251,7 @@ function GovRegMap({ en, deep }) {
           )}
           <GovRegDetail x={cur} en={en} />
         </>
-      ) : <div style={{ ...DGM_HINT, textAlign: "left", marginTop: 4 }}>{en ? "Hover over an entry for a preview; click to pin it here with its sources." : "項目にカーソルを当てると中身を先に見られる。押すとここに固定し、出典も出る。"}</div>}
+      ) : null}
     </div>
   );
   return (
@@ -350,7 +350,7 @@ function GovIndustry({ en, onMode, onTab, deep }) {
   return (
     <div>
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.75, marginBottom: 10 }}>
-        {en ? "What each industry must check before and while using AI. The heat map shows where each industry's rules concentrate; pick a cell to highlight those rules. Rules that don't mention AI are marked as applications." : "業界ごとに、AIを入れる前と使っている間に確かめる規定。下の表は、業界ごとに規定がどのテーマに集まっているか（濃いほど多い）。マスを押すと、その規定が光る。AIに直接触れていない規定は「当てはめ」と明記。"}
+        {en ? "What each industry must check before and while using AI. The heat map shows where each industry's rules concentrate. Rules that don't mention AI are marked as applications." : "業界ごとに、AIを入れる前と使っている間に確かめる規定。下の表は、業界ごとに規定がどのテーマに集まっているか（濃いほど多い）。AIに直接触れていない規定は「当てはめ」と明記。"}
       </div>
       <div style={{ background: C.surface2, borderRadius: 10, padding: "9px 12px", marginBottom: 10 }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: C.text, marginBottom: 2 }}>{en ? "Check in every industry first" : "業界を問わず、まず確かめる横断ルール"}</div>
@@ -361,7 +361,6 @@ function GovIndustry({ en, onMode, onTab, deep }) {
         {base ? <GovRegDetail x={base} en={en} /> : null}
       </div>
       <GV_H>{en ? `Where the rules concentrate: ${GOVIND.length} industries × themes (number of rules)` : `規定が集まるテーマ：${GOVIND.length}業界 × テーマ（規定の数）`}</GV_H>
-      <GV_SUB>{en ? "Pick an industry name to open its map, or a cell to highlight those rules." : "業界名を押すとその業界の地図が開く。マスを押すと、そのテーマの規定が光る。"}</GV_SUB>
       <div className="gh-figscroll">
         <div style={{ minWidth: 760, display: "grid", gridTemplateColumns: `150px repeat(${GOVIND_TH.length},minmax(0,1fr))`, gap: 3 }}>
           <div style={{ position: "sticky", left: 0, zIndex: 1, background: C.bg }} />
@@ -383,7 +382,7 @@ function GovIndustry({ en, onMode, onTab, deep }) {
         <span>{en ? "Rules per cell:" : "1マスの規定の数："}</span>
         <span style={{ display: "inline-flex", alignItems: "center", gap: 4 }}><span style={{ width: 16, height: 12, borderRadius: 3, background: C.surface, border: `1px solid ${C.line}` }} />0</span>
         {bands.map(([col, l]) => <span key={l} style={{ display: "inline-flex", alignItems: "center", gap: 4 }}><span style={{ width: 16, height: 12, borderRadius: 3, background: col }} />{l}</span>)}
-        <span style={{ color: C.dim }}>{sortT ? (en ? "Sorted by the marked theme — click it again for the original order." : "▼のテーマの多い順。もう一度押すと元の順。") : (en ? "Click a theme to sort industries by it." : "テーマ名を押すと、その規定が多い順に並ぶ。")}</span>
+        <span style={{ color: C.dim }}>{sortT ? (en ? "Sorted by the marked theme." : "▼のテーマの多い順。") : null}</span>
       </div>
       {hv && hvInd ? (
         <div role="tooltip" style={{ position: "fixed", zIndex: 50, pointerEvents: "none", top: Math.max(8, Math.min(hv.y, (typeof window !== "undefined" ? window.innerHeight : 800) - 220)), ...(hv.x + 300 < (typeof window !== "undefined" ? window.innerWidth : 1200) ? { left: hv.x + 8 } : { left: Math.max(8, hv.l - 298) }), width: 290, background: C.surface2, border: `1px solid ${C.gold}`, borderRadius: 8, padding: "8px 10px", boxShadow: "0 6px 20px rgba(0,0,0,.45)" }}>
@@ -391,7 +390,7 @@ function GovIndustry({ en, onMode, onTab, deep }) {
           <div style={{ fontSize: 11, color: C.gold, margin: "2px 0 4px" }}>{en ? `${hvRules.length} rules` : `${hvRules.length}件の規定`}</div>
           {hvRules.slice(0, 6).map((r, i) => <div key={i} style={{ fontSize: 11, color: C.muted, lineHeight: 1.5 }}>・{cut(r)}</div>)}
           {hvRules.length > 6 ? <div style={{ fontSize: 10.5, color: C.dim }}>{en ? `+${hvRules.length - 6} more` : `ほか${hvRules.length - 6}件`}</div> : null}
-          {hvRules.length ? <div style={{ fontSize: 10.5, color: C.dim, marginTop: 4 }}>{en ? "Click to highlight them in the map below" : "押すと、下の地図でこの規定が光る"}</div> : null}
+          
         </div>
       ) : null}
       <GV_H>{en ? `${L([d.ind, d.ind_en])}: the map of rules` : `${d.ind}：規定の地図`}{th ? <span style={{ fontSize: 11, color: C.gold, marginLeft: 8 }}>{en ? "highlight: " : "強調："}{L(GOVIND_TH.find((x) => x[0] === th).slice(1))}<button onClick={() => setTh(null)} style={{ marginLeft: 6, background: "transparent", border: `1px solid ${C.line}`, color: C.muted, borderRadius: 6, fontSize: 10.5, cursor: "pointer" }}>{en ? "clear" : "解除"}</button></span> : null}</GV_H>
@@ -423,7 +422,7 @@ function GovIndustry({ en, onMode, onTab, deep }) {
           {cur.note ? <div style={{ fontSize: 11, color: C.gold, marginTop: 4 }}>{L(cur.note)}</div> : null}
           <GovSrc src={cur.src} en={en} />
         </div>
-      ) : <div style={DGM_HINT}>{en ? "Pick a rule to see where it bites for AI." : "規定を押すと、AIで見る点と出典が開く。"}</div>}
+      ) : null}
       {(d.watch || []).length ? (
         <>
           <GV_H>{en ? "Watch points for AI in this industry" : "この業界でAIに特に気を付けること"}</GV_H>
@@ -531,7 +530,7 @@ function GovLowCode({ en }) {
           {cur.where ? <div style={{ fontSize: 11, color: C.dim, marginTop: 3 }}>{en ? "Where: " : "設定する場所："}{L(cur.where)}</div> : null}
           <GovSrc src={cur.src ? [].concat(cur.src) : null} en={en} />
         </div>
-      ) : <div style={DGM_HINT}>{en ? "Pick a control to see what it does and where to set it." : "統制を押すと、できることと設定する場所が開く。"}</div>}
+      ) : null}
       <GV_H>{en ? "5. Why controls are needed" : "5. なぜ統制が要るか"}</GV_H>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))", gap: 6 }}>
         {GOVLC.risks.map((x, i) => {
@@ -631,7 +630,7 @@ function GovKit({ en, tab0 }) {
             {K.inv.flow.map((x, i) => <button key={i} onClick={() => setInv(inv === i ? null : i)} style={{ background: inv === i ? C.teal : C.surface, color: inv === i ? C.bg : C.text, border: `1px solid ${inv === i ? C.teal : C.line}`, borderRadius: 99, padding: "3px 10px", fontSize: 11.5, cursor: "pointer" }}>{L(x.s)}</button>)}
           </div>
         </div>
-        {inv != null ? <div style={{ ...DGM_DETAIL, borderLeftColor: C.teal }}><b style={{ color: C.text }}>{L(K.inv.flow[inv].s)}</b><div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{L(K.inv.flow[inv].d)}</div></div> : <div style={DGM_HINT}>{en ? "Tap a step to read it." : "段階を押すと内容が出る。"}</div>}
+        {inv != null ? <div style={{ ...DGM_DETAIL, borderLeftColor: C.teal }}><b style={{ color: C.text }}>{L(K.inv.flow[inv].s)}</b><div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{L(K.inv.flow[inv].d)}</div></div> : null}
         <GV_H>{en ? `One row of the register (${K.inv.fields.length} fields)` : `台帳の1行（${K.inv.fields.length}項目）`}</GV_H>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,190px),1fr))", gap: 1, background: C.line, border: `1px solid ${C.line}`, borderRadius: 9, overflow: "hidden" }}>
           {K.inv.fields.map((x, i) => (
@@ -788,7 +787,7 @@ function GovUseCase({ en, deep, go, onIncident, onTab }) {
           const ri = (n, j) => (n === 0 ? -1 : Math.min(GV_RAMP.length - 1, Math.floor((n / mx[j]) * GV_RAMP.length - 1e-9)));
           return (
             <div role="group" aria-label={en ? "Use cases at a glance" : "ユースケースの一覧"} style={{ minWidth: 540, display: "grid", gridTemplateColumns: `minmax(170px,1.6fr) repeat(${heads.length},minmax(56px,1fr))`, gap: 3 }}>
-              <div style={{ fontSize: 10.5, color: C.dim, alignSelf: "end", paddingBottom: 3 }}>{en ? "Pick a row" : "行を押して選ぶ"}</div>
+              <div style={{ fontSize: 10.5, color: C.dim, alignSelf: "end", paddingBottom: 3 }}></div>
               {heads.map((h) => <div key={h} style={{ fontSize: 10.5, fontWeight: 800, color: C.muted, textAlign: "center", alignSelf: "end", paddingBottom: 3, borderBottom: `2px solid ${C.line}` }}>{h}</div>)}
               {ov.map((o) => {
                 const on = o.key === k, hv = hov === o.key;
@@ -814,7 +813,7 @@ function GovUseCase({ en, deep, go, onIncident, onTab }) {
       <GvKpi items={[[regs.length, en ? "cross-sector rules" : "横断の規制・指針", C.wine], [nRules, en ? "industry rules" : "業界の規定", C.teal], [inc.length, en ? "real incidents" : "実際の事例", C.gold], [scen.length, en ? "scenarios" : "シナリオ", C.teal], [qs.length, en ? "drill questions" : "判定演習の問題", C.gold]]} />
 
       <GV_H>{en ? "Cross-sector laws and guidelines" : "横断の規制・指針"}</GV_H>
-      <GV_SUB>{en ? "The line shown is the part of the checked summary that bears on this use case. Pick one for the full entry and sources." : "表示している1行は、検証済みの要約のうち、この使い方に関わる部分。押すと全体と出典が開く。"}</GV_SUB>
+      <GV_SUB>{en ? "The line shown is the part of the checked summary that bears on this use case." : "表示している1行は、検証済みの要約のうち、この使い方に関わる部分。"}</GV_SUB>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: 6 }}>
         {regs.map((o) => {
           const on = reg === o.key;
@@ -831,7 +830,7 @@ function GovUseCase({ en, deep, go, onIncident, onTab }) {
       {groups.length ? (
         <>
           <GV_H>{en ? `Industry rules (${nRules})` : `業界の規定（${nRules}件）`}</GV_H>
-          <GV_SUB>{en ? "Grouped by industry. Pick a rule for what to check and its sources." : "業界ごとに並べた。規定を押すと、AIで見る点と出典が開く。"}</GV_SUB>
+          <GV_SUB>{en ? "Grouped by industry." : "業界ごとに並べた。"}</GV_SUB>
           {groups.map((g) => (
             <div key={g.d.key} style={{ marginBottom: 8 }}>
               <div style={{ fontSize: 11.5, fontWeight: 800, color: C.teal, marginBottom: 4 }}>{L([g.d.ind, g.d.ind_en])}</div>
@@ -1485,7 +1484,7 @@ ${dec.length ? "<table><tr><th>" + esc(en ? "Decision" : "事項") + "</th><th>"
           {bars.length ? (
             <>
               <GV_H>{en ? "Coverage by area" : "領域ごとの充足度"}</GV_H>
-              <GV_SUB>{en ? "Industry rules count under each of their themes. Click an area name or a coloured part to list those rules below." : "業界の規定は、付いているテーマごとに数える。領域名や色の部分を押すと、下の一覧をその規定に絞る。"}</GV_SUB>
+              <GV_SUB>{en ? "Industry rules count under each of their themes." : "業界の規定は、付いているテーマごとに数える。"}</GV_SUB>
               <GvLegend en={en} items={[[C.teal, stL("done")], [C.gold, stL("part")], [C.wine, stL("todo")], [C.line, stL("")], [C.dim, stL("na")]]} />
               <div style={{ display: "grid", gridTemplateColumns: "minmax(110px,190px) minmax(0,1fr) 44px", gap: "4px 8px", alignItems: "center", marginBottom: 6 }}>
                 {bars.map(([label, list]) => <React.Fragment key={label}><button onClick={() => pickFocus(label, null)} title={en ? "List the rules in this area" : "この領域の規定を一覧で見る"} style={{ fontSize: 11.5, color: focus && focus.a === label ? C.gold : C.muted, background: "transparent", border: "none", padding: 0, textAlign: "left", cursor: "pointer" }}>{label}<span style={{ color: C.dim }}>（{list.length}）</span></button><Bar list={list} label={label} /><div style={{ fontSize: 11.5, color: C.text, textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{pct(list) == null ? "-" : pct(list) + "%"}</div></React.Fragment>)}
@@ -1516,7 +1515,7 @@ ${dec.length ? "<table><tr><th>" + esc(en ? "Decision" : "事項") + "</th><th>"
           <div style={{ fontSize: 11, color: C.wineInk, marginBottom: 10 }}>{en ? "Self-assessment, not audited. A learning summary, not legal advice — confirm at source." : "自己評価・未監査。学習用の整理で法的助言ではない。原典で確かめること。"}</div>
           {upcoming12.length ? (
             <div className="gov-noprint" style={{ marginBottom: 10 }}>
-              <div style={{ fontSize: 12, fontWeight: 800, color: C.text }}>{en ? "The next 12 months at a glance" : "これから12か月（一目で）"}<span style={{ fontSize: 10.5, color: C.dim, fontWeight: 500, marginLeft: 6 }}>{en ? "hover a point for the date and what happens" : "点にカーソルを当てると、日付と中身が出る"}</span></div>
+              <div style={{ fontSize: 12, fontWeight: 800, color: C.text }}>{en ? "The next 12 months at a glance" : "これから12か月（一目で）"}</div>
               <div className="gh-figscroll"><GovYearStrip en={en} today={today} list={upcoming12.map((u) => ({ d: u.d, label: L(u.x.short || u.x.name), ev: L(u.ev), col: GV_COL[govBind(u.x.kind)] }))} /></div>
             </div>
           ) : null}
@@ -1637,8 +1636,8 @@ function TabAiQuality() {
       <SectionTitle jp="AI出力品質 — 生成AIアウトプットの品質リスク" en="AI Output Quality — quality risks in generative AI output" />
       <div style={{ fontSize: 13, color: C.muted, lineHeight: 1.7, marginBottom: 12 }}>
         {en
-          ? "Research report (Japanese): what makes people read output as machine-made, where it comes from, and what firms should manage. Diagrams, tabs and sliders are interactive."
-          : "人が「AIっぽい」と感じる手がかりを、領域・原因・時間変化・事例・規制で整理し、企業が管理すべき対象まで落とし込んだ調査レポート。図やボタンを押すと詳細が開きます。"}
+          ? "Research report (Japanese): what makes people read output as machine-made, where it comes from, and what firms should manage."
+          : "人が「AIっぽい」と感じる手がかりを、領域・原因・時間変化・事例・規制で整理し、企業が管理すべき対象まで落とし込んだ調査レポート。"}
       </div>
       {st !== "ok" ? <NovaHubStatus state={st} file="ai-output-quality.html" name={en ? "the report" : "レポート"} onRetry={() => setAttempt((n) => n + 1)} /> : null}
       <iframe

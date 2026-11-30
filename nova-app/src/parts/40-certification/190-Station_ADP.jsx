@@ -45,7 +45,7 @@ const T = {
     reviewCount:(n)=>`復習問題：${n}問`, reviewStart:"復習を開始 →", reviewReset:"復習リストをリセット",
     reviewClearConfirm:"復習リストを空にしますか？", reviewMastered:"正解した問題は復習リストから外れます。",
     reviewDone:"復習完了！", reviewRemaining:(n)=>`残り${n}問`, backToReview:"復習トップへ",
-    diagIntro:"各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。",
+    diagIntro: "",
     confuseSearch:"混同ポイントを検索...", judgeAxis:"判断軸", noMatch:"該当なし", glossarySearch:"用語を検索...",
     cancel:"キャンセル", ok:"OK",
     renameNote:"名称の変更（2026年4月）：Cloud Composer は Managed Service for Apache Airflow、Dataproc は Managed Service for Apache Spark、Dataplex Universal Catalog は Knowledge Catalog に改称された（API・IAM の名前はそのまま）。このキットの問題・解説には旧称のものも残っているので、同じサービスとして読み替えること。試験の出題で使われる名称は、受験時点の公式の試験ガイドで確認する。",
@@ -76,7 +76,7 @@ const T = {
     reviewCount:(n)=>`Review questions: ${n}`, reviewStart:"Start review →", reviewReset:"Reset review list",
     reviewClearConfirm:"Clear the review list?", reviewMastered:"Questions you answer correctly leave the review list.",
     reviewDone:"Review complete!", reviewRemaining:(n)=>`${n} remaining`, backToReview:"Back to review",
-    diagIntro:"Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge.",
+    diagIntro: "",
     confuseSearch:"Search confusion points...", judgeAxis:"Key axis", noMatch:"No match", glossarySearch:"Search terms...",
     cancel:"Cancel", ok:"OK",
   },
@@ -1545,7 +1545,6 @@ const ADP_FIGS = [
 function Diagrams({ lang, t }) {
   return (
     <div>
-      <div style={{ fontSize: 11.5, color: "#5f6478", marginBottom: 10, lineHeight: 1.6 }}>{lang === "en" ? "Interactive diagrams — tap a node for details, drag / zoom the canvas, toggle layout, and press ▶ to step through. Terms in a node's explanation are listed with it — tap one for its meaning." : "インタラクティブ図解 — ノードをタップで詳細、キャンバスはドラッグ／ズーム可、レイアウト切替や ▶ の順再生にも対応。ノードの解説に出てくる用語は、押すと意味が出ます。"}</div>
       <FlowSection flows={ADP_FIGS} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} />
       <DiagramsInner lang={lang} t={t} />
     </div>
@@ -1564,12 +1563,11 @@ function DiagramsInner({ lang, t }) {
   );
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#6b7076", marginBottom: 10 }}>{t.diagIntro}</div>
       <Section id="domains" badge={lang==="en"?"Weights":"比率"} title={lang==="en"?"Exam weight by domain":"4ドメインの出題比率"}><DomainBars lang={lang} /><DomainDrillPanel domains={DOMAINS} lang={typeof lang === "undefined" ? "" : lang} sets={typeof DOMAIN_SETS !== "undefined" ? DOMAIN_SETS : (typeof SAA_DOMAIN_SETS !== "undefined" ? SAA_DOMAIN_SETS : null)} /></Section>
       <Section id="hierarchy" badge={lang==="en"?"Hierarchy":"階層"} title={lang==="en"?"Service map (expandable tree)":"サービス階層（展開ツリー）"}><InteractiveTree data={lang==="en"?SVC_TREE_EN:SVC_TREE} /></Section>
       <Section id="ladder" badge={lang==="en"?"Up/Down":"上下"} title={lang==="en"?"Storage class hierarchy by cost/access":"ストレージクラスの上下関係（コスト/頻度）"}><StorageLadder lang={lang} /></Section>
       <Section id="parallel" badge={lang==="en"?"Parallel":"並列"} title={lang==="en"?"Parallel transform tools (compare side by side)":"変換ツールの並列関係（横並び比較）"}><ParallelTools lang={lang} /></Section>
-      <Section id="flow" badge={lang==="en"?"Flow":"フロー"} title={lang==="en"?"Data lifecycle flow (tap each stage)":"データ ライフサイクルのフロー（各工程をタップ）"}><LifecycleFlow lang={lang} /></Section>
+      <Section id="flow" badge={lang==="en"?"Flow":"フロー"} title={lang==="en"?"Data lifecycle flow":"データ ライフサイクルのフロー"}><LifecycleFlow lang={lang} /></Section>
       <Section id="concept" badge={lang==="en"?"Concept":"概念"} title={lang==="en"?"Encryption key models (concept map)":"暗号鍵モデルの概念図"}><KeyConcept lang={lang} /></Section>
       <Section id="tree2" badge={lang==="en"?"Decision":"決定木"} title={lang==="en"?"Storage selection (decision tree)":"ストレージ選択の決定木"}><StorageTree lang={lang} /></Section>
     </div>
@@ -1685,7 +1683,7 @@ function StorageLadder({ lang }) {
   const [sel, setSel] = useState(null);
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5f6368", marginBottom: 10 }}>{en?"Top = hotter/pricier storage, bottom = colder/cheaper. Tap each.":"上＝高頻度・保存高、下＝低頻度・保存安。各段をタップ。"}</div>
+      <div style={{ fontSize: 12, color: "#5f6368", marginBottom: 10 }}>{en?"Top = hotter/pricier storage, bottom = colder/cheaper.":"上＝高頻度・保存高、下＝低頻度・保存安。"}</div>
       {items.map((it, i) => (
         <div key={i} onClick={() => setSel(sel === i ? null : i)} style={{ display: "flex", alignItems: "center", marginBottom: 6, cursor: "pointer", marginLeft: i * 18 }}>
           <div style={{ flex: 1, background: [C.primary, "#4285F4", "#5491F5", C.deep][i], color: nvInk("#ffffff", [C.primary, "#4285F4", "#5491F5", C.deep][i]), borderRadius: 9, padding: "10px 13px", border: sel === i ? `2px solid ${C.ink}` : "2px solid transparent" }}>
@@ -1715,7 +1713,7 @@ function ParallelTools({ lang }) {
   const [sel, setSel] = useState(null);
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5f6368", marginBottom: 10 }}>{en?"All four sit at the same layer (transform). Tap to compare.":"4つは同じ「変換」層に並列。タップで比較。"}</div>
+      <div style={{ fontSize: 12, color: "#5f6368", marginBottom: 10 }}>{en?"All four sit at the same layer (transform).":"4つは同じ「変換」層に並列。"}</div>
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
         {tools.map((tl, i) => (
           <div key={i} onClick={() => setSel(sel === i ? null : i)} style={{ background: sel === i ? C.deep : C.light, color: sel === i ? nvInk("#ffffff", C.deep) : C.ink, borderRadius: 10, padding: 12, cursor: "pointer", border: `1.5px solid ${C.mid}` }}>

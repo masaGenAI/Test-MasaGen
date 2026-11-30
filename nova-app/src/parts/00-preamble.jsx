@@ -1145,7 +1145,7 @@ function TermStrip({ text, terms, lang }) {
   return (
     <div style={{ marginTop: 10, borderTop: "1px dashed rgba(128,128,128,.35)", paddingTop: 8 }}>
       <div style={{ fontSize: 10.5, opacity: .7, marginBottom: 4 }}>
-        {en ? `Terms in this card (${found.length}) — tap for the definition` : `この解説に出てくる用語（${found.length}）　押すと意味が出ます`}
+        {en ? `Terms in this card (${found.length})` : `この解説に出てくる用語（${found.length}）`}
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
         {found.map((g) => (
@@ -1301,8 +1301,8 @@ function FigFrame({ children, id, lang, hint, terms, topic }) {
       {figTerms.length > 0 && (
         <div style={{ marginTop: 9 }}>
           <div style={{ fontSize: 10.5, opacity: .7, marginBottom: 4 }}>
-            {en ? `Terms in this figure (${figTerms.length}) — tap for the definition`
-                : `この図に出てくる用語（${figTerms.length}）　押すと意味が出ます`}
+            {en ? `Terms in this figure (${figTerms.length})`
+                : `この図に出てくる用語（${figTerms.length}）`}
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
             {figTerms.map((g) => (
@@ -1341,14 +1341,7 @@ function FigFrame({ children, id, lang, hint, terms, topic }) {
             <button onClick={() => { setSel(null); setDraft(""); }} style={btn(false)}>{en ? "Close" : "閉じる"}</button>
           </div>
         </div>
-      ) : (
-        <div style={{ marginTop: 8, fontSize: 10.5, opacity: .7, lineHeight: 1.6 }}>
-          {labels === 0
-            ? (hasSvg ? (en ? "Use ＋ to enlarge this figure on a small screen." : "狭い画面では＋で拡大して読めます。") : null)
-            : (hint || (en ? "Click any label to see its glossary definition, if there is one, and to add your own note."
-                           : "図の中の文字をクリックすると、用語集にあれば意味が出て、自分の説明メモも残せます。"))}
-        </div>
-      )}
+      ) : null}
 
       {showNotes && noteCount > 0 && (
         <div style={{ marginTop: 8, border: "1px solid rgba(128,128,128,.35)", borderRadius: 8, padding: "8px 11px" }}>
@@ -1563,11 +1556,8 @@ function FlowDiagram({ graph, lang, terms }) {
               <span style={{ fontSize: 13 }}>{ic}</span>{flowIconLabel(ic, en)}
             </span>
           ))}
-          <span style={{ fontSize: 10.5, color: "#64748b" }}>{en ? "🖱 hover to highlight · click for details" : "🖱 ホバーで強調 ・ クリックで詳細"}{terms ? (en ? " · terms explained" : " ・ 用語の意味も") : ""}</span>
-        </div>
-      ) : (
-        <div style={{ fontSize: 10.5, color: "#64748b", marginBottom: 8 }}>{en ? "🖱 hover to highlight · click for details · drag to pan" : "🖱 ホバーで強調 ・ クリックで詳細 ・ ドラッグで移動"}{terms ? (en ? " · terms explained" : " ・ 用語の意味も") : ""}</div>
-      )}
+                  </div>
+      ) : null}
       <div ref={scroller} style={{ overflow: "auto", border: "1px solid #e2e8f0", borderRadius: 12, background: "#fbfcfe", padding: 12 }}>
         <svg width={Math.round(lay.width * sc)} height={Math.round(lay.height * sc)} viewBox={`0 0 ${lay.width} ${lay.height}`}
           onMouseMove={onMove} onMouseUp={endPan} onMouseLeave={endPan}
@@ -1621,9 +1611,7 @@ function FlowDiagram({ graph, lang, terms }) {
           {terms ? <TermStrip key={selNode.id} lang={lang} terms={terms}
                               text={[selNode.labelJa, selNode.labelEn, selNode.detailJa, selNode.detailEn].join(" ")} /> : null}
         </div>
-      ) : (
-        <div style={{ marginTop: 6, fontSize: 11, color: "#64748b" }}>{en ? "Click a box for details" : "ボックスをクリックで詳細"}</div>
-      )}
+      ) : null}
     </div>
   );
 }
@@ -2471,7 +2459,7 @@ function ConceptFigures({ id }) {
       {open ? (
         <div style={{ marginTop: 14 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12, flexWrap: "wrap" }}>
-            <div style={{ fontSize: 12.5, color: "#666", lineHeight: 1.75, flex: 1, minWidth: 200 }}>{en ? "Big-picture diagrams for this certification. Hover to highlight, click a box for details, and press ▶ to step through." : "この資格の要点を俯瞰する図です。ホバーで強調、ボックスをクリックで詳細、▶ でステップ再生できます。"}</div>
+            <div style={{ fontSize: 12.5, color: "#666", lineHeight: 1.75, flex: 1, minWidth: 200 }}>{en ? "Big-picture diagrams for this certification." : "この資格の要点を俯瞰する図です。"}</div>
             <button onClick={() => setLang(en ? "ja" : "en")} style={{ border: "1px solid #d5d9e0", background: "#fff", color: "#555", borderRadius: 8, padding: "6px 13px", fontSize: 12.5, fontWeight: 600, cursor: "pointer", flexShrink: 0 }}>{en ? "日本語" : "EN"}</button>
           </div>
           <FlowSection flows={figs} lang={lang} doneKey={"concept:" + id} />
@@ -2514,7 +2502,6 @@ function CmpOne({ c, C, en }) {
     <div style={{ background: "#fff", border: `1px solid ${C.mid}`, borderRadius: 12, padding: 14, marginBottom: 14 }}>
       <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 6, flexWrap: "wrap" }}>
         <div style={{ fontSize: 14, fontWeight: 700, color: C.deep }}>{en ? c.titleEn : c.title}</div>
-        <span style={{ fontSize: 10.5, color: "#64748b" }}>{en ? "click a header to sort ・ hover to highlight ・ click a row to pin" : "見出しクリックで並替 ・ ホバーで強調 ・ 行クリックで固定"}</span>
         {(sortBy != null || pin != null) ? <button onClick={() => { setSortBy(null); setDir(1); setPin(null); }} style={{ fontSize: 10, border: `1px solid ${C.mid}`, background: "#fff", color: C.deep, borderRadius: 6, padding: "2px 7px", cursor: "pointer" }}>{en ? "reset" : "解除"}</button> : null}
       </div>
       <div style={{ overflowX: "auto" }}>
@@ -2641,7 +2628,6 @@ function Cloud4Compare({ COMPARE, C, clang, t }) {
   return (
     <div>
       <div style={{ fontSize: 10.5, color: C.dim || C.muted, marginBottom: 6 }}>
-        {en ? "click a header to sort ・ hover to highlight ・ click a row to pin" : "見出しクリックで並替 ・ ホバーで強調 ・ 行クリックで固定"}
         {(sortBy != null || pin != null) ? <button onClick={() => { setSortBy(null); setDir(1); setPin(null); }} style={{ marginLeft: 8, fontSize: 10, border: `1px solid ${C.wine}`, background: "transparent", color: C.gold, borderRadius: 6, padding: "1px 7px", cursor: "pointer" }}>{en ? "reset" : "解除"}</button> : null}
       </div>
       <div style={{ overflowX: "auto" }}>

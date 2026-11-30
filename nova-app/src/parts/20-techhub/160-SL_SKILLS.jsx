@@ -235,7 +235,7 @@ function NoteGtDiag({ g, en }) {
       </div>
     );
   } else if (g.type === "flow") {
-    body = <><div style={{ fontSize: 11, color: C.muted, marginBottom: 4 }}>{en ? "Tap a box to highlight what it connects to." : "箱を押すと、つながる箱が強調されます。"}</div><NoteGtFlow g={g} en={en} /></>;
+    body = <><NoteGtFlow g={g} en={en} /></>;
   }
   return body ? <div>{T}{body}</div> : null;
 }
@@ -254,8 +254,8 @@ function NoteGtFigsBody({ en }) {
   return (
     <div>
       <div style={{ fontSize: 11, color: C.dim, margin: "8px 0", lineHeight: 1.7 }}>
-        {en ? "All figures were redrawn in Japanese by the digest's author from the charts in Gartner's posts, without copying the original designs. In the integrated diagrams some headings, arrows and groupings are the author's arrangement (see 'How it was built'). Tap a P-number to open that post's figure; the figure links on to the original post. In English mode the diagram text and the figure images are English renderings of that Japanese material, not Gartner's original wording; each enlarged figure links to its Japanese original."
-            : "図はすべて、ダイジェスト作成者がGartnerの投稿の図表を日本語で組み直したもの（原図のデザインは複製していない）。統合図の列見出し・矢印・分類の一部は作成者の整理です（「作り方」を参照）。P-番号を押すとその投稿の図解が開き、そこから元の投稿にも移れます。"}
+        {en ? "All figures were redrawn in Japanese by the digest's author from the charts in Gartner's posts, without copying the original designs. In the integrated diagrams some headings, arrows and groupings are the author's arrangement (see 'How it was built'). In English mode the diagram text and the figure images are English renderings of that Japanese material, not Gartner's original wording; each enlarged figure links to its Japanese original."
+            : "図はすべて、ダイジェスト作成者がGartnerの投稿の図表を日本語で組み直したもの（原図のデザインは複製していない）。統合図の列見出し・矢印・分類の一部は作成者の整理です（「作り方」を参照）。"}
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10, alignItems: "center" }}>
         <button type="button" className="gh-btn" onClick={() => setCur((c) => (c + NOTE_GT_FIGS.length - 1) % NOTE_GT_FIGS.length)} aria-label={en ? "Previous diagram" : "前の図"}>←</button>
