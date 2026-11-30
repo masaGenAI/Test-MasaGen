@@ -1356,8 +1356,10 @@ function HubApp() {
   const [lang, setLangRaw] = useState(() => { const l = (typeof window !== "undefined" && window.__novaLang) || "ja"; try { window.__novaCertLang = l; } catch (e) {} return l; }); // ポータルの言語で開く
   const setLang = (l) => { try { window.__novaCertLang = l; } catch (e) {} setLangRaw(l); }; // 切り替えた言語は、このあと開く資格ページにも引き継ぐ
   const t = HUB_L[lang];
-  // 資格の「取得済み」チェック状態（端末内に自動保存）
+  // 資格の「取得済み」チェック状態（端末内に自動保存）。値は登録した日（"YYYY-MM-DD"）。以前の版で付けたものは true
   const [done, setDone] = useState({});
+  // 取得済みの一覧を開いているか（ヘッダーのボタンで開閉）
+  const [showDone, setShowDone] = useState(false);
   // 各資格の解答数と正答率（一覧に戻ったときに読み直す）
   const certProg = useMemo(() => (active ? {} : Object.fromEntries(HUB_STATIONS.map((x) => [x.id, certProgress(x.id)]))), [active]);
   useEffect(() => {
@@ -1373,11 +1375,16 @@ function HubApp() {
     setDone((prev) => {
       const next = { ...prev };
       if (next[id]) delete next[id];
-      else next[id] = true;
+      else {
+        const d = new Date();
+        next[id] = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      }
       try { window.storage.set("hub_cert_done_v1", JSON.stringify(next)); } catch (_) {}
       return next;
     });
   };
+  // 取得済みにした資格（実装キットは除く）
+  const doneList = HUB_STATIONS.filter((s) => s.kind !== "kit" && done[s.id]);
 
   if (active) {
     const st = HUB_STATIONS.find((s) => s.id === active);
@@ -1470,22 +1477,115 @@ function HubApp() {
               {t.kicker}
             </div>
           </div>
-          <button
-            onClick={() => setLang(lang === "ja" ? "en" : "ja")}
-            style={{
-              background: HUB.panel,
-              border: `1px solid ${HUB.border}`,
-              color: HUB.ink,
-              borderRadius: 8,
-              padding: "8px 14px",
-              fontSize: 13,
-              cursor: "pointer",
-              flexShrink: 0,
-            }}
-          >
-            {t.langBtn}
-          </button>
+          <div style={{ display: "flex", gap: 8, flexShrink: 0 }}>
+            <button
+              onClick={() => setShowDone((v) => !v)}
+              aria-expanded={showDone}
+              aria-controls="nv-cert-done-list"
+              title={lang === "ja" ? "取得済みにした資格を一覧で見る" : "Show the certifications you marked as acquired"}
+              style={{
+                background: showDone ? "#16A34A" : HUB.panel,
+                border: `1px solid ${showDone ? "#16A34A" : HUB.border}`,
+                color: showDone ? "#FFFFFF" : HUB.ink,
+                borderRadius: 8,
+                padding: "8px 14px",
+                fontSize: 13,
+                fontWeight: 700,
+                cursor: "pointer",
+              }}
+            >
+              {lang === "ja" ? `☑ 取得済み ${doneList.length}` : `☑ Acquired ${doneList.length}`}
+            </button>
+            <button
+              onClick={() => setLang(lang === "ja" ? "en" : "ja")}
+              style={{
+                background: HUB.panel,
+                border: `1px solid ${HUB.border}`,
+                color: HUB.ink,
+                borderRadius: 8,
+                padding: "8px 14px",
+                fontSize: 13,
+                cursor: "pointer",
+              }}
+            >
+              {t.langBtn}
+            </button>
+          </div>
         </div>
+
+        {showDone && (
+          <section
+            id="nv-cert-done-list"
+            aria-label={lang === "ja" ? "取得済みの資格" : "Acquired certifications"}
+            style={{ background: HUB.panel, border: "1px solid #16A34A", borderRadius: 14, padding: "16px 18px", marginBottom: 28 }}
+          >
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, flexWrap: "wrap", marginBottom: 6 }}>
+              <div style={{ fontSize: 15, fontWeight: 700 }}>
+                {lang === "ja" ? `取得済みの資格（${doneList.length}件）` : `Acquired certifications (${doneList.length})`}
+              </div>
+              <div style={{ fontSize: 11, color: HUB.sub }}>
+                {HUB_CATEGORIES.map((cat) => [cat, doneList.filter((s) => s.category === cat.id).length])
+                  .filter(([, n]) => n > 0)
+                  .map(([cat, n]) => `${lang === "ja" ? cat.ja : cat.en} ${n}`)
+                  .join("  ・  ")}
+              </div>
+            </div>
+            {doneList.length === 0 ? (
+              <div style={{ fontSize: 13, color: HUB.sub, lineHeight: 1.6, marginTop: 6 }}>
+                {lang === "ja"
+                  ? "まだありません。各資格のカード右上の ☐ を押すと、取得済みとしてここに並びます。"
+                  : "None yet. Tick the ☐ at the top right of a certification card to list it here."}
+              </div>
+            ) : (
+              HUB_CATEGORIES.map((cat) => {
+                const rows = doneList
+                  .filter((s) => s.category === cat.id)
+                  .sort((a, b) => LEVEL_RANK[CERT_LEVEL[a.id] || "associate"] - LEVEL_RANK[CERT_LEVEL[b.id] || "associate"]);
+                if (rows.length === 0) return null;
+                return (
+                  <div key={cat.id} style={{ marginTop: 12 }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 11, fontWeight: 700, letterSpacing: "0.1em", color: HUB.sub, marginBottom: 4 }}>
+                      <span style={{ width: 7, height: 7, borderRadius: "50%", background: cat.accent, display: "inline-block" }} />
+                      {lang === "ja" ? cat.ja : cat.en} ({rows.length})
+                    </div>
+                    {rows.map((st) => {
+                      const lv = LEVEL_META[CERT_LEVEL[st.id] || "associate"];
+                      const when = done[st.id];
+                      return (
+                        <div
+                          key={st.id}
+                          style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 4px", borderTop: `1px solid ${HUB.line}`, flexWrap: "wrap" }}
+                        >
+                          <span style={{ fontSize: 11, fontWeight: 700, color: nvInk(st.accent, HUB.panel), minWidth: 84, letterSpacing: "0.04em" }}>{st.code}</span>
+                          <span style={{ fontSize: 13, fontWeight: 600, flex: "1 1 240px", lineHeight: 1.4 }}>{lang === "ja" ? st.ja : st.en}</span>
+                          <span style={{ fontSize: 9.5, fontWeight: 700, color: lv.color, border: `1px solid ${lv.color}`, borderRadius: 20, padding: "1px 7px" }}>
+                            {lang === "ja" ? lv.ja : lv.en}
+                          </span>
+                          <span style={{ fontSize: 11, color: HUB.sub, minWidth: 96 }}>
+                            {typeof when === "string" ? (lang === "ja" ? `登録 ${when}` : `Added ${when}`) : (lang === "ja" ? "登録日なし" : "No date")}
+                          </span>
+                          <button
+                            onClick={() => setActive(st.id)}
+                            style={{ background: "transparent", border: `1px solid ${HUB.border}`, color: HUB.ink, borderRadius: 7, padding: "4px 10px", fontSize: 12, cursor: "pointer" }}
+                          >
+                            {lang === "ja" ? "開く →" : "Open →"}
+                          </button>
+                          <button
+                            onClick={(e) => toggleDone(st.id, e)}
+                            title={lang === "ja" ? "取得済みを解除" : "Unmark as acquired"}
+                            style={{ background: "transparent", border: "none", color: HUB.sub, padding: "4px 6px", fontSize: 12, cursor: "pointer", textDecoration: "underline" }}
+                          >
+                            {lang === "ja" ? "解除" : "Remove"}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
+              })
+            )}
+          </section>
+        )}
 
         {HUB_CATEGORIES.map((cat) => {
           const items = HUB_STATIONS.filter((s) => s.category === cat.id)
