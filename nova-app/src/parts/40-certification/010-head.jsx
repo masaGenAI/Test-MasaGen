@@ -23,6 +23,12 @@ const CERT_EXAM_TIME = {
   scs: { min: 170, q: 65, qText: "65（採点対象50問＋採点対象外15問）" },
   soa: { min: 130, q: 65, qText: "65（採点対象50問＋採点されない15問）" },
   sap: { min: 180, q: 75, qText: "75（採点対象65問＋採点対象外10問）" },
+  ace: { min: 120, q: 55, qText: "50〜60" },
+  cdl: { min: 90, q: 55, qText: "50〜60" },
+  paa: { min: 120, q: 55, qText: "50〜60" },
+  pca: { min: 120, q: 55, qText: "50〜60" },
+  pcd: { min: 120, q: 55, qText: "50〜60" },
+  pcdb: { min: 120, q: 55, qText: "50〜60" },
 };
 const certExamSeconds = (id, n) => { const t = CERT_EXAM_TIME[id]; if (!t || !n) return Math.max(600, (n || 0) * 60); return Math.max(300, Math.round((t.min * 60 * n) / t.q)); };
 

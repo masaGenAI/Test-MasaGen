@@ -687,6 +687,90 @@ const HUB_STATIONS = [
     Comp: Station_GAIL,
   },
   {
+    id: "ace",
+    official: "https://cloud.google.com/learn/certification/cloud-engineer",
+    code: "ACE",
+    ja: "Associate Cloud Engineer",
+    en: "Associate Cloud Engineer",
+    descJa: "Google Cloud 上の環境設定・実装・運用・アクセス管理を実務で担う力を問う資格。",
+    descEn: "Tests skills to set up, deploy, operate and secure access to Google Cloud solutions.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_ACE,
+  },
+  {
+    id: "cdl",
+    official: "https://cloud.google.com/learn/certification/cloud-digital-leader",
+    code: "CDL",
+    ja: "Google Cloud 認定 Cloud Digital Leader",
+    en: "Google Cloud Certified - Cloud Digital Leader",
+    descJa: "Google Cloud のデータ・AI・インフラ・セキュリティをビジネス価値から説明する力を問う",
+    descEn: "Explains Google Cloud data, AI, infrastructure and security through business value.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_CDL,
+  },
+  {
+    id: "paa",
+    official: "https://cloud.google.com/learn/certification/agentic-architect/",
+    code: "PAA",
+    ja: "Google Cloud 認定 Professional Agentic Architect",
+    en: "Google Cloud Certified Professional Agentic Architect",
+    descJa: "Google Cloud でエージェント型システムを設計・評価・統制する力を問う資格",
+    descEn: "Tests designing, building, evaluating and governing agentic workflows on Google Cloud.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PAA,
+  },
+  {
+    id: "pca",
+    official: "https://cloud.google.com/learn/certification/cloud-architect",
+    code: "PCA",
+    ja: "Professional Cloud Architect",
+    en: "Google Cloud Professional Cloud Architect",
+    descJa: "Google Cloud の設計・構築・運用を、事業要件に合わせて判断できるかを問う上級資格。",
+    descEn: "Professional exam on designing, building and operating Google Cloud solutions.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCA,
+  },
+  {
+    id: "pcd",
+    official: "https://cloud.google.com/learn/certification/cloud-developer",
+    code: "PCD",
+    ja: "Google Cloud 認定 Professional Cloud Developer",
+    en: "Google Cloud Certified - Professional Cloud Developer",
+    descJa: "Google Cloud 上のクラウドネイティブなアプリの設計・開発・運用を問う資格",
+    descEn: "Tests designing, building, deploying and integrating cloud-native apps on Google Cloud.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCD,
+  },
+  {
+    id: "pcdb",
+    official: "https://cloud.google.com/learn/certification/cloud-database-engineer",
+    code: "PCDBE",
+    ja: "Professional Cloud Database Engineer",
+    en: "Professional Cloud Database Engineer",
+    descJa: "Google Cloud のデータベースの設計・運用・移行・構築を問う資格",
+    descEn: "Design, manage, migrate and deploy scalable, highly available databases on Google Cloud.",
+    accent: "#1A73E8",
+    deep: "#174EA6",
+    vendor: "Google Cloud",
+    category: "googlecloud",
+    Comp: Station_PCDB,
+  },
+  {
     id: "agwa",
     official: "https://cloud.google.com/learn/certification/associate-google-workspace-administrator?hl=ja",
     code: "AGWA",
@@ -924,6 +1008,12 @@ const CERT_LEVEL = {
   scs: "professional", // SCS-C03 AWS Certified Security - Specialty
   soa: "associate", // SOA-C03 AWS Certified CloudOps Engineer - Associate
   sap: "professional", // SAP-C03 AWS Certified Solutions Architect - Professional
+  ace: "associate", // ACE Associate Cloud Engineer
+  cdl: "fundamentals", // CDL Google Cloud Certified - Cloud Digital Leader
+  paa: "professional", // PAA Google Cloud Certified Professional Agentic Architect
+  pca: "professional", // PCA Google Cloud Professional Cloud Architect
+  pcd: "professional", // PCD Google Cloud Certified - Professional Cloud Developer
+  pcdb: "professional", // PCDBE Professional Cloud Database Engineer
 };
 const LEVEL_RANK = { fundamentals: 0, associate: 1, professional: 2 };
 const LEVEL_META = {
@@ -1116,6 +1206,12 @@ const CERT_CHECK = {
   scs: ["changed", "2026-11-29 に公式の試験ガイドで確認（170分・65（採点対象50問＋採点対象外15問）問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：C03 が現行版（認定ページに SCS-C03 のみ記載）。ドメイン比率の合計は100%。試験ガイドの各ドメインページに比率の記載はなく、ガイド本体ページの表の数字を採用。日本語版の試験ガイド本文は未確認のため nameJa/ja は意味を変えない訳。中国語（簡体字）・スペイン語（中南米）・ポルトガル語（ブラジル）版は2026-12-31 以降に提供終了の予定。", "Checked against the official exam guide on 2026-11-29 (170 min, 65（採点対象50問＋採点対象外15問） questions, passing 750). See the official notes.", "2026-11-29"],
   soa: ["changed", "2026-11-29 に公式の試験ガイドで確認（130分・65（採点対象50問＋採点されない15問）問・合格 720（100〜1,000 のスケールスコア）・150 USD）。公式の注記：旧称 AWS Certified SysOps Administrator - Associate。新名称は SOA-C03 の合格者に適用される。日本語の公式名・日本語版の試験ガイドは確認できず、訳は本係による。比率の合計は100%。公式ページ上、韓国語版と簡体字中国語版は2026年11月19日以降に終了。試験自体の終了予定の記載は無し。", "Checked against the official exam guide on 2026-11-29 (130 min, 65（採点対象50問＋採点されない15問） questions, passing 720). See the official notes.", "2026-11-29"],
   sap: ["changed", "2026-11-29 に公式の試験ガイドで確認（3時間・75（採点対象65問＋採点対象外10問）問・合格 750（100〜1,000 のスケールスコア）・300 USD）。公式の注記：2026-11-29 時点の受験版は SAP-C03（公式の比較ページに「SAP-C02 は 2026-11-16 まで、SAP-C03 は 2026-11-17 から」とある）。比率は 25/25/15/15/20 で合計100%。問題数は採点対象65問＋採点対象外10問の計75問。公式ガイドに日本語版は確認できていないため nameJa・ja は意味を変えない訳。", "Checked against the official exam guide on 2026-11-29 (180 min, 75（採点対象65問＋採点対象外10問） questions, passing 750). See the official notes.", "2026-11-29"],
+  ace: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・125 USD（税別））。公式の注記：公式ページに試験の改定・廃止の予定の記載なし。合格ラインは非公表（passScore は null）。試験ガイドの比率は英語版で「約20/30/30/20%」（日本語版は「以下」表記）。標準試験の有効期間は3年。更新試験（1時間・20問・75 USD）あり。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  cdl: ["changed", "2026-11-29 に公式の試験ガイドで確認（90分・50〜60問・99 USD（税別。更新試験は 45 分・20問・60 USD））。公式の注記：試験ガイドは 2026-08-12 公開の版（Gemini Enterprise Agent Platform など現行の製品名を使用）。合格ラインは公式ページに記載なし。受験料・言語は認定ページ（標準試験）。更新試験は 45 分・20 問・60 USD。分野 1〜5 が各約 18%、分野 6 が約 10%（合計 100%）。", "Checked against the official exam guide on 2026-11-29 (90 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  paa: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（該当地域では別途税））。公式の注記：試験ガイドの小節名は英語版PDFを確認（日本語版ガイドは未確認のため nameJa・ja は訳）。認定ページの記載: 2時間・50〜60問の選択式・200 USD・英語/日本語・オンライン/会場監督・有効期間1年・前提なし。合格点は公式ページに記載なし（passScore は null）。認定ページのバナーに「GA exam launches in mid-November」とあり、試験終了予定の記載なし。製品の旧称: Agent Runtime（旧 Agent Engine）、Agent Search（旧 Vertex AI Search）、Workflow Builder（旧 Agent Designer）。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pca: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別。地域により税が加わる））。公式の注記：標準試験は2時間・50〜60問（多肢選択・複数選択）、受験料 200 USD、言語は英語と日本語、有効期間2年。合格ラインは公式ページに記載なし。ケーススタディは1回の試験で2件（問題の20〜30%）、試験ガイドが挙げるのは Altostrat Media、Cymbal Retail、EHR Healthcare、KnightMotives Automotive の4社。更新（renewal）試験は別枠（1時間・25問・100 USD、生成AI系ケース1件）。公式ページに改定・廃止の予定の記載なし。ガイドの英語版には v6.1 版（Vertex AI 表記・比率 25/18/19/15/11/12）もあるが、認定ページから辿れる現行版は Gemini Enterprise Agent Platform 表記・比率 25/17.5/17.5/15/12.5/12.5 の版で、日本語版ガイドも同じ構成であるため現行版を採った。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pcd: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（別途税））。公式の注記：試験ガイド（英語PDF）の分野の比率は約32%・23%・24%・21%（合計100%）。合格ラインは公式ページに記載がないため null。受験料は公式ページで 200 USD（別途税）、有効期間2年。小項目の英語名・日本語名は試験ガイドの要約から起こしたもので、日本語は訳。改定・廃止の予定は公式ページに記載なし。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  pcdb: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：2026-11-29 に公式認定ページ（cloud.google.com/learn/certification/cloud-database-engineer）と試験ガイド PDF を開いて確認した。認定ページに試験終了・改定の予定の記載なし。試験は2時間・50〜60問（選択式）・200 USD（税別）・英語と日本語。合格ラインは非公表。分野の比率は試験ガイドの「約」付きの数字（32/25/23/20）で合計100%。小項目の日本語名は意味を変えない訳（日本語版ガイドは未確認）。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -1146,7 +1242,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1", ace: "ace_study_v1", cdl: "cdl_study_v1", paa: "paa_study_v1", pca: "pca_study_v1", pcd: "pcd_study_v1", pcdb: "pcdb_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }
