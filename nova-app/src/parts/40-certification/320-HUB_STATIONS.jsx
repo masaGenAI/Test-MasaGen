@@ -1229,7 +1229,6 @@ function CertOverlapMap({ lang }) {
               })}
             </svg>
           </div>
-          <div style={{ fontSize: 10.5, color: HUB.sub, textAlign: "center", marginBottom: 12 }}>{ja ? "下のトピックを選ぶと、各資格の◎○が切り替わる。資格をクリックすると解説。" : "Pick a topic below to recolor the map; click a certificate for its note."}</div>
           <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 12 }}>
             {OVM_TOPICS.map((x, k) => (
               <button key={k} onClick={() => setTopic(k)}
@@ -1546,8 +1545,8 @@ function HubApp() {
             {doneList.length === 0 ? (
               <div style={{ fontSize: 13, color: HUB.sub, lineHeight: 1.6, marginTop: 6 }}>
                 {lang === "ja"
-                  ? "まだありません。各資格のカード右上の ☐ を押すと、取得済みとしてここに並びます。"
-                  : "None yet. Tick the ☐ at the top right of a certification card to list it here."}
+                  ? "まだありません。"
+                  : "None yet."}
               </div>
             ) : (
               HUB_CATEGORIES.map((cat) => {

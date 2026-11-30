@@ -375,7 +375,6 @@ function ArchRefFigure({ fig, en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a box" : "箱を押すと説明が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: cur.col }}>
         <div style={{ fontWeight: 800, fontSize: 13, color: cur.col }}>{cur.t[en ? 1 : 0]}</div>
         {row("🎯", en ? "Role: " : "役割：", cur.role)}
@@ -392,7 +391,7 @@ function ArchRefFigures({ lang }) {
     <div>
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.85, marginBottom: 14 }}>
         {en ? "Four reference diagrams an AI architect should be able to draw on a whiteboard. Each box opens its role, design tips, typical failure and what to measure."
-          : "AIアーキテクトがホワイトボードに描けるべき参照構成を4枚。箱を押すと、役割・設計の勘所・失敗の型・測る指標が出る。"}
+          : "AIアーキテクトがホワイトボードに描けるべき参照構成を4枚。"}
       </div>
       {ARCH_REF_FIGS.map((f) => <ArchRefFigure key={f.id} fig={f} en={en} />)}
     </div>

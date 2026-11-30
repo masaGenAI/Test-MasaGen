@@ -32,7 +32,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。各カードの解説の下に出る用語を押すと、その場で意味が分かります。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -66,7 +66,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms in a card's explanation are listed under it — tap one for its meaning. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -898,7 +898,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1241,7 +1241,6 @@ function Diagrams({ lang, t }) {
   ,{ h: en ? "Copilot Extensions: Agents & Skillsets" : "Copilot Extensions：エージェントとスキルセット", b: en ? "Copilot Extensions integrate external services and custom tools in two forms: an \"Agent\" that controls the whole conversation and can call its own LLM, and a lightweight \"Skillset\" that just exposes API functions for Copilot's own model to interpret. Choose an Agent for complex multi-turn interaction, a Skillset for simple API integration." : "Copilot Extensionsは会話全体を制御し独自のLLM呼び出しまで担う「エージェント」と、API関数群を公開しCopilot自身のモデルが解釈する軽量な「スキルセット」の2形態で外部サービスや独自ツールと統合する。用途に応じて複雑な多段階対話にはエージェント、単純なAPI連携にはスキルセットを選ぶ。" },{ h: en ? "The Three MCP Primitives" : "MCPの3つのプリミティブ", b: en ? "The Model Context Protocol exposes external capability and knowledge to agents through three primitive types: Tools (callable functions with side effects), Resources (read-only context data), and Prompts (reusable templates a human selects and invokes)." : "Model Context Protocolはツール(Tools・副作用のある実行可能な関数)、リソース(Resources・読み取り専用のコンテキストデータ)、プロンプト(Prompts・人が選択して起動する定型テンプレート)という3種のプリミティブでエージェントに外部の能力と知識を提供する。" },{ h: en ? "Prompt Engineering for Coding Agents" : "コーディングエージェントのためのプロンプト設計", b: en ? "Defining role and constraints persistently via a system prompt, controlling output granularity and format with zero-shot/few-shot examples and chain-of-thought, and fitting the necessary information within the context window and token budget together form the foundation of accurate agent behavior." : "システムプロンプトで役割・制約を持続的に定義し、ゼロショット/少数ショットや思考の連鎖で出力の粒度・形式を制御し、コンテキストウィンドウとトークン予算内に必要な情報を収めることが、精度の高いエージェント動作の土台となる。" },{ h: en ? "Agent Anti-patterns" : "エージェントのアンチパターン", b: en ? "Vague instructions, over-granting tools via wildcards, infinite loops with no exit condition, tool sprawl from overlapping capabilities, and automation bias (trusting agent output without verification) are all classic anti-patterns that make operation unstable or unsafe." : "曖昧な指示、ワイルドカードでの過剰なツール付与、終了条件のない無限ループ、機能が重複したツール拡散、そしてエージェント出力を無検証で信じてしまう過信(オートメーションバイアス)は、いずれも運用を不安定・危険にする代表的なアンチパターンである。" },{ h: en ? "Evaluating Agentic AI Systems" : "エージェント型AIシステムの評価", b: en ? "A continuous evaluation loop underpins trustworthy agent operation: measuring quality against a golden dataset, preventing recurrence of past failures with a regression test suite, and analyzing hallucinations and root causes to feed back into tuning." : "ゴールデンデータセットで絶対的な品質基準を測り、回帰テストスイートで過去の失敗の再発を防ぎ、ハルシネーションや根本原因を分析してチューニングへつなげる、継続的な評価ループが信頼できるエージェント運用を支える。" },{ h: en ? "Security of AI-generated Code" : "AI生成コードのセキュリティ", b: en ? "AI-generated code must be verified with the same rigor as human-written code: continuous SAST/DAST scanning, provenance tracking via SBOMs, vigilance against dependency confusion and typosquatting, and adherence to secure coding standards." : "AIが生成したコードもSAST/DASTでの継続的スキャン、SBOMやプロブナンスによる出所管理、依存関係の混乱やタイポスクワッティングへの警戒、そしてセキュアコーディング標準への準拠を通じて人間が書いたコードと同じ厳格さで検証する必要がある。" }];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       {CERT_FLOWS["GH-600"] ? <FlowSection flows={CERT_FLOWS["GH-600"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
       <div style={{ fontSize: 14, fontWeight: 800, color: C.deep, marginBottom: 10 }}>{en ? "Domain weights" : "ドメイン比率"}</div>
       <div style={{ background: "#fff", border: `1px solid ${C.mid}`, borderRadius: 12, padding: 16, marginBottom: 16 }}>

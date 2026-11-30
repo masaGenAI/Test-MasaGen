@@ -54,7 +54,7 @@ const T = {
     domBreakdown:"ドメイン別内訳", wrongTitle:(n)=>`間違えた問題（${n}問）`, allCorrect:"全問正解です。",
     yourAnswer:"あなたの解答", answer:"正解", retrySet:"このセットを再挑戦", toSetSelect:"セット選択へ",
     seeResult:"結果を見る →", questionNo:(n,t)=>`第${n}問 / ${t}`, scoreSoFar:"正答",
-    diagIntro:"各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。",
+    diagIntro: "",
     confuseSearch:"混同ポイントを検索...", judgeAxis:"判断軸", noMatch:"該当なし", glossarySearch:"用語を検索...",
     scenTitle:"シナリオ演習 — 本番想定の30問×5セット", scenDesc:`公式ガイドの6シナリオに基づく出題です。各セット30問・合格ライン${PASS}%。実際の試験は複数問が1シナリオに紐づく形式です。`,
     scenSet:"シナリオセット", scenStart:"開始 →", scenContext:"シナリオ文脈", scenQNo:(n,t)=>`設問 ${n} / ${t}`,
@@ -93,7 +93,7 @@ const T = {
     domBreakdown:"Domain breakdown", wrongTitle:(n)=>`Missed questions (${n})`, allCorrect:"All correct.",
     yourAnswer:"Your answer", answer:"Answer", retrySet:"Retry this set", toSetSelect:"To set selection",
     seeResult:"See result →", questionNo:(n,t)=>`Q${n} / ${t}`, scoreSoFar:"Score",
-    diagIntro:"Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge.",
+    diagIntro: "",
     confuseSearch:"Search confusion points...", judgeAxis:"Key axis", noMatch:"No match", glossarySearch:"Search terms...",
     scenTitle:"Scenario practice — 30 Q × 5 sets, exam-style", scenDesc:`Questions grounded in the official guide's 6 scenarios. 30 Q per set, passing line ${PASS}%. The real exam frames multiple questions under one scenario.`,
     scenSet:"Scenario set", scenStart:"Start →", scenContext:"Scenario context", scenQNo:(n,t)=>`Question ${n} / ${t}`,
@@ -3382,7 +3382,7 @@ function AgentLoop({ lang }) {
           <div style={{ fontSize: 13, marginTop: 4, lineHeight: 1.5 }}>{nodes[sel][1]}</div>
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#6b5d52" }}>{en ? "Tap a node. The loop repeats until a stopping condition is met." : "各ノードをタップ。停止条件を満たすまでこのループを繰り返す。"}</div>
+        <div style={{ fontSize: 12.5, color: "#6b5d52" }}>{en ? "The loop repeats until a stopping condition is met." : "停止条件を満たすまでこのループを繰り返す。"}</div>
       )}
     </div>
   );
@@ -3432,7 +3432,7 @@ function RelMap({ lang }) {
         </div>
         <div style={{ fontSize: 13, lineHeight: 1.55 }}>{rel[sel]}</div>
       </div>
-      <div style={{ fontSize: 12, color: "#6b5d52", marginTop: 8 }}>{en ? "Tap a domain to see how it relates to the others. D1 is the integrating center." : "各ドメインをタップすると他との相関が見える。D1が統合の中心。"}</div>
+      <div style={{ fontSize: 12, color: "#6b5d52", marginTop: 8 }}>{en ? "D1 is the integrating center." : "D1が統合の中心。"}</div>
     </div>
   );
 }
@@ -3605,7 +3605,7 @@ function Spectrum({ lang }) {
           <div style={{ fontSize: 12.5, marginTop: 4, color: nvInk(C.primary, "#ffffff"), fontWeight: 600 }}>{steps[sel][2]}</div>
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#6b5d52" }}>{lang==="en"?"Tap each step. Start from minimal complexity.":"各段をタップ。下へ進むほど柔軟性が増し予測可能性が下がる。最小の複雑さから始める。"}</div>
+        <div style={{ fontSize: 12.5, color: "#6b5d52" }}>{lang==="en"?"Start from minimal complexity.":"下へ進むほど柔軟性が増し予測可能性が下がる。最小の複雑さから始める。"}</div>
       )}
     </div>
   );
@@ -3719,10 +3719,9 @@ function Diagrams({ lang, t }) {
   );
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#7b6d62", marginBottom: 10 }}>{t.diagIntro}</div>
       <Section id="domains" title={en?"① Exam weight by domain":"① 5ドメインの出題比率"}><DomainBars lang={lang} /><DomainDrillPanel domains={DOMAINS} lang={typeof lang === "undefined" ? "" : lang} sets={typeof DOMAIN_SETS !== "undefined" ? DOMAIN_SETS : (typeof SAA_DOMAIN_SETS !== "undefined" ? SAA_DOMAIN_SETS : null)} /></Section>
-      <Section id="loop" title={en?"② Agent loop (cycle · tap)":"② エージェント ループ（循環・タップ）"}><AgentLoop lang={lang} /></Section>
-      <Section id="spectrum" title={en?"③ Autonomy spectrum (tap)":"③ 自律性スペクトル（タップで解説）"}><Spectrum lang={lang} /></Section>
+      <Section id="loop" title={en?"② Agent loop (cycle)":"② エージェント ループ（循環）"}><AgentLoop lang={lang} /></Section>
+      <Section id="spectrum" title={en?"③ Autonomy spectrum":"③ 自律性スペクトル"}><Spectrum lang={lang} /></Section>
       <Section id="relmap" title={en?"④ Domain relationship map":"④ ドメイン相関マップ"}><RelMap lang={lang} /></Section>
 
       <div style={{ fontSize: 12, fontWeight: 700, color: C.deep, margin: "16px 0 8px", borderLeft: `3px solid ${C.primary}`, paddingLeft: 8 }}>
@@ -3751,7 +3750,7 @@ function Diagrams({ lang, t }) {
             ["構造化結果を返す", "成功/失敗フラグ付きのJSONを返却"],
             ["モデルが解釈", "結果を読み次の行動を決める"],
           ]}
-          caption={en ? "Each step is tappable. A common protocol makes this reusable across clients." : "各ステップをタップ。共通プロトコルにより複数クライアントで再利用できる。"} />
+          caption={en ? "A common protocol makes this reusable across clients." : "共通プロトコルにより複数クライアントで再利用できる。"} />
       </Section>
       <Section id="toolerr" title={en?"⑩ Tool error classification tree":"⑩ ツールエラー分類 樹形図"}><InteractiveTree data={en?TOOLERR_TREE_EN:TOOLERR_TREE} /></Section>
 
@@ -3775,7 +3774,7 @@ function Diagrams({ lang, t }) {
             ["低リスク・可逆", "自由に自動許可（読み取り・検索）", "#2E7D5B"],
             ["低リスク・不可逆", "許可するが監査ログを残す", "#C8633F"],
           ]}
-          caption={en ? "Tap a quadrant. The upper-right (high risk × irreversible) needs the strictest control." : "各象限をタップ。右上（高リスク×不可逆）が最も厳格な制御を要する。"} />
+          caption={en ? "The upper-right (high risk × irreversible) needs the strictest control." : "右上（高リスク×不可逆）が最も厳格な制御を要する。"} />
       </Section>
       <Section id="config" title={en?"⑭ Config precedence tree":"⑭ 設定の優先順位 樹形図"}><InteractiveTree data={en?CONFIG_TREE_EN:CONFIG_TREE} /></Section>
 
@@ -3821,7 +3820,7 @@ function Diagrams({ lang, t }) {
             ["低頻度・小", "長コンテキスト — 丸ごとプロンプトに入れる", "#C8633F"],
             ["低頻度・大", "ファインチューニング — 安定知識を重みに焼く", "#B86A3E"],
           ]}
-          caption={en ? "Tap a quadrant. Choose the method by how often knowledge changes and how big it is." : "各象限をタップ。更新頻度と知識量で手法を選ぶ。"} />
+          caption={en ? "Choose the method by how often knowledge changes and how big it is." : "更新頻度と知識量で手法を選ぶ。"} />
       </Section>
       <Section id="context" title={en?"⑳ Context management tree":"⑳ コンテキスト管理手法 樹形図"}><InteractiveTree data={en?CONTEXT_TREE_EN:CONTEXT_TREE} /></Section>
       <Section id="reliability" title={en?"㉑ Reliability pattern tree":"㉑ 信頼性パターン 樹形図"}><InteractiveTree data={en?RELIABILITY_TREE_EN:RELIABILITY_TREE} /></Section>

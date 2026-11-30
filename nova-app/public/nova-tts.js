@@ -462,7 +462,7 @@
       ? "このブラウザは音声の読み上げに対応していません。"
       : msg || (busy
         ? `${{ selection: "選んだ文章", click: "クリックした所から" }[source] || "表示中の画面"} ・ ${Math.min(idx + 1, queue.length)} / ${queue.length}${state === "paused" ? "（一時停止中）" : ""}`
-        : pickMode ? "読み始めたい段落をクリック（タップ）してください。" : "選んだ文章、またはこの画面を今の位置から読みます。");
+        : pickMode ? "読み始めたい段落を押してください。" : "選んだ文章、またはこの画面を今の位置から読みます。");
     const mainLabel = state === "playing" ? "⏸ 一時停止" : state === "paused" ? "▶ 再開" : "▶ 読み上げ";
     host.append(
       el("div", { class: "nvtts-panel", role: "region", "aria-label": "音声読み上げ" },
@@ -476,12 +476,11 @@
           el("button", { class: "nvtts-btn", title: "次の段落", "aria-label": "次の段落", disabled: !busy, on: { click: () => jump(1) } }, "⏭"),
           el("button", { class: "nvtts-btn", title: "停止", "aria-label": "停止", disabled: !busy, on: { click: stop } }, "■")),
         el("button", { class: "nvtts-pick", "aria-pressed": String(pickMode), disabled: !supported, title: "押してから段落をクリック（タップ）すると、そこから読みます。もう一度押すか Esc で終わります", on: { click: () => setPick(!pickMode) } },
-          pickMode ? "👆 クリックした所から読む：オン（押すと終了）" : "👆 クリックした所から読む"),
+          pickMode ? "👆 クリックした所から読む：オン" : "👆 クリックした所から読む"),
         el("div", { class: "nvtts-rates", role: "group", "aria-label": "読み上げの速度" },
           el("span", {}, "速度"),
           ...RATES.map((r) => el("button", { class: "nvtts-rate", "aria-pressed": String(r === rate), title: `${r}倍速`, on: { click: () => setRate(r) } }, `${r.toFixed(r % 0.5 ? 2 : 1)}×`))),
-        ...voiceRows(),
-        el("div", { class: "nvtts-hint" }, "文章を選んでから ▶ を押すと、その部分だけを読みます。👆 をオンにすると、クリック（タップ）した段落から読みます。")));
+        ...voiceRows()));
   };
   const voiceRows = () => {
     if (!supported) return [];

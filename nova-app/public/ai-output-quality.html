@@ -506,7 +506,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <div class="sec-head">
 <p class="sec-no">01 / EXECUTIVE SUMMARY</p>
 <h2>エグゼクティブサマリー</h2>
-</div><div class="viz" id="hero-viz"><p class="viz-title">AIらしさの全体像<small>行を押すと説明</small></p>
+</div><div class="viz" id="hero-viz"><p class="viz-title">AIらしさの全体像</p>
 <div class="hero"><div class="hero-head"><span>原因（3類型）</span><span></span><span>時間とともに</span><span></span><span>どう扱うか</span></div>
 <button class="hero-row" data-k="1" type="button"><span class="c c1"><b>① 破綻型</b>能力の限界：指の崩れ、架空の出典</span><span class="a">→</span><span class="c c2"><b>消える</b>モデル更新で減る</span><span class="a">→</span><span class="c c3"><b>潰す</b>出荷前の検査と実在確認</span></button>
 <button class="hero-row" data-k="2" type="button"><span class="c c1"><b>② 過剰最適化型</b>学習目的の副産物：delve、均質な構成</span><span class="a">→</span><span class="c c2"><b>残る・入れ替わる</b>語は入れ替わり、構文は残る</span><span class="a">→</span><span class="c c3"><b>守る</b>自社の声と多様性</span></button>
@@ -564,7 +564,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <p class="sec-no">02 / FRAMEWORK</p>
 <h2>分類フレーム：どこに現れ、なぜ生じるか</h2>
 <p class="sub">本報告での定義：受け手が成果物や振る舞いから「AIが生成・応答している」と推定する手がかりの総体。生成の事実そのものとは区別する。縦軸に現れる領域（6）、横軸に原因の類型（3）を置く。</p>
-</div><div class="viz" id="mx-viz"><p class="viz-title">領域 × 原因のマトリクス<small>マスを押すと全文</small></p><div class="mx"></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="mx-viz"><p class="viz-title">領域 × 原因のマトリクス</p><div class="mx"></div><div aria-live="polite" class="panel"></div></div>
 
 
 
@@ -717,7 +717,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <p class="sec-no">04 / ROOT CAUSES</p>
 <h2>なぜ生まれるか：学習パイプラインのどこで発生するか</h2>
 <p class="sub">モデルが作られる工程に沿って、どの段階がどのAIらしさを生むかを論文で対応づけた。</p>
-</div><div class="viz" id="pipe-viz"><p class="viz-title">学習のどの段階でAIらしさが生まれるか<small>段階を押すと説明</small></p><div class="steps" role="tablist"></div><div aria-live="polite" class="panel"></div></div><div class="viz" id="layers2-viz"><p class="viz-title">二層起源モデル：直せるAIらしさと、残るAIらしさ</p>
+</div><div class="viz" id="pipe-viz"><p class="viz-title">学習のどの段階でAIらしさが生まれるか</p><div class="steps" role="tablist"></div><div aria-live="polite" class="panel"></div></div><div class="viz" id="layers2-viz"><p class="viz-title">二層起源モデル：直せるAIらしさと、残るAIらしさ</p>
 <div class="layers2">
 <div class="ly surf"><span class="c c1"><b>表層：語彙・定型句</b>delve、nuanced、「〜と言えるでしょう」</span><span class="a">→</span><span class="c c2"><b>事後学習で増幅</b>指示調整版で "nuanced" +8,342%</span><span class="a">→</span><span class="c c3"><b>直せる</b>置換と後編集で抑えられる。語は入れ替わる</span></div>
 <div class="ly deep"><span class="c c1"><b>深層：構文・構成</b>文の型、構成の順序、機能語の分布</span><span class="a">→</span><span class="c c2"><b>事前学習由来</b>生成文の構文の型の76%が事前学習データに存在</span><span class="a">→</span><span class="c c3"><b>残る</b>語を替えても残る。構成は人が編集する</span></div>
@@ -812,7 +812,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <div class="sec-head">
 <p class="sec-no">06 / DYNAMICS</p>
 <h2>消える・残る・うつる：AIらしさの時間変化</h2>
-</div><div class="viz" id="lanes-viz"><p class="viz-title">AIらしさの時間変化<small>概念図（実測値ではない）。カードを押すと根拠</small></p><div class="lanes">
+</div><div class="viz" id="lanes-viz"><p class="viz-title">AIらしさの時間変化<small>概念図（実測値ではない）</small></p><div class="lanes">
 <button class="lane" type="button"><b>消える</b><small>①破綻型：指の本数、文字崩れ</small><svg aria-label="減っていく概念図" role="img" viewbox="0 0 200 70"><line stroke="#CCDAEE" x1="8" x2="196" y1="62" y2="62"></line><path d="M10 12 C 60 16, 110 46, 192 56" fill="none" stroke="#0B2147" stroke-width="3"></path><text fill="#4E6283" font-size="9" text-anchor="end" x="194" y="54">モデルの世代 →</text></svg></button>
 <button class="lane" type="button"><b>残る・入れ替わる</b><small>②過剰最適化型：嫌われた語の次の語</small><svg aria-label="入れ替わる概念図" role="img" viewbox="0 0 200 70"><line stroke="#CCDAEE" x1="8" x2="196" y1="62" y2="62"></line><path d="M10 58 C 45 8, 85 8, 120 56" fill="none" stroke="#1D5BBF" stroke-width="3"></path><path d="M92 58 C 130 10, 165 10, 194 30" fill="none" stroke="#6FA3E8" stroke-dasharray="5 3" stroke-width="3"></path><text fill="#1D5BBF" font-size="9" x="40" y="20">delve</text><text fill="#4E6283" font-size="9" x="150" y="22">次の語</text></svg></button>
 <button class="lane" type="button"><b>うつる</b><small>人の話し言葉に AI の語が増える</small><svg aria-label="人に広がる概念図" role="img" viewbox="0 0 200 70"><line stroke="#CCDAEE" x1="8" x2="196" y1="62" y2="62"></line><line stroke="#4E6283" stroke-dasharray="3 3" x1="86" x2="86" y1="6" y2="62"></line><text fill="#4E6283" font-size="9" x="90" y="12">ChatGPT公開</text><path d="M10 54 L84 53 C 112 50, 150 26, 192 14" fill="none" stroke="#1D5BBF" stroke-width="3"></path></svg></button>
@@ -848,7 +848,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <p class="sec-no">07 / VIDEO CROSS-CHECK</p>
 <h2>参考動画の要点と、論文による検証</h2>
 <p class="sub">動画の主張を、引用元を含む世界の論文と突き合わせた。動画は自動字幕に基づいて要約している。</p>
-</div><div class="viz" id="video-viz"><p class="viz-title">動画のチャプター（約35分）<small>帯を押すと要点と再生リンク</small></p><div class="vbar"></div><div class="vscale"><span>0:00</span><span>35:26</span></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="video-viz"><p class="viz-title">動画のチャプター（約35分）</p><div class="vbar"></div><div class="vscale"><span>0:00</span><span>35:26</span></div><div aria-live="polite" class="panel"></div></div>
 
 
 
@@ -919,7 +919,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <div class="sec-head">
 <p class="sec-no">08 / MARKET RECEPTION</p>
 <h2>社会・ビジネスの受け止め：AIらしさは嘲笑の記号になった</h2>
-</div><div class="viz" id="society-viz"><p class="viz-title">AIらしさが批判された主な出来事<small>ラベルを押すと詳細</small></p><div class="tl"></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="society-viz"><p class="viz-title">AIらしさが批判された主な出来事</p><div class="tl"></div><div aria-live="polite" class="panel"></div></div>
 
 
 
@@ -957,7 +957,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <div class="sec-head">
 <p class="sec-no">09 / REGULATION &amp; TECHNICAL CONTROLS</p>
 <h2>規制と検出技術：AIであることを示す義務と、その限界</h2>
-</div><div class="viz" id="gov-viz"><p class="viz-title">表示義務と指針の時期<small>ラベルを押すと内容</small></p><div class="tl"></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="gov-viz"><p class="viz-title">表示義務と指針の時期</p><div class="tl"></div><div aria-live="polite" class="panel"></div></div>
 
 
 <details class="more"><summary>詳細を読む（表・事例・出典）</summary><div class="more-body"><div class="scroll-x">
@@ -1000,7 +1000,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <span><span class="tchip c3">③</span>文脈欠落型</span>
 <span><span class="tchip cx">偽装</span>AIを人間に見せた</span>
 <span><span class="tchip cx">開示</span>開示のあり方が論点</span>
-</div><div class="viz" id="ind-viz"><p class="viz-title">業界別の事故マップ<small>類型で絞り込み、カードを押すと詳細</small></p><div class="tabs"></div><div class="tiles"></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="ind-viz"><p class="viz-title">業界別の事故マップ</p><div class="tabs"></div><div class="tiles"></div><div aria-live="polite" class="panel"></div></div>
 
 <h3>業界横断の3つの法則</h3>
 <div class="laws">
@@ -1034,7 +1034,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <p class="sec-no">11 / CONSULTING DEEP DIVE</p>
 <h2>コンサルティングワークのAIらしさ：リサーチと資料作成で何が起きているか</h2>
 <p class="sub">コンサルタントの成果物は「調べた・考えた・まとめた」ことの証拠として買われてきた。生成AIはこの三つすべてに入り込み、それぞれに固有のAIらしさを残す。</p>
-</div><div class="viz" id="chain-viz"><p class="viz-title">コンサルの6工程と、AIらしさが出る場所<small>工程を押すと症状と品質ゲート</small></p><div class="steps" role="tablist"></div><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="chain-viz"><p class="viz-title">コンサルの6工程と、AIらしさが出る場所</p><div class="steps" role="tablist"></div><div aria-live="polite" class="panel"></div></div>
 
 
 
@@ -1191,7 +1191,7 @@ ol.actions.acc li .ans { padding: 0 14px 12px 50px; font-size: 13px; }
 <div class="law"><p class="no">FINDING 1</p><h4>指紋の多くは「器」に付く</h4><p>赤い波線、書体の混在、文字の縮小、ファイル情報は、生成に使われたライブラリの既定値がそのまま残った結果である。python-pptx の既定テンプレートは、言語が英語（米国）、比率が4:3、作成日が2013年、最終更新者が開発者名になっている（本報告で確認）。さらにAIは描画結果を見ずに座標と文字数で配置するため、和文の幅と高さを読み違え、重なりとはみ出しを起こす。</p></div>
 <div class="law"><p class="no">FINDING 2</p><h4>経路が違えば指紋も違う</h4><p>コードで生成した資料には既定値の指紋、スライド生成サービスには型とデザインの指紋、チャット画面からのコピペには記号と痕跡文字列の指紋が付く。作られた経路が分かれば、点検する場所も絞れる。</p></div>
 <div class="law"><p class="no">FINDING 3</p><h4>作成者の画面では見えない指紋がある</h4><p>赤い波線はPPTXを編集画面で開いたときに出る校正表示で、作成者がPDFやスライドショーで確認しても見つからない。書体の置き換わりと縮小の度合いも、受け手のソフトとフォント環境で変わる。確認は、受け手と同じ形式・同じソフトで開いて行う。</p></div>
-</div><div class="viz" id="ba-viz"><p class="viz-title">AIっぽいスライドと修正版<small>つまみを動かして比較。番号を押すと指紋の説明</small></p><div class="cmp"></div><input aria-label="比較の位置（左へ動かすと修正版）" class="cmp-range" max="100" min="0" type="range" value="100"/><div aria-live="polite" class="panel"></div></div>
+</div><div class="viz" id="ba-viz"><p class="viz-title">AIっぽいスライドと修正版</p><div class="cmp"></div><input aria-label="比較の位置（左へ動かすと修正版）" class="cmp-range" max="100" min="0" type="range" value="100"/><div aria-live="polite" class="panel"></div></div>
 
 
 
@@ -1337,7 +1337,7 @@ $ python ai_tell_linter.py after.pptx
 <p class="sec-no">13 / AI SPECIALIST COUNCIL</p>
 <h2>多レンズ評議：5つの専門視点、5つの対立、1つの統合提言</h2>
 <p class="sub">各レンズは他レンズの結論に引きずられずに独立して評価し、その後で対立を明示した。</p>
-</div><div class="viz net-viz" id="net-viz"><p class="viz-title">5つのレンズと5つの対立<small>円（レンズ）か番号（対立）を押す</small></p><div class="net"><svg aria-label="5つの専門レンズと対立の関係図" role="img"></svg><div aria-live="polite" class="panel"></div></div></div>
+</div><div class="viz net-viz" id="net-viz"><p class="viz-title">5つのレンズと5つの対立</p><div class="net"><svg aria-label="5つの専門レンズと対立の関係図" role="img"></svg><div aria-live="polite" class="panel"></div></div></div>
 
 
 

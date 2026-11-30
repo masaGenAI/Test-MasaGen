@@ -1640,8 +1640,8 @@ SECTIONS.push({
         en: "The end-to-end turnaround process"
       },
       sub: {
-        ja: "各ステップをタップ",
-        en: "Tap each step"
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3135,8 +3135,8 @@ SECTIONS.push({
         en: "PE Portfolio Management Lifecycle"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3220,8 +3220,8 @@ SECTIONS.push({
         en: "100-Day Plan Flow"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3305,8 +3305,8 @@ SECTIONS.push({
         en: "Value Creation Bridge"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3390,8 +3390,8 @@ SECTIONS.push({
         en: "Exit Readiness Preparation"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3475,8 +3475,8 @@ SECTIONS.push({
         en: "Taxonomy of Exit Routes"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3578,8 +3578,8 @@ SECTIONS.push({
         en: "Value Creation Lever Tree"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3681,8 +3681,8 @@ SECTIONS.push({
         en: "PE Governance Structure"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3784,8 +3784,8 @@ SECTIONS.push({
         en: "Monitoring KPI Tree"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7024,8 +7024,8 @@ SECTIONS.push({
         en: "Strategy Formulation Process"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7109,8 +7109,8 @@ SECTIONS.push({
         en: "From Analysis to Strategy"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7194,8 +7194,8 @@ SECTIONS.push({
         en: "Strategy Map Causal Chain"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7269,8 +7269,8 @@ SECTIONS.push({
         en: "Disruptive Innovation Trajectory"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7344,8 +7344,8 @@ SECTIONS.push({
         en: "Porter Generic Strategies"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7447,8 +7447,8 @@ SECTIONS.push({
         en: "Ansoff Growth Matrix"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7550,8 +7550,8 @@ SECTIONS.push({
         en: "BCG Growth-Share Matrix"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -7653,8 +7653,8 @@ SECTIONS.push({
         en: "VRIO Decision Tree"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -10820,8 +10820,8 @@ SECTIONS.push({
         en: "From Accounting Profit to Tax"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -10924,8 +10924,8 @@ SECTIONS.push({
         en: "Transfer Pricing Process"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11009,8 +11009,8 @@ SECTIONS.push({
         en: "M&A Legal Process"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11094,8 +11094,8 @@ SECTIONS.push({
         en: "Timely Disclosure Decision Flow"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11179,8 +11179,8 @@ SECTIONS.push({
         en: "Taxonomy of Business Taxes"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11282,8 +11282,8 @@ SECTIONS.push({
         en: "Key Contract Clause Map"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11385,8 +11385,8 @@ SECTIONS.push({
         en: "Governance Bodies Structure"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -11488,8 +11488,8 @@ SECTIONS.push({
         en: "Three Lines of Defense"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -14655,8 +14655,8 @@ SECTIONS.push({
         en: "End-to-End Deal (Cross-Domain)"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -14760,8 +14760,8 @@ SECTIONS.push({
         en: "Capital Allocation Cycle"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       nodes: [
         {
@@ -14829,8 +14829,8 @@ SECTIONS.push({
         en: "Risk Contagion Chain (Cross-Domain)"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -14915,8 +14915,8 @@ SECTIONS.push({
         en: "Performance Management Loop"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       nodes: [
         {
@@ -14974,8 +14974,8 @@ SECTIONS.push({
         en: "Unified Value-Creation Driver Tree"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -15077,8 +15077,8 @@ SECTIONS.push({
         en: "CFO Agenda Map"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -15180,8 +15180,8 @@ SECTIONS.push({
         en: "Hub Knowledge Integration Map"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -15283,8 +15283,8 @@ SECTIONS.push({
         en: "Control & Risk Structure"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18456,8 +18456,8 @@ SECTIONS.push({
         en: "Case-Analysis Approach"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18541,8 +18541,8 @@ SECTIONS.push({
         en: "M&A Case Decision Flow"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18626,8 +18626,8 @@ SECTIONS.push({
         en: "Turnaround Sequence"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18711,8 +18711,8 @@ SECTIONS.push({
         en: "Crisis Response Flow"
       },
       sub: {
-        ja: "各ステップをタップで詳細。",
-        en: "Tap each step for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18796,8 +18796,8 @@ SECTIONS.push({
         en: "Map of Case Types"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -18899,8 +18899,8 @@ SECTIONS.push({
         en: "Value-Creation Tree Across Cases"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -19002,8 +19002,8 @@ SECTIONS.push({
         en: "PE Case Value Bridge"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -19105,8 +19105,8 @@ SECTIONS.push({
         en: "Capital Allocation Options"
       },
       sub: {
-        ja: "各項目をタップで詳細。",
-        en: "Tap each item for detail."
+        ja: "",
+        en: ""
       },
       container: {
         label: {

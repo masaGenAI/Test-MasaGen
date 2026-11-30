@@ -2486,7 +2486,7 @@ function PortalDaily({ lang, onResume }) {
                     <button type="button" style={{ ...btn, padding: "4px 9px", fontSize: 11.5 }} aria-expanded={noteFor === c.id} onClick={() => setNoteFor((v) => (v === c.id ? null : c.id))}>✎ {note ? (en ? "Note" : "メモあり") : (en ? "Note" : "メモ")}</button>
                   </div>
                   <div style={{ ...small, marginTop: 5, lineHeight: 1.5 }}>
-                    {c.src ? ((en ? "Counted automatically from " : "自動：") + c.src[en ? 1 : 0] + (s === "off" ? (en ? " (cancelled for this day)" : "（この日は取消）") : "")) : (en ? "Outside Nova — tap to record." : "Nova の外でやること。タップで記録。")}
+                    {c.src ? ((en ? "Counted automatically from " : "自動：") + c.src[en ? 1 : 0] + (s === "off" ? (en ? " (cancelled for this day)" : "（この日は取消）") : "")) : (en ? "Outside Nova." : "Nova の外でやること。")}
                   </div>
                   {noteFor === c.id ? (
                     <textarea defaultValue={note} maxLength={300} rows={2} placeholder={en ? "Optional note" : "任意のメモ"}

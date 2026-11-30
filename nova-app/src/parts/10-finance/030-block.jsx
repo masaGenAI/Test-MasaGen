@@ -2155,8 +2155,8 @@ SECTIONS.push({
         en: "Taxonomy of AI pricing models"
       },
       sub: {
-        ja: "各ノードをタップで詳細",
-        en: "Tap each node for detail"
+        ja: "",
+        en: ""
       },
       container: {
         label: {
@@ -3329,8 +3329,8 @@ SECTIONS.push({
         en: "Where pricing actually moved by 2026 (verified Sept 2026)"
       },
       sub: {
-        ja: "各社公表値。タップで詳細。引用時は必ず一次情報を確認",
-        en: "Vendor-published figures; tap for detail; verify at the source before quoting"
+        ja: "各社公表値。引用時は必ず一次情報を確認",
+        en: "Vendor-published figures; verify at the source before quoting"
       },
       container: {
         label: {

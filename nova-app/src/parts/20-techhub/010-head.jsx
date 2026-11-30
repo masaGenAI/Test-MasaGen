@@ -74,7 +74,7 @@ const UI = {
   d_generator: ["シナリオ生成", "Scenario Gen"],
   // 開発・言語道場
   dl_intro: ["AIアーキテクトの土台となる開発の基礎とプログラミング言語を、用語から体系的に。Git/GitHubなどの開発基礎、ネットワーク・データ形式・コンテナ等の周辺基礎、プログラミングの概念、そして各言語が「どの設計問題を解く道具か」を学ぶ。カテゴリを選んで開始。", "Build the developer foundation and programming-language literacy that underpins an AI architect — from terms up. Dev basics (Git/GitHub), surrounding basics (networking, data formats, containers), programming concepts, and what design problem each language is a tool for. Pick a category to start."],
-  dl_pick: ["カテゴリを選択（押すと開始）", "Pick a category (tap to start)"],
+  dl_pick: ["カテゴリを選択", "Pick a category"],
   dl_count: ["問", " Q"],
   dl_back: ["カテゴリ選択へ", "Back to categories"],
   dl_soon: ["準備中", "Coming soon"],
@@ -165,12 +165,12 @@ const UI = {
   aq_problem: ["問題点", "Problem"],
   aq_fix: ["正しい設計：", "Correct design: "],
   // 業界別パターン
-  iv_intro: ["業界ごとに「効くアーキテクチャの型」は違います。18業界の代表パターン（既存事例＋想定構成）を収録。カードをクリックで詳細と、関連する図面道場の図が開きます。面接で「この業界ならこう設計する」と語れる引き出しに。", "The winning architecture pattern differs by industry. 18 industries with representative patterns (real + envisioned). Click a card for details and the related diagrams — an arsenal for saying 'for this industry, I'd design it this way' in interviews."],
+  iv_intro: ["業界ごとに「効くアーキテクチャの型」は違います。18業界の代表パターン（既存事例＋想定構成）を収録。面接で「この業界ならこう設計する」と語れる引き出しに。", "The winning architecture pattern differs by industry. 18 industries with representative patterns (real + envisioned). An arsenal for saying 'for this industry, I'd design it this way' in interviews."],
   iv_pattern: ["アーキテクチャの型", "Architecture Pattern"],
   iv_key: ["設計の勘所：", "Design crux: "],
   iv_watch: ["注意点：", "Watch out: "],
   iv_exist: ["既存事例：", "Real examples: "],
-  iv_related: ["関連する図面（クリックで構成図）", "Related diagrams"],
+  iv_related: ["関連する図面", "Related diagrams"],
   iv_detail: ["詳細と構成図 ▾", "Details & diagrams ▾"],
   // 図面道場ビュー
   dg_intro: ["基礎 → 応用 → 最新 の順に並べています。見たい図面を選んでください。土台のWeb三層から、2026年最新のMCP・コンテキストエンジニアリングまで。", "Ordered Basics → Applied → Cutting-edge. Pick a diagram to open — from the foundational three-tier web app to 2026's latest MCP and context engineering."],
@@ -178,10 +178,9 @@ const UI = {
   dg_applied: ["応用", "Applied"],
   dg_advanced: ["最新・高度", "Cutting-edge"],
   dg_open: ["開く →", "Open →"],
-  dg_draghint: ["💡 ノードをドラッグで動かせます。クリックで詳細と出典が開きます。", "💡 Drag nodes to rearrange. Click a node for details and sources."],
   // クイズ画面
   qz_title: ["クイズ — 全{n}問", "Quiz — {n} questions"],
-  qz_intro: ["計算・誤り選択・状況判断に加え、統計数値(Key numbers)・高度専門用語(Expertise)・動向・新技術（主に2024〜2025年）まで15テーマ。選択肢は毎回シャッフルし、正解が最長になる偏りも是正済み。テーマを押すと出題開始（大きなテーマは最初の出題範囲から。出題中の画面で難易度・出題範囲を切り替えられます）。各問に難易度★を表示。", "15 themes — from calculation, error-spotting and judgment to key statistics (Key numbers), advanced terminology (Expertise), and trends and new techniques (mostly 2024–25). Options are shuffled each time and length bias is corrected. Tap a theme to start (large themes begin with the first range; switch difficulty and range from within the quiz). Each question shows a difficulty ★."],
+  qz_intro: ["計算・誤り選択・状況判断に加え、統計数値(Key numbers)・高度専門用語(Expertise)・動向・新技術（主に2024〜2025年）まで15テーマ。選択肢は毎回シャッフルし、正解が最長になる偏りも是正済み。各問に難易度★を表示。", "15 themes — from calculation, error-spotting and judgment to key statistics (Key numbers), advanced terminology (Expertise), and trends and new techniques (mostly 2024–25). Options are shuffled each time and length bias is corrected. Each question shows a difficulty ★."],
   qz_theme: ["テーマを選ぶ", "Pick a theme"],
   qz_diff: ["難易度を選ぶ", "Pick difficulty"],
   qz_order: ["出題順", "Question order"],
@@ -281,7 +280,7 @@ const UI = {
   qz_clearfilter: ["絞り込み解除", "Clear filter"],
   qz_filtered: ["用語で絞り込み中：", "Filtered by term: "],
   // 企業研究カード
-  co_note: ["※ 2026年半ば時点の一般的な整理（Google Cloud Next 2026・Microsoft Build 2026等を反映）。各カードの末尾に「最終確認」の日付と確認の程度（Web検索の要約で照合したか、未再確認か）を示す。組織名・面接プロセス・製品名は流動的なため応募直前に必ず最新情報を確認。カードをクリックで詳細。", "* General overview as of mid-2026 (reflecting Google Cloud Next 2026, Microsoft Build 2026, etc.). Each card ends with a \"last checked\" date and how it was checked (web-search summaries or not re-checked). Org names, interview processes, and products change fast — verify the latest before applying. Click a card for details."],
+  co_note: ["※ 2026年半ば時点の一般的な整理（Google Cloud Next 2026・Microsoft Build 2026等を反映）。各カードの末尾に「最終確認」の日付と確認の程度（Web検索の要約で照合したか、未再確認か）を示す。組織名・面接プロセス・製品名は流動的なため応募直前に必ず最新情報を確認。", "* General overview as of mid-2026 (reflecting Google Cloud Next 2026, Microsoft Build 2026, etc.). Each card ends with a \"last checked\" date and how it was checked (web-search summaries or not re-checked). Org names, interview processes, and products change fast — verify the latest before applying."],
   co_roles: ["ビジネス寄り職種：", "Business-side roles: "],
   co_loop: ["面接ループ：", "Interview loop: "],
   co_fit: ["フィット分析：", "Fit analysis: "],
@@ -289,7 +288,6 @@ const UI = {
   co_asks: ["問われやすい設計：", "Design questions: "],
   co_edge: ["あなたの差別化：", "Your edge: "],
   co_askthem: ["逆質問例：", "Question to ask: "],
-  co_clickdetail: ["クリックで詳細 ▾", "Click for details ▾"],
   co_asof: ["最終確認：", "Last checked: "],
   // 企業研究サブビュー
   cmp_note: ["※ 一目で違いを掴むための整理。◎＝噛み合わせ最良、◯＝有効。応募戦略の起点に。", "* An at-a-glance comparison. ◎ = best fit, ◯ = solid. A starting point for application strategy."],
@@ -605,8 +603,8 @@ const DIAGRAMS = {
   basics: {
     title: "Webアプリの三層構成",
     refs: ["awswa", "well12", "gcpwa"],
-    sub: "AIの前に、そもそものシステムの土台。全てのアーキ議論はここから始まる。ノードをクリック。",
-    subEn: "The very foundation of any system, before AI. Every architecture discussion starts here. Click a node.",
+    sub: "AIの前に、そもそものシステムの土台。全てのアーキ議論はここから始まる。",
+    subEn: "The very foundation of any system, before AI. Every architecture discussion starts here.",
     view: "0 0 940 400",
     nodes: [
       { id: "usr", label: "ユーザー", en: "Client / Browser", x: 30, y: 180 },
@@ -631,8 +629,8 @@ const DIAGRAMS = {
   llmapp: {
     title: "LLMアプリの最小構成",
     refs: ["awsgenai", "azureai", "buildagents"],
-    sub: "一番シンプルな「AI機能」の作り。ここに検索やツールを足すとRAG・エージェントになる。ノードをクリック。",
-    subEn: "The simplest form of an 'AI feature.' Add retrieval or tools here and it becomes RAG or an agent. Click a node.",
+    sub: "一番シンプルな「AI機能」の作り。ここに検索やツールを足すとRAG・エージェントになる。",
+    subEn: "The simplest form of an 'AI feature.' Add retrieval or tools here and it becomes RAG or an agent.",
     view: "0 0 940 360",
     nodes: [
       { id: "usr", label: "ユーザー", en: "User", x: 30, y: 160 },
@@ -657,8 +655,8 @@ const DIAGRAMS = {
   rag: {
     title: "本番RAGリファレンス構成",
     refs: ["ragp", "hyde", "awsgenai"],
-    sub: "「PoCのRAG」と「本番のRAG」の差分こそ面接の頻出論点。ノードをクリック。",
-    subEn: "The gap between 'PoC RAG' and 'production RAG' is a frequent interview topic. Click a node.",
+    sub: "「PoCのRAG」と「本番のRAG」の差分こそ面接の頻出論点。",
+    subEn: "The gap between 'PoC RAG' and 'production RAG' is a frequent interview topic.",
     view: "0 0 940 470",
     nodes: [
       { id: "src", label: "データソース", en: "Sources", x: 20, y: 30 },
@@ -693,8 +691,8 @@ const DIAGRAMS = {
   agent: {
     title: "エージェント・オーケストレーション構成",
     refs: ["react", "buildagents", "reflexion"],
-    sub: "2026年の面接はRAGより一段進み「エージェントの制御」を問う。ノードをクリック。",
-    subEn: "2026 interviews go a step past RAG to ask about 'controlling agents.' Click a node.",
+    sub: "2026年の面接はRAGより一段進み「エージェントの制御」を問う。",
+    subEn: "2026 interviews go a step past RAG to ask about 'controlling agents.'",
     view: "0 0 940 470",
     nodes: [
       { id: "usr", label: "ユーザー", en: "User", x: 20, y: 190 },
@@ -721,8 +719,8 @@ const DIAGRAMS = {
   platform: {
     title: "エンタープライズLLMプラットフォーム構成",
     refs: ["awswa", "azureai", "vertex"],
-    sub: "個別アプリでなく「全社基盤」を設計できるかがアーキテクト職の分水嶺。ノードをクリック。",
-    subEn: "Whether you can design a 'company-wide platform,' not just individual apps, is the dividing line for an architect role. Click a node.",
+    sub: "個別アプリでなく「全社基盤」を設計できるかがアーキテクト職の分水嶺。",
+    subEn: "Whether you can design a 'company-wide platform,' not just individual apps, is the dividing line for an architect role.",
     view: "0 0 940 430",
     nodes: [
       { id: "idp", label: "認証・認可", en: "IdP & RBAC", x: 120, y: 30 },
@@ -757,8 +755,8 @@ const DIAGRAMS = {
   inference: {
     title: "推論サービング&最適化",
     refs: ["paged", "flash", "vllm"],
-    sub: "「APIを呼ぶ側」から「サービングを設計する側」へ。技術面接で深さを示す主戦場。ノードをクリック。",
-    subEn: "From 'the side that calls the API' to 'the side that designs serving.' The main arena for showing depth in a technical interview. Click a node.",
+    sub: "「APIを呼ぶ側」から「サービングを設計する側」へ。技術面接で深さを示す主戦場。",
+    subEn: "From 'the side that calls the API' to 'the side that designs serving.' The main arena for showing depth in a technical interview.",
     view: "0 0 940 430",
     nodes: [
       { id: "reg", label: "モデルレジストリ", en: "Model Registry", x: 190, y: 30 },
@@ -791,8 +789,8 @@ const DIAGRAMS = {
   security: {
     title: "セキュリティ&脅威モデル",
     refs: ["owasp", "promptinj", "nist"],
-    sub: "2026年の面接で急伸中の領域。攻撃を「構造」で語れると一段上に見える。ノードをクリック。",
-    subEn: "A fast-rising area in 2026 interviews. Being able to discuss attacks 'structurally' looks a level above. Click a node.",
+    sub: "2026年の面接で急伸中の領域。攻撃を「構造」で語れると一段上に見える。",
+    subEn: "A fast-rising area in 2026 interviews. Being able to discuss attacks 'structurally' looks a level above.",
     view: "0 0 940 430",
     nodes: [
       { id: "inj", label: "プロンプト注入", en: "Injection (threat)", x: 20, y: 110 },
@@ -823,8 +821,8 @@ const DIAGRAMS = {
   tuning: {
     title: "学習・カスタマイズパイプライン",
     refs: ["lora", "dpo", "rlhf", "distill"],
-    sub: "「使う側」から「作る側」の語彙へ。SFT/DPO/LoRA/蒸留の位置関係を1枚で。ノードをクリック。",
-    subEn: "From the vocabulary of 'the user' to 'the builder.' The positions of SFT/DPO/LoRA/distillation in one view. Click a node.",
+    sub: "「使う側」から「作る側」の語彙へ。SFT/DPO/LoRA/蒸留の位置関係を1枚で。",
+    subEn: "From the vocabulary of 'the user' to 'the builder.' The positions of SFT/DPO/LoRA/distillation in one view.",
     view: "0 0 940 430",
     nodes: [
       { id: "dat", label: "データ収集", en: "Data Sourcing", x: 20, y: 30 },
@@ -859,8 +857,8 @@ const DIAGRAMS = {
   llmops: {
     title: "評価・LLMOpsループ",
     refs: ["nist", "stanford", "awsgenai"],
-    sub: "「作って終わり」を許さない継続改善の閉ループ。品質を語る面接の最重要図面。ノードをクリック。",
-    subEn: "The closed loop of continuous improvement that forbids 'ship and forget.' The most important diagram for interviews about quality. Click a node.",
+    sub: "「作って終わり」を許さない継続改善の閉ループ。品質を語る面接の最重要図面。",
+    subEn: "The closed loop of continuous improvement that forbids 'ship and forget.' The most important diagram for interviews about quality.",
     view: "0 0 940 430",
     nodes: [
       { id: "gold", label: "ゴールデンセット", en: "Golden Dataset", x: 20, y: 30 },
@@ -895,8 +893,8 @@ const DIAGRAMS = {
   resilience: {
     title: "耐障害・マルチリージョン構成",
     refs: ["awswa", "raftp", "azurewa"],
-    sub: "「落ちないAI基盤」をどう設計するか。可用性・整合・コストの綱引きを図で語る。ノードをクリック。",
-    subEn: "How to design an 'AI platform that doesn't go down.' Discuss the tug-of-war of availability, consistency, and cost with a diagram. Click a node.",
+    sub: "「落ちないAI基盤」をどう設計するか。可用性・整合・コストの綱引きを図で語る。",
+    subEn: "How to design an 'AI platform that doesn't go down.' Discuss the tug-of-war of availability, consistency, and cost with a diagram.",
     view: "0 0 940 430",
     nodes: [
       { id: "usr", label: "ユーザー", en: "Users", x: 20, y: 190 },
@@ -925,8 +923,8 @@ const DIAGRAMS = {
   finops: {
     title: "AIコスト統制・FinOps構成",
     refs: ["awsgenai", "azurewa", "mckinsey"],
-    sub: "「AIの原価を経営が語れる」状態を作る。単価・配賦・最適化を1枚で。ノードをクリック。",
-    subEn: "Get to a state where 'leadership can discuss AI's cost.' Unit price, allocation, and optimization in one view. Click a node.",
+    sub: "「AIの原価を経営が語れる」状態を作る。単価・配賦・最適化を1枚で。",
+    subEn: "Get to a state where 'leadership can discuss AI's cost.' Unit price, allocation, and optimization in one view.",
     view: "0 0 940 430",
     nodes: [
       { id: "app", label: "利用アプリ群", en: "Consumers", x: 20, y: 190 },
@@ -953,8 +951,8 @@ const DIAGRAMS = {
   staircase: {
     title: "カスタマイズの階段",
     refs: ["ragp", "lora", "distill", "scaling"],
-    sub: "「どこまでやるか」の全体地図。安い手段から試し、最後に事前学習。順序を間違えないための1枚。ノードをクリック。",
-    subEn: "The whole map of 'how far to go.' Try cheap means first, pretrain last. One view so you don't get the order wrong. Click a node.",
+    sub: "「どこまでやるか」の全体地図。安い手段から試し、最後に事前学習。順序を間違えないための1枚。",
+    subEn: "The whole map of 'how far to go.' Try cheap means first, pretrain last. One view so you don't get the order wrong.",
     view: "0 0 940 400",
     nodes: [
       { id: "base", label: "汎用モデル", en: "Base Model", x: 30, y: 300 },
@@ -979,8 +977,8 @@ const DIAGRAMS = {
   multiagent: {
     title: "マルチエージェント協調",
     refs: ["buildagents", "react", "reflexion"],
-    sub: "単一エージェントの次。「指揮者＋専門家チーム」で複雑な業務を分担する2026年の主流構成。ノードをクリック。",
-    subEn: "The step after a single agent. The 2026 mainstream: a 'conductor + specialist team' dividing complex work. Click a node.",
+    sub: "単一エージェントの次。「指揮者＋専門家チーム」で複雑な業務を分担する2026年の主流構成。",
+    subEn: "The step after a single agent. The 2026 mainstream: a 'conductor + specialist team' dividing complex work.",
     view: "0 0 940 420",
     nodes: [
       { id: "usr", label: "ユーザー", en: "User", x: 30, y: 190 },
@@ -1011,8 +1009,8 @@ const DIAGRAMS = {
   mcp: {
     title: "MCP・ツール連携標準",
     refs: ["mcp", "buildagents"],
-    sub: "2025-26年に普及した「AIとツールを繋ぐ標準規格」。N×Mの接続問題を解く最新トピック。ノードをクリック。",
-    subEn: "The 'standard for connecting AI to tools' that spread in 2025-26. The latest topic solving the N×M connection problem. Click a node.",
+    sub: "2025-26年に普及した「AIとツールを繋ぐ標準規格」。N×Mの接続問題を解く最新トピック。",
+    subEn: "The 'standard for connecting AI to tools' that spread in 2025-26. The latest topic solving the N×M connection problem.",
     view: "0 0 940 400",
     nodes: [
       { id: "host", label: "AIアプリ", en: "MCP Host", x: 30, y: 190 },
@@ -1039,8 +1037,8 @@ const DIAGRAMS = {
   contexteng: {
     title: "コンテキストエンジニアリング",
     refs: ["contexteng", "lostmid", "buildagents"],
-    sub: "2025年以降の中心概念。「プロンプト」でなく、モデルに渡す情報全体を設計する営み。ノードをクリック。",
-    subEn: "The central concept since 2025. Designing the whole set of information passed to the model, not the 'prompt.' Click a node.",
+    sub: "2025年以降の中心概念。「プロンプト」でなく、モデルに渡す情報全体を設計する営み。",
+    subEn: "The central concept since 2025. Designing the whole set of information passed to the model, not the 'prompt.'",
     view: "0 0 940 420",
     nodes: [
       { id: "goal", label: "タスク/目標", en: "Task", x: 30, y: 200 },
@@ -1069,8 +1067,8 @@ const DIAGRAMS = {
   distributed: {
     title: "分散システムの基本",
     refs: ["raftp", "awswa", "well12"],
-    sub: "AI基盤も結局は分散システム。スケール・整合・障害の三つ巴を、まずここで押さえる。ノードをクリック。",
-    subEn: "An AI platform is ultimately a distributed system. Grasp the three-way struggle of scale, consistency, and failure here first. Click a node.",
+    sub: "AI基盤も結局は分散システム。スケール・整合・障害の三つ巴を、まずここで押さえる。",
+    subEn: "An AI platform is ultimately a distributed system. Grasp the three-way struggle of scale, consistency, and failure here first.",
     view: "0 0 940 400",
     nodes: [
       { id: "cli", label: "クライアント", en: "Clients", x: 30, y: 180 },
@@ -1095,8 +1093,8 @@ const DIAGRAMS = {
   datapipeline: {
     title: "データパイプライン構成",
     refs: ["gcpwa", "awswa", "stanford"],
-    sub: "「AIの賢さの大半はデータで決まる」。RAGやFTの上流を支えるデータ処理の全体像。ノードをクリック。",
-    subEn: "'Most of AI's smarts are decided by data.' The whole picture of data processing that feeds RAG and fine-tuning. Click a node.",
+    sub: "「AIの賢さの大半はデータで決まる」。RAGやFTの上流を支えるデータ処理の全体像。",
+    subEn: "'Most of AI's smarts are decided by data.' The whole picture of data processing that feeds RAG and fine-tuning.",
     view: "0 0 940 400",
     nodes: [
       { id: "src", label: "データソース", en: "Sources", x: 30, y: 180 },
@@ -1123,8 +1121,8 @@ const DIAGRAMS = {
   vectorsearch: {
     title: "ベクトル検索の内部",
     refs: ["hnsw", "hyde", "ragp"],
-    sub: "RAGの心臓部を一段深く。埋め込みからANN・ハイブリッド・リランクまで、検索の仕組みを分解。ノードをクリック。",
-    subEn: "The heart of RAG, a level deeper. Decompose the search mechanism from embedding to ANN, hybrid, and reranking. Click a node.",
+    sub: "RAGの心臓部を一段深く。埋め込みからANN・ハイブリッド・リランクまで、検索の仕組みを分解。",
+    subEn: "The heart of RAG, a level deeper. Decompose the search mechanism from embedding to ANN, hybrid, and reranking.",
     view: "0 0 940 400",
     nodes: [
       { id: "q", label: "クエリ", en: "Query", x: 30, y: 180 },
@@ -1151,8 +1149,8 @@ const DIAGRAMS = {
   toolexec: {
     title: "エージェントのツール実行",
     refs: ["buildagents", "owasp", "mcp"],
-    sub: "エージェントが「行動」する部分の安全設計。サンドボックス・権限・承認・補償を分解。ノードをクリック。",
-    subEn: "The safety design of the part where an agent 'acts.' Decompose sandbox, permissions, approval, and compensation. Click a node.",
+    sub: "エージェントが「行動」する部分の安全設計。サンドボックス・権限・承認・補償を分解。",
+    subEn: "The safety design of the part where an agent 'acts.' Decompose sandbox, permissions, approval, and compensation.",
     view: "0 0 940 400",
     nodes: [
       { id: "agent", label: "エージェント", en: "Agent", x: 30, y: 180 },
@@ -1181,8 +1179,8 @@ const DIAGRAMS = {
   defense: {
     title: "ガードレール多層防御",
     refs: ["owasp", "promptinj", "nist"],
-    sub: "「検知率99%でも破られる」前提の守り。単層でなく多層で守る2026年の安全設計。ノードをクリック。",
-    subEn: "Defense premised on 'even 99% detection gets broken.' The 2026 safety design that defends in layers, not one. Click a node.",
+    sub: "「検知率99%でも破られる」前提の守り。単層でなく多層で守る2026年の安全設計。",
+    subEn: "Defense premised on 'even 99% detection gets broken.' The 2026 safety design that defends in layers, not one.",
     view: "0 0 940 420",
     nodes: [
       { id: "in", label: "入力", en: "User Input", x: 30, y: 190 },
@@ -1209,8 +1207,8 @@ const DIAGRAMS = {
   ondevice: {
     title: "オンデバイス・ハイブリッド推論",
     refs: ["pcc", "distill", "stanford"],
-    sub: "Apple Intelligenceの設計思想。プライバシーとコストをエッジで解く最新の振り分け設計。ノードをクリック。",
-    subEn: "Apple Intelligence's design philosophy. The latest routing design that solves privacy and cost at the edge. Click a node.",
+    sub: "Apple Intelligenceの設計思想。プライバシーとコストをエッジで解く最新の振り分け設計。",
+    subEn: "Apple Intelligence's design philosophy. The latest routing design that solves privacy and cost at the edge.",
     view: "0 0 940 400",
     nodes: [
       { id: "usr", label: "ユーザー", en: "User", x: 30, y: 180 },
@@ -1235,8 +1233,8 @@ const DIAGRAMS = {
   safety_levels: {
     title: "安全性フレームワーク（RSP/ASL）",
     refs: ["asl", "rsp"],
-    sub: "能力のしきい値に安全策を紐づける段階的枠組み。生物安全レベルに倣い、能力が上がるほど統制を強める。調達・統制で参照が増える。ノードをクリック。",
-    subEn: "A graduated framework tying safeguards to capability thresholds. Modeled on biosafety levels — the more capable the model, the stronger the controls. Increasingly referenced in procurement/governance. Click a node.",
+    sub: "能力のしきい値に安全策を紐づける段階的枠組み。生物安全レベルに倣い、能力が上がるほど統制を強める。調達・統制で参照が増える。",
+    subEn: "A graduated framework tying safeguards to capability thresholds. Modeled on biosafety levels — the more capable the model, the stronger the controls. Increasingly referenced in procurement/governance.",
     view: "0 0 940 420",
     nodes: [
       { id: "cap", label: "能力評価", en: "Capability Eval", x: 40, y: 200 },
@@ -1261,8 +1259,8 @@ const DIAGRAMS = {
   kvopt: {
     title: "KVキャッシュ最適化の全体像",
     refs: ["mla", "pagedattn"],
-    sub: "長文脈のコストを支配するKVキャッシュを、どの技術でどう削るか。メモリ・帯域・再計算の三方向から攻める。ノードをクリック。",
-    subEn: "How to shrink the KV cache that dominates long-context cost — attacking from memory, bandwidth, and recomputation. Click a node.",
+    sub: "長文脈のコストを支配するKVキャッシュを、どの技術でどう削るか。メモリ・帯域・再計算の三方向から攻める。",
+    subEn: "How to shrink the KV cache that dominates long-context cost — attacking from memory, bandwidth, and recomputation.",
     view: "0 0 940 420",
     nodes: [
       { id: "req", label: "リクエスト", en: "Request", x: 40, y: 200 },

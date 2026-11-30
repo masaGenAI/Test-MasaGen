@@ -1904,7 +1904,7 @@ function DiagramEngagementMap({ lang }) {
             </g>
           );
         })}
-        <text x={320} y={16} textAnchor="middle" fill={C.sub} fontSize="11">{t("段階をクリック — 主役の思考法が切り替わる", "Click a stage — the leading disciplines change")}</text>
+        <text x={320} y={16} textAnchor="middle" fill={C.sub} fontSize="11">{t("段階ごとに主役の思考法が切り替わる", "The leading disciplines change by stage")}</text>
         <text x={320} y={106} textAnchor="middle" fill={C.sub} fontSize="10.5">{t("9つの思考法は並列ではなく、案件の工程ごとに主役が交代する", "The nine disciplines are not parallel; each stage has its leads")}</text>
       </svg>
       <div style={{ background: "#fff", border: `1.5px solid ${C.line}`, borderRadius: 12, padding: "14px 16px", marginTop: 8 }}>
@@ -3506,8 +3506,7 @@ function DiagramsTab({ lang, tt }) {
             <span style={{ fontSize: 11.5, fontWeight: 800, color: dom.color }}>{t(dom.ja, dom.en)}</span>
           </div>
           <h2 style={{ fontFamily: serif, fontSize: 20, margin: "2px 0 12px" }}>{tt(D.tj, D.te)}</h2>
-          <FigFrame id={"cons:" + D.id} lang={lang} terms={GLOSSARY} topic={tt(D.tj, D.te)}
-                    hint={t("図の中の文字をクリックすると意味が出て、自分の説明メモも残せます。「ラベルを隠して思い出す」で暗記、狭い画面では＋で拡大できます。", "Click any label for its meaning and to add your own note; hide the labels to test recall, or use ＋ to enlarge on a small screen.")}>
+          <FigFrame id={"cons:" + D.id} lang={lang} terms={GLOSSARY} topic={tt(D.tj, D.te)}>
             <D.C lang={lang} />
           </FigFrame>
         </Card>
@@ -4163,7 +4162,7 @@ function AtlasTab({ lang, tt }) {
           </div>
         </div>
         <div>
-          <AtlasH sub={tt("名称ではなく「文の主語」と「文の形」で層を分けた。カテゴリを押すと一覧が開く。", "Layers are split by the subject and the form of the statement, not by name. Tap a category to open its list.")}>{tt("3層の構造", "Three layers")}</AtlasH>
+          <AtlasH sub={tt("名称ではなく「文の主語」と「文の形」で層を分けた。", "Layers are split by the subject and the form of the statement, not by name.")}>{tt("3層の構造", "Three layers")}</AtlasH>
           <div style={{ ...atlasGrid(250), alignItems: "stretch" }}>{ATLAS_LORDER.map(layerCard)}</div>
         </div>
         <div>

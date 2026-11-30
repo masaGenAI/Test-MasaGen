@@ -614,7 +614,7 @@ function TabIssues() {
     <div>
       <SectionTitle jp="論点構造 — クライアント企業価値の最大化 × AI・AIエージェント" en="Issue Structure — AI & AI Agents for Client Enterprise Value" />
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 6 }}>
-        {en ? "One central question breaks into top issues A–I, mid issues (1)–(27) and 81 sub-issues, each tied to a work step (Step 1–9). Click any mid-issue box to open its sub-issues — each carries an established best practice or a detailed proposed approach, plus supporting data." : "全体の問いを大論点A〜I → 中論点（1）〜（27）→ 小論点81に分解し、検討ステップStep1〜9へ接続。中論点のボックスをクリックすると、小論点ごとの打ち手（確立したベストプラクティス／定石が未確立の論点は想定対応策）と裏づけの定量データが表示されます。"}
+        {en ? "One central question breaks into top issues A–I, mid issues (1)–(27) and 81 sub-issues, each tied to a work step (Step 1–9). Each mid-issue holds its sub-issues — each carries an established best practice or a detailed proposed approach, plus supporting data." : "全体の問いを大論点A〜I → 中論点（1）〜（27）→ 小論点81に分解し、検討ステップStep1〜9へ接続。各中論点には、小論点ごとの打ち手（確立したベストプラクティス／定石が未確立の論点は想定対応策）と裏づけの定量データがあります。"}
       </div>
       <FoldSection title={en ? "HOW TO SET ISSUES — the issue-thinking method" : "論点思考の型 — 問いを立て、絞り、構造化する"}>
         <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 10 }}>
@@ -729,7 +729,7 @@ function TabIssues() {
       </FoldSection>
       <FoldSection title={en ? "CONVERSION DRILLS — requests into issues, facts into hypotheses" : "変換ドリル — 依頼を論点に、事実を仮説に"}>
         <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 10 }}>
-          {en ? "Sixty flip cards. Read the situation, form your own answer first, then tap to reveal a model conversion and why it works — including the bad conversion most people make. Not multiple choice on purpose: the muscle here is producing, not recognizing." : "反転カード60枚。状況を読み、必ず自分の答えを作ってからタップして模範変換と「なぜ筋が良いか＋ありがちな悪い変換」を開く。あえて4択にしていない — ここで鍛えるのは選ぶ力でなく作る力。"}
+          {en ? "Sixty flip cards. Read the situation, form your own answer first, then compare it with a model conversion and why it works — including the bad conversion most people make. Not multiple choice on purpose: the muscle here is producing, not recognizing." : "反転カード60枚。状況を読み、必ず自分の答えを作ってから、模範変換と「なぜ筋が良いか＋ありがちな悪い変換」を見比べる。あえて4択にしていない — ここで鍛えるのは選ぶ力でなく作る力。"}
         </div>
         <div style={{ display: "flex", gap: 8, marginBottom: 10 }}>
           {[["issue", en ? "Requests → Issues (30)" : "依頼→論点（30）"], ["hypo", en ? "Facts → Hypotheses (30)" : "事実→仮説（30）"]].map(([k, lb]) => (
@@ -868,9 +868,7 @@ function TabIssues() {
             ))}
           </div>
         </Card>
-      ) : (
-        <div style={{ fontSize: 11.5, color: C.dim, marginTop: 10 }}>{en ? "Click any mid issue (1)–(27) to open its sub-issues — each with a best practice or detailed proposed approach, plus supporting data." : "中論点（1）〜（27）をクリックすると、小論点3つと、それぞれの打ち手（ベストプラクティス／想定対応策）・裏づけの定量データが表示されます。"}</div>
-      )}
+      ) : null}
       <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.7, marginTop: 10 }}>
         {en ? "How to use: pick the 2–3 top issues that decide the client's case, follow their lines to the mid issues and steps, then drill into the sub-issues and lead with the practice and the number. The full map is for coverage checks; the meeting is for the few issues that decide the case." : "使い方：クライアントの状況で勝敗を決める大論点を2〜3個選び、線をたどって中論点→検討ステップへ落とし、小論点の打ち手と数字で具体化する。全体マップは「漏れの点検」用、会議は「勝敗を決める少数の論点」用。定量データの一次／二次区分は「定量データ」タブを参照。セキュリティ・ガバナンス・エージェント運用の打ち手は、OWASP LLM Top 10／NIST AI RMF／ISO/IEC 42001・42005／AI事業者ガイドライン／EU AI Act等の公式フレームワークに準拠。"}
       </div>
@@ -1285,7 +1283,6 @@ function AxAdoptStack({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a layer for what it takes and what breaks without it" : "各層をクリックすると、やること・飛ばした場合・典型的な自己満足が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: L.col }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: L.col, marginBottom: 5 }}>{L.icon} {L.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 4 }}><span style={{ color: C.teal, fontWeight: 800 }}>{en ? "Do " : "やること "}</span>{L.do[en ? 1 : 0]}</div>
@@ -1318,7 +1315,7 @@ function TabConsultMap() {
     <div>
       <SectionTitle jp="AIコンサルティング全体像 — 診断から定着・展開まで" en="AI Consulting Service Map — Assess to Scale" />
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 10 }}>
-        {en ? "The industry-standard shape of an end-to-end AI consulting engagement: 7 phases × 6 layers, 28 workstreams — synthesized from the published service portfolios of MBB, the Big4, Accenture and Japan's AI-native firms. Click a box for purpose, activities, deliverables, success metrics, typical team, pitfall and supporting data; click a phase header for its exit-gate checklist. Every workstream carries a real-world case (Klarna, DBS, Morgan Stanley, Panasonic and more) and supporting data. Cross-linked to the Issue Map (top issues A–I) and the Factbook." : "AIコンサルティング支援の業界標準形を、7フェーズ×6レイヤー・28ワークストリームで構造化（MBB・Big4・アクセンチュア・国内AI特化ファーム各社の公開サービス体系を調査して統合）。ボックスをクリックすると目的・主な活動・成果物・成功指標・体制目安・落とし穴・裏づけデータ、フェーズ見出しをクリックすると出口ゲートの判定チェックリストが表示されます。各ワークストリームには🌍世界の実事例（Klarna・DBS・Morgan Stanley・パナソニック等）と📊裏づけデータを併記。「論点」タブ（大論点A〜I）・「定量データ」タブと相互接続。"}
+        {en ? "The industry-standard shape of an end-to-end AI consulting engagement: 7 phases × 6 layers, 28 workstreams — synthesized from the published service portfolios of MBB, the Big4, Accenture and Japan's AI-native firms. Each box carries its purpose, activities, deliverables, success metrics, typical team, pitfall and supporting data; each phase has an exit-gate checklist. Every workstream carries a real-world case (Klarna, DBS, Morgan Stanley, Panasonic and more) and supporting data. Cross-linked to the Issue Map (top issues A–I) and the Factbook." : "AIコンサルティング支援の業界標準形を、7フェーズ×6レイヤー・28ワークストリームで構造化（MBB・Big4・アクセンチュア・国内AI特化ファーム各社の公開サービス体系を調査して統合）。各ボックスに目的・主な活動・成果物・成功指標・体制目安・落とし穴・裏づけデータを、各フェーズに出口ゲートの判定チェックリストを収録。各ワークストリームには🌍世界の実事例（Klarna・DBS・Morgan Stanley・パナソニック等）と📊裏づけデータを併記。「論点」タブ（大論点A〜I）・「定量データ」タブと相互接続。"}
       </div>
       <ConsultStatBars en={en} />
       <div style={{ overflowX: "auto", paddingBottom: 4 }}>
@@ -1335,7 +1332,7 @@ function TabConsultMap() {
             <div />
             {CONSULT_PHASES.map((p, i) => (
               <div key={i} style={{ fontSize: 8.5, color: C.dim, lineHeight: 1.45, padding: "0 2px" }}>
-                <span style={{ fontWeight: 800 }}>{p.dur[en ? 1 : 0]}</span>　{en ? p.gate[1] : jbr(p.gate[0])}<span style={{ color: C.teal, fontWeight: 700 }}>{en ? " (click: checklist)" : "（クリックで判定基準）"}</span>
+                <span style={{ fontWeight: 800 }}>{p.dur[en ? 1 : 0]}</span>　{en ? p.gate[1] : jbr(p.gate[0])}
               </div>
             ))}
           </div>
@@ -1422,10 +1419,7 @@ function TabConsultMap() {
           ) : null}
         </Card>
       ) : null}
-      {!sel ? (
-        <div style={{ fontSize: 11.5, color: C.dim, marginTop: 10 }}>{en ? "Click any box for its 6-part detail and data; click a phase header for the gate checklist." : "各ボックスをクリックすると6項目の詳細と裏づけデータ、フェーズ見出しをクリックすると出口ゲートの判定チェックリストが表示されます。"}</div>
-      ) : null}
-      <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.7, marginTop: 10 }}>
+            <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.7, marginTop: 10 }}>
         {en ? "How to read: strategy and governance run as continuous threads — the map shows when each layer's center of gravity shifts. Phase gates double as contract boundaries (land with Assess + Envision + PoC, expand into Build and Scale). The Business & Customer layer keeps the engagement from collapsing into cost-cutting alone. Durations are typical ranges and vary with scope; fee levels are deliberately omitted (no verifiable public data). Cases marked press-based are secondary reports — verify against primary sources before client use." : "読み方：戦略と統制はフェーズでなく全期間を貫く糸であり、本マップは各レイヤーの重心がいつ移るかを示す。フェーズの出口ゲートは契約の切れ目（診断＋構想＋PoCで開始し、本格導入・定着へ拡大＝Land＆Expand）としても機能する。「事業・顧客価値」レイヤーがあることで、支援がコスト削減だけに縮退するのを防ぐ。期間は一般的な目安でスコープにより変動。費用水準は検証可能な公開データがないため意図的に記載していない。🌍事例は各社公表・主要報道の要約（「報道ベース」表記は二次情報。提案に使う際は一次確認を推奨）。詳細な論点は「論点」タブ、根拠データは「定量データ」タブへ。"}
       </div>
       <div style={{ background: C.surface, border: `1px solid ${C.line}`, borderRadius: 10, marginTop: 12 }}>
@@ -1660,9 +1654,7 @@ function TabValueMap() {
           <div style={{ fontSize: 12, color: C.dim, marginTop: 9 }}>🏭 {en ? "Where it bites: " : "効きやすい業界："}<span style={{ color: C.muted }}>{selL.ind[en ? 1 : 0]}</span>{en ? " (see Industries tab)" : "（詳細は「業界別」タブ）"}</div>
           <div style={{ fontSize: 12, color: C.dim, marginTop: 5 }}>🔗 {en ? "Dig deeper: " : "掘り下げ先："}{selL.rel[en ? 1 : 0]}</div>
         </Card>
-      ) : (
-        <div style={{ fontSize: 12.5, color: C.dim, marginTop: 10 }}>{en ? "Click any lever for the pitch, the number, the case, the anticipated objection with its counter, and where to dig deeper." : "各レバーをクリックすると、語り方・使う数字・使う事例・想定される反論と返し・掘り下げ先が表示されます。"}</div>
-      )}
+      ) : null}
       <div style={{ fontSize: 12, color: C.dim, lineHeight: 1.7, marginTop: 10 }}>
         {en ? "How to use in a value-up proposal: pick the client's most credible KPI pain, trace it to one driver and 2-3 levers, attach the number and the case, rehearse the objection before the meeting, then route execution through the Service Map phases. Cost-only proposals cap out early — always pair a margin lever with at least one revenue, capital or expectations lever." : "バリューアップ提案での使い方：クライアントが最も痛がっているKPIから1ドライバー・2〜3レバーに線を引き、数字と事例を添え、⚔️の反論は商談前に口に出して練習してから、実行は「全体像」のフェーズに落とす。マージン系レバー単独の提案は投資上限が早い — 必ず売上系・資本効率系・期待系を1本以上組み合わせる。数値の出典は「定量データ」タブ、事例の注記は「全体像」タブと共通。"}
       </div>
@@ -2316,7 +2308,6 @@ function PropPowerGrid({ en }) {
           <text x={X0 + MW + MW / 2} y="270" textAnchor="middle" fill={C.dim} fontSize="9">{en ? "high" : "高"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a quadrant for how to handle it" : "各象限をクリックすると扱い方が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: COLS[sel] }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: COLS[sel], marginBottom: 4 }}>{g.q[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{g.d[en ? 1 : 0]}</div>
@@ -2398,7 +2389,7 @@ function PropFin3({ en }) {
   return (
     <div>
       <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.7, marginBottom: 8 }}>
-        {en ? "One worked example, landed on the three statements. Every figure is invented for teaching and internally consistent; the accounting treatment (capitalization, useful life) is illustrative — the real answer belongs to the client's accounting policy and auditors. Click a plan, a statement, then a row." : "1つの架空案件を財務3表に落とし切った演習。数値はすべて教材用の設定で、内部整合だけ取ってある。会計処理（資産計上・耐用年数）は例示であり、実際の処理は顧客の会計方針と会計士・監査人の確認事項。案→表→行の順にクリック。"}
+        {en ? "One worked example, landed on the three statements. Every figure is invented for teaching and internally consistent; the accounting treatment (capitalization, useful life) is illustrative — the real answer belongs to the client's accounting policy and auditors." : "1つの架空案件を財務3表に落とし切った演習。数値はすべて教材用の設定で、内部整合だけ取ってある。会計処理（資産計上・耐用年数）は例示であり、実際の処理は顧客の会計方針と会計士・監査人の確認事項。"}
       </div>
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 8 }}>
         {PF3_PLANS.map((x, k) => (
@@ -2437,7 +2428,6 @@ function PropFin3({ en }) {
           </tbody>
         </table>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a row for where the number comes from" : "行をクリックすると、その数字の出どころと論点が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: P.col }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: P.col, marginBottom: 4 }}>{r.n[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.7 }}>{r.x[en ? 1 : 0]}</div>
@@ -2473,7 +2463,7 @@ function TabProposal() {
     <div>
       <SectionTitle jp="バリューアップ提案の型 — 骨子・検査・計算・競合対策・想定問答" en="The Value-Up Proposal Kit" />
       <div style={{ fontSize: 13.5, color: C.muted, lineHeight: 1.7, marginBottom: 14 }}>
-        {en ? "The proposal assembly line: a seven-step skeleton with slide sketches, a ten-point deal check (MEDDIC plus four AI-specific items), the calculations that survive a CFO, battlecards for the five invisible rivals, the twelve objections with counters, contract forms, a full 12-page sample deck — GOV GATE (legal & IT security), FIN GATE (capitalization & audit), and LAYER MAP (which layer to take). Tap a heading to open it." : "提案の組み立てライン。①骨子7ステップ②案件検査10項目（MEDDIC＋AI特有4項目）③CFOに耐える計算④見えない競合5種へのバトルカード⑤12の反論と返し⑥契約形態の型⑦フル提案書12ページ⑧GOV GATE（法務・情シス）⑨FIN GATE（資産計上・監査）⑩LAYER MAP（5層の取捨）。各章は見出しをタップで開閉。"}
+        {en ? "The proposal assembly line: a seven-step skeleton with slide sketches, a ten-point deal check (MEDDIC plus four AI-specific items), the calculations that survive a CFO, battlecards for the five invisible rivals, the twelve objections with counters, contract forms, a full 12-page sample deck — GOV GATE (legal & IT security), FIN GATE (capitalization & audit), and LAYER MAP (which layer to take)." : "提案の組み立てライン。①骨子7ステップ②案件検査10項目（MEDDIC＋AI特有4項目）③CFOに耐える計算④見えない競合5種へのバトルカード⑤12の反論と返し⑥契約形態の型⑦フル提案書12ページ⑧GOV GATE（法務・情シス）⑨FIN GATE（資産計上・監査）⑩LAYER MAP（5層の取捨）。"}
       </div>
       <FoldSection title={en ? "I. THE SEVEN-STEP SKELETON" : "I. 提案骨子 — 7ステップ（スライド構成例つき）"}>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,330px),1fr))", gap: 10, marginBottom: 18 }}>
@@ -2605,7 +2595,7 @@ function TabProposal() {
       </FoldSection>
       <FoldSection title={en ? "VII. A FULL PROPOSAL, PAGE BY PAGE" : "VII. フル提案書サンプル — 表紙から投資判断まで1本通し"}>
       <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 10 }}>
-        {en ? "One fictional deal (the mid-size parts maker from Case Work, CASE 1) carried through all 12 pages. Each page: the one key message, what goes on it, and why it sits where it sits — the seven skeleton sections in their final, submittable order." : "架空案件1件（ケース演習CASE 1の中堅部品メーカー・検品AI）を12ページで通した完成形。各ページに「キーメッセージ・載せる中身・なぜこの位置か」を付けています。骨子①〜⑦が提出物の順序でどう並ぶかの見本です。ページをクリックで展開。"}
+        {en ? "One fictional deal (the mid-size parts maker from Case Work, CASE 1) carried through all 12 pages. Each page: the one key message, what goes on it, and why it sits where it sits — the seven skeleton sections in their final, submittable order." : "架空案件1件（ケース演習CASE 1の中堅部品メーカー・検品AI）を12ページで通した完成形。各ページに「キーメッセージ・載せる中身・なぜこの位置か」を付けています。骨子①〜⑦が提出物の順序でどう並ぶかの見本です。"}
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 7, marginBottom: 8 }}>
         {FULL_PROPOSAL.map((sl, i) => {
@@ -3311,7 +3301,6 @@ function AgiScenarioMatrix({ en }) {
           <text x="18" y={Y1 + 2} fill={C.dim} fontSize="9">{en ? "rejects" : "拒絶"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a quadrant for the world it describes and its leading indicators" : "各象限をクリックすると、その世界と先行指標が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: sc.col }}>
         <div style={{ fontSize: 13, fontWeight: 800, color: sc.col, marginBottom: 5 }}>{sc.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.7, marginBottom: 6 }}>{sc.d[en ? 1 : 0]}</div>
@@ -3374,7 +3363,7 @@ function NearFutureRadar({ en, onPick }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Ring = horizon in months · quadrant = domain · click a dot" : "リング＝時間軸（か月）／象限＝領域。点をクリックすると内容が出ます"}</div>
+      <div style={DGM_HINT}>{en ? "Ring = horizon in months · quadrant = domain" : "リング＝時間軸（か月）／象限＝領域。"}</div>
       {cur ? (
         <div style={{ ...DGM_DETAIL, borderLeftColor: curCol }}>
           <div style={{ display: "flex", gap: 7, alignItems: "baseline", flexWrap: "wrap", marginBottom: 4 }}>
@@ -4119,7 +4108,6 @@ function TacitCycle({ en }) {
           </g>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a step for detail" : "各ステップをクリックすると詳細が出ます"}</div>
       <div style={DGM_DETAIL}>
         <div style={{ display: "flex", gap: 7, alignItems: "baseline", marginBottom: 4, flexWrap: "wrap" }}>
           <span style={{ fontSize: 12.5, fontWeight: 800, color: COLS[sel] }}>{s.n}</span>
@@ -4251,7 +4239,6 @@ function TacitLvPyramid({ en }) {
           ))}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a level for its example and unit" : "各レベルをクリックすると例と単位が出ます"}</div>
       <div style={DGM_DETAIL}>
         <div style={{ display: "flex", gap: 7, alignItems: "baseline", marginBottom: 4, flexWrap: "wrap" }}>
           <span style={{ fontSize: 12.5, fontWeight: 800, color: C.gold }}>{r.n} {r.t[en ? 1 : 0]}</span>
@@ -4293,7 +4280,6 @@ function TacitImplSpectrum({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a pattern for its tradeoffs" : "各方式をクリックすると長所・短所と前提が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: COLS[sel] }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: COLS[sel], marginBottom: 4 }}>{m.n} {m.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 5 }}>{m.d[en ? 1 : 0]}</div>
@@ -4641,7 +4627,6 @@ function TbxMatrix({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a numbered case for why it sits there" : "番号をクリックすると、なぜその位置かが出ます"}</div>
       <div style={DGM_DETAIL}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: C.gold, marginBottom: 4 }}>{sel + 1}. {c.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{c.d[en ? 1 : 0]}</div>
@@ -4738,7 +4723,6 @@ function TbxEvalsLoop({ en }) {
           })}
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a stage for what it takes" : "各段をクリックすると中身が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: C.teal }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: C.teal, marginBottom: 4 }}>{sel + 1}. {n.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65 }}>{n.d[en ? 1 : 0]}</div>
@@ -4801,7 +4785,6 @@ function TbxGateFlow({ en }) {
           <text x="230" y="122" textAnchor="middle" fill={C.dim} fontSize="7.5">{en ? "phases are not the point; the decisions between them are" : "段階そのものではなく、段階の間に置く判断が本体"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a gate for what must be in hand" : "各ゲートをクリックすると、揃えておくものが出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: g.col }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: g.col, marginBottom: 5 }}>{g.t[en ? 1 : 0]} — {g.j[en ? 1 : 0]}</div>
         <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 7 }}>
@@ -4864,7 +4847,6 @@ function TbxCanvas8({ en }) {
           <text x="230" y="140" textAnchor="middle" fill={C.dim} fontSize="7.5">{en ? "one row per step: what it does, its data, its tool, its owner, its check condition" : "1行につき、内容・データ・使うツール・担当（AI／人）・確認条件を埋める"}</text>
         </svg>
       </div>
-      <div style={DGM_HINT}>{en ? "Click a row for what it holds and what to check" : "各行をクリックすると、書く内容と確認の観点が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: c.col }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: c.col, marginBottom: 4 }}>{i + 1}. {c.n[en ? 1 : 0]}</div>
         <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 4 }}>{c.d[en ? 1 : 0]}</div>
@@ -5390,7 +5372,6 @@ function CaseCanvas({ spec, en, label }) {
         </div>
       ) : (
         <div style={{ marginTop: 6, fontSize: 10.5, color: C.dim }}>
-          {en ? "Tap a box to see which layer it belongs to and what else sits in that layer." : "箱をタップすると、その要素がどの層か・同じ層に何が置かれているかが出ます。"}
         </div>
       )}
     </div>
@@ -5566,7 +5547,6 @@ function ArchStackDiagram({ en, layer: layerProp, onLayer }) {
           </span>
         ))}
       </div>
-      <div style={DGM_HINT}>{en ? "Click a layer for its options, the question that decides it, and its trap" : "各層をクリックすると、選択肢・判断を決める問い・落とし穴が出ます"}</div>
       <div style={{ ...DGM_DETAIL, borderLeftColor: LY.col }}>
         <div style={{ fontSize: 12.5, fontWeight: 800, color: LY.col, marginBottom: 5 }}>{LY.t[en ? 1 : 0]}</div>
         <div style={{ fontSize: 11.5, color: C.dim, lineHeight: 1.65, marginBottom: 5 }}>

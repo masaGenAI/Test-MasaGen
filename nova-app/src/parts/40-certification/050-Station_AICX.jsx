@@ -65,7 +65,7 @@ const UI = {
     removedHint: "✓ 正解したので、このタブを開き直すとリストから外れます",
     searchCompare: "比較表を検索...", searchConfuse: "混同ポイントを検索...", searchGlossary: "用語を検索...", searchTerm: "用語を検索...",
     noMatch: "該当なし", judgeAxis: "判断軸：",
-    diagHint: "各セクションをタップで開閉。図はタップ・操作して学べます。解説の下に出る用語を押すと、その場で意味が分かります。",
+    diagHint: "",
     loading: "読み込み中...",
   },
   en: {
@@ -112,7 +112,7 @@ const UI = {
     removedHint: "✓ Correct — it will leave the list when you reopen this tab",
     searchCompare: "Search comparisons...", searchConfuse: "Search confusions...", searchGlossary: "Search glossary...", searchTerm: "Search terms...",
     noMatch: "No match", judgeAxis: "Axis: ",
-    diagHint: "Tap each section to expand. Diagrams are interactive, and terms under an explanation can be tapped for their meaning.",
+    diagHint: "",
     loading: "Loading...",
   },
 };

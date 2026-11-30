@@ -39,7 +39,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。図の下に出る用語を押すと意味が分かります。「ラベルを隠して思い出す」で暗記でき、＋で拡大できます。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -73,7 +73,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms found in the figure are listed underneath — tap one for its meaning. Hide the labels to test recall, or use ＋ to enlarge. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -1051,7 +1051,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1402,14 +1402,13 @@ function Diagrams({ lang, t }) {
   return (
     <div>
       {CERT_FLOWS["AB-620"] ? <FlowSection flows={CERT_FLOWS["AB-620"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       <Section id="weights" cat={t.diagCat.concept} title={en ? "Exam weight by domain" : "ドメインの出題比率"}><DomainBars lang={lang} /><DomainDrillPanel domains={DOMAINS} lang={typeof lang === "undefined" ? "" : lang} sets={typeof DOMAIN_SETS !== "undefined" ? DOMAIN_SETS : (typeof SAA_DOMAIN_SETS !== "undefined" ? SAA_DOMAIN_SETS : null)} /></Section>
       <Section id="cstree" cat={t.diagCat.hier} title={en?"Copilot Studio structure (expandable tree)":"Copilot Studioの構成（展開ツリー）"}><InteractiveTree data={en?CS_TREE_EN:CS_TREE} /></Section>
-      <Section id="multiagent" cat={t.diagCat.hier} title={en?"Multi-agent orchestration (tap)":"マルチエージェント連携（オーケストレーターと子）"}><MultiAgent lang={lang} /></Section>
-      <Section id="anatomy" cat={t.diagCat.para} title={en?"Anatomy of an agent (tap)":"エージェントの構成要素（並列）"}><Anatomy lang={lang} /></Section>
-      <Section id="modes" cat={t.diagCat.para} title={en?"Connection means side by side (tap)":"接続手段の並列比較（タップ）"}><ConnMeans lang={lang} /></Section>
+      <Section id="multiagent" cat={t.diagCat.hier} title={en?"Multi-agent orchestration":"マルチエージェント連携（オーケストレーターと子）"}><MultiAgent lang={lang} /></Section>
+      <Section id="anatomy" cat={t.diagCat.para} title={en?"Anatomy of an agent":"エージェントの構成要素（並列）"}><Anatomy lang={lang} /></Section>
+      <Section id="modes" cat={t.diagCat.para} title={en?"Connection means side by side":"接続手段の並列比較"}><ConnMeans lang={lang} /></Section>
       <Section id="alm" cat={t.diagCat.flow} title={en?"ALM flow: dev → test → production":"ALMの流れ：開発→テスト→本番"}><ALMFlow lang={lang} /></Section>
-      <Section id="reqflow" cat={t.diagCat.flow} title={en?"Topic → flow → tool request flow (tap)":"トピック→フロー→ツールの処理フロー（タップ）"}><ReqFlow lang={lang} /></Section>
+      <Section id="reqflow" cat={t.diagCat.flow} title={en?"Topic → flow → tool request flow":"トピック→フロー→ツールの処理フロー"}><ReqFlow lang={lang} /></Section>
       <Section id="integration" cat={t.diagCat.concept} title={en?"Choosing an integration method (decision tree)":"統合手段の選択（決定木・概念図）"}><IntegrationTree lang={lang} /></Section>
       <Section id="rag" cat={t.diagCat.concept} title={en?"How RAG grounding works (concept)":"RAGグラウンディングの仕組み（概念図）"}><RAGConcept lang={lang} /></Section>
     </div>
@@ -1468,7 +1467,7 @@ function ConnMeans({ lang }) {
           <strong style={{ color: C.deep }}>{items.find(i => i.k === sel).t}</strong>：{items.find(i => i.k === sel).d}
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Four parallel connection means. Tap to compare.":"4つの並列な接続手段。タップで比較。接続対象の性質で選ぶ。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Four parallel connection means.":"4つの並列な接続手段。接続対象の性質で選ぶ。"}</div>
       )}
     </div>
   );
@@ -1508,7 +1507,7 @@ function ReqFlow({ lang }) {
           <strong style={{ color: C.deep }}>{steps[sel][0]}</strong>：{steps[sel][1]}
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Top-to-bottom request flow. Tap each step.":"上から下への処理フロー。各ステップをタップ。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Top-to-bottom request flow.":"上から下への処理フロー。"}</div>
       )}
     </div>
   );
@@ -1544,7 +1543,7 @@ function RAGConcept({ lang }) {
           <div style={{ fontSize: 13, marginTop: 4, lineHeight: 1.5 }}>{nodes[sel][1]}</div>
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Concept map of RAG. Tap each node.":"RAGの概念図。各ノードをタップ。検索が生成を根拠づける。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Concept map of RAG.":"RAGの概念図。検索が生成を根拠づける。"}</div>
       )}
     </div>
   );
@@ -1583,7 +1582,7 @@ function Anatomy({ lang }) {
           <div style={{ fontSize: 12.5, marginTop: 4, color: C.primary, fontWeight: 600 }}>{parts[sel][2]}</div>
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Tap each element. Orchestration ties topics, knowledge, and tools together.":"各要素をタップ。オーケストレーションがトピック・ナレッジ・ツールを束ねる。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Orchestration ties topics, knowledge, and tools together.":"オーケストレーションがトピック・ナレッジ・ツールを束ねる。"}</div>
       )}
     </div>
   );
@@ -1666,7 +1665,7 @@ function ALMFlow({ lang }) {
           <strong style={{ color: C.deep }}>{stages[sel][0]}</strong>：{stages[sel][1]}
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Tap each stage. Environment variables, connection references, and pipelines move solutions across stages.":"各段階をタップ。環境変数・接続参照・パイプラインが段階間の移送を担う。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Environment variables, connection references, and pipelines move solutions across stages.":"環境変数・接続参照・パイプラインが段階間の移送を担う。"}</div>
       )}
     </div>
   );
@@ -1705,7 +1704,7 @@ function MultiAgent({ lang }) {
           <div style={{ fontSize: 13, marginTop: 4, lineHeight: 1.5 }}>{nodes[sel][1]}</div>
         </div>
       ) : (
-        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"Tap each node. The orchestrator delegates to specialized child agents.":"各ノードをタップ。オーケストレーターが専門特化した子エージェントへ委譲する。"}</div>
+        <div style={{ fontSize: 12.5, color: "#5b6b7d" }}>{en?"The orchestrator delegates to specialized child agents.":"オーケストレーターが専門特化した子エージェントへ委譲する。"}</div>
       )}
     </div>
   );

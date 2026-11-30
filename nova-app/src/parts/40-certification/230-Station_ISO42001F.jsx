@@ -1232,7 +1232,6 @@ const ISO42001F_FIGS = [
 function Diagrams({ lang }) {
   return (
     <div>
-      <div style={{ fontSize: 11.5, color: "#68648d", marginBottom: 10, lineHeight: 1.6 }}>{lang === "en" ? "Interactive diagrams — tap a node for details, drag / zoom the canvas, toggle layout, and press ▶ to step through. Terms in a node's explanation are listed with it — tap one for its meaning." : "インタラクティブ図解 — ノードをタップで詳細、キャンバスはドラッグ／ズーム可、レイアウト切替や ▶ の順再生にも対応。ノードの解説に出てくる用語は、押すと意味が出ます。"}</div>
       <FlowSection flows={ISO42001F_FIGS} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} />
     </div>
   );

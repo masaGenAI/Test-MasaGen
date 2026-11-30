@@ -33,7 +33,7 @@ const T = {
     domBreakdown: "ドメイン別内訳", wrongTitle: (n) => `間違えた問題（${n}問）`, allCorrect: "全問正解です。",
     yourAnswer: "あなたの解答", answer: "正解", retrySet: "このセットを再挑戦", toSetSelect: "セット選択へ",
     seeResult: "結果を見る →", questionNo: (n, t) => `第${n}問 / ${t}`, scoreSoFar: "正答",
-    diagIntro: "各図はタップ・操作できます。要素を選ぶと詳しい解説が出ます。各カードの解説の下に出る用語を押すと、その場で意味が分かります。デフォルトは全て閉じています。",
+    diagIntro: "",
     confuseSearch: "混同ポイントを検索...", judgeAxis: "判断軸", noMatch: "該当なし",
     glossarySearch: "用語を検索...",
     bankCount: (n) => `クイズ総数 ${n}問`, examCount: (n) => `模試 ${n}セット`,
@@ -67,7 +67,7 @@ const T = {
     domBreakdown: "Domain breakdown", wrongTitle: (n) => `Missed questions (${n})`, allCorrect: "All correct.",
     yourAnswer: "Your answer", answer: "Answer", retrySet: "Retry this set", toSetSelect: "To set selection",
     seeResult: "See result →", questionNo: (n, t) => `Q${n} / ${t}`, scoreSoFar: "Score",
-    diagIntro: "Each diagram is tappable. Select an element for a detailed explanation. Terms in a card's explanation are listed under it — tap one for its meaning. All sections start collapsed.",
+    diagIntro: "",
     confuseSearch: "Search confusion points...", judgeAxis: "Key axis", noMatch: "No match",
     glossarySearch: "Search terms...",
     bankCount: (n) => `${n} quiz questions`, examCount: (n) => `${n} mock sets`,
@@ -899,7 +899,7 @@ function Exam({ onAnswer, lang, t, backRef }) {
     const remaining = (Q.candidates || []).filter(c => !chosen.includes(c.id));
     const txt = (id) => { const c = (Q.candidates || []).find(x => x.id === id); return c ? L(c, "text", lang) : ""; };
     return (<div>
-      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates (tap to add)" : "候補（タップで解答欄へ追加）"}</div>
+      <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, margin: "4px 0 6px" }}>{en ? "Candidates" : "候補"}</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>{remaining.map(c => (<button key={c.id} onClick={() => !submitted && addBuild(c.id)} disabled={submitted} style={{ padding: "7px 11px", borderRadius: 8, border: `1px solid ${C.mid}`, background: "#fff", color: C.ink, fontSize: 12.5, cursor: submitted ? "default" : "pointer" }}>＋ {L(c, "text", lang)}</button>))}</div>
       <div style={{ fontSize: 11.5, fontWeight: 700, color: C.deep, marginBottom: 6 }}>{en ? "Answer (order top-down)" : "解答欄（上から順に並べる）"}</div>
       {chosen.length ? chosen.map((id, idx) => { const ok = submitted && Q.answer[idx] === id; return (
@@ -1240,7 +1240,6 @@ function Diagrams({ lang, t }) {
   ,{ h: en ? "CI/CD/CT pipeline" : "CI/CD/CT パイプライン", b: en ? "Code push → CI (build & test) → CD (deploy to environment) → production monitoring detects drift → CT (automatic retraining) → the new model re-enters CI. The three loops connect to keep quality continuous." : "コードのプッシュ → CI（ビルド・テスト）→ CD（環境へデプロイ）→ 本番監視でドリフト検知 → CT（自動再学習）→ 新モデルが再びCIへ。三つの輪が連動して継続的に品質を保つ。" },{ h: en ? "Choosing a deployment strategy" : "デプロイ戦略の選び方", b: en ? "Can it affect production results? Want to compare with zero impact → shadow. Want to ramp risk gradually → canary. Want a downtime-free full cutover → blue-green. Choose based on rollback speed and blast radius." : "本番結果に影響してよいか？ 影響なしで比較したい→シャドウ。段階的にリスクを抑えたい→カナリア。ダウンタイムなく一括切替したい→ブルーグリーン。ロールバックの速さと影響範囲で選ぶ。" },{ h: en ? "The observability stack" : "可観測性スタック", b: en ? "Tracing (follow the request flow) + Logging (record individual events) + Metrics (aggregate latency, error rate, token cost) → consolidated in Application Insights / Azure Monitor → alerts flag anomalies." : "トレーシング（リクエストの流れを追う）＋ ロギング（個々の出来事を記録）＋ メトリクス（レイテンシ・エラー率・トークンコストを集計）→ Application Insights / Azure Monitor に集約 → アラートで異常を検知。" },{ h: en ? "Evaluation harness workflow" : "評価ハーネスのワークフロー", b: en ? "Prepare a golden dataset → run the prompt/model → score with built-in evaluators (e.g. groundedness) and custom evaluators → pass/fail against a threshold gate → wire into CI/CD to auto-detect regressions." : "ゴールデンデータセット準備 → プロンプト/モデルを実行 → 組み込み評価者（groundedness等）とカスタム評価者でスコアリング → 閾値ゲートで合否判定 → CI/CDに組み込み、回帰を自動検知。" },{ h: en ? "Levers for cost and latency optimization" : "コスト・レイテンシ最適化のレバー", b: en ? "Reserve capacity with PTU (predictable low latency) + cut repeated computation with prompt caching + lighten the model via quantization/distillation + route easy queries to a smaller model via model routing. Combine multiple levers." : "PTUで容量を予約（予測可能な低レイテンシ）＋ プロンプトキャッシュで繰り返し計算を削減 ＋ 量子化/蒸留で軽量モデル化 ＋ モデルルーティングで簡単なクエリは小型モデルへ。複数レバーの組み合わせが基本。" },{ h: en ? "Defense-in-depth guardrails" : "ガードレールの多層防御", b: en ? "Input content filter/Prompt Shields (block attacks and harmful input) → system message constrains behavior → generation → output content filter + groundedness detection (catch hallucination) → protected material detection. Each layer covers a different risk." : "入力コンテンツフィルター/Prompt Shields（攻撃・有害入力を遮断）→ システムメッセージで振る舞いを制約 → 生成 → 出力コンテンツフィルター＋根拠性検出（ハルシネーション検知）→ 保護対象素材検出。各層が異なるリスクを担当。" }];
   return (
     <div>
-      <div style={{ fontSize: 12, color: "#5a7288", marginBottom: 10 }}>{t.diagIntro}</div>
       {CERT_FLOWS["AI-300"] ? <FlowSection flows={CERT_FLOWS["AI-300"]} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} /> : null}
       <div style={{ fontSize: 14, fontWeight: 800, color: C.deep, marginBottom: 10 }}>{en ? "Domain weights" : "ドメイン比率"}</div>
       <div style={{ background: "#fff", border: `1px solid ${C.mid}`, borderRadius: 12, padding: 16, marginBottom: 16 }}>

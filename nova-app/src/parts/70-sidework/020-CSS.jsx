@@ -698,7 +698,7 @@
           <div className="sw-card">
             <div className="sw-ch"><h2 className="sw-ct">{tx("世界の市場規模（米ドル建ての上位）", "Global market sizes (top, in US dollars)")}</h2><button className="sw-btn" onClick={() => go("market")}>{tx("市場を見る", "View markets")}</button></div>
             {GM_BARS.length ? <RangeBars rows={GM_BARS.slice(0, 10)} onTip={onTip} offTip={offTip} /> : <p className="sw-sm">{tx("世界の市場データはまだありません。", "No global market data yet.")}</p>}
-            <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx("出典が米ドルで示した数字だけを並べています（換算はしていません）。薄い部分は、調査会社によって推計に幅がある範囲です。年と範囲は市場ごとに違います。棒に触れると出典が出ます。", "Only figures the sources gave in US dollars (nothing converted). The pale part is the spread between research firms' estimates. Years and scope differ by market. Hover a bar to see its sources.")}</p>
+            <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx("出典が米ドルで示した数字だけを並べています（換算はしていません）。薄い部分は、調査会社によって推計に幅がある範囲です。年と範囲は市場ごとに違います。", "Only figures the sources gave in US dollars (nothing converted). The pale part is the spread between research firms' estimates. Years and scope differ by market.")}</p>
           </div>
           <div className="sw-card">
             <div className="sw-ch"><h2 className="sw-ct">{tx("伸び始めの媒体", "Rising platforms")}</h2><button className="sw-btn" onClick={() => go("media")}>{tx("媒体を見る", "View platforms")}</button></div>
@@ -1305,7 +1305,6 @@
         </svg>
         <div className="sw-legend" style={{ marginTop: 4 }}>
           <span><span style={{ color: KIND_INFO.wine[1] }}>●</span> {tx("ワイン", "Wine")}</span><span><span style={{ color: KIND_INFO.history[1] }}>●</span> {tx("歴史", "History")}</span>
-          <span>{tx("点に触れると題名、押すと企画が開きます", "Hover a dot for its title; click to open the episode")}</span>
         </div>
         {tipEl}
       </div>
@@ -1343,7 +1342,7 @@
             ))}
           </svg>
         </div>
-        <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("時代ごとに同じ幅で並べています（年の間隔は時代によって違います）。点に触れると年と題名、押すと企画が開きます。", "Each era gets the same width (so the year scale differs by era). Hover a dot for its year and title; click to open the episode.")}{noYear.length ? tx(`年が定まらない${noYear.length}本は省いています。`, ` ${noYear.length} episodes without a definite year are left out.`) : ""}</p>
+        <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("時代ごとに同じ幅で並べています（年の間隔は時代によって違います）。", "Each era gets the same width (so the year scale differs by era).")}{noYear.length ? tx(`年が定まらない${noYear.length}本は省いています。`, ` ${noYear.length} episodes without a definite year are left out.`) : ""}</p>
         {tipEl}
       </div>
     );
@@ -1594,7 +1593,7 @@
             {st.ifnot ? <div className="sw-st-if">{tx("もしも　", "What if: ")}{st.ifnot}</div> : null}
           </div>
         ) : <blockquote className="sw-hook">{e.hook}</blockquote>}
-        <div className="sw-epd-bar"><span className="sw-sm">{tx("見出しを押すと開閉できます", "Click a heading to open or close it")}</span><FoldAll onSet={setAll} /></div>
+        <div className="sw-epd-bar"><FoldAll onSet={setAll} /></div>
         <FoldSig.Provider value={sig}>
           <Fold id="ep:core" n={++k} title={tx("企画の芯", "Core of the episode")} meta={kind === "history" ? tx("その前・転換点・その後", "Before · turning point · after") : tx("切り口", "Angle")}>
             {kind === "history" ? (
@@ -1737,7 +1736,7 @@
       <div>
         <Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} lede={tx("誰に向けて、どの順番で、どの形で出すかの1年の計画です。層の定義・頻度・測る数字は仮説で、公開後の数字でフェーズごとに見直します。", "A one-year plan for whom to reach, in what order and in which formats. Audience definitions, frequency and metrics are hypotheses, reviewed each phase against real numbers after launch.")} />
         <div className="sw-note info sw-sec"><b>{tx("骨組みは3つ　", "Three pillars: ")}</b>{tx("①ライト層を短い動画とカルーセルで集め、コア層を長尺と note で深める。②1つの企画から6つの形を、いちばん詳しいコア版から作って切り出す。③物語の順番を決めたシリーズを、毎週ワイン1本・歴史1本ずつ進め、記念日には該当の回を差し込む。", "① Draw casual viewers with short videos and carousels, and deepen core fans with long-form and note. ② Make six formats from each episode, starting from the most detailed core version and cutting it down. ③ Run series in a set story order, one wine and one history episode a week, slotting in the matching episode on anniversaries.")}</div>
-        <div className="sw-epd-bar"><span className="sw-sm">{tx("見出しを押すと開閉できます", "Click a heading to open or close it")}</span><FoldAll onSet={setAll} /></div>
+        <div className="sw-epd-bar"><FoldAll onSet={setAll} /></div>
         <FoldSig.Provider value={sig}>
           <Fold id="plan:who" n={1} title={tx("狙う層", "Target audiences")} meta={tx("ワイン・歴史 × ライト・コア", "Wine · history × casual · core")}>
             <div className="sw-g sw-g2" style={{ marginBottom: 0 }}>
@@ -2006,7 +2005,7 @@
     return (
       <div>
         <Head kick={tx("03 作る", "03 MAKE")} title={tx("AI動画の手順", "AI video steps")} lede={tx("縦型ショート（1〜3分）を想定した手順です。映像・音声の生成ツールは、プランによって商用利用の条件が違います。使う前に料金ページで確かめてください。", "Steps for vertical shorts (1–3 min). Commercial-use terms for video and audio generators vary by plan, so check the pricing page before use.")} />
-        <div className="sw-epd-bar"><span className="sw-sm">{tx(`${steps.length}工程。見出しを押すと開閉できます`, `${steps.length} steps. Click a heading to open or close it`)}</span><FoldAll onSet={setAll} /></div>
+        <div className="sw-epd-bar"><span className="sw-sm">{tx(`${steps.length}工程`, `${steps.length} steps`)}</span><FoldAll onSet={setAll} /></div>
         <FoldSig.Provider value={sig}>
           <div className="sw-steps">
             {steps.map((st, i) => {
@@ -2047,7 +2046,6 @@
               </button>
             ))}
           </div>
-          <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("工程を押すと、下の説明が開きます。", "Click a step to open its details below.")}</p>
         </div>
         <div className="sw-epd-bar"><span className="sw-sm">{tx(`${st.length}工程`, `${st.length} steps`)}</span><FoldAll onSet={setAll} /></div>
         {st.map((x, i) => (
