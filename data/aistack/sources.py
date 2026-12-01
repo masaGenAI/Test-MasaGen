@@ -37,7 +37,7 @@ SOURCES = {
                "OpenRouterのトークンの80%がエージェント", "計画1.9倍→実績4.7倍（平均）、中央値は1.8倍→2.2倍",
                "アプリ層773億ドル（コーディング340億ドル＋チャット250億ドルで76%）", "インフラ層995億ドル（AIネイティブ90%）",
                "Claude Code＋Codex 240億ドル（コーディングの70%）、それ以外のコーディング市場は2.9倍の101億ドル",
-               "ラボのファーストパーティアプリ計400億ドル", "フロンティアモデル支出シェア35%→63%",
+               "ラボのファーストパーティアプリ計400億ドル（うち企業版Claude・ChatGPT・Gemini 155億ドル＝チャット・生産性支出の62%）", "フロンティアモデル支出シェア35%→63%",
                "AnthropicとOpenAIで3大クラウド売上の25%超（推計）", "学習データ・評価・RL環境153億ドル"]),
     "gartner26": dict(
         name=["Gartner 世界AI支出予測（2026年9月）", "Gartner worldwide AI spending forecast (Sep 2026)"],
@@ -63,14 +63,21 @@ SOURCES = {
                "2035年 約1,200TWh", "2024年 AI向けサーバーはDC電力の約15%（サーバー電力の24%）"]),
     "nv_fy26": dict(
         name=["NVIDIA 2026年度第4四半期決算（SEC 8-K）", "NVIDIA Q4 FY2026 results (SEC 8-K)"],
-        date="2026-02-25", url="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm", status="verified",
-        facts=["2026年度売上2,159億ドル（+65%）", "2026年度GAAP粗利率71.1%", "第4四半期データセンター売上623億ドル"]),
+        date="2026-02-25", url="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+        url2="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm", status="verified",
+        facts=["2026年度売上2,159億ドル（+65%）", "2026年度GAAP粗利率71.1%（第4四半期は2026年1月25日終了）", "第4四半期データセンター売上623億ドル"]),
     "nv_q3fy27": dict(
-        name=["NVIDIA 2027年度第3四半期決算", "NVIDIA Q3 FY2027 results"],
-        date="2026-11-17", url="https://www.techpowerup.com/354965/nvidia-reports-q3-2026-earnings-of-usd-115-8-billion",
-        status="verified-secondary",
+        name=["NVIDIA 2027年度第3四半期決算（プレスリリース）", "NVIDIA Q3 FY2027 results (press release)"],
+        date="2026-11-17", url="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+        url2="https://www.techpowerup.com/354965/nvidia-reports-q3-2026-earnings-of-usd-115-8-billion",
+        status="verified",
         facts=["売上1,158億ドル（前年比+103%）", "データセンター売上1,076億ドル（前年比+110%）", "GAAP粗利率74.8%",
                "第4四半期見通し1,300億ドル±3%", "Hugging Faceの買収合意を発表"]),
+    "epoch26": dict(
+        name=["Epoch AI「Can AI companies become profitable?」", "Epoch AI, \"Can AI companies become profitable?\""],
+        date="2026-01-28", url="https://epoch.ai/gradient-updates/can-ai-companies-become-profitable", status="verified",
+        facts=["OpenAIの「GPT-5期」（2025年8〜12月）の全サービスの粗利率は約30%（推論などの計算費を原価とした推計）",
+               "同期間の売上は約60億ドル、推論の計算費は約40億ドル（推計）", "Anthropicも同程度の粗利率を報告している"]),
     "cp_hbm": dict(
         name=["Counterpoint Research「Global DRAM and HBM Market Share」", "Counterpoint Research, Global DRAM and HBM Market Share"],
         date="2026-09-02", url="https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share", status="verified",

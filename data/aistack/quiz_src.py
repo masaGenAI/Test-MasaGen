@@ -373,8 +373,8 @@ Q("D4", "Menlo 2026年版で、オープンソースモデルの「利用量（�
   "トークンでは約19%（前年約11%）だが、支出では約4%（前年約6%）。オープンモデルの平均単価は3.3分の1の0.13ドルに下がった（2026年11月）。",
   "About 19% of tokens (up from ~11%) but about 4% of spend (down from ~6%). The average open-model token price fell 3.3x to $0.13 (Nov 2026).",
   ["menlo26"])
-Q("D4", "前問の「利用量と支出のシェアの差」が示すこととして最も適切なものはどれか。",
-  "What does the gap between open models' token share and spend share indicate?",
+Q("D4", "Menlo 2026年版で、オープンモデルはトークンの約19%を占める一方、支出では約4%にとどまる。この差が示すこととして最も適切なものはどれか。",
+  "In Menlo's 2026 report, open models take about 19% of tokens but only about 4% of spend. What does this gap indicate?",
   ("オープンモデルは安価な大量処理に使われ、単価の高い用途はクローズドに集まる", "Open models handle cheap high-volume work; high-value use concentrates on closed models"),
   [("オープンモデルは品質が低く、企業ではほとんど使われていないことを示している", "Open models are low quality and barely used in enterprises"),
    ("オープンモデルの単価はクローズドより高く、利用が伸び悩んでいることを示している", "Open models cost more per token than closed ones, so usage is stalling"),
@@ -601,7 +601,7 @@ Q("D6", "Menlo 2026年版で、モデル企業のファーストパーティア�
   "In Menlo's 2026 report, what is total spend on labs' first-party apps (Claude Code, Codex, enterprise Claude/ChatGPT/Gemini)?",
   ("400億ドル", "$40.0B"),
   [("155億ドル", "$15.5B"), ("240億ドル", "$24.0B"), ("773億ドル", "$77.3B")],
-  "コーディングの240億ドルと、企業版チャットの155億ドルを合わせて400億ドル。モデル企業が5層へ垂直統合している証拠。",
+  "Claude Code・Codex（240億ドル）と企業版Claude・ChatGPT・Gemini（155億ドル）などで計400億ドル（Menlo、2026年11月）。モデル企業が5層へ垂直統合している証拠。",
   "$24.0B in coding plus $15.5B in enterprise chat makes $40.0B—evidence of labs integrating up into layer 5.",
   ["menlo26"])
 Q("D6", "「薄いラッパー」のリスクの説明として最も適切なものはどれか。",
@@ -805,8 +805,8 @@ Q("D8", "Menlo 2026年版で、企業のAI支出の前年比の「計画」と�
   "平均では計画1.9倍に対し実績4.7倍（計画の約2.5倍）。中央値は計画1.8倍・実績2.2倍で、平均を押し上げたのは一部の大口利用者（2026年11月）。",
   "On average, planned 1.9x but actual 4.7x (about 2.5x plan). The median was 1.8x vs 2.2x, so heavy users pulled up the mean (Nov 2026).",
   ["menlo26"])
-Q("D8", "前問の結果から、CFOがAI予算を組むときに最も重視すべきこととして適切なものはどれか。",
-  "Given that result, what should a CFO focus on most when budgeting for AI?",
+Q("D8", "Menlo 2026年版では、企業のAI支出の実績が計画を大きく上回った（平均で計画1.9倍→実績4.7倍）。CFOがAI予算を組むときに最も重視すべきこととして適切なものはどれか。",
+  "In Menlo's 2026 report, actual AI spend far exceeded plans (mean: planned 1.9x, actual 4.7x). What should a CFO focus on most when budgeting for AI?",
   ("トークン単価よりも、エージェントの仕事量（利用量）の伸び", "Growth in agent workload (usage) rather than token unit price"),
   [("トークン単価の下落だけを前提に、毎年の予算を半分にすること", "Halving the AI budget every single year based on falling token prices alone"),
    ("利用者の人数だけで予算を割り当て、利用量は見ないこと", "Allocating by headcount only and ignoring usage"),
@@ -835,7 +835,7 @@ Q("D8", "a16z（2023年1月）が、AIアプリ企業の多くで見られると
   "多くは50〜60%で、90%に達するのは一部。主因は推論のコストで、アプリ企業は売上の20〜40%を推論などに使うと推計した。",
   "Mostly 50–60%, with only a few near 90%. Inference cost is the main reason: app companies spend an estimated 20–40% of revenue on it.",
   ["a16z23"])
-Q("D8", "同じくa16zが推計した、生成AIの総収益のうちクラウド事業者に流れる割合はどれか。",
+Q("D8", "a16z（2023年1月）が推計した、生成AIの総収益のうちクラウド事業者に流れる割合はどれか。",
   "What share of total generative-AI revenue did a16z estimate flows to cloud providers?",
   ("10〜20%", "10–20%"),
   [("20〜40%", "20–40%"), ("50〜60%", "50–60%"), ("1〜5%", "1–5%")],

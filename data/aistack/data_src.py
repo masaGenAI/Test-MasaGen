@@ -219,9 +219,11 @@ SPEND = [
              dict(k=["うちコーディング", "of which coding"], v=3400, lab=["340億ドル", "$34.0B"], layer=["5層", "L5"]),
              dict(k=["うちモデル企業のファーストパーティアプリ", "of which labs' first-party apps"], v=4000, lab=["400億ドル", "$40.0B"], layer=["5層", "L5"])]),
 ]
-MARGINS = dict(s=["nv_q3fy27", "a16z23"], title=["粗利率の目安（指標は粗利率。期間と対象が違うので目安として見る）", "Gross margin reference points (different periods and scopes—indicative only)"],
-  rows=[dict(k=["NVIDIA（GAAP、2027年度第3四半期）", "NVIDIA (GAAP, Q3 FY2027)"], v=["74.8%", "74.8%"], s="nv_q3fy27"),
-        dict(k=["AIアプリ企業の多く（a16z、2023年1月）", "Many AI app companies (a16z, Jan 2023)"], v=["50〜60%", "50–60%"], s="a16z23")])
+MARGINS = dict(s=["nv_fy26", "epoch26"], title=["粗利率：1層（半導体）と3層（モデル）を同じ時期で比べる（2025年後半を含む期間）", "Gross margin: layer 1 (chips) vs layer 3 (models) over the same period (covering late 2025)"],
+  rows=[dict(k=["NVIDIA（GAAP、2026年度通期＝2026年1月25日までの1年）", "NVIDIA (GAAP, fiscal 2026, year to 25 Jan 2026)"], v=["71.1%", "71.1%"], s="nv_fy26"),
+        dict(k=["OpenAI（GPT-5期の全サービス、2025年8〜12月、Epoch AIの推計）", "OpenAI (all services in the GPT-5 period, Aug–Dec 2025, Epoch AI estimate)"], v=["約30%", "~30%"], s="epoch26")],
+  note=["定義が違う：NVIDIAは決算のGAAP粗利率、OpenAIは推論などの計算費を原価としたEpoch AIの推計。アプリ層は同じ時期の数字を台帳で確かめられていないので並べない（a16zの「多くは50〜60%」は2023年1月の推計）。",
+        "Definitions differ: NVIDIA is reported GAAP gross margin; OpenAI is Epoch AI's estimate with compute as the cost of revenue. The app layer is not shown because no same-period figure is verified in the ledger (a16z's 50–60% is a Jan 2023 estimate)."])
 MYTHS = [
   dict(m=["AIスタックの「アプリ層」はネットワークのOSI第7層と同じ", "The AI stack's 'app layer' is the same as OSI layer 7"],
        t=["別の概念。AIスタックのアプリ層は「AIの能力を業務に届ける製品」で、通信プロトコルの階層ではない。", "Different concepts: the AI app layer is products that bring AI to work, not a protocol layer."], s=[]),

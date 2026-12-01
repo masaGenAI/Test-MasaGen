@@ -264,6 +264,7 @@ function AiStackMoney({ en }) {
             </div>
           ))}
         </div>
+        {AISTACK_MARGINS.note && <div style={{ fontSize: 11.5, color: C.muted, marginTop: 10, lineHeight: 1.7 }}>{L(AISTACK_MARGINS.note)}</div>}
       </Card>
     </div>
   );
