@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
