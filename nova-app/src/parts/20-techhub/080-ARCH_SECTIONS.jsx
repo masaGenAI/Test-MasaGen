@@ -462,6 +462,7 @@ const TABS = [
   { id: "strategy", k: "tab_strategy" },
   { id: "issues", k: "tab_issues" },
   { id: "consult", k: "tab_consult" },
+  { id: "aistack", k: "tab_aistack" },
   { id: "tacit", k: "tab_tacit" },
   { id: "value", k: "tab_value" },
   { id: "assess", k: "tab_assess" },

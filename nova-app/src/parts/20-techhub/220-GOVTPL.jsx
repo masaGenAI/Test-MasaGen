@@ -1865,7 +1865,7 @@ function GafaHub() {
 
         {(() => {
           const NAV_G = [
-            { g: ["基礎", "CORE"], col: C.gold, ids: ["strategy", "issues", "consult", "tacit", "factbook", "checkcore"] },
+            { g: ["基礎", "CORE"], col: C.gold, ids: ["strategy", "issues", "consult", "aistack", "tacit", "factbook", "checkcore"] },
             { g: ["AX実務", "AX PRACTICE"], col: C.teal, ids: ["value", "assess", "toolbox", "xform", "bpr", "gfirm", "slalom", "sglobal", "proposal", "salesdojo", "casework", "livedojo", "industry", "agentshelf", "agi", "checkax"] },
             { g: ["道場・リサーチ", "DOJO & RESEARCH"], col: C.wine, ids: ["dojo", "architect", "archcase", "frontier", "govdojo", "itsec", "postmortem", "aiquality", "companies", "noteissues", "lexicon"] },
             { g: ["AIフォーサイト", "AI FORESIGHT"], col: C.fore, ids: ["fs_macro", "fs_market", "fs_client", "fs_craft", "fs_library", "fs_refresh", "fs_collection"] },
@@ -1913,6 +1913,7 @@ function GafaHub() {
         {tab === "strategy" && <TabStrategy key={resetKey} radarCur={radarCur} onRadarChange={changeRadar} />}
         {tab === "issues" && <TabIssues key={resetKey} />}
         {tab === "consult" && <TabConsultMap key={resetKey} />}
+        {tab === "aistack" && <TabAiStack key={resetKey} />}
         {tab === "tacit" && <TabTacit key={resetKey} />}
         {tab === "value" && <TabValueMap key={resetKey} />}
         {tab === "assess" && <TabAxAssess key={resetKey} />}
@@ -1990,6 +1991,7 @@ function GafaHub() {
       arch: Object.values(ARCH_QUIZ).reduce((a, v) => a + v.length, 0),
       checkCore: doms(CHECK_CORE_BANK, CHECK_DOMAINS_CORE), checkAx: doms(CHECK_AX_BANK, CHECK_DOMAINS_AX),
       noteIssue: doms(NOTEISSUE_BANK, NOTEISSUE_DOMAINS), slalom: doms(SLALOM_BANK, SLALOM_DOMAINS),
+      aistack: doms(AISTACK_BANK, AISTACK_DOMAINS),
     };
   })();
   return GafaHub;

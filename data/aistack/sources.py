@@ -1,0 +1,150 @@
+# AIスタック図解・クイズの出典台帳（2026-12-01 に本文で確認した事実だけを載せる）
+# status: "verified"（一次情報の本文で確認） / "verified-secondary"（一次情報を引用した報道で確認）
+#         / "unfetched"（サイトが取得を拒否。標準番号など変わらない事実のみに使う）
+SOURCES = {
+    "a16z23": dict(
+        name=["a16z「Who Owns the Generative AI Platform?」", "a16z, \"Who Owns the Generative AI Platform?\""],
+        date="2023-01-19", url="https://a16z.com/who-owns-the-generative-ai-platform/", status="verified",
+        facts=["3層（Applications / Models / Infrastructure）", "生成AIの総収益の10〜20%がクラウドへ",
+               "アプリ企業は売上の20〜40%を推論・顧客別ファインチューニングに支出", "アプリ企業の粗利率は多くが50〜60%、一部は90%"]),
+    "a16z24": dict(
+        name=["a16z「LLMflation」（Guido Appenzeller）", "a16z, \"LLMflation\" (Guido Appenzeller)"],
+        date="2024-11-12", url="https://a16z.com/llmflation-llm-inference-cost/", status="verified",
+        facts=["同一性能の推論コストは年10分の1", "3年で1,000分の1",
+               "MMLU 42相当：2021年11月 GPT-3 60ドル/100万トークン → 2024年11月 Llama 3.2 3B 0.06ドル"]),
+    "sequoia24": dict(
+        name=["Sequoia「AI's $600B Question」（David Cahn）", "Sequoia, \"AI's $600B Question\" (David Cahn)"],
+        date="2024-06-20", url="https://www.sequoiacap.com/article/ais-600b-question/", status="verified",
+        facts=["NVIDIAの売上ランレート予測×2（DC総コスト）×2（利用者側の粗利50%）＝必要な年間の最終AI売上6,000億ドル"]),
+    "cma23": dict(
+        name=["英CMA「AI Foundation Models: Initial report」", "UK CMA, \"AI Foundation Models: Initial report\""],
+        date="2023-09-18", url="https://www.gov.uk/government/publications/ai-foundation-models-initial-report",
+        url2="https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2024/02/ai_foundation_models.pdf",
+        status="verified-secondary",
+        facts=["基盤モデル開発の主要な投入物：データ・計算資源・専門人材（原則では資本も）"]),
+    "menlo25": dict(
+        name=["Menlo Ventures「2025: The State of Generative AI in the Enterprise」", "Menlo Ventures, \"2025: The State of Generative AI in the Enterprise\""],
+        date="2025-12-09", url="https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/", status="verified",
+        facts=["2025年 企業生成AI支出370億ドル（2024年115億ドルの3.2倍）", "アプリ層190億ドル・インフラ層180億ドル",
+               "コーディング40億ドル（部門別73億ドルの約55%）", "垂直型35億ドル（医療約15億ドル）",
+               "LLM APIシェア Anthropic 40%・OpenAI 27%・Google 21%", "インフラ層の既存大手シェア56%"]),
+    "menlo26": dict(
+        name=["Menlo Ventures「2026: The State of Enterprise AI」", "Menlo Ventures, \"2026: The State of Enterprise AI\""],
+        date="2026-11-03", url="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/", status="verified",
+        facts=["導入（使う）1,768億ドル（2026年9月時点、2025年330億ドルの5.4倍）・開発（作る）1,025億ドル",
+               "導入1.70ドル：開発1ドル", "ラボ3社で導入支出の69%（1,227億ドル）",
+               "LLM APIシェア Anthropic 55%・OpenAI 31%・Google 9%", "オープンソース：トークン約19%・支出約4%",
+               "OpenRouterのトークンの80%がエージェント", "計画1.9倍→実績4.7倍（平均）、中央値は1.8倍→2.2倍",
+               "アプリ層773億ドル（コーディング340億ドル＋チャット250億ドルで76%）", "インフラ層995億ドル（AIネイティブ90%）",
+               "Claude Code＋Codex 240億ドル（コーディングの70%）、それ以外のコーディング市場は2.9倍の101億ドル",
+               "ラボのファーストパーティアプリ計400億ドル", "フロンティアモデル支出シェア35%→63%",
+               "AnthropicとOpenAIで3大クラウド売上の25%超（推計）", "学習データ・評価・RL環境153億ドル"]),
+    "gartner26": dict(
+        name=["Gartner 世界AI支出予測（2026年9月）", "Gartner worldwide AI spending forecast (Sep 2026)"],
+        date="2026-09-16",
+        url="https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026",
+        url2="https://thejournal.com/articles/2026/09/21/gartner-worldwide-ai-spending-to-reach-2-67-trillion-in-2026.aspx",
+        status="verified-secondary",
+        facts=["2026年2.67兆ドル（+49.5%、2025年約1.79兆ドル）", "インフラ1兆4,840億ドル（約56%）", "サービス5,765億ドル",
+               "ソフトウェア4,616億ドル", "AIエージェント・アシスタント292億ドル", "生成AIモデル283億ドル"]),
+    "bain25": dict(
+        name=["Bain「Technology Report 2025」プレスリリース", "Bain, Technology Report 2025 press release"],
+        date="2025-09-23",
+        url="https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/",
+        status="verified",
+        facts=["2030年までに世界のAI計算需要の増分は200GW（約半分が米国）", "2030年に年2兆ドルの売上が必要",
+               "約5,000億ドルの設備投資（David Crawford）", "AIによる節約を含めても年8,000億ドル不足"]),
+    "iea25": dict(
+        name=["IEA「Energy and AI」", "IEA, \"Energy and AI\""],
+        date="2025-04-10", url="https://www.iea.org/reports/energy-and-ai/executive-summary",
+        url2="https://www.scientificamerican.com/article/ai-will-drive-doubling-of-data-center-energy-demand-by-2030/",
+        status="verified",
+        facts=["2024年 データセンター電力約415TWh（世界の約1.5%）", "2030年 約945TWh（Base Case、3%弱、日本の現在の総消費をやや上回る）",
+               "2035年 約1,200TWh", "2024年 AI向けサーバーはDC電力の約15%（サーバー電力の24%）"]),
+    "nv_fy26": dict(
+        name=["NVIDIA 2026年度第4四半期決算（SEC 8-K）", "NVIDIA Q4 FY2026 results (SEC 8-K)"],
+        date="2026-02-25", url="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm", status="verified",
+        facts=["2026年度売上2,159億ドル（+65%）", "2026年度GAAP粗利率71.1%", "第4四半期データセンター売上623億ドル"]),
+    "nv_q3fy27": dict(
+        name=["NVIDIA 2027年度第3四半期決算", "NVIDIA Q3 FY2027 results"],
+        date="2026-11-17", url="https://www.techpowerup.com/354965/nvidia-reports-q3-2026-earnings-of-usd-115-8-billion",
+        status="verified-secondary",
+        facts=["売上1,158億ドル（前年比+103%）", "データセンター売上1,076億ドル（前年比+110%）", "GAAP粗利率74.8%",
+               "第4四半期見通し1,300億ドル±3%", "Hugging Faceの買収合意を発表"]),
+    "cp_hbm": dict(
+        name=["Counterpoint Research「Global DRAM and HBM Market Share」", "Counterpoint Research, Global DRAM and HBM Market Share"],
+        date="2026-09-02", url="https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share", status="verified",
+        facts=["HBM売上シェア 2026年第2四半期：SK hynix 50%・Samsung 33%・Micron 18%", "2025年第2四半期：64%・15%・21%"]),
+    "ms_ai": dict(
+        name=["Microsoft Learn「AI agent shared responsibility」", "Microsoft Learn, AI agent shared responsibility"],
+        date="2026-08-26", url="https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility-ai-agent", status="verified",
+        facts=["AIプラットフォーム／AIアプリケーション／AI利用の3層を継承", "エージェント層：オーケストレーション／ツールとアクション／メモリと状態",
+               "SaaS→PaaS→IaaSの順に顧客の責任が増える", "データ・ID・アクセス管理・利用ポリシーと行為の説明責任は常に顧客",
+               "信頼境界：利用者→エージェント→ツール→他のエージェント"]),
+    "aiguide": dict(
+        name=["総務省・経済産業省「AI事業者ガイドライン（第1.1版）」", "MIC & METI, AI Guidelines for Business (v1.1)"],
+        date="2025-03-28", url="https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/pdf/20250328_1.pdf", status="verified",
+        facts=["AI開発者・AI提供者・AI利用者の3主体", "AI利用者＝事業活動においてAIシステム・サービスを利用する事業者",
+               "業務外利用者＝事業活動以外でAIを利用する者、または便益を受け損失を被りうる者", "1つの事業者が複数の役割を兼ねうる"]),
+    "nist_rmf": dict(
+        name=["NIST AI Risk Management Framework", "NIST AI Risk Management Framework"],
+        date="2023-01-26", url="https://www.nist.gov/itl/ai-risk-management-framework", status="verified",
+        facts=["AI RMF 1.0 公開 2023-01-26", "Govern・Map・Measure・Manage", "生成AIプロファイル（NIST-AI-600-1）2024-07-26"]),
+    "iso42001": dict(
+        name=["ISO/IEC 42001:2023（AIマネジメントシステム）", "ISO/IEC 42001:2023 (AI management systems)"],
+        date="2023-12", url="https://www.iso.org/standard/81230.html", status="unfetched",
+        facts=["AIマネジメントシステムの要求事項（組織の仕組みの規格）"]),
+    "mcp_aaif": dict(
+        name=["Anthropic「MCPの寄贈とAgentic AI Foundationの設立」", "Anthropic, Donating MCP and establishing the Agentic AI Foundation"],
+        date="2025-12-09", url="https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+        status="verified",
+        facts=["MCPをLinux Foundation傘下のAgentic AI Foundation（AAIF）へ寄贈", "AAIF共同設立：Anthropic・Block・OpenAI",
+               "支援：Google・Microsoft・AWS・Cloudflare・Bloomberg", "goose（Block）とAGENTS.md（OpenAI）も創設プロジェクト"]),
+    "a2a_aaif": dict(
+        name=["Forbes「Agent2Agent Joins The Agentic AI Foundation Alongside MCP」", "Forbes, Agent2Agent Joins The Agentic AI Foundation Alongside MCP"],
+        date="2026-08-19", url="https://www.forbes.com/sites/janakirammsv/2026/08/19/agent2agent-joins-the-agentic-ai-foundation-alongside-mcp/",
+        status="verified-secondary",
+        facts=["A2AはGoogleが2025年4月に公開", "2025年6月にLinux Foundationのプロジェクトへ", "2026年8月17日にAAIF参加を発表"]),
+    "meti_cloud": dict(
+        name=["経済産業省「クラウドプログラムの供給確保計画を認定」", "METI, approval of cloud-program supply plans"],
+        date="2024-04-19", url="https://www.meti.go.jp/press/2024/04/20240419002/20240419002.html", status="verified",
+        facts=["2024年4月に5件・最大725億円", "さくらインターネット約501億円・KDDI約102.4億円・ハイレゾ約77.0億円・RUTILEA/AI福島約25.6億円・GMO約19.3億円"]),
+    "sb_cloud": dict(
+        name=["ソフトバンク「経済産業省の供給確保計画の認定」", "SoftBank, METI approval of supply plan"],
+        date="2024-05-10", url="https://www.softbank.jp/corp/news/press/sbkk/2024/20240510_01/", status="verified",
+        facts=["助成上限421億円", "約1,500億円を投じ2024〜2025年度に構築", "計算処理能力25エクサフロップス（既存0.7の約37倍）"]),
+    "rapidus26": dict(
+        name=["EE Times Japan「Rapidusに2026年度は最大6315億円を支援」", "EE Times Japan on FY2026 Rapidus support"],
+        date="2026-04-13", url="https://eetimes.itmedia.co.jp/ee/articles/2604/13/news082.html", status="verified-secondary",
+        facts=["2026年度の研究開発支援 上限6,315億円（前工程5,141億円・後工程1,174億円）", "研究開発支援の累計2兆3,540億円"]),
+    "idc_jp26": dict(
+        name=["IDC Japan「国内AI市場は今後4年で約3倍に成長」", "IDC Japan blog on domestic AI spending"],
+        date="2026-03-18",
+        url="https://www.idc.com/resource-center/blog/%E5%9B%BD%E5%86%85ai%E5%B8%82%E5%A0%B4%E3%81%AF%E4%BB%8A%E5%BE%8C4%E5%B9%B4%E3%81%A7%E7%B4%843%E5%80%8D%E3%81%AB%E6%88%90%E9%95%B7%EF%BC%9A-2029%E5%B9%B4%E3%81%AE%E5%9B%BD%E5%86%85ai%E5%B8%82%E5%A0%B4%E6%94%AF%E5%87%BA%E9%A1%8D%E3%81%AF7%E5%85%86%E5%86%86%E3%81%AB%E8%BF%AB%E3%82%8B/",
+        status="verified",
+        facts=["国内AI市場支出 2025年2兆3,725億円→2029年6兆8,897億円（2.9倍、CAGR 36.0%）", "2029年に国内IT市場の20%",
+               "PoCで期待効果が得られなかった経験のある企業が6割"]),
+    "idc_jp25": dict(
+        name=["IDC Japan「国内AIシステム市場予測を発表」", "IDC Japan, domestic AI systems market forecast"],
+        date="2025-05-01", url="https://www.idc.com/resource-center/press-releases/%e5%9b%bd%e5%86%85ai%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%b8%82%e5%a0%b4%e4%ba%88%e6%b8%ac%e3%82%92%e7%99%ba%e8%a1%a8/",
+        status="verified",
+        facts=["2024年1兆3,412億円（+56.5%）→2029年4兆1,873億円（CAGR 25.6%）"]),
+    "idc_jpinfra25": dict(
+        name=["IDC Japan「国内AIインフラストラクチャ市場の実績と予測」", "IDC Japan, domestic AI infrastructure market"],
+        date="2025-06-19",
+        url="https://www.idc.com/resource-center/press-releases/%e5%9b%bd%e5%86%85ai%e3%82%a4%e3%83%b3%e3%83%95%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a9%e3%82%af%e3%83%81%e3%83%a3%e5%b8%82%e5%a0%b4%e3%81%ae%e5%ae%9f%e7%b8%be%e3%81%a8%e4%ba%88%e6%b8%ac%e3%82%92%e7%99%ba/",
+        status="verified",
+        facts=["定義：AIの学習・推論に使うサーバーとストレージ", "2024年4,950億円（+120.0%）"]),
+    "ntt25": dict(
+        name=["NTT「tsuzumi 2」発表資料", "NTT, tsuzumi 2 announcement"],
+        date="2025-10-20", url="https://group.ntt/jp/newsrelease/2025/10/20/pdf/251020ab.pdf", status="verified",
+        facts=["生成AI関連受注 2024年度436億円・2025年度見通し1,500億円（第1四半期670億円）"]),
+    "acn25": dict(
+        name=["Accenture 2025会計年度 財務ハイライト", "Accenture fiscal 2025 financial highlights"],
+        date="2025-10", url="https://www.accenture.com/en/about/company/integrated-reporting-financial", status="verified",
+        facts=["2025会計年度（2025年8月31日終了）売上697億ドル（+7%）", "生成AI・エージェントAIの売上は前年の3倍の27億ドル"]),
+    "acn_q1fy26": dict(
+        name=["Accenture 2026会計年度第1四半期決算（SEC 8-K）", "Accenture Q1 FY2026 results (SEC 8-K)"],
+        date="2025-12-18", url="https://www.sec.gov/Archives/edgar/data/1467373/000146737325000221/q1fy26earnings8-kexhibit.htm",
+        status="verified", facts=["Advanced AIの新規受注22億ドル（2025年11月30日終了の四半期）"]),
+}

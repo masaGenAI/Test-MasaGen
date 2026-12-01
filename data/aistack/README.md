@@ -1,0 +1,28 @@
+# data/aistack — TechHub「AIスタック」タブの原稿と出典台帳
+
+TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nova-app/src/parts/20-techhub/215-AISTACK.jsx` は、ここのファイルから生成する。
+部品を手で直さず、ここを直して作り直す。
+
+| ファイル | 中身 |
+|---|---|
+| `sources.py` | 出典台帳（27件）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
+| `data_src.py` | 図解のデータ（0〜6層・横串2本・視点・フレームワーク比較・責任分界・お金の流れ・誤解・対立点） |
+| `quiz_src.py` | クイズ原稿（104問・8テーマ）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
+| `component.jsx` | 画面（TabAiStack ほか） |
+| `sources.json` | 台帳を JSON にしたもの（`emit_part.py` が書き出す） |
+
+## 作り直す手順（リポジトリのルートで）
+
+```bash
+python3 data/aistack/build_bank.py      # 並べ替え＋「正解が単独で最長」の検出
+node .claude/skills/quiz-authoring/check-batch.mjs data/aistack/out/aistack-bank.json
+# 新しい問題だけを別の JSON にして足すときは --bank AISTACK_BANK を付け、既存との重複も見る
+python3 data/aistack/emit_part.py       # 部品と sources.json を書き出す
+cd nova-app && npm run build            # 検査（validate-quiz ほか）→ ビルド
+```
+
+## 決まりごと
+- 数値は台帳で出典の本文を確認したものだけ。図・解説には出典と時点（年月）を必ず書く。
+- 1つのグラフ＝1つの出典・1つの定義・1つの期間（Gartner と Menlo を同じ軸に並べない）。
+- クイズは端末の記録（`aistack_*_v1`）を添字で持つ。問題の削除・並べ替えをするときは CheckEngine の `removedIdx` で詰め直す。
+- 次回の鮮度点検の目安：Menlo 次年版（2027年11月頃）、Gartner AI 支出予測の更新、NVIDIA 四半期決算、IEA の更新。
