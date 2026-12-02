@@ -3,17 +3,17 @@ const AISTACK_TYPE = { act: ["実績", "Actual"], fc: ["予測", "Forecast"], es
 const AISTACK_STATUS = { "verified": ["一次情報で確認", "Checked at source"], "verified-secondary": ["一次情報を引く報道で確認", "Checked via a report citing the source"], "unfetched": ["サイトが取得を拒否（規格番号のみ使用）", "Site refused retrieval (standard ID only)"] };
 const AISTACK_VIEWS = [["stack", ["スタック図", "Stack"]], ["frame", ["フレームワーク比較", "Frameworks"]], ["resp", ["責任分界", "Responsibility"]], ["money", ["お金の流れ", "Money flows"]]];
 const AISTACK_CSS = `
-.aist-grid{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:6px;}
+.aist-grid{display:grid;grid-template-columns:minmax(0,1fr) 40px 40px 40px;gap:6px;}
 .aist-layer{text-align:left;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;cursor:pointer;color:${C.text};transition:opacity .2s,border-color .15s;min-width:0;}
 .aist-layer:focus-visible,.aist-pillar:focus-visible,.aist-tab:focus-visible{outline:2px solid ${C.gold};outline-offset:2px;}
 .aist-pillar{writing-mode:vertical-rl;text-orientation:mixed;border-radius:10px;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.08em;padding:8px 0;transition:opacity .2s;}
 .aist-chip{flex-shrink:0;font-size:11px;font-weight:700;border:1px solid ${C.line};border-radius:999px;padding:2px 9px;color:${C.muted};white-space:nowrap;}
 .aist-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;}
-@media (max-width:560px){.aist-chip{display:none;}.aist-grid{grid-template-columns:minmax(0,1fr) 36px 36px;}.aist-pillar{font-size:11px;}}
+@media (max-width:560px){.aist-chip{display:none;}.aist-grid{grid-template-columns:minmax(0,1fr) 30px 30px 30px;gap:4px;}.aist-pillar{font-size:10.5px;letter-spacing:.02em;}}
 @media (prefers-reduced-motion: reduce){.aist-layer,.aist-pillar{transition:none;}}
 `;
 const aistCol = (k) => C[k] || C.muted;
-const aistItem = (id) => AISTACK_LAYERS.find((x) => x.id === id) || AISTACK_PILLARS.find((x) => x.id === id) || null;
+const aistItem = (id) => (id === AISTACK_USER.id ? AISTACK_USER : null) || AISTACK_LAYERS.find((x) => x.id === id) || AISTACK_PILLARS.find((x) => x.id === id) || null;
 
 function AiStackSrc({ id, en }) {
   const s = AISTACK_SRC[id];
@@ -32,24 +32,26 @@ function AiStackTypeBadge({ t, en }) {
   return <span style={{ fontSize: 10.5, fontWeight: 800, color: col, border: `1px solid ${col}`, borderRadius: 5, padding: "0 6px", marginRight: 6 }}>{lab[en ? 1 : 0]}</span>;
 }
 
-// スタック図：左に0〜6層、右に横串2本。層を押すと右（狭い画面では下）に詳細。視点を選ぶと関係の深い層だけ明るくなる
+// スタック図：一番上に御社（利用者）、その下に0〜5層、右に横串3本。層を押すと右（狭い画面では下）に詳細。視点を選ぶと関係の深い層だけ明るくなる
 function AiStackDiagram({ en, sel, setSel, hi }) {
   const L = (x) => x[en ? 1 : 0];
   const dim = (id) => hi.length > 0 && !hi.includes(id);
-  const rows = AISTACK_LAYERS;
+  const rows = [AISTACK_USER, ...AISTACK_LAYERS];
   return (
+    <div>
     <div className="aist-grid" role="group" aria-label={en ? "AI stack layers" : "AIスタックの層"}>
       {rows.map((ly, i) => {
-        const col = aistCol(ly.col), on = sel === ly.id;
+        const col = aistCol(ly.col), on = sel === ly.id, top = ly.no == null;
         return (
           <button key={ly.id} type="button" className="aist-layer" onClick={() => setSel(ly.id)} aria-pressed={on}
-            style={{ gridColumn: 1, gridRow: i + 1, background: on ? C.surface2 : C.surface, border: `1px solid ${on ? col : C.line}`, borderLeft: `5px solid ${col}`, opacity: dim(ly.id) ? 0.35 : 1 }}>
-            <span aria-hidden="true" style={{ flexShrink: 0, width: 26, height: 26, borderRadius: "50%", border: `2px solid ${col}`, color: col, fontWeight: 800, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center" }}>{ly.no}</span>
+            style={{ gridColumn: 1, gridRow: i + 1, background: on ? C.surface2 : C.surface, border: `1px solid ${on ? col : C.line}`, borderLeft: `5px solid ${col}`, opacity: dim(ly.id) ? 0.35 : 1, ...(top ? { borderStyle: "solid", borderWidth: 2, borderLeftWidth: 5, marginBottom: 6 } : {}) }}>
+            <span aria-hidden="true" style={{ flexShrink: 0, width: 26, height: 26, borderRadius: "50%", border: `2px solid ${col}`, color: col, fontWeight: 800, fontSize: top ? 10 : 13, display: "flex", alignItems: "center", justifyContent: "center" }}>{top ? (en ? "YOU" : "御社") : ly.no}</span>
             <span style={{ minWidth: 0, flex: 1 }}>
-              <span style={{ display: "block", fontSize: 13.5, fontWeight: 800 }}>{en ? `L${ly.no} ` : `${ly.no}層 `}{L(ly.name)}</span>
+              <span style={{ display: "block", fontSize: 13.5, fontWeight: 800 }}>{top ? "" : (en ? `L${ly.no} ` : `${ly.no}層 `)}{L(ly.name)}</span>
               <span style={{ display: "block", fontSize: 11.5, color: C.muted, lineHeight: 1.5 }}>{L(ly.tag)}</span>
+              <span style={{ display: "block", fontSize: 11, color: C.gold, lineHeight: 1.5 }}>{en ? "You decide: " : "御社が決めること："}{L(ly.decide)}</span>
             </span>
-            <span className="aist-chip">{L(ly.chip)}</span>
+            {ly.chip ? <span className="aist-chip">{L(ly.chip)}</span> : null}
           </button>
         );
       })}
@@ -65,6 +67,12 @@ function AiStackDiagram({ en, sel, setSel, hi }) {
         );
       })}
     </div>
+    <div style={{ fontSize: 11.5, color: C.muted, lineHeight: 1.7, marginTop: 8 }}>
+      {en
+        ? "AI infrastructure = layers 0–2 (from power to renting out compute): physical infrastructure (L0–1, facilities and hardware) plus cloud (L2, a service). Brains = L3–4. Front line = L5."
+        : "AIインフラ＝0〜2層（電力から計算資源の提供まで）。うち0〜1層は物理インフラ（設備と機器）、2層はクラウド（サービス）。頭脳＝3〜4層、現場＝5層。"}
+    </div>
+    </div>
   );
 }
 
@@ -76,19 +84,24 @@ function AiStackDetail({ en, item, lens }) {
   const head = (s) => <div style={{ fontSize: 10.5, fontWeight: 800, color: C.gold, letterSpacing: ".1em", margin: "12px 0 6px" }}>{s}</div>;
   return (
     <Card style={{ borderTop: `3px solid ${col}` }}>
-      <div style={{ fontSize: 11, color: col, fontWeight: 800, letterSpacing: ".08em" }}>{item.no != null ? (en ? `LAYER ${item.no}` : `${item.no}層`) : (en ? "CROSS-CUTTING PILLAR" : "横串")}</div>
+      <div style={{ fontSize: 11, color: col, fontWeight: 800, letterSpacing: ".08em" }}>{item.no != null ? (en ? `LAYER ${item.no}` : `${item.no}層`) : item.id === AISTACK_USER.id ? (en ? "TOP BAND — THE USER" : "最上段（利用者）") : (en ? "CROSS-CUTTING PILLAR" : "横串")}</div>
       <div className="gh-display" style={{ fontSize: 19, fontWeight: 700, margin: "2px 0 6px" }}>{L(item.name)}</div>
       <div style={{ fontSize: 12.5, lineHeight: 1.8, color: C.text }}>{L(item.defn)}</div>
+      {item.decide ? <div style={{ fontSize: 12.5, lineHeight: 1.8, marginTop: 6 }}><b style={{ color: C.gold }}>{en ? "You decide: " : "御社が決めること："}</b>{L(item.decide)}</div> : null}
       {lens.id !== "all" ? (
         <div style={{ marginTop: 10, background: C.surface2, border: `1px solid ${C.gold}`, borderRadius: 9, padding: "9px 11px", fontSize: 12.5, lineHeight: 1.75 }}>
           <b style={{ color: C.gold }}>{L(lens.name)}{en ? " — " : "の視点 — "}{L(lens.q)}</b><br />{L(item.lens[lens.id])}
         </div>
       ) : null}
-      {head(en ? "PLAYERS" : "代表的なプレイヤー")}
-      <div style={{ fontSize: 12, lineHeight: 1.75 }}>
-        <div><span style={{ color: C.muted }}>{en ? "Global: " : "世界："}</span>{L(item.g)}</div>
-        <div><span style={{ color: C.muted }}>{en ? "Japan: " : "日本："}</span>{L(item.jp)}</div>
-      </div>
+      {item.g ? (
+        <>
+          {head(en ? "PLAYERS" : "代表的なプレイヤー")}
+          <div style={{ fontSize: 12, lineHeight: 1.75 }}>
+            <div><span style={{ color: C.muted }}>{en ? "Global: " : "世界："}</span>{L(item.g)}</div>
+            <div><span style={{ color: C.muted }}>{en ? "Japan: " : "日本："}</span>{L(item.jp)}</div>
+          </div>
+        </>
+      ) : null}
       {head(en ? "KEY FIGURES (definition and period on each line)" : "主な数字（定義と期間を各行に明記）")}
       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
         {item.figs.map((f, i) => (
@@ -129,6 +142,7 @@ function AiStackMini({ en, on }) {
   };
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 4, minWidth: 0 }}>
+      {cell(AISTACK_USER.id, L(AISTACK_USER.name), aistCol(AISTACK_USER.col))}
       {AISTACK_LAYERS.map((ly) => cell(ly.id, `${en ? "L" : ""}${ly.no}${en ? "" : "層"} ${L(ly.name)}`, aistCol(ly.col)))}
       {AISTACK_PILLARS.map((p) => cell(p.id, L(p.name), aistCol(p.col)))}
     </div>

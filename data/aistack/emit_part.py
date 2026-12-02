@@ -4,17 +4,17 @@ sys.path.insert(0, os.path.dirname(__file__))
 from sources import SOURCES
 import data_src as D
 
+# 層の右のラベル：数字ではなく、どの塊に入るか（現場・頭脳・AIインフラ）。数字は「お金の流れ」で出典ごとに見せる
 CHIP = {
-    "L6": ["サービス5,765億ドル", "Services $576.5B"], "L5": ["アプリ773億ドル", "Apps $77.3B"],
-    "L4": ["AIネイティブ90%", "90% AI-native"], "L3": ["モデル支出 約1%", "Models ~1% of spend"],
-    "L2": ["インフラ 約56%", "Infra ~56%"], "L1": ["粗利率74.8%", "74.8% gross margin"],
-    "L0": ["945TWh（2030年）", "945 TWh (2030)"],
+    "L5": ["現場", "Front line"], "L4": ["頭脳", "Brains"], "L3": ["頭脳", "Brains"],
+    "L2": ["AIインフラ（クラウド）", "AI infra (cloud)"], "L1": ["AIインフラ（物理）", "AI infra (physical)"],
+    "L0": ["AIインフラ（物理）", "AI infra (physical)"],
 }
 HL = {
-    "a16z": ["L5", "L3", "L2", "L1"], "sequoia": ["L1", "L2", "L5", "L6"],
+    "a16z": ["L5", "L3", "L2", "L1"], "sequoia": ["L1", "L2", "L5", "PC"],
     "cma": ["PA", "L1", "L2", "L3", "L4", "L5"], "menlo": ["L2", "L4", "L5", "PA"],
-    "gartner": ["L1", "L2", "L3", "L4", "L5", "L6"], "bain": ["L0", "L1", "L2"],
-    "ms": ["L3", "L4", "L5", "PB"], "guide": ["L1", "L2", "L3", "L4", "L5", "PB"],
+    "gartner": ["L1", "L2", "L3", "L4", "L5", "PC"], "bain": ["L0", "L1", "L2"],
+    "ms": ["U", "L3", "L4", "L5", "PB"], "guide": ["U", "L1", "L2", "L3", "L4", "L5", "PB"],
 }
 
 def ck(v):
@@ -32,6 +32,7 @@ for ly in D.LAYERS:
     x = dict(ly); x["chip"] = CHIP[ly["id"]]; layers.append(x)
 for p in D.PILLARS:
     for f in p["figs"]: need(f["s"])
+for f in D.USER["figs"]: need(f["s"])
 frames = []
 for f in D.FRAMEWORKS:
     need(f["s"]); x = dict(f); x["hl"] = HL[f["id"]]; frames.append(x)
@@ -55,6 +56,7 @@ out.append("// 数値はすべて data/aistack/sources.json の台帳で出典�
 out.append("// 数値を直すときは台帳と一緒に直し、出典と時点（年月）を解説・図に必ず残す。生成元：data/aistack/ の build スクリプト。")
 out.append("const AISTACK_SRC = " + ck(src_js) + ";")
 out.append("const AISTACK_LEAD = " + ck(D.LEAD) + ";")
+out.append("const AISTACK_USER = " + ck(D.USER) + ";")
 out.append("const AISTACK_LAYERS = " + ck(layers) + ";")
 out.append("const AISTACK_PILLARS = " + ck(D.PILLARS) + ";")
 out.append("const AISTACK_LENSES = " + ck(D.LENSES) + ";")

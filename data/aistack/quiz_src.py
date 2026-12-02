@@ -6,7 +6,7 @@ def Q(d, q, qEn, A, W, e, eEn, src):
 # ============ D1 全体像・フレームワーク ============
 Q("D1", "本タブの推奨モデルで、AIスタックの最下部「0層」に置くものはどれか。",
   "In this tab's recommended model, what sits at the very bottom as 'layer 0'?",
-  ("電力・データセンター", "Power and data centres"),
+  ("電力・DC設備（冷却・用地・建屋）", "Power and DC facilities (cooling, land, buildings)"),
   [("半導体の製造装置と検査装置", "Semiconductor manufacturing and test equipment"),
    ("ネットワークのOSI第1層（物理層）", "The OSI layer 1 (physical layer) of networking"),
    ("学習データと評価データの整備", "Curating training and evaluation data")],
@@ -15,12 +15,12 @@ Q("D1", "本タブの推奨モデルで、AIスタックの最下部「0層」�
   ["iea25", "bain25"])
 Q("D1", "データを独立した層にせず「横串」として描く理由として最も適切なものはどれか。",
   "Why is data drawn as a cross-cutting pillar rather than as its own layer?",
-  ("学習・評価・RAGの文脈として1〜5層のすべてに関わるから", "It feeds layers 1–5 as training, evaluation and RAG context"),
+  ("学習・評価・RAGの文脈として、2〜5層に入出力するから", "It feeds layers 2–5 as training, evaluation and RAG context"),
   [("データは規制の対象外なので層として管理する必要がないから", "Data is outside regulation, so it need not be managed as a layer"),
    ("データ市場は小さく、層にすると支出の比較が歪んでしまうから", "The data market is small, so a separate layer would distort spend comparisons"),
    ("データはクラウド層の付属機能で、単独の提供者が存在しないから", "Data is a feature of the cloud layer and has no standalone vendors")],
-  "データはどの層にも入出力として関わる。Menlo 2026年版は学習データ・評価・強化学習環境を153億ドルと別建てにし、英CMAもデータを投入物として独立に扱う。",
-  "Data enters every layer as input and output. Menlo's 2026 report breaks out training data, evals and RL environments at $15.3B, and the UK CMA treats data as a distinct input.",
+  "データは保管の2層から業務の5層まで、入出力として関わる。Menlo 2026年版は学習データ・評価・強化学習環境を153億ドルと別建てにし、英CMAもデータを投入物として独立に扱う。",
+  "Data flows in and out from storage at layer 2 to the work at layer 5. Menlo's 2026 report breaks out training data, evals and RL environments at $15.3B, and the UK CMA treats data as a distinct input.",
   ["menlo26", "cma23"])
 Q("D1", "a16z「Who Owns the Generative AI Platform?」（2023年1月）が生成AIスタックを分けた層の数と名前はどれか。",
   "How many layers, and which ones, did a16z's 'Who Owns the Generative AI Platform?' (Jan 2023) use?",
@@ -73,8 +73,8 @@ Q("D1", "「何層が正解か」よりも重要だと本タブが勧める考�
   [("最新のフレームワークだけを採用し、古いものは参照しないこと", "Adopt only the newest framework and ignore older ones"),
    ("層の数が最も多いフレームワークを、網羅的だとして採用すること", "Adopt whichever framework has the most layers as the most complete"),
    ("投資家向けの3層モデルを、全社の唯一の標準として固定すること", "Fix the investors' three-layer model as the single company standard")],
-  "0層＋5層＋横串2本＋サービス層という物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
-  "A yardstick of layer 0 + five layers + two pillars + a services layer maps onto a16z, the CMA, Gartner, Microsoft and Japan's AI guidelines alike.",
+  "6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）＋最上段の御社という物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
+  "A yardstick of six layers (L0–5), three pillars (data, responsibility & control, implementation) and the user on top maps onto a16z, the CMA, Gartner, Microsoft and Japan's AI guidelines alike.",
   ["a16z23", "cma23", "gartner26", "ms_ai", "aiguide"])
 Q("D1", "投資家（a16zやMenlo）が少ない層で市場を切る理由として最も適切なものはどれか。",
   "Why do investors such as a16z and Menlo slice the market into only a few layers?",
@@ -85,14 +85,14 @@ Q("D1", "投資家（a16zやMenlo）が少ない層で市場を切る理由と�
   "投資判断に必要なのは「どこに売上と利益が集まるか」なので、アプリ・モデル・インフラのような粗い区分で足りる。",
   "Investment decisions need to know where revenue and profit pool, so coarse cuts such as apps / models / infrastructure suffice.",
   ["a16z23", "menlo25"])
-Q("D1", "本タブの推奨モデルで「6層：サービス・実装支援」を足すのは、どの視点で見るときか。",
-  "When does this tab's model add 'layer 6: services and implementation'?",
-  ("事業・収益の視点で、誰が稼ぐかを見るとき", "When taking a business and revenue view of who earns what"),
-  [("技術アーキテクチャの部品だけを図示するとき", "When drawing only technical architecture components"),
-   ("電力・用地の制約だけを議論するとき", "When discussing only power and land constraints"),
-   ("モデルの学習データの出所を監査するとき", "When auditing exactly where a model's training data originally came from")],
-  "技術の図には現れないが、戦略・PoC・SI・運用の支出は大きい。Gartnerは2026年のAIサービス支出を5,765億ドルと予測する（2026年9月）。",
-  "Services do not show up in a technical diagram, but strategy, PoC, SI and run spend is large: Gartner forecasts $576.5B of AI services in 2026 (Sep 2026).",
+Q("D1", "本タブの推奨モデルで、サービス・実装支援を層として積まず「横串C」として描く理由として最も適切なものはどれか。",
+  "Why does this tab's model draw services and implementation as 'Pillar C' rather than stacking them as a layer?",
+  ("戦略・PoC・統合・運用は、御社と2〜5層をまたいでつなぐ仕事だから", "Strategy, PoC, integration and run are work that spans and connects you and layers 2–5"),
+  [("実装支援の市場は小さく、層にすると支出の比較が歪んでしまうから", "The implementation market is small, so a separate layer would distort spend comparisons"),
+   ("実装支援はクラウド事業者だけが提供し、独立した担い手が存在しないから", "Only cloud vendors provide implementation, so there are no independent providers"),
+   ("実装支援は規制の対象外で、責任分界を考える必要がないから", "Implementation is outside regulation, so no responsibility split is needed")],
+  "戦略・PoC・システム統合・運用は特定の層ではなく、御社と2〜5層をまたいで行う。技術の図には現れないが支出は大きく、Gartnerは2026年のAIサービス支出を5,765億ドルと予測する（2026年9月）。",
+  "Strategy, PoC, systems integration and run span you and layers 2–5 rather than one layer. They are invisible in a technical diagram, yet large: Gartner forecasts $576.5B of AI services in 2026 (Sep 2026).",
   ["gartner26"])
 Q("D1", "Menlo Venturesの2026年版レポート（2026年11月）が企業のAI支出を分けた軸はどれか。",
   "Which axis did Menlo Ventures' 2026 report (Nov 2026) use to split enterprise AI spend?",
@@ -112,8 +112,8 @@ Q("D1", "Bain「Technology Report 2025」（2025年9月）がAIの拡大を論�
   "Bainは2030年までに200GWの計算需要の増分と、年2兆ドルの売上が必要になるという制約から論じた（2025年9月23日）。",
   "Bain argued from constraints: 200 GW of incremental compute demand by 2030 and $2T of annual revenue needed (23 Sep 2025).",
   ["bain25"])
-Q("D1", "図の「横串B：セキュリティ・ガバナンス」が層ではなく横串である理由として最も適切なものはどれか。",
-  "Why is 'Pillar B: security and governance' a cross-cutting pillar rather than a layer?",
+Q("D1", "図の「横串B：責任と統制」が層ではなく横串である理由として最も適切なものはどれか。",
+  "Why is 'Pillar B: responsibility and control' a cross-cutting pillar rather than a layer?",
   ("責任・統制・監査は、どの層を選んでも必ず伴うから", "Responsibility, control and audit come with every layer choice"),
   [("セキュリティ製品は特定のクラウドの上でしか動かないから", "Security products only run on one particular cloud"),
    ("ガバナンスは法務部門の仕事で、技術とは関係がないから", "Governance is purely a legal department task, unrelated to technology choices"),
@@ -207,8 +207,8 @@ Q("D2", "HBMのシェアを比べるときの注意点として正しいもの�
   "定義（売上か出荷量か）・期間・調査会社が違う数値は同じ軸に並べない。Counterpointの図は売上ベース。",
   "Never put figures with different definitions (revenue vs volume), periods or sources on one axis. Counterpoint's chart is revenue-based.",
   ["cp_hbm"])
-Q("D2", "日本企業が1層（半導体・ハードウェア）で世界的な強みを持つ代表的な領域はどれか。",
-  "Where in layer 1 (chips and hardware) do Japanese companies hold a global strength?",
+Q("D2", "日本企業が1層（計算ハードウェア）で世界的な強みを持つ代表的な領域はどれか。",
+  "Where in layer 1 (compute hardware) do Japanese companies hold a global strength?",
   ("製造装置・検査装置（東京エレクトロン、アドバンテスト）", "Fab and test equipment (Tokyo Electron, Advantest)"),
   [("データセンター向けGPUの設計（世界シェアの過半を握る）", "Data-centre GPU design (holding a majority global share)"),
    ("HBMの量産（2026年第2四半期の売上シェアで首位）", "HBM mass production (No.1 by revenue in Q2 2026)"),
@@ -224,9 +224,9 @@ Q("D2", "経済産業省が2026年4月に示したRapidusへの2026年度の研�
   "The cap is ¥631.5B (front-end ¥514.1B, back-end ¥117.4B); cumulative R&D support reaches ¥2.354T (Apr 2026).",
   ["rapidus26"])
 
-# ============ D3 クラウド・計算基盤（2層） ============
-Q("D3", "2層（クラウド・計算基盤）に入るものとして最も適切なものはどれか。",
-  "Which of these belongs in layer 2 (cloud and compute)?",
+# ============ D3 クラウド（2層） ============
+Q("D3", "2層（クラウド）に入るものとして最も適切なものはどれか。",
+  "Which of these belongs in layer 2 (cloud)?",
   ("GPUクラウドやネオクラウド（CoreWeaveなど）", "GPU clouds and neoclouds (e.g., CoreWeave)"),
   [("ベクトルDBやRAGのオーケストレーション基盤", "Vector databases and RAG orchestration"),
    ("法務に特化したAIアプリケーション（Harveyなど）", "Legal-specific AI applications (e.g., Harvey)"),
@@ -442,9 +442,9 @@ Q("D4", "アーキテクトの立場から、モデル選定で推奨される�
   "Equal-performance prices fall 10x a year and the frontier keeps changing; routing plus MCP/A2A compliance keeps models swappable.",
   ["a16z24", "mcp_aaif"])
 
-# ============ D5 ミドルウェア・プラットフォーム（4層） ============
-Q("D5", "4層（ミドルウェア・プラットフォーム）の役割として最も適切なものはどれか。",
-  "What is the role of layer 4 (middleware and platforms)?",
+# ============ D5 プラットフォーム・エージェント基盤（4層） ============
+Q("D5", "4層（プラットフォーム・エージェント基盤）の役割として最も適切なものはどれか。",
+  "What is the role of layer 4 (platforms and agent runtimes)?",
   ("モデルとアプリをつなぐ部品（検索・評価・安全対策・エージェント実行など）を提供する", "Supplying the parts that connect models to apps: retrieval, evals, safety, agent runtime"),
   [("半導体の設計データを管理し、ファウンドリへの製造委託を仲介する専門のサービスを提供する", "Managing chip design data and brokering foundry manufacturing"),
    ("データセンターの電力を調達し、冷却設備と用地を確保して計算資源を貸し出す", "Procuring power, cooling and land to rent out compute"),
@@ -547,17 +547,17 @@ Q("D5", "Microsoft（2026年8月更新）のエージェント向け責任共有
   "ツールとアクション層は状態を読み書きする接続口。メモリはメモリと状態層、計画ループはオーケストレーション層に入る。",
   "The tools-and-actions layer is the set of connectors that read and change state; memory is in the memory-and-state layer, planning loops in orchestration.",
   ["ms_ai"])
-Q("D5", "ミドルウェア層が「下からも上からも取り込まれやすい」と言われる理由として最も適切なものはどれか。",
-  "Why is the middleware layer said to be squeezed 'from below and above'?",
+Q("D5", "4層（プラットフォーム・エージェント基盤）が「下からも上からも取り込まれやすい」と言われる理由として最も適切なものはどれか。",
+  "Why is layer 4 (platforms and agent runtimes) said to be squeezed 'from below and above'?",
   ("クラウド各社やモデル企業が、同じ機能を自社の基盤に組み込めるから", "Clouds and model labs can build the same functions into their own platforms"),
-  [("ミドルウェアは法律で単独の販売が禁止されているから", "Selling middleware separately is prohibited by law"),
-   ("ミドルウェアは電力をほとんど使わず、売上が立たないから", "Middleware uses little power, so it earns no revenue"),
-   ("ミドルウェアは日本企業しか提供しておらず、世界の市場規模が極めて小さいから", "Only Japanese firms provide middleware, so the global market for it is extremely small")],
+  [("4層の製品は法律で単独の販売が禁止されているから", "Selling layer-4 products separately is prohibited by law"),
+   ("4層の製品は電力をほとんど使わず、売上が立たないから", "Layer-4 products use little power, so they earn no revenue"),
+   ("4層の製品は日本企業しか提供しておらず、世界の市場規模が極めて小さいから", "Only Japanese firms provide layer-4 products, so the global market for them is extremely small")],
   "クラウドは提供基盤に評価・ガードレールを足し、モデル企業はエージェント基盤を出し、NVIDIAはHugging Faceの買収合意を発表した。独立系は差別化の根拠が問われる。",
   "Clouds add evals and guardrails, labs ship agent runtimes, and NVIDIA announced a deal for Hugging Face. Independents must justify their edge.",
   ["nv_q3fy27", "menlo26"])
 
-# ============ D6 アプリ・サービス（5〜6層） ============
+# ============ D6 アプリ（5層）・実装支援（横串C） ============
 Q("D6", "Menlo 2025年版（2025年12月）で、2025年の企業生成AI支出370億ドルのアプリ層とインフラ層の内訳はどれか。",
   "In Menlo's 2025 report (Dec 2025), how did the $37B of 2025 enterprise GenAI spend split between apps and infrastructure?",
   ("アプリ190億ドル・インフラ180億ドル", "Apps $19B, infrastructure $18B"),
@@ -651,15 +651,15 @@ Q("D6", "Gartner（2026年9月）の予測で、2026年のAIサービス支出�
   "In Gartner's Sep 2026 forecast, how much is spent on AI services in 2026?",
   ("5,765億ドル", "$576.5B"),
   [("4,616億ドル", "$461.6B"), ("1兆4,840億ドル", "$1,484.0B"), ("2,830億ドル", "$283.0B")],
-  "AIサービスは5,765億ドルでインフラ（1兆4,840億ドル）に次ぐ規模。6層（サービス・実装支援）の大きさを示す。",
-  "AI services are $576.5B, second only to infrastructure ($1.484T)—showing how big layer 6 is.",
+  "AIサービスは5,765億ドルでインフラ（1兆4,840億ドル）に次ぐ規模。横串C（実装支援）の大きさを示す。",
+  "AI services are $576.5B, second only to infrastructure ($1.484T)—showing how big Pillar C (implementation) is.",
   ["gartner26"])
 Q("D6", "IDC Japanの企業ユーザー調査（2026年3月公表）で、PoCで期待した効果が得られなかった経験のある企業の割合はどれか。",
   "Per IDC Japan's enterprise survey (published Mar 2026), what share of companies had a PoC fail to deliver the expected effect?",
   ("約6割", "About 60%"),
   [("約1割", "About 10%"), ("約3割", "About 30%"), ("約9割", "About 90%")],
-  "約6割の企業がPoCで期待した効果を得られなかった。用途が翻訳・要約などの補助にとどまる例が多い。6層（実装・定着支援）の価値の根拠。",
-  "About 60% had a PoC fall short, often because use stayed at assistive tasks such as translation and summarising—why layer 6 matters.",
+  "約6割の企業がPoCで期待した効果を得られなかった。用途が翻訳・要約などの補助にとどまる例が多い。横串C（実装支援）の価値の根拠。",
+  "About 60% had a PoC fall short, often because use stayed at assistive tasks such as translation and summarising—why Pillar C (implementation) matters.",
   ["idc_jp26"])
 
 # ============ D7 横串：データ・ガバナンス・責任分界 ============
@@ -728,7 +728,7 @@ Q("D7", "同ガイドラインの「業務外利用者」の説明として正�
   ["aiguide"])
 Q("D7", "ガイドラインの主体と技術レイヤーのおおまかな対応として、本タブが示す目安はどれか。",
   "What rough mapping between the guideline actors and technical layers does this tab suggest?",
-  ("開発者は1〜3層、提供者は4〜5層、利用者は「AI利用」の層が中心", "Developers mostly layers 1–3, providers 4–5, users the 'AI usage' layer"),
+  ("開発者は1〜3層、提供者は4〜5層、利用者は最上段の御社が中心", "Developers mostly layers 1–3, providers 4–5, users the top band"),
   [("開発者は5層だけ、提供者は0層だけ、利用者は1層と2層の保守運用が中心", "Developers only layer 5, providers only layer 0, users layers 1–2"),
    ("3主体はいずれも全層に均等に責任を負い、区別する意味はない", "All three own every layer equally, so the split is meaningless"),
    ("開発者は横串Bだけ、提供者は横串Aだけを担い、利用者は対象外", "Developers own Pillar B only, providers Pillar A only, and users own nothing at all")],
