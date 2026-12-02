@@ -93,11 +93,24 @@
    ]
   },
   "43": {
-   "q": "Menlo 2026年版では、オープンソースモデルはトークンで約19%、支出で約4%を占めた。この差の読み方として最も適切なものはどれか。",
+   "q": "Menlo 2026年版では、オープンモデルのトークン量が閉じたモデルより速く伸び、多くをFireworksやModalなどの推論クラウドが担った。採用を考えるユーザーへの示唆はどれか。",
    "ev": [
     {
      "src": "menlo26",
-     "quote": "オープンソース：トークン約19%・支出約4%"
+     "quote": "Much of it runs on inference clouds like Fireworks and Modal"
+    }
+   ]
+  },
+  "47": {
+   "q": "Gartner（2026年9月）の予測では、生成AIモデルの支出は全体の約1%で、インフラ・サービス・ソフトウェアが大半を占める。AI予算の見積りへの示唆はどれか。",
+   "ev": [
+    {
+     "src": "gartner26",
+     "quote": "生成AIモデル283億ドル"
+    },
+    {
+     "src": "gartner26",
+     "quote": "インフラ1兆4,840億ドル（約56%）"
     }
    ]
   },
@@ -129,6 +142,15 @@
     {
      "src": "menlo25",
      "quote": "垂直型35億ドル（医療約15億ドル）"
+    }
+   ]
+  },
+  "74": {
+   "q": "Menlo 2026年版は、コーディングで新興企業が既存のGitHub Copilotに勝った主因を、製品の開発速度とした。ユーザーの製品選びへの示唆はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "the challengers won largely through their product velocity"
     }
    ]
   },
@@ -290,11 +312,15 @@
    ]
   },
   "112": {
-   "q": "Microsoftの「AIエージェントの責任共有モデル」が、既存の3層に加えて示したエージェント固有の3層はどれか。",
+   "q": "Microsoftは、LLMでは人が出力を見て動くが、エージェントは人の承認なしにツールで直接動くと整理した。責任共有の設計への含意として最も適切なものはどれか。",
    "ev": [
     {
      "src": "ms_ai",
-     "quote": "オーケストレーション／ツールとアクション／メモリと状態"
+     "quote": "without a human approving each step"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "introduces responsibilities that don't exist in the request/response AI model"
     }
    ]
   },
@@ -1436,11 +1462,15 @@
    ]
   },
   "226": {
-   "q": "Menlo 2026年版では、アプリ層（773億ドル）の76%をコーディングとチャットの2市場が占めた。この集中の読み方として最も適切なものはどれか。",
+   "q": "Menlo 2026年版で、医療は垂直型の首位を保ち、成長は診療現場の臨床ツールが牽引した。業界特化AIを探すときの示唆として最も適切なものはどれか。",
    "ev": [
     {
      "src": "menlo26",
-     "quote": "アプリ層773億ドル（コーディング340億ドル＋チャット250億ドルで76%）"
+     "quote": "still leads every industry category"
+    },
+    {
+     "src": "menlo26",
+     "quote": "Clinical tools drove the growth"
     }
    ]
   },
@@ -1910,11 +1940,15 @@
    ]
   },
   "276": {
-   "q": "Sequoiaが、データセンターの総コストをGPU費用の2倍とみなした根拠として最も適切なものはどれか。",
+   "q": "Sequoia（2024年6月）は、GPU設備の積み増しが過剰になり計算の価格が下がる場合、誰に害が及び、誰に追い風になると見たか。",
    "ev": [
     {
      "src": "sequoia24",
-     "quote": "GPUs are half of the total cost of ownership"
+     "quote": "it will cause harm primarily to investors"
+    },
+    {
+     "src": "sequoia24",
+     "quote": "declining prices for GPU computing is actually good for long-term innovation and good for startups"
     }
    ]
   },
@@ -1946,11 +1980,11 @@
    ]
   },
   "280": {
-   "q": "Epoch AIがGPT-5期の粗利率（約30%）を推計したとき、原価に入れたものはどれか。",
+   "q": "Epoch AIの推計では、GPT-5期の営業利益はほぼ損益ゼロだった。それでも成長中の企業の長期の採算を粗利率で見る理由として、示されたものはどれか。",
    "ev": [
     {
      "src": "epoch26",
-     "quote": "which in this case is just the inference compute cost of $4 billion"
+     "quote": "S&M costs typically grow sublinearly with revenue, so gross margins are arguably a better proxy for long-run profitability"
     }
    ]
   },
@@ -2054,20 +2088,24 @@
    ]
   },
   "292": {
-   "q": "生成AIのアプリ企業の粗利率が、a16z（2023年1月）の見立てで50〜60%と低めになりがちだった主因はどれか。",
+   "q": "a16z（2023年1月）は、モデルをサービスとして使う開発者の利点と、自前で学習する場合の代償を整理した。使う側の利点はどれか。",
    "ev": [
     {
      "src": "a16z23",
-     "quote": "driven largely by the cost of model inference"
+     "quote": "Consuming AI models as a service allows app developers to iterate quickly with a small team and swap model providers as technology advances"
     }
    ]
   },
   "293": {
-   "q": "PoCで期待した効果が得られず、失敗する例が多い背景と対応として、IDC Japan（2026年3月）が述べたものはどれか。",
+   "q": "IDC Japanは、生成AIを実利用する企業が過半でも、PoCで期待した効果を得られなかった企業が多いとした。この二つの数字の使い方として最も適切なものはどれか。",
    "ev": [
     {
      "src": "idc_jp26",
-     "quote": "期待する効果が得られなかった経験のある企業が6割"
+     "quote": "企業での生成AIは2025年末に5割以上の企業が実利用している"
+    },
+    {
+     "src": "idc_jp26",
+     "quote": "PoCにおいて期待する効果が得られなかった経験のある企業が6割に上る"
     }
    ]
   },
@@ -2090,11 +2128,11 @@
    ]
   },
   "296": {
-   "q": "アーキテクトは複数モデルの使い分け、CFOは予算の読みやすさ、セキュリティはベンダーの削減を求める。本タブの折衷案はどれか。",
+   "q": "2〜3社に絞って共通ゲートウェイで運用する方針を、1社集中に切り替えてよいとする条件として、本タブが挙げるものはどれか。",
    "ev": [
     {
      "src": "tab",
-     "quote": "2〜3社に絞ってルーティングし、共通ゲートウェイで評価・ログ・利用量を一元化する"
+     "quote": "1社の価格と性能が他を一貫して上回るなら、1社集中のほうが総コストは低い。"
     }
    ]
   },
