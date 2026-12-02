@@ -51,7 +51,8 @@
   ],
   [
    "foresight-library-a",
-   "foresight-library-b"
+   "foresight-library-b",
+   "aistack"
   ]
  ],
  "areas": [
@@ -740,6 +741,34 @@
     "www.cac.gov.cn"
    ],
    "hint": "タブ govdojo。まず .claude/skills/govdojo-maintenance/SKILL.md を読み、その「A. 定期確認」の 2（data/govdojo/compare.json の upcoming で今日までに過ぎた予定）と 3（画面の「鮮度・要再確認」の未確認点）を行う。前回の点検（data/techhub-freshness/ledger.json の govdojo の last_checked。記録が無ければ data/govdojo の各項目の最終確認日）以降に動いた規制・指針（EU AI Act の適用時期や簡素化案、日本のAI法と指針、米国の州法、NIST・ISO など）を一次情報で確かめる。置換案は data/govdojo/*.json 側に出す（jsx の GOVREG_*・GOVIND・GOVLC・GOVKIT・GOVTPL・GOVUC は build.py の生成物なので直さない）。urlcheck.py の全件実行は不要。"
+  },
+  {
+   "key": "aistack",
+   "title": "AIスタック（層・お金の流れ・粗利率・クイズ300問）",
+   "tabs": [
+    "aistack"
+   ],
+   "cadence": "quarterly",
+   "consts": [
+    "AISTACK_*"
+   ],
+   "files": [
+    "data/aistack/"
+   ],
+   "hosts": [
+    "menlovc.com",
+    "nvidianews.nvidia.com",
+    "www.iconiq.com",
+    "epoch.ai",
+    "a16z.com",
+    "www.sequoiacap.com",
+    "www.idc.com",
+    "learn.microsoft.com",
+    "www.nist.gov",
+    "www.anthropic.com",
+    "www.gartner.com"
+   ],
+   "hint": "タブ aistack。部品 215-AISTACK.jsx は生成物なので手で直さない。data/aistack/ の sources.py（台帳）・data_src.py（図）・quiz_src.py（クイズ）を直し、README の手順（build_bank.py → check-batch → emit_part.py）で作り直す。時点のある数字：Menlo（年1回、次は2027年11月頃）、NVIDIA の四半期決算（粗利率・データセンター売上・見通し）、ICONIQ（半年ごと）、Gartner の AI 支出予測（本家はボット確認で取得不可。報道で確認）、IDC Japan、Epoch AI の推計。粗利率のカードは同じ時期の数字だけを並べる。クイズは添字で記録するので並べ替え・削除はしない。"
   }
  ]
 }

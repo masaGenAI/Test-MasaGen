@@ -424,6 +424,23 @@
    "coverage": "foresight-collection.json／foresight-collection-themes.json／foresight-briefs.json の製品名・モデル名を grep（Copilot Studio、Codex、Claude 系、GPTs、Gemini、ADK など）し文脈を確認。いずれも収集した動画・記事の要約（quoted）で、『現行』として書いた古い名称は無し。foresight-briefs の GPT-4 は歴史的記述。リンク生死は別タスクのため見ていない。製品名の出典照合は foresight-library-a の s032 の1件のみ。",
    "last_checked": "2026-11-13",
    "proxy_blocked": []
+  },
+  "aistack": {
+   "status": "checked",
+   "last_checked": "2026-12-02",
+   "last_attempt": "2026-12-02",
+   "fixed": 0,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 0,
+   "checked_ok": 0,
+   "blocked_hosts": [
+    "www.gartner.com(ボット確認)",
+    "www.iea.org(403)",
+    "www.bain.com(許可外)",
+    "counterpointresearch.com(許可外)"
+   ],
+   "coverage": "新設時（2026-12-01〜02）に台帳の29出典を本文で確認して作成。NVIDIA は自社のプレスリリースで再確認、Gartner・CMA・A2A・Rapidus は報道で確認、ISO/IEC 42001 は規格番号のみ。クイズ300問は正解を伏せた解き直しで全問一致。"
   }
  },
  "runs": [

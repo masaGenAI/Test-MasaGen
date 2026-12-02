@@ -7,7 +7,7 @@ import data_src as D
 # 層の右のラベル：数字ではなく、どの塊に入るか（現場・頭脳・AIインフラ）。数字は「お金の流れ」で出典ごとに見せる
 CHIP = {
     "L5": ["現場", "Front line"], "L4": ["頭脳", "Brains"], "L3": ["頭脳", "Brains"],
-    "L2": ["AIインフラ（クラウド）", "AI infra (cloud)"], "L1": ["AIインフラ（物理）", "AI infra (physical)"],
+    "L2": ["AIインフラ（計算基盤）", "AI infra (compute platform)"], "L1": ["AIインフラ（物理）", "AI infra (physical)"],
     "L0": ["AIインフラ（物理）", "AI infra (physical)"],
 }
 HL = {

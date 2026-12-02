@@ -39,7 +39,7 @@ const AISTACK_GROUPS = [
   { col: 1, from: "L5", to: "L5", name: ["現場", "Front line"], key: false },
   { col: 1, from: "L4", to: "L3", name: ["頭脳", "Brains"], key: false },
   { col: 1, from: "L2", to: "L0", name: ["AIインフラ", "AI infrastructure"], key: true },
-  { col: 2, from: "L2", to: "L2", name: ["クラウド", "Cloud"], key: true },
+  { col: 2, from: "L2", to: "L2", name: ["計算基盤", "Compute"], key: true },
   { col: 2, from: "L1", to: "L0", name: ["物理インフラ", "Physical infra"], key: true },
 ];
 function AiStackDiagram({ en, sel, setSel, hi }) {
@@ -86,8 +86,8 @@ function AiStackDiagram({ en, sel, setSel, hi }) {
     </div>
     <div style={{ fontSize: 11.5, color: C.muted, lineHeight: 1.7, marginTop: 8 }}>
       {en
-        ? "Left brackets: AI infrastructure = layers 0–2 (from power to renting out compute), made of physical infrastructure (L0–1, facilities and hardware) and cloud (L2, a service). Brains = L3–4. Front line = L5."
-        : "左の括り：AIインフラ＝0〜2層（電力から計算資源の提供まで）。うち0〜1層は物理インフラ（設備と機器）、2層はクラウド（サービス）。頭脳＝3〜4層、現場＝5層。"}
+        ? "Left brackets: AI infrastructure = layers 0–2 (from power to renting out compute), made of physical infrastructure (L0–1, facilities and hardware) and cloud & compute platforms (L2, rented or owned). Brains = L3–4. Front line = L5."
+        : "左の括り：AIインフラ＝0〜2層（電力から計算資源の提供まで）。うち0〜1層は物理インフラ（設備と機器）、2層はクラウド・計算基盤（借りる／自社で持つ）。頭脳＝3〜4層、現場＝5層。"}
     </div>
     </div>
   );
