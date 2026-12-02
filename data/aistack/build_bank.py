@@ -60,6 +60,20 @@ for i, q in enumerate(QS):
     a = L(q["A"][0]); ws = [L(w[0]) for w in q["W"]]
     if a > max(ws):
         bad.append(f"[{i}] {q['d']} answer uniquely longest: A={a} W={ws} :: {q['q'][:40]}")
+# 言い換えた重複を止める（2026-12-02 のレッドチーム：文面が違うだけの同じ問題が6組すり抜けていた）
+#  1) 正解の文が近い（類似度0.8以上、どちらも10字以上）
+#  2) 問題文が近く（0.75以上）、同じ数字を2つ以上共有している
+import difflib, itertools
+FIG_TOK = re.compile(r"[0-9][0-9,\.]*(?:%|億ドル|兆ドル|億円|兆円|倍|TWh|GW)")
+for i, j in itertools.combinations(range(len(QS)), 2):
+    ai, aj = QS[i]["A"][0], QS[j]["A"][0]
+    if len(ai) >= 10 and len(aj) >= 10 and difflib.SequenceMatcher(None, ai, aj).ratio() >= 0.8:
+        bad.append(f"[{i}]と[{j}] 正解がほぼ同じ（重複） :: {ai[:30]}")
+        continue
+    qi, qj = QS[i]["q"], QS[j]["q"]
+    shared = set(FIG_TOK.findall(qi)) & set(FIG_TOK.findall(qj))
+    if len(shared) >= 2 and difflib.SequenceMatcher(None, qi, qj).ratio() >= 0.75:
+        bad.append(f"[{i}]と[{j}] 同じ数字を問う近い問題（重複） :: {sorted(shared)}")
 # 問題ごとの根拠（evidence.json）：105問目以降（添字104〜）は必須。記録の問題文が今の問題文と同じこと、
 # 画面の原稿（tab）を引いた根拠がまだ data_src.py にあること（画面を直したのに問題が古いままになるのを止める）
 EV_PATH = os.path.join(HERE, "evidence.json")
