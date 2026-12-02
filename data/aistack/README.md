@@ -14,7 +14,7 @@ TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nov
 ## 作り直す手順（リポジトリのルートで）
 
 ```bash
-python3 data/aistack/build_bank.py      # 並べ替え＋「正解が単独で最長」の検出
+python3 data/aistack/build_bank.py      # 並べ替え＋「正解が単独で最長」の検出＋画面とクイズの食い違いの検出（下の決まりごと）
 node .claude/skills/quiz-authoring/check-batch.mjs data/aistack/out/aistack-bank.json
 # 新しい問題だけを別の JSON にして足すときは --bank AISTACK_BANK を付け、既存との重複も見る
 python3 data/aistack/emit_part.py       # 部品と sources.json を書き出す
@@ -28,3 +28,4 @@ cd nova-app && npm run build            # 検査（validate-quiz ほか）→ �
 - 次回の鮮度点検の目安：Menlo 次年版（2027年11月頃）、Gartner AI 支出予測の更新、NVIDIA 四半期決算、IEA の更新。
 - Gartner の本家ページ（gartner.com）は自動取得をボット確認で拒むため、報道（THE Journal）で確認した状態（verified-secondary）のまま（2026-12-01）。
 - 粗利率のカードは同じ時期（2025年）の数字だけを並べる（1層＝NVIDIA の決算、3層＝Epoch AI の推計、5層＝ICONIQ の調査。定義の違いをカードに注記）。
+- 画面とクイズを合わせる：「本タブの要点・結論」「誤解の訂正」を問う問題は、正解の数字が画面の結論（LEAD）・誤解（MYTHS）の文にあること。画面から外した言い方は build_bank.py の RETIRED に足し、クイズに残っていたら止める。

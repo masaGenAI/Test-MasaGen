@@ -321,7 +321,7 @@ function TabAiStack() {
         <ol style={{ margin: 0, paddingLeft: 20, fontSize: 13, lineHeight: 1.85 }}>
           {AISTACK_LEAD.map((x, i) => <li key={i}>{L(x)}</li>)}
         </ol>
-        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked at source on 1 Dec 2026. Each line states its definition and period." : "数値は2026年12月1日に出典の本文で確認。各行に定義と期間を明記。"}</div>
+        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked at source on 1–2 Dec 2026. Each line states its definition and period." : "数値は2026年12月1〜2日に出典の本文で確認。各行に定義と期間を明記。"}</div>
       </Card>
 
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 12 }} role="tablist" aria-label={en ? "Views" : "表示"}>
@@ -388,7 +388,7 @@ function TabAiStack() {
                 introEn={`Comprehension questions across ${AISTACK_DOMAINS.length} AI-stack themes; explanations of figures name the source and date. `} />
             : <GovExam en={en} bank={AISTACK_BANK} />}
         </FoldSection>
-        <FoldSection id="aistack-sources" title={en ? "Sources (checked 1 Dec 2026)" : "出典（2026年12月1日に確認）"} color={C.muted} meta={en ? `${srcIds.length} sources` : `${srcIds.length}件`}>
+        <FoldSection id="aistack-sources" title={en ? "Sources (checked 1–2 Dec 2026)" : "出典（2026年12月1〜2日に確認）"} color={C.muted} meta={en ? `${srcIds.length} sources` : `${srcIds.length}件`}>
           <ol style={{ margin: "8px 0 14px", paddingLeft: 22, fontSize: 12, lineHeight: 1.9 }}>
             {srcIds.map((id) => (
               <li key={id}><AiStackSrc id={id} en={en} /> <span style={{ color: C.dim, fontSize: 11 }}>— {L(AISTACK_STATUS[AISTACK_SRC[id].st] || ["", ""])}</span></li>

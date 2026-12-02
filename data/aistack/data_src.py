@@ -138,7 +138,7 @@ PILLARS = [
                  sec=["データ分類とアクセス権が最初の統制点。", "Classification and access rights are the first control point."],
                  gtm=["「データを預けても学習に使われない」の説明が商談の前提。", "Explaining 'your data isn't used for training' is table stakes."])),
   dict(id="PB", col="wineInk", span=["U", "L0"],
-       name=["横串B：責任と統制", "Pillar B: Responsibility & control"],
+       name=["横串B：セキュリティ・ガバナンス", "Pillar B: Security & governance"],
        tag=["どの層を買ってもユーザーに残る", "Stays with the user whatever they buy"],
        defn=["セキュリティとガバナンス。責任分界、ガードレール、監査、規制対応（ISO/IEC 42001、NIST AI RMF、AI事業者ガイドライン）。0層からユーザーまで全体にかかる。",
              "Security and governance: responsibility split, guardrails, audit and compliance (ISO/IEC 42001, NIST AI RMF, Japan's AI guidelines), spanning layer 0 up to the user."],
@@ -288,9 +288,9 @@ TENSIONS = [
        f=["利用量の伸びが計画内に収まるなら（Menloの中央値：計画1.8倍→実績2.2倍）、単価ベースの予算で足りる。", "If usage growth stays near plan (Menlo median: 1.8x planned vs 2.2x actual), unit-price budgeting suffices."]),
 ]
 LEAD = [
-  ["AIは「6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）」で捉え、一番上にユーザーを置く。0〜2層をまとめて「AIインフラ」（電力から計算資源の提供・運用まで。クラウドで借りても自社で持ってもここに入る）と呼ぶ。層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。", "See AI as six layers (L0–5) plus three pillars (data, responsibility & control, implementation), with the user on top. Layers 0–2 together are 'AI infrastructure' (from power to supplying and running compute, whether rented in the cloud or owned). The number of layers depends on the question; map other frameworks in 'Frameworks'."],
-  ["利益はまだAIインフラに厚い（NVIDIAの2026年度の粗利率71.1%。同じ時期のモデル企業は約30%・Epoch AI推計）。一方でモデル企業がAPIとアプリで取り分を急拡大している（Menlo：企業の導入支出のうちラボ3社が69%）。支出の内訳は出典ごとに「お金の流れ」で見る。", "Profit still sits in AI infrastructure (NVIDIA fiscal 2026 gross margin 71.1% vs ~30% for a model lab in the same period, Epoch AI estimate), while labs rapidly grow their take via APIs and apps (Menlo: three labs take 69% of enterprise deployment spend). See 'Money flows' for spend by source."],
-  ["ユーザーが攻めるのは5層の業務と横串Aのデータ、守るのは横串Bの責任と統制。どの層を買っても、責任はユーザーに残る。", "Users attack at layer-5 work and Pillar-A data, and defend at Pillar-B responsibility and control. Whatever layer they buy, accountability stays with them."],
+  ["AIは「6層（0〜5層）＋横串3本（データ・セキュリティ・ガバナンス・実装支援）」で捉え、一番上にユーザーを置く。0〜2層をまとめて「AIインフラ」（電力から計算資源の提供・運用まで。クラウドで借りても自社で持ってもここに入る）と呼ぶ。層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。", "See AI as six layers (L0–5) plus three pillars (data, security & governance, implementation), with the user on top. Layers 0–2 together are 'AI infrastructure' (from power to supplying and running compute, whether rented in the cloud or owned). The number of layers depends on the question; map other frameworks in 'Frameworks'."],
+  ["利益はまだAIインフラに厚い（NVIDIAの2026年度の粗利率71.1%。同じ時期のモデル企業（OpenAI）は約30%・Epoch AI推計）。一方でモデル企業がAPIとアプリで取り分を急拡大している（Menlo：企業の導入支出のうちラボ3社が69%）。支出の内訳は出典ごとに「お金の流れ」で見る。", "Profit still sits in AI infrastructure (NVIDIA fiscal 2026 gross margin 71.1% vs ~30% for a model lab (OpenAI) in the same period, Epoch AI estimate), while labs rapidly grow their take via APIs and apps (Menlo: three labs take 69% of enterprise deployment spend). See 'Money flows' for spend by source."],
+  ["ユーザーが攻めるのは5層の業務と横串Aのデータ、守るのは横串Bのセキュリティ・ガバナンス（責任と統制）。どの層を買っても、責任はユーザーに残る。", "Users attack at layer-5 work and Pillar-A data, and defend at Pillar-B security and governance (responsibility and control). Whatever layer they buy, accountability stays with them."],
 ]
 DOMAINS = [
   ("D1", "全体像・フレームワーク", "Big picture & frameworks"),

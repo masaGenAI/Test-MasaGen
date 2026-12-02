@@ -16,6 +16,26 @@ OUT = os.path.join(HERE, "out")
 os.makedirs(OUT, exist_ok=True)
 
 bad = []
+# 画面とクイズの食い違いを止める（2026-12-02 のレッドチームで、直した画面に古い数字の問題が残っていたため）
+#  1) 「本タブの要点・結論」「誤解の訂正」を問う問題は、正解の数字が画面の結論（LEAD）・誤解（MYTHS）の文にあること
+#  2) 画面から外した言い方（RETIRED）が問題・選択肢・解説に残っていないこと
+import re
+import data_src as D
+LEAD_TXT = " ".join(x[0] for x in D.LEAD)
+MYTH_TXT = " ".join(m["m"][0] + " " + m["t"][0] for m in D.MYTHS)
+NUM = re.compile(r"[0-9][0-9,\.]*(?:%|億ドル|兆ドル|倍|GW|TWh)")
+RETIRED = ["御社", "利益プールの頂点", "計算資源を貸す層", "計算資源を貸すサービス", "横串B：責任と統制", "6層：サービス"]
+for i, q in enumerate(QS):
+    txt = q["q"] + q["A"][0] + "".join(w[0] for w in q["W"]) + q["e"]
+    for r in RETIRED:
+        if r in txt:
+            bad.append(f"[{i}] 画面から外した言い方「{r}」が残っている :: {q['q'][:40]}")
+    if "本タブ" in q["q"]:
+        ref = LEAD_TXT if ("要点" in q["q"] or "結論" in q["q"]) else MYTH_TXT if ("誤解" in q["q"] or "訂正" in q["q"]) else None
+        if ref is not None:
+            for n in NUM.findall(q["A"][0]):
+                if n not in ref:
+                    bad.append(f"[{i}] 正解の数字 {n} が画面の{'結論' if ref is LEAD_TXT else '誤解'}に無い :: {q['q'][:40]}")
 for i, q in enumerate(QS):
     for s in q["src"]:
         if s not in SOURCES:

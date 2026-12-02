@@ -73,8 +73,8 @@ Q("D1", "「何層が正解か」よりも重要だと本タブが勧める考�
   [("最新のフレームワークだけを採用し、古いものは参照しないこと", "Adopt only the newest framework and ignore older ones"),
    ("層の数が最も多いフレームワークを、網羅的だとして採用すること", "Adopt whichever framework has the most layers as the most complete"),
    ("投資家向けの3層モデルを、全社の唯一の標準として固定すること", "Fix the investors' three-layer model as the single company standard")],
-  "6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）＋最上段のユーザーという物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
-  "A yardstick of six layers (L0–5), three pillars (data, responsibility & control, implementation) and the user on top maps onto a16z, the CMA, Gartner, Microsoft and Japan's AI guidelines alike.",
+  "6層（0〜5層）＋横串3本（データ・セキュリティ・ガバナンス・実装支援）＋最上段のユーザーという物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
+  "A yardstick of six layers (L0–5), three pillars (data, security & governance, implementation) and the user on top maps onto a16z, the CMA, Gartner, Microsoft and Japan's AI guidelines alike.",
   ["a16z23", "cma23", "gartner26", "ms_ai", "aiguide"])
 Q("D1", "投資家（a16zやMenlo）が少ない層で市場を切る理由として最も適切なものはどれか。",
   "Why do investors such as a16z and Menlo slice the market into only a few layers?",
@@ -112,8 +112,8 @@ Q("D1", "Bain「Technology Report 2025」（2025年9月）がAIの拡大を論�
   "Bainは2030年までに200GWの計算需要の増分と、年2兆ドルの売上が必要になるという制約から論じた（2025年9月23日）。",
   "Bain argued from constraints: 200 GW of incremental compute demand by 2030 and $2T of annual revenue needed (23 Sep 2025).",
   ["bain25"])
-Q("D1", "図の「横串B：責任と統制」が層ではなく横串である理由として最も適切なものはどれか。",
-  "Why is 'Pillar B: responsibility and control' a cross-cutting pillar rather than a layer?",
+Q("D1", "図の「横串B：セキュリティ・ガバナンス」が層ではなく横串である理由として最も適切なものはどれか。",
+  "Why is 'Pillar B: security and governance' a cross-cutting pillar rather than a layer?",
   ("責任・統制・監査は、どの層を選んでも必ず伴うから", "Responsibility, control and audit come with every layer choice"),
   [("セキュリティ製品は特定のクラウドの上でしか動かないから", "Security products only run on one particular cloud"),
    ("ガバナンスは法務部門の仕事で、技術とは関係がないから", "Governance is purely a legal department task, unrelated to technology choices"),
@@ -173,8 +173,8 @@ Q("D2", "NVIDIAの2027年度第3四半期（2026年10月25日終了）のGAAP粗
   "What was NVIDIA's GAAP gross margin in Q3 of fiscal 2027 (quarter ended 25 Oct 2026)?",
   ("74.8%", "74.8%"),
   [("56.3%", "56.3%"), ("62.1%", "62.1%"), ("81.5%", "81.5%")],
-  "GAAP粗利率は74.8%（2026年11月17日発表）。2026年度通期は71.1%。利益プールの頂点が1層にあることを示す数字。",
-  "GAAP gross margin was 74.8% (announced 17 Nov 2026); fiscal 2026 as a whole was 71.1%. It shows the profit pool peaking at layer 1.",
+  "GAAP粗利率は74.8%（2026年11月17日発表）。2026年度通期は71.1%。1層の粗利率の高さを示すが、NVIDIA 1社の値で層全体の平均ではない。",
+  "GAAP gross margin was 74.8% (announced 17 Nov 2026); fiscal 2026 as a whole was 71.1%. It shows how high layer-1 margins run, though it is one company, not a layer average.",
   ["nv_q3fy27", "nv_fy26"])
 Q("D2", "同四半期のNVIDIAのデータセンター売上はどれか。",
   "What was NVIDIA's data-centre revenue in that quarter?",
@@ -231,8 +231,8 @@ Q("D3", "2層（クラウド・計算基盤）に入るものとして最も適�
   [("ベクトルDBやRAGのオーケストレーション基盤", "Vector databases and RAG orchestration"),
    ("法務に特化したAIアプリケーション（Harveyなど）", "Legal-specific AI applications (e.g., Harvey)"),
    ("HBMを製造するメモリメーカー（SK hynixなど）", "Memory makers producing HBM (e.g., SK hynix)")],
-  "2層は計算資源を貸す層（ハイパースケーラー、GPUクラウド、ソブリンAI基盤）。ベクトルDBは4層、Harveyは5層、HBMメーカーは1層。",
-  "Layer 2 rents out compute: hyperscalers, GPU clouds, sovereign AI platforms. Vector DBs are layer 4, Harvey layer 5, HBM makers layer 1.",
+  "2層は計算資源を借りる・自社で持つ層（ハイパースケーラー、GPUクラウド、ソブリンAI基盤、自社のGPU基盤）。ベクトルDBは4層、Harveyは5層、HBMメーカーは1層。",
+  "Layer 2 is where compute is rented or owned: hyperscalers, GPU clouds, sovereign AI platforms, self-owned GPU platforms. Vector DBs are layer 4, Harvey layer 5, HBM makers layer 1.",
   ["menlo26"])
 Q("D3", "Menlo 2026年版の推計で、AnthropicとOpenAIの2社がAWS・Azure・Google Cloudの売上に占める割合はどれか。",
   "Per Menlo's 2026 estimate, what share of AWS, Azure and Google Cloud revenue do Anthropic and OpenAI account for?",
@@ -497,14 +497,14 @@ Q("D5", "MCPとA2Aの役割の違いとして最も適切なものはどれか�
   "MCPはツール・データへの接続（Microsoftの「ツールとアクション層」にMCPサーバーが入る）、A2Aはエージェント間のやり取り。両方とも今はAAIFの下にある。",
   "MCP links agents to tools and data (MCP servers sit in Microsoft's 'tools and actions' layer); A2A links agents to each other. Both now sit under AAIF.",
   ["mcp_aaif", "a2a_aaif", "ms_ai"])
-Q("D5", "Menlo 2026年版で、導入側インフラ層（995億ドル）のうちAIネイティブ企業が占める割合はどれか。",
+Q("D5", "Menlo 2026年版で、導入側インフラ層（Menloの分類で本タブの4層、995億ドル）のうちAIネイティブ企業が占める割合はどれか。",
   "In Menlo's 2026 report, what share of deployment-side infrastructure spend ($99.5B) goes to AI-native providers?",
   ("90%", "90%"),
   [("44%", "44%"), ("56%", "56%"), ("77%", "77%")],
   "AIネイティブ企業の取り分は前年の44%から90%へ。77%はアプリ層でのAIネイティブ企業のシェア（2026年11月）。",
   "AI-native providers went from 44% to 90%. 77% is their share of the application layer (Nov 2026).",
   ["menlo26"])
-Q("D5", "Menlo 2025年版で、インフラ層で既存大手（Databricks・Snowflake・MongoDBなど）が占めた割合はどれか。",
+Q("D5", "Menlo 2025年版で、インフラ層（Menloの分類で本タブの4層）で既存大手（Databricks・Snowflake・MongoDBなど）が占めた割合はどれか。",
   "In Menlo's 2025 report, what share of the infrastructure layer did incumbents (Databricks, Snowflake, MongoDB, etc.) hold?",
   ("56%", "56%"),
   [("90%", "90%"), ("23%", "23%"), ("44%", "44%")],
@@ -558,7 +558,7 @@ Q("D5", "4層（プラットフォーム・エージェント基盤）が「下�
   ["nv_q3fy27", "menlo26"])
 
 # ============ D6 アプリ（5層）・実装支援（横串C） ============
-Q("D6", "Menlo 2025年版（2025年12月）で、2025年の企業生成AI支出370億ドルのアプリ層とインフラ層の内訳はどれか。",
+Q("D6", "Menlo 2025年版（2025年12月）で、2025年の企業生成AI支出370億ドルのアプリ層とインフラ層（Menloの分類で本タブの4層）の内訳はどれか。",
   "In Menlo's 2025 report (Dec 2025), how did the $37B of 2025 enterprise GenAI spend split between apps and infrastructure?",
   ("アプリ190億ドル・インフラ180億ドル", "Apps $19B, infrastructure $18B"),
   [("アプリ180億ドル・インフラ190億ドル", "Apps $18B, infrastructure $19B"),
@@ -587,7 +587,7 @@ Q("D6", "Menlo 2026年版で、アプリ層への企業支出（2026年9月時�
   "In Menlo's 2026 report, how much enterprise spend went to the application layer (as of Sep 2026)?",
   ("773億ドル", "$77.3B"),
   [("995億ドル", "$99.5B"), ("190億ドル", "$19B"), ("1,768億ドル", "$176.8B")],
-  "アプリ層773億ドル、インフラ層995億ドル、合計の導入支出1,768億ドル。190億ドルは2025年版のアプリ層。",
+  "アプリ層773億ドル、インフラ層（Menloの分類で本タブの4層）995億ドル、合計の導入支出1,768億ドル。190億ドルは2025年版のアプリ層。",
   "Apps $77.3B, infrastructure $99.5B, total deployment $176.8B. $19B is the 2025 edition's app layer.",
   ["menlo26"])
 Q("D6", "Menlo 2026年版で、コーディング支出340億ドルのうちClaude CodeとCodexが占める割合はどれか。",
@@ -844,13 +844,13 @@ Q("D8", "a16z（2023年1月）が推計した、生成AIの総収益のうちク
   ["a16z23"])
 Q("D8", "「モデルが最も儲かる」という見方を訂正する根拠として、本タブが挙げる数字の組合せはどれか。",
   "Which pair of figures does this tab use to correct the view that 'models make the most money'?",
-  ("NVIDIAのGAAP粗利率74.8%と、Gartnerでモデル支出が全体の約1%", "NVIDIA's 74.8% GAAP gross margin and models at ~1% of Gartner's total"),
+  ("NVIDIAの2026年度粗利率71.1%と、Gartnerのモデル支出約1%", "NVIDIA's fiscal-2026 margin of 71.1% and models at ~1% of Gartner's total"),
   [("AnthropicのAPIシェア55%と、オープンソースモデルの利用量シェア19%", "Anthropic's 55% API share and open models' 19% token share"),
    ("IEAの2030年の電力945TWhと、Bainの計算需要の増分200GW", "The IEA's 945 TWh for 2030 and Bain's 200 GW of incremental compute demand by 2030"),
    ("AccentureのAI売上27億ドルと、NTTの生成AI受注436億円", "Accenture's $2.7B AI revenue and NTT's ¥43.6B of GenAI orders")],
-  "粗利率の頂点は半導体（NVIDIA 74.8%）、層としてのモデル支出は約1%。ただしモデル企業はAPIとアプリで取り分を急拡大させている（Menlo：69%）。",
-  "Margins peak in chips (NVIDIA 74.8%) and model spend as a layer is ~1%—though labs are rapidly growing their take via APIs and apps (Menlo: 69%).",
-  ["nv_q3fy27", "gartner26", "menlo26"])
+  "粗利率の頂点は半導体（NVIDIA 2026年度71.1%）、層としてのモデル支出は約1%（Gartner）。ただしモデル企業はAPIとアプリで取り分を急拡大させている（Menlo：69%）。",
+  "Margins peak in chips (NVIDIA fiscal 2026: 71.1%) and model spend as a layer is ~1%—though labs are rapidly growing their take via APIs and apps (Menlo: 69%).",
+  ["nv_fy26", "gartner26", "menlo26"])
 Q("D8", "「トークン単価が下がればAI費用も下がる」という考えが誤りである理由として最も適切なものはどれか。",
   "Why is 'falling token prices mean falling AI costs' wrong?",
   ("利用量の増加と上位モデルへの移行で、単価の下落以上に総支出が増えるから", "Usage growth and moves to premium models raise total spend faster than prices fall"),
@@ -902,10 +902,10 @@ Q("D1", "0〜2層をまとめて「AIインフラ」と呼ぶとき、そのう�
   "When layers 0-2 are together called 'AI infrastructure', which part is the physical infrastructure?",
   ("0〜1層（電力・DC設備と計算ハードウェア）", "Layers 0-1 (power and DC facilities, and compute hardware)"),
   [("1〜2層（計算ハードウェアとクラウドの提供）", "Layers 1-2 (compute hardware and cloud supply)"),
-   ("2層（クラウド・計算基盤）だけ", "Layer 2 (cloud) only"),
+   ("2層（クラウド・計算基盤）だけ", "Layer 2 (cloud & compute) only"),
    ("0〜2層のすべて", "All of layers 0-2")],
-  "0層と1層が物理インフラで、2層のクラウドは計算資源を貸すサービスの部分にあたる。",
-  "Layers 0 and 1 are the physical infrastructure; the layer-2 cloud is the service part that rents out compute.",
+  "0層と1層が物理インフラ。2層（クラウド・計算基盤）は、計算資源を借りる・自社で持って運用する部分にあたる。",
+  "Layers 0 and 1 are the physical infrastructure; layer 2 (cloud & compute platforms) is where compute is rented or owned and run.",
   [])
 Q("D1", "a16zの3層（アプリ／モデル／インフラ）のうち「インフラ」は、本タブの層ではどこにあたるか。",
   "Where does the 'infrastructure' of a16z's three layers (apps / models / infrastructure) sit in this tab's layers?",
@@ -957,7 +957,7 @@ Q("D1", "Menloが「開発（作る）」に数える学習計算と学習デー
   ("2層（クラウド・計算基盤）と横串A（データ）", "Layer 2 (cloud) and Pillar A (data)"),
   [("0層（電力・DC設備）と1層（計算ハードウェア）", "Layer 0 (power and DC) and layer 1 (compute hardware)"),
    ("4層（プラットフォーム）と5層（アプリ）", "Layer 4 (platforms) and layer 5 (apps)"),
-   ("横串B（責任と統制）と横串C（実装支援）", "Pillar B (responsibility) and Pillar C (implementation)")],
+   ("横串B（セキュリティ・ガバナンス）と横串C（実装支援）", "Pillar B (security & governance) and Pillar C (implementation)")],
   "学習計算はAWSやCoreWeaveなどのクラウド、学習データは横串Aにあたる。4〜5層は導入の側（Menlo、2026年9月時点）。",
   "Training compute runs on clouds such as AWS and CoreWeave and training data sits in Pillar A; layers 4-5 are the deployment side (Menlo, as of Sep 2026).",
   ["menlo26"])
@@ -1006,15 +1006,15 @@ Q("D1", "Menloの2025年版は2025年の支出を370億ドルとしたが、2026
   "市場規模の数字はそのまま比べない。Menloも版で組み替え、IDC Japanも版ごとに定義と基準年が違う（Menlo、2026年11月）。",
   "Market-size figures are not compared as-is: Menlo restated between editions and IDC Japan's definitions and base years differ by edition (Menlo, Nov 2026).",
   ["menlo26", "menlo25"])
-Q("D1", "「お金と利益はまだAIインフラに厚い」という本タブの要点を支える数字の組はどれか。",
-  "Which pair of figures supports this tab's point that 'money and margin still sit low in the stack'?",
-  ("支出の約56%がインフラ（Gartner）、NVIDIAの粗利率74.8%", "~56% of spend on infrastructure (Gartner); NVIDIA gross margin 74.8%"),
-  [("支出の約56%がソフトウェア（Gartner）、NVIDIAの粗利率48.7%", "~56% of spend on software (Gartner); NVIDIA gross margin 48.7%"),
-   ("支出の約26%がインフラ（Gartner）、NVIDIAの粗利率74.8%", "~26% of spend on infrastructure (Gartner); NVIDIA gross margin 74.8%"),
-   ("支出の約56%がサービス（Gartner）、NVIDIAの粗利率31.5%", "~56% of spend on services (Gartner); NVIDIA gross margin 31.5%")],
-  "Gartnerの2026年予測でインフラは1兆4,840億ドル（約56%）。NVIDIAは2027年度第3四半期のGAAP粗利率74.8%（Gartner、2026年9月／NVIDIA、2026年11月）。",
-  "In Gartner's 2026 forecast infrastructure is $1.484T (~56%); NVIDIA's Q3 FY2027 GAAP gross margin was 74.8% (Gartner, Sep 2026 / NVIDIA, Nov 2026).",
-  ["nv_q3fy27"])
+Q("D1", "「利益はまだAIインフラに厚い」という本タブの要点で、結論に挙げている数字の組はどれか。",
+  "Which figures does this tab's conclusion cite for its point that 'profit still sits in AI infrastructure'?",
+  ("NVIDIAの2026年度の粗利率71.1%と、同時期のOpenAIの約30%", "NVIDIA's fiscal-2026 gross margin of 71.1% vs ~30% for OpenAI in the same period"),
+  [("Gartnerで支出の約56%がインフラと、NVIDIAの四半期の74.8%", "Gartner's ~56% of spend on infrastructure and NVIDIA's quarterly 74.8%"),
+   ("NVIDIAの2026年度の粗利率48.7%と、同時期のOpenAIの約60%", "NVIDIA's fiscal-2026 gross margin of 48.7% vs ~60% for OpenAI"),
+   ("Menloでアプリ層が導入支出の69%と、NVIDIAの71.1%", "Menlo's apps at 69% of deployment spend and NVIDIA's 71.1%")],
+  "結論はNVIDIAの2026年度の粗利率71.1%と、同じ時期のOpenAIの約30%（Epoch AI推計）を並べる。Gartnerのインフラ約56%は本タブのAIインフラと範囲が違うので、結論には使わない。",
+  "The conclusion pairs NVIDIA's fiscal-2026 gross margin of 71.1% with ~30% for OpenAI in the same period (Epoch AI estimate). Gartner's ~56% 'infrastructure' has a different scope from this tab's AI infrastructure, so it is not used there.",
+  ["nv_fy26", "epoch26"])
 Q("D1", "Gartnerで生成AIモデルの支出が全体の約1%なのに、Menloではラボ3社が導入支出の69%を占める。両立する理由はどれか。",
   "Gartner puts GenAI-model spend at ~1% of the total, yet Menlo has three labs taking 69% of deployment spend. Why do both hold?",
   ("前者は層としての支出、後者はAPIとアプリを含む企業の取り分だから", "One is spend on a layer, the other is firms' take incl. APIs and apps"),
@@ -1071,7 +1071,7 @@ Q("D1", "ICONIQの2026年調査（AI製品を作る経営層300人超）から�
   ["iconiq26"])
 Q("D1", "本タブの要点で、ユーザーが「攻める」場所と「守る」場所の組合せとして正しいのはどれか。",
   "In this tab's key message, which pairing of where the user attacks and where it defends is correct?",
-  ("攻めは5層の業務と横串Aのデータ、守りは横串Bの責任と統制", "Attack: layer-5 work and Pillar-A data; defend: Pillar-B responsibility"),
+  ("攻めは5層の業務と横串Aのデータ、守りは横串B", "Attack: layer-5 work and Pillar-A data; defend: Pillar B"),
   [("攻めは3層のモデル開発、守りは1層の計算資源の長期的な調達", "Attack at layer-3 model building; defend at layer-1 compute sourcing"),
    ("攻めは横串Bの統制の強化、守りは5層の業務の自動化", "Attack at tightening Pillar-B control; defend at automating layer-5 work"),
    ("攻めは0層の電力の確保、守りは横串Cの実装の内製化", "Attack at securing layer-0 power; defend at in-housing Pillar-C implementation")],
@@ -1084,7 +1084,7 @@ Q("D1", "Menlo 2025年版（2025年12月）で、企業の生成AI支出370億�
   [("インフラ層（180億ドル）", "Infrastructure layer ($18B)"),
    ("インフラ層（250億ドル）", "Infrastructure layer ($25B)"),
    ("アプリ層とインフラ層は同額（各185億ドル）", "Apps and infrastructure were equal ($18.5B each)")],
-  "アプリ層が190億ドル、インフラ層が180億ドルで、アプリが半分を超えた（Menlo、2025年12月）。",
+  "アプリ層が190億ドル、インフラ層（Menloの分類で本タブの4層）が180億ドルで、アプリが半分を超えた（Menlo、2025年12月）。",
   "Apps took $19B and infrastructure $18B, so apps exceeded half (Menlo, Dec 2025).",
   ["menlo25"])
 Q("D1", "「AIスタックのアプリ層は、ネットワークのOSI第7層と同じものだ」という理解が誤りである理由はどれか。",
@@ -1424,7 +1424,7 @@ Q("D3", "規制業種のユーザーが、計算資源をクラウドで借り�
   "A regulated user chooses to own compute on a closed in-house platform instead of renting cloud capacity. Where does this tab place that platform?",
   ("2層（クラウド・計算基盤）。機器そのものは1層", "Layer 2 (cloud & compute platforms); the hardware itself is layer 1"),
   [("5層（アプリケーション）。業務に近いから", "Layer 5 (applications), because it is close to the work"),
-   ("横串B（責任と統制）。規制に対応するためだから", "Pillar B (responsibility & control), because it serves regulation"),
+   ("横串B（セキュリティ・ガバナンス）。規制対応だから", "Pillar B (security & governance), because it serves regulation"),
    ("図の対象外。クラウドではないからだ", "Outside the diagram, because it is not a cloud")],
   "2層は計算資源を借りる・自社で持つの両方を含む。自社で保有するGPU基盤（オンプレ・閉域）も2層で、サーバーなどの機器そのものは1層に入る。",
   "Layer 2 covers compute whether rented or owned; a self-owned GPU platform (on-prem or closed network) is layer 2, while the servers themselves are layer 1.",
@@ -2050,7 +2050,7 @@ Q("D6", "Menloの2025年版（2025年12月）の水平型AI（84億ドル）で�
   "コパイロットが86%、エージェント基盤は約10%（Menlo、2025年12月）。支援から自動化への移行が予想されていた。",
   "Copilots had 86% and agent platforms about 10% (Menlo, Dec 2025), with a shift from assistance to automation expected.",
   ["menlo25"])
-Q("D6", "Menloの2025年版で、アプリ層とインフラ層における新興企業と既存大手の優劣として正しいものはどれか。",
+Q("D6", "Menloの2025年版で、アプリ層とインフラ層（Menloの分類で本タブの4層）における新興企業と既存大手の優劣として正しいものはどれか。",
   "In Menlo's 2025 report, which correctly describes startups versus incumbents in the app and infrastructure layers?",
   ("アプリ層は新興が約2対1で優位、インフラ層は既存大手が優位", "Startups lead apps by about 2 to 1; incumbents lead infrastructure"),
   [("アプリ層は既存大手が約2対1で優位、インフラ層は新興が優位", "Incumbents lead apps by about 2 to 1; startups lead infrastructure"),
