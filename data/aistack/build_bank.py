@@ -180,6 +180,12 @@ if cen_hit / n > 0.30:
     print(f"「最も似た選択肢」を選ぶと {cen_hit}/{n} = {cen_hit/n:.0%} 当たる（30%以下にする。誤答どうしで要素や言い回しを共有させる）"); sys.exit(1)
 if odd_hit / n > 0.30:
     print(f"「仲間外れの選択肢」を選ぶと {odd_hit}/{n} = {odd_hit/n:.0%} 当たる（30%以下にする。誤答の1つは正解と同じ文の形にする）"); sys.exit(1)
+# 逆向きの偏りも手がかりになる（2026-12-02：両方をほぼ0%にしたら、両端を除いて選ぶと38%当たった）。どちらも15%以上にする。
+# 英語で最長を選んだときの当たりも 15〜35% に収める（正解の英語がほとんど最長にならないと、最長を消すだけで絞れる）
+if cen_hit / n < 0.15 or odd_hit / n < 0.15:
+    print(f"「最も似た」{cen_hit/n:.0%}・「仲間外れ」{odd_hit/n:.0%}：どちらも15%以上にする（低すぎても両端を消すだけで絞れる）"); sys.exit(1)
+if not (0.15 <= hit_en / n <= 0.35):
+    print(f"英語で最長を選ぶと {hit_en/n:.0%} 当たる（15〜35%に収める）"); sys.exit(1)
 print(f"items {n}  pos {counts}  JA share {share/n:.0%} hit {hit/n:.0%}  |  EN share {share_en/n:.0%} hit {hit_en/n:.0%}  |  言い切りの誤答 {ext_w}/{3*n}  |  最も似た選択肢 {cen_hit/n:.0%}・仲間外れ {odd_hit/n:.0%}")
 json.dump(rows, open(os.path.join(OUT, "aistack-bank.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
