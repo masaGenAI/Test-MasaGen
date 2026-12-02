@@ -176,6 +176,19 @@
         "Anthropicも同程度の粗利率を報告している"
       ]
     },
+    "iconiq26": {
+      "name_ja": "ICONIQ「2026 State of AI Report: The Builder's Economy」",
+      "name_en": "ICONIQ, \"2026 State of AI Report: The Builder's Economy\"",
+      "date": "2026-07",
+      "url": "https://www.iconiq.com/growth/reports/state-of-ai-2026",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "AI製品の粗利率：2025年45%→2026年見通し53%→2027年見通し59%",
+        "2026年第2四半期に、AI製品を作るソフトウェア企業の経営層約300人を調査（北米87%・欧州13%）",
+        "回答企業の約3分の2が水平型・垂直型のAIアプリを開発（垂直型だけで43%）"
+      ]
+    },
     "cp_hbm": {
       "name_ja": "Counterpoint Research「Global DRAM and HBM Market Share」",
       "name_en": "Counterpoint Research, Global DRAM and HBM Market Share",

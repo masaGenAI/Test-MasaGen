@@ -5,8 +5,8 @@ TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nov
 
 | ファイル | 中身 |
 |---|---|
-| `sources.py` | 出典台帳（28件）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
-| `data_src.py` | 図解のデータ（最上段の御社・0〜5層・横串3本・視点・フレームワーク比較・責任分界・お金の流れ・誤解・対立点） |
+| `sources.py` | 出典台帳（29件）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
+| `data_src.py` | 図解のデータ（最上段のユーザー・0〜5層・横串3本・視点・フレームワーク比較・責任分界・お金の流れ・誤解・対立点） |
 | `quiz_src.py` | クイズ原稿（104問・8テーマ）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
 | `component.jsx` | 画面（TabAiStack ほか） |
 | `sources.json` | 台帳を JSON にしたもの（`emit_part.py` が書き出す） |
@@ -27,4 +27,4 @@ cd nova-app && npm run build            # 検査（validate-quiz ほか）→ �
 - クイズは端末の記録（`aistack_*_v1`）を添字で持つ。問題の削除・並べ替えをするときは CheckEngine の `removedIdx` で詰め直す。
 - 次回の鮮度点検の目安：Menlo 次年版（2027年11月頃）、Gartner AI 支出予測の更新、NVIDIA 四半期決算、IEA の更新。
 - Gartner の本家ページ（gartner.com）は自動取得をボット確認で拒むため、報道（THE Journal）で確認した状態（verified-secondary）のまま（2026-12-01）。
-- 粗利率のカードは同じ時期の数字だけを並べる。アプリ層の同時期の数字は台帳に無い（ICONIQ「2026 State of AI」は、この環境のネットワーク許可外で未確認）。
+- 粗利率のカードは同じ時期（2025年）の数字だけを並べる（1層＝NVIDIA の決算、3層＝Epoch AI の推計、5層＝ICONIQ の調査。定義の違いをカードに注記）。

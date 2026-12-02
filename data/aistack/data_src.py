@@ -14,7 +14,7 @@ LAYERS = [
              dict(k=["モデル企業のファーストパーティアプリ", "Labs' first-party apps"], v=["400億ドル", "$40.0B"], p=["同上", "Same"], t="est", s="menlo26")],
        issue=["モデルを包むだけのアプリは、モデル企業自身の製品に置き換えられる（薄いラッパーのリスク）。", "Apps that merely wrap a model get displaced by the labs' own products (thin-wrapper risk)."],
        lens=dict(st=["勝ち筋はワークフロー・独自データ・業界の責任を握ること。", "Win by owning workflow, proprietary data and industry accountability."],
-                 cfo=["アプリの粗利率は推論費で下がる（a16z、2023年1月：多くは50〜60%）。", "Inference cost compresses app margins (a16z, Jan 2023: mostly 50–60%)."],
+                 cfo=["アプリの粗利率は推論費で下がる（a16z、2023年1月）。AI製品の粗利率は2025年45%、2026年見通し53%（ICONIQ調査、2026年7月）。", "Inference cost compresses app margins (a16z, Jan 2023). AI-product gross margin was 45% in 2025, with 53% expected in 2026 (ICONIQ survey, Jul 2026)."],
                  arch=["モデルを差し替えられる構造にし、ベンダー固定を避ける。", "Keep models swappable to avoid lock-in."],
                  sec=["SaaSでも利用ポリシーと出力の検証は自社の責任。", "Even on SaaS, usage policy and output checks are yours."],
                  gtm=["汎用業務はラボ製アプリが強い。差別化は業界特化と定着支援で。", "Lab apps win generic work; differentiate on vertical depth and adoption."])),
@@ -106,13 +106,13 @@ LAYERS = [
                  sec=["データセンターの所在地は規制と事業継続の論点。", "Data-centre location is a regulatory and continuity issue."],
                  gtm=["「省電力」は環境訴求ではなく供給力の訴求になる。", "Efficiency is a capacity pitch, not just a green one."])),
 ]
-# 最上段：御社（AIを使う側）。層ではなく、図の一番上に置く
+# 最上段：ユーザー（AIを使う側）。層ではなく、図の一番上に置く
 USER = dict(id="U", col="gold",
-       name=["御社（利用者）：業務・組織", "Your company (user): work & organisation"],
+       name=["ユーザー：業務・組織", "User: work & organisation"],
        tag=["価値が生まれる場所", "Where value is created"],
        decide=["どの業務で、何を成果とするか", "Which work, and what outcome counts"],
-       defn=["AIを使う側の企業の業務・組織・人。AI事業者ガイドラインの「AI利用者」にあたる。どの層を買っても、データ・アクセス管理・利用ポリシーの責任は御社に残る。",
-             "The work, organisation and people of the company using AI—the 'AI business user' in Japan's guidelines. Whatever you buy, data, access management and usage policy stay your responsibility."],
+       defn=["AIを使う側の企業の業務・組織・人。AI事業者ガイドラインの「AI利用者」にあたる。どの層を買っても、データ・アクセス管理・利用ポリシーの責任はユーザーに残る。",
+             "The work, organisation and people of the company using AI—the 'AI business user' in Japan's guidelines. Whatever they buy, data, access management and usage policy stay the user's responsibility."],
        figs=[dict(k=["AI利用者の定義", "Definition of an AI business user"], v=["事業活動においてAIシステム・サービスを利用する事業者", "A business using AI systems or services in its business activities"], p=["AI事業者ガイドライン第1.1版（2025年3月28日）", "AI Guidelines for Business v1.1 (28 Mar 2025)"], t="act", s="aiguide"),
              dict(k=["どの提供形態でも顧客に残る責任", "Duties that stay with the customer in every delivery model"], v=["データ・ID・アクセス管理・利用ポリシー", "Data, identity, access, usage policy"], p=["Microsoft Learn（2026年8月更新）", "Microsoft Learn (updated Aug 2026)"], t="act", s="ms_ai"),
              dict(k=["企業のAI支出の計画と実績（前年比）", "Planned vs actual growth in enterprise AI spend"], v=["平均：計画1.9倍→実績4.7倍（中央値1.8倍→2.2倍）", "Mean: 1.9x planned → 4.7x actual (median 1.8x → 2.2x)"], p=["2026年（Menlo）", "2026 (Menlo)"], t="est", s="menlo26")],
@@ -120,7 +120,7 @@ USER = dict(id="U", col="gold",
        lens=dict(st=["勝負する業務を選び、そこに独自データを集める。", "Pick the work where you compete and concentrate proprietary data there."],
                  cfo=["予算は単価ではなく「タスク単価×件数」で組み、上限を置く。", "Budget as cost per task × volume, with caps—not by unit price."],
                  arch=["業務の流れのどこに組み込み、どこで人が確認するかを先に決める。", "Decide first where AI enters the workflow and where people check it."],
-                 sec=["利用ポリシーと説明責任は、どの提供形態でも御社に残る。", "Usage policy and accountability stay with you in every delivery model."],
+                 sec=["利用ポリシーと説明責任は、どの提供形態でもユーザーに残る。", "Usage policy and accountability stay with the user in every delivery model."],
                  gtm=["顧客が買うのは技術ではなく、業務の成果。", "Customers buy business outcomes, not technology."]))
 PILLARS = [
   dict(id="PA", col="teal", span=["L5", "L2"],
@@ -139,9 +139,9 @@ PILLARS = [
                  gtm=["「データを預けても学習に使われない」の説明が商談の前提。", "Explaining 'your data isn't used for training' is table stakes."])),
   dict(id="PB", col="wineInk", span=["U", "L0"],
        name=["横串B：責任と統制", "Pillar B: Responsibility & control"],
-       tag=["どの層を買っても御社に残る", "Stays with you whatever you buy"],
-       defn=["セキュリティとガバナンス。責任分界、ガードレール、監査、規制対応（ISO/IEC 42001、NIST AI RMF、AI事業者ガイドライン）。0層から御社まで全体にかかる。",
-             "Security and governance: responsibility split, guardrails, audit and compliance (ISO/IEC 42001, NIST AI RMF, Japan's AI guidelines), spanning layer 0 up to you."],
+       tag=["どの層を買ってもユーザーに残る", "Stays with the user whatever they buy"],
+       defn=["セキュリティとガバナンス。責任分界、ガードレール、監査、規制対応（ISO/IEC 42001、NIST AI RMF、AI事業者ガイドライン）。0層からユーザーまで全体にかかる。",
+             "Security and governance: responsibility split, guardrails, audit and compliance (ISO/IEC 42001, NIST AI RMF, Japan's AI guidelines), spanning layer 0 up to the user."],
        g=["クラウド各社の安全機能、評価・観測ツール", "Cloud vendors' safety features; eval and observability tools"],
        jp=["AI事業者ガイドライン（総務省・経済産業省）", "AI Guidelines for Business (MIC & METI)"],
        figs=[dict(k=["SaaSでも顧客に残る責任", "Customer duties even on SaaS"], v=["データ・ID・アクセス管理・利用ポリシー", "Data, identity, access, usage policy"], p=["Microsoft Learn（2026年8月更新）", "Microsoft Learn (updated Aug 2026)"], t="act", s="ms_ai"),
@@ -154,9 +154,9 @@ PILLARS = [
                  gtm=["統制の説明資料は大企業向けの商談で必須。", "Governance documentation is mandatory in enterprise deals."])),
   dict(id="PC", col="muted", span=["U", "L2"],
        name=["横串C：実装支援", "Pillar C: Implementation"],
-       tag=["御社と2〜5層をつなぐ", "Connects you to layers 2–5"],
-       defn=["戦略立案・PoC・システム統合・運用（BPO・マネージドサービス）。特定の層ではなく、御社と2〜5層をまたいで行う。技術の図には出ないが、お金はここにも大きく流れる。",
-             "Strategy, PoC, systems integration and run (BPO, managed services)—work that spans you and layers 2–5 rather than one layer. Invisible in a technical diagram, yet a large money flow."],
+       tag=["ユーザーと2〜5層をつなぐ", "Connects the user to layers 2–5"],
+       defn=["戦略立案・PoC・システム統合・運用（BPO・マネージドサービス）。特定の層ではなく、ユーザーと2〜5層をまたいで行う。技術の図には出ないが、お金はここにも大きく流れる。",
+             "Strategy, PoC, systems integration and run (BPO, managed services)—work that spans the user and layers 2–5 rather than one layer. Invisible in a technical diagram, yet a large money flow."],
        g=["Accenture、Deloitte、IBM Consulting など", "Accenture, Deloitte, IBM Consulting, etc."],
        jp=["NTTデータ、富士通、NEC、SB OpenAI Japan など", "NTT DATA, Fujitsu, NEC, SB OpenAI Japan, etc."],
        figs=[dict(k=["世界のAIサービス支出", "Worldwide AI services spend"], v=["5,765億ドル", "$576.5B"], p=["2026年（Gartner、2026年9月）", "2026 (Gartner, Sep 2026)"], t="fc", s="gartner26"),
@@ -198,10 +198,10 @@ FRAMEWORKS = [
        map=["0層（GW）と1〜2層を独立に扱う", "Treats L0 (GW) and L1–2 explicitly"]),
   dict(id="ms", name=["Microsoft", "Microsoft"], d="2026-08", s="ms_ai", n=["3層＋エージェント3層", "3 layers + 3 agent layers"],
        cut=["AIプラットフォーム／AIアプリケーション／AI利用（＋オーケストレーション／ツールとアクション／メモリと状態）", "AI platform / AI application / AI usage (+ orchestration / tools & actions / memory & state)"], q=["誰が責任を負うか", "Who is responsible?"],
-       map=["3〜4層＝プラットフォーム、5層＝アプリケーション、最上段の御社＝利用（責任は横串B）", "L3–4 = platform, L5 = application, the top band (you) = usage (responsibility in Pillar B)"]),
+       map=["3〜4層＝プラットフォーム、5層＝アプリケーション、最上段のユーザー＝利用（責任は横串B）", "L3–4 = platform, L5 = application, the top band (user) = usage (responsibility in Pillar B)"]),
   dict(id="guide", name=["AI事業者ガイドライン", "Japan AI guidelines"], d="2025-03", s="aiguide", n=["3主体（役割）", "3 actors (roles)"],
        cut=["AI開発者／AI提供者／AI利用者", "AI developer / provider / business user"], q=["誰が何をすべきか", "Who should do what?"],
-       map=["目安：開発者＝1〜3層、提供者＝4〜5層、利用者＝最上段の御社（1社が兼ねるのが普通）", "Rule of thumb: developer L1–3, provider L4–5, user = the top band (firms usually hold several roles)"]),
+       map=["目安：開発者＝1〜3層、提供者＝4〜5層、利用者＝最上段のユーザー（1社が兼ねるのが普通）", "Rule of thumb: developer L1–3, provider L4–5, user = the top band (firms usually hold several roles)"]),
 ]
 # Microsoft の表（IaaS / PaaS / SaaS）。C=顧客, M=Microsoft, S=共同, C/M=自社ホストなら顧客・ホスト型APIならMicrosoft
 RESP_ROWS = [
@@ -221,7 +221,7 @@ AGENT_LAYERS = [
 GUIDE_ROLES = [
   dict(k=["AI開発者", "AI developer"], v=["AIシステムを開発する事業者（研究開発を含む）", "Businesses that develop AI systems (incl. R&D)"], m=["目安：1〜3層", "≈ L1–3"]),
   dict(k=["AI提供者", "AI provider"], v=["AIをアプリ・製品・業務に組み込み、サービスとして提供する事業者", "Businesses that embed AI into apps, products or processes and supply it as a service"], m=["目安：4〜5層", "≈ L4–5"]),
-  dict(k=["AI利用者", "AI business user"], v=["事業活動においてAIシステム・サービスを利用する事業者", "Businesses using AI systems or services in their business activities"], m=["目安：最上段の御社（利用者）", "≈ the top band (you, the user)"]),
+  dict(k=["AI利用者", "AI business user"], v=["事業活動においてAIシステム・サービスを利用する事業者", "Businesses using AI systems or services in their business activities"], m=["目安：最上段のユーザー", "≈ the top band (user)"]),
 ]
 # お金の流れ：1つのパネル＝1つの出典・1つの定義・1つの年（apple-to-apple）
 SPEND = [
@@ -241,11 +241,12 @@ SPEND = [
              dict(k=["うちコーディング", "of which coding"], v=3400, lab=["340億ドル", "$34.0B"], layer=["5層", "L5"]),
              dict(k=["うちモデル企業のファーストパーティアプリ", "of which labs' first-party apps"], v=4000, lab=["400億ドル", "$40.0B"], layer=["5層", "L5"])]),
 ]
-MARGINS = dict(s=["nv_fy26", "epoch26"], title=["粗利率：1層（計算ハードウェア）と3層（モデル）を同じ時期で比べる（2025年後半を含む期間）", "Gross margin: layer 1 (compute hardware) vs layer 3 (models) over the same period (covering late 2025)"],
+MARGINS = dict(s=["nv_fy26", "epoch26", "iconiq26"], title=["粗利率：1層・3層・5層を同じ時期（2025年）で比べる", "Gross margin: layers 1, 3 and 5 over the same period (2025)"],
   rows=[dict(k=["NVIDIA（GAAP、2026年度通期＝2026年1月25日までの1年）", "NVIDIA (GAAP, fiscal 2026, year to 25 Jan 2026)"], v=["71.1%", "71.1%"], s="nv_fy26"),
-        dict(k=["OpenAI（GPT-5期の全サービス、2025年8〜12月、Epoch AIの推計）", "OpenAI (all services in the GPT-5 period, Aug–Dec 2025, Epoch AI estimate)"], v=["約30%", "~30%"], s="epoch26")],
-  note=["定義が違う：NVIDIAは決算のGAAP粗利率、OpenAIは推論などの計算費を原価としたEpoch AIの推計。アプリ層は同じ時期の数字を台帳で確かめられていないので並べない（a16zの「多くは50〜60%」は2023年1月の推計）。",
-        "Definitions differ: NVIDIA is reported GAAP gross margin; OpenAI is Epoch AI's estimate with compute as the cost of revenue. The app layer is not shown because no same-period figure is verified in the ledger (a16z's 50–60% is a Jan 2023 estimate)."])
+        dict(k=["OpenAI（GPT-5期の全サービス、2025年8〜12月、Epoch AIの推計）", "OpenAI (all services in the GPT-5 period, Aug–Dec 2025, Epoch AI estimate)"], v=["約30%", "~30%"], s="epoch26"),
+        dict(k=["AI製品を作るソフトウェア企業（2025年、ICONIQ調査。見通しは2026年53%・2027年59%）", "Software companies building AI products (2025, ICONIQ survey; outlook 53% in 2026, 59% in 2027)"], v=["45%", "45%"], s="iconiq26")],
+  note=["定義が違う：NVIDIAは決算のGAAP粗利率、OpenAIは推論などの計算費を原価としたEpoch AIの推計、5層はICONIQが2026年第2四半期にAI製品を作るソフトウェア企業の経営層約300人（北米87%）に聞いた回答（回答企業の約3分の2がアプリを開発）。a16zの「多くは50〜60%」は2023年1月の推計なので並べない。",
+        "Definitions differ: NVIDIA is reported GAAP gross margin; OpenAI is Epoch AI's estimate with compute as the cost of revenue; layer 5 is ICONIQ's Q2 2026 survey of ~300 executives at software companies building AI products (87% North America; about two-thirds build apps). a16z's 50–60% is a Jan 2023 estimate, so it is not shown."])
 MYTHS = [
   dict(m=["AIスタックの「アプリ層」はネットワークのOSI第7層と同じ", "The AI stack's 'app layer' is the same as OSI layer 7"],
        t=["別の概念。AIスタックのアプリ層は「AIの能力を業務に届ける製品」で、通信プロトコルの階層ではない。", "Different concepts: the AI app layer is products that bring AI to work, not a protocol layer."], s=[]),
@@ -287,9 +288,9 @@ TENSIONS = [
        f=["利用量の伸びが計画内に収まるなら（Menloの中央値：計画1.8倍→実績2.2倍）、単価ベースの予算で足りる。", "If usage growth stays near plan (Menlo median: 1.8x planned vs 2.2x actual), unit-price budgeting suffices."]),
 ]
 LEAD = [
-  ["AIは「6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）」で捉え、一番上に御社（利用者）を置く。0〜2層をまとめて「AIインフラ」（電力から計算資源の提供まで）と呼ぶ。層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。", "See AI as six layers (L0–5) plus three pillars (data, responsibility & control, implementation), with you, the user, on top. Layers 0–2 together are 'AI infrastructure' (from power to renting out compute). The number of layers depends on the question; map other frameworks in 'Frameworks'."],
+  ["AIは「6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）」で捉え、一番上にユーザーを置く。0〜2層をまとめて「AIインフラ」（電力から計算資源の提供まで）と呼ぶ。層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。", "See AI as six layers (L0–5) plus three pillars (data, responsibility & control, implementation), with the user on top. Layers 0–2 together are 'AI infrastructure' (from power to renting out compute). The number of layers depends on the question; map other frameworks in 'Frameworks'."],
   ["お金と利益はまだAIインフラに厚い（Gartner：支出の約56%がインフラ、NVIDIAの粗利率74.8%）。一方でモデル企業がAPIとアプリで取り分を急拡大している（Menlo：ラボ3社で導入支出の69%）。", "Money and margin still sit low in the stack (Gartner: ~56% infrastructure; NVIDIA 74.8% gross margin), while labs rapidly grow their take via APIs and apps (Menlo: 69% of deployment spend to three labs)."],
-  ["御社が攻めるのは5層の業務と横串Aのデータ、守るのは横串Bの責任と統制。どの層を買っても、責任は御社に残る。", "You attack at layer-5 work and Pillar-A data, and defend at Pillar-B responsibility and control. Whatever layer you buy, accountability stays with you."],
+  ["ユーザーが攻めるのは5層の業務と横串Aのデータ、守るのは横串Bの責任と統制。どの層を買っても、責任はユーザーに残る。", "Users attack at layer-5 work and Pillar-A data, and defend at Pillar-B responsibility and control. Whatever layer they buy, accountability stays with them."],
 ]
 DOMAINS = [
   ("D1", "全体像・フレームワーク", "Big picture & frameworks"),

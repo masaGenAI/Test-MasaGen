@@ -73,7 +73,7 @@ Q("D1", "「何層が正解か」よりも重要だと本タブが勧める考�
   [("最新のフレームワークだけを採用し、古いものは参照しないこと", "Adopt only the newest framework and ignore older ones"),
    ("層の数が最も多いフレームワークを、網羅的だとして採用すること", "Adopt whichever framework has the most layers as the most complete"),
    ("投資家向けの3層モデルを、全社の唯一の標準として固定すること", "Fix the investors' three-layer model as the single company standard")],
-  "6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）＋最上段の御社という物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
+  "6層（0〜5層）＋横串3本（データ・責任と統制・実装支援）＋最上段のユーザーという物差しなら、a16z・CMA・Gartner・Microsoft・AI事業者ガイドラインのどれにも写し替えられる。",
   "A yardstick of six layers (L0–5), three pillars (data, responsibility & control, implementation) and the user on top maps onto a16z, the CMA, Gartner, Microsoft and Japan's AI guidelines alike.",
   ["a16z23", "cma23", "gartner26", "ms_ai", "aiguide"])
 Q("D1", "投資家（a16zやMenlo）が少ない層で市場を切る理由として最も適切なものはどれか。",
@@ -87,12 +87,12 @@ Q("D1", "投資家（a16zやMenlo）が少ない層で市場を切る理由と�
   ["a16z23", "menlo25"])
 Q("D1", "本タブの推奨モデルで、サービス・実装支援を層として積まず「横串C」として描く理由として最も適切なものはどれか。",
   "Why does this tab's model draw services and implementation as 'Pillar C' rather than stacking them as a layer?",
-  ("戦略・PoC・統合・運用は、御社と2〜5層をまたいでつなぐ仕事だから", "Strategy, PoC, integration and run are work that spans and connects you and layers 2–5"),
+  ("戦略・PoC・統合・運用は、ユーザーと2〜5層をつなぐ仕事だから", "Strategy, PoC, integration and run are work that connects the user and layers 2–5"),
   [("実装支援の市場は小さく、層にすると支出の比較が歪んでしまうから", "The implementation market is small, so a separate layer would distort spend comparisons"),
    ("実装支援はクラウド事業者だけが提供し、独立した担い手が存在しないから", "Only cloud vendors provide implementation, so there are no independent providers"),
    ("実装支援は規制の対象外で、責任分界を考える必要がないから", "Implementation is outside regulation, so no responsibility split is needed")],
-  "戦略・PoC・システム統合・運用は特定の層ではなく、御社と2〜5層をまたいで行う。技術の図には現れないが支出は大きく、Gartnerは2026年のAIサービス支出を5,765億ドルと予測する（2026年9月）。",
-  "Strategy, PoC, systems integration and run span you and layers 2–5 rather than one layer. They are invisible in a technical diagram, yet large: Gartner forecasts $576.5B of AI services in 2026 (Sep 2026).",
+  "戦略・PoC・システム統合・運用は特定の層ではなく、ユーザーと2〜5層をまたいで行う。技術の図には現れないが支出は大きく、Gartnerは2026年のAIサービス支出を5,765億ドルと予測する（2026年9月）。",
+  "Strategy, PoC, systems integration and run span the user and layers 2–5 rather than one layer. They are invisible in a technical diagram, yet large: Gartner forecasts $576.5B of AI services in 2026 (Sep 2026).",
   ["gartner26"])
 Q("D1", "Menlo Venturesの2026年版レポート（2026年11月）が企業のAI支出を分けた軸はどれか。",
   "Which axis did Menlo Ventures' 2026 report (Nov 2026) use to split enterprise AI spend?",
@@ -728,7 +728,7 @@ Q("D7", "同ガイドラインの「業務外利用者」の説明として正�
   ["aiguide"])
 Q("D7", "ガイドラインの主体と技術レイヤーのおおまかな対応として、本タブが示す目安はどれか。",
   "What rough mapping between the guideline actors and technical layers does this tab suggest?",
-  ("開発者は1〜3層、提供者は4〜5層、利用者は最上段の御社が中心", "Developers mostly layers 1–3, providers 4–5, users the top band"),
+  ("開発者は1〜3層、提供者は4〜5層、利用者は最上段のユーザーが中心", "Developers mostly layers 1–3, providers 4–5, users the top band"),
   [("開発者は5層だけ、提供者は0層だけ、利用者は1層と2層の保守運用が中心", "Developers only layer 5, providers only layer 0, users layers 1–2"),
    ("3主体はいずれも全層に均等に責任を負い、区別する意味はない", "All three own every layer equally, so the split is meaningless"),
    ("開発者は横串Bだけ、提供者は横串Aだけを担い、利用者は対象外", "Developers own Pillar B only, providers Pillar A only, and users own nothing at all")],

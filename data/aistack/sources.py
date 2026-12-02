@@ -78,6 +78,12 @@ SOURCES = {
         date="2026-01-28", url="https://epoch.ai/gradient-updates/can-ai-companies-become-profitable", status="verified",
         facts=["OpenAIの「GPT-5期」（2025年8〜12月）の全サービスの粗利率は約30%（推論などの計算費を原価とした推計）",
                "同期間の売上は約60億ドル、推論の計算費は約40億ドル（推計）", "Anthropicも同程度の粗利率を報告している"]),
+    "iconiq26": dict(
+        name=["ICONIQ「2026 State of AI Report: The Builder's Economy」", "ICONIQ, \"2026 State of AI Report: The Builder's Economy\""],
+        date="2026-07", url="https://www.iconiq.com/growth/reports/state-of-ai-2026", status="verified",
+        facts=["AI製品の粗利率：2025年45%→2026年見通し53%→2027年見通し59%",
+               "2026年第2四半期に、AI製品を作るソフトウェア企業の経営層約300人を調査（北米87%・欧州13%）",
+               "回答企業の約3分の2が水平型・垂直型のAIアプリを開発（垂直型だけで43%）"]),
     "cp_hbm": dict(
         name=["Counterpoint Research「Global DRAM and HBM Market Share」", "Counterpoint Research, Global DRAM and HBM Market Share"],
         date="2026-09-02", url="https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share", status="verified",
