@@ -74,15 +74,20 @@ for i, j in itertools.combinations(range(len(QS)), 2):
     shared = set(FIG_TOK.findall(qi)) & set(FIG_TOK.findall(qj))
     if len(shared) >= 2 and difflib.SequenceMatcher(None, qi, qj).ratio() >= 0.75:
         bad.append(f"[{i}]と[{j}] 同じ数字を問う近い問題（重複） :: {sorted(shared)}")
-# 問題ごとの根拠（evidence.json）：105問目以降（添字104〜）は必須。記録の問題文が今の問題文と同じこと、
-# 画面の原稿（tab）を引いた根拠がまだ data_src.py にあること（画面を直したのに問題が古いままになるのを止める）
+# 問題ごとの根拠（evidence.json）：全問必須（2026-12-02 のレッドチームで、元の86問に記録が無かったため）。
+# 記録の問題文が今の問題文と同じこと、画面の原稿（tab）を引いた根拠がまだ data_src.py にあること
+# （画面を直したのに問題が古いままになるのを止める）、出典を引いた根拠が台帳の facts か引用の台帳（quotes.json）に
+# そのままあること（作業中に読んだ本文はリポジトリに残らないので、後から確かめ直せる形で残す。record_quotes.py が書く）
 EV_PATH = os.path.join(HERE, "evidence.json")
 EV = json.load(open(EV_PATH, encoding="utf-8"))["items"] if os.path.exists(EV_PATH) else {}
+QL_PATH = os.path.join(HERE, "quotes.json")
+QL = json.load(open(QL_PATH, encoding="utf-8"))["sources"] if os.path.exists(QL_PATH) else {}
+_n = lambda s: re.sub(r"\s+", " ", s).strip()
 TAB_N = re.sub(r"\s+", " ", open(os.path.join(HERE, "data_src.py"), encoding="utf-8").read())
 for i, q in enumerate(QS):
     rec = EV.get(str(i))
     if rec is None:
-        if i >= 104: bad.append(f"[{i}] 根拠の記録（evidence.json）が無い :: {q['q'][:40]}")
+        bad.append(f"[{i}] 根拠の記録（evidence.json）が無い :: {q['q'][:40]}")
         continue
     if rec["q"] != q["q"]:
         bad.append(f"[{i}] 根拠の記録が古い（問題文が変わった）。evidence.json を直す :: {q['q'][:40]}")
@@ -95,6 +100,27 @@ for i, q in enumerate(QS):
             bad.append(f"[{i}] 根拠の引用の長さが範囲外（8〜300字）")
         if e["src"] == "tab" and re.sub(r"\s+", " ", e["quote"]) not in TAB_N:
             bad.append(f"[{i}] 画面の原稿から根拠の文が消えた（問題を見直す）: {e['quote'][:30]}")
+        if e["src"] != "tab" and e["src"] in SOURCES:
+            qn = _n(e["quote"])
+            if not (any(qn in _n(f) for f in SOURCES[e["src"]]["facts"]) or qn in QL.get(e["src"], {}).get("quotes", [])):
+                bad.append(f"[{i}] 根拠の引用が台帳（facts）にも引用の台帳（quotes.json）にも無い。record_quotes.py で記録する: {e['quote'][:30]}")
+# 数字を書いた解説には時点を書く（quiz-authoring の規約。2026-12-02 のレッドチームで5問に抜けがあった）
+FIG_E = re.compile(r"[0-9][0-9,\.]*(?:%|億|兆|倍|TWh|GW)")
+DATE_E = re.compile(r"20[0-9]{2}|会計年度|FY")
+for i, q in enumerate(QS):
+    if FIG_E.search(q["e"]) and not DATE_E.search(q["e"]):
+        bad.append(f"[{i}] 解説に数字があるのに時点（年）が無い :: {q['e'][:40]}")
+    if FIG_E.search(q["eEn"]) and not re.search(r"20[0-9]{2}|FY|fiscal", q["eEn"]):
+        bad.append(f"[{i}] 英語の解説に数字があるのに時点（年）が無い :: {q['eEn'][:40]}")
+# 見ただけで消せる誤答を止める（2026-12-02 のレッドチーム：問題文を隠しても選択肢だけで87%当たった）。
+# 言い切り・極端な語は誤答に偏る（誤答900個中48個・正解は1個）ので、1問に2つ以上の誤答に入れない
+EXT = re.compile(r"不要|省[いけかく]|必ず|すべて|全て|だけで(十分|よい|足りる)|一切|常に|絶対|二度と|無関係|関係(が)?ない|気にしなくて|考えなくて|なくなる|ゼロに|しか(適用|使え|関係)")
+ext_w = 0
+for i, q in enumerate(QS):
+    n_ext = sum(1 for w in q["W"] if EXT.search(w[0]))
+    ext_w += n_ext
+    if n_ext >= 2:
+        bad.append(f"[{i}] 言い切りの語（不要・必ず・一切など）を含む誤答が{n_ext}つある（選択肢だけで消せる） :: {q['q'][:40]}")
 if bad:
     print("\n".join(bad)); sys.exit(1)
 
@@ -142,7 +168,14 @@ for r in rows:
         if Le.index(me) == r["a"]:
             hit_en += 1
 n = len(rows)
-print(f"items {n}  pos {counts}  JA share {share/n:.0%} hit {hit/n:.0%}  |  EN share {share_en/n:.0%} hit {hit_en/n:.0%}")
+# 「ほかの選択肢と最も似ている選択肢」を選ぶと当たる手がかり（2026-12-02：誤答を正解の言い換えで作ると、
+# 正解が真ん中に来て、書き直した60問ではこれだけで47%当たった）。2文字の重なり（Jaccard）で測り、全体で30%を超えたら止める
+_bg = lambda s: {s[k:k + 2] for k in range(len(s) - 1)}
+_jac = lambda a, c: len(_bg(a) & _bg(c)) / max(1, len(_bg(a) | _bg(c)))
+cen_hit = sum(1 for r in rows if max(range(4), key=lambda i: sum(_jac(r["o"][i], r["o"][j]) for j in range(4) if j != i)) == r["a"])
+if cen_hit / n > 0.30:
+    print(f"「最も似た選択肢」を選ぶと {cen_hit}/{n} = {cen_hit/n:.0%} 当たる（30%以下にする。誤答どうしで要素や言い回しを共有させる）"); sys.exit(1)
+print(f"items {n}  pos {counts}  JA share {share/n:.0%} hit {hit/n:.0%}  |  EN share {share_en/n:.0%} hit {hit_en/n:.0%}  |  言い切りの誤答 {ext_w}/{3*n}  |  最も似た選択肢 {cen_hit/n:.0%}")
 json.dump(rows, open(os.path.join(OUT, "aistack-bank.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 def js(v):

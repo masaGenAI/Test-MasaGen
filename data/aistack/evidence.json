@@ -1,6 +1,242 @@
 {
- "_note": "AIスタックのクイズの問題ごとの根拠（出典キーと原文の一文）。キーは問題の番号（AISTACK_BANK の添字）、q はその時点の問題文。src が tab の引用は data_src.py（画面の原稿）の文。build_bank.py が、問題文との一致と画面の文の有無を検査する。105問目以降（添字104〜）と書き換えた問題は必須。元の104問は sources.py の出典キーだけで根拠を示す。",
+ "_note": "AIスタックのクイズの問題ごとの根拠（出典キーと原文の一文）。キーは問題の番号（AISTACK_BANK の添字）、q はその時点の問題文。src が tab の引用は data_src.py（画面の原稿）の文、出典キーの引用は sources.py の facts か quotes.json にある文。build_bank.py が、問題文との一致・画面の文の有無・引用の有無を検査する。全問必須。",
  "items": {
+  "0": {
+   "q": "本タブの推奨モデルで、AIスタックの最下部「0層」に置くものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "電力・冷却・用地・建屋（データセンターの設備）。計算資源をどれだけ増やせるかの上限を決める。"
+    },
+    {
+     "src": "tab",
+     "quote": "電力は環境の話ではなく供給の上限。"
+    },
+    {
+     "src": "iea25",
+     "quote": "2030年 約945TWh（Base Case、3%弱、日本の現在の総消費をやや上回る）"
+    }
+   ]
+  },
+  "1": {
+   "q": "データを独立した層にせず「横串」として描く理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "保管の2層から業務の5層までにまたがる柱として扱う。"
+    },
+    {
+     "src": "menlo26",
+     "quote": "学習データ・評価・RL環境153億ドル"
+    },
+    {
+     "src": "cma23",
+     "quote": "基盤モデル開発の主要な投入物：データ・計算資源・専門人材（原則では資本も）"
+    }
+   ]
+  },
+  "2": {
+   "q": "a16z「Who Owns the Generative AI Platform?」（2023年1月）が生成AIスタックを分けた層の数と名前はどれか。",
+   "ev": [
+    {
+     "src": "a16z23",
+     "quote": "The stack can be divided into three layers: Applications that integrate generative AI models into a user-facing product"
+    },
+    {
+     "src": "a16z23",
+     "quote": "capturing the majority of dollars flowing through the stack"
+    }
+   ]
+  },
+  "3": {
+   "q": "英CMA（2023年9月）が基盤モデル開発の主要な投入物として挙げたものの組合せはどれか。",
+   "ev": [
+    {
+     "src": "cma23",
+     "quote": "基盤モデル開発の主要な投入物：データ・計算資源・専門人材（原則では資本も）"
+    },
+    {
+     "src": "cma23",
+     "quote": "The CMA published its report on AI Foundation Models on 18 September 2023."
+    }
+   ]
+  },
+  "4": {
+   "q": "Gartnerの世界AI支出予測（2026年9月）はAIの市場をどう切っているか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "インフラ／サービス／ソフトウェア／エージェント／生成AIモデル ほか"
+    },
+    {
+     "src": "tab",
+     "quote": "何に支出されるか"
+    },
+    {
+     "src": "gartner26",
+     "quote": "インフラ1兆4,840億ドル（約56%）"
+    }
+   ]
+  },
+  "5": {
+   "q": "Microsoftの「AI責任共有モデル」が使う3つの層の組合せはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "AIプラットフォーム／AIアプリケーション／AI利用の3層を継承"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "An agentic system adds three new layers on top of and around the existing AI platform, application, and usage layers."
+    }
+   ]
+  },
+  "6": {
+   "q": "フレームワークによって層の数が違う主な理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "お金はどの層に流れるか"
+    },
+    {
+     "src": "tab",
+     "quote": "どこで競争が阻害されるか"
+    },
+    {
+     "src": "tab",
+     "quote": "誰が責任を負うか"
+    }
+   ]
+  },
+  "7": {
+   "q": "「何層が正解か」よりも重要だと本タブが勧める考え方はどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。"
+    },
+    {
+     "src": "tab",
+     "quote": "AIは「6層（0〜5層）＋横串3本（データ・セキュリティ・ガバナンス・実装支援）」で捉え、一番上にユーザーを置く。"
+    }
+   ]
+  },
+  "8": {
+   "q": "投資家（a16zやMenlo）が少ない層で市場を切る理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "a16z23",
+     "quote": "capturing the majority of dollars flowing through the stack"
+    },
+    {
+     "src": "tab",
+     "quote": "お金はどの層に流れるか"
+    },
+    {
+     "src": "menlo25",
+     "quote": "spanning model APIs, infrastructure, and applications"
+    }
+   ]
+  },
+  "9": {
+   "q": "本タブの推奨モデルで、サービス・実装支援を層として積まず「横串C」として描く理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "特定の層ではなく、ユーザーと2〜5層をまたいで行う。"
+    },
+    {
+     "src": "gartner26",
+     "quote": "サービス5,765億ドル"
+    }
+   ]
+  },
+  "10": {
+   "q": "Menlo Venturesの2026年版レポート（2026年11月）が企業のAI支出を分けた軸はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "As of September 2026, we estimate $176.8B in enterprise spending on using AI (up 5.4x ) versus $102.5B on building models (up 5.3x )"
+    },
+    {
+     "src": "tab",
+     "quote": "2026年版：導入（インフラ・アプリ）×開発（学習計算・学習データとサービス）。"
+    },
+    {
+     "src": "menlo25",
+     "quote": "spanning model APIs, infrastructure, and applications"
+    }
+   ]
+  },
+  "11": {
+   "q": "Bain「Technology Report 2025」（2025年9月）がAIの拡大を論じるときに重視した切り口はどれか。",
+   "ev": [
+    {
+     "src": "bain25",
+     "quote": "2030年に年2兆ドルの売上が必要"
+    },
+    {
+     "src": "bain25",
+     "quote": "2030年までに世界のAI計算需要の増分は200GW（約半分が米国）"
+    }
+   ]
+  },
+  "12": {
+   "q": "図の「横串B：セキュリティ・ガバナンス」が層ではなく横串である理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "Regardless of deployment model, you're always accountable for: Data , including everything written to agent memory and passed to tools."
+    },
+    {
+     "src": "ms_ai",
+     "quote": "Acceptable use and governance : policies, user education, and compliance for autonomous behavior."
+    },
+    {
+     "src": "tab",
+     "quote": "セキュリティとガバナンス。責任分界、ガードレール、監査、規制対応（ISO/IEC 42001、NIST AI RMF、AI事業者ガイドライン）。0層からユーザーまで全体にかかる。"
+    }
+   ]
+  },
+  "13": {
+   "q": "IEA「Energy and AI」（2025年4月）による、2024年の世界のデータセンター電力消費はどれか。",
+   "ev": [
+    {
+     "src": "iea25",
+     "quote": "2024年 データセンター電力約415TWh（世界の約1.5%）"
+    },
+    {
+     "src": "iea25",
+     "quote": "2030年 約945TWh（Base Case、3%弱、日本の現在の総消費をやや上回る）"
+    }
+   ]
+  },
+  "14": {
+   "q": "同報告のBase Caseで、2030年の世界のデータセンター電力消費の見通しはどれか。",
+   "ev": [
+    {
+     "src": "iea25",
+     "quote": "2030年 約945TWh（Base Case、3%弱、日本の現在の総消費をやや上回る）"
+    },
+    {
+     "src": "iea25",
+     "quote": "2024年 データセンター電力約415TWh（世界の約1.5%）"
+    },
+    {
+     "src": "iea25",
+     "quote": "2035年 約1,200TWh"
+    }
+   ]
+  },
+  "15": {
+   "q": "IEAは2030年のデータセンター電力（約945TWh）を、どの規模にたとえたか。",
+   "ev": [
+    {
+     "src": "iea25",
+     "quote": "2030年 約945TWh（Base Case、3%弱、日本の現在の総消費をやや上回る）"
+    }
+   ]
+  },
   "16": {
    "q": "データセンター電力は2024年に世界の約1.5%だが、2030年に3%弱へ高まる見通しだ（IEA）。この数字の読み方として最も適切なものはどれか。",
    "ev": [
@@ -11,6 +247,58 @@
     {
      "src": "iea25",
      "quote": "2030年 約945TWh（Base Case、3%弱"
+    }
+   ]
+  },
+  "17": {
+   "q": "IEAの分析で、2024年にAI向けサーバーがデータセンターの電力消費全体に占めた割合はどれか。",
+   "ev": [
+    {
+     "src": "iea25",
+     "quote": "2024年 AI向けサーバーはDC電力の約15%（サーバー電力の24%）"
+    }
+   ]
+  },
+  "18": {
+   "q": "Bain（2025年9月）が示した、2030年までの世界のAI計算需要の増分の規模はどれか。",
+   "ev": [
+    {
+     "src": "bain25",
+     "quote": "2030年までに世界のAI計算需要の増分は200GW（約半分が米国）"
+    }
+   ]
+  },
+  "19": {
+   "q": "NVIDIAの2027年度第3四半期（2026年10月25日終了）のGAAP粗利率はどれか。",
+   "ev": [
+    {
+     "src": "nv_q3fy27",
+     "quote": "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively."
+    },
+    {
+     "src": "nv_fy26",
+     "quote": "For fiscal 2026, GAAP and non-GAAP gross margins were 71.1% and 71.3%, respectively."
+    },
+    {
+     "src": "nv_q3fy27",
+     "quote": "for the third quarter ended October 25, 2026, of $115.8 billion"
+    }
+   ]
+  },
+  "20": {
+   "q": "同四半期のNVIDIAのデータセンター売上はどれか。",
+   "ev": [
+    {
+     "src": "nv_q3fy27",
+     "quote": "データセンター売上1,076億ドル（前年比+110%）"
+    },
+    {
+     "src": "nv_q3fy27",
+     "quote": "売上1,158億ドル（前年比+103%）"
+    },
+    {
+     "src": "nv_fy26",
+     "quote": "2026年度売上2,159億ドル（+65%）"
     }
    ]
   },
@@ -31,6 +319,92 @@
     }
    ]
   },
+  "22": {
+   "q": "Counterpoint Research（2026年9月公表）によるHBMの売上シェアで、2026年第2四半期の首位はどれか。",
+   "ev": [
+    {
+     "src": "cp_hbm",
+     "quote": "HBM売上シェア 2026年第2四半期：SK hynix 50%・Samsung 33%・Micron 18%"
+    },
+    {
+     "src": "cp_hbm",
+     "quote": "2025年第2四半期：64%・15%・21%"
+    }
+   ]
+  },
+  "23": {
+   "q": "HBMのシェアを比べるときの注意点として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "cp_hbm",
+     "quote": "HBM売上シェア 2026年第2四半期：SK hynix 50%・Samsung 33%・Micron 18%"
+    },
+    {
+     "src": "tab",
+     "quote": "1つのパネル＝1つの出典・1つの定義・1つの年（apple-to-apple）"
+    }
+   ]
+  },
+  "24": {
+   "q": "日本企業が1層（計算ハードウェア）で世界的な強みを持つ代表的な領域はどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "日本企業の強みは製造装置・検査装置で、GPU設計・HBM・最先端の受託製造は海外勢が首位。"
+    },
+    {
+     "src": "tab",
+     "quote": "東京エレクトロン、アドバンテスト、Rapidus"
+    },
+    {
+     "src": "tab",
+     "quote": "日本企業が1〜3層で勝てる場所は製造装置・検査装置などに限られる。"
+    }
+   ]
+  },
+  "25": {
+   "q": "経済産業省が2026年4月に示したRapidusへの2026年度の研究開発支援の上限額はどれか。",
+   "ev": [
+    {
+     "src": "rapidus26",
+     "quote": "2026年度の研究開発支援 上限6,315億円（前工程5,141億円・後工程1,174億円）"
+    },
+    {
+     "src": "rapidus26",
+     "quote": "研究開発支援の累計2兆3,540億円"
+    }
+   ]
+  },
+  "26": {
+   "q": "2層（クラウド・計算基盤）に入るものとして最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "ハイパースケーラー、GPUクラウド（ネオクラウド）、国内のソブリンAI基盤、自社で保有するGPU基盤（オンプレ・閉域）。学習と推論の計算資源を提供・運用する。機器そのものは1層。"
+    },
+    {
+     "src": "menlo26",
+     "quote": "The compute that trains models, from hyperscalers (AWS, Azure, Google Cloud) to specialized clouds ( CoreWeave , Together )"
+    },
+    {
+     "src": "tab",
+     "quote": "モデル提供基盤、RAG・ベクトルDB、オーケストレーション、評価・観測・ガードレール、エージェント基盤、MCP・A2Aなどのプロトコル。"
+    }
+   ]
+  },
+  "27": {
+   "q": "Menlo 2026年版の推計で、AnthropicとOpenAIの2社がAWS・Azure・Google Cloudの売上に占める割合はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "AnthropicとOpenAIで3大クラウド売上の25%超（推計）"
+    },
+    {
+     "src": "menlo26",
+     "quote": "We estimate that Anthropic and OpenAI alone account for 25%+ of AWS , Azure , and Google Cloud revenue, with much of that spend going to training."
+    }
+   ]
+  },
   "28": {
    "q": "経済安全保障推進法のクラウドプログラムで、2024年4月に5件が認定され、助成上限は合計で最大725億円だった。ソフトバンクの421億円との関係として最も適切なものはどれか。",
    "ev": [
@@ -41,6 +415,19 @@
     {
      "src": "sb_cloud",
      "quote": "助成上限421億円"
+    }
+   ]
+  },
+  "29": {
+   "q": "同じ2024年4月の認定で、最大約501億円の助成を受けることになった事業者はどれか。",
+   "ev": [
+    {
+     "src": "meti_cloud",
+     "quote": "さくらインターネット約501億円・KDDI約102.4億円・ハイレゾ約77.0億円・RUTILEA/AI福島約25.6億円・GMO約19.3億円"
+    },
+    {
+     "src": "meti_cloud",
+     "quote": "2024年4月に5件・最大725億円"
     }
    ]
   },
@@ -66,6 +453,122 @@
     }
    ]
   },
+  "32": {
+   "q": "ソブリンAIの説明として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "ソブリンAIは「完全な国産化」ではなく、依存先を選べる状態にすること。"
+    },
+    {
+     "src": "sb_cloud",
+     "quote": "助成上限421億円"
+    }
+   ]
+  },
+  "33": {
+   "q": "ハイパースケーラー各社の設備投資計画を比べるときの注意点として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "各社の設備投資は範囲・期間の定義が違う。単純に合算しない。"
+    }
+   ]
+  },
+  "34": {
+   "q": "ハイパースケーラーが自社開発チップ（Google TPU、AWS Trainiumなど）を持つことの戦略的な意味として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "ハイパースケーラーは自社チップで1層へも降りる。"
+    }
+   ]
+  },
+  "35": {
+   "q": "IDC Japanの「国内AIインフラストラクチャ市場」の定義として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "idc_jpinfra25",
+     "quote": "AIインフラストラクチャ市場とは、AI（Artificial Intelligence：人工知能）に関わる学習および推論に利用されるサーバーおよびストレージによって構成される市場です。"
+    },
+    {
+     "src": "idc_jpinfra25",
+     "quote": "2024年の本市場は前年比120.0％増の4,950億円に達しました。"
+    },
+    {
+     "src": "idc_jpinfra25",
+     "quote": "本市場をOEMによるサーバー（OEMサーバー）およびODMからハイパースケーラーなどへの直接出荷分（ODM Direct）を合算したサーバーと、ストレージ（OEMストレージ）の2つに分類"
+    }
+   ]
+  },
+  "36": {
+   "q": "IDC Japan（2025年6月）による、2024年の国内AIインフラストラクチャ市場の規模はどれか。",
+   "ev": [
+    {
+     "src": "idc_jpinfra25",
+     "quote": "2024年4,950億円（+120.0%）"
+    },
+    {
+     "src": "idc_jpinfra25",
+     "quote": "定義：AIの学習・推論に使うサーバーとストレージ"
+    },
+    {
+     "src": "idc_jp25",
+     "quote": "2024年1兆3,412億円（+56.5%）"
+    },
+    {
+     "src": "idc_jpinfra25",
+     "quote": "2024年はサーバーが前年比122.0％増の4,780億円、ストレージが同75.6％増の170億円となりました"
+    }
+   ]
+  },
+  "37": {
+   "q": "推論の利用が増えるほど、2層の事業者にとって重要になる指標として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "推論が増えるほどトークン単価と電力効率が効く。"
+    },
+    {
+     "src": "tab",
+     "quote": "電力単価と稼働率が推論の原価に直結する。"
+    }
+   ]
+  },
+  "38": {
+   "q": "Gartner（2026年9月）の予測で、2026年の世界AI支出に占めるインフラの割合に最も近いものはどれか。",
+   "ev": [
+    {
+     "src": "gartner26",
+     "quote": "インフラ1兆4,840億ドル（約56%）"
+    },
+    {
+     "src": "gartner26",
+     "quote": "2026年2.67兆ドル（+49.5%、2025年約1.79兆ドル）"
+    },
+    {
+     "src": "gartner26",
+     "quote": "生成AIモデル283億ドル"
+    }
+   ]
+  },
+  "39": {
+   "q": "a16zの「LLMflation」（2024年11月）が示した、同じ性能のLLM推論コストの下がり方はどれか。",
+   "ev": [
+    {
+     "src": "a16z24",
+     "quote": "For an LLM of equivalent performance, the cost is decreasing by 10x every year."
+    },
+    {
+     "src": "a16z24",
+     "quote": "The cost of LLM inference has dropped by a factor of 1,000 in 3 years."
+    },
+    {
+     "src": "a16z24",
+     "quote": "Guido Appenzeller Posted November 12, 2024"
+    }
+   ]
+  },
   "40": {
    "q": "同じ性能の最安モデルの価格が、3年で100万トークンあたり60ドルから0.06ドルへ下がった（a16z）。この傾向を踏まえた導入計画として最も適切なものはどれか。",
    "ev": [
@@ -76,6 +579,19 @@
     {
      "src": "a16z24",
      "quote": "同一性能の推論コストは年10分の1"
+    }
+   ]
+  },
+  "41": {
+   "q": "Menlo 2026年版（2026年11月）の企業向けLLM API支出シェアとして正しい組合せはどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "LLM APIシェア Anthropic 55%・OpenAI 31%・Google 9%"
+    },
+    {
+     "src": "menlo25",
+     "quote": "LLM APIシェア Anthropic 40%・OpenAI 27%・Google 21%"
     }
    ]
   },
@@ -101,6 +617,45 @@
     }
    ]
   },
+  "44": {
+   "q": "Menlo 2026年版で、オープンモデルはトークンの約19%を占める一方、支出では約4%にとどまる。この差が示すこととして最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "Open-source now handles about one in five tokens but accounts for only about one in 25 dollars of model spending, driven by a significant delta in price between closed and open-source models."
+    },
+    {
+     "src": "menlo26",
+     "quote": "The mix shift has kept most of the value with the most capable models"
+    }
+   ]
+  },
+  "45": {
+   "q": "Menlo 2026年版で、最先端（フロンティア）モデルの支出シェアは2025年第3四半期の35%から2026年第3四半期にどうなったか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "フロンティアモデル支出シェア35%→63%"
+    }
+   ]
+  },
+  "46": {
+   "q": "モデル層が「同じ性能ではコモディティ化し、最先端では寡占化する」と言われる理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "a16z24",
+     "quote": "For an LLM of equivalent performance, the cost is decreasing by 10x every year."
+    },
+    {
+     "src": "menlo26",
+     "quote": "frontier models’ share of enterprise AI spending rose from 35% to 63%"
+    },
+    {
+     "src": "menlo26",
+     "quote": "Anthropic, OpenAI , and Google command $122.7B of enterprise spend— 69% of all deployment dollars"
+    }
+   ]
+  },
   "47": {
    "q": "Gartner（2026年9月）の予測では、生成AIモデルの支出は全体の約1%で、インフラ・サービス・ソフトウェアが大半を占める。AI予算の見積りへの示唆はどれか。",
    "ev": [
@@ -114,6 +669,161 @@
     }
    ]
   },
+  "48": {
+   "q": "Gartnerの「モデル支出は全体の約1%」とMenloの「ラボ3社で導入支出の69%」が矛盾しない理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "gartner26",
+     "quote": "生成AIモデル283億ドル"
+    },
+    {
+     "src": "menlo26",
+     "quote": "ラボ3社で導入支出の69%（1,227億ドル）"
+    },
+    {
+     "src": "menlo26",
+     "quote": "ラボのファーストパーティアプリ計400億ドル"
+    }
+   ]
+  },
+  "49": {
+   "q": "日本の企業・研究機関が開発した基盤モデルの組合せとして正しいものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "NTT tsuzumi 2、PFN PLaMo、Sakana AI、ELYZA、SB Intuitions"
+    }
+   ]
+  },
+  "50": {
+   "q": "NTTが2025年10月の資料で示した、生成AI関連の受注額（2024年度実績）はどれか。",
+   "ev": [
+    {
+     "src": "ntt25",
+     "quote": "生成AI関連受注 2024年度436億円・2025年度見通し1,500億円（第1四半期670億円）"
+    }
+   ]
+  },
+  "51": {
+   "q": "アーキテクトの立場から、モデル選定で推奨される設計として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "a16z24",
+     "quote": "For an LLM of equivalent performance, the cost is decreasing by 10x every year."
+    },
+    {
+     "src": "tab",
+     "quote": "用途ごとに最先端と廉価なモデルをルーティングする。"
+    },
+    {
+     "src": "tab",
+     "quote": "プロトコルが中立団体にそろい、つなぎ替えの費用が下がる。"
+    }
+   ]
+  },
+  "52": {
+   "q": "4層（プラットフォーム・エージェント基盤）の役割として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "モデル提供基盤、RAG・ベクトルDB、オーケストレーション、評価・観測・ガードレール、エージェント基盤、MCP・A2Aなどのプロトコル。"
+    }
+   ]
+  },
+  "53": {
+   "q": "4層に入るものの組合せとして最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "モデル提供基盤、RAG・ベクトルDB、オーケストレーション、評価・観測・ガードレール、エージェント基盤、MCP・A2Aなどのプロトコル。"
+    },
+    {
+     "src": "tab",
+     "quote": "Amazon Bedrock、Vertex AI、Microsoft Foundry、LangChain、Pinecone"
+    },
+    {
+     "src": "tab",
+     "quote": "ハイパースケーラー、GPUクラウド（ネオクラウド）、国内のソブリンAI基盤、自社で保有するGPU基盤（オンプレ・閉域）。学習と推論の計算資源を提供・運用する。機器そのものは1層。"
+    }
+   ]
+  },
+  "54": {
+   "q": "Anthropicが2025年12月にMCP（Model Context Protocol）を寄贈した先はどれか。",
+   "ev": [
+    {
+     "src": "mcp_aaif",
+     "quote": "MCPをLinux Foundation傘下のAgentic AI Foundation（AAIF）へ寄贈"
+    },
+    {
+     "src": "mcp_aaif",
+     "quote": "Anthropic is donating the Model Context Protocol to the Linux Foundation's new Agentic AI Foundation"
+    }
+   ]
+  },
+  "55": {
+   "q": "Agentic AI Foundation（AAIF）の共同設立者の組合せはどれか。",
+   "ev": [
+    {
+     "src": "mcp_aaif",
+     "quote": "co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg"
+    },
+    {
+     "src": "mcp_aaif",
+     "quote": "it will join goose by Block and AGENTS.md by OpenAI as founding projects"
+    },
+    {
+     "src": "tab",
+     "quote": "2025年12月9日（Linux Foundation傘下）"
+    }
+   ]
+  },
+  "56": {
+   "q": "Googleが開発したエージェント間通信のプロトコルA2Aについて正しいものはどれか。",
+   "ev": [
+    {
+     "src": "a2a_aaif",
+     "quote": "A2AはGoogleが2025年4月に公開"
+    },
+    {
+     "src": "a2a_aaif",
+     "quote": "2025年6月にLinux Foundationのプロジェクトへ"
+    },
+    {
+     "src": "a2a_aaif",
+     "quote": "2026年8月17日にAAIF参加を発表"
+    }
+   ]
+  },
+  "57": {
+   "q": "MCPとA2Aの役割の違いとして最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "mcp_aaif",
+     "quote": "universal, open standard for connecting AI applications to external systems"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "The tools and actions layer contains the connectors, plugins, functions, Model Context Protocol (MCP) servers, and APIs that the agent can invoke"
+    },
+    {
+     "src": "a2a_aaif",
+     "quote": "2026年8月17日にAAIF参加を発表"
+    }
+   ]
+  },
+  "58": {
+   "q": "Menlo 2026年版で、導入側インフラ層（Menloの分類で本タブの4層、995億ドル）のうちAIネイティブ企業が占める割合はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "インフラ層995億ドル（AIネイティブ90%）"
+    },
+    {
+     "src": "menlo26",
+     "quote": "AI-native providers now capture 77% of application-layer spend and 90% of infrastructure-layer spend, up from 63% and 44% last year."
+    }
+   ]
+  },
   "59": {
    "q": "Menlo 2025年版では、インフラ層（本タブの4層）の56%を既存大手が占めたが、2026年版ではAIネイティブ企業が90%になった。ユーザーの調達判断への含意として最も適切なものはどれか。",
    "ev": [
@@ -124,6 +834,92 @@
     {
      "src": "menlo26",
      "quote": "インフラ層995億ドル（AIネイティブ90%）"
+    }
+   ]
+  },
+  "60": {
+   "q": "評価（evals）・観測・ガードレールが4層に置かれる理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "評価・ログ・ガードレールはモデルを替えても残る共通部品。"
+    },
+    {
+     "src": "tab",
+     "quote": "モデル提供基盤、RAG・ベクトルDB、オーケストレーション、評価・観測・ガードレール、エージェント基盤、MCP・A2Aなどのプロトコル。"
+    }
+   ]
+  },
+  "61": {
+   "q": "NVIDIAが2027年度第3四半期の決算（2026年11月）で買収合意を発表した企業はどれか。",
+   "ev": [
+    {
+     "src": "nv_q3fy27",
+     "quote": "Hugging Faceの買収合意を発表"
+    },
+    {
+     "src": "nv_q3fy27",
+     "quote": "Announced an agreement to acquire Hugging Face to scale its platform and make intelligence more open, capable and accessible."
+    }
+   ]
+  },
+  "62": {
+   "q": "RAG（検索拡張生成）が4層の代表的な機能とされる理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "モデル提供基盤、RAG・ベクトルDB、オーケストレーション、評価・観測・ガードレール、エージェント基盤、MCP・A2Aなどのプロトコル。"
+    },
+    {
+     "src": "tab",
+     "quote": "RAGで渡す文脈の品質が回答品質を決める。"
+    },
+    {
+     "src": "tab",
+     "quote": "学習データ、評価データ、企業内データ（RAGの文脈）と、それを置くデータ基盤。"
+    }
+   ]
+  },
+  "63": {
+   "q": "Microsoft（2026年8月更新）のエージェント向け責任共有で「ツールとアクション層」に入るものはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "The tools and actions layer contains the connectors, plugins, functions, Model Context Protocol (MCP) servers, and APIs that the agent can invoke to read and change state in the real world."
+    },
+    {
+     "src": "ms_ai",
+     "quote": "エージェント層：オーケストレーション／ツールとアクション／メモリと状態"
+    }
+   ]
+  },
+  "64": {
+   "q": "4層（プラットフォーム・エージェント基盤）が「下からも上からも取り込まれやすい」と言われる理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "クラウドやモデル企業が同じ機能を取り込むため、独立系は差別化の根拠が問われる（NVIDIAはHugging Faceの買収合意を発表、2026年11月）。"
+    },
+    {
+     "src": "nv_q3fy27",
+     "quote": "Announced an agreement to acquire Hugging Face to scale its platform and make intelligence more open, capable and accessible."
+    }
+   ]
+  },
+  "65": {
+   "q": "Menlo 2025年版（2025年12月）で、2025年の企業生成AI支出370億ドルのアプリ層とインフラ層（Menloの分類で本タブの4層）の内訳はどれか。",
+   "ev": [
+    {
+     "src": "menlo25",
+     "quote": "アプリ層190億ドル・インフラ層180億ドル"
+    },
+    {
+     "src": "menlo25",
+     "quote": "2025年 企業生成AI支出370億ドル（2024年115億ドルの3.2倍）"
+    },
+    {
+     "src": "menlo26",
+     "quote": "アプリ層773億ドル（コーディング340億ドル＋チャット250億ドルで76%）"
     }
    ]
   },
@@ -145,6 +941,84 @@
     }
    ]
   },
+  "68": {
+   "q": "Menlo 2026年版で、アプリ層への企業支出（2026年9月時点）はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "Applications ( $77.3B ) : AI products enterprises use, including coding"
+    },
+    {
+     "src": "menlo26",
+     "quote": "Deployment (using AI) – $176.8B: Infrastructure ( $99.5B )"
+    },
+    {
+     "src": "menlo25",
+     "quote": "アプリ層190億ドル・インフラ層180億ドル"
+    }
+   ]
+  },
+  "69": {
+   "q": "Menlo 2026年版で、コーディング支出340億ドルのうちClaude CodeとCodexが占める割合はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "Claude Code＋Codex 240億ドル（コーディングの70%）、それ以外のコーディング市場は2.9倍の101億ドル"
+    }
+   ]
+  },
+  "70": {
+   "q": "Menlo 2026年版で、モデル企業のファーストパーティアプリ（Claude Code・Codex・企業版Claude/ChatGPT/Gemini）への支出の合計はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "The labs’ first-party apps also dominate the app layer and now total $40.0B : Claude Code and Codex account for $24.0B ( 70% ) of coding spend, while enterprise Claude, ChatGPT, and Gemini make up $15.5B"
+    },
+    {
+     "src": "menlo26",
+     "quote": "ラボのファーストパーティアプリ計400億ドル（うち企業版Claude・ChatGPT・Gemini 155億ドル＝チャット・生産性支出の62%）"
+    }
+   ]
+  },
+  "71": {
+   "q": "「薄いラッパー」のリスクの説明として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "モデルを包むだけのアプリは、モデル企業自身の製品に置き換えられる（薄いラッパーのリスク）。"
+    },
+    {
+     "src": "menlo26",
+     "quote": "ラボのファーストパーティアプリ計400億ドル"
+    }
+   ]
+  },
+  "72": {
+   "q": "アプリ層で差別化するための勝ち筋として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "勝ち筋はワークフロー・独自データ・業界の責任を握ること。"
+    },
+    {
+     "src": "tab",
+     "quote": "モデルを包むだけのアプリは、モデル企業自身の製品に置き換えられる（薄いラッパーのリスク）。"
+    },
+    {
+     "src": "menlo26",
+     "quote": "医療は垂直型で首位を保ち、診療の場の臨床ツールが成長を牽引した"
+    }
+   ]
+  },
+  "73": {
+   "q": "アプリの3つの類型の組合せとして正しいものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "水平型（チャット・コパイロット）、部門型（コーディング等）、垂直型（法務・医療等）に分かれる。"
+    }
+   ]
+  },
   "74": {
    "q": "Menlo 2026年版は、コーディングで新興企業が既存のGitHub Copilotに勝った主因を、製品の開発速度とした。ユーザーの製品選びへの示唆はどれか。",
    "ev": [
@@ -154,12 +1028,292 @@
     }
    ]
   },
+  "75": {
+   "q": "Accentureの2025会計年度（2025年8月期）の、生成AI・エージェントAIによる売上はどれか。",
+   "ev": [
+    {
+     "src": "acn25",
+     "quote": "生成AI・エージェントAIの売上は前年の3倍の27億ドル"
+    },
+    {
+     "src": "acn25",
+     "quote": "2025会計年度（2025年8月31日終了）売上697億ドル（+7%）"
+    },
+    {
+     "src": "acn_q1fy26",
+     "quote": "Advanced AIの新規受注22億ドル（2025年11月30日終了の四半期）"
+    }
+   ]
+  },
+  "76": {
+   "q": "Gartner（2026年9月）の予測で、2026年のAIサービス支出はどれか。",
+   "ev": [
+    {
+     "src": "gartner26",
+     "quote": "サービス5,765億ドル"
+    },
+    {
+     "src": "gartner26",
+     "quote": "インフラ1兆4,840億ドル（約56%）"
+    }
+   ]
+  },
+  "77": {
+   "q": "IDC Japanの企業ユーザー調査（2026年3月公表）で、PoCで期待した効果が得られなかった経験のある企業の割合はどれか。",
+   "ev": [
+    {
+     "src": "idc_jp26",
+     "quote": "IDCの企業ユーザー調査においても、PoCにおいて期待する効果が得られなかった経験のある企業が6割に上ることが測定されています。"
+    },
+    {
+     "src": "idc_jp26",
+     "quote": "その利用方法（ユースケース）が例えば翻訳、要約などの一般オフィス業務の補助的役割に留まるケースが多く"
+    },
+    {
+     "src": "tab",
+     "quote": "PoCで期待効果が出なかった企業"
+    }
+   ]
+  },
+  "78": {
+   "q": "Microsoft（2026年8月更新）のAI責任共有で、SaaSを使う場合でも顧客の責任として残るものはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "データ・ID・アクセス管理・利用ポリシーと行為の説明責任は常に顧客"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "SaaS→PaaS→IaaSの順に顧客の責任が増える"
+    }
+   ]
+  },
+  "79": {
+   "q": "同モデルで、顧客の責任が大きくなるのはどの方向に移るときか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "Responsibility shifts left , meaning you take more ownership, as you move from SaaS to PaaS to IaaS agents."
+    },
+    {
+     "src": "ms_ai",
+     "quote": "IaaS agent. You build and host the entire agent stack yourself: a custom orchestrator on VMs or containers, a self-managed framework, and possibly self-hosted models. You own nearly everything except the physical infrastructure"
+    }
+   ]
+  },
+  "80": {
+   "q": "Microsoftのエージェント向け責任共有で、既存の3層に追加された3つの層の組合せはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "エージェント層：オーケストレーション／ツールとアクション／メモリと状態"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "AIプラットフォーム／AIアプリケーション／AI利用の3層を継承"
+    }
+   ]
+  },
+  "81": {
+   "q": "エージェントの信頼境界の連鎖として、Microsoftが示したものはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "Trust boundary User to application User to model User to agent to tools to other agents"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "For multi-agent systems, treat each inter-agent message as a trust boundary and reapply input safety."
+    }
+   ]
+  },
+  "82": {
+   "q": "AI事業者ガイドライン（第1.1版、2025年3月28日）が定める3つの主体の組合せはどれか。",
+   "ev": [
+    {
+     "src": "aiguide",
+     "quote": "AI開発者・AI提供者・AI利用者の3主体"
+    },
+    {
+     "src": "aiguide",
+     "quote": "1つの事業者が複数の役割を兼ねうる"
+    }
+   ]
+  },
+  "83": {
+   "q": "同ガイドラインの「AI利用者」の定義として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "aiguide",
+     "quote": "AI利用者＝事業活動においてAIシステム・サービスを利用する事業者"
+    },
+    {
+     "src": "aiguide",
+     "quote": "業務外利用者＝事業活動以外でAIを利用する者、または便益を受け損失を被りうる者"
+    },
+    {
+     "src": "tab",
+     "quote": "AIをアプリ・製品・業務に組み込み、サービスとして提供する事業者"
+    }
+   ]
+  },
+  "84": {
+   "q": "同ガイドラインの「業務外利用者」の説明として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "aiguide",
+     "quote": "業務外利用者＝事業活動以外でAIを利用する者、または便益を受け損失を被りうる者"
+    }
+   ]
+  },
+  "85": {
+   "q": "ガイドラインの主体と技術レイヤーのおおまかな対応として、本タブが示す目安はどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "目安：開発者＝1〜3層、提供者＝4〜5層、利用者＝最上段のユーザー（1社が兼ねるのが普通）"
+    },
+    {
+     "src": "aiguide",
+     "quote": "1つの事業者が複数の役割を兼ねうる"
+    }
+   ]
+  },
+  "86": {
+   "q": "ISO/IEC 42001・NIST AI RMF・AI事業者ガイドラインを重ねて使う方法として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "iso42001",
+     "quote": "AIマネジメントシステムの要求事項（組織の仕組みの規格）"
+    },
+    {
+     "src": "nist_rmf",
+     "quote": "Govern・Map・Measure・Manage"
+    },
+    {
+     "src": "aiguide",
+     "quote": "AI開発者・AI提供者・AI利用者の3主体"
+    }
+   ]
+  },
+  "87": {
+   "q": "NIST AI RMF 1.0（2023年1月26日公開）の4つの機能の組合せはどれか。",
+   "ev": [
+    {
+     "src": "nist_rmf",
+     "quote": "Govern・Map・Measure・Manage"
+    },
+    {
+     "src": "nist_rmf",
+     "quote": "Released on January 26, 2023, the Framework was developed"
+    },
+    {
+     "src": "nist_rmf",
+     "quote": "On July 26, 2024, NIST released NIST-AI- 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    }
+   ]
+  },
   "88": {
    "q": "Menlo 2026年版では、学習データ・評価・強化学習環境への支出が153億ドルに達した（2026年11月）。この支出が示すものとして最も適切なものはどれか。",
    "ev": [
     {
      "src": "menlo26",
      "quote": "学習データ・評価・RL環境153億ドル"
+    }
+   ]
+  },
+  "89": {
+   "q": "エージェントを導入するときに、新たな攻撃面として管理すべきものとして最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "コード実行と閲覧のツールにはサンドボックス化と外部への通信の制御を適用する"
+    },
+    {
+     "src": "ms_ai",
+     "quote": "Protect against memory poisoning. Injected content can persist and retrigger later."
+    },
+    {
+     "src": "ms_ai",
+     "quote": "エージェントは人が各ステップを承認せずに動き、リクエスト・レスポンス型のAIには無い責任が生じる"
+    }
+   ]
+  },
+  "90": {
+   "q": "Microsoftの責任共有で、IaaS上でモデルを自社ホストする場合、モデル入出力の安全対策は誰の責任になるか。",
+   "ev": [
+    {
+     "src": "ms_ai",
+     "quote": "Customer if you self-host the model on IaaS; Microsoft if you consume a hosted model API from your IaaS-hosted agent."
+    },
+    {
+     "src": "ms_ai",
+     "quote": "Model input/output content safety C/M 1"
+    }
+   ]
+  },
+  "91": {
+   "q": "Sequoia「AI's $600B Question」（2024年6月）の6,000億ドルが表すものはどれか。",
+   "ev": [
+    {
+     "src": "sequoia24",
+     "quote": "NVIDIAの売上ランレート予測×2（DC総コスト）×2（利用者側の粗利50%）＝必要な年間の最終AI売上6,000億ドル"
+    }
+   ]
+  },
+  "92": {
+   "q": "Bain（2025年9月）の試算で、2030年に必要とされる年間売上と、AIによる節約を含めても残る不足額の組合せはどれか。",
+   "ev": [
+    {
+     "src": "bain25",
+     "quote": "2030年に年2兆ドルの売上が必要"
+    },
+    {
+     "src": "bain25",
+     "quote": "AIによる節約を含めても年8,000億ドル不足"
+    }
+   ]
+  },
+  "93": {
+   "q": "Menlo 2026年版で、企業のAI支出の前年比の「計画」と「実績」（平均）の組合せはどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "計画1.9倍→実績4.7倍（平均）、中央値は1.8倍→2.2倍"
+    }
+   ]
+  },
+  "94": {
+   "q": "Menlo 2026年版では、企業のAI支出の実績が計画を大きく上回った（平均で計画1.9倍→実績4.7倍）。CFOがAI予算を組むときに最も重視すべきこととして適切なものはどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "As for the difference between actual and planned spend, agents explain the gap. They work independently, run in parallel, and keep going even after people step away, so spending scales with work rather than headcount."
+    },
+    {
+     "src": "menlo26",
+     "quote": "On OpenRouter, agents now generate 80% of all tokens—130.9 trillion per week"
+    },
+    {
+     "src": "menlo26",
+     "quote": "Reported spending averaged 4.7x last year’s level, against a planned 1.9x"
+    }
+   ]
+  },
+  "95": {
+   "q": "Menlo 2026年版で、OpenRouter上のトークンのうちエージェントが生成した割合はどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "OpenRouterのトークンの80%がエージェント"
+    },
+    {
+     "src": "menlo26",
+     "quote": "they now account for 80% of all tokens, roughly 7x human-driven usage."
+    },
+    {
+     "src": "menlo26",
+     "quote": "Since then, it has grown 37x , vs. 5x for human-driven usage."
     }
    ]
   },
@@ -198,6 +1352,57 @@
     }
    ]
   },
+  "99": {
+   "q": "「モデルが最も儲かる」という見方を訂正する根拠として、本タブが挙げる数字の組合せはどれか。",
+   "ev": [
+    {
+     "src": "nv_fy26",
+     "quote": "For fiscal 2026, GAAP and non-GAAP gross margins were 71.1% and 71.3%, respectively."
+    },
+    {
+     "src": "tab",
+     "quote": "283億ドル（全体の約1%）"
+    },
+    {
+     "src": "menlo26",
+     "quote": "Frontier labs command 69% of deployment dollars (vs. 50% last year)."
+    }
+   ]
+  },
+  "100": {
+   "q": "「トークン単価が下がればAI費用も下がる」という考えが誤りである理由として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "a16z24",
+     "quote": "同一性能の推論コストは年10分の1"
+    },
+    {
+     "src": "menlo26",
+     "quote": "フロンティアモデル支出シェア35%→63%"
+    },
+    {
+     "src": "menlo26",
+     "quote": "計画1.9倍→実績4.7倍（平均）、中央値は1.8倍→2.2倍"
+    }
+   ]
+  },
+  "101": {
+   "q": "日本の事業会社の多くにとって、差別化の主戦場として最も適切なものはどれか。",
+   "ev": [
+    {
+     "src": "tab",
+     "quote": "事業会社の差別化の主戦場。独自データを業務フローの中で使える形にすることが競争力になる。"
+    },
+    {
+     "src": "tab",
+     "quote": "勝ち筋はワークフロー・独自データ・業界の責任を握ること。"
+    },
+    {
+     "src": "tab",
+     "quote": "日本企業が1〜3層で勝てる場所は製造装置・検査装置などに限られる。"
+    }
+   ]
+  },
   "102": {
    "q": "IDC Japanの2026年3月版は、国内AI市場の支出を2025年の2兆3,725億円から2029年に6兆8,897億円と予測した。この予測を計画に使う際の判断として最も適切なものはどれか。",
    "ev": [
@@ -208,6 +1413,27 @@
     {
      "src": "idc_jp25",
      "quote": "2024年1兆3,412億円（+56.5%）→2029年4兆1,873億円（CAGR 25.6%）"
+    }
+   ]
+  },
+  "103": {
+   "q": "市場規模の数字を時系列でつなぐときの注意として正しいものはどれか。",
+   "ev": [
+    {
+     "src": "menlo26",
+     "quote": "導入（使う）1,768億ドル（2026年9月時点、2025年330億ドルの5.4倍）"
+    },
+    {
+     "src": "menlo25",
+     "quote": "2025年 企業生成AI支出370億ドル（2024年115億ドルの3.2倍）"
+    },
+    {
+     "src": "idc_jp26",
+     "quote": "国内AI市場支出 2025年2兆3,725億円→2029年6兆8,897億円（2.9倍、CAGR 36.0%）"
+    },
+    {
+     "src": "tab",
+     "quote": "IDC Japanも版ごとに定義と基準年が違う。"
     }
    ]
   },
@@ -2043,11 +3269,15 @@
    ]
   },
   "287": {
-   "q": "ICONIQ（2026年）が、AI製品の粗利率が改善する要因として挙げたものの組合せはどれか。",
+   "q": "ICONIQの調査（2026年7月）では、サブスクリプションが今も最も多い一方、企業は平均1.7の価格モデルを組み合わせている。AI製品の価格設計の読み方として最も適切なものはどれか。",
    "ev": [
     {
      "src": "iconiq26",
-     "quote": "managing inference costs, improved model routing strategies, and revenue growth that creates cost leverage"
+     "quote": "On average, companies are blending 1.7 pricing models."
+    },
+    {
+     "src": "iconiq26",
+     "quote": "Subscriptions remain most common, but consumption-based pricing rose from 35% to 42% in six months, and outcome-based from 18% to 23%."
     }
    ]
   },

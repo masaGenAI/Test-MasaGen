@@ -1,0 +1,301 @@
+{
+ "_note": "AIスタックのクイズの根拠のうち、出典の本文で確かめた引用（facts に無いもの）。ページ全文は置かない。recorded＝本文で確かめた日、material_sha256＝そのとき確かめた本文の指紋。record_quotes.py が書く（手で足さない）。",
+ "sources": {
+  "a16z23": {
+   "url": "https://a16z.com/who-owns-the-generative-ai-platform/",
+   "recorded": "2026-12-02",
+   "material_sha256": "e68b84029d78028253aeb3f931b2b50dde29dc147233fdb5b0933d08b839bad4",
+   "quotes": [
+    "The stack can be divided into three layers: Applications that integrate generative AI models into a user-facing product",
+    "capturing the majority of dollars flowing through the stack",
+    "Infrastructure vendors (i.e. cloud platforms and hardware manufacturers) that run training and inference workloads for generative AI models",
+    "even the hardware companies manufacture their chips at the same fabs",
+    "infrastructure vendors are likely the biggest winners in this market so far, capturing the majority of dollars flowing through the stack",
+    "supported by scarce supplies of the most desirable GPUs",
+    "TSMC, who is believed to manufacture all of the chips listed here, including Nvidia GPUs",
+    "a robust software ecosystem, and deep usage in the academic community",
+    "who, in turn, spend about half their revenue on cloud infrastructure",
+    "(up to 80-90% in early rounds) is typically also spent with the cloud providers",
+    "They compete on cost, availability, and personalized support.",
+    "while the large clouds offer only VM instances due to GPU virtualization limits",
+    "Most AI workloads are stateless",
+    "Most of it is spent at the Big 3 clouds",
+    "Challengers like Oracle have made inroads",
+    "for whom the incumbent cloud providers are both the biggest customers and emerging competitors",
+    "driven largely by the cost of model inference",
+    "Consuming AI models as a service allows app developers to iterate quickly with a small team and swap model providers as technology advances"
+   ]
+  },
+  "a16z24": {
+   "url": "https://a16z.com/llmflation-llm-inference-cost/",
+   "recorded": "2026-12-02",
+   "material_sha256": "637a55ca2449699ab6389ca6431b6d158e739f645755a494b92e3a6d31bd4dad",
+   "quotes": [
+    "For an LLM of equivalent performance, the cost is decreasing by 10x every year.",
+    "The cost of LLM inference has dropped by a factor of 1,000 in 3 years.",
+    "Guido Appenzeller Posted November 12, 2024",
+    "since GPT-4 came out in March of 2023. Since then, however, the price for models at this level have come down by about a factor of 62",
+    "Better cost/performance of the GPUs for the same operations.",
+    "Open source. Meta, Mistral, and others have introduced open models that can be hosted by competing, low-cost model-as-a-service providers.",
+    "For now it seems like they are willing to concede the low end of the market and instead focus their efforts on the highest-quality tier."
+   ]
+  },
+  "cma23": {
+   "url": "https://www.gov.uk/government/publications/ai-foundation-models-initial-report",
+   "recorded": "2026-12-02",
+   "material_sha256": "48bb40dc014dffbd835596daa007cbe629fe13086f209bd67f2c221f1d023211",
+   "quotes": [
+    "The CMA published its report on AI Foundation Models on 18 September 2023."
+   ]
+  },
+  "epoch26": {
+   "url": "https://epoch.ai/gradient-updates/can-ai-companies-become-profitable",
+   "recorded": "2026-12-02",
+   "material_sha256": "e5946ba1d8d4bd91ea214f538d9023a1e2999914d9d99fbb14b52babf3388697",
+   "quotes": [
+    "it seems to be about 30% — lower than the norm for software companies (where 60-80% is typical)",
+    "OpenAI spent more on R&D in the four months preceding GPT-5, than it made in gross profits during GPT-5’s four-month tenure.",
+    "Gemini 3 Pro had arguably surpassed the GPT-5 base model within three months",
+    "But the revenue sharing reflects more how the profits of the operation are divided between OpenAI and Microsoft, rather than an actual cost, so we have excluded it from the analysis.",
+    "S&M costs typically grow sublinearly with revenue, so gross margins are arguably a better proxy for long-run profitability",
+    "OpenAI spent more on R&D in the four months preceding GPT-5",
+    "their value must be extracted before competitors or successors render them obsolete"
+   ]
+  },
+  "iconiq26": {
+   "url": "https://www.iconiq.com/growth/reports/state-of-ai-2026",
+   "recorded": "2026-12-02",
+   "material_sha256": "6b03b6bf548003151a44b7f3b6cd41229aa606c0db7d092593be5fb47be95fe5",
+   "quotes": [
+    "Close to two-thirds of the builders we surveyed are working on horizontal or vertical AI applications",
+    "Companies are running an average of about 3.3 models",
+    "drift past a dollar fifty as agents retried and corrected themselves",
+    "the most common failure is multi-step workflows that break partway through",
+    "a product embedded in a real workflow appears to be harder to dislodge than a general-purpose model",
+    "has graduated from a services patch to a permanent go-to-market motion",
+    "AI products grew from 32% of revenue in 2025 to a projected 42% this year",
+    "proactive adversarial testing remains a minority practice at 21%",
+    "prompt injection detection at 44% and data exfiltration prevention at 38%",
+    "On average, companies are blending 1.7 pricing models.",
+    "Subscriptions remain most common, but consumption-based pricing rose from 35% to 42% in six months, and outcome-based from 18% to 23%.",
+    "consumption-based pricing rose from 35% to 42% in six months, and outcome-based from 18% to 23%",
+    "And many companies underestimate the true cost.",
+    "Measuring token counts was also named as a poor success metric, since it distorts behavior."
+   ]
+  },
+  "idc_jp26": {
+   "url": "https://www.idc.com/resource-center/blog/%E5%9B%BD%E5%86%85ai%E5%B8%82%E5%A0%B4%E3%81%AF%E4%BB%8A%E5%BE%8C4%E5%B9%B4%E3%81%A7%E7%B4%843%E5%80%8D%E3%81%AB%E6%88%90%E9%95%B7%EF%BC%9A-2029%E5%B9%B4%E3%81%AE%E5%9B%BD%E5%86%85ai%E5%B8%82%E5%A0%B4%E6%94%AF%E5%87%BA%E9%A1%8D%E3%81%AF7%E5%85%86%E5%86%86%E3%81%AB%E8%BF%AB%E3%82%8B/",
+   "recorded": "2026-12-02",
+   "material_sha256": "002709aebf3ab3b59b1f6cee8bf7a97c0797323e5dda65ad77128358c633064e",
+   "quotes": [
+    "IDCの企業ユーザー調査においても、PoCにおいて期待する効果が得られなかった経験のある企業が6割に上ることが測定されています。",
+    "その利用方法（ユースケース）が例えば翻訳、要約などの一般オフィス業務の補助的役割に留まるケースが多く",
+    "十分な価値創出が得られずに試験的導入（PoC）が失敗するケースが多く見られる",
+    "補助的な役割のAI利用から業務ワークフローの自動化／自律化へのユースケースの移行が求められます",
+    "AIソフトウェア市場のCAGRは48.9％",
+    "「セールス（CAGR 46.2％）」「カスタマーサービス（CAGR 42.0％）」",
+    "企業での生成AIは2025年末に5割以上の企業が実利用している",
+    "PoCにおいて期待する効果が得られなかった経験のある企業が6割に上る"
+   ]
+  },
+  "idc_jpinfra25": {
+   "url": "https://www.idc.com/resource-center/press-releases/%e5%9b%bd%e5%86%85ai%e3%82%a4%e3%83%b3%e3%83%95%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a9%e3%82%af%e3%83%81%e3%83%a3%e5%b8%82%e5%a0%b4%e3%81%ae%e5%ae%9f%e7%b8%be%e3%81%a8%e4%ba%88%e6%b8%ac%e3%82%92%e7%99%ba/",
+   "recorded": "2026-12-02",
+   "material_sha256": "7cfeddf58659cc0823234a5d9a30140416ab8a070683d82eeb3e88af747fac19",
+   "quotes": [
+    "AIインフラストラクチャ市場とは、AI（Artificial Intelligence：人工知能）に関わる学習および推論に利用されるサーバーおよびストレージによって構成される市場です。",
+    "2024年の本市場は前年比120.0％増の4,950億円に達しました。",
+    "本市場をOEMによるサーバー（OEMサーバー）およびODMからハイパースケーラーなどへの直接出荷分（ODM Direct）を合算したサーバーと、ストレージ（OEMストレージ）の2つに分類",
+    "2024年はサーバーが前年比122.0％増の4,780億円、ストレージが同75.6％増の170億円となりました"
+   ]
+  },
+  "mcp_aaif": {
+   "url": "https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "recorded": "2026-12-02",
+   "material_sha256": "0e4e5cc9201a0672d76a6a726751b6b3734edc2f5a6c63667795393791b94514",
+   "quotes": [
+    "Anthropic is donating the Model Context Protocol to the Linux Foundation's new Agentic AI Foundation",
+    "co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg",
+    "it will join goose by Block and AGENTS.md by OpenAI as founding projects",
+    "universal, open standard for connecting AI applications to external systems",
+    "governance model will remain unchanged",
+    "a directed fund under the Linux Foundation",
+    "goose by Block and AGENTS.md by OpenAI as founding projects",
+    "vendor-neutral"
+   ]
+  },
+  "menlo25": {
+   "url": "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+   "recorded": "2026-12-02",
+   "material_sha256": "dc7db6ceb9c1707d158fe58528e3b8563e162d6ee3d4d3764db8fa28fa5bff1c",
+   "quotes": [
+    "spanning model APIs, infrastructure, and applications",
+    "has contributed to a decline in overall enterprise open-source share from 19% last year to 11% today",
+    "falling to 27% from 50% in 2023",
+    "it now commands an estimated 54% market share, compared to 21% for OpenAI",
+    "Collectively, they account for just 1% of total LLM API usage",
+    "most are still built around fixed-sequence or routing-based workflows wrapped around a single model call",
+    "Copilots dominate with 86% share",
+    "Agent platforms such as Salesforce Agentforce , Writer , and Glean capture another 10%",
+    "Startups dominate AI applications, earning nearly $2 for every $1 incumbents earn"
+   ]
+  },
+  "menlo26": {
+   "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+   "recorded": "2026-12-02",
+   "material_sha256": "74377a8a0f69337f62bfc9417a2d961eead3983c426cb76892e2c135a2693cb9",
+   "quotes": [
+    "As of September 2026, we estimate $176.8B in enterprise spending on using AI (up 5.4x ) versus $102.5B on building models (up 5.3x )",
+    "The compute that trains models, from hyperscalers (AWS, Azure, Google Cloud) to specialized clouds ( CoreWeave , Together )",
+    "We estimate that Anthropic and OpenAI alone account for 25%+ of AWS , Azure , and Google Cloud revenue, with much of that spend going to training.",
+    "Much of it runs on inference clouds like Fireworks and Modal",
+    "Open-source now handles about one in five tokens but accounts for only about one in 25 dollars of model spending, driven by a significant delta in price between closed and open-source models.",
+    "The mix shift has kept most of the value with the most capable models",
+    "frontier models’ share of enterprise AI spending rose from 35% to 63%",
+    "Anthropic, OpenAI , and Google command $122.7B of enterprise spend— 69% of all deployment dollars",
+    "AI-native providers now capture 77% of application-layer spend and 90% of infrastructure-layer spend, up from 63% and 44% last year.",
+    "Applications ( $77.3B ) : AI products enterprises use, including coding",
+    "Deployment (using AI) – $176.8B: Infrastructure ( $99.5B )",
+    "The labs’ first-party apps also dominate the app layer and now total $40.0B : Claude Code and Codex account for $24.0B ( 70% ) of coding spend, while enterprise Claude, ChatGPT, and Gemini make up $15.5B",
+    "the challengers won largely through their product velocity",
+    "As for the difference between actual and planned spend, agents explain the gap. They work independently, run in parallel, and keep going even after people step away, so spending scales with work rather than headcount.",
+    "On OpenRouter, agents now generate 80% of all tokens—130.9 trillion per week",
+    "Reported spending averaged 4.7x last year’s level, against a planned 1.9x",
+    "they now account for 80% of all tokens, roughly 7x human-driven usage.",
+    "Since then, it has grown 37x , vs. 5x for human-driven usage.",
+    "Frontier labs command 69% of deployment dollars (vs. 50% last year).",
+    "The compute that trains models, from hyperscalers (AWS, Azure, Google Cloud) to specialized clouds",
+    "AI deployment spend now equals more than 30% of public cloud revenue",
+    "Training compute ( $87.2B ) : The compute that trains models, from hyperscalers (AWS, Azure, Google Cloud) to specialized clouds ( CoreWeave , Together ).",
+    "Much of it runs on inference clouds like Fireworks and Modal, both of which passed $1 billion in revenue run rate this year.",
+    "That investment only pays off if enterprises keep putting models to work, which agents are now driving.",
+    "The stack that runs models and the agents built on them",
+    "with much of that spend going to training",
+    "buyers continue to prioritize capability over cost in model selection",
+    "as open-source competes for those workloads",
+    "The average open-source token fell 3.3x in price to $0.13 per million",
+    "Chinese models grew to 89% of open-source spend, led by Kimi ( 61% ), DeepSeek ( 15% ), GLM ( 11% ), and Qwen ( 3% ).",
+    "Chinese models grew to 89% of open-source spend",
+    "specialized models need constant updates to keep pace with a frontier that moves every few months",
+    "50% use infrastructure providers like Fireworks and Modal",
+    "Cache reads can make up 95% or more of an agent’s tokens",
+    "Their share of spending also climbed, from 35% to 63% .",
+    "Training compute ( $87.2B ) : The compute that trains models",
+    "agents now generate 80% of all tokens",
+    "spending scales with work rather than headcount",
+    "74% of builders use agents to manage workflows and execute tasks",
+    "Sandboxes (for coding agents to run untrusted code)",
+    "Databases are still the systems agents touch most",
+    "high-volume, ephemeral ones that agents spin up, use, and discard for each task",
+    "still leads every industry category",
+    "Clinical tools drove the growth",
+    "Complete context agents can learn from",
+    "Results agents can verify",
+    "Human resources, where work often involves more subjective judgment, grew slower",
+    "incumbents hold their ground where they are the system of record and AI has to fit into established workflows",
+    "Legal ( $1.8B ) is second",
+    "New budgets funded 55% of the incremental AI spend",
+    "AI is significantly expanding the overall software market while modestly slowing growth for traditional SaaS",
+    "Enterprise code activity is up 5x year over year",
+    "alone adds more repos in a month ( +32M ) than all of GitHub ( +24M )",
+    "the opportunity for the app layer is to create them for new domains",
+    "a small group of power users accounts for a disproportionate share of AI spend and grew far faster than most enterprises.",
+    "Spend per enterprise nearly quintupled while adoption among enterprises rose only from 55% to 65%",
+    "Mostly new budgets, which funded 55% of incremental AI spend, compared with 22% from software budgets",
+    "small closed models like Haiku and Luna still saw their share of tokens fall from 29% to 13% as open-source competes for those workloads",
+    "the rest of the coding market still grew 2.9x to $10B"
+   ]
+  },
+  "ms_ai": {
+   "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility-ai-agent",
+   "recorded": "2026-12-02",
+   "material_sha256": "f2626fd74206a1532a8a8eb3e12c88876386138399b8d4779a6eff3755f685b0",
+   "quotes": [
+    "An agentic system adds three new layers on top of and around the existing AI platform, application, and usage layers.",
+    "Regardless of deployment model, you're always accountable for: Data , including everything written to agent memory and passed to tools.",
+    "Acceptable use and governance : policies, user education, and compliance for autonomous behavior.",
+    "The tools and actions layer contains the connectors, plugins, functions, Model Context Protocol (MCP) servers, and APIs that the agent can invoke",
+    "The tools and actions layer contains the connectors, plugins, functions, Model Context Protocol (MCP) servers, and APIs that the agent can invoke to read and change state in the real world.",
+    "Responsibility shifts left , meaning you take more ownership, as you move from SaaS to PaaS to IaaS agents.",
+    "IaaS agent. You build and host the entire agent stack yourself: a custom orchestrator on VMs or containers, a self-managed framework, and possibly self-hosted models. You own nearly everything except the physical infrastructure",
+    "Trust boundary User to application User to model User to agent to tools to other agents",
+    "For multi-agent systems, treat each inter-agent message as a trust boundary and reapply input safety.",
+    "Protect against memory poisoning. Injected content can persist and retrigger later.",
+    "Customer if you self-host the model on IaaS; Microsoft if you consume a hosted model API from your IaaS-hosted agent.",
+    "Model input/output content safety C/M 1",
+    "without a human approving each step",
+    "introduces responsibilities that don't exist in the request/response AI model",
+    "This layer is where excessive agency and prompt-injection-to-action risks live.",
+    "Injected content persists and retriggers later or across sessions.",
+    "Use on-behalf-of tokens and per-action authorization. Avoid a standing broad identity.",
+    "Human-in-the-loop gates. Require them for high-impact, irreversible, or sensitive actions such as writes, deletes, payments, production changes, and external sends.",
+    "tool and plugin selection, tool permissions, orchestration logic, memory design",
+    "Microsoft provides the runtime, model hosting, and platform safety controls.",
+    "Start with SaaS agents",
+    "Build IaaS agents only with deep expertise in AI security",
+    "treat each inter-agent message as a trust boundary and reapply input safety",
+    "step and iteration limits, loop detection, budget and cost ceilings",
+    "Microsoft operates the orchestrator, model, safety systems, and most tool connectors. You own configuration, data access scoping, identity, and usage.",
+    "You own the agent's instructions, tool and plugin selection, tool permissions, orchestration logic, memory design, and the agent's identity and authorization.",
+    "You own nearly everything except the physical infrastructure (and the base model, if you consume it as a hosted API).",
+    "Autonomy never reduces accountability.",
+    "Build IaaS agents only with deep expertise in AI security, identity, and autonomous-systems risk.",
+    "Scope and isolate memory per user and tenant. Prevent cross-user or cross-session memory bleed.",
+    "Treat all tool, retrieval, and agent outputs as untrusted. Isolate instructions from data.",
+    "Log every tool invocation with inputs, outputs, the identity used, and the decision rationale.",
+    "Sandboxing and egress control. Apply them to code-execution and browsing tools.",
+    "Don't grant the agent a broad standing identity.",
+    "Agent acts directly through tools",
+    "Human oversight : which actions require approval and who is accountable for the agent's behavior."
+   ]
+  },
+  "nist_rmf": {
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "recorded": "2026-12-02",
+   "material_sha256": "f7046ae2aeae291441af62125842301731b6f880c4857221d2fff5a502d270a6",
+   "quotes": [
+    "Released on January 26, 2023, the Framework was developed",
+    "On July 26, 2024, NIST released NIST-AI- 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "NIST-AI- 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "is intended for voluntary use"
+   ]
+  },
+  "nv_fy26": {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+   "recorded": "2026-12-02",
+   "material_sha256": "aeb3728baa48ec98351204bbab9f8fc451b2fd9ecc016c0e91f965db289178ad",
+   "quotes": [
+    "For fiscal 2026, GAAP and non-GAAP gross margins were 71.1% and 71.3%, respectively.",
+    "For the quarter, GAAP and non-GAAP gross margins were 75.0% and 75.2%",
+    "the buildout of more than 5 gigawatts of AI factories by 2030",
+    "up to a 10x reduction in inference token cost, compared with the NVIDIA Blackwell platform"
+   ]
+  },
+  "nv_q3fy27": {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+   "recorded": "2026-12-02",
+   "material_sha256": "dbb397625cfe0aa1096813d4c02a3cdf10f3b87c1662a4ea6993a1551bc14b74",
+   "quotes": [
+    "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively.",
+    "for the third quarter ended October 25, 2026, of $115.8 billion",
+    "Announced an agreement to acquire Hugging Face to scale its platform and make intelligence more open, capable and accessible.",
+    "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.",
+    "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
+    "Expanded Anthropic’s access to NVIDIA Grace Blackwell and Vera Rubin capacity through cloud providers"
+   ]
+  },
+  "sequoia24": {
+   "url": "https://www.sequoiacap.com/article/ais-600b-question/",
+   "recorded": "2026-12-02",
+   "material_sha256": "fa40ac97f594a7ec055cc7270a4db7c949960fcb4e1a92320542e05cb714f3b8",
+   "quotes": [
+    "multiply it by 2x to reflect the total cost of AI data centers",
+    "GPUs are half of the total cost of ownership—the other half includes energy, buildings, backup generators, etc",
+    "it will cause harm primarily to investors",
+    "declining prices for GPU computing is actually good for long-term innovation and good for startups",
+    "GPU computing is increasingly turning into a commodity, metered per hour.",
+    "This will lead to more rapid depreciation of the last-gen chips."
+   ]
+  }
+ }
+}
