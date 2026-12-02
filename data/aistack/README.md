@@ -9,6 +9,7 @@ TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nov
 | `data_src.py` | 図解のデータ（最上段のユーザー・0〜5層・横串3本・視点・フレームワーク比較・責任分界・お金の流れ・誤解・対立点） |
 | `quiz_src.py` | クイズ原稿（300問・8テーマ。105問目以降は2026-12-02の追加で、末尾に足している）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
 | `component.jsx` | 画面（TabAiStack ほか） |
+| `evidence.json` | 問題ごとの根拠（出典キーと原文の一文）。build_bank.py が検査する |
 | `sources.json` | 台帳を JSON にしたもの（`emit_part.py` が書き出す） |
 
 ## 作り直す手順（リポジトリのルートで）
@@ -31,3 +32,4 @@ cd nova-app && npm run build            # 検査（validate-quiz ほか）→ �
 - 画面とクイズを合わせる：「本タブの要点・結論」「誤解の訂正」を問う問題は、正解の数字が画面の結論（LEAD）・誤解（MYTHS）の文にあること。画面から外した言い方は build_bank.py の RETIRED に足し、クイズに残っていたら止める。
 - 「直接は決めない／直接買わない」は、オンプレでは当てはまらないので「クラウドの場合」と限定して書く（build_bank.py が画面とクイズの両方を検査する）。
 - 一次資料で確かめていない出典（verified-secondary・unfetched）を使う問題には、build_bank.py が解説に「報道で確認」「規格番号のみ確認」を自動で書き添える。
+- 問題ごとの根拠は `evidence.json`（出典キーと原文の一文。ページの全文は置かない）。105問目以降と書き換えた問題は必須で、build_bank.py が問題文との一致と、画面の原稿（tab）を引いた根拠がまだ data_src.py にあることを検査する。問題を足す・書き換えるときは evidence.json も直す。

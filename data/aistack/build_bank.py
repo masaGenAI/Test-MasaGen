@@ -60,6 +60,27 @@ for i, q in enumerate(QS):
     a = L(q["A"][0]); ws = [L(w[0]) for w in q["W"]]
     if a > max(ws):
         bad.append(f"[{i}] {q['d']} answer uniquely longest: A={a} W={ws} :: {q['q'][:40]}")
+# 問題ごとの根拠（evidence.json）：105問目以降（添字104〜）は必須。記録の問題文が今の問題文と同じこと、
+# 画面の原稿（tab）を引いた根拠がまだ data_src.py にあること（画面を直したのに問題が古いままになるのを止める）
+EV_PATH = os.path.join(HERE, "evidence.json")
+EV = json.load(open(EV_PATH, encoding="utf-8"))["items"] if os.path.exists(EV_PATH) else {}
+TAB_N = re.sub(r"\s+", " ", open(os.path.join(HERE, "data_src.py"), encoding="utf-8").read())
+for i, q in enumerate(QS):
+    rec = EV.get(str(i))
+    if rec is None:
+        if i >= 104: bad.append(f"[{i}] 根拠の記録（evidence.json）が無い :: {q['q'][:40]}")
+        continue
+    if rec["q"] != q["q"]:
+        bad.append(f"[{i}] 根拠の記録が古い（問題文が変わった）。evidence.json を直す :: {q['q'][:40]}")
+    if not rec["ev"]:
+        bad.append(f"[{i}] 根拠の引用が空 :: {q['q'][:40]}")
+    for e in rec["ev"]:
+        if e["src"] != "tab" and e["src"] not in SOURCES:
+            bad.append(f"[{i}] 根拠の出典キーが台帳に無い {e['src']}")
+        if not (8 <= len(e["quote"]) <= 300):
+            bad.append(f"[{i}] 根拠の引用の長さが範囲外（8〜300字）")
+        if e["src"] == "tab" and re.sub(r"\s+", " ", e["quote"]) not in TAB_N:
+            bad.append(f"[{i}] 画面の原稿から根拠の文が消えた（問題を見直す）: {e['quote'][:30]}")
 if bad:
     print("\n".join(bad)); sys.exit(1)
 

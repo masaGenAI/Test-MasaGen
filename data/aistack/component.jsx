@@ -20,9 +20,13 @@ function AiStackSrc({ id, en }) {
   const s = AISTACK_SRC[id];
   if (!s) return null;
   return (
-    <a href={s.u} target="_blank" rel="noopener noreferrer" style={{ color: C.teal, textUnderlineOffset: 2 }}>
-      {s.n[en ? 1 : 0]}{en ? ` (${s.d})` : `（${s.d}）`}
-    </a>
+    <>
+      <a href={s.u} target="_blank" rel="noopener noreferrer" style={{ color: C.teal, textUnderlineOffset: 2 }}>
+        {s.n[en ? 1 : 0]}{en ? ` (${s.d})` : `（${s.d}）`}
+      </a>
+      {s.st === "verified-secondary" ? <span style={{ color: C.gold, fontSize: "0.92em" }}>{en ? " [checked via press report]" : "［報道で確認］"}</span> : null}
+      {s.st === "unfetched" ? <span style={{ color: C.gold, fontSize: "0.92em" }}>{en ? " [standard number only]" : "［規格番号のみ］"}</span> : null}
+    </>
   );
 }
 
@@ -321,7 +325,7 @@ function TabAiStack() {
         <ol style={{ margin: 0, paddingLeft: 20, fontSize: 13, lineHeight: 1.85 }}>
           {AISTACK_LEAD.map((x, i) => <li key={i}>{L(x)}</li>)}
         </ol>
-        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked at source on 1–2 Dec 2026. Each line states its definition and period." : "数値は2026年12月1〜2日に出典の本文で確認。各行に定義と期間を明記。"}</div>
+        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked on 1–2 Dec 2026: most against the source text, some only via press reports or by standard number (marked on each line and in the source list). Each line states its definition and period." : "数値は2026年12月1〜2日に確認。多くは出典の本文で、一部は報道経由・規格番号のみ（各行と出典一覧に明記）。各行に定義と期間を明記。"}</div>
       </Card>
 
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 12 }} role="tablist" aria-label={en ? "Views" : "表示"}>
