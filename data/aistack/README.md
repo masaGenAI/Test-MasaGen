@@ -5,9 +5,9 @@ TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nov
 
 | ファイル | 中身 |
 |---|---|
-| `sources.py` | 出典台帳（29件）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
+| `sources.py` | 出典台帳（29件。`EXTRA_FACTS` は300問化で一次資料の本文から追加で確かめた事実）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
 | `data_src.py` | 図解のデータ（最上段のユーザー・0〜5層・横串3本・視点・フレームワーク比較・責任分界・お金の流れ・誤解・対立点） |
-| `quiz_src.py` | クイズ原稿（104問・8テーマ）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
+| `quiz_src.py` | クイズ原稿（300問・8テーマ。105問目以降は2026-12-02の追加で、末尾に足している）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
 | `component.jsx` | 画面（TabAiStack ほか） |
 | `sources.json` | 台帳を JSON にしたもの（`emit_part.py` が書き出す） |
 
