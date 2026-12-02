@@ -172,10 +172,15 @@ n = len(rows)
 # 正解が真ん中に来て、書き直した60問ではこれだけで47%当たった）。2文字の重なり（Jaccard）で測り、全体で30%を超えたら止める
 _bg = lambda s: {s[k:k + 2] for k in range(len(s) - 1)}
 _jac = lambda a, c: len(_bg(a) & _bg(c)) / max(1, len(_bg(a) | _bg(c)))
-cen_hit = sum(1 for r in rows if max(range(4), key=lambda i: sum(_jac(r["o"][i], r["o"][j]) for j in range(4) if j != i)) == r["a"])
+# 逆向きの「仲間外れ（ほかと最も似ていない選択肢）」も同じ（誤答3つを同じ形にそろえると正解だけが浮く。2026-12-02 に50%になった）
+_sc = lambda o: [sum(_jac(o[i], o[j]) for j in range(4) if j != i) for i in range(4)]
+cen_hit = sum(1 for r in rows if max(range(4), key=lambda i: _sc(r["o"])[i]) == r["a"])
+odd_hit = sum(1 for r in rows if min(range(4), key=lambda i: _sc(r["o"])[i]) == r["a"])
 if cen_hit / n > 0.30:
     print(f"「最も似た選択肢」を選ぶと {cen_hit}/{n} = {cen_hit/n:.0%} 当たる（30%以下にする。誤答どうしで要素や言い回しを共有させる）"); sys.exit(1)
-print(f"items {n}  pos {counts}  JA share {share/n:.0%} hit {hit/n:.0%}  |  EN share {share_en/n:.0%} hit {hit_en/n:.0%}  |  言い切りの誤答 {ext_w}/{3*n}  |  最も似た選択肢 {cen_hit/n:.0%}")
+if odd_hit / n > 0.30:
+    print(f"「仲間外れの選択肢」を選ぶと {odd_hit}/{n} = {odd_hit/n:.0%} 当たる（30%以下にする。誤答の1つは正解と同じ文の形にする）"); sys.exit(1)
+print(f"items {n}  pos {counts}  JA share {share/n:.0%} hit {hit/n:.0%}  |  EN share {share_en/n:.0%} hit {hit_en/n:.0%}  |  言い切りの誤答 {ext_w}/{3*n}  |  最も似た選択肢 {cen_hit/n:.0%}・仲間外れ {odd_hit/n:.0%}")
 json.dump(rows, open(os.path.join(OUT, "aistack-bank.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 def js(v):
