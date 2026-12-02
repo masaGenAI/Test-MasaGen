@@ -24,12 +24,29 @@ import data_src as D
 LEAD_TXT = " ".join(x[0] for x in D.LEAD)
 MYTH_TXT = " ".join(m["m"][0] + " " + m["t"][0] for m in D.MYTHS)
 NUM = re.compile(r"[0-9][0-9,\.]*(?:%|億ドル|兆ドル|倍|GW|TWh)")
-RETIRED = ["御社", "利益プールの頂点", "計算資源を貸す層", "計算資源を貸すサービス", "横串B：責任と統制", "6層：サービス"]
+RETIRED = ["御社", "利益プールの頂点", "計算資源を貸す層", "計算資源を貸すサービス", "横串B：責任と統制", "6層：サービス", "AIインフラに厚い"]
+# オンプレなら自社で決める・買うので、「直接は決めない／買わない」はクラウドの場合と限定して書く（画面とクイズの両方）
+QUALIFY = ["直接は決めない", "直接買わない", "直接は買わない"]
+def _strings(v):
+    if isinstance(v, str): yield v
+    elif isinstance(v, dict):
+        for x in v.values(): yield from _strings(x)
+    elif isinstance(v, (list, tuple)):
+        for x in v: yield from _strings(x)
+for it in list(D.LAYERS) + list(D.PILLARS) + [D.USER] + [dict(t=x) for x in D.LEAD]:
+    for t in _strings(it):
+        if any(k in t for k in QUALIFY) and "クラウド" not in t:
+            bad.append(f"[画面 {it.get('id', 'LEAD')}] 「直接は決めない／買わない」をクラウドの場合に限定していない :: {t[:40]}")
+        for r in RETIRED:
+            if r in t:
+                bad.append(f"[画面 {it.get('id', 'LEAD')}] 画面から外した言い方「{r}」が残っている :: {t[:40]}")
 for i, q in enumerate(QS):
     txt = q["q"] + q["A"][0] + "".join(w[0] for w in q["W"]) + q["e"]
     for r in RETIRED:
         if r in txt:
             bad.append(f"[{i}] 画面から外した言い方「{r}」が残っている :: {q['q'][:40]}")
+    if any(k in txt for k in QUALIFY) and "クラウド" not in txt:
+        bad.append(f"[{i}] 「直接は決めない／買わない」をクラウドの場合に限定していない :: {q['q'][:40]}")
     if "本タブ" in q["q"]:
         ref = LEAD_TXT if ("要点" in q["q"] or "結論" in q["q"]) else MYTH_TXT if ("誤解" in q["q"] or "訂正" in q["q"]) else None
         if ref is not None:
@@ -46,6 +63,8 @@ for i, q in enumerate(QS):
 if bad:
     print("\n".join(bad)); sys.exit(1)
 
+SHORT = {"gartner26": ["Gartner", "Gartner"], "cma23": ["英CMA", "UK CMA"], "rapidus26": ["Rapidusの支援額", "Rapidus support figures"],
+         "a2a_aaif": ["A2AのAAIF参加", "A2A joining AAIF"], "iso42001": ["ISO/IEC 42001", "ISO/IEC 42001"]}
 counts = [0, 0, 0, 0]
 rows = []
 for i, q in enumerate(QS):
@@ -61,7 +80,17 @@ for i, q in enumerate(QS):
         ws.insert(0, ws.pop(k))
     o = [w[0] for w in ws]; oEn = [w[1] for w in ws]
     o.insert(pos, q["A"][0]); oEn.insert(pos, q["A"][1])
-    rows.append(dict(d=q["d"], q=q["q"], qEn=q["qEn"], o=o, oEn=oEn, a=pos, e=q["e"], eEn=q["eEn"], src=q["src"]))
+    # 一次資料で確かめていない出典を使う問題は、解説にその旨を自動で書き添える（レッドチーム 2026-12-02）
+    e, eEn = q["e"], q["eEn"]
+    sec = [x for x in q["src"] if SOURCES[x].get("status") == "verified-secondary"]
+    unf = [x for x in q["src"] if SOURCES[x].get("status") == "unfetched"]
+    if sec:
+        e += "（" + "・".join(SHORT.get(x, SOURCES[x]["name"])[0] for x in sec) + "は報道で確認）"
+        eEn += " (" + ", ".join(SHORT.get(x, SOURCES[x]["name"])[1] for x in sec) + " checked via press reports)"
+    if unf:
+        e += "（" + "・".join(SHORT.get(x, SOURCES[x]["name"])[0] for x in unf) + "は規格番号のみ確認）"
+        eEn += " (" + ", ".join(SHORT.get(x, SOURCES[x]["name"])[1] for x in unf) + ": standard number only)"
+    rows.append(dict(d=q["d"], q=q["q"], qEn=q["qEn"], o=o, oEn=oEn, a=pos, e=e, eEn=eEn, src=q["src"]))
 
 # 再現検査: 最長を選ぶ（同点は先頭）
 hit = share = 0

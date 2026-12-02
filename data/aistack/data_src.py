@@ -87,7 +87,7 @@ LAYERS = [
                  cfo=["同じ時期の粗利率の差（NVIDIA 2026年度71.1%、OpenAIのGPT-5期は約30%・Epoch AI推計）が利益の偏りを示す。", "Same-period margin gaps (NVIDIA FY2026 71.1% vs ~30% for OpenAI's GPT-5 period, Epoch AI estimate) show where profit pools."],
                  arch=["供給制約は計算資源の確保とモデルの選び方に効く。", "Supply limits shape compute sourcing and model choice."],
                  sec=["経済安全保障と輸出規制がサプライチェーンの前提になる。", "Economic security and export controls frame the supply chain."],
-                 gtm=["顧客にとっては「直接買わないが価格を決める」層。", "Customers rarely buy it directly, yet it sets their prices."])),
+                 gtm=["クラウドを使う顧客にとっては「直接買わないが価格を決める」層。オンプレの顧客は機器を直接買う。", "For cloud customers it is a layer they don't buy directly but that sets their prices; on-prem customers buy the hardware themselves."])),
   dict(id="L0", no="0", col="dim",
        name=["電力・DC設備", "Power & DC facilities"],
        tag=["計算資源を増やせる上限を決める（物理インフラ）", "Caps how much compute can be added (physical infrastructure)"],
@@ -192,7 +192,7 @@ FRAMEWORKS = [
        map=["4〜5層＝導入、2層と横串A＝開発", "L4–5 = deployment; L2 and Pillar A = development"]),
   dict(id="gartner", name=["Gartner", "Gartner"], d="2026-09", s="gartner26", n=["支出カテゴリ", "Spending categories"],
        cut=["インフラ／サービス／ソフトウェア／エージェント／生成AIモデル ほか", "Infrastructure / services / software / agents / GenAI models, etc."], q=["何に支出されるか", "What is money spent on?"],
-       map=["1〜2層＝インフラ、3層＝モデル、4〜5層＝ソフトウェア・エージェント、横串C＝サービス", "L1–2 = infrastructure, L3 = models, L4–5 = software & agents, Pillar C = services"]),
+       map=["主に1〜2層＝インフラ、3層＝モデル、4〜5層＝ソフトウェア・エージェント、横串C＝サービス", "mainly L1–2 = infrastructure, L3 = models, L4–5 = software & agents, Pillar C = services"]),
   dict(id="bain", name=["Bain", "Bain"], d="2025-09", s="bain25", n=["制約", "Constraints"],
        cut=["計算資源・電力・資本", "Compute, power, capital"], q=["拡大を止めるものは何か", "What will cap the build-out?"],
        map=["0層（GW）と1〜2層を独立に扱う", "Treats L0 (GW) and L1–2 explicitly"]),
@@ -228,7 +228,7 @@ SPEND = [
   dict(id="gartner", s="gartner26", title=["世界のAI支出（Gartner、2026年予測、総額2.67兆ドル）", "Worldwide AI spend (Gartner, 2026 forecast, total $2.67T)"],
        note=["Gartnerが公表した主な区分。全区分ではないため合計は100%にならない。", "Main published segments only, so they do not sum to 100%."],
        unit=["億ドル", "$B"], total=26700,
-       rows=[dict(k=["インフラ", "Infrastructure"], v=14840, lab=["1兆4,840億ドル", "$1,484B"], layer=["1〜2層", "L1–2"]),
+       rows=[dict(k=["インフラ", "Infrastructure"], v=14840, lab=["1兆4,840億ドル", "$1,484B"], layer=["主に1〜2層", "mainly L1–2"]),
              dict(k=["サービス", "Services"], v=5765, lab=["5,765億ドル", "$576.5B"], layer=["横串C", "Pillar C"]),
              dict(k=["ソフトウェア", "Software"], v=4616, lab=["4,616億ドル", "$461.6B"], layer=["4〜5層", "L4–5"]),
              dict(k=["AIエージェント・アシスタント", "AI agents & assistants"], v=292, lab=["292億ドル", "$29.2B"], layer=["5層", "L5"]),
@@ -241,7 +241,7 @@ SPEND = [
              dict(k=["うちコーディング", "of which coding"], v=3400, lab=["340億ドル", "$34.0B"], layer=["5層", "L5"]),
              dict(k=["うちモデル企業のファーストパーティアプリ", "of which labs' first-party apps"], v=4000, lab=["400億ドル", "$40.0B"], layer=["5層", "L5"])]),
 ]
-MARGINS = dict(s=["nv_fy26", "epoch26", "iconiq26"], title=["粗利率：1層・3層・5層を同じ時期（2025年）で比べる", "Gross margin: layers 1, 3 and 5 over the same period (2025)"],
+MARGINS = dict(s=["nv_fy26", "epoch26", "iconiq26"], title=["粗利率：1層・3層・5層（主にアプリ）を同じ時期（2025年）で比べる", "Gross margin: layers 1, 3 and 5 (mainly apps) over the same period (2025)"],
   rows=[dict(k=["NVIDIA（GAAP、2026年度通期＝2026年1月25日までの1年）", "NVIDIA (GAAP, fiscal 2026, year to 25 Jan 2026)"], v=["71.1%", "71.1%"], s="nv_fy26"),
         dict(k=["OpenAI（GPT-5期の全サービス、2025年8〜12月、Epoch AIの推計）", "OpenAI (all services in the GPT-5 period, Aug–Dec 2025, Epoch AI estimate)"], v=["約30%", "~30%"], s="epoch26"),
         dict(k=["AI製品を作るソフトウェア企業（2025年、ICONIQ調査。見通しは2026年53%・2027年59%）", "Software companies building AI products (2025, ICONIQ survey; outlook 53% in 2026, 59% in 2027)"], v=["45%", "45%"], s="iconiq26")],
@@ -289,7 +289,7 @@ TENSIONS = [
 ]
 LEAD = [
   ["AIは「6層（0〜5層）＋横串3本（データ・セキュリティ・ガバナンス・実装支援）」で捉え、一番上にユーザーを置く。0〜2層をまとめて「AIインフラ」（電力から計算資源の提供・運用まで。クラウドで借りても自社で持ってもここに入る）と呼ぶ。層の数は問いで変わるので、他の枠組みは「フレームワーク比較」で写し替える。", "See AI as six layers (L0–5) plus three pillars (data, security & governance, implementation), with the user on top. Layers 0–2 together are 'AI infrastructure' (from power to supplying and running compute, whether rented in the cloud or owned). The number of layers depends on the question; map other frameworks in 'Frameworks'."],
-  ["利益はまだAIインフラに厚い（NVIDIAの2026年度の粗利率71.1%。同じ時期のモデル企業（OpenAI）は約30%・Epoch AI推計）。一方でモデル企業がAPIとアプリで取り分を急拡大している（Menlo：企業の導入支出のうちラボ3社が69%）。支出の内訳は出典ごとに「お金の流れ」で見る。", "Profit still sits in AI infrastructure (NVIDIA fiscal 2026 gross margin 71.1% vs ~30% for a model lab (OpenAI) in the same period, Epoch AI estimate), while labs rapidly grow their take via APIs and apps (Menlo: three labs take 69% of enterprise deployment spend). See 'Money flows' for spend by source."],
+  ["利益はまだ計算ハードウェア（1層）に厚い（NVIDIAの2026年度の粗利率71.1%。同じ時期のモデル企業（OpenAI）は約30%・Epoch AI推計）。一方でモデル企業がAPIとアプリで取り分を急拡大している（Menlo：企業の導入支出のうちラボ3社が69%）。支出の内訳は出典ごとに「お金の流れ」で見る。", "Profit still sits in compute hardware (layer 1) (NVIDIA fiscal 2026 gross margin 71.1% vs ~30% for a model lab (OpenAI) in the same period, Epoch AI estimate), while labs rapidly grow their take via APIs and apps (Menlo: three labs take 69% of enterprise deployment spend). See 'Money flows' for spend by source."],
   ["ユーザーが攻めるのは5層の業務と横串Aのデータ、守るのは横串Bのセキュリティ・ガバナンス（責任と統制）。どの層を買っても、責任はユーザーに残る。", "Users attack at layer-5 work and Pillar-A data, and defend at Pillar-B security and governance (responsibility and control). Whatever layer they buy, accountability stays with them."],
 ]
 DOMAINS = [

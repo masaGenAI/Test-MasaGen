@@ -29,3 +29,5 @@ cd nova-app && npm run build            # 検査（validate-quiz ほか）→ �
 - Gartner の本家ページ（gartner.com）は自動取得をボット確認で拒むため、報道（THE Journal）で確認した状態（verified-secondary）のまま（2026-12-01）。
 - 粗利率のカードは同じ時期（2025年）の数字だけを並べる（1層＝NVIDIA の決算、3層＝Epoch AI の推計、5層＝ICONIQ の調査。定義の違いをカードに注記）。
 - 画面とクイズを合わせる：「本タブの要点・結論」「誤解の訂正」を問う問題は、正解の数字が画面の結論（LEAD）・誤解（MYTHS）の文にあること。画面から外した言い方は build_bank.py の RETIRED に足し、クイズに残っていたら止める。
+- 「直接は決めない／直接買わない」は、オンプレでは当てはまらないので「クラウドの場合」と限定して書く（build_bank.py が画面とクイズの両方を検査する）。
+- 一次資料で確かめていない出典（verified-secondary・unfetched）を使う問題には、build_bank.py が解説に「報道で確認」「規格番号のみ確認」を自動で書き添える。
