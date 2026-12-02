@@ -1,0 +1,331 @@
+{
+ "items": [
+  {
+   "id": "gv-sales-agent",
+   "t": [
+    "営業メールを自動送信するエージェントの統制",
+    "Controls for an agent that sends sales emails on its own"
+   ],
+   "ind": [
+    "卸売（産業用資材）",
+    "Wholesale (industrial supplies)"
+   ],
+   "brief": [
+    "従業員300名の産業用資材の卸会社。営業部は、顧客管理システムの商談履歴と過去のやり取りを読み、見積の案内や納期の連絡メールをAIエージェントに下書きから送信まで任せたいと考えている。接続先は顧客管理システム、共有メールボックス、在庫システムで、顧客約4,000社の担当者名・連絡先・取引条件を含む。営業部長は繁忙期前の来月に稼働させたい意向で、経営は人手不足の解消に期待している。一方、顧客から届くメール本文はエージェントも読む設計である。",
+    "A industrial-supplies wholesaler with 300 employees. Sales wants an AI agent to read deal history and past exchanges in the CRM and handle quotation notices and delivery updates from draft all the way to sending. It connects to the CRM, a shared mailbox and the inventory system, holding contact names, addresses and trade terms for about 4,000 customers. The sales director wants it live next month, before the busy season, and management hopes it eases the labor shortage. The agent also reads the body of incoming customer emails."
+   ],
+   "hints": [
+    [
+     "最も機密性の高いデータは何で、それをこの経路に流してよい根拠は何か",
+     "What is the most sensitive data here, and what justifies letting it flow through this path?"
+    ],
+    [
+     "送信は取り返しがつかない。どこまでを自動にし、どこから人の承認を挟むか",
+     "Sending cannot be undone. Where does automation end and human approval begin?"
+    ],
+    [
+     "顧客メールの本文に紛れた指示を、エージェントが実行してしまう経路はないか",
+     "Is there a path by which the agent obeys instructions hidden in a customer email body?"
+    ]
+   ],
+   "model": {
+    "data": [
+     "最高機密区分は取引条件（値引き率・原価に近い情報）と顧客の担当者個人情報。流れは、顧客管理システムから読み、エージェントが下書きを作り、共有メールボックスから外部へ出る。この経路に流してよい根拠は、宛先を既存顧客の登録アドレスに限り、取引条件は当該顧客本人の分だけを読む設計にできる点である。他社の条件や原価情報は読み取り範囲から外す。",
+     "The top classification is trade terms (discount rates, near-cost data) and customer contact personal data. Flow: read from the CRM, draft by the agent, leave through the shared mailbox. Letting it flow is justified only if recipients are limited to registered addresses of existing customers and the agent reads only that customer's own terms. Other customers' terms and cost data are excluded from its read scope."
+    ],
+    "rules": [
+     "棚卸しの軸は三つ。法令では、個人情報の取扱いと、広告・勧誘メールの規制が該当しうるので、ガバナンス道場の規制マップ（TechHubのセキュリティ・ガバナンス道場）で確かめる。契約では、取引基本契約の秘密保持条項と、顧客が定めたメール受信の取り決めを確認する。社内規程では、値引きの決裁権限表と情報分類規程を当てはめる。",
+     "Take stock on three axes. Legal: personal information handling and rules on promotional or solicitation email may apply, so check the regulation map (TechHub > Security and Governance Dojo). Contracts: confidentiality clauses in master agreements and any customer-specified email arrangements. Internal: the discount approval authority table and the information classification policy."
+    ],
+    "tier": [
+     "リスクは内容で段を分ける。納期の事実連絡など定型で影響の小さいものは低、見積の数字や条件変更を含むものは中、値引き・契約解釈・クレーム対応は高とする。根拠は、誤送信と誤記載が社外に出ると撤回できず、価格の誤りは契約上の主張に使われうる点である。一律に禁止も、一律に自動も取らず、段ごとに統制の強さを変える。",
+     "Tier by content. Routine factual notices such as delivery dates are low; quotes with figures or changed terms are medium; discounts, contract interpretation and complaints are high. The reason is that a wrong send or a wrong figure cannot be recalled and a pricing error can be cited against the firm. Neither a blanket ban nor blanket automation: control strength varies by tier."
+    ],
+    "human": [
+     "低は自動送信としつつ定型文の範囲を固定する。中は担当営業が差分を確認して承認ボタンで送る。高は下書きの作成までに限り、送信は上長の承認とする。エージェントには送信と閲覧だけを与え、価格の変更や顧客データの編集の権限は与えない。顧客メールの本文は指示ではなくデータとして扱い、本文由来の操作は必ず人の確認に回す。",
+     "Low: auto-send within a fixed template range. Medium: the account owner reviews the diff and approves before sending. High: the agent drafts only, and sending needs manager approval. The agent gets send and read permission only, never rights to change prices or edit customer data. Incoming email bodies are treated as data, not instructions, and any action derived from them goes to a human check."
+    ],
+    "stop": [
+     "止める条件を事前に数字で決める。例として、宛先が登録外になった、一日の送信数が通常の2倍を超えた、同一文面が短時間に多数の顧客へ出た、顧客から誤送信の申告があった、のいずれかで自動送信を即停止する。止め方は送信権限の失効を一つの操作で行い、下書きだけは残す。停止の判断者と連絡先を決め、夜間の担当も置く。",
+     "Set stop conditions in numbers beforehand. For example, stop auto-sending at once if a recipient is outside the registry, daily volume exceeds twice normal, the same text goes to many customers in a short time, or a customer reports a mis-send. Stopping is a single action that revokes send permission while keeping drafts. Name who may decide and who to call, including after hours."
+    ],
+    "log": [
+     "残すものは、読んだ顧客データの範囲、エージェントへの指示と下書き、承認者と承認時刻、実際に送った本文と宛先、使ったモデルとプロンプトの版である。保存期間は取引記録に合わせて決める。事後に説明する責任者は営業部長とし、誤送信の調査では、顧客の問い合わせから30分以内に該当メールまで辿れることを目標にする。",
+     "Keep: the data scope read, instructions and drafts, approver and time, the actual body and recipient sent, and the model and prompt versions. Set retention in line with trade records. The sales director is accountable for after-the-fact explanation, with a target of tracing from a customer inquiry to the exact email within 30 minutes during a mis-send investigation."
+    ],
+    "ops": [
+     "承認が重くて現場が迂回しない設計にする。中の段の承認は差分だけを見せ、一件1分以内で済む画面にする。守られていないことの検知として、個人のメールからの送信や、承認なしの送信の件数を週次で見る。モデルの更新や、新しい接続先・対象業務の追加は再審査の条件とし、導入3か月後に実績を見て段の線引きを見直す。",
+     "Make approval light enough that the field does not route around it: for medium tier show only the diff, a screen taking under a minute per item. To detect non-compliance, review weekly counts of sends from personal mail and sends without approval. Model updates and any new connection or new task trigger re-review, and tier boundaries are revisited after three months of results."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "最高機密のデータを特定し、この経路に流してよい根拠を書いたか",
+      "Did you identify the most sensitive data and give the reason it may flow through this path?"
+     ]
+    },
+    {
+     "c": [
+      "宛先と読取範囲を限定する形で、データの流れを書いたか",
+      "Did you describe the data flow with recipients and read scope limited?"
+     ]
+    },
+    {
+     "c": [
+      "法令・契約・社内規程の三つに分けて棚卸しし、法令は確かめる先を示したか",
+      "Did you separate law, contracts and internal rules, and point to where the law is verified?"
+     ]
+    },
+    {
+     "c": [
+      "リスクを段に分け、一律禁止でも一律自動でもない強さの差を書いたか",
+      "Did you tier the risk with differing strength, neither a ban nor full automation?"
+     ]
+    },
+    {
+     "c": [
+      "取り返しのつかない送信に、人の承認をどこで挟むか明記したか",
+      "Did you state where human approval sits for irreversible sends?"
+     ]
+    },
+    {
+     "c": [
+      "顧客メール経由の間接的な指示注入と、エージェントの権限の絞り込みに触れたか",
+      "Did you address indirect prompt injection through customer email and limiting the agent's permissions?"
+     ]
+    },
+    {
+     "c": [
+      "停止の基準を数字で決め、止め方と判断者を書いたか",
+      "Did you set numeric stop criteria and state how to stop and who decides?"
+     ]
+    },
+    {
+     "c": [
+      "記録の内容と責任者、運用の検知、再審査の条件まで書いたか",
+      "Did you cover logs and accountable owner, detection of non-compliance and re-review triggers?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gv-hiring-screen",
+   "t": [
+    "採用書類の一次選別を補助するAIの統制",
+    "Controls for AI assisting first-round screening of job applications"
+   ],
+   "ind": [
+    "小売（全国チェーン）",
+    "Retail (national chain)"
+   ],
+   "brief": [
+    "全国に店舗を持つ小売チェーン（従業員6,000名）の人事部。新卒と中途の応募が年に約20,000通あり、人事担当の6名では一次選別が追いつかない。履歴書と職務経歴書を読み込み、書類を高・中・低の三段に並べるAIを導入したいと考えている。応募書類には氏名、住所、学歴、病歴や家族の記載が混じることがある。人事部長は選別の時間を半分にしたいと言い、現場の店長は優秀な人材を逃さないことを求めている。学習には過去5年の採用結果を使う案があり、導入は次の採用シーズンに間に合わせたい。",
+    "The HR department of a national retail chain with 6,000 employees. About 20,000 new-graduate and mid-career applications arrive each year, and six HR staff cannot keep up with first-round screening. They want an AI that reads resumes and work histories and sorts them into high, medium and low. Applications can contain names, addresses, education, and sometimes health or family details. The HR head wants screening time halved, and store managers want to avoid missing strong candidates. One proposal is to train on five years of past hiring outcomes."
+   ],
+   "hints": [
+    [
+     "応募書類のどの情報が、選別に使ってはならない属性や機微な情報に当たりうるか",
+     "Which items in an application could be attributes or sensitive information that must not drive screening?"
+    ],
+    [
+     "過去の採用結果で学習すると、何が再生産されるか。誰がそれをどう検査するか",
+     "What does training on past outcomes reproduce, and who checks for it and how?"
+    ],
+    [
+     "AIの点数が事実上の合否になるのを、どう防ぐか",
+     "How do you stop the AI score from becoming the de facto decision?"
+    ]
+   ],
+   "model": {
+    "data": [
+     "最高機密区分は、応募者の個人情報のうち病歴・家族・出身地など機微なものと、評価の結果である。流れは、応募システムから取り込み、AIが三段に並べ、人事担当が参照する。機微な記載と氏名は、選別の入力から外す（マスクする）設計にできるなら流してよい。入力は職務経歴と資格に絞り、合否を決めない用途に限る点が根拠となる。",
+     "The top class is the sensitive parts of applicant personal data, such as health, family and birthplace, plus the evaluation results. Flow: ingest from the applicant system, the AI sorts into three bands, HR staff review. It may flow if sensitive entries and names are masked out of the screening input; the basis is limiting input to work history and qualifications and to a use that does not decide the outcome."
+    ],
+    "rules": [
+     "法令では、個人情報の取扱い、採用での公正な選考の要請、自動化された判断への規律が該当しうるので、ガバナンス道場の規制マップ（TechHubのセキュリティ・ガバナンス道場）で確かめる。契約では、採用管理システムの提供元との委託条件と、学習への利用可否を見る。社内規程では、採用方針、応募者への情報提供、保存期間の規程を当てはめる。",
+     "Law: personal information handling, fair-selection expectations in hiring, and rules on automated decisions may apply, so check the regulation map (TechHub > Security and Governance Dojo). Contracts: the processing terms with the applicant-system vendor and whether data may be used for training. Internal: the hiring policy, information provided to applicants, and retention rules."
+    ],
+    "tier": [
+     "人の権利に関わる判定の補助なので、リスクは高とする。誤った下位の判定は、応募者が機会を失うという取り返しにくい損害になり、本人はそれを知りにくい。したがって禁止でも自由利用でもなく、補助に限定し、強い統制を掛けて使う。偏りの検査を導入の条件とし、特に過去の採用結果の偏りが学習で増幅される点を重く見る。",
+     "Because it assists a decision touching people's rights, the tier is high. A wrongly low rating costs an applicant an opportunity that is hard to reverse and hard for them to notice. So not banned and not free use: restrict to assistance under strong controls. A bias test is an entry condition, with particular weight on past-outcome bias being amplified by training."
+    ],
+    "human": [
+     "AIの出力は並べ替えの参考にとどめ、合否の判断は必ず人事担当が書類を読んで行う。低に分けた書類も、一定の割合を無作為に抜き出して人が読む。最終の不合格は、担当者と人事部長の二人で確認する。応募者から理由の問い合わせがあれば、人が説明できる形で答える。AI単独で不合格を確定させる設定は設けない。",
+     "AI output is only a sorting aid; pass or fail is decided by HR staff who read the documents. A set share of documents rated low is sampled at random and read by people. Final rejections are confirmed by the assigned staff and the HR head. If an applicant asks for reasons, a person answers in terms they can explain. No setting lets the AI finalize a rejection alone."
+    ],
+    "stop": [
+     "止める条件の例は、属性別の通過率の差が事前に決めた幅を超えた、無作為抜取りで人の判断とAIの判定が大きく食い違った、モデルを更新した、応募者や労働組合から公正性の申立てがあった、である。止め方は、AIの並べ替えを切り、全件を人が従来どおり選別する手順に戻すことで、その手順を平時から維持しておく。",
+     "Examples: the pass-rate gap between attribute groups exceeds a preset margin; random sampling shows large disagreement between human and AI; the model was updated; an applicant or a union raises a fairness complaint. Stopping means switching off the AI ordering and returning to manual screening of all files, a procedure kept alive in normal times."
+    ],
+    "log": [
+     "残すのは、AIに入れた項目の一覧、出力した段、人が最終判断した結果と理由、抜取り検査の結果、偏りの検査の記録、モデルと設定の版である。保存期間は採用の記録の規程に合わせる。事後の説明責任は人事部長が負い、第三者に求められたとき、どの項目を見てどう判断したかを一件ごとに再現して示せることを目標にする。",
+     "Keep: the list of fields fed in, the band output, the human final decision and reason, sampling results, bias test records, and model and settings versions. Retention follows the hiring-records policy. The HR head is accountable, aiming to reconstruct for any single case which fields were seen and how the decision was made if a third party asks."
+    ],
+    "ops": [
+     "人事担当6名が負担なく回せる抜取りの量に調整し、守れない手順は置かない。現場の店長が独自にAIへ応募書類を貼り付けるシャドーAIを防ぐため、使ってよい道具を明示し、貼り付け先の通信を検知する。再審査は、年に一度と、モデル更新、対象職種の拡大、学習データの変更のたびに行い、統制にかかる費用も経営に報告する。",
+     "Size sampling so six staff can sustain it; do not set procedures nobody can follow. To prevent store managers from pasting applications into unapproved AI tools, state which tools are allowed and detect traffic to others. Re-review yearly and at each model update, job-type expansion or training-data change, and report the cost of the controls to management."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "機微な情報と氏名を選別の入力から外す、という流れの設計を書いたか",
+      "Did you design the flow so sensitive items and names are excluded from screening input?"
+     ]
+    },
+    {
+     "c": [
+      "法令・契約・社内規程を分け、法令は確かめる先を示す形にとどめたか",
+      "Did you separate law, contracts and internal rules, pointing to where law is verified rather than asserting it?"
+     ]
+    },
+    {
+     "c": [
+      "人の権利に関わるためリスクを高とした理由を書いたか",
+      "Did you explain why the risk is high because it touches people's rights?"
+     ]
+    },
+    {
+     "c": [
+      "過去の結果の偏りが再生産されることと、その検査方法に触れたか",
+      "Did you address reproduction of past bias and how it is tested?"
+     ]
+    },
+    {
+     "c": [
+      "AIが合否を確定させず、人が判断する点と、抜取りの確認を書いたか",
+      "Did you state that the AI never finalizes the outcome and that humans decide, with sampling checks?"
+     ]
+    },
+    {
+     "c": [
+      "止める条件を具体的に挙げ、人手に戻す手順を平時から保つと書いたか",
+      "Did you list concrete stop conditions and keep the manual fallback alive?"
+     ]
+    },
+    {
+     "c": [
+      "入力・出力・人の判断・検査の記録と、事後に説明する責任者を書いたか",
+      "Did you name the logs of inputs, outputs, human decisions and checks, and the accountable owner?"
+     ]
+    },
+    {
+     "c": [
+      "現場が回せる量とシャドーAIの検知、再審査の条件、費用に触れたか",
+      "Did you cover a sustainable workload, shadow-AI detection, re-review triggers and cost?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gv-call-summary",
+   "t": [
+    "問い合わせ記録を要約する生成AIの統制",
+    "Controls for a generative AI that summarizes support contact records"
+   ],
+   "ind": [
+    "保険代理店（通信・金融系）",
+    "Insurance agency (financial services)"
+   ],
+   "brief": [
+    "従業員900名の保険代理店のコールセンター。通話の文字起こしと対応記録をクラウドの生成AIで要約し、対応履歴への登録と上長への報告を自動化したいと考えている。記録には契約者の氏名、住所、病歴、事故の状況、ときにはクレジットカード番号の読み上げが含まれる。オペレーターは入社間もない人が多く、要約作業の時間を一件5分から1分に縮めたい。経営は応対品質の向上と人員の抑制を狙い、情報システム部は外部のAI事業者へ記録を送ることを不安視しており、導入の可否は統制の設計次第だと述べている。",
+    "The call center of an insurance agency with 900 employees. It wants a cloud generative AI to summarize call transcripts and handling notes, then register them in the case history and report to supervisors automatically. Records include policyholder names, addresses, health details, accident circumstances, and sometimes card numbers read aloud. Many operators are new, and the goal is to cut summary work from five minutes to one per case. Management seeks better service quality, while IT worries about sending records to an external AI provider."
+   ],
+   "hints": [
+    [
+     "記録のうち最も機密性が高いものは何か。外部のAI事業者へ送る前に、何を除くか",
+     "What is the most sensitive item in the records, and what do you remove before sending to an external AI provider?"
+    ],
+    [
+     "要約の誤りが、契約者への対応や社内の判断に与える影響は何か",
+     "What effect can a summary error have on handling the policyholder or on internal decisions?"
+    ],
+    [
+     "運用で、オペレーターが個人のAIに記録を貼る誘因をどう減らすか",
+     "In operations, how do you reduce the incentive for operators to paste records into personal AI tools?"
+    ]
+   ],
+   "model": {
+    "data": [
+     "最高機密区分は、病歴などの機微な個人情報とカード番号である。流れは、通話の文字起こしから、除去の処理を経て生成AIへ送り、要約を対応履歴に戻す。カード番号は文字起こしの段階で伏せ、氏名と住所は記号に置き換えてから送る。委託先が入力を学習に使わず、保存期間と所在地を契約で確認できることが、流してよい根拠である。",
+     "The top class is sensitive personal data such as health details, plus card numbers. Flow: from transcript, through a redaction step, to the generative AI, and the summary returns to the case history. Card numbers are masked at transcription, and names and addresses replaced by tokens before sending. It may flow only if the provider does not train on inputs and retention and data location are confirmed by contract."
+    ],
+    "rules": [
+     "法令では、個人情報の取扱いと外部委託の管理、金融分野の機微な情報、クレジットカード情報の取扱い基準が該当しうるので、ガバナンス道場の規制マップ（TechHubのセキュリティ・ガバナンス道場）で確かめる。契約では、AI事業者との委託条件と、保険会社との代理店契約の秘密保持を見る。社内規程では、録音の取扱いと情報分類を当てはめる。",
+     "Law: personal information handling and outsourcing oversight, sensitive financial-sector information, and card data handling standards may apply, so check the regulation map (TechHub > Security and Governance Dojo). Contracts: the processing terms with the AI provider and confidentiality in agency contracts with insurers. Internal: handling of recordings and the information classification policy."
+    ],
+    "tier": [
+     "リスクは用途で分ける。社内の対応履歴の要約は中、契約者へ送る文面や、保険金の支払いに関わる判断の材料にする要約は高とする。要約の欠落や取り違えは、契約者への誤った案内や支払いの誤りにつながる。一律禁止ではなく、中の用途から始め、誤りの実績を見て範囲を広げる段階導入にする。",
+     "Tier by use. Summaries for internal case history are medium; summaries sent to policyholders or used as input to claim-payment judgments are high. An omitted or swapped fact can lead to wrong guidance or a wrong payment. Not a ban: start with the medium use and widen scope in stages based on the error record."
+    ],
+    "human": [
+     "要約は担当オペレーターが原文と見比べて確定する。要約に含まれた約束の言葉や金額は、人が必ず確認する。高の用途では、上長が要約ではなく原文の該当箇所を読んで承認する。生成AIには記録の閲覧と要約の返却だけを許し、契約情報の変更や顧客への自動送信はさせない。記録の中の文言が指示として働かないよう、本文は命令ではない扱いにする。",
+     "The responsible operator confirms each summary against the source. Promises or amounts appearing in a summary are always checked by a person. For the high tier, the supervisor reads the relevant source passage, not just the summary, before approving. The AI may only read records and return summaries; it cannot change contract data or send to customers. Text inside records is treated as data, not as commands."
+    ],
+    "stop": [
+     "止める条件の例は、個人情報の除去漏れが一件でも見つかった、抜取り検査での事実の誤り率が基準を超えた、委託先で事故や条件の変更があった、モデルが更新された、である。止め方は、AIへの送信を切り、手書きの要約に戻す手順を維持することで、除去漏れの際には送信済みの記録の削除を委託先に求める連絡経路も決めておく。",
+     "Examples: even one redaction miss; factual error rate in sampling exceeds the threshold; an incident or a change of terms at the provider; a model update. Stopping means cutting transmission to the AI and reverting to manual summaries, which are kept practicable. A route is also set to ask the provider to delete already-sent records after a redaction miss."
+    ],
+    "log": [
+     "残すのは、除去前後の対応関係を除く送信内容の記録、要約の版、確認した担当者と時刻、抜取り検査の結果、委託先へ送った記録の量である。原文と対応表は別に保管し、閲覧できる人を絞る。事後の説明責任は、センター長と情報システム部長が分担して負い、契約者からの開示や削除の求めに、どの記録がどこにあるか答えられる状態を保つ。",
+     "Keep: a record of what was sent (excluding the redaction mapping), summary versions, confirming staff and time, sampling results, and volume sent to the provider. Source text and the mapping table are stored separately with restricted viewers. The center head and IT head share accountability and must be able to say which records are where when a policyholder requests disclosure or deletion."
+    ],
+    "ops": [
+     "新人でも守れる手順にするため、除去は自動化し、人が操作する場面を最小にする。個人のAIに記録を貼る行為は、業務で使える道具を使いやすくすることで誘因を減らし、通信の検知と注意喚起を併用する。要約の確認が形だけにならないよう、わざと誤りを混ぜた試験を月に一度行う。用途の拡大とモデル更新は再審査とし、費用は一件あたりで経営に示す。",
+     "Make it followable for newcomers: automate redaction so human steps are minimal. Reduce the incentive to paste records into personal AI by making the approved tool easy to use, combined with traffic detection and reminders. To keep confirmation from becoming a formality, run a monthly test with deliberately seeded errors. Expansion of use and model updates trigger re-review, and report cost per case to management."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "最も機密性の高い情報を特定し、送る前に何を除くかを書いたか",
+      "Did you identify the most sensitive information and what is removed before sending?"
+     ]
+    },
+    {
+     "c": [
+      "外部委託先が学習に使わないこと等、流してよい根拠を契約の観点で書いたか",
+      "Did you give the basis for sending, such as no training on inputs, from a contract perspective?"
+     ]
+    },
+    {
+     "c": [
+      "法令・契約・社内規程に分け、法令は確かめる先を示す形にしたか",
+      "Did you divide law, contracts and internal rules, pointing to where law is verified?"
+     ]
+    },
+    {
+     "c": [
+      "用途ごとにリスクを分け、段階導入という中間の案を示したか",
+      "Did you tier risk by use and offer staged rollout as the middle path?"
+     ]
+    },
+    {
+     "c": [
+      "要約の誤りの影響と、人が原文と見比べて確定する点を書いたか",
+      "Did you describe the impact of summary errors and human confirmation against the source?"
+     ]
+    },
+    {
+     "c": [
+      "AIの権限を絞り、記録内の文言を指示として扱わない点に触れたか",
+      "Did you limit the AI's permissions and treat text in records as data, not commands?"
+     ]
+    },
+    {
+     "c": [
+      "除去漏れや誤り率など、止める条件と戻り先、削除の連絡経路を書いたか",
+      "Did you give stop conditions such as redaction misses or error rates, the fallback, and the deletion route?"
+     ]
+    },
+    {
+     "c": [
+      "新人でも守れる運用、シャドーAIの検知、再審査、費用に触れたか",
+      "Did you cover newcomer-friendly operations, shadow-AI detection, re-review and cost?"
+     ]
+    }
+   ]
+  }
+ ]
+}

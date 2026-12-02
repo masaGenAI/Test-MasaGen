@@ -475,6 +475,7 @@ const TABS = [
   { id: "proposal", k: "tab_proposal" },
   { id: "salesdojo", k: "tab_salesdojo" },
   { id: "casework", k: "tab_casework" },
+  { id: "wdrill", k: "tab_wdrill" },
   { id: "livedojo", k: "tab_livedojo" },
   { id: "industry", k: "tab_industry" },
   { id: "agentshelf", k: "tab_agentshelf" },

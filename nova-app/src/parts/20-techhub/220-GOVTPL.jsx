@@ -1866,7 +1866,7 @@ function GafaHub() {
         {(() => {
           const NAV_G = [
             { g: ["基礎", "CORE"], col: C.gold, ids: ["strategy", "issues", "consult", "aistack", "tacit", "factbook", "checkcore"] },
-            { g: ["AX実務", "AX PRACTICE"], col: C.teal, ids: ["value", "assess", "toolbox", "xform", "bpr", "gfirm", "slalom", "sglobal", "proposal", "salesdojo", "casework", "livedojo", "industry", "agentshelf", "agi", "checkax"] },
+            { g: ["AX実務", "AX PRACTICE"], col: C.teal, ids: ["value", "assess", "toolbox", "xform", "bpr", "gfirm", "slalom", "sglobal", "proposal", "salesdojo", "casework", "wdrill", "livedojo", "industry", "agentshelf", "agi", "checkax"] },
             { g: ["道場・リサーチ", "DOJO & RESEARCH"], col: C.wine, ids: ["dojo", "architect", "archcase", "frontier", "govdojo", "itsec", "postmortem", "aiquality", "companies", "noteissues", "lexicon"] },
             { g: ["AIフォーサイト", "AI FORESIGHT"], col: C.fore, ids: ["fs_macro", "fs_market", "fs_client", "fs_craft", "fs_library", "fs_refresh", "fs_collection"] },
           ];
@@ -1926,6 +1926,7 @@ function GafaHub() {
         {tab === "proposal" && <TabProposal key={resetKey} />}
         {tab === "salesdojo" && <TabSalesDojo key={resetKey} />}
         {tab === "casework" && <TabCaseWork key={resetKey} />}
+        {tab === "wdrill" && <TabWDrill key={resetKey} />}
         {tab === "livedojo" && <LiveDealDojo key={resetKey} />}
         {tab === "agentshelf" && <TabAgentShelf key={resetKey} />}
         {tab === "industry" && <TabIndustry key={resetKey} />}

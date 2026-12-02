@@ -967,7 +967,7 @@ function CompetencyMap() {
   const { setJump } = useJump();
   const L = (x) => x[en ? 1 : 0];
   const dCol = { core: C.teal, ref: C.muted, opt: C.dim };
-  const go = (tab) => { if (tab === "strategy") { const el = document.getElementById("th-positioning"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; } setJump({ tab }); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { /* 何もしない */ } };
+  const go = (tab, x) => { if (tab === "strategy") { const el = document.getElementById("th-positioning"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; } setJump(x ? { tab, wdrill: x } : { tab }); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { /* 何もしない */ } };
   return (
     <div>
       <div style={{ fontSize: 12, color: C.muted, lineHeight: 1.75, marginBottom: 10 }}>
@@ -990,7 +990,7 @@ function CompetencyMap() {
                   <div style={{ fontSize: 10.5, fontWeight: 700, color: dCol[d], letterSpacing: ".04em", marginBottom: 3 }}>{L(COMP_DEPTH[d])}</div>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
                     {ps.map((p) => (
-                      <button key={p.tab + p.m} type="button" className="gh-btn" onClick={() => go(p.tab)} title={L(p.n)}
+                      <button key={p.tab + p.m + (p.x || "")} type="button" className="gh-btn" onClick={() => go(p.tab, p.x)} title={L(p.n)}
                         style={{ fontSize: 11.5, padding: "4px 9px", borderRadius: 8, border: `1px solid ${d === "core" ? C.teal : C.line}`, background: "transparent", color: d === "core" ? C.text : C.muted, cursor: "pointer", textAlign: "left", lineHeight: 1.5 }}>
                         <b style={{ fontWeight: 700 }}>{p.tab === "strategy" ? (en ? "This page" : "このページ") : t(lang, "tab_" + p.tab)}</b>
                         <span style={{ color: C.dim }}> · {L(COMP_MODE[p.m])} · {L(p.n)}</span>

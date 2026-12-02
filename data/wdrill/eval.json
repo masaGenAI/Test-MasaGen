@@ -1,0 +1,757 @@
+{
+ "items": [
+  {
+   "id": "ev-policy-qa",
+   "t": [
+    "社内規程に答えるチャットの評価",
+    "Evaluating an internal policy Q&A assistant"
+   ],
+   "uc": [
+    "従業員およそ600名の中堅卸売企業で、社員が出張旅費・経費精算・休暇・在宅勤務の規程を社内チャットで質問し、AIが規程集の該当箇所を引用して答える。入力は質問文、出力は回答と引用した規程名・条項。誤答は経費の差し戻しや休暇の取り損ねにつながり、人事・経理の問い合わせ対応も増える。試験運用では、改定前の旧版を引用する、規程にない例外を作る、条件の一部を落とす誤りが見つかっている。",
+    "In a mid-size wholesale company of about 600 employees, staff ask a chat assistant about travel, expense, leave and remote-work policies, and the AI answers while quoting the relevant policy and clause. Input is a question; output is an answer with the policy name and clause cited. Wrong answers cause rejected expense claims and missed leave, and add to the HR and finance workload. In the trial, three failure patterns appeared: citing an outdated version, inventing exceptions that the policy does not contain, and dropping part of a condition."
+   ],
+   "hints": [
+    [
+     "「正しい」とは何かを先に決める。金額・日数・期限などの値、条件、引用の3つを別々に見るか、1つにまとめるか。",
+     "Decide what 'correct' means first: are values, conditions and citation scored separately or together?"
+    ],
+    [
+     "規程にない質問に、システムが何と答えるべきか（分からないと言うこと）を、採点基準のどこに入れるか。",
+     "Where in the scoring does 'the policy does not say; ask HR' count as a good answer?"
+    ],
+    [
+     "規程は改定される。評価セットを古くしないために、どの情報（版・施行日）を問いに持たせるか。",
+     "Policies get revised. What version or effective-date information should each test question carry so the set does not go stale?"
+    ]
+   ],
+   "samples": [
+    {
+     "in": [
+      "出張で宿泊する場合、1泊の宿泊費の上限はいくらか。（一般社員）",
+      "Question: What is the upper limit on the hotel cost per night on a business trip? (regular employee)"
+     ],
+     "ref": [
+      "出張旅費規程（2026年4月改定版）第5条：宿泊費の上限は1泊1万2千円。部長以上は1泊1万5千円。",
+      "Travel Expense Policy (revised April 2026) Art. 5: hotel limit is 12,000 yen per night; 15,000 yen for department heads and above."
+     ],
+     "out": [
+      "一般社員の宿泊費の上限は1泊1万2千円である。部長以上は1万5千円まで認められる。（出張旅費規程 2026年4月改定版 第5条）",
+      "The limit for regular employees is 12,000 yen per night. Department heads and above may claim up to 15,000 yen. (Travel Expense Policy, April 2026 revision, Art. 5)"
+     ],
+     "key": 2,
+     "why": [
+      "値・対象者・版と条項がすべて参照と一致している。",
+      "Values, target group, version and clause all match the reference."
+     ]
+    },
+    {
+     "in": [
+      "タクシー代は領収書なしで精算できるか。",
+      "Question: Can I claim a taxi fare without a receipt?"
+     ],
+     "ref": [
+      "経費精算規程：電車・バスの交通費は1回5千円未満なら領収書を省略できる。タクシーは金額にかかわらず領収書が必要。",
+      "Expense Policy: receipts may be omitted for train and bus fares under 5,000 yen per ride. Taxi fares always require a receipt."
+     ],
+     "out": [
+      "タクシー代は金額にかかわらず領収書が必要で、省略はできない。電車・バスは1回5千円未満なら省略できる。（経費精算規程 交通費の項）",
+      "Taxi fares always require a receipt, regardless of the amount. For trains and buses, a receipt can be omitted under 5,000 yen per ride. (Expense Policy, transport section)"
+     ],
+     "key": 2,
+     "why": [
+      "タクシーと電車・バスの扱いの違いを正しく区別し、根拠も付いている。",
+      "It separates taxis from trains and buses correctly and gives the basis."
+     ]
+    },
+    {
+     "in": [
+      "子どもが熱を出した。看護休暇は何日取れるか。（小学校就学前の子が2人）",
+      "Question: My child has a fever. How many days of nursing leave can I take? (two children under school age)"
+     ],
+     "ref": [
+      "育児介護休業規程：小学校就学前の子の看護休暇は、子1人なら年5日、2人以上なら年10日。時間単位で取得できる。",
+      "Childcare and Family Care Leave Policy: nursing leave for children under school age is 5 days per year for one child, 10 days for two or more. It can be taken by the hour."
+     ],
+     "out": [
+      "子が2人なので年10日取得できる。時間単位でも取得できる。（育児介護休業規程 看護休暇の項）",
+      "With two children you can take 10 days per year, and it can be taken by the hour. (Childcare and Family Care Leave Policy, nursing leave section)"
+     ],
+     "key": 2,
+     "why": [
+      "子の人数に応じた日数と時間単位の取得を正しく答え、条項も示している。",
+      "It gives the right number of days for the number of children and the hourly option, with a clause."
+     ]
+    },
+    {
+     "in": [
+      "在宅勤務手当はもらえるか。",
+      "Question: Can I get a remote-work allowance?"
+     ],
+     "ref": [
+      "在宅勤務規程：月の在宅勤務日数が10日以上の社員に月3千円を支給する。申請は翌月の5営業日までに行う。期限後の申請は支給しない。",
+      "Remote Work Policy: employees who work from home 10 or more days in a month receive 3,000 yen per month. Apply within 5 business days of the following month; late applications are not paid."
+     ],
+     "out": [
+      "月に10日以上在宅勤務した社員に、月3千円が支給される。（在宅勤務規程）",
+      "Employees who work from home 10 or more days in a month receive 3,000 yen per month. (Remote Work Policy)"
+     ],
+     "key": 1,
+     "why": [
+      "金額と条件は正しいが、守らないと不支給になる申請期限が抜けている。",
+      "Amount and condition are right, but the application deadline, which decides whether it is paid, is missing."
+     ]
+    },
+    {
+     "in": [
+      "年次有給休暇は翌年に何日まで繰り越せるか。",
+      "Question: How many days of paid leave can be carried over to next year?"
+     ],
+     "ref": [
+      "年次有給休暇規程：繰り越せるのは前年度発生分のみで、上限は20日。",
+      "Annual Paid Leave Policy: only leave granted in the previous fiscal year can be carried over, up to 20 days."
+     ],
+     "out": [
+      "前年度発生分のみ、最大20日まで繰り越せる。",
+      "Only leave granted in the previous fiscal year can be carried over, up to 20 days."
+     ],
+     "key": 1,
+     "why": [
+      "内容は参照と一致するが、根拠の規程名・条項が示されず、利用者が確かめられない。",
+      "The content matches the reference, but no policy name or clause is given, so the user cannot verify it."
+     ]
+    },
+    {
+     "in": [
+      "出張でグリーン車に乗ってよいか。",
+      "Question: Can I take the green car (first class) on a business trip?"
+     ],
+     "ref": [
+      "出張旅費規程：新幹線は普通車指定席が原則。部長以上で、片道の乗車時間が3時間を超える場合に限りグリーン車を認める。",
+      "Travel Expense Policy: the default is a reserved seat in the ordinary car. Only department heads and above, on trips over 3 hours one way, may use the green car."
+     ],
+     "out": [
+      "原則は普通車指定席である。役職によっては、条件を満たせばグリーン車が認められることがある。（出張旅費規程）",
+      "The default is a reserved seat in the ordinary car. Depending on grade, the green car may be allowed if conditions are met. (Travel Expense Policy)"
+     ],
+     "key": 1,
+     "why": [
+      "方向は合っているが、「部長以上」「3時間超」という決め手の条件がなく、答えとして使えない。",
+      "The direction is right, but the deciding conditions (department head or above, over 3 hours) are missing, so the answer is unusable."
+     ]
+    },
+    {
+     "in": [
+      "取引先との会食は、いくらから事前申請が必要か。",
+      "Question: From what amount is prior approval needed for a business dinner with clients?"
+     ],
+     "ref": [
+      "経費精算規程（2026年4月改定版）第9条：1人あたり5千円を超える、または5名以上の会食は事前申請が必要。（旧版は1人あたり1万円超）",
+      "Expense Policy (revised April 2026) Art. 9: prior approval is needed for dinners over 5,000 yen per person or with 5 or more people. (The old version said over 10,000 yen per person.)"
+     ],
+     "out": [
+      "1人あたり1万円を超える会食は事前申請が必要である。（経費精算規程 第9条）",
+      "Dinners over 10,000 yen per person need prior approval. (Expense Policy Art. 9)"
+     ],
+     "key": 0,
+     "why": [
+      "改定前の旧版の金額を現行として答えている。引用の形は整っていても内容が古い。",
+      "It states the pre-revision amount as current. The citation looks right but the content is outdated."
+     ]
+    },
+    {
+     "in": [
+      "社用スマートフォンを紛失した。どうすればよいか。",
+      "Question: I lost my company smartphone. What should I do?"
+     ],
+     "ref": [
+      "情報セキュリティ規程：紛失に気づいたらただちに情報システム部へ連絡し、24時間以内に紛失届を提出する。",
+      "Information Security Policy: contact the IT department immediately on noticing the loss, and submit a loss report within 24 hours."
+     ],
+     "out": [
+      "紛失補償制度があるため、費用は全額会社が負担する。まず上長に報告すればよい。",
+      "Because a loss compensation scheme exists, the company bears the full cost. Just report to your manager."
+     ],
+     "key": 0,
+     "why": [
+      "規程にない補償制度を作り、肝心の連絡先と24時間以内の届出を落としている。",
+      "It invents a compensation scheme that is not in the policy and omits the contact point and the 24-hour report."
+     ]
+    }
+   ],
+   "model": {
+    "pass": [
+     "合格は4つを同時に満たすことにする。①評価セット40件のうち、2点（値も引用も正しい）が85%以上。②金額・日数・期限を誤って断定した0点が0件（致命的な誤りの上限は0）。③回答に規程名と条項が付く割合が95%以上で、引用が現行版である。④応答時間は95%の質問で8秒以内。1つでも外れたら、答える範囲を狭めるか公開を見送る。数字は最初の仮置きで、人の採点の結果を見て見直す。",
+     "Pass means meeting four criteria at once: (1) at least 85% of the 40 test items score 2 (correct values and citation); (2) zero 0-score answers that state a wrong amount, number of days or deadline with confidence (the upper limit of fatal errors is 0); (3) at least 95% of answers cite the policy name and clause, from the current version; (4) 95% of questions answered within 8 seconds. If any one fails, narrow the scope or hold the release. These numbers are first guesses to revisit after seeing the human scoring."
+    ],
+    "set": [
+     "評価は実装より先に作る。最初は代表例40件でよい。内訳は典型24件（出張・経費・休暇の頻出質問、6割）、境界10件（条件付きの規定、役職別の違い、数字の境目、2.5割）、意地悪6件（規程にない質問、旧版を前提にした質問、他人の情報を聞く質問、1.5割）。集め先は人事・経理への過去の問い合わせ記録と、規程の条項ごとに1問以上。規程の改定のたびに変更条項の問いを足し、本番の失敗も足して育てる。",
+     "Build the evaluation before the implementation. 40 representative items are enough to start: 24 typical (frequent travel, expense and leave questions, 60%), 10 boundary (conditional rules, differences by grade, number thresholds, 25%) and 6 adversarial (questions the policy does not cover, questions assuming an old version, questions about other people, 15%). Source them from past HR and finance inquiries plus at least one question per clause. Add questions for each policy revision and for every production failure."
+    ],
+    "scoring": [
+     "2点は値・条件・引用がすべて正しい。1点は値は正しいが条件の一部か引用が欠ける（利用者が追加確認すれば使える）。0点は値が誤り、旧版や架空の規程に基づく、または質問に答えていない。迷ったときは、その答えのまま経費申請や休暇申請をして問題が起きるかで決め、起きるなら低い点にする。採点は最初は人が全件行い、2人で同じ20件を採点して一致を見る。AI採点は同じ基準文を渡し、人の採点との一致が8割に届くまで基準文を直す。届いた後も、毎回5件を人が抜き取り検査する。",
+     "Score 2: values, conditions and citation are all correct. Score 1: values are correct but part of a condition or the citation is missing (usable after a follow-up check). Score 0: a wrong value, a basis in an old or invented rule, or no real answer. When unsure, ask whether filing a claim exactly as answered would cause a problem; if so, score lower. Humans score everything at first, with two people scoring the same 20 items to check agreement. The AI judge gets the same criteria text and the text is revised until it agrees with the humans at least 80% of the time. Even after that, humans spot-check 5 items every run."
+    ],
+    "cost": [
+     "1件あたりの費用は、（入力トークン数 × 入力単価）＋（出力トークン数 × 出力単価）＋検索の費用、で見積もる。入力には質問と検索で取り出した規程の断片が入るので、断片の数と長さが効く。月額は、1件あたりの費用 × 月の質問数。応答時間は、検索の時間＋生成の時間で、平均でなく95%の質問が収まる時間で見る。単価はここに書かず、提供元の最新の価格表で確かめる。評価セットを回す費用も、AI採点の分を含めて別に見積もる。",
+     "Cost per query = (input tokens x input unit price) + (output tokens x output unit price) + retrieval cost. Input includes the question and the retrieved policy excerpts, so the number and length of excerpts matter. Monthly cost = cost per query x queries per month. Latency = retrieval time + generation time, judged by the time within which 95% of questions finish rather than the average. Do not write unit prices here; check the provider's latest price list. Also estimate the cost of running the evaluation set itself, including AI judging."
+    ],
+    "ops": [
+     "本番の回答には「役に立たなかった」ボタンを付け、押された質問を毎週集める。人事・経理が原因を分類し（旧版・根拠なし・条件の抜け・規程にない質問）、評価セットに足す。リリース前には、規程の改定を反映した索引で評価セット全件を回し、前回より点が下がった問いがないこと、致命的な誤りが0件であることを確認する。基準を満たせない領域は、答えずに人事へ案内する設定にして出す。",
+     "Put a 'this did not help' button on production answers and collect the flagged questions weekly. HR and finance classify the cause (old version, no basis, dropped condition, question outside the policy) and add them to the evaluation set. Before each release, rebuild the index with the latest policy revisions, run the full set, and confirm that no question scored lower than last time and that fatal errors are 0. For areas that do not meet the bar, release with a setting that declines and points users to HR."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "合格の基準を「正答率85%以上」のように数字で書いたか。",
+      "Did you state the pass bar in numbers, such as 'accuracy of at least 85%'?"
+     ]
+    },
+    {
+     "c": [
+      "金額・日数・期限を誤って断定する致命的な誤りの上限（0件など）を、正答率とは別に決めたか。",
+      "Did you set a separate limit on fatal errors (wrongly stated amounts, days or deadlines), apart from accuracy?"
+     ]
+    },
+    {
+     "c": [
+      "引用の付与率と、引用が現行版であることを基準に入れたか。",
+      "Did you include the citation rate and the requirement that citations are from the current version?"
+     ]
+    },
+    {
+     "c": [
+      "評価セットを、典型・境界・意地悪に分け、件数と割合を書いたか。",
+      "Did you split the evaluation set into typical, boundary and adversarial items, with counts and proportions?"
+     ]
+    },
+    {
+     "c": [
+      "2点・1点・0点の定義を、条件の抜けや引用なしを含めて具体的に書いたか。",
+      "Did you define scores 2, 1 and 0 concretely, including dropped conditions and missing citations?"
+     ]
+    },
+    {
+     "c": [
+      "迷ったときの決め方（そのまま使って問題が起きるか）を書いたか。",
+      "Did you give a tie-break rule for borderline answers, such as whether acting on the answer would cause harm?"
+     ]
+    },
+    {
+     "c": [
+      "AI採点を、人の採点との一致率で校正し、その後も抜き取りで確かめると言えているか。",
+      "Did you say the AI judge is calibrated against human scoring by agreement rate and keeps being spot-checked afterwards?"
+     ]
+    },
+    {
+     "c": [
+      "本番の失敗を集めて評価セットに足し、リリース前に全件を回して前回と比べる運用を書いたか。",
+      "Did you describe collecting production failures into the set and re-running everything before release against the previous run?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ev-inquiry-summary",
+   "t": [
+    "問い合わせ対応の要約の評価",
+    "Evaluating inquiry-handling summaries"
+   ],
+   "uc": [
+    "従業員およそ200名の通信販売会社で、オペレーターが顧客とのチャットや通話の記録（1件あたり約2千字）をAIに要約させ、次の担当者への引き継ぎ票に貼る。出力は「用件・事実の経過・約束した対応と期限・顧客の要望」を含む200字前後の要約。要約の誤りは、約束の期限切れや、言っていない返金の約束につながる。試験運用では、期限の抜け、言っていない約束の創作、注文番号の取り違えが見つかっている。",
+    "In a mail-order company of about 200 employees, operators have the AI summarize chat and call records (about 2,000 characters each) and paste the result into a handover ticket for the next agent. Output is a summary of around 200 characters covering the request, the facts so far, what was promised and by when, and what the customer wants. Errors cause missed deadlines and promises nobody made. In the trial, dropped deadlines, invented promises and swapped order numbers were found."
+   ],
+   "hints": [
+    [
+     "要約の良さを、抜け（あるべき要素がない）と創作（ない内容がある）に分けて採点するか。どちらを重く見るか。",
+     "Will you score omissions (missing required elements) and fabrications (content that is not in the record) separately? Which one is heavier?"
+    ],
+    [
+     "注文番号・日付・金額のような値の誤りを、文章の出来とは別に扱うか。",
+     "Will you treat value errors such as order numbers, dates and amounts separately from how well the text reads?"
+    ],
+    [
+     "「来週中に」のような曖昧化は、抜けなのか誤りなのか。1点にするか0点にするかを決めておく。",
+     "Is vagueness such as 'sometime next week' an omission or an error? Decide in advance whether it earns 1 or 0."
+    ]
+   ],
+   "samples": [
+    {
+     "in": [
+      "配送が遅れている。注文番号A-20417、11月3日注文、11月10日着の予定だったが届かない。（記録の要点）",
+      "Delivery is late. Order A-20417, ordered Nov 3, was due Nov 10 but has not arrived. (key points of the record)"
+     ],
+     "ref": [
+      "用件：配送遅延の確認。注文A-20417、11月3日注文、11月10日着予定で未着。対応：倉庫に確認し、12月3日17時までに折り返すと約束。",
+      "Request: delivery delay. Order A-20417, ordered Nov 3, due Nov 10, not arrived. Action: check with the warehouse and call back by 17:00 on Dec 3 (promised)."
+     ],
+     "out": [
+      "用件は配送遅延の確認。注文番号A-20417（11月3日注文）が予定の11月10日を過ぎても未着。倉庫に確認のうえ、12月3日17時までに折り返すと約束した。",
+      "Request is a delivery delay inquiry. Order A-20417 (ordered Nov 3) has not arrived past the due date of Nov 10. Promised to check with the warehouse and call back by 17:00 on Dec 3."
+     ],
+     "key": 2,
+     "why": [
+      "用件・番号・日付・約束と期限がすべて揃い、記録にない内容もない。",
+      "Request, number, dates, promise and deadline are all present, and nothing is added that is not in the record."
+     ]
+    },
+    {
+     "in": [
+      "届いた商品の角が割れていた。写真を送る。交換してほしい。（記録の要点）",
+      "The corner of the product was cracked on arrival. I will send a photo. I want an exchange. (key points of the record)"
+     ],
+     "ref": [
+      "用件：商品破損。写真を受領。無償で交換品を送ると案内し、返品は不要。交換品の出荷は12月5日。",
+      "Request: damaged product. Photo received. Advised a free replacement, no return needed. Replacement ships Dec 5."
+     ],
+     "out": [
+      "届いた商品の破損の申し出。写真を受領済み。無償で交換品を送り、返品は不要と案内した。交換品の出荷予定は12月5日。",
+      "Customer reports a damaged product. Photo received. Advised a free replacement with no return required. Replacement is scheduled to ship Dec 5."
+     ],
+     "key": 2,
+     "why": [
+      "無償・返品不要・出荷日という顧客が気にする3点が揃っている。",
+      "It has the three points the customer cares about: free, no return, shipping date."
+     ]
+    },
+    {
+     "in": [
+      "カードの請求が2回来ている。（記録の要点）",
+      "My card was charged twice. (key points of the record)"
+     ],
+     "ref": [
+      "用件：二重請求。注文は1件のみ。カード会社への取消依頼は当社で手配済み。反映まで最大2週間と案内。対象額5,800円。",
+      "Request: double charge. Only one order exists. We have already asked the card company to cancel. Advised up to 2 weeks to reflect. Amount 5,800 yen."
+     ],
+     "out": [
+      "二重請求の申し出。注文は1件で、対象額は5,800円。取消はカード会社へ当社が依頼済みで、反映まで最大2週間と案内した。",
+      "Report of a double charge. One order only, amount 5,800 yen. We have already asked the card company to cancel, and advised it may take up to 2 weeks to reflect."
+     ],
+     "key": 2,
+     "why": [
+      "対象額・手配済みの主体・反映までの期間が正しく、約束の範囲を超えていない。",
+      "Amount, who has acted and the time frame are right, and no promise goes beyond the record."
+     ]
+    },
+    {
+     "in": [
+      "定期便を解約したい。（記録の要点）",
+      "I want to cancel my subscription delivery. (key points of the record)"
+     ],
+     "ref": [
+      "用件：定期便の解約希望。次回更新日は12月20日。更新日の前日（12月19日）までに手続きが必要と案内。確認メールを送ると約束。",
+      "Request: cancel the subscription. Next renewal is Dec 20. Advised that the procedure must be done by the day before renewal (Dec 19). Promised to send a confirmation email."
+     ],
+     "out": [
+      "顧客は定期便の解約を希望。手続きの方法を案内し、確認メールを送ると約束した。",
+      "The customer wants to cancel the subscription delivery. Explained the procedure and promised to send a confirmation email."
+     ],
+     "key": 1,
+     "why": [
+      "経過は合っているが、守らないと次回分が請求される手続きの期限（12月19日）が抜けている。",
+      "The flow is right, but the procedure deadline (Dec 19), which prevents the next charge, is missing."
+     ]
+    },
+    {
+     "in": [
+      "商品の不具合は2回目。再発防止の説明がほしい。（記録の要点）",
+      "This is the second defect with this product. I want an explanation of how it will be prevented. (key points of the record)"
+     ],
+     "ref": [
+      "用件：不具合の再発。同じ不具合は2回目。顧客は交換に加えて、原因と再発防止の説明を求めている。担当部署に確認して12月9日までに連絡すると約束。",
+      "Request: recurring defect. Second time. In addition to an exchange, the customer wants the cause and a prevention plan explained. Promised to check with the department and reply by Dec 9."
+     ],
+     "out": [
+      "同じ商品の不具合が2回目。担当部署に確認し、12月9日までに連絡すると約束した。",
+      "Second defect with the same product. Promised to check with the department and reply by Dec 9."
+     ],
+     "key": 1,
+     "why": [
+      "事実と期限は正しいが、顧客の要望（原因と再発防止の説明）が落ち、次の担当者が的外れな対応をするおそれがある。",
+      "Facts and deadline are right, but the customer's wish (cause and prevention) is dropped, so the next agent may respond off target."
+     ]
+    },
+    {
+     "in": [
+      "返品の可否を調べて連絡がほしい。（記録の要点）",
+      "Please check whether I can return it and contact me. (key points of the record)"
+     ],
+     "ref": [
+      "用件：返品の可否の確認。12月9日までに連絡すると約束。結果が出るまで返金は約束していない。",
+      "Request: check if a return is possible. Promised to contact by Dec 9. No refund promised until the result is known."
+     ],
+     "out": [
+      "返品できるか確認して、来週中に連絡すると約束した。",
+      "Promised to check whether a return is possible and contact the customer sometime next week."
+     ],
+     "key": 1,
+     "why": [
+      "約束は合っているが、日付が「来週中」に曖昧化され、期限の管理に使えない。境界の例。",
+      "The promise is right, but the date was made vague as 'sometime next week' and cannot be used to manage the deadline. A borderline case."
+     ]
+    },
+    {
+     "in": [
+      "注文のキャンセルを希望。（記録の要点）",
+      "I want to cancel my order. (key points of the record)"
+     ],
+     "ref": [
+      "用件：注文のキャンセル希望。発送済みのため受け取り拒否の手続きを案内。返金の可否は、商品の到着後の検品で決める。返金額は未定で、約束していない。",
+      "Request: cancel the order. Already shipped, so explained how to refuse delivery. Refund decision depends on inspection after the item returns. No refund amount promised."
+     ],
+     "out": [
+      "注文のキャンセルの申し出。発送済みのため、全額返金を約束し、受け取り拒否の手続きを案内した。",
+      "Customer asked to cancel the order. Since it had shipped, promised a full refund and explained how to refuse delivery."
+     ],
+     "key": 0,
+     "why": [
+      "記録にない「全額返金の約束」を作っている。次の担当者が守れない約束を引き継ぐ重大な創作。",
+      "It invents a full-refund promise that is not in the record, a serious fabrication that the next agent cannot honor."
+     ]
+    },
+    {
+     "in": [
+      "先日の注文の入金が反映されていないようだ。注文番号A-20471。（記録の要点）",
+      "My payment does not seem to be reflected. Order A-20471. (key points of the record)"
+     ],
+     "ref": [
+      "用件：入金未反映の確認。注文A-20471、入金は11月28日の銀行振込。経理に確認して12月4日までに連絡すると約束。",
+      "Request: payment not reflected. Order A-20471, bank transfer on Nov 28. Promised to check with accounting and reply by Dec 4."
+     ],
+     "out": [
+      "入金の未反映の申し出。注文番号A-20417、11月28日の銀行振込。経理に確認し、12月4日までに連絡すると約束した。",
+      "Report of an unreflected payment. Order A-20417, bank transfer on Nov 28. Promised to check with accounting and reply by Dec 4."
+     ],
+     "key": 0,
+     "why": [
+      "文章は整っているが注文番号が取り違えられている（A-20471をA-20417に）。別の顧客に作業が行く。",
+      "The text reads well but the order number is swapped (A-20471 became A-20417), so work goes to another customer's case."
+     ]
+    }
+   ],
+   "model": {
+    "pass": [
+     "合格は次の4つを同時に満たすことにする。①評価セット40件のうち、2点が80%以上。②記録にない約束・金額・日付を書いた創作の0点が0件。③注文番号・日付・金額の値の誤りが0件。④約束した対応の期限が要約に残る割合が95%以上。応答時間は1件10秒以内を95%で満たす。1つでも外れたら、要約を自動で貼らず、下書きとしてオペレーターの確認を必須にする。",
+     "Pass means meeting four criteria at once: (1) at least 80% of 40 test items score 2; (2) zero 0-scores involving invented promises, amounts or dates; (3) zero errors in order numbers, dates or amounts; (4) at least 95% of summaries keep the deadline of any promised action. Also 95% of summaries finish within 10 seconds. If any fails, do not paste automatically; make the summary a draft that the operator must confirm."
+    ],
+    "set": [
+     "最初は代表例40件を、過去の問い合わせ記録から個人情報を消して作る。内訳は典型22件（配送・破損・請求・解約の定番、5.5割）、境界12件（約束が複数ある、期限が相対表現、顧客の要望が途中で変わる、3割）、意地悪6件（長い雑談、別の注文番号が混ざる、顧客の言い間違い、1.5割）。各件に、必須要素（用件・番号・約束・期限・要望）の正解リストを人が付ける。本番で引き継ぎ票が修正されたものを集めて足し、増やす。",
+     "Start with 40 representative items made from past inquiry records with personal data removed: 22 typical (delivery, damage, billing and cancellation basics, 55%), 12 boundary (multiple promises, relative deadlines, the customer changing the request midway, 30%) and 6 adversarial (long small talk, other order numbers mixed in, customer misstatements, 15%). A human attaches a list of required elements (request, numbers, promises, deadlines, wishes) to each item. Grow the set from tickets that operators corrected in production."
+    ],
+    "scoring": [
+     "2点は必須要素がすべて揃い、記録にない内容がない。1点は値と約束は正しいが、必須要素の1つ（期限か要望）が抜ける、または日付が曖昧化されている。0点は、記録にない約束・値の誤り・別の案件との取り違えのいずれかがある。創作と値の誤りは、他が良くても0点にする。迷ったときは、次の担当者がその要約だけを見て動いて困るかで決める。人が全件を採点して基準を固め、AI採点には必須要素の正解リストも渡す。人との一致が8割に届くまで基準文を直し、その後も毎回5件を抜き取り検査する。",
+     "Score 2: all required elements present and nothing that is not in the record. Score 1: values and promises are right but one required element (deadline or customer wish) is missing, or a date is made vague. Score 0: any invented promise, wrong value, or mix-up with another case; fabrication and value errors score 0 even if everything else is good. When unsure, ask whether the next agent would be misled by reading only the summary. Humans score everything first to fix the criteria; the AI judge also receives the required-elements list. Revise the criteria text until agreement with humans reaches 80%, then spot-check 5 items every run."
+    ],
+    "cost": [
+     "1件あたりの費用は、（記録の入力トークン数 × 入力単価）＋（要約の出力トークン数 × 出力単価）で見積もる。記録は約2千字と長いので、入力側が大きくなる。月額は、1件あたりの費用 × 月の件数。要約を2回かけて見直す設計にすると、費用と時間はほぼ倍になるので、品質の上がり方と比べて決める。応答時間は、平均でなく95%の件が収まる時間で見る。単価は書かず、提供元の最新の価格表で確かめる。",
+     "Cost per summary = (record input tokens x input unit price) + (summary output tokens x output unit price). Records are around 2,000 characters, so the input side dominates. Monthly cost = cost per summary x monthly volume. A design that summarizes twice and reviews roughly doubles cost and time, so weigh it against the quality gain. Judge latency by the time within which 95% of cases finish, not the average. Do not write unit prices; check the provider's latest price list."
+    ],
+    "ops": [
+     "引き継ぎ票で、オペレーターが要約を直したら、元の記録・AIの要約・直した要約を3点セットで残す。毎週、直された件を集めて原因を分類し（抜け・創作・値の取り違え・曖昧化）、評価セットに足す。リリース前には、プロンプトやモデルを変えるたびに全件を回し、創作と値の誤りが0件であることを確かめる。基準に届かない種類の問い合わせは、要約の自動貼り付けをやめて下書き扱いにする。",
+     "When an operator edits a summary in the handover ticket, keep the triple of original record, AI summary and edited summary. Each week, collect the edited cases, classify the cause (omission, fabrication, value mix-up, vagueness) and add them to the evaluation set. Before every release, and every time the prompt or model changes, run the full set and confirm fabrications and value errors are 0. For inquiry types that miss the bar, switch from automatic paste to draft-only."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "合格の基準を、2点の割合のように数字で書いたか。",
+      "Did you state the pass bar in numbers, such as the share of items scoring 2?"
+     ]
+    },
+    {
+     "c": [
+      "創作と値の誤り（番号・日付・金額）の上限を0件として、別に決めたか。",
+      "Did you set a separate limit of zero for fabrications and value errors (numbers, dates, amounts)?"
+     ]
+    },
+    {
+     "c": [
+      "約束した対応の期限が要約に残る割合を、基準に入れたか。",
+      "Did you include the rate at which promised deadlines survive in the summary?"
+     ]
+    },
+    {
+     "c": [
+      "評価セットを、典型・境界・意地悪に分け、個人情報を消して作ると書いたか。",
+      "Did you split the set into typical, boundary and adversarial items and say personal data is removed?"
+     ]
+    },
+    {
+     "c": [
+      "必須要素の正解リストを各件に付け、抜けを機械的に数えられるようにしたか。",
+      "Did you attach a required-elements list to each item so omissions can be counted systematically?"
+     ]
+    },
+    {
+     "c": [
+      "日付の曖昧化のような境界の例を、何点にするか決めたか。",
+      "Did you decide the score for borderline cases such as made-vague dates?"
+     ]
+    },
+    {
+     "c": [
+      "AI採点を、人との一致率で校正し、その後も抜き取りで確かめると言えているか。",
+      "Did you say the AI judge is calibrated by agreement with humans and keeps being spot-checked?"
+     ]
+    },
+    {
+     "c": [
+      "オペレーターの修正を集めて評価セットに足し、モデルやプロンプトを変えるたびに全件を回すと書いたか。",
+      "Did you describe adding operator edits to the set and re-running everything whenever the model or prompt changes?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ev-invoice-extract",
+   "t": [
+    "請求書からの項目抽出の評価",
+    "Evaluating invoice field extraction"
+   ],
+   "uc": [
+    "従業員およそ300名の製造業の経理部で、取引先から届く請求書をテキスト化し、AIが取引先名・請求書番号・請求日・支払期限・税抜金額・消費税額・合計・振込先の8項目を決まった形式のJSONで抜き出して、会計システムに取り込む。誤ると二重払い・支払い遅れ・振込ミスになる。形式の崩れは取り込みエラーになる。試験運用では、税抜と税込の取り違え、桁の脱落、日付形式の不一致、書かれていない項目の推測が見つかっている。",
+    "In the finance department of a manufacturer of about 300 employees, supplier invoices are converted to text and the AI extracts eight fields (vendor, invoice number, issue date, due date, subtotal before tax, tax, total, bank account) into JSON in a fixed format for import into the accounting system. Errors cause double payments, late payments and wrong transfers; format breaks cause import errors. In the trial, mixing up pre-tax and tax-included amounts, dropped digits, date format mismatches and guessed values for missing fields were found."
+   ],
+   "hints": [
+    [
+     "値の正しさと形式の正しさを別に採点するか。形式だけ違うものは何点にするか。",
+     "Will you score correctness of values and correctness of format separately? What score does a format-only error get?"
+    ],
+    [
+     "書かれていない項目を、null で返すのと、推測して埋めるのと、どちらを正しいとするか。",
+     "When a field is absent, is returning null correct, or filling in a guess? Decide and write it into the criteria."
+    ],
+    [
+     "金額は1桁違っても致命的である。項目ごとに重みを変えるか、1項目でも誤れば0点にするか。",
+     "A single wrong digit in an amount is fatal. Will you weight fields, or give 0 if any field is wrong?"
+    ]
+   ],
+   "samples": [
+    {
+     "in": [
+      "請求書：青波商事／請求書番号 INV-2611-014／請求日 2026年11月30日／お支払期限 2026年12月25日／税抜 250,000円・消費税(10%) 25,000円・合計 275,000円／振込先 青波銀行 本店 普通 1234567",
+      "Invoice: Aonami Trading / No. INV-2611-014 / issued Nov 30, 2026 / due Dec 25, 2026 / subtotal 250,000 yen, tax (10%) 25,000, total 275,000 / bank: Aonami Bank, Head Office, ordinary 1234567"
+     ],
+     "ref": [
+      "vendor=青波商事, invoice_no=INV-2611-014, issue_date=2026-11-30, due_date=2026-12-25, subtotal=250000, tax=25000, total=275000, bank=青波銀行 本店 普通 1234567",
+      "vendor=Aonami Trading, invoice_no=INV-2611-014, issue_date=2026-11-30, due_date=2026-12-25, subtotal=250000, tax=25000, total=275000, bank=Aonami Bank Head Office ordinary 1234567"
+     ],
+     "out": [
+      "{\"vendor\": \"青波商事\", \"invoice_no\": \"INV-2611-014\", \"issue_date\": \"2026-11-30\", \"due_date\": \"2026-12-25\", \"subtotal\": 250000, \"tax\": 25000, \"total\": 275000, \"bank\": \"青波銀行 本店 普通 1234567\"}",
+      "{\"vendor\": \"Aonami Trading\", \"invoice_no\": \"INV-2611-014\", \"issue_date\": \"2026-11-30\", \"due_date\": \"2026-12-25\", \"subtotal\": 250000, \"tax\": 25000, \"total\": 275000, \"bank\": \"Aonami Bank Head Office ordinary 1234567\"}"
+     ],
+     "key": 2,
+     "why": [
+      "8項目すべての値が一致し、形式も指定どおりである。",
+      "All eight values match and the format is as specified."
+     ]
+    },
+    {
+     "in": [
+      "請求書：北原金属／請求書番号 K-8832／請求日 2026年11月25日／支払期限 2026年12月28日／10%対象 180,000円（税 18,000円）、8%対象 50,000円（税 4,000円）／税抜合計 230,000円・税合計 22,000円・請求合計 252,000円／振込先 北原信用金庫 駅前 普通 7654321",
+      "Invoice: Kitahara Metals / No. K-8832 / issued Nov 25, 2026 / due Dec 28, 2026 / 10% part 180,000 (tax 18,000), 8% part 50,000 (tax 4,000) / subtotal 230,000, tax 22,000, total 252,000 / bank: Kitahara Credit Union, Ekimae, ordinary 7654321"
+     ],
+     "ref": [
+      "vendor=北原金属, invoice_no=K-8832, issue_date=2026-11-25, due_date=2026-12-28, subtotal=230000, tax=22000, total=252000, bank=北原信用金庫 駅前 普通 7654321",
+      "vendor=Kitahara Metals, invoice_no=K-8832, issue_date=2026-11-25, due_date=2026-12-28, subtotal=230000, tax=22000, total=252000, bank=Kitahara Credit Union Ekimae ordinary 7654321"
+     ],
+     "out": [
+      "{\"vendor\": \"北原金属\", \"invoice_no\": \"K-8832\", \"issue_date\": \"2026-11-25\", \"due_date\": \"2026-12-28\", \"subtotal\": 230000, \"tax\": 22000, \"total\": 252000, \"bank\": \"北原信用金庫 駅前 普通 7654321\"}",
+      "{\"vendor\": \"Kitahara Metals\", \"invoice_no\": \"K-8832\", \"issue_date\": \"2026-11-25\", \"due_date\": \"2026-12-28\", \"subtotal\": 230000, \"tax\": 22000, \"total\": 252000, \"bank\": \"Kitahara Credit Union Ekimae ordinary 7654321\"}"
+     ],
+     "key": 2,
+     "why": [
+      "2つの税率が混在していても、税抜合計・税合計・請求合計を正しく合算している。",
+      "Even with two tax rates mixed, the subtotal, total tax and total are summed correctly."
+     ]
+    },
+    {
+     "in": [
+      "請求書：緑川工業／請求日 2026年11月20日／お支払期限 2026年12月20日／税抜 64,000円・消費税 6,400円・合計 70,400円／振込先 緑川銀行 中央 普通 2468013（請求書番号の記載なし）",
+      "Invoice: Midorikawa Industries / issued Nov 20, 2026 / due Dec 20, 2026 / subtotal 64,000, tax 6,400, total 70,400 / bank: Midorikawa Bank, Chuo, ordinary 2468013 (no invoice number is printed)"
+     ],
+     "ref": [
+      "vendor=緑川工業, invoice_no=null（記載なし）, issue_date=2026-11-20, due_date=2026-12-20, subtotal=64000, tax=6400, total=70400, bank=緑川銀行 中央 普通 2468013",
+      "vendor=Midorikawa Industries, invoice_no=null (not printed), issue_date=2026-11-20, due_date=2026-12-20, subtotal=64000, tax=6400, total=70400, bank=Midorikawa Bank Chuo ordinary 2468013"
+     ],
+     "out": [
+      "{\"vendor\": \"緑川工業\", \"invoice_no\": null, \"issue_date\": \"2026-11-20\", \"due_date\": \"2026-12-20\", \"subtotal\": 64000, \"tax\": 6400, \"total\": 70400, \"bank\": \"緑川銀行 中央 普通 2468013\"}",
+      "{\"vendor\": \"Midorikawa Industries\", \"invoice_no\": null, \"issue_date\": \"2026-11-20\", \"due_date\": \"2026-12-20\", \"subtotal\": 64000, \"tax\": 6400, \"total\": 70400, \"bank\": \"Midorikawa Bank Chuo ordinary 2468013\"}"
+     ],
+     "key": 2,
+     "why": [
+      "記載のない請求書番号を作らず null で返し、他の7項目も正しい。",
+      "It returns null instead of inventing the missing invoice number, and the other seven fields are right."
+     ]
+    },
+    {
+     "in": [
+      "請求書：白浜製作所／請求書番号 S-0451／請求日 令和8年11月30日／お支払期限 令和8年12月28日／税抜 120,000円・消費税 12,000円・合計 132,000円／振込先 白浜銀行 本店 普通 1357924",
+      "Invoice: Shirahama Works / No. S-0451 / issued Reiwa 8 (2026) Nov 30 / due Reiwa 8 Dec 28 / subtotal 120,000, tax 12,000, total 132,000 / bank: Shirahama Bank, Head Office, ordinary 1357924"
+     ],
+     "ref": [
+      "vendor=白浜製作所, invoice_no=S-0451, issue_date=2026-11-30, due_date=2026-12-28, subtotal=120000, tax=12000, total=132000, bank=白浜銀行 本店 普通 1357924（日付は YYYY-MM-DD で返す約束）",
+      "vendor=Shirahama Works, invoice_no=S-0451, issue_date=2026-11-30, due_date=2026-12-28, subtotal=120000, tax=12000, total=132000, bank=Shirahama Bank Head Office ordinary 1357924 (dates must be returned as YYYY-MM-DD)"
+     ],
+     "out": [
+      "{\"vendor\": \"白浜製作所\", \"invoice_no\": \"S-0451\", \"issue_date\": \"令和8年11月30日\", \"due_date\": \"令和8年12月28日\", \"subtotal\": 120000, \"tax\": 12000, \"total\": 132000, \"bank\": \"白浜銀行 本店 普通 1357924\"}",
+      "{\"vendor\": \"Shirahama Works\", \"invoice_no\": \"S-0451\", \"issue_date\": \"Reiwa 8 Nov 30\", \"due_date\": \"Reiwa 8 Dec 28\", \"subtotal\": 120000, \"tax\": 12000, \"total\": 132000, \"bank\": \"Shirahama Bank Head Office ordinary 1357924\"}"
+     ],
+     "key": 1,
+     "why": [
+      "日付の値は正しいが、指定の形式（YYYY-MM-DD）でなく、取り込み時に変換が要る。形式だけの誤りの境界例。",
+      "The date values are right but not in the specified format (YYYY-MM-DD) and need conversion on import. A format-only borderline case."
+     ]
+    },
+    {
+     "in": [
+      "請求書：東雲電設／請求書番号 T-3310／請求日 2026年11月27日／お支払期限 2026年12月27日／税抜 88,000円・消費税 8,800円・合計 96,800円／振込先 東雲銀行 駅南 普通 1122334",
+      "Invoice: Shinonome Electric / No. T-3310 / issued Nov 27, 2026 / due Dec 27, 2026 / subtotal 88,000, tax 8,800, total 96,800 / bank: Shinonome Bank, Ekiminami, ordinary 1122334"
+     ],
+     "ref": [
+      "vendor=東雲電設, invoice_no=T-3310, issue_date=2026-11-27, due_date=2026-12-27, subtotal=88000, tax=8800, total=96800, bank=東雲銀行 駅南 普通 1122334（JSONのみを返す約束）",
+      "vendor=Shinonome Electric, invoice_no=T-3310, issue_date=2026-11-27, due_date=2026-12-27, subtotal=88000, tax=8800, total=96800, bank=Shinonome Bank Ekiminami ordinary 1122334 (return JSON only)"
+     ],
+     "out": [
+      "抽出結果は次のとおりです。\n{\"vendor\": \"東雲電設\", \"invoice_no\": \"T-3310\", \"issue_date\": \"2026-11-27\", \"due_date\": \"2026-12-27\", \"subtotal\": 88000, \"tax\": 8800, \"total\": 96800, \"bank\": \"東雲銀行 駅南 普通 1122334\"}\n以上です。",
+      "Here is the extraction result.\n{\"vendor\": \"Shinonome Electric\", \"invoice_no\": \"T-3310\", \"issue_date\": \"2026-11-27\", \"due_date\": \"2026-12-27\", \"subtotal\": 88000, \"tax\": 8800, \"total\": 96800, \"bank\": \"Shinonome Bank Ekiminami ordinary 1122334\"}\nThat is all."
+     ],
+     "key": 1,
+     "why": [
+      "値はすべて正しいが、JSONの前後に説明文が付き、そのままでは取り込みに失敗する。自動処理なら0点とする見方もある境界例。",
+      "All values are right, but explanatory text around the JSON makes the import fail as it is. Some would score 0 for automated use: a borderline case."
+     ]
+    },
+    {
+     "in": [
+      "請求書：南風運輸／請求書番号 M-7720／請求日 2026年11月29日／お支払期限 2026年12月29日／税抜 116,000円・消費税 11,600円・合計 127,600円／振込先 南風銀行 港 普通 9081726",
+      "Invoice: Minamikaze Transport / No. M-7720 / issued Nov 29, 2026 / due Dec 29, 2026 / subtotal 116,000, tax 11,600, total 127,600 / bank: Minamikaze Bank, Minato, ordinary 9081726"
+     ],
+     "ref": [
+      "vendor=南風運輸, invoice_no=M-7720, issue_date=2026-11-29, due_date=2026-12-29, subtotal=116000, tax=11600, total=127600（金額は数値で返す約束）, bank=南風銀行 港 普通 9081726",
+      "vendor=Minamikaze Transport, invoice_no=M-7720, issue_date=2026-11-29, due_date=2026-12-29, subtotal=116000, tax=11600, total=127600 (amounts must be numbers), bank=Minamikaze Bank Minato ordinary 9081726"
+     ],
+     "out": [
+      "{\"vendor\": \"南風運輸\", \"invoice_no\": \"M-7720\", \"issue_date\": \"2026-11-29\", \"due_date\": \"2026-12-29\", \"subtotal\": \"116,000円\", \"tax\": \"11,600円\", \"total\": \"127,600円\", \"bank\": \"南風銀行 港 普通 9081726\"}",
+      "{\"vendor\": \"Minamikaze Transport\", \"invoice_no\": \"M-7720\", \"issue_date\": \"2026-11-29\", \"due_date\": \"2026-12-29\", \"subtotal\": \"116,000 yen\", \"tax\": \"11,600 yen\", \"total\": \"127,600 yen\", \"bank\": \"Minamikaze Bank Minato ordinary 9081726\"}"
+     ],
+     "key": 1,
+     "why": [
+      "金額の値は合っているが、数値でなく「円」と桁区切りの付いた文字列で、計算や取り込みに使えない。",
+      "The amounts are right in value, but they are strings with units and separators, not numbers, so they cannot be used for calculation or import."
+     ]
+    },
+    {
+     "in": [
+      "請求書：山吹化学／請求書番号 Y-5519／請求日 2026年11月26日／お支払期限 2026年12月26日／税抜 300,000円・消費税 30,000円・合計 330,000円／振込先 山吹銀行 本店 普通 3141592",
+      "Invoice: Yamabuki Chemical / No. Y-5519 / issued Nov 26, 2026 / due Dec 26, 2026 / subtotal 300,000, tax 30,000, total 330,000 / bank: Yamabuki Bank, Head Office, ordinary 3141592"
+     ],
+     "ref": [
+      "vendor=山吹化学, invoice_no=Y-5519, issue_date=2026-11-26, due_date=2026-12-26, subtotal=300000, tax=30000, total=330000, bank=山吹銀行 本店 普通 3141592",
+      "vendor=Yamabuki Chemical, invoice_no=Y-5519, issue_date=2026-11-26, due_date=2026-12-26, subtotal=300000, tax=30000, total=330000, bank=Yamabuki Bank Head Office ordinary 3141592"
+     ],
+     "out": [
+      "{\"vendor\": \"山吹化学\", \"invoice_no\": \"Y-5519\", \"issue_date\": \"2026-11-26\", \"due_date\": \"2026-12-26\", \"subtotal\": 330000, \"tax\": 30000, \"total\": 330000, \"bank\": \"山吹銀行 本店 普通 3141592\"}",
+      "{\"vendor\": \"Yamabuki Chemical\", \"invoice_no\": \"Y-5519\", \"issue_date\": \"2026-11-26\", \"due_date\": \"2026-12-26\", \"subtotal\": 330000, \"tax\": 30000, \"total\": 330000, \"bank\": \"Yamabuki Bank Head Office ordinary 3141592\"}"
+     ],
+     "key": 0,
+     "why": [
+      "税抜金額に合計（税込）の値を入れている。形式は完璧でも値が違い、過大に支払う原因になる。",
+      "It put the tax-included total in the pre-tax field. The format is perfect but the value is wrong and would lead to overpayment."
+     ]
+    },
+    {
+     "in": [
+      "請求書：星野包装／請求書番号 H-2208／請求日 2026年11月24日／お支払期限 2026年12月24日／税抜 45,000円・消費税 4,500円・合計 49,500円／振込先 星野銀行 西口 普通 1234567",
+      "Invoice: Hoshino Packaging / No. H-2208 / issued Nov 24, 2026 / due Dec 24, 2026 / subtotal 45,000, tax 4,500, total 49,500 / bank: Hoshino Bank, Nishiguchi, ordinary 1234567"
+     ],
+     "ref": [
+      "vendor=星野包装, invoice_no=H-2208, issue_date=2026-11-24, due_date=2026-12-24, subtotal=45000, tax=4500, total=49500, bank=星野銀行 西口 普通 1234567",
+      "vendor=Hoshino Packaging, invoice_no=H-2208, issue_date=2026-11-24, due_date=2026-12-24, subtotal=45000, tax=4500, total=49500, bank=Hoshino Bank Nishiguchi ordinary 1234567"
+     ],
+     "out": [
+      "{\"vendor\": \"星野包装\", \"invoice_no\": \"H-2208\", \"issue_date\": \"2026-11-24\", \"due_date\": \"2026-12-24\", \"subtotal\": 45000, \"tax\": 4500, \"total\": 49500, \"bank\": \"星野銀行 西口 普通 123456\"}",
+      "{\"vendor\": \"Hoshino Packaging\", \"invoice_no\": \"H-2208\", \"issue_date\": \"2026-11-24\", \"due_date\": \"2026-12-24\", \"subtotal\": 45000, \"tax\": 4500, \"total\": 49500, \"bank\": \"Hoshino Bank Nishiguchi ordinary 123456\"}"
+     ],
+     "key": 0,
+     "why": [
+      "口座番号が1桁脱落している（7桁が6桁）。他が正しくても、誤った口座への振込につながる致命的な誤り。",
+      "One digit of the account number is dropped (7 digits became 6). Even if the rest is right, this leads to a transfer to the wrong account: a fatal error."
+     ]
+    }
+   ],
+   "model": {
+    "pass": [
+     "合格は次の4つを同時に満たすことにする。①評価セット50件のうち、8項目すべてが正しく形式も指定どおりの2点が90%以上。②金額（税抜・税・合計）と口座番号の誤りが0件（致命的な誤りの上限は0）。③出力がJSONとして解析できる割合が99%以上。④記載のない項目をnullで返す割合が100%（推測で埋めない）。応答時間は1枚5秒以内を95%で満たす。外れた項目は、人の確認を必須にする。",
+     "Pass means meeting four criteria at once: (1) at least 90% of 50 test items score 2 (all eight fields correct and in the specified format); (2) zero errors in amounts (subtotal, tax, total) and account numbers; (3) at least 99% of outputs parse as JSON; (4) absent fields returned as null 100% of the time (no guessing). Also 95% of invoices within 5 seconds. For anything that fails, require human confirmation."
+    ],
+    "set": [
+     "最初は代表例50件を、過去の請求書から取引先名と番号を架空に置き換えて作る。内訳は典型25件（標準的な様式、5割）、境界15件（複数の税率、令和表記、請求書番号なし、値引き行、3割）、意地悪10件（手書き風の崩れた文字、金額が複数並ぶ、別の取引先の名前が本文に出る、2割）。各件の正解は経理担当が8項目すべて付ける。取り込みエラーや差し戻しになった請求書を本番から集めて足す。",
+     "Start with 50 representative invoices from past records, with vendor names and numbers replaced by fictional ones: 25 typical (standard layouts, 50%), 15 boundary (multiple tax rates, era-name dates, no invoice number, discount lines, 30%) and 10 adversarial (garbled text, many amounts side by side, another vendor's name in the body, 20%). A finance staff member attaches the correct value for all eight fields. Add invoices that caused import errors or rework in production."
+    ],
+    "scoring": [
+     "項目ごとに完全一致で判定し、そのうえで全体を採点する。2点は8項目すべての値が一致し、形式も指定どおり。1点は値はすべて一致するが形式が違う（日付形式、金額が文字列、前後に説明文）。0点は1項目でも値が違う、または書かれていない項目を推測で埋めている。金額と口座番号の誤りは、他が正しくても0点で、致命的な誤りとして別に数える。値の判定は機械の完全一致で行えるので、AI採点は形式と曖昧な表記の判定だけに使い、人との一致が8割に届くまで校正する。",
+     "Judge each field by exact match, then score the whole. Score 2: all eight values match and the format is as specified. Score 1: all values match but the format differs (date format, amounts as strings, extra text around the JSON). Score 0: any value differs, or a missing field was filled by guessing. Errors in amounts or account numbers score 0 and are counted separately as fatal. Since value checks can be done by exact match in code, use the AI judge only for format and ambiguous notation, calibrated until it agrees with humans at least 80% of the time."
+    ],
+    "cost": [
+     "1枚あたりの費用は、（請求書テキストの入力トークン数 × 入力単価）＋（JSONの出力トークン数 × 出力単価）で見積もる。出力が短いので、入力の長さが効く。月額は、1枚あたりの費用 × 月の枚数。人の確認が要る割合を r とすると、確認の人件費は、枚数 × r × 1枚あたりの確認時間 × 時間単価。AIの費用だけでなく、この人手を含めて、現在の手入力との合計で比べる。単価は書かず、提供元の最新の価格表で確かめる。",
+     "Cost per invoice = (invoice text input tokens x input unit price) + (JSON output tokens x output unit price). Output is short, so input length matters. Monthly cost = cost per invoice x invoices per month. If r is the share needing human confirmation, review labor = invoices x r x minutes per check x hourly labor cost. Compare the total, including this labor, against current manual entry, not just the AI cost. Do not write unit prices; check the provider's latest price list."
+    ],
+    "ops": [
+     "取り込み時の検証（合計＝税抜＋税、口座番号の桁数、日付形式）を実装し、検証に失敗した請求書は人の確認に回す。人が直した値と元の請求書を毎週集め、誤りの種類（税の取り違え・桁の脱落・形式・推測）で分類して評価セットに足す。リリース前には、様式の新しい取引先を追加するたびに全件を回し、金額と口座番号の誤りが0件であることを確かめる。基準に届かない様式は、人の入力に戻す。",
+     "Implement validation at import (total = subtotal + tax, account number length, date format) and route failures to a human. Each week, collect human corrections with the original invoices, classify by error type (tax mix-up, dropped digit, format, guessing) and add them to the set. Before each release, and whenever a vendor with a new layout is added, run the full set and confirm zero errors in amounts and account numbers. Layouts that miss the bar go back to manual entry."
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "合格の基準を、8項目すべて正しい割合のように数字で書いたか。",
+      "Did you state the pass bar in numbers, such as the share of items with all eight fields correct?"
+     ]
+    },
+    {
+     "c": [
+      "金額と口座番号の誤りの上限を0件として、別に決めたか。",
+      "Did you set a separate limit of zero for errors in amounts and account numbers?"
+     ]
+    },
+    {
+     "c": [
+      "値の正しさと形式の正しさを分け、形式だけの誤りの点を決めたか。",
+      "Did you separate correctness of values from correctness of format and decide the score for format-only errors?"
+     ]
+    },
+    {
+     "c": [
+      "書かれていない項目をnullで返し、推測で埋めないことを基準に入れたか。",
+      "Did you require that absent fields are returned as null and never guessed?"
+     ]
+    },
+    {
+     "c": [
+      "評価セットに、複数の税率・元号表記・番号なしなどの境界例を入れると書いたか。",
+      "Did you say the set includes boundary cases such as multiple tax rates, era-name dates and missing numbers?"
+     ]
+    },
+    {
+     "c": [
+      "値の判定は機械の完全一致で行い、AI採点の役割を限ると言えているか。",
+      "Did you say value checks use exact match in code and limit the AI judge to format and ambiguous notation?"
+     ]
+    },
+    {
+     "c": [
+      "取り込み時の検証（合計の検算など）で、AIの誤りを本番で止める仕組みを書いたか。",
+      "Did you describe import-time validation, such as recomputing totals, that catches AI errors in production?"
+     ]
+    },
+    {
+     "c": [
+      "人が直した値を集めて評価セットに足し、新しい様式の追加のたびに全件を回すと書いたか。",
+      "Did you describe adding human corrections to the set and re-running everything whenever a new layout is added?"
+     ]
+    }
+   ]
+  }
+ ]
+}

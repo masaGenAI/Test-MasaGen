@@ -29,6 +29,7 @@ const UI = {
   tab_agi: ["AGI・ASI", "AGI/ASI"],
   tab_salesdojo: ["商談ドリル", "Sales Dojo"],
   tab_casework: ["ケース演習", "Case Work"],
+  tab_wdrill: ["書く演習", "Writing Drills"],
   tab_livedojo: ["模擬商談LIVE", "Live Deal Dojo"],
   tab_checkcore: ["理解度チェック 基礎", "Check — Core"],
   tab_checkax: ["理解度チェック AX実務", "Check — AX"],
@@ -419,7 +420,7 @@ const GLOBAL_CSS = `
 // 到達像は「顧客の経営課題をAIで解く案件を、論点設定から定着・横展開まで率い、顧客の前で根拠を守れる人」。
 // 自己評価は 0（未評価）〜5。目標線は全領域で4（一人で回せる）。看板にする2領域は5を目指す。
 // 鍛える場所（places）は tab＝タブid、d＝core（ここで鍛える）/ ref（必要なとき引く）/ opt（任意）、
-// m＝write（書く）/ quiz（解く）/ talk（話す）/ use（使う）/ read（読む）。gap は、まだ練習の場が無い点（正直に書く）。
+// m＝write（書く）/ quiz（解く）/ talk（話す）/ use（使う）/ read（読む）。x＝書く演習（wdrill）の中の演習 id。gap は、まだ練習の場が無い点（正直に書く。2026-12-02 に書く演習を足して4か所とも埋めた）。
 const COMP_LEVELS = [
   ["1", "用語を知っている", "Know the terms"],
   ["2", "仕組みと型を説明できる", "Can explain the mechanism and the method"],
@@ -453,10 +454,10 @@ const COMP = [
     places: [
       { tab: "value", d: "core", m: "read", n: ["企業価値とAIのレバー", "Enterprise value and AI levers"] },
       { tab: "proposal", d: "core", m: "use", n: ["計算（PL・BS・CF）と FIN GATE", "Calculator (P&L, BS, CF) and FIN GATE"] },
+      { tab: "wdrill", x: "bc", d: "core", m: "write", n: ["ビジネスケース：白紙から組み、前提を動かして守る", "Business case: build it from blank and defend it as assumptions move"] },
       { tab: "factbook", d: "ref", m: "read", n: ["根拠にする数字", "Numbers to cite"] },
       { tab: "checkax", d: "ref", m: "quiz", n: ["AX実務の確認", "Check AX practice"] },
-    ],
-    gap: ["白紙から自分でビジネスケースを組み、前提を動かして守る演習は、まだありません。", "There is no exercise yet for building a business case from a blank page and defending it as assumptions move."] },
+    ] },
   { id: "tech", short: ["技術・設計", "Tech & design"], name: ["技術の目利きと設計", "Technical judgement and design"],
     can: ["要件から方式（RAG・エージェント・微調整など）を選び、選ばなかった案と理由を添えて、構成を30秒で説明できる。", "Choose an approach (RAG, agents, fine-tuning and so on) from the requirements, name the options rejected and why, and explain the architecture in 30 seconds."],
     places: [
@@ -471,19 +472,19 @@ const COMP = [
     can: ["合格の基準を数字で決め、評価セットと採点方法を設計し、1件あたりの費用と応答時間を見積もって運用に渡せる。", "Set pass criteria in numbers, design the evaluation set and scoring, estimate cost and latency per request, and hand it to operations."],
     places: [
       { tab: "toolbox", d: "core", m: "read", n: ["Evals設計（ゴールデンセット・採点）", "Evals design (golden set, scoring)"] },
+      { tab: "wdrill", x: "eval", d: "core", m: "write", n: ["評価セット：作って、採点のぶれを測る", "Evaluation set: build it and measure scoring consistency"] },
       { tab: "architect", d: "ref", m: "quiz", n: ["実測ドリル", "Measured-result drills"] },
       { tab: "dojo", d: "ref", m: "quiz", n: ["評価・LLMOps の問題", "Questions on evaluation and LLMOps"] },
-    ],
-    gap: ["評価セットを自分で作り、採点のぶれを確かめる演習は、まだありません。", "There is no exercise yet for building an evaluation set yourself and checking how consistent the scoring is."] },
+    ] },
   { id: "gov", short: ["統制・リスク", "Governance"], name: ["統制とリスク", "Governance and risk"],
     can: ["案件の最初に、扱うデータ・規制・責任の所在を確かめ、止める条件と人の関与を設計に組み込める。", "At the start of an engagement, establish the data, the rules and who is accountable, and build stop conditions and human oversight into the design."],
     places: [
       { tab: "govdojo", d: "core", m: "quiz", n: ["判定演習・シナリオ", "Judgement drills, scenarios"] },
+      { tab: "wdrill", x: "gov", d: "core", m: "write", n: ["統制設計：白紙から7項目で書く", "Controls design: seven parts from a blank page"] },
       { tab: "proposal", d: "ref", m: "read", n: ["GOV GATE（審査で聞かれること）", "GOV GATE (what reviewers ask)"] },
       { tab: "itsec", d: "ref", m: "quiz", n: ["ITセキュリティの基礎", "IT security foundations"] },
       { tab: "postmortem", d: "ref", m: "read", n: ["失敗事例から学ぶ", "Learn from failures"] },
-    ],
-    gap: ["統制を白紙から設計して書く演習は、まだありません。", "There is no exercise yet for designing controls from a blank page."] },
+    ] },
   { id: "change", short: ["変革・定着", "Change"], name: ["変革実行と定着", "Delivering change and making it stick"],
     can: ["AIを入れる前に業務を組み直し、現場が使い続ける仕組みと、効果を損益に出すまでの追い方を設計できる。", "Redesign the work before adding AI, and design how the front line keeps using it and how the benefit is tracked into the P&L."],
     places: [
@@ -506,13 +507,14 @@ const COMP = [
     can: ["誰のどんな課題なら自分かを一文で言い、見解と実績を外に出して、相見積りの前に声がかかる状態をつくれる。", "Say in one sentence whose problem you are the person for, publish a point of view and results, and be approached before a bake-off starts."],
     places: [
       { tab: "strategy", d: "core", m: "write", n: ["下のポジショニング", "The positioning card below"] },
+      { tab: "wdrill", x: "pov", d: "core", m: "write", n: ["見解（POV）を1枚で書く", "Write a one-page point of view"] },
+      { tab: "wdrill", x: "case", d: "core", m: "write", n: ["自分の導入事例を書く", "Write up your own case"] },
       { tab: "gfirm", d: "ref", m: "read", n: ["案件の入口（テーマ提示）", "Where engagements come from"] },
       { tab: "fs_craft", d: "ref", m: "read", n: ["情報摂取を仕組みにする", "Make reading a routine"] },
       { tab: "fs_collection", d: "ref", m: "use", n: ["見解の材料を集める", "Collect material for a point of view"] },
       { tab: "fs_library", d: "ref", m: "read", n: ["情報源", "Sources"] },
       { tab: "fs_refresh", d: "opt", m: "read", n: ["情報源の鮮度を保つ", "Keep sources fresh"] },
-    ],
-    gap: ["見解（POV）を書く演習と、自分の導入事例を書く演習は、まだありません。", "There is no exercise yet for writing a point of view or your own case study."] },
+    ] },
 ];
 const COMP_TARGET = 4; // 目標の最低線（全領域）
 const COMP_MODE = { write: ["✍ 書く", "✍ write"], quiz: ["☑ 解く", "☑ solve"], talk: ["🗣 話す", "🗣 talk"], use: ["🧰 使う", "🧰 use"], read: ["📖 読む", "📖 read"] };
@@ -536,14 +538,14 @@ const roadmapPlan = () => {
       items: [`論点タブの変換ドリル${conv}枚を一巡し、仮説トレーナー${hypo}題で仮説カードを書く`, "AX診断と手法箱を使い、1社を想定した診断メモ（現在地・最初の論点・ユースケース3件）を1本書く", `理解度チェック（基礎${core}問・AX実務${ax}問）を正答率80%にする`],
       itemsEn: [`Go once through the ${conv} conversion drills in Issues and write a hypothesis card for each of the ${hypo} trainer themes`, "With AX Assess and the Toolbox, write one diagnosis memo for an imagined client (where they stand, the first issue, three use cases)", `Bring the checks (Core ${core}, AX ${ax}) to 80% accuracy`] },
     { q: "Q2", theme: "一件を書き切る — 提案とPoC", themeEn: "Write one engagement through — proposal and PoC",
-      items: [`ケース演習${cases}件を白紙から書き、ルーブリックで自己採点する`, "提案の型の計算（PL・BS・CF）を自分の前提で組み直し、前提を3つ動かして結果の変わり方を説明する", "手法箱のPoC憲章とEvals設計を、ケース1件について書く"],
-      itemsEn: [`Write all ${cases} cases from a blank page and score yourself with the rubric`, "Rebuild the Proposal Kit calculation (P&L, BS, CF) on your own assumptions, move three of them and explain how the result changes", "Write the Toolbox PoC charter and Evals design for one case"] },
+      items: [`ケース演習${cases}件を白紙から書き、ルーブリックで自己採点する`, "書く演習のビジネスケースを白紙から組み、前提を3つ動かして結論の変わり方とCFOの質問への答えを書く", "手法箱のPoC憲章を書き、書く演習の評価セットで採点のぶれ（κ）を0.8以上にする"],
+      itemsEn: [`Write all ${cases} cases from a blank page and score yourself with the rubric`, "Build a business case from blank in Writing Drills, move three assumptions and write how the conclusion changes and how you answer the CFO", "Write the Toolbox PoC charter, and bring your scoring consistency (kappa) in the Writing Drills evaluation set to 0.8 or above"] },
     { q: "Q3", theme: "顧客の前で守る — 反論・統制・設計", themeEn: "Defend it in front of the client — objections, governance, design",
-      items: [`模擬商談LIVEの${personas}人全員と対話し、講評の言い直し例を自分の言葉で書き直す`, "ガバナンス道場の判定演習を正答率80%にし、提案の型の GOV GATE の質問に口頭で答える", "図面道場で主な構成を30秒で説明し、選んだ方式と捨てた案の理由を1枚に書く"],
-      itemsEn: [`Talk with all ${personas} Live Deal personas and rewrite the suggested better lines in your own words`, "Bring the Governance Dojo drills to 80% and answer the Proposal Kit GOV GATE questions aloud", "Explain the main architectures in 30 seconds in the Diagram dojo, and write one page on the approach chosen and the options rejected"] },
+      items: [`模擬商談LIVEの${personas}人全員と対話し、講評の言い直し例を自分の言葉で書き直す`, "ガバナンス道場の判定演習を正答率80%にし、書く演習の統制設計を1件書いて、提案の型の GOV GATE の質問に口頭で答える", "図面道場で主な構成を30秒で説明し、選んだ方式と捨てた案の理由を1枚に書く"],
+      itemsEn: [`Talk with all ${personas} Live Deal personas and rewrite the suggested better lines in your own words`, "Bring the Governance Dojo drills to 80%, write one controls design in Writing Drills, and answer the Proposal Kit GOV GATE questions aloud", "Explain the main architectures in 30 seconds in the Diagram dojo, and write one page on the approach chosen and the options rejected"] },
     { q: "Q4", theme: "指名される — 立ち位置と発信", themeEn: "Be asked for — positioning and publishing",
-      items: ["下のポジショニングを言い切り、やらない領域を3つ決める", "AIフォーサイトのブリーフから問いを1つ選び、1枚の見解（通説→反証→根拠3つ→経営への問い）を月1本書く", "自分の導入経験を、課題・打ち手・動いた指標の順で事例2本にまとめる（守秘に配慮して抽象化する）"],
-      itemsEn: ["Commit to the positioning below and name three areas you will not take on", "Pick one question from an AI Foresight brief and write a one-page point of view each month (received view, counter-evidence, three grounds, the question for management)", "Write up two of your own adoptions as cases: problem, action, the metric that moved (abstracted for confidentiality)"] },
+      items: ["下のポジショニングを言い切り、やらない領域を3つ決める", "書く演習の見解（POV）で、通説→見解→根拠3つ→経営への問い→最初の一歩→反証条件の1枚を月1本書く（問いはAIフォーサイトのブリーフからも選ぶ）", "書く演習の「自分の導入事例」で、課題・打ち手・動いた指標の順に事例2本をまとめる（守秘の点検を通す）"],
+      itemsEn: ["Commit to the positioning below and name three areas you will not take on", "Each month, write a one-page point of view in Writing Drills (received view, your view, three grounds, the question for management, first step, what would prove it wrong); questions can also come from AI Foresight briefs", "Write up two of your own adoptions in Writing Drills: problem, action, the metric that moved (pass the confidentiality check)"] },
   ];
 };
 

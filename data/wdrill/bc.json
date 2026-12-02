@@ -1,0 +1,802 @@
+{
+ "items": [
+  {
+   "id": "bc-invoice",
+   "t": [
+    "請求書処理の自動化：中堅卸売の経理",
+    "Invoice handling automation at a mid-size wholesaler"
+   ],
+   "ind": [
+    "卸売",
+    "Wholesale"
+   ],
+   "brief": [
+    "従業員600名の食品資材卸。仕入先からの請求書は月に約6,000件届き、経理部の12名のうち7名が突合・入力・差異確認に多くの時間を使っている。繁忙期の月末は残業と派遣社員で乗り切っており、年間の残業代と派遣費は合わせて約3,800万円。請求書の書式は仕入先ごとにばらばらで、紙・PDF・メールが混在する。経営は「経理の残業を減らし、決算を早めたい」と考えているが、人員削減は労務上の理由で予定していない。今期のIT投資枠は1,000万円以内。",
+    "A food-materials wholesaler with 600 employees. About 6,000 supplier invoices arrive each month, and 7 of the 12 accountants spend much of their time matching, keying and resolving differences. Month-end is covered by overtime and agency staff, together about JPY 38 million a year. Formats differ by supplier, mixing paper, PDF and email. Management wants less overtime and a faster close, but no headcount cuts are planned for labor-relations reasons. The IT investment envelope this year is JPY 10 million or less."
+   ],
+   "given": [
+    {
+     "k": [
+      "月間の請求書件数",
+      "Invoices per month"
+     ],
+     "v": [
+      "約6,000件",
+      "about 6,000"
+     ]
+    },
+    {
+     "k": [
+      "1件の処理時間（現状）",
+      "Handling time per invoice today"
+     ],
+     "v": [
+      "約12分",
+      "about 12 minutes"
+     ]
+    },
+    {
+     "k": [
+      "経理担当の人件費単価",
+      "Loaded labor rate, accounting"
+     ],
+     "v": [
+      "3,200円/時（社会保険等を含む）",
+      "JPY 3,200 per hour, fully loaded"
+     ]
+    },
+    {
+     "k": [
+      "残業代と派遣費の合計",
+      "Overtime plus agency cost"
+     ],
+     "v": [
+      "年3,800万円",
+      "JPY 38 million a year"
+     ]
+    },
+    {
+     "k": [
+      "ベンダー見積（導入）",
+      "Vendor quote, implementation"
+     ],
+     "v": [
+      "初期費用 900万円",
+      "JPY 9 million up front"
+     ]
+    },
+    {
+     "k": [
+      "ベンダー見積（利用料）",
+      "Vendor quote, usage"
+     ],
+     "v": [
+      "1件あたり約25円",
+      "about JPY 25 per invoice"
+     ]
+    },
+    {
+     "k": [
+      "経理部の人数",
+      "Accounting headcount"
+     ],
+     "v": [
+      "12名（うち7名が請求書業務）",
+      "12 staff, 7 on invoices"
+     ]
+    },
+    {
+     "k": [
+      "決算の締めまでの日数",
+      "Days to close"
+     ],
+     "v": [
+      "現在8営業日",
+      "8 business days now"
+     ]
+    },
+    {
+     "k": [
+      "社内の社食の利用率",
+      "Staff canteen usage"
+     ],
+     "v": [
+      "78%（社内調査）",
+      "78 percent, internal survey"
+     ]
+    }
+   ],
+   "missing": [
+    [
+     "導入後の1件あたり処理時間（確認作業をどこまで残すか）",
+     "Handling time per invoice after rollout (how much human checking stays)"
+    ],
+    [
+     "浮いた時間のうち、実際にお金になる割合（残業・派遣の削減に直結する分）",
+     "Share of freed time that turns into real money (the part that cuts overtime and agency cost)"
+    ],
+    [
+     "利用の立ち上がり（1〜3年目に何%の請求書がこの流れに乗るか）",
+     "Adoption ramp: what share of invoices flows through it in years 1 to 3"
+    ],
+    [
+     "評価の維持と運用にかかる年間の固定費",
+     "Annual fixed cost to keep the evaluation and operations running"
+    ]
+   ],
+   "hints": [
+    [
+     "誰のPLのどの科目が下がるのかを先に特定する。工数が減っても、残業代・派遣費が下がらなければ財布は変わらない",
+     "Name whose P&L line goes down before anything else. Freed hours that do not reduce overtime or agency cost do not change the wallet"
+    ],
+    [
+     "読み取りの誤りを人が確認する工程は、導入後も残る。その時間と、評価を回し続ける運用の人件費を費用に入れる",
+     "Human review of read errors stays after rollout. Put that time, and the people who keep the evaluation running, into the cost"
+    ],
+    [
+     "全請求書が同じ流れに乗るわけではない。書式が荒い仕入先は後回しになる前提で、立ち上がりを置く",
+     "Not every invoice will join the flow. Assume rough-format suppliers come later and shape the ramp accordingly"
+    ]
+   ],
+   "cfoQs": [
+    [
+     "浮いた時間を時給で掛けた金額と、実際に決算書で下がる金額は、なぜ違うのか。いくら下がると見るか",
+     "Why does freed hours times hourly rate differ from what falls on the income statement, and how much do you expect to fall?"
+    ],
+    [
+     "初期費用以外に毎年かかる費用は何で、合計いくらか",
+     "What recurring costs exist besides the initial fee, and what is the annual total?"
+    ],
+    [
+     "この結論が逆転する前提はどれか。どこまで外れると3年の価値がマイナスになるか",
+     "Which assumption reverses the conclusion, and how far can it miss before the three-year value turns negative?"
+    ],
+    [
+     "いつ、何を見て、続けるか止めるかを決めるか",
+     "When and on what evidence will you decide to continue or stop?"
+    ],
+    [
+     "同じ資金を別の用途（例：会計基盤の更新や採用）に使った場合と比べて、なぜこちらか",
+     "Versus using the same money elsewhere, such as a ledger upgrade or hiring, why this one?"
+    ]
+   ],
+   "model": {
+    "where": [
+     "効果が出る場所は経理部のPLで、残業代と派遣費の科目。年3,800万円のうち、請求書業務に紐づく分から下げる。工数削減（時間）とコスト削減（円）は別物として扱い、浮いた時間の5割を残業・派遣の削減として実際のコスト削減に数える。残りの5割は決算の早期化と差異調査の深掘りに回す工数削減で、今回は円に換算しない。効果は1年目の下期から出始め、2年目に本格化する。人員の再配置は、7名の担当を月次分析と監査対応へ移す計画で別途示す。",
+     "The effect lands in the accounting department's P&L, on the overtime and agency lines. Of the JPY 38 million a year, only the invoice-related part is targeted. Freed hours and real cost cuts are kept apart: 50 percent of freed time is counted as actual overtime and agency reduction. The other 50 percent goes to a faster close and deeper difference analysis, and is not converted to yen. The effect starts in the second half of year 1 and becomes material in year 2. Redeploying the 7 staff to monthly analysis and audit support is shown in a separate plan."
+    ],
+    "inputs": {
+     "vol": 6000,
+     "tNow": 12,
+     "tAfter": 5,
+     "rate": 3200,
+     "realize": 50,
+     "adopt1": 40,
+     "adopt2": 70,
+     "adopt3": 90,
+     "rev": 0,
+     "build": 9000000,
+     "runUnit": 25,
+     "runFixed": 3000000,
+     "disc": 8
+    },
+    "assume": [
+     "導入後の処理時間は5分。読み取りの確認と例外処理を人が担うため、ゼロにはしない。お金になる割合は50%。残業と派遣の削減に直結するのは半分程度で、残りは決算早期化に使うため。立ち上がりは40%→70%→90%。書式が荒い仕入先は2年目以降に回すため。固定運用費は年300万円で、評価データの更新・精度の月次点検・担当者の運用時間（評価の維持）に充てる。割引率は8%。",
+     "Handling time after rollout is 5 minutes; reading checks and exceptions stay with people. Realization is 50 percent because only about half of the freed time maps to overtime and agency cuts, the rest goes to a faster close. Adoption is 40, 70, 90 percent because rough-format suppliers join from year 2. Fixed running cost is JPY 3 million a year for refreshing evaluation data, monthly accuracy checks and the people operating it. Discount rate is 8 percent."
+    ],
+    "sensitivity": [
+     "この題材で最も効くのは、お金になる割合。50%の置き方では3年の価値がわずかに正だが、およそ44%を下回るとマイナスに転じ、30%減（35%）では明確にマイナスになる。そのほか、現状の処理時間の短縮幅が小さい場合（導入後が6.5分以上）、件数が30%減る場合、人件費単価が30%低い場合も結論が逆転する。確かめ方は、PoCで実際の残業時間と派遣の発注時間数を2か月分測り、削減が円で出るかを見ること。立ち上がりと運用費は、動かしても結論は変わりにくい。",
+     "The decisive input is the realization share. At 50 percent the three-year value is slightly positive; it turns negative below about 44 percent, and clearly negative at 35 percent (30 percent lower). The conclusion also flips if the time saved per invoice is smaller (after-time of 6.5 minutes or more), if volume drops 30 percent, or if the labor rate is 30 percent lower. To check, measure actual overtime and agency hours for two months in the PoC and see whether the saving shows up in yen. Adoption and running cost rarely change the conclusion when moved."
+    ],
+    "kill": [
+     "PoCで止める：2か月で、読み取りの正解率が基準（例：金額・日付・仕入先の一致が95%以上）に届かない、または残業時間が実測で減らない場合。パイロットで止める：3か月で、お金になる割合の実測が40%を下回る場合は展開しない。展開前に、運用の人件費を含む費用が見積の1.3倍を超えていないかも確かめる。各ゲートの前に、投資は初期費用の3分の1ずつに分けて承認する。",
+     "Stop at PoC if, over 2 months, extraction accuracy misses the bar (for example 95 percent match on amount, date and supplier) or measured overtime does not fall. Stop at pilot if the measured realization share is under 40 percent after 3 months. Before rollout, also check that costs including operating labor are not above 1.3 times the quote. Release the investment in thirds, each tied to its gate."
+    ],
+    "cfoA": [
+     [
+      "全件が乗れば浮く時間は月に約700時間相当だが、金になるのは半分の約350時間分。お金になる割合を50%としたのは、半分は決算の早期化に使うため。1年目の効果は約540万円、3年目は約1,210万円と見る。",
+      "If every invoice joined, freed time would be about 700 hours a month, but only half, about 350 hours, becomes money, because half goes to a faster close. We expect about JPY 5.4 million in year 1 and about JPY 12.1 million in year 3."
+     ],
+     [
+      "年間の固定運用費が300万円、1件あたりの利用料が25円。3年目は件数が約65,000件で、利用料と合わせて年約460万円になる。初期費用900万円とは別に毎年かかる。",
+      "Fixed running cost is JPY 3 million a year plus JPY 25 per invoice. In year 3, about 65,000 invoices bring the total to about JPY 4.6 million a year, on top of the JPY 9 million up front."
+     ],
+     [
+      "お金になる割合が約44%を下回ると、3年の価値はマイナスになる。置いた50%は余裕が小さい。PoCで残業と派遣の実測を取って確かめる。",
+      "Below about 44 percent realization, the three-year value turns negative. Our 50 percent leaves little room, so we confirm it with measured overtime and agency hours in the PoC."
+     ],
+     [
+      "PoCは2か月で、正解率95%と残業の実測減を見る。パイロットは3か月で、お金になる割合が40%以上を条件にする。満たなければ展開しない。",
+      "The PoC runs 2 months and checks 95 percent accuracy and a measured overtime drop. The pilot runs 3 months and requires realization of at least 40 percent. If not met, we do not roll out."
+     ],
+     [
+      "同じ900万円を会計基盤の更新に使う案は、効果が間接的で数字にしにくい。残業と派遣の削減は円で測れ、段階的に止められる。ただし、7名の再配置と決算早期化の価値は今回のNPVに入れていないので、そちらは別に示す。",
+      "Spending the same JPY 9 million on a ledger upgrade has indirect effects that are hard to put in numbers. Overtime and agency cuts are measurable in yen and can be stopped in stages. The value of redeploying 7 staff and closing faster is not in this NPV and is shown separately."
+     ]
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "効果が出る場所を、経理部のPLの科目（残業代・派遣費など）で特定したか",
+      "Did you locate the effect in specific P&L lines of the accounting department, such as overtime and agency cost?"
+     ]
+    },
+    {
+     "c": [
+      "工数削減（時間）と、実際のコスト削減（円）を分けて書いたか",
+      "Did you separate freed hours from actual cost savings in yen?"
+     ]
+    },
+    {
+     "c": [
+      "浮いた時間のうちお金になる割合を置き、その理由を書いたか",
+      "Did you set the share of freed time that becomes money, and give a reason?"
+     ]
+    },
+    {
+     "c": [
+      "初期費用に加え、1件あたりの運用費と年間の固定運用費（評価の維持・運用の人件費）を入れたか",
+      "Did you include per-item running cost and annual fixed cost (evaluation upkeep, operating labor) besides the up-front cost?"
+     ]
+    },
+    {
+     "c": [
+      "利用の立ち上がりを100%一気ではなく、年ごとに置いたか",
+      "Did you ramp adoption year by year rather than assuming 100 percent at once?"
+     ]
+    },
+    {
+     "c": [
+      "どの前提が外れると結論が逆転するかを、数字つきで言えているか",
+      "Can you say with numbers which assumption reverses the conclusion?"
+     ]
+    },
+    {
+     "c": [
+      "PoC・パイロット・展開の各段階で、何を見て止めるかの撤退基準を書いたか",
+      "Did you write stop criteria for the PoC, pilot and rollout gates?"
+     ]
+    },
+    {
+     "c": [
+      "人員の再配置計画と、同じ資金の次善の使い道との比較に触れたか",
+      "Did you address the redeployment plan and compare with the next-best use of the same money?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bc-proposal",
+   "t": [
+    "提案書づくりと商談の質：法人向けサービス会社の営業",
+    "Proposal drafting and deal quality for a B2B service sales team"
+   ],
+   "ind": [
+    "法人向けITサービス",
+    "B2B IT services"
+   ],
+   "brief": [
+    "従業員400名の法人向け業務システム運用サービス会社。営業40名が月に約1,500件の提案書を作り、1件に約90分かかる。提案書は過去案件の流用が多く、顧客ごとの課題の整理に時間を割けていない。受注率は平均で22%。営業部長は「提案書づくりの時間を顧客との対話に回せば受注が伸びる」と期待するが、営業の人件費は固定で、人を減らす計画はない。経営は売上の上乗せを求めており、効果の測り方に不安がある。IT投資の承認は、3年で回収の見通しを前提とする。",
+    "A 400-employee B2B operations-services company. 40 salespeople write about 1,500 proposals a month, each taking about 90 minutes. Proposals mostly reuse past work, leaving little time to frame each customer's problem. The average win rate is 22 percent. The head of sales expects that moving drafting time into customer conversations will raise wins, but sales pay is fixed and no cuts are planned. Management wants revenue upside yet doubts how it can be measured. Investment approval requires a credible three-year payback."
+   ],
+   "given": [
+    {
+     "k": [
+      "月間の提案書数",
+      "Proposals per month"
+     ],
+     "v": [
+      "約1,500件",
+      "about 1,500"
+     ]
+    },
+    {
+     "k": [
+      "1件の作成時間（現状）",
+      "Drafting time per proposal today"
+     ],
+     "v": [
+      "約90分",
+      "about 90 minutes"
+     ]
+    },
+    {
+     "k": [
+      "営業の人件費単価",
+      "Loaded labor rate, sales"
+     ],
+     "v": [
+      "4,500円/時",
+      "JPY 4,500 per hour"
+     ]
+    },
+    {
+     "k": [
+      "現在の受注率",
+      "Current win rate"
+     ],
+     "v": [
+      "22%（直近1年）",
+      "22 percent, last 12 months"
+     ]
+    },
+    {
+     "k": [
+      "受注1件あたりの粗利",
+      "Gross margin per won deal"
+     ],
+     "v": [
+      "約11万円（月額サービスの年平均）",
+      "about JPY 110,000 per deal, yearly average of a monthly service"
+     ]
+    },
+    {
+     "k": [
+      "ベンダー見積",
+      "Vendor quote"
+     ],
+     "v": [
+      "導入と連携の初期費用 2,400万円、利用料は1件約300円",
+      "JPY 24 million up front, about JPY 300 per proposal in usage"
+     ]
+    },
+    {
+     "k": [
+      "営業の人数",
+      "Salespeople"
+     ],
+     "v": [
+      "40名",
+      "40 people"
+     ]
+    },
+    {
+     "k": [
+      "パイロット候補の営業所",
+      "Pilot office candidates"
+     ],
+     "v": [
+      "2か所（各10名）",
+      "2 offices, 10 people each"
+     ]
+    },
+    {
+     "k": [
+      "営業会議の頻度",
+      "Sales meeting frequency"
+     ],
+     "v": [
+      "週1回",
+      "weekly"
+     ]
+    }
+   ],
+   "missing": [
+    [
+     "導入後の提案書1件あたりの作成時間",
+     "Drafting time per proposal after rollout"
+    ],
+    [
+     "上乗せ売上（粗利ベース）を何で測り、どう帰属させるか（受注率が何ポイント上がるか）",
+     "How uplift (on a margin basis) is measured and attributed, such as how many points the win rate rises"
+    ],
+    [
+     "浮いた時間のうち、顧客との対話などお金につながる使い方に回る割合",
+     "Share of freed time that goes to customer conversations and similar money-making use"
+    ],
+    [
+     "利用の立ち上がりと、評価の維持にかかる年間の固定費",
+     "Adoption ramp and annual fixed cost to keep the evaluation running"
+    ]
+   ],
+   "hints": [
+    [
+     "売上ではなく粗利で見る。さらに、この施策がなくても受注したはずの分を引く（比較対象を置く）",
+     "Count margin, not revenue, and subtract what would have been won anyway by setting a comparison group"
+    ],
+    [
+     "浮いた営業時間はコスト削減ではない。人件費は固定なので、時間の価値は売上の上乗せ側で測る",
+     "Freed sales time is not a cost cut. Pay is fixed, so the value of time shows up on the revenue side"
+    ],
+    [
+     "受注率の変化は説明が難しい。パイロット2か所と対照の営業所を置き、何ポイントの差を条件に展開するかを先に決める",
+     "Win-rate changes are hard to explain. Set pilot offices and control offices and fix beforehand how many points of difference you need to scale"
+    ]
+   ],
+   "cfoQs": [
+    [
+     "上乗せ売上を、売上ではなく粗利の数字で、年いくらと見るか。その根拠は何か",
+     "What yearly uplift do you expect, in margin rather than revenue, and on what basis?"
+    ],
+    [
+     "営業の人件費は固定のはず。時間の節約はコスト削減として計上するのか、しないのか",
+     "Sales pay is fixed. Do you book time saved as a cost cut or not?"
+    ],
+    [
+     "上乗せが想定の7割にしかならなかったら、3年の価値はどうなるか",
+     "If the uplift is only 70 percent of plan, what happens to the three-year value?"
+    ],
+    [
+     "パイロットで何ポイントの受注率の差が出たら展開し、出なければどうするか",
+     "How many points of win-rate difference must the pilot show to roll out, and what if it does not?"
+    ],
+    [
+     "同じ資金を、営業の増員や既存顧客の深耕に使った場合と比べてどうか",
+     "How does this compare with using the same funds on adding sales staff or deepening existing accounts?"
+    ]
+   ],
+   "model": {
+    "where": [
+     "効果は営業部の売上総利益（粗利）に出る。主効果は、浮いた時間で顧客との対話が増え受注率が上がることによる粗利の上乗せで、年2,000万円と置く（受注率が1ポイント前後上がり、パイロットの対照比較で確かめる前提の仮置き）。工数削減（提案書の作成時間）は営業の人件費が固定のため、コスト削減としては数えず、時間単価で換算した分もお金になる割合20%だけを小さな補助効果として入れる。効果は1年目の下期から出る。",
+     "The effect shows in the sales department's gross profit. The main effect is extra margin from more customer conversations lifting the win rate, set at JPY 20 million a year (roughly a one-point win-rate gain, a provisional figure to be confirmed against control offices in the pilot). Freed drafting hours are not counted as cost cuts because sales pay is fixed; only 20 percent of their hourly value is included as a small supporting effect. The effect starts in the second half of year 1."
+    ],
+    "inputs": {
+     "vol": 1500,
+     "tNow": 90,
+     "tAfter": 50,
+     "rate": 4500,
+     "realize": 20,
+     "adopt1": 30,
+     "adopt2": 60,
+     "adopt3": 85,
+     "rev": 20000000,
+     "build": 24000000,
+     "runUnit": 300,
+     "runFixed": 8000000,
+     "disc": 10
+    },
+    "assume": [
+     "導入後の作成時間は50分。顧客ごとの課題整理は人が行うため、ゼロにはしない。お金になる割合は20%。浮いた時間のうち実際に商談に回るのは一部で、残りは社内会議や事務に吸収されるため。上乗せ粗利は年2,000万円で、これは受注率の上昇が約1ポイント程度（年18,000件の提案×1%×粗利約11万円）という控えめな置き方に基づく。計算機では上乗せが3年とも同額で入るため、1年目は楽観側である。立ち上がりは30%→60%→85%。評価の維持・運用の人件費を含む固定費は年800万円（提案の質の評価データの更新、受注率の月次集計、運用担当者の人件費）。割引率は10%。",
+     "Time after rollout is 50 minutes; framing each customer's problem stays with people. Realization is 20 percent because only part of freed time becomes sales calls, the rest is absorbed by meetings and admin. Uplift is JPY 20 million a year margin, from a modest gain of about one point (18,000 proposals x 1% x about JPY 110,000 margin). The calculator applies it equally in all three years, so year 1 is optimistic. Adoption is 30, 60, 85 percent. Fixed cost is JPY 8 million a year, covering evaluation data for proposal quality, monthly win-rate tracking and the operating staff. Discount rate is 10 percent."
+    ],
+    "sensitivity": [
+     "結論はほぼ上乗せ粗利の置き方で決まる。年2,000万円では3年の価値はプラスだが、およそ1,460万円（27%減）を下回るとマイナスに転じ、30%減（1,400万円）では負になる。時間の節約の効果は小さく、これだけでは費用を賄えない。そのため、確かめるべきは受注率の差。パイロットの2か所と対照の営業所で、同じ期間の受注率の差を測る。なお受注率は季節や大型案件で揺れるため、最低でも2四半期を見る。",
+     "The conclusion is driven almost entirely by the uplift assumption. At JPY 20 million a year the three-year value is positive; it turns negative below about JPY 14.6 million (27 percent lower), and is negative at JPY 14 million (30 percent lower). The time-saving effect is small and cannot cover the costs alone. So the thing to confirm is the win-rate gap: measure it between the two pilot offices and control offices over the same period. Win rates swing with seasons and large deals, so watch at least two quarters."
+    ],
+    "kill": [
+     "PoC（1か月）：提案書の品質を営業部長と顧客担当2名がブラインドで比べ、現状と同等以上でなければ止める。パイロット（2四半期、2営業所）：対照の営業所に比べて受注率の差が1ポイント未満なら展開しない。展開（2年目）：上乗せ粗利の実績が仮置きの7割を下回れば、追加投資を止めて規模を据え置く。投資は初期費用を3回に分けて、各ゲートの後で承認する。",
+     "PoC (1 month): the sales head and two account owners compare proposal quality blind; stop unless it is at least as good as today. Pilot (2 quarters, 2 offices): do not scale if the win-rate gap versus control offices is under 1 point. Rollout (year 2): if realized margin uplift is below 70 percent of plan, freeze further investment and hold the scale. Release the up-front cost in three tranches after each gate."
+    ],
+    "cfoA": [
+     [
+      "年2,000万円（粗利ベース）。根拠は、受注率が1ポイント程度上がるという控えめな置き方と、パイロットの対照比較で確かめる計画。受注額ではなく粗利で数えている。",
+      "JPY 20 million a year on a margin basis. It rests on a modest win-rate gain of about one point, to be confirmed by control-group comparison in the pilot. We count margin, not contract value."
+     ],
+     [
+      "コスト削減には数えない。営業の人件費は固定で、時間は商談に回って売上側に出る。補助的に、時間単価の20%分だけ小さく入れている。",
+      "We do not count it as a cost cut. Pay is fixed and the time goes into selling, which shows on the revenue side. As a small supporting effect, only 20 percent of its hourly value is included."
+     ],
+     [
+      "上乗せが70%の1,400万円になると、3年の価値は約マイナス150万円で、結論が逆転する。損益分岐は約1,460万円。",
+      "If uplift is 70 percent, JPY 14 million, the three-year value is about minus JPY 1.5 million and the conclusion flips. Break-even is about JPY 14.6 million."
+     ],
+     [
+      "パイロット2営業所の2四半期で、対照との受注率の差が1ポイント以上なら展開する。未満なら、追加投資せず、提案書の下書き機能だけを低コストで続けるかを再検討する。",
+      "If the two pilot offices show a win-rate gap of at least 1 point over two quarters, we roll out. Below that, we invest no more and reconsider keeping only the drafting aid at low cost."
+     ],
+     [
+      "営業の増員は固定費が増え、立ち上がりに時間がかかる。既存顧客の深耕は低コストだが、天井がある。今回の案は段階投資で止められる点が強みだが、効果が不確かなので、パイロットを前提にする。",
+      "Adding sales staff raises fixed costs and takes time to ramp. Deepening existing accounts is cheap but capped. This case can be stopped in stages, which is a strength, but the effect is uncertain, so it is conditional on a pilot."
+     ]
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "上乗せを、売上でなく粗利ベースで書いたか",
+      "Did you express the uplift on a margin basis, not revenue?"
+     ]
+    },
+    {
+     "c": [
+      "人件費が固定であることを踏まえ、時間の節約をコスト削減と同一視しなかったか",
+      "Did you avoid treating time saved as a cost cut, given that pay is fixed?"
+     ]
+    },
+    {
+     "c": [
+      "受注率など、上乗せを測る指標と、対照の置き方（帰属）を書いたか",
+      "Did you name the metric, such as win rate, and how the effect is attributed, for example control offices?"
+     ]
+    },
+    {
+     "c": [
+      "初期費用に加え、1件あたりの運用費と年間の固定運用費（評価の維持・運用の人件費）を入れたか",
+      "Did you include per-item running cost and annual fixed cost (evaluation upkeep, operating labor) besides the up-front cost?"
+     ]
+    },
+    {
+     "c": [
+      "上乗せが外れたとき結論が逆転する水準（損益分岐）を数字で言えているか",
+      "Can you state in numbers the uplift level at which the conclusion reverses?"
+     ]
+    },
+    {
+     "c": [
+      "パイロットで何を見て展開するかを、数値の基準で書いたか",
+      "Did you set a numeric criterion for scaling after the pilot?"
+     ]
+    },
+    {
+     "c": [
+      "PoC・パイロット・展開の各段階で、止める条件と投資の分割を書いたか",
+      "Did you write stop conditions and tranche releases for each gate?"
+     ]
+    },
+    {
+     "c": [
+      "営業の増員など、同じ資金の次善の使い道と比べたか",
+      "Did you compare with the next-best use of the same funds, such as adding sales staff?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bc-quality",
+   "t": [
+    "外観検査の自動化：不良の流出と在庫を抑える",
+    "Automated visual inspection to curb escapes and inventory"
+   ],
+   "ind": [
+    "製造（電子部品）",
+    "Manufacturing (electronic components)"
+   ],
+   "brief": [
+    "従業員350名の電子部品メーカー。完成品の外観検査を、月約4万ロット、検査員が目視で行っている。見落としによる不良の流出が年に数件あり、1件あたりの対応（回収・代替品・顧客への補償）で数百万円かかる。過去には、検査の厳しさを恐れて安全在庫を厚く積み、運転資金を圧迫している。検査員は不足気味で、採用は難しい。経営は「流出を減らし、在庫を絞りたい」が、コスト削減ではなく損失の回避が中心になるため、効果の数え方で意見が割れている。今期のIT投資枠は3,000万円以内である。",
+    "A 350-employee electronic-components maker. About 40,000 lots a month of finished goods are visually inspected by hand. Missed defects reach customers a few times a year, each costing several million yen in recalls, replacements and compensation. Out of fear of tight inspection, the plant has built thick safety stock, squeezing working capital. Inspectors are short and hard to hire. Management wants fewer escapes and leaner inventory, but because the benefit is loss avoidance rather than cost cutting, there is disagreement about how to count it."
+   ],
+   "given": [
+    {
+     "k": [
+      "月間の検査ロット数",
+      "Lots inspected per month"
+     ],
+     "v": [
+      "約40,000ロット",
+      "about 40,000 lots"
+     ]
+    },
+    {
+     "k": [
+      "1ロットの検査時間（現状）",
+      "Inspection time per lot today"
+     ],
+     "v": [
+      "約3分",
+      "about 3 minutes"
+     ]
+    },
+    {
+     "k": [
+      "検査員の人件費単価",
+      "Loaded labor rate, inspectors"
+     ],
+     "v": [
+      "2,800円/時",
+      "JPY 2,800 per hour"
+     ]
+    },
+    {
+     "k": [
+      "不良の流出件数",
+      "Escapes per year"
+     ],
+     "v": [
+      "過去3年で年平均4件",
+      "4 per year on a 3-year average"
+     ]
+    },
+    {
+     "k": [
+      "流出1件あたりの対応費用",
+      "Cost per escape"
+     ],
+     "v": [
+      "平均約500万円（幅は200万〜1,500万円）",
+      "about JPY 5 million on average, ranging JPY 2 million to 15 million"
+     ]
+    },
+    {
+     "k": [
+      "安全在庫の積み増し額",
+      "Extra safety stock held"
+     ],
+     "v": [
+      "約3億円（金利負担は年2%と仮定）",
+      "about JPY 300 million, assuming a 2 percent carrying rate"
+     ]
+    },
+    {
+     "k": [
+      "ベンダー見積",
+      "Vendor quote"
+     ],
+     "v": [
+      "導入と設備連携の初期費用 2,200万円、利用料は1ロット約8円",
+      "JPY 22 million up front, about JPY 8 per lot in usage"
+     ]
+    },
+    {
+     "k": [
+      "検査員の欠員数",
+      "Inspector vacancies"
+     ],
+     "v": [
+      "3名分",
+      "3 positions"
+     ]
+    },
+    {
+     "k": [
+      "工場の見学者数",
+      "Factory visitors"
+     ],
+     "v": [
+      "年120名",
+      "120 a year"
+     ]
+    }
+   ],
+   "missing": [
+    [
+     "導入後の1ロットあたり検査時間",
+     "Inspection time per lot after rollout"
+    ],
+    [
+     "浮いた時間のうちお金になる割合（欠員補充・残業の抑制に直結する分）",
+     "Share of freed time that turns into money (the part that avoids hiring to fill vacancies and cuts overtime)"
+    ],
+    [
+     "回避できる損失の見積（流出が何割減るか、確率×1件あたりの影響）",
+     "Estimate of avoided loss: how much escapes fall, probability times impact per event"
+    ],
+    [
+     "利用の立ち上がり、評価の維持にかかる年間の固定費",
+     "Adoption ramp and annual fixed cost to keep the evaluation running"
+    ]
+   ],
+   "hints": [
+    [
+     "リスク回避の価値は、確率×影響で期待値にする。起きなかった損失は実績として見えないので、前提を明示する",
+     "Value risk avoidance as probability times impact. A loss that did not occur is invisible in actuals, so state the assumptions"
+    ],
+    [
+     "在庫の圧縮は資本の話。解放される現金そのものではなく、金利負担や保管費の減少として年間の効果に直す",
+     "Inventory reduction is a capital effect. Convert it to yearly carrying and storage cost reduction, not the released cash itself"
+    ],
+    [
+     "見落とし率が下がらなければ価値は出ない。正解率だけでなく、見落とし（不良を良品と判定）の率で評価する",
+     "Without a lower miss rate there is no value. Judge by the miss rate (a defect passed as good), not just overall accuracy"
+    ]
+   ],
+   "cfoQs": [
+    [
+     "回避できる損失は、いくらを、どの確率の前提で見ているか。実績のない数字をどう守るか",
+     "How much loss do you count as avoided, on what probability assumption, and how do you defend a number with no actuals?"
+    ],
+    [
+     "在庫の圧縮は、年間の効果としていくらか。解放される現金は効果に二重計上していないか",
+     "What is the yearly effect of cutting inventory, and are you double-counting the released cash?"
+    ],
+    [
+     "検査員の時間の節約は、欠員補充や残業の削減として本当に円になるのか",
+     "Does inspector time saved really turn into yen as avoided hiring or less overtime?"
+    ],
+    [
+     "流出が減らなかったら、いつ気づき、どこで止めるか",
+     "If escapes do not fall, when will you notice and where do you stop?"
+    ],
+    [
+     "同じ資金を設備の保全や検査員の採用に使う案と比べてどうか",
+     "How does this compare with spending the same funds on equipment maintenance or hiring inspectors?"
+    ]
+   ],
+   "model": {
+    "where": [
+     "効果は3か所に分かれる。①品質コスト（流出の対応費用）：年4件×平均500万円＝約2,000万円のうち6割減を期待値として見て、年約1,200万円の損失回避。②在庫の金利負担：安全在庫3億円を3分の1圧縮すると、年約200万円の金利・保管の減少。①と②は売上の上乗せではなく損失・費用の回避で、合算して年1,400万円と置く。③検査員の時間：欠員3名分の採用・残業を抑える範囲で、お金になる割合30%だけを円に数える。",
+     "The effect has three parts. 1) Quality cost: 4 escapes a year at about JPY 5 million is about JPY 20 million; a 60 percent expected reduction avoids about JPY 12 million a year. 2) Inventory carrying cost: compressing the JPY 300 million of safety stock by one third saves about JPY 2 million a year in interest and storage. Parts 1 and 2 are avoided loss and cost, not revenue, and are combined at JPY 14 million a year. 3) Inspector time: only 30 percent of freed hours counts as yen, to the extent it avoids hiring or overtime for the 3 vacancies."
+    ],
+    "inputs": {
+     "vol": 40000,
+     "tNow": 3,
+     "tAfter": 1.5,
+     "rate": 2800,
+     "realize": 30,
+     "adopt1": 50,
+     "adopt2": 80,
+     "adopt3": 95,
+     "rev": 12000000,
+     "build": 22000000,
+     "runUnit": 8,
+     "runFixed": 5000000,
+     "disc": 8
+    },
+    "assume": [
+     "導入後の検査時間は1.5分。判定を人が確認する工程は残るため、半減までとする。お金になる割合は30%。欠員補充や残業の抑制に使われる分だけを数え、残りは検査の品質向上に使うため。回避できる損失は、上の1,400万円から実績のない分を約15%割り引いた年1,200万円として、売上の上乗せの欄に入れて計算する。立ち上がりは50%→80%→95%。固定運用費は年500万円で、見落とし率を測る評価データの更新、画像データの管理、運用の人件費（評価の維持）に充てる。割引率は8%。",
+     "Inspection time after rollout is 1.5 minutes; a human confirmation step stays, so we stop at halving. Realization is 30 percent: only the part used for avoiding vacancy hiring or overtime counts, the rest goes to better inspection quality. Avoided loss is JPY 12 million a year, the JPY 14 million above discounted by about 15 percent for lack of actuals, entered in the revenue-uplift field. Adoption is 50, 80, 95 percent. Fixed cost is JPY 5 million a year for refreshing evaluation data that measures the miss rate, image data management and operating staff. Discount rate is 8 percent."
+    ],
+    "sensitivity": [
+     "この結論は、回避できる損失の置き方で最も揺れる。年1,200万円では3年の価値はプラスだが、約890万円（26%減）を下回るとマイナスに転じ、30%減（840万円）でも負になる。次に効くのは検査員の時間のお金になる割合で、30%が21%（30%減）に下がると、価値は約790万円から約220万円に縮む。流出が年4件から減らなければ、損失回避が実現しない。確かめ方は、PoCで過去の不良サンプルを使い、見落とし率を現状の目視と比べること。流出の件数は少なく、運にも左右されるため、実績ではなく見落とし率で判断する。",
+     "The conclusion is most sensitive to the avoided-loss figure. At JPY 12 million a year the three-year value is positive; it turns negative below about JPY 8.9 million (26 percent lower), and is negative at JPY 8.4 million (30 percent lower). Next comes the realization share of inspector time: if 30 percent falls to 21 percent, the value shrinks from about JPY 7.9 million to about JPY 2.2 million. If escapes do not fall from 4 a year, the avoidance never materializes. To check, use past defect samples in the PoC and compare the miss rate with today's manual inspection. Escapes are few and partly luck, so judge by miss rate rather than actual incident counts."
+    ],
+    "kill": [
+     "PoC（2か月）：過去の不良サンプルでの見落とし率が、現状の目視以下でなければ止める。パイロット（3か月、1ライン）：見落とし率が現状の半分以下で、かつ誤検出による再検査が検査時間の削減を食いつぶしていないことを見る。展開（2年目）：流出の実績が、年間で見て改善の方向でなければ追加投資を止める。在庫の圧縮は、見落とし率の実績を確認してから段階的に進め、先に在庫を絞らない。",
+     "PoC (2 months): stop unless the miss rate on past defect samples is no worse than today's manual inspection. Pilot (3 months, one line): the miss rate must be at most half of today's, and false alarms must not eat up the inspection-time savings through re-inspection. Rollout (year 2): stop further investment if the annual escape record is not improving. Cut inventory step by step only after the miss-rate evidence is in; do not cut stock first."
+    ],
+    "cfoA": [
+     [
+      "流出の期待損失は年約2,000万円で、その6割減に在庫の分を足した1,400万円から、実績のない分を約15%割り引いて1,200万円としている。起きなかった損失は見えないので、PoCの見落とし率の実測と、過去3年の件数を根拠に置き、毎年の実績で見直す。",
+      "Expected escape loss is about JPY 20 million a year; a 60 percent cut plus the inventory effect gives JPY 14 million, discounted about 15 percent for lack of actuals to JPY 12 million. Avoided losses are invisible, so we base it on measured PoC miss rates and the past three years of counts, and review it yearly."
+     ],
+     [
+      "安全在庫3億円の3分の1を圧縮すると、金利・保管の減少が年約200万円。この分は1,400万円に含み、割引後の1,200万円で計算している。解放される現金そのものは効果に数えていないので、二重計上はしない。",
+      "Cutting one third of the JPY 300 million safety stock saves about JPY 2 million a year in interest and storage. That is included in the JPY 14 million and so in the discounted JPY 12 million. The released cash itself is not counted as a benefit, so there is no double-counting."
+     ],
+     [
+      "お金になるのは30%まで。欠員3名分の採用と残業を抑える範囲だけを数え、残りは検査の品質に使う。人員削減は前提にしない。",
+      "Only 30 percent turns into money, limited to avoided hiring for the 3 vacancies and less overtime. The rest goes into inspection quality. No headcount reduction is assumed."
+     ],
+     [
+      "PoCの見落とし率が現状以下でなければ止める。パイロットで半分以下を確認し、展開後も流出の実績が改善しなければ追加投資を止める。在庫は証拠が出てから絞る。",
+      "We stop if the PoC miss rate is not at least as good as today. We confirm half or less in the pilot, and stop further investment if escapes do not improve after rollout. Inventory is cut only once evidence is in."
+     ],
+     [
+      "設備の保全は故障の予防で、流出には効かない。検査員の採用は不足を埋めるが、見落としは目視のままで残る。今回の案は損失回避に直接効くが、実績のない数字に頼るので、段階投資にして根拠を積む。",
+      "Equipment maintenance prevents breakdowns but not escapes. Hiring inspectors fills vacancies but leaves manual misses in place. This case targets loss avoidance directly, but relies on figures without actuals, so we stage the investment to build evidence."
+     ]
+    ]
+   },
+   "rubric": [
+    {
+     "c": [
+      "損失の回避を、確率×影響の期待値として、前提を明示して書いたか",
+      "Did you express loss avoidance as probability times impact, with the assumptions stated?"
+     ]
+    },
+    {
+     "c": [
+      "在庫の圧縮を、解放される現金ではなく、年間の金利・保管費の減少として扱い、二重計上を避けたか",
+      "Did you treat inventory cuts as yearly carrying cost reduction, not released cash, avoiding double-counting?"
+     ]
+    },
+    {
+     "c": [
+      "検査時間の節約を、実際に円になる分（欠員補充・残業）と分けて書いたか",
+      "Did you separate inspection time saved from the part that really becomes yen, such as vacancy hiring and overtime?"
+     ]
+    },
+    {
+     "c": [
+      "初期費用に加え、1ロットあたりの運用費と年間の固定運用費（評価の維持・運用の人件費）を入れたか",
+      "Did you include per-lot running cost and annual fixed cost (evaluation upkeep, operating labor) besides the up-front cost?"
+     ]
+    },
+    {
+     "c": [
+      "見落とし率など、価値が出るかを判断する指標を置いたか（正解率だけにしていないか）",
+      "Did you set an indicator such as the miss rate to judge value, rather than accuracy alone?"
+     ]
+    },
+    {
+     "c": [
+      "損失回避の置き方が外れたとき結論が逆転する水準を、数字で言えているか",
+      "Can you state in numbers the avoided-loss level at which the conclusion reverses?"
+     ]
+    },
+    {
+     "c": [
+      "PoC・パイロット・展開の各段階で何を見て止めるか、在庫を絞る順序も含めて書いたか",
+      "Did you write what to check at each gate, including the order of cutting inventory?"
+     ]
+    },
+    {
+     "c": [
+      "設備の保全や採用など、同じ資金の次善の使い道と比べたか",
+      "Did you compare with the next-best use of the same funds, such as maintenance or hiring?"
+     ]
+    }
+   ]
+  }
+ ]
+}

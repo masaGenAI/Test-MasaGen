@@ -1,0 +1,47 @@
+{
+ "_note": "書く演習：見解（POV）の問いと模範。模範の数字は data/aistack/sources.py の台帳で確かめたもの（nv_fy26・epoch26・iconiq26、2026-12-01確認）。数字を足すときは台帳にある事実だけを、出典と時点つきで使う。",
+ "items": [
+  {"id": "pov-margin",
+   "q": ["AIで最も儲かっているのはどの層か。「優れたモデルを持つ会社が勝つ」という通説は正しいか。", "Which layer of AI is actually making money? Is the received view that the company with the best model wins right?"],
+   "where": ["材料：AIスタックの粗利率のカード（NVIDIAの決算、Epoch AIによるOpenAIの推計、ICONIQの調査）と、3つの数字の定義の違い。", "Material: the gross-margin cards in AI Stack (NVIDIA's results, Epoch AI's estimate for OpenAI, ICONIQ's survey) and how their definitions differ."],
+   "tabs": ["aistack", "factbook"],
+   "model": {
+    "common": ["AIで最も儲かるのは優れたモデルを持つ会社で、モデルが賢くなるほど利益はその会社に集まる。", "The company with the best model makes the most from AI, and the smarter the model, the more profit flows to it."],
+    "claim": ["少なくとも2025年時点では、利益は計算ハードウェアに厚く、モデルを作る会社の粗利は薄い。分かれ目はモデルの賢さより、推論の原価をどこまで下げられるかにある。", "At least as of 2025, profit is thick in compute hardware and thin for the model makers. What decides it is how far inference cost can be pushed down, more than how clever the model is."],
+    "grounds": ["1) NVIDIAの2026年度（2026年1月に終わる会計年度）のGAAP粗利率は71.1%（NVIDIA、2026年2月）。決算の数字で、事実。\n2) OpenAIの「GPT-5期」（2025年8〜12月）の粗利率は約30%（Epoch AI、2026年1月、推計）。推論などの計算費を原価にした外部の推計で、決算ではない。\n3) AI製品を作るソフトウェア企業の粗利率は2025年に45%（ICONIQ、2026年7月の調査）。経営層への調査の回答。\n3つは定義が違うので、順位ではなく傾向として読む。", "1) NVIDIA's GAAP gross margin for fiscal 2026 (the year ending January 2026) was 71.1% (NVIDIA, Feb 2026) — reported results, a fact.\n2) OpenAI's gross margin in the 'GPT-5 period' (Aug–Dec 2025) was about 30% (Epoch AI, Jan 2026, estimate) — an outside estimate that counts compute such as inference as cost, not reported results.\n3) Software companies building AI products had a 45% gross margin in 2025 (ICONIQ, survey of July 2026) — survey answers from executives.\nThe three use different definitions, so read them as a direction, not a ranking."],
+    "ask": ["自社のAI投資の採算は、どの層の値付けに左右されているか。計算の値下がりを待つべき支出と、いま払うべき支出を分けられているか。", "Which layer's pricing is our AI investment's return actually exposed to? Have we separated spend we should wait on as compute gets cheaper from spend we should commit now?"],
+    "first": ["来週、AI関連の支出を層（計算・クラウド・モデル・基盤・アプリ・実装支援）ごとに棚卸しし、単価が下がり続ける支出と、仕事量に比例して増える支出に分ける。", "Next week, list AI-related spend by layer (compute, cloud, models, platform, apps, implementation) and split it into spend whose unit price keeps falling and spend that grows with the volume of work."],
+    "falsify": ["モデルを作る会社の粗利率が、推論の効率化で計算ハードウェアの会社に近づく（例えば決算で60%台が2四半期続く）なら、この見解を改める。", "If the model makers' gross margins close in on the hardware makers' through cheaper inference — say, reported margins in the 60s for two quarters running — I will revise this view."]
+   }},
+  {"id": "pov-poc",
+   "q": ["PoCが本番に進まないのは、技術が未熟だからか。", "Do PoCs fail to reach production because the technology is immature?"],
+   "where": ["材料：AIスタックの論点（IDC Japan：PoCで期待した効果を得られなかった経験のある企業が約6割）と、手法箱のPoC設計・判定ドリル。", "Material: the AI Stack issues (IDC Japan: about 60% of companies have had a PoC fall short) and the PoC design and gate drills in the Toolbox."],
+   "tabs": ["aistack", "toolbox"]},
+  {"id": "pov-agentcost",
+   "q": ["エージェントの費用は、人数ではなく仕事量で増える。AIの予算はどう組み直すべきか。", "Agent costs grow with the volume of work, not with headcount. How should AI budgets be rebuilt?"],
+   "where": ["材料：AIスタックのお金の流れ（Menloの計画と実績の差、ICONIQの「1回10セントの見積もりが1.5ドルを超えた」例）と、提案の型の計算。", "Material: the money flows in AI Stack (Menlo's plan-versus-actual gap, ICONIQ's example of a 10-cent estimate passing $1.50) and the Proposal Kit calculator."],
+   "tabs": ["aistack", "proposal"]},
+  {"id": "pov-model",
+   "q": ["最先端モデルは数か月で追い抜かれる。提案や契約をモデル名で組むのをやめるべきか。", "Frontier models are overtaken within months. Should we stop building proposals and contracts around a model's name?"],
+   "where": ["材料：AIスタック（Epoch AIの「急速に陳腐化する設備」という見方、a16zの同一性能の単価の下落）と、アーキテクチャ事例の選定理由。", "Material: AI Stack (Epoch AI's 'rapidly depreciating asset' view, a16z on the falling price of equal performance) and the reasons for choices in the Architecture Cases."],
+   "tabs": ["aistack", "archcase"]},
+  {"id": "pov-gov",
+   "q": ["統制は導入を遅らせるのか、それとも速くするのか。", "Does governance slow adoption down, or speed it up?"],
+   "where": ["材料：ガバナンス道場の判定演習とシナリオ、失敗事例。", "Material: the Governance Dojo drills and scenarios, and the failure cases."],
+   "tabs": ["govdojo", "postmortem"]},
+  {"id": "pov-bpr",
+   "q": ["業務を組み直さずにAIを入れると、効果はどこで消えるのか。", "If AI goes in without redesigning the work, where does the benefit disappear?"],
+   "where": ["材料：業務再設計の7ステップと、変革の実務の定着の診断。", "Material: the seven steps of process redesign and the adoption diagnosis in Change in Practice."],
+   "tabs": ["bpr", "xform"]}
+ ],
+ "rubric": [
+  {"c": ["通説を、反論の余地がある具体的な一文で書いたか（都合のよい藁人形にしていないか）", "Did you state the received view as a specific sentence a reasonable person holds (not a straw man)?"]},
+  {"c": ["自分の見解を一文で言い切り、通説のどこが違うかが分かるか", "Is your view one committed sentence that makes clear where the received view goes wrong?"]},
+  {"c": ["根拠3つのすべてに、出典と時点を書いたか", "Does every one of the three grounds carry a source and a date?"]},
+  {"c": ["事実（決算・公式発表）と推計・調査を書き分け、定義の違う数字で順位を付けていないか", "Did you separate facts (results, official releases) from estimates and surveys, and avoid ranking figures with different definitions?"]},
+  {"c": ["根拠が見解を直接支えているか（関係の薄い数字を並べていないか）", "Do the grounds directly support the view, rather than listing loosely related numbers?"]},
+  {"c": ["経営への問いが、答え次第で意思決定が変わる問いになっているか", "Is the question for management one whose answer changes a decision?"]},
+  {"c": ["最初の一歩が、来週から始められる具体的な行動か", "Is the first step a concrete action that can start next week?"]},
+  {"c": ["反証条件を数字と時期で書き、外れたら見解を改めると言えているか", "Did you write what would prove you wrong, in numbers and dates, and commit to revising the view?"]}
+ ]
+}

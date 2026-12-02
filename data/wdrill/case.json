@@ -1,0 +1,22 @@
+{
+ "_note": "書く演習：自分の導入事例。model は形を示すための架空の例（実在の企業・数字ではない）。",
+ "model": {
+  "head": ["中堅製造業の技術問い合わせで、一次回答を作る時間を約4割短くした（6か月）", "Cut the time to draft first replies to technical enquiries by about 40% at a mid-size manufacturer (six months)"],
+  "ctx": ["国内の中堅製造業（従業員は千人規模）。製品の技術的な問い合わせを窓口の担当者が受け、設計部門に確かめながら回答していた。※形を示すための架空の例。", "A mid-size domestic manufacturer (around a thousand staff). Front-desk staff took technical enquiries about products and answered them after checking with the design team. (A fictional example to show the shape.)"],
+  "before": ["1件の一次回答に平均40分前後かかり、そのうち半分ほどが過去の回答や仕様書を探す時間だった（担当者の作業記録を2週間とって測った）。問い合わせの約3割で設計部門への確認が発生していた。", "A first reply took about 40 minutes on average, roughly half of it spent searching past replies and specifications (measured from two weeks of staff activity logs). About 30% of enquiries needed a check with the design team."],
+  "action": ["私は導入の責任者として、対象を「過去に同じ質問がある問い合わせ」に絞り、過去の回答と仕様書を根拠に下書きを出す仕組みを選んだ。評価セット（代表的な問い合わせ40件）と合格の基準を先に決め、設計部門の確認が要る質問は下書きを出さずに回す線引きを担当者と決めた。開発は外部の会社が担い、運用のルールと定着の追いかけは私が持った。", "As the adoption lead, I narrowed the scope to enquiries with a past precedent and chose a set-up that drafts replies grounded in past answers and specifications. I set the evaluation set (40 representative enquiries) and pass criteria first, and agreed with the staff where to draw the line so that questions needing the design team were routed without a draft. An outside firm built it; I owned the operating rules and tracking adoption."],
+  "after": ["6か月後、一次回答の作成時間は平均で約4割短くなった（同じ方法で2週間測定）。設計部門への確認は約3割から約2割に減った。ただし同じ時期に製品の改訂が少なかったことも効いている可能性がある。", "After six months the time to draft a first reply was about 40% shorter on average (measured the same way over two weeks). Checks with the design team fell from about 30% to about 20%, though fewer product revisions in the same period may also have helped."],
+  "learn": ["最初の2か月、担当者は下書きを使わなかった。根拠の文書が画面に出ず、確かめる手間が減らなかったためだ。根拠を下書きの横に並べてから使われ始めた。次は、使われる条件（根拠の見せ方）をPoCの合格基準に入れる。", "For the first two months staff did not use the drafts, because the source documents were not shown and checking took as long as before. Use began once the sources sat next to the draft. Next time I will put the conditions for use (how sources are shown) into the PoC pass criteria."],
+  "line": ["製造業の問い合わせ窓口で、AIを評価と現場の使い方まで含めて本番に乗せる人、として声がかかる状態をつくる。", "Be the person manufacturers call to put AI for enquiry desks into production, evaluation and front-line use included."]
+ },
+ "rubric": [
+  {"c": ["見出しだけで、誰の何がどれだけ変わったかが分かるか", "Does the headline alone say whose what changed by how much?"]},
+  {"c": ["業種・規模・地域の組み合わせから、顧客が特定されない抽象度になっているか", "Is the client abstracted so that industry, size and region together do not identify them?"]},
+  {"c": ["Beforeの数字と、その測り方を書いたか", "Did you give the Before in numbers and say how it was measured?"]},
+  {"c": ["自分の役割と判断を、チームの成果と分けて書いたか", "Did you separate your own role and decisions from the team's result?"]},
+  {"c": ["Afterを同じ測り方・期間で示し、因果の限界（ほかの要因）に触れたか", "Did you show the After with the same method and period, and name the limits of attribution?"]},
+  {"c": ["効かなかったことと、次に変える点を書いたか", "Did you write what did not work and what you would change next time?"]},
+  {"c": ["数字は幅や比率にし、守秘を破る固有の値を書いていないか", "Are figures ranges or ratios, with no exact values that would breach a confidence?"]},
+  {"c": ["最後の一文が、ポジショニング（誰のどんな課題なら自分か）につながっているか", "Does the last sentence connect to your positioning (whose problem you are the person for)?"]}
+ ]
+}
