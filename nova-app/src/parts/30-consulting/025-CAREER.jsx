@@ -141,6 +141,48 @@ function CcSample({ s, lang }) {
   );
 }
 
+
+// ---------- 見た目の共通部品（見出し・数字・手順・系統の見出し・カードの反応） ----------
+const CC_CSS = `.cc-card{transition:box-shadow .15s ease,transform .15s ease,border-color .15s ease}
+.cc-card:hover{box-shadow:0 6px 18px rgba(15,27,45,.10);transform:translateY(-1px)}
+.cc-card:focus-visible,.cc-btn:focus-visible{outline:2px solid #2E5BFF;outline-offset:2px}
+.cc-btn{transition:background .15s ease,color .15s ease,border-color .15s ease}`;
+function CcStyle() { return <style>{CC_CSS}</style>; }
+function CcHead({ eyebrow, title, lead, stats, children }) {
+  return (
+    <div style={{ marginBottom: 18 }}>
+      <CcStyle />
+      {eyebrow ? <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: 1.2, color: C.gold, marginBottom: 4 }}>{eyebrow}</div> : null}
+      <h2 style={{ fontFamily: serif, fontSize: 26, lineHeight: 1.35, margin: "0 0 8px", color: C.ink }}>{title}</h2>
+      {lead ? <p style={{ fontSize: 14, color: C.sub, lineHeight: 1.85, margin: 0, maxWidth: 760 }}>{lead}</p> : null}
+      {stats && stats.length ? (
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 12 }}>
+          {stats.map(([n, l], i) => <div key={i} style={{ background: "#fff", border: `1px solid ${C.line}`, borderRadius: 10, padding: "7px 12px", minWidth: 92 }}><div style={{ fontFamily: serif, fontSize: 19, fontWeight: 700, color: C.ink, lineHeight: 1.2 }}>{n}</div><div style={{ fontSize: 11, color: C.sub }}>{l}</div></div>)}
+        </div>
+      ) : null}
+      {children}
+    </div>
+  );
+}
+function CcSteps({ steps }) {
+  return (
+    <ol style={{ listStyle: "none", padding: 0, margin: "12px 0 0", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,180px),1fr))", gap: 8 }}>
+      {steps.map((x, i) => <li key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", background: "#fff", border: `1px solid ${C.line}`, borderRadius: 10, padding: "8px 10px", fontSize: 12.5, lineHeight: 1.6 }}><span style={{ flex: "0 0 auto", width: 20, height: 20, borderRadius: 10, background: C.ink, color: "#fff", fontSize: 11, fontWeight: 800, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span><span>{x}</span></li>)}
+    </ol>
+  );
+}
+function CcGroupHead({ g, n }) {
+  const col = ccGroupCol[g[0]];
+  return (
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "2px 10px", alignItems: "center", margin: "22px 0 10px", paddingBottom: 6, borderBottom: `1px solid ${C.line}` }}>
+      <span style={{ width: 26, height: 26, borderRadius: 7, background: col, color: "#fff", fontWeight: 800, fontSize: 13, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>{g[0]}</span>
+      <span style={{ fontSize: 16, fontWeight: 800, color: C.ink }}>{g[1]}</span>
+      {n != null ? <span style={{ fontSize: 11.5, color: C.sub, fontWeight: 700 }}>{n}種類</span> : null}
+      <span style={{ fontSize: 12.5, color: C.sub, flexBasis: "100%", paddingLeft: 36 }}>{g[2]}</span>
+    </div>
+  );
+}
+
 // ---------- 1. コンサルタントの地図（7系統30種類） ----------
 function CareerMapTab({ lang, goSkill }) {
   const [sel, setSel] = useState(null);
@@ -163,7 +205,7 @@ function CareerMapTab({ lang, goSkill }) {
         </Card>
         <Card style={{ marginBottom: 14 }}>
           <div style={{ fontSize: 14, fontWeight: 800 }}>この種類で必須（◎）の横断スキル — {must.length}項目</div>
-          <div style={{ marginTop: 8 }}>{must.map((s) => <button key={s.id} onClick={() => goSkill(s.id)} style={{ fontSize: 12, border: `1px solid ${C.line}`, background: "#fff", borderRadius: 14, padding: "3px 10px", margin: "0 5px 5px 0", cursor: "pointer" }}>{s.name}</button>)}</div>
+          <div style={{ marginTop: 8 }}>{must.map((s) => <button key={s.id} className="cc-card" onClick={() => goSkill(s.id)} style={{ fontSize: 12, border: `1px solid ${C.line}`, background: "#fff", borderRadius: 14, padding: "3px 10px", margin: "0 5px 5px 0", cursor: "pointer" }}>{s.name}</button>)}</div>
         </Card>
         {tsk.skills ? (
           <Card style={{ marginBottom: 14 }}>
@@ -191,14 +233,13 @@ function CareerMapTab({ lang, goSkill }) {
   return (
     <div>
       <CcEnNote lang={lang} />
-      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>コンサルタントの地図 — 7系統30種類</h2>
-      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 14px" }}>分類の軸は「提供する機能」。金融・製造などの業界は別の軸で、どの種類とも組み合わさる。カードを押すと、その種類で必須の横断スキル・専門スキル・成果物の手本が開く。</p>
+      <CcHead eyebrow="CAREER · MAP" title="コンサルタントの地図" lead="分類の軸は「提供する機能」。金融・製造などの業界は別の軸で、どの種類とも組み合わさる。カードを押すと、その種類で必須の横断スキル・専門スキル・成果物の手本が開く。" stats={[["7", "系統"], ["30", "種類"], ["71", "横断スキル"], [String(CC.nspec), "専門スキル"]]} />
       {CC.groups.map((g) => (
         <div key={g[0]} style={{ marginBottom: 16 }}>
-          <div style={{ display: "flex", gap: 8, alignItems: "baseline", marginBottom: 6 }}><span style={{ fontSize: 15, fontWeight: 800, color: ccGroupCol[g[0]] }}>{g[0]}　{g[1]}</span><span style={{ fontSize: 12, color: C.sub }}>{g[2]}</span></div>
+          <CcGroupHead g={g} n={CC.types.filter((t) => t[0][0] === g[0]).length} />
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))", gap: 8 }}>
             {CC.types.filter((t) => t[0][0] === g[0]).map((t) => (
-              <button key={t[0]} onClick={() => { setSel(t[0]); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} style={{ textAlign: "left", background: "#fff", border: `1px solid ${C.line}`, borderLeft: `4px solid ${ccGroupCol[g[0]]}`, borderRadius: 10, padding: "9px 11px", cursor: "pointer", fontFamily: sans }}>
+              <button key={t[0]} className="cc-card" onClick={() => { setSel(t[0]); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} style={{ textAlign: "left", background: "#fff", border: `1px solid ${C.line}`, borderLeft: `4px solid ${ccGroupCol[g[0]]}`, borderRadius: 10, padding: "9px 11px", cursor: "pointer", fontFamily: sans }}>
                 <div style={{ fontSize: 11, color: C.sub, fontWeight: 700 }}>{t[0]}</div>
                 <div style={{ fontSize: 13.5, fontWeight: 800, color: C.txt }}>{t[1]}</div>
                 <div style={{ fontSize: 12, color: C.sub, lineHeight: 1.55, marginTop: 2 }}>{t[2]}</div>
@@ -270,8 +311,7 @@ function CareerSkillsTab({ lang, focus, goQuiz }) {
   return (
     <div>
       <CcEnNote lang={lang} />
-      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>スキル体系 — 横断スキル8カテゴリ71項目</h2>
-      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 10px" }}>{CC.w5h.map((x) => `${x[0]}：${x[1]}`).slice(1, 2).join("")}　使い方：{(CC.w5h[3] || [])[1]}</p>
+      <CcHead eyebrow="CAREER · SKILLS" title="スキル体系" lead={(CC.w5h[1] || [])[1] ? `${CC.w5h[1][1]}。` : ""} stats={[["8", "カテゴリ"], [String(CC.skills.length), "横断スキル"], [String(CC.skills.filter((x) => x.common).length), "全種類で必須（共通）"], ["5", "職位"]]}><CcSteps steps={String((CC.w5h[3] || [])[1] || "").split("→").map((x) => x.replace(/^[\s①②③④⑤]+/, "").trim()).filter(Boolean)} /></CcHead>
       <Card style={{ marginBottom: 14 }}>
         <div style={{ fontSize: 14, fontWeight: 800, marginBottom: 6 }}>この体系から言えること</div>
         {CC.insights.map((x, i) => <details key={i} style={{ marginBottom: 6 }}><summary style={{ fontSize: 13, fontWeight: 700, cursor: "pointer", lineHeight: 1.6 }}>{x[0]}</summary><div style={{ fontSize: 12.5, lineHeight: 1.75, color: C.sub, padding: "4px 0 0 14px" }}>{x[1]}</div></details>)}
@@ -285,7 +325,7 @@ function CareerSkillsTab({ lang, focus, goQuiz }) {
       <div style={{ fontSize: 12, color: C.sub, marginBottom: 6 }}>{list.length}項目</div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,280px),1fr))", gap: 8 }}>
         {list.map((s) => (
-          <button key={s.id} onClick={() => { setSel(s.id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} style={{ textAlign: "left", background: "#fff", border: `1px solid ${C.line}`, borderRadius: 10, padding: "9px 11px", cursor: "pointer", fontFamily: sans }}>
+          <button key={s.id} className="cc-card" onClick={() => { setSel(s.id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} style={{ textAlign: "left", background: "#fff", border: `1px solid ${C.line}`, borderRadius: 10, padding: "9px 11px", cursor: "pointer", fontFamily: sans }}>
             <div style={{ display: "flex", justifyContent: "space-between", gap: 6 }}><span style={{ fontSize: 11, color: C.sub }}>{s.id}{s.common ? "・共通" : ""}</span><span style={{ fontSize: 10.5, fontWeight: 700, color: ccAiCol[s.ai] }}>{CC.ai[s.ai][0]}</span></div>
             <div style={{ fontSize: 13.5, fontWeight: 800, color: C.txt }}>{s.name}</div>
             <div style={{ fontSize: 12, color: C.sub, lineHeight: 1.55, marginTop: 2 }}>{s.defn}</div>
@@ -323,8 +363,7 @@ function CareerDiagTab({ lang, goSkill }) {
   return (
     <div>
       <CcEnNote lang={lang} />
-      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>自己診断 — 目指す種類と職位までの差</h2>
-      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 12px" }}>目指す種類と職位を選び、71項目を今の自分のレベル（0〜4）で付ける。差（求められるレベル − 自分）×重要度（◎3・○2・△1）の大きい順に、鍛える項目を出す。入力はこの端末に保存する。</p>
+      <CcHead eyebrow="REVIEW · SELF-CHECK" title="自己診断 — 目指す種類と職位までの差" lead="目指す種類と職位を選び、71項目を今の自分のレベル（0〜4）で付ける。差（求められるレベル − 自分）×重要度（◎3・○2・△1）の大きい順に、鍛える項目を出す。入力はこの端末に保存する。" />
       <Card style={{ marginBottom: 14 }}>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10, alignItems: "center" }}>
           <label style={{ fontSize: 12.5 }}>目指す種類　<select style={sel} value={st.type} onChange={(e) => save({ ...st, type: e.target.value })}>{CC.groups.map((g) => <optgroup key={g[0]} label={g[1]}>{CC.types.filter((t) => t[0][0] === g[0]).map((t) => <option key={t[0]} value={t[0]}>{t[0]} {t[1]}</option>)}</optgroup>)}</select></label>
@@ -480,20 +519,23 @@ function CareerOutputsTab({ lang, goSkill }) {
   return (
     <div ref={top}>
       <CcEnNote lang={lang} />
-      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>アウトプット集 — 種類ごとの「何を作るか」の見本</h2>
-      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 12px" }}>30種類それぞれの主役の成果物と形式。経営への報告書の骨子{nDeck}件（各11ページ）はこの画面で読め、現物の束{nPkg}個（Word・Excel・PowerPoint・図・コード）はダウンロードできる。題材の企業・数値はすべて架空。</p>
+      <CcHead eyebrow="CAREER · DELIVERABLES" title="アウトプット集 — 何を作るかの見本" lead="30種類それぞれの主役の成果物と形式。経営への報告書の骨子はこの画面でページをめくって読め、現物の束（Word・Excel・PowerPoint・図・コード）はダウンロードできる。題材の企業・数値はすべて架空。" stats={[[String(nDeck), "報告書の骨子（各11ページ）"], [String(nPkg), "現物の束"], [String(Object.values(CCO.pkgs).reduce((a, p) => a + p.files.reduce((b, f) => b + f.dl.length, 0), 0)), "ダウンロードできるファイル"]]} />
       <Card style={{ marginBottom: 14 }}>
         <div style={{ fontSize: 14, fontWeight: 800, marginBottom: 4 }}>形式は「受け取った人が何をするか」で選ぶ</div>
         <CcoTable head={["受け取った人がすること", "形式", "例"]} widths={["24%", "30%"]} rows={CCO.principle} />
       </Card>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 16px", fontSize: 12, color: C.sub, margin: "-4px 0 4px" }}>
+        <span>カード左の色：</span>
+        {[["束あり", C.green], ["束あり（一部は未作成）", C.amber], ["報告書の骨子のみ", C.blue]].map(([l, c]) => <span key={l} style={{ display: "inline-flex", alignItems: "center", gap: 5 }}><span style={{ width: 10, height: 10, borderRadius: 2, background: c }} />{l}</span>)}
+      </div>
       {CC.groups.map((g) => (
         <div key={g[0]} style={{ marginBottom: 16 }}>
-          <div style={{ fontSize: 13, fontWeight: 800, color: ccGroupCol[g[0]], margin: "0 0 6px" }}>{g[0]}　{g[1]}</div>
+          <CcGroupHead g={g} n={CC.types.filter((t) => t[0][0] === g[0]).length} />
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,250px),1fr))", gap: 8 }}>
             {CC.types.filter((t) => t[0][0] === g[0]).map((t) => {
               const st = ccoStatus(t[0]), f = CCO.fmap[t[0]];
               return (
-                <button key={t[0]} onClick={() => open(t[0])} style={{ textAlign: "left", cursor: "pointer", background: "#fff", border: `1px solid ${C.line}`, borderLeft: `4px solid ${st[1]}`, borderRadius: 8, padding: "9px 11px", fontFamily: sans }}>
+                <button key={t[0]} className="cc-card" onClick={() => open(t[0])} style={{ textAlign: "left", cursor: "pointer", background: "#fff", border: `1px solid ${C.line}`, borderLeft: `4px solid ${st[1]}`, borderRadius: 8, padding: "9px 11px", fontFamily: sans }}>
                   <div style={{ fontSize: 11, color: C.sub }}>{t[0]}</div>
                   <div style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.45, color: C.txt }}>{t[1]}</div>
                   <div style={{ fontSize: 11.5, color: C.sub, marginTop: 3, lineHeight: 1.5 }}>主役：{f[0]}｜{f[1]}</div>
@@ -543,14 +585,13 @@ function CareerAiTab({ lang }) {
   const [star, setStar] = useState(false);
   const [bf, setBf] = useState("");
   const subs = [["types", "9種類と位置づけ"], ["skills", "3階層のスキル"], ["bound", "境界の判定ルール"], ["lens", "8つの視点で点検"], ["news", "最新動向と出典"]];
-  const tbtn = (on) => ({ fontSize: 12.5, fontWeight: 700, padding: "6px 12px", borderRadius: 8, cursor: "pointer", border: `1px solid ${on ? C.ink : C.line}`, background: on ? C.ink : "#fff", color: on ? "#fff" : C.txt, fontFamily: sans });
+  const tbtn = (on) => ({ fontSize: 12.5, fontWeight: 700, padding: "7px 14px", borderRadius: 999, cursor: "pointer", border: `1px solid ${on ? C.ink : C.line}`, background: on ? C.ink : "#fff", color: on ? "#fff" : C.inkSoft, fontFamily: sans });
   const nStar = X.order.reduce((a, k) => a + X.tree[k].reduce((b, d) => b + d.skills.filter((s) => s.new).length, 0), 0);
   return (
     <div>
       <CcEnNote lang={lang} />
-      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>AI・データ系の詳細 — 9種類・{X.nsk}スキル・{X.nel}要素</h2>
-      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 10px" }}>AI・データ系（D）だけを、領域 → スキル → 要素スキルの3階層まで分けたもの。各スキルに5職位の到達基準、到達を示す証拠、よくあるつまずきを付けている。★は2025〜2026年の動向で新しく求められるようになったもの。</p>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 14 }}>{subs.map(([k, n]) => <button key={k} onClick={() => setSub(k)} style={tbtn(sub === k)}>{n}</button>)}</div>
+      <CcHead eyebrow="CAREER · AI & DATA" title="AI・データ系の詳細" lead="AI・データ系（D）だけを、領域 → スキル → 要素スキルの3階層まで分けたもの。各スキルに5職位の到達基準、到達を示す証拠、よくあるつまずきを付けている。★は2025〜2026年の動向で新しく求められるようになったもの。" stats={[["9", "種類"], [String(X.nsk), "スキル"], [String(X.nel), "要素スキル"], [String(nStar), "★のスキル"]]} />
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 14 }}>{subs.map(([k, n]) => <button key={k} className="cc-btn" aria-pressed={sub === k} onClick={() => setSub(k)} style={tbtn(sub === k)}>{n}</button>)}</div>
       {sub === "types" ? (
         <>
           <Card style={{ marginBottom: 14, borderTop: `4px solid ${C.amber}` }}>

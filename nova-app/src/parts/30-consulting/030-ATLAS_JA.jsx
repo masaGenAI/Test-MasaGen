@@ -2640,15 +2640,94 @@ function ReviewTab({ lang = "ja", pool = [], stats = null }) {
   );
 }
 
+// ---------- ハブの構成（5つの区分とタブ）とホーム ----------
+const HUB_TABS = {
+  home: { ja: "ホーム", en: "Home" },
+  cmap: { ja: "コンサルタント地図", en: "Consultant Map", d: ["30種類の仕事と、それぞれに要るスキル・成果物", "30 consulting roles and what each needs"] },
+  cskills: { ja: "スキル体系", en: "Skills", d: ["横断スキル71項目と、職位ごとの水準・手本", "71 cross-cutting skills, levels by rank, examples"] },
+  couts: { ja: "アウトプット集", en: "Deliverables", d: ["報告書の骨子と、ダウンロードできる現物の束", "Report outlines and downloadable bundles"] },
+  cai: { ja: "AI・データ系の詳細", en: "AI & Data Detail", d: ["AI・データ系9種類を3階層のスキルで", "Nine AI & data roles in three skill layers"] },
+  basics: { ...L.tabs.basics, d: ["基本用語の定義を素早く確かめる", "Check core definitions fast"] },
+  diagrams: { ...L.tabs.diagrams, d: ["思考の型を図で押さえる", "Thinking patterns as diagrams"] },
+  atlas: { ...L.tabs.atlas, d: ["9つの思考領域のつながりを一枚で", "How the nine domains connect"] },
+  glossary: { ...L.tabs.glossary, d: ["用語を引いて意味と使いどころを確かめる", "Look up terms and their use"] },
+  confuse: { ...L.tabs.confuse, d: ["取り違えやすい用語の対", "Pairs that are easy to mix up"] },
+  daily: { ...L.daily, d: ["毎日10問、分野をまたいで少しずつ", "Ten a day across domains"] },
+  quiz: { ...L.tabs.quiz, d: ["9分野の応用問題", "Applied questions in nine domains"] },
+  cases: { ...L.tabs.cases, d: ["ケースを解いて考え方を通す", "Work through cases end to end"] },
+  mock: { ...L.tabs.mock, d: ["範囲を選んで本番形式で解く", "Exam-style, scope of your choice"] },
+  grand: { ...L.tabs.grand, d: ["全範囲から出題する総合模試", "Full-scope mock exam"] },
+  srs: { ...L.tabs.srs, d: ["間違えた問題を忘れる前に解き直す", "Redo misses before you forget"] },
+  cdiag: { ja: "自己診断", en: "Self-Check", d: ["目指す種類・職位までの差と、鍛える順", "Your gap to a target role and rank"] },
+  progress: { ...L.tabs.progress, d: ["分野別の正答率と記録の書き出し", "Accuracy by domain, export"] },
+};
+const HUB_SECS = [
+  { id: "home", ja: "ホーム", en: "Home", tabs: ["home"] },
+  { id: "career", ja: "キャリア", en: "Career", tabs: ["cmap", "cskills", "couts", "cai"], lead: ["どんな仕事があり、何ができればよいか。目指す姿を描く", "What the work is and what it takes"], col: C.gold },
+  { id: "learn", ja: "学ぶ", en: "Learn", tabs: ["basics", "diagrams", "atlas", "glossary", "confuse"], lead: ["思考の型と用語を、定義と図で押さえる", "Patterns and terms, by definition and diagram"], col: C.blue },
+  { id: "train", ja: "鍛える", en: "Train", tabs: ["daily", "quiz", "cases", "mock", "grand", "srs"], lead: ["問題とケースを解いて、使える力にする", "Turn it into skill by solving"], col: C.crimson },
+  { id: "review", ja: "振り返る", en: "Review", tabs: ["cdiag", "progress"], lead: ["現在地を測り、次に鍛える所を決める", "Measure where you are, pick what is next"], col: C.teal },
+];
+const hubSecOf = (tab) => HUB_SECS.find((x) => x.tabs.includes(tab)) || HUB_SECS[0];
+function HubHome({ lang, go, srDue, stats }) {
+  const en = lang === "en";
+  const [rated, setRated] = useState(null);
+  useEffect(() => { (async () => { try { const r = await window.storage.get(CC_KEY); const v = r && r.value ? JSON.parse(r.value) : null; setRated(v && v.self ? Object.keys(v.self).length : 0); } catch (e) { setRated(0); } })(); }, []);
+  const answered = Object.keys(stats || {}).filter((k) => /^\d+$/.test(k)).length;
+  const kpis = [[Q.length.toLocaleString(), en ? "applied questions" : "応用問題"], [String(GLOSSARY_N), en ? "core terms" : "基本用語"], ["30", en ? "consulting roles" : "コンサルタントの種類"], [String(Object.keys(CCO.decks).length), en ? "report outlines" : "報告書の骨子"]];
+  const acts = [
+    ["daily", en ? "Today's 10" : "今日の10問", en ? "A short daily set" : "まずはここから。数分で終わる"],
+    ["srs", en ? "Spaced review" : "間隔反復", srDue > 0 ? (en ? `${srDue} due now` : `いま解き直す問題 ${srDue}問`) : (en ? "Nothing due" : "いま解き直す問題はない")],
+    ["cdiag", en ? "Self-check" : "自己診断", rated == null ? "" : rated ? (en ? `${rated} / ${CC.skills.length} rated` : `${rated} / ${CC.skills.length}項目を評価済み`) : (en ? "Not started" : "まだ始めていない")],
+  ];
+  return (
+    <div>
+      <CcStyle />
+      <div style={{ background: `linear-gradient(135deg, ${C.ink} 0%, ${C.inkSoft} 100%)`, color: "#fff", borderRadius: 16, padding: "26px 24px", marginBottom: 18 }}>
+        <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: 1.4, color: C.gold }}>CONSULTING HUB</div>
+        <h2 style={{ fontFamily: serif, fontSize: 28, lineHeight: 1.35, margin: "6px 0 8px" }}>{en ? "Thinking skills and the shape of the work, in one place" : "考える力と、仕事の型を一か所で"}</h2>
+        <p style={{ fontSize: 14, lineHeight: 1.85, color: "#C9D3E3", margin: 0, maxWidth: 680 }}>{en ? "See which roles exist and what they need, learn the patterns, train on questions and cases, then measure where you are." : "どんな仕事があり何が要るかを知り、思考の型を学び、問題とケースで鍛え、現在地を測る。この順に回すためのハブ。"}</p>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 16 }}>
+          {kpis.map(([n, l]) => <div key={l} style={{ background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.14)", borderRadius: 10, padding: "8px 14px", minWidth: 110 }}><div style={{ fontFamily: serif, fontSize: 22, fontWeight: 700 }}>{n}</div><div style={{ fontSize: 11.5, color: "#A9B6CC" }}>{l}</div></div>)}
+        </div>
+      </div>
+      <div style={{ fontSize: 12, fontWeight: 800, letterSpacing: 1, color: C.sub, margin: "0 0 8px" }}>{en ? "START HERE" : "今日の一歩"}</div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,220px),1fr))", gap: 10, marginBottom: 22 }}>
+        {acts.map(([id, t, d]) => (
+          <button key={id} className="cc-card" onClick={() => go(id)} style={{ textAlign: "left", cursor: "pointer", background: "#fff", border: `1px solid ${C.line}`, borderRadius: 12, padding: "14px 16px", fontFamily: sans }}>
+            <div style={{ fontSize: 15, fontWeight: 800, color: C.ink }}>{t} <span style={{ color: C.blue }}>→</span></div>
+            <div style={{ fontSize: 12.5, color: C.sub, marginTop: 3 }}>{d}</div>
+          </button>
+        ))}
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: 12 }}>
+        {HUB_SECS.slice(1).map((sec, si) => (
+          <div key={sec.id} style={{ background: "#fff", border: `1px solid ${C.line}`, borderTop: `3px solid ${sec.col}`, borderRadius: 12, padding: "16px 16px 10px" }}>
+            <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}><span style={{ fontFamily: serif, fontSize: 13, color: sec.col, fontWeight: 700 }}>0{si + 1}</span><span style={{ fontSize: 17, fontWeight: 800, color: C.ink }}>{en ? sec.en : sec.ja}</span></div>
+            <div style={{ fontSize: 12.5, color: C.sub, lineHeight: 1.7, margin: "4px 0 8px" }}>{sec.lead[en ? 1 : 0]}</div>
+            {sec.tabs.map((id) => (
+              <button key={id} className="cc-btn" onClick={() => go(id)} style={{ display: "flex", width: "100%", justifyContent: "space-between", alignItems: "center", gap: 8, textAlign: "left", background: "transparent", border: "none", borderTop: `1px solid ${C.line}`, padding: "9px 2px", cursor: "pointer", fontFamily: sans }}>
+                <span><span style={{ display: "block", fontSize: 13.5, fontWeight: 700, color: C.txt }}>{HUB_TABS[id][en ? "en" : "ja"]}</span><span style={{ display: "block", fontSize: 11.5, color: C.sub, marginTop: 1 }}>{HUB_TABS[id].d[en ? 1 : 0]}</span></span>
+                <span style={{ color: C.sub, fontSize: 14 }}>›</span>
+              </button>
+            ))}
+          </div>
+        ))}
+      </div>
+      {answered ? <div style={{ fontSize: 12, color: C.sub, marginTop: 14 }}>{en ? `Applied questions answered: ${answered} / ${Q.length}` : `応用問題の解答済み：${answered} / ${Q.length}問`}</div> : null}
+    </div>
+  );
+}
+
 function ConsultingThinkingHub() {
   const [lang, setLang] = useState(() => (typeof window !== "undefined" && window.__novaLang) || "ja"); // ポータルの言語設定で開く
-  const [tab, _setTab] = useState("basics");
+  const [tab, _setTab] = useState("home");
   const [resetKey, setResetKey] = useState(0); // 「↑トップへ」で現在タブを再マウント→トップへ
   // 1つ前の画面に戻る（閲覧履歴。setTab 経由のタブ遷移を自動記録）
   const [tabHist, setTabHist] = useState([]);
   const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
   // 開いているタブを URL に残す（#consulting/<タブ>）
-  useNovaHubRoute("consulting", [tab === "basics" ? "" : tab], (p) => { const ok = ["basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "basics"); });
+  useNovaHubRoute("consulting", [tab === "home" ? "" : tab], (p) => { const ok = ["home", "basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
   // アクティブな子コンポーネントの深い操作履歴（無ければタブ履歴を戻る）
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -2708,12 +2787,7 @@ function ConsultingThinkingHub() {
   const [quizDom, setQuizDom] = useState(-1);
   const goSkill = (id) => { setSkillFocus(id); setTab("cskills"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
   const goQuiz = (d) => { setQuizDom(d); setTab("quiz"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
-  const tabDefs = [
-    ["cmap", { ja: "コンサルタント地図", en: "Consultant Map" }], ["cskills", { ja: "スキル体系", en: "Skills" }], ["cdiag", { ja: "自己診断", en: "Self-Check" }], ["couts", { ja: "アウトプット集", en: "Deliverables" }], ["cai", { ja: "AI・データ系の詳細", en: "AI & Data Detail" }],
-    ["basics", L.tabs.basics], ["quiz", L.tabs.quiz], ["daily", L.daily], ["mock", L.tabs.mock], ["grand", L.tabs.grand], ["cases", L.tabs.cases],
-    ["diagrams", L.tabs.diagrams], ["confuse", L.tabs.confuse],
-    ["glossary", L.tabs.glossary], ["atlas", L.tabs.atlas], ["srs", L.tabs.srs], ["progress", L.tabs.progress],
-  ];
+  const curSec = hubSecOf(tab);
 
   return (
     <div style={{ minHeight: "100vh", background: C.paper, fontFamily: sans, color: C.txt }}>
@@ -2751,27 +2825,43 @@ function ConsultingThinkingHub() {
               {lang === "ja" ? "EN" : "日本語"}
             </button>
           </div>
-          <nav style={{ display: "flex", gap: 2, marginTop: 18, overflowX: "auto" }}>
-            {tabDefs.map(([id, lbl]) => (
-              <button key={id} onClick={() => setTab(id)}
-                style={{
-                  background: tab === id ? C.paper : "transparent", color: tab === id ? C.ink : "#93A5C4",
-                  border: "none", borderRadius: "8px 8px 0 0", padding: "10px 16px", fontSize: 13.5,
-                  fontWeight: tab === id ? 800 : 500, cursor: "pointer", whiteSpace: "nowrap",
-                }}>
-                {t(lbl)}{id === "srs" && srDue > 0 ? (
-                  <span style={{ marginLeft: 6, background: C.crimson, color: "#fff", borderRadius: 10, padding: "1px 7px", fontSize: 11, fontWeight: 800 }}>{srDue}</span>
-                ) : null}
-              </button>
-            ))}
+          <nav aria-label={lang === "en" ? "Sections" : "区分"} style={{ display: "flex", gap: 2, marginTop: 18, overflowX: "auto" }}>
+            {HUB_SECS.map((sec) => {
+              const on = curSec.id === sec.id;
+              return (
+                <button key={sec.id} onClick={() => setTab(sec.tabs[0])} aria-current={on ? "page" : undefined}
+                  style={{ background: on ? C.paper : "transparent", color: on ? C.ink : "#A9B6CC", border: "none", borderRadius: "10px 10px 0 0", padding: "10px 12px", fontSize: 14, fontWeight: on ? 800 : 600, cursor: "pointer", whiteSpace: "nowrap", fontFamily: sans }}>
+                  {sec[lang] || sec.ja}{sec.id === "train" && srDue > 0 ? <span style={{ marginLeft: 6, background: C.crimson, color: "#fff", borderRadius: 10, padding: "1px 7px", fontSize: 11, fontWeight: 800 }}>{srDue}</span> : null}
+                </button>
+              );
+            })}
           </nav>
         </div>
       </header>
+      {curSec.id !== "home" ? (
+        <div style={{ background: C.paper, borderBottom: `1px solid ${C.line}` }}>
+          <div style={{ maxWidth: 960, margin: "0 auto", padding: "12px 20px 0" }}>
+            <div style={{ fontSize: 12.5, color: C.sub, marginBottom: 6 }}><b style={{ color: curSec.col }}>{curSec[lang] || curSec.ja}</b>　{curSec.lead[lang === "en" ? 1 : 0]}</div>
+            <div role="tablist" style={{ display: "flex", flexWrap: "wrap", gap: "0 18px" }}>
+              {curSec.tabs.map((id) => {
+                const on = tab === id;
+                return (
+                  <button key={id} role="tab" aria-selected={on} onClick={() => setTab(id)}
+                    style={{ background: "transparent", border: "none", borderBottom: `2.5px solid ${on ? curSec.col : "transparent"}`, padding: "8px 2px 9px", fontSize: 13.5, fontWeight: on ? 800 : 500, color: on ? C.ink : C.sub, cursor: "pointer", whiteSpace: "nowrap", fontFamily: sans }}>
+                    {HUB_TABS[id][lang] || HUB_TABS[id].ja}{id === "srs" && srDue > 0 ? <span style={{ marginLeft: 6, background: C.crimson, color: "#fff", borderRadius: 10, padding: "1px 7px", fontSize: 11, fontWeight: 800 }}>{srDue}</span> : null}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      ) : null}
 
       <HubBackCtx.Provider value={hubBack.ctx}>
       <main style={{ maxWidth: 960, margin: "0 auto", padding: "24px 20px 60px" }}>
         {!loaded ? null : (
           <div key={resetKey} style={{ display: "contents" }}>
+            {tab === "home" && <HubHome lang={lang} go={(id) => { setTab(id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} srDue={srDue} stats={stats} />}
             {tab === "cmap" && <CareerMapTab lang={lang} goSkill={goSkill} />}
             {tab === "cskills" && <CareerSkillsTab lang={lang} focus={skillFocus} goQuiz={goQuiz} />}
             {tab === "cdiag" && <CareerDiagTab lang={lang} goSkill={goSkill} />}
