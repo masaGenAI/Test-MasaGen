@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -381,6 +381,27 @@
    "url": null,
    "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す",
    "active": true,
+   "cadence_days": 27,
+   "last_run": null
+  },
+  "bs:yt/think": {
+   "key": "bs:yt/think",
+   "hub": "booksummary",
+   "platform": "youtube",
+   "path": [
+    "yt",
+    "think"
+   ],
+   "title": "THINK.",
+   "sub": "引き寄せ・心理学・AI時代の思考法を語る自己啓発チャンネル",
+   "count": 189,
+   "latest": "2026-11-23",
+   "sample_url": "https://www.youtube.com/watch?v=ySQ1Kca2OGo",
+   "url_hint": null,
+   "url": "https://www.youtube.com/@THINK.mp4",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す",
+   "active": true,
+   "memo": "2026-12-05 取り込み。入力は sns-channel-digest 形式（JSON の items：summary・content・insight）で、build_from_digest.py ではなく作業用の変換（THINK 用）で骨組みを作り、全件 short 段で書いた。メンバー限定の回は字幕を読まず概要欄・チャプターから。告知・楽曲・中身が読み取れない回（計18本）は入れない",
    "cadence_days": 27,
    "last_run": null
   },

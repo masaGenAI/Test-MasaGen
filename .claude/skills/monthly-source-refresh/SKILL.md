@@ -1,6 +1,6 @@
 ---
 name: monthly-source-refresh
-description: Project Nova が入力に使っている外部ソース（YouTube 14チャンネル・note・Instagram・Web）の新着を、月に1度まとめて Book-Summary と TechHub「実務論点マップ」に足す手順と道具。「月次更新して」「今月の新着を足して」「Instagram・YouTube・note の新しい投稿を入れて」「ソースを最新にして」や、月次の定期実行では必ずこのスキルを使う。台帳（data/source-refresh/registry.json）で期限と取り込む期間を決め、集める→書く→検査→差し込み→全体確認→記録→反映まで決まった道具で行う。
+description: Project Nova が入力に使っている外部ソース（YouTube 15チャンネル・note・Instagram・Web）の新着を、月に1度まとめて Book-Summary と TechHub「実務論点マップ」に足す手順と道具。「月次更新して」「今月の新着を足して」「Instagram・YouTube・note の新しい投稿を入れて」「ソースを最新にして」や、月次の定期実行では必ずこのスキルを使う。台帳（data/source-refresh/registry.json）で期限と取り込む期間を決め、集める→書く→検査→差し込み→全体確認→記録→反映まで決まった道具で行う。
 ---
 
 # 月次ソース更新（Book-Summary・TechHub）
@@ -12,7 +12,7 @@ description: Project Nova が入力に使っている外部ソース（YouTube 1
 
 | 台帳の key | ソース | 入る先 | 差し込みの道具 |
 |---|---|---|---|
-| `bs:yt/<channel>`（14） | YouTube | Book-Summary `YT_BOOKS` | youtube-summary-authoring の `apply_yt.py` |
+| `bs:yt/<channel>`（15） | YouTube | Book-Summary `YT_BOOKS` | youtube-summary-authoring の `apply_yt.py` |
 | `bs:ig/<account>`（2） | Instagram | Book-Summary `IG_BOOKS` | youtube-summary-authoring の `apply_ig.py` |
 | `bs:note/<account>`（4） | note | Book-Summary `NOTE_BOOKS` | **`scripts/notes_bs.py`** |
 | `th:<corpus>`（11） | note・YouTube・Instagram（Gartner）・Web | TechHub `NOTE_ARTICLES`・`NOTE_ART_EN`・`NOTE_CORPORA` | **`scripts/notes_th.py`** |

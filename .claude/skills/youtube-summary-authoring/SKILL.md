@@ -60,6 +60,15 @@ description: Book-Summary（nova-app/public/booksummaryhub.html）の「YouTube�
     `python3 .claude/skills/nova-consistency-audit/scripts/stale_scan.py`（MISMATCH 0）、ブラウザで新チャンネルを開いて表示を確認する（原稿の `public/booksummaryhub.html` はそのまま開ける。配布する分割版は `npm run build` 後の `dist/booksummaryhub.html`）。
     - 直すのは原稿の `nova-app/public/booksummaryhub.html` だけ（このスキルの道具もそれを読み書きする）。ビルドはこれを dist 用に「索引だけの小さい booksummaryhub.html」と「本文・クイズ・出典の総括の booksummary-*.js」に分ける（`nova-app/scripts/booksummary-split.mjs`）。`dist/` のそれらは生成物なので直さない。原稿のデータの形が崩れている（`DATA` などがリテラルでない、データの文が画面のコードを読む等）とビルドがここで止まり、場所を示す。
 
+## ダイジェストが sns-channel-digest 形式（JSON の items）のとき
+items に summary・content・insight（各40〜120字ほど）しかない形式（2026-12 の THINK.）は、`build_from_digest.py` ではなく
+`python3 -I scripts/build_from_sns_digest.py <digest.json> <作業フォルダ> <config.json> --hub nova-app/public/booksummaryhub.html` で骨組みを作る
+（config の例: `references/think.sns.json`。書架・下位ノード（公開動画／メンバー限定／ショート）・入れない回とその理由・総括に使う見出し）。
+- 材料が短いので**全件 short 段**で書く。章立てしかない回（メンバー限定で字幕未読など）は章の語の範囲で「〜の順に語る」と書く。
+- 告知・運営報告・楽曲・音声日記など学びの中身が無い回と、中身が読み取れない回（概要欄が導線だけ、一言だけのショート）は入れない。数と理由は総括の scope に出る。
+- 字幕全文ではない材料のチャンネルは、`booksummaryhub.html` の `ytBasis()` に脚注（foot）と注記の説明（lead）を足す（入れないと画面の脚注が「字幕の全文から抽出」になり事実と合わない）。今は think・gariben。
+- 月次の台帳（`data/source-refresh/registry.json`）は `registry.py scan` で入る。`url`・`collect`・`memo` は手で書く。
+
 ## Instagram のリールを足すとき（発言を紹介する型）
 Instagram アカウントのダイジェスト（キャプションとカバー画像が根拠）は、YouTube 枠ではなく **Instagram 枠**（`SOURCES` の ig、`IG_BOOKS`）に入れる。
 YouTube 枠の脚注は「字幕全文から作成」と書くので、キャプションが根拠の要約を YouTube 枠に入れると事実と合わなくなる。
