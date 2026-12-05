@@ -2648,7 +2648,7 @@ function ConsultingThinkingHub() {
   const [tabHist, setTabHist] = useState([]);
   const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
   // 開いているタブを URL に残す（#consulting/<タブ>）
-  useNovaHubRoute("consulting", [tab === "basics" ? "" : tab], (p) => { const ok = ["basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "basics"); });
+  useNovaHubRoute("consulting", [tab === "basics" ? "" : tab], (p) => { const ok = ["basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "basics"); });
   // アクティブな子コンポーネントの深い操作履歴（無ければタブ履歴を戻る）
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -2703,7 +2703,13 @@ function ConsultingThinkingHub() {
     persist({ ...statsRef.current, ...obj });
   };
 
+  // コンサルタントの地図・スキル体系・自己診断（025-CAREER）からスキルや応用クイズの分野へ移る
+  const [skillFocus, setSkillFocus] = useState(null);
+  const [quizDom, setQuizDom] = useState(-1);
+  const goSkill = (id) => { setSkillFocus(id); setTab("cskills"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
+  const goQuiz = (d) => { setQuizDom(d); setTab("quiz"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
   const tabDefs = [
+    ["cmap", { ja: "コンサルタント地図", en: "Consultant Map" }], ["cskills", { ja: "スキル体系", en: "Skills" }], ["cdiag", { ja: "自己診断", en: "Self-Check" }],
     ["basics", L.tabs.basics], ["quiz", L.tabs.quiz], ["daily", L.daily], ["mock", L.tabs.mock], ["grand", L.tabs.grand], ["cases", L.tabs.cases],
     ["diagrams", L.tabs.diagrams], ["confuse", L.tabs.confuse],
     ["glossary", L.tabs.glossary], ["atlas", L.tabs.atlas], ["srs", L.tabs.srs], ["progress", L.tabs.progress],
@@ -2766,7 +2772,10 @@ function ConsultingThinkingHub() {
       <main style={{ maxWidth: 960, margin: "0 auto", padding: "24px 20px 60px" }}>
         {!loaded ? null : (
           <div key={resetKey} style={{ display: "contents" }}>
-            {tab === "quiz" && <QuizTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} />}
+            {tab === "cmap" && <CareerMapTab lang={lang} goSkill={goSkill} />}
+            {tab === "cskills" && <CareerSkillsTab lang={lang} focus={skillFocus} goQuiz={goQuiz} />}
+            {tab === "cdiag" && <CareerDiagTab lang={lang} goSkill={goSkill} />}
+            {tab === "quiz" && <QuizTab key={"q" + quizDom} lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} initDomain={quizDom} />}
             {tab === "basics" && <BasicsTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} />}
             {tab === "daily" && <DailyTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} srDue={srDue} onGoReview={() => setTab("srs")} />}
             {tab === "mock" && <MockTab lang={lang} recordAnswer={recordAnswer} tt={tt} t={t} />}
@@ -2819,8 +2828,8 @@ function ReviewToggle({ review, setReview, t }) {
 }
 
 // ---------- Quiz Tab ----------
-function QuizTab({ lang, stats, recordAnswer, tt, t }) {
-  const [domain, setDomain] = useState(-1);
+function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
+  const [domain, setDomain] = useState(initDomain == null ? -1 : initDomain);
   const [lvl, setLvl] = useState(0);
   const [review, setReview] = useState(false);
   const [idx, setIdx] = useState(0);
