@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker></defs>
+<rect x="0" y="0" width="2560" height="1440" fill="#FFFFFF"/>
+<text x="20.0" y="40.0" font-size="24" text-anchor="start" font-weight="bold" fill="#1F3A5F">海外販売子会社　受注から売上計上・入金消込までの業務フロー（是正後・第2.0版）</text>
+<text x="20.0" y="66.0" font-size="14" text-anchor="start" font-weight="normal" fill="#404040">電子部品商社G社（架空）　箱の番号＝業務記述書の手順番号、右上の記号＝統制マトリクスの統制番号。橙の記号は不備1の是正で新設・改訂した統制。</text>
+<rect x="182.0" y="80" width="143.5" height="30" rx="4" fill="#DCE3EE" stroke="none"/>
+<text x="253.8" y="101.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1F3A5F">顧客登録・区分</text>
+<rect x="329.5" y="80" width="143.5" height="30" rx="4" fill="#DCE3EE" stroke="none"/>
+<text x="401.2" y="101.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1F3A5F">受注</text>
+<rect x="477.0" y="80" width="733.5" height="30" rx="4" fill="#DCE3EE" stroke="none"/>
+<text x="843.8" y="101.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1F3A5F">出荷・売上計上・検収</text>
+<rect x="1214.5" y="80" width="586.0" height="30" rx="4" fill="#FBE5D6" stroke="none"/>
+<text x="1507.5" y="101.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#E46C0A">月末の計上時期の照合（新設）</text>
+<rect x="1804.5" y="80" width="733.5" height="30" rx="4" fill="#DCE3EE" stroke="none"/>
+<text x="2171.2" y="101.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1F3A5F">請求・入金消込・債権管理</text>
+<rect x="20" y="116" width="2520" height="140" fill="#F7F9FC" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="116" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="191.0">顧客</tspan></text>
+<rect x="20" y="256" width="2520" height="140" fill="#FFFFFF" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="256" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="321.0">営業担当</tspan><tspan x="96.0" y="341.0">（営業事務を含む）</tspan></text>
+<rect x="20" y="396" width="2520" height="140" fill="#F7F9FC" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="396" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="461.0">営業課長・</tspan><tspan x="96.0" y="481.0">営業部長</tspan></text>
+<rect x="20" y="536" width="2520" height="140" fill="#FFFFFF" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="536" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="601.0">倉庫</tspan><tspan x="96.0" y="621.0">（物流課）</tspan></text>
+<rect x="20" y="676" width="2520" height="140" fill="#F7F9FC" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="676" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="751.0">経理担当</tspan></text>
+<rect x="20" y="816" width="2520" height="140" fill="#FFFFFF" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="816" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="891.0">経理部長</tspan></text>
+<rect x="20" y="956" width="2520" height="140" fill="#F7F9FC" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="956" width="152" height="140" fill="#E4EAF2" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="1031.0">本社経理部</tspan></text>
+<rect x="20" y="1096" width="2520" height="140" fill="#FFFFFF" stroke="#B8C2D1" stroke-width="1"/>
+<rect x="20" y="1096" width="152" height="140" fill="#E9E9E9" stroke="#B8C2D1" stroke-width="1"/>
+<text font-size="15" text-anchor="middle" font-weight="bold" fill="#1F3A5F"><tspan x="96.0" y="1161.0">販売システム・</tspan><tspan x="96.0" y="1181.0">会計システム</tspan></text>
+<line x1="327.5" y1="116" x2="327.5" y2="1236" stroke="#9AA8BC" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="475.0" y1="116" x2="475.0" y2="1236" stroke="#9AA8BC" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1212.5" y1="116" x2="1212.5" y2="1236" stroke="#9AA8BC" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="1802.5" y1="116" x2="1802.5" y2="1236" stroke="#9AA8BC" stroke-width="1.2" stroke-dasharray="6 5"/>
+<path d="M253.8,370.0 L253.8,422.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M253.8,510.0 L253.8,842.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M253.8,930.0 L253.8,1122.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M401.2,226.0 L401.2,282.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M401.2,370.0 L401.2,422.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M467.2,466.0 L475.0,466.0 L475.0,606.0 L482.8,606.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M548.8,650.0 L548.8,1166.0 L634.2,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M548.8,562.0 L548.8,186.0 L777.8,186.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M758.2,1166.0 L777.8,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M696.2,1118.0 L696.2,790.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M909.8,186.0 L917.5,186.0 L917.5,326.0 L925.2,326.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1057.2,326.0 L1138.8,326.0 L1138.8,702.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M762.2,746.0 L1072.8,746.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M909.8,1166.0 L1286.2,1166.0 L1286.2,790.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1204.8,746.0 L1220.2,746.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1352.2,746.0 L1371.8,746.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1495.8,746.0 L1515.2,746.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1433.8,794.0 L1433.8,886.0 L1515.2,886.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1581.2,790.0 L1581.2,842.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1647.2,886.0 L1655.0,886.0 L1655.0,1026.0 L1662.8,1026.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1581.2,930.0 L1581.2,1166.0 L1810.2,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1876.2,1122.0 L1876.2,230.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M1942.2,186.0 L1950.0,186.0 L1950.0,1166.0 L1957.8,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2089.8,1166.0 L2109.2,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2233.2,1166.0 L2252.8,1166.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2171.2,1118.0 L2171.2,790.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2237.2,746.0 L2245.0,746.0 L2245.0,886.0 L2252.8,886.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2318.8,930.0 L2318.8,1122.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M2384.8,1166.0 L2466.2,1166.0 L2466.2,790.0" fill="none" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="614.8" y1="606.0" x2="640.2" y2="606.0" stroke="#7F7F7F" stroke-width="1.4" stroke-dasharray="4 4"/>
+<line x1="1286.2" y1="702.0" x2="1286.2" y2="630.0" stroke="#7F7F7F" stroke-width="1.4" stroke-dasharray="4 4"/>
+<rect x="187.8" y="282.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="253.8" y="324.5">取引開始を申請する</tspan><tspan x="253.8" y="341.5">（与信調査結果と</tspan><tspan x="253.8" y="358.5">契約書を添付）</tspan></text>
+<circle cx="193.8" cy="298.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="193.8" y="302.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">1</text>
+<rect x="187.8" y="422.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="253.8" y="464.5">与信限度と</tspan><tspan x="253.8" y="481.5">契約条件区分を</tspan><tspan x="253.8" y="498.5">承認する</tspan></text>
+<circle cx="193.8" cy="438.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="193.8" y="442.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">2</text>
+<rect x="268.8" y="427.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="291.8" y="441.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-02</text>
+<rect x="219.8" y="427.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="242.8" y="441.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-01</text>
+<rect x="187.8" y="842.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="253.8" y="884.5">区分を契約書と</tspan><tspan x="253.8" y="901.5">照合し、台帳への</tspan><tspan x="253.8" y="918.5">登録を承認する</tspan></text>
+<circle cx="193.8" cy="858.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="193.8" y="862.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">3</text>
+<rect x="268.8" y="847.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="291.8" y="861.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-02</text>
+<path d="M187.8,1132.0 V1200.0 A66.0,10 0 0 0 319.8,1200.0 V1132.0" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/>
+<ellipse cx="253.8" cy="1132.0" rx="66.0" ry="10" fill="#F7F7F7" stroke="#7F7F7F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="253.8" y="1162.5">顧客台帳</tspan><tspan x="253.8" y="1179.5">（契約条件区分・</tspan><tspan x="253.8" y="1196.5">与信限度）</tspan></text>
+<circle cx="193.8" cy="1152.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="193.8" y="1156.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">4</text>
+<path d="M335.2,142.0 H467.2 V223.0 C434.2,209.0 401.2,237.0 368.2,223.0 S335.2,230.0 335.2,216.0 Z" fill="#FFFDF5" stroke="#8C6D1F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="401.2" y="188.0">注文書を</tspan><tspan x="401.2" y="205.0">送付する</tspan></text>
+<circle cx="349.2" cy="158.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="349.2" y="162.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">5</text>
+<rect x="335.2" y="282.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="401.2" y="324.5">受注を入力し、</tspan><tspan x="401.2" y="341.5">区分が検収条件なら</tspan><tspan x="401.2" y="358.5">計上保留を設定</tspan></text>
+<circle cx="349.2" cy="298.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="349.2" y="302.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">6</text>
+<rect x="416.2" y="287.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="439.2" y="301.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-05</text>
+<rect x="367.2" y="287.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="390.2" y="301.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-03</text>
+<rect x="335.2" y="422.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="401.2" y="464.5">注文書・入力内容・</tspan><tspan x="401.2" y="481.5">保留設定を照合し</tspan><tspan x="401.2" y="498.5">承認する</tspan></text>
+<circle cx="349.2" cy="438.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="349.2" y="442.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">7</text>
+<rect x="416.2" y="427.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="439.2" y="441.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-05</text>
+<rect x="367.2" y="427.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="390.2" y="441.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-04</text>
+<rect x="482.8" y="562.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="548.8" y="604.5">出荷指示に基づき</tspan><tspan x="548.8" y="621.5">出荷し、出荷を</tspan><tspan x="548.8" y="638.5">入力する</tspan></text>
+<circle cx="496.8" cy="578.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="496.8" y="582.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">8</text>
+<rect x="563.8" y="567.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="586.8" y="581.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-06</text>
+<path d="M696.2,1118.0 L758.2,1166.0 L696.2,1214.0 L634.2,1166.0 Z" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="696.2" y="1162.0">計上保留の</tspan><tspan x="696.2" y="1179.0">印があるか</tspan></text>
+<rect x="777.8" y="1122.0" width="132" height="88" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/>
+<line x1="784.8" y1="1122.0" x2="784.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<line x1="902.8" y1="1122.0" x2="902.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="843.8" y="1173.0">出荷日で売上を</tspan><tspan x="843.8" y="1190.0">自動で計上する</tspan></text>
+<circle cx="791.8" cy="1138.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="791.8" y="1142.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">9</text>
+<rect x="858.8" y="1127.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="881.8" y="1141.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-07</text>
+<rect x="630.2" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="696.2" y="744.5">保留中の取引を</tspan><tspan x="696.2" y="761.5">一覧で管理する</tspan><tspan x="696.2" y="778.5">（30日超は照会）</tspan></text>
+<circle cx="644.2" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="644.2" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">10</text>
+<rect x="711.2" y="707.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="734.2" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-08</text>
+<path d="M777.8,142.0 H909.8 V223.0 C876.8,209.0 843.8,237.0 810.8,223.0 S777.8,230.0 777.8,216.0 Z" fill="#FFFDF5" stroke="#8C6D1F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="843.8" y="188.0">検収し、</tspan><tspan x="843.8" y="205.0">検収書を発行する</tspan></text>
+<circle cx="791.8" cy="158.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="791.8" y="162.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">11</text>
+<rect x="925.2" y="282.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="991.2" y="333.0">検収書を受け取り</tspan><tspan x="991.2" y="350.0">経理へ回付する</tspan></text>
+<circle cx="939.2" cy="298.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="939.2" y="302.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">12</text>
+<rect x="1072.8" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1138.8" y="744.5">検収書の日付で</tspan><tspan x="1138.8" y="761.5">保留を解除し、</tspan><tspan x="1138.8" y="778.5">売上を計上する</tspan></text>
+<circle cx="1086.8" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1086.8" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">13</text>
+<rect x="1153.8" y="707.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="1176.8" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-09</text>
+<rect x="1220.2" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1286.2" y="744.5">月末前後5日間の</tspan><tspan x="1286.2" y="761.5">出荷全件を検収書・</tspan><tspan x="1286.2" y="778.5">計上日と照合する</tspan></text>
+<circle cx="1234.2" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1234.2" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">14</text>
+<rect x="1301.2" y="707.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="1324.2" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-10</text>
+<path d="M1433.8,698.0 L1495.8,746.0 L1433.8,794.0 L1371.8,746.0 Z" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1433.8" y="742.0">差異が</tspan><tspan x="1433.8" y="759.0">あるか</tspan></text>
+<rect x="1515.2" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1581.2" y="744.5">原因を調べ、</tspan><tspan x="1581.2" y="761.5">修正仕訳を</tspan><tspan x="1581.2" y="778.5">起票する</tspan></text>
+<circle cx="1529.2" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1529.2" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">15</text>
+<rect x="1596.2" y="707.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="1619.2" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-10</text>
+<rect x="1515.2" y="842.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1581.2" y="884.5">照合表と差異の</tspan><tspan x="1581.2" y="901.5">処理を確かめ、</tspan><tspan x="1581.2" y="918.5">承認する</tspan></text>
+<circle cx="1529.2" cy="858.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1529.2" y="862.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">16</text>
+<rect x="1596.2" y="847.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="1619.2" y="861.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-10</text>
+<rect x="1662.8" y="982.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#E46C0A" stroke-width="2.2"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1728.8" y="1024.5">照合結果を受領し</tspan><tspan x="1728.8" y="1041.5">差異の処理を</tspan><tspan x="1728.8" y="1058.5">確かめる</tspan></text>
+<circle cx="1676.8" cy="998.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1676.8" y="1002.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">17</text>
+<rect x="1743.8" y="987.0" width="46" height="19" rx="3" fill="#7F7F7F"/>
+<text x="1766.8" y="1001.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">FR-05</text>
+<rect x="1694.8" y="987.0" width="46" height="19" rx="3" fill="#E46C0A"/>
+<text x="1717.8" y="1001.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-11</text>
+<rect x="1810.2" y="1122.0" width="132" height="88" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/>
+<line x1="1817.2" y1="1122.0" x2="1817.2" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<line x1="1935.2" y1="1122.0" x2="1935.2" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1876.2" y="1173.0">月次締め後に</tspan><tspan x="1876.2" y="1190.0">請求書を作成する</tspan></text>
+<circle cx="1824.2" cy="1138.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1824.2" y="1142.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">18</text>
+<rect x="1891.2" y="1127.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="1914.2" y="1141.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-13</text>
+<rect x="1810.2" y="142.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1876.2" y="193.0">請求書を受け取り</tspan><tspan x="1876.2" y="210.0">代金を振り込む</tspan></text>
+<circle cx="1824.2" cy="158.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1824.2" y="162.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">19</text>
+<rect x="1957.8" y="1122.0" width="132" height="88" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/>
+<line x1="1964.8" y1="1122.0" x2="1964.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<line x1="2082.8" y1="1122.0" x2="2082.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2023.8" y="1164.5">入金データを</tspan><tspan x="2023.8" y="1181.5">取り込み、自動で</tspan><tspan x="2023.8" y="1198.5">消し込む</tspan></text>
+<circle cx="1971.8" cy="1138.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="1971.8" y="1142.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">20</text>
+<rect x="2038.8" y="1127.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="2061.8" y="1141.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-14</text>
+<path d="M2171.2,1118.0 L2233.2,1166.0 L2171.2,1214.0 L2109.2,1166.0 Z" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2171.2" y="1162.0">全額を消し</tspan><tspan x="2171.2" y="1179.0">込めたか</tspan></text>
+<rect x="2105.2" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2171.2" y="744.5">未消込の入金を</tspan><tspan x="2171.2" y="761.5">調べ、手動で</tspan><tspan x="2171.2" y="778.5">消し込む</tspan></text>
+<circle cx="2119.2" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="2119.2" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">21</text>
+<rect x="2186.2" y="707.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="2209.2" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-15</text>
+<rect x="2252.8" y="842.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2318.8" y="893.0">手動消込の内容を</tspan><tspan x="2318.8" y="910.0">確かめ、承認する</tspan></text>
+<circle cx="2266.8" cy="858.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="2266.8" y="862.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">22</text>
+<rect x="2333.8" y="847.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="2356.8" y="861.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-15</text>
+<rect x="2252.8" y="1122.0" width="132" height="88" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/>
+<line x1="2259.8" y1="1122.0" x2="2259.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<line x1="2377.8" y1="1122.0" x2="2377.8" y2="1210.0" stroke="#7F7F7F" stroke-width="1.4"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2318.8" y="1173.0">売掛金年齢表を</tspan><tspan x="2318.8" y="1190.0">作成する（月次）</tspan></text>
+<circle cx="2266.8" cy="1138.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="2266.8" y="1142.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">23</text>
+<rect x="2400.2" y="702.0" width="132" height="88" rx="5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="2466.2" y="744.5">年齢表を見直し、</tspan><tspan x="2466.2" y="761.5">期日超過を営業に</tspan><tspan x="2466.2" y="778.5">照会する</tspan></text>
+<circle cx="2414.2" cy="718.0" r="11" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="2414.2" y="722.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1F3A5F">24</text>
+<rect x="2481.2" y="707.0" width="46" height="19" rx="3" fill="#1F3A5F"/>
+<text x="2504.2" y="721.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">OS-16</text>
+<path d="M640.2,572.0 H752.2 V628.0 C724.2,616.0 696.2,640.0 668.2,628.0 S640.2,634.0 640.2,622.0 Z" fill="#FFFDF5" stroke="#8C6D1F" stroke-width="1.3"/>
+<text font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="696.2" y="596.0">出荷指示書・</tspan><tspan x="696.2" y="612.0">納品書（控）</tspan></text>
+<path d="M1230.2,572.0 H1342.2 V628.0 C1314.2,616.0 1286.2,640.0 1258.2,628.0 S1230.2,634.0 1230.2,622.0 Z" fill="#FFFDF5" stroke="#8C6D1F" stroke-width="1.3"/>
+<text font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1A1A"><tspan x="1286.2" y="604.0">照合表</tspan></text>
+<text x="736.2" y="1138.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">いいえ</text>
+<text x="704.2" y="1112.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">はい</text>
+<text x="1473.8" y="718.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">はい</text>
+<text x="1441.8" y="810.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">いいえ</text>
+<text x="1705.8" y="1159.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1A1A">締め確定</text>
+<text x="1884.2" y="611.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">請求書</text>
+<text x="2211.2" y="1138.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">はい</text>
+<text x="2179.2" y="1112.0" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1A1A">いいえ</text>
+<rect x="20" y="1252" width="2520" height="174" fill="#FFFFFF" stroke="#B8C2D1"/>
+<text x="34.0" y="1278.0" font-size="15" text-anchor="start" font-weight="bold" fill="#1F3A5F">凡例</text>
+<rect x="100" y="1272" width="44" height="24" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text x="152.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">作業（番号は手順）</text>
+<path d="M321,1268 L343,1284 L321,1300 L299,1284 Z" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text x="351.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">判断</text>
+<rect x="407" y="1272" width="44" height="24" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.6"/><line x1="412" y1="1272" x2="412" y2="1296" stroke="#7F7F7F"/><line x1="446" y1="1272" x2="446" y2="1296" stroke="#7F7F7F"/>
+<text x="459.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">システムの処理</text>
+<path d="M580,1276 V1294 A22,5 0 0 0 624,1294 V1276" fill="#EDEFF3" stroke="#7F7F7F" stroke-width="1.4"/><ellipse cx="602" cy="1276" rx="22" ry="5" fill="#F7F7F7" stroke="#7F7F7F" stroke-width="1.4"/>
+<text x="632.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">台帳（データ）</text>
+<path d="M753.0,1272.0 H797.0 V1294.0 C786.0,1286.0 775.0,1302.0 764.0,1294.0 S753.0,1298.0 753.0,1290.0 Z" fill="#FFFDF5" stroke="#8C6D1F" stroke-width="1.4"/>
+<text x="805.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">帳票</text>
+<rect x="861" y="1274" width="44" height="19" rx="3" fill="#1F3A5F"/>
+<text x="913.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">統制番号（現行）</text>
+<rect x="1047" y="1274" width="44" height="19" rx="3" fill="#E46C0A"/>
+<text x="1099.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">統制番号（新設・改訂：不備1の是正）</text>
+<rect x="1363" y="1274" width="44" height="19" rx="3" fill="#7F7F7F"/>
+<text x="1415.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">本社の統制</text>
+<line x1="1510" y1="1284" x2="1554" y2="1284" stroke="#1A1A1A" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="1562.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">業務の流れ</text>
+<line x1="1657" y1="1284" x2="1701" y2="1284" stroke="#7F7F7F" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="1709.0" y="1288.0" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1A1A">帳票の参照</text>
+<text x="34.0" y="1324.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1A1A">是正前との違い：手順2〜4の契約条件区分の登録と承認（OS-02）、手順7の保留設定の確認（OS-05を改訂）、手順14〜17の月末前後5日間の全件照合と本社の確認（OS-10・OS-11）を加えた。</text>
+<text x="34.0" y="1350.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1A1A">　　　　　　　　是正前は手順6の計上保留の付け漏れを確かめる者がなく、検収前の出荷日に売上が計上された（不備1：第2四半期末の抽出25件中3件）。</text>
+<text x="34.0" y="1376.0" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1A1A">図にない統制：OS-12 返品・値引の承認（随時）、OS-17 売掛金残高の確認（四半期末）。統制番号は統制マトリクス、手順番号は業務記述書（第2.0版）と一致する。会社・データは架空。</text>
+</svg>

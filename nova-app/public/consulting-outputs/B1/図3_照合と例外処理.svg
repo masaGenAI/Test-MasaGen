@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1217" width="2400" height="1217" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="arr_r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B42318"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A8CA3"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6DB5"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker></defs>
+<rect x="0" y="0" width="2400" height="1217" fill="#FFFFFF"/>
+<text id="t1" data-owner="title" data-kind="title" x="32.0" y="46.0" font-size="26" fill="#1F3A5F" font-weight="bold" text-anchor="start">図3 照合と例外処理（サブプロセス）：番号なしを40%から16.2%に減らし、一致した89%は人が見ない。照合は20,000→8,000時間</text>
+<text id="t2" data-owner="title" data-kind="title" x="32.0" y="78.0" font-size="14" fill="#5B6676" font-weight="normal" text-anchor="start">上段は現状、下段は将来（施策1-1〜1-4）。件数は年間（24万件）。上位300社の応諾率85%を前提とする。架空データ。番号は図1・図2と「業務量調査と施策一覧.xlsx」に対応</text>
+<rect x="2182.0" y="18" width="194.0" height="66" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+<text id="t3" data-owner="chip" data-kind="chip" x="2279.0" y="47.0" font-size="22" fill="#0F766E" font-weight="bold" text-anchor="middle">89%</text>
+<text id="t4" data-owner="chip" data-kind="chip" x="2279.0" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">人が見ない（番号ありのうち）</text>
+<rect x="2025.4" y="18" width="146.6" height="66" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+<text id="t5" data-owner="chip" data-kind="chip" x="2098.7" y="47.0" font-size="22" fill="#0F766E" font-weight="bold" text-anchor="middle">16.2%</text>
+<text id="t6" data-owner="chip" data-kind="chip" x="2098.7" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">番号なし（現状40%）</text>
+<rect x="1820.2" y="18" width="195.2" height="66" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+<text id="t7" data-owner="chip" data-kind="chip" x="1917.8" y="47.0" font-size="22" fill="#0F766E" font-weight="bold" text-anchor="middle">8,000時間</text>
+<text id="t8" data-owner="chip" data-kind="chip" x="1917.8" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">照合の年間時間（現状20,000）</text>
+<line x1="24" y1="96" x2="2376" y2="96" stroke="#1F3A5F" stroke-width="2"/>
+<rect x="30" y="110" width="2346" height="285" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="110" width="150" height="285" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t68" data-owner="lane:L0" data-kind="lane" x="105.0" y="247.9" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">現状（参考）</text>
+<text id="t69" data-owner="lane:L0" data-kind="lane" x="105.0" y="271.4" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">経理が全件を手で照合</text>
+<rect x="30" y="395" width="2346" height="130" fill="#F6F8FB" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="395" width="150" height="130" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t70" data-owner="lane:L1" data-kind="lane" x="105.0" y="455.4" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">購買担当</text>
+<text id="t71" data-owner="lane:L1" data-kind="lane" x="105.0" y="478.9" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">取引先への依頼</text>
+<rect x="30" y="525" width="2346" height="140" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="525" width="150" height="140" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t72" data-owner="lane:L2" data-kind="lane" x="105.0" y="590.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">起票部門</text>
+<text id="t73" data-owner="lane:L2" data-kind="lane" x="105.0" y="614.0" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">発注者</text>
+<rect x="30" y="665" width="2346" height="160" fill="#F6F8FB" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="665" width="150" height="160" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t74" data-owner="lane:L3" data-kind="lane" x="105.0" y="740.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">経理</text>
+<text id="t75" data-owner="lane:L3" data-kind="lane" x="105.0" y="764.0" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">照合担当</text>
+<rect x="30" y="825" width="2346" height="190" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="825" width="150" height="190" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t76" data-owner="lane:L4" data-kind="lane" x="105.0" y="915.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">システム</text>
+<text id="t77" data-owner="lane:L4" data-kind="lane" x="105.0" y="939.0" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">照合・ワークフロー</text>
+<path d="M364.4,261.1 L426.1,261.1" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M488.1,219.1 L488.1,192.6 L607.8,192.6" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="494.1" y="169.3" width="57.8" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t78" data-owner="edge:YD&gt;Y2" data-kind="elabel" x="496.1" y="182.6" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">なし 40%</text>
+<path d="M488.1,303.1 L488.1,332.3 L607.8,332.3" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="494.1" y="338.9" width="57.8" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t79" data-owner="edge:YD&gt;Y1" data-kind="elabel" x="496.1" y="352.3" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">あり 60%</text>
+<path d="M765.8,192.6 L806.5,192.6" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<path d="M364.4,880.1 L426.1,880.1" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M550.1,880.1 L607.8,880.1" fill="none" stroke="#2F6DB5" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<rect x="551.1" y="856.7" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t80" data-owner="edge:XD1&gt;X1" data-kind="elabel" x="553.1" y="870.1" font-size="12.5" fill="#2F6DB5" font-weight="bold" text-anchor="start">あり</text>
+<path d="M488.1,838.1 L488.1,745.0 L607.8,745.0" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="496.1" y="721.6" width="68.5" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t81" data-owner="edge:XD1&gt;T07" data-kind="elabel" x="498.1" y="735.0" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">なし 16.2%</text>
+<path d="M765.8,880.1 L823.5,880.1" fill="none" stroke="#2F6DB5" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<path d="M885.5,922.1 L885.5,973.2 L2201.6,973.2" fill="none" stroke="#2F6DB5" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<rect x="899.5" y="949.8" width="203.5" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t82" data-owner="edge:XD2&gt;XE" data-kind="elabel" x="901.5" y="963.2" font-size="12.5" fill="#2F6DB5" font-weight="bold" text-anchor="start">一致 89%：178,997件は人が見ない</text>
+<path d="M947.5,880.1 L1283.0,880.1 L1283.0,792.9" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="969.5" y="856.7" width="134.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t83" data-owner="edge:XD2&gt;T09" data-kind="elabel" x="971.5" y="870.1" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">不一致 11%：22,123件</text>
+<path d="M686.8,697.1 L686.8,595.0 L806.5,595.0" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="694.8" y="571.6" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t84" data-owner="edge:T07&gt;T08" data-kind="elabel" x="696.8" y="585.0" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">照会</text>
+<path d="M964.5,595.0 L1084.3,595.0 L1084.3,718.5" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1084.3,771.5 L1084.3,832.0 L885.5,832.0 L885.5,838.1" fill="none" stroke="#2F6DB5" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<path d="M1362.0,745.0 L1481.7,745.0 L1481.7,630.7" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<path d="M1560.7,595.0 L1680.5,595.0 L1680.5,718.5" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1759.5,745.0 L2276.6,745.0 L2276.6,949.2" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M642.8,697.1 L642.8,539.0 L488.1,539.0 L488.1,507.9" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-dasharray="6 3" marker-end="url(#arr_t)"/>
+<rect x="490.8" y="517.6" width="104.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t85" data-owner="edge:T07&gt;B1" data-kind="elabel" x="492.8" y="531.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">記載のない取引先</text>
+<rect x="214.4" y="237.1" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t86" data-owner="Y0" data-kind="label" x="289.4" y="266.1" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">入力済み 24万件</text>
+<polygon points="488.1,219.1 550.1,261.1 488.1,303.1 426.1,261.1" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t87" data-owner="YD" data-kind="label" x="488.1" y="257.1" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="488.1" dy="0.0">発注番号の</tspan><tspan x="488.1" dy="17.2">記載あり？</tspan></text>
+<rect x="426.1" y="223.1" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t88" data-owner="YD" data-kind="num" x="431.1" y="236.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">A-D1</text>
+<rect x="607.8" y="135.5" width="158.0" height="114.3" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t89" data-owner="Y2" data-kind="label" x="686.8" y="159.6" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">品名・金額から発</tspan><tspan x="686.8" dy="18.5">注者を推定し、電</tspan><tspan x="686.8" dy="18.5">話・メールで照会</tspan></text>
+<line x1="615.8" y1="204.8" x2="757.8" y2="204.8" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t90" data-owner="Y2" data-kind="label" x="686.8" y="222.6" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">9.5分×9.6万件</tspan><tspan x="686.8" dy="15.6">15,200時間</tspan></text>
+<rect x="607.8" y="117.5" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t91" data-owner="Y2" data-kind="num" x="612.8" y="131.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">A-06</text>
+<rect x="607.8" y="284.4" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t92" data-owner="Y1" data-kind="label" x="686.8" y="308.5" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">購買システムを開き、</tspan><tspan x="686.8" dy="18.5">手で突き合わせ</tspan></text>
+<line x1="615.8" y1="335.2" x2="757.8" y2="335.2" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t93" data-owner="Y1" data-kind="label" x="686.8" y="353.0" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">2.0分×14.4万件</tspan><tspan x="686.8" dy="15.6">4,800時間</tspan></text>
+<rect x="607.8" y="266.4" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t94" data-owner="Y1" data-kind="num" x="612.8" y="279.9" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">A-05</text>
+<rect x="806.5" y="144.8" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t95" data-owner="Y3" data-kind="label" x="885.5" y="168.9" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="885.5" dy="0.0">発注者が回答</tspan><tspan x="885.5" dy="18.5">（平均1.8往復）</tspan></text>
+<line x1="814.5" y1="195.5" x2="956.5" y2="195.5" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t96" data-owner="Y3" data-kind="label" x="885.5" y="213.3" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="885.5" dy="0.0">不在の待ちが</tspan><tspan x="885.5" dy="15.6">支払遅延の主因</tspan></text>
+<rect x="806.5" y="126.8" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t97" data-owner="Y3" data-kind="num" x="811.5" y="140.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">A-07</text>
+<rect x="214.4" y="856.1" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t98" data-owner="X0" data-kind="label" x="289.4" y="875.9" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="289.4" dy="0.0">読み取り・確</tspan><tspan x="289.4" dy="18.5">認済み 24万件</tspan></text>
+<polygon points="488.1,838.1 550.1,880.1 488.1,922.1 426.1,880.1" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t99" data-owner="XD1" data-kind="label" x="488.1" y="876.2" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="488.1" dy="0.0">発注番号の</tspan><tspan x="488.1" dy="17.2">記載あり？</tspan></text>
+<rect x="426.1" y="842.1" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t100" data-owner="XD1" data-kind="num" x="431.1" y="855.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-D1</text>
+<rect x="607.8" y="830.8" width="158.0" height="98.7" rx="10" fill="#E8F1FB" stroke="#2F6DB5" stroke-width="1.6"/>
+<text id="t101" data-owner="X1" data-kind="label" x="686.8" y="854.9" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">発注明細を特定し、</tspan><tspan x="686.8" dy="18.5">検収・数量・単価・</tspan><tspan x="686.8" dy="18.5">金額を突き合わせ</tspan></text>
+<line x1="615.8" y1="900.0" x2="757.8" y2="900.0" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t102" data-owner="X1" data-kind="label" x="686.8" y="917.8" font-size="12" fill="#1D4E89" font-weight="normal" text-anchor="middle">20.11万件（83.8%）</text>
+<rect x="607.8" y="812.8" width="35.2" height="18" rx="2" fill="#2F6DB5"/>
+<text id="t103" data-owner="X1" data-kind="num" x="612.8" y="826.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-06</text>
+<rect x="738.1" y="812.8" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t104" data-owner="X1" data-kind="tag" x="751.9" y="826.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1-3</text>
+<polygon points="885.5,838.1 947.5,880.1 885.5,922.1 823.5,880.1" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t105" data-owner="XD2" data-kind="label" x="885.5" y="876.2" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="885.5" dy="0.0">許容差の内</tspan><tspan x="885.5" dy="17.2">で一致？</tspan></text>
+<rect x="823.5" y="842.1" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t106" data-owner="XD2" data-kind="num" x="828.5" y="855.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-D2</text>
+<rect x="2201.6" y="949.2" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t107" data-owner="XE" data-kind="label" x="2276.6" y="978.2" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">承認へ（図2・図4）</text>
+<rect x="607.8" y="697.1" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t108" data-owner="T07" data-kind="label" x="686.8" y="721.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">ワークフローで発注</tspan><tspan x="686.8" dy="18.5">者に照会票を送る</tspan></text>
+<line x1="615.8" y1="747.9" x2="757.8" y2="747.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t109" data-owner="T07" data-kind="label" x="686.8" y="765.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="686.8" dy="0.0">9.5分×3.89万件</tspan><tspan x="686.8" dy="15.6">6,156時間</tspan></text>
+<rect x="607.8" y="679.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t110" data-owner="T07" data-kind="num" x="612.8" y="692.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-07</text>
+<rect x="738.1" y="679.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t111" data-owner="T07" data-kind="tag" x="751.9" y="692.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1-4</text>
+<rect x="1005.3" y="718.5" width="158.0" height="53.0" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t112" data-owner="T072" data-kind="label" x="1084.3" y="740.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1084.3" dy="0.0">回答の番号を登録し、</tspan><tspan x="1084.3" dy="18.5">自動照合にかけ直す</tspan></text>
+<rect x="1005.3" y="700.5" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t113" data-owner="T072" data-kind="num" x="1010.3" y="714.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-07-2</text>
+<rect x="1204.0" y="697.1" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t114" data-owner="T09" data-kind="label" x="1283.0" y="721.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1283.0" dy="0.0">差異の原因を確かめ</tspan><tspan x="1283.0" dy="18.5">て区分する（E1〜E4）</tspan></text>
+<line x1="1212.0" y1="747.9" x2="1354.0" y2="747.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t115" data-owner="T09" data-kind="label" x="1283.0" y="765.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="1283.0" dy="0.0">5分×2.21万件</tspan><tspan x="1283.0" dy="15.6">1,844時間</tspan></text>
+<rect x="1204.0" y="679.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t116" data-owner="T09" data-kind="num" x="1209.0" y="692.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-09</text>
+<rect x="1334.2" y="679.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t117" data-owner="T09" data-kind="tag" x="1348.1" y="692.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1-3</text>
+<rect x="1601.5" y="718.5" width="158.0" height="53.0" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t118" data-owner="T093" data-kind="label" x="1680.5" y="740.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1680.5" dy="0.0">差異の解消を確か</tspan><tspan x="1680.5" dy="18.5">め、照合を登録</tspan></text>
+<rect x="1601.5" y="700.5" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t119" data-owner="T093" data-kind="num" x="1606.5" y="714.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-09-3</text>
+<rect x="806.5" y="547.1" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t120" data-owner="T08" data-kind="label" x="885.5" y="571.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="885.5" dy="0.0">1営業日以内に回答</tspan><tspan x="885.5" dy="18.5">（発注番号・検収）</tspan></text>
+<line x1="814.5" y1="597.9" x2="956.5" y2="597.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t121" data-owner="T08" data-kind="label" x="885.5" y="615.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="885.5" dy="0.0">期限を過ぎると</tspan><tspan x="885.5" dy="15.6">課長へ自動通知</tspan></text>
+<rect x="806.5" y="529.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t122" data-owner="T08" data-kind="num" x="811.5" y="542.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-08</text>
+<rect x="936.8" y="529.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t123" data-owner="T08" data-kind="tag" x="950.7" y="542.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1-4</text>
+<rect x="1402.7" y="559.3" width="158.0" height="71.4" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t124" data-owner="T092" data-kind="label" x="1481.7" y="581.6" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1481.7" dy="0.0">検収登録・発注訂</tspan><tspan x="1481.7" dy="18.5">正、または取引先</tspan><tspan x="1481.7" dy="18.5">へ訂正を依頼</tspan></text>
+<rect x="1402.7" y="541.3" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t125" data-owner="T092" data-kind="num" x="1407.7" y="554.8" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-09-2</text>
+<rect x="409.1" y="412.1" width="158.0" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t126" data-owner="B1" data-kind="label" x="488.1" y="436.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="488.1" dy="0.0">未記載の取引先</tspan><tspan x="488.1" dy="18.5">に個別に依頼</tspan></text>
+<line x1="417.1" y1="462.9" x2="559.1" y2="462.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t127" data-owner="B1" data-kind="label" x="488.1" y="480.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="488.1" dy="0.0">週次の一覧で／3か月後は</tspan><tspan x="488.1" dy="15.6">差戻しを予告</tspan></text>
+<rect x="409.1" y="394.1" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t128" data-owner="B1" data-kind="num" x="414.1" y="407.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-07-3</text>
+<rect x="539.3" y="394.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t129" data-owner="B1" data-kind="tag" x="553.2" y="407.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1-4</text>
+<line x1="450.1" y1="763.0" x2="466.1" y2="853.1" stroke="#B54708" stroke-width="1.4"/>
+<circle cx="466.1" cy="853.1" r="3.5" fill="#B54708"/>
+<rect x="202.0" y="719.0" width="262.1" height="44.0" rx="8" fill="#FFF7E6" stroke="#B54708" stroke-width="1.4"/>
+<rect x="208.0" y="728.0" width="28.2" height="26" rx="13" fill="#B54708"/>
+<text id="t130" data-owner="bubble:J1" data-kind="bnum" x="222.1" y="745.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J1</text>
+<text id="t131" data-owner="bubble:J1" data-kind="btext" x="242.2" y="737.5" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start"><tspan x="242.2" dy="0.0">番号の有無は、購買システ</tspan><tspan x="242.2" dy="16.0">ムに実在し未消込かで判定</tspan></text>
+<line x1="859.5" y1="759.0" x2="859.5" y2="856.1" stroke="#B54708" stroke-width="1.4"/>
+<circle cx="859.5" cy="856.1" r="3.5" fill="#B54708"/>
+<rect x="793.5" y="725.0" width="184.0" height="34.0" rx="8" fill="#FFF7E6" stroke="#B54708" stroke-width="1.4"/>
+<rect x="799.5" y="729.0" width="28.2" height="26" rx="13" fill="#B54708"/>
+<text id="t132" data-owner="bubble:J2" data-kind="bnum" x="813.6" y="746.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J2</text>
+<text id="t133" data-owner="bubble:J2" data-kind="btext" x="833.7" y="746.5" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">一致の条件は4つ（下段）</text>
+<line x1="915.5" y1="470.0" x2="915.5" y2="547.1" stroke="#B54708" stroke-width="1.4"/>
+<circle cx="915.5" cy="547.1" r="3.5" fill="#B54708"/>
+<rect x="825.5" y="436.0" width="330.0" height="34.0" rx="8" fill="#FFF7E6" stroke="#B54708" stroke-width="1.4"/>
+<rect x="831.5" y="440.0" width="28.2" height="26" rx="13" fill="#B54708"/>
+<text id="t134" data-owner="bubble:J3" data-kind="bnum" x="845.6" y="457.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J3</text>
+<text id="t135" data-owner="bubble:J3" data-kind="btext" x="865.7" y="457.5" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">期限1営業日。超過は課長、2営業日で経理課長</text>
+<line x1="1313.0" y1="607.0" x2="1313.0" y2="697.1" stroke="#B54708" stroke-width="1.4"/>
+<circle cx="1313.0" cy="697.1" r="3.5" fill="#B54708"/>
+<rect x="1096.3" y="573.0" width="287.5" height="34.0" rx="8" fill="#FFF7E6" stroke="#B54708" stroke-width="1.4"/>
+<circle cx="1115.3" cy="590.0" r="13" fill="#B54708"/>
+<text id="t136" data-owner="bubble:E" data-kind="bnum" x="1115.3" y="594.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">E</text>
+<text id="t137" data-owner="bubble:E" data-kind="btext" x="1134.3" y="594.5" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">原因は4区分。区分ごとに戻し先が決まる</text>
+<rect x="1243.0" y="434.0" width="1053.6" height="34.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="1262.0" cy="451.0" r="13" fill="#1F3A5F"/>
+<text id="t138" data-owner="bubble:次" data-kind="bnum" x="1262.0" y="455.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">次</text>
+<text id="t139" data-owner="bubble:次" data-kind="btext" x="1281.0" y="455.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start">残る最大の塊は上位300社以外の番号なし（28,800件・4,560時間）。12か月目の実測後に要請先の拡大を判断</text>
+<text id="t9" data-owner="table" data-kind="panel" x="1044.3" y="138.0" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="start">照合の件数と時間：現状と将来（施策1の効果12,000時間の出どころ）</text>
+<rect x="1044.2727272727273" y="152" width="870" height="31" fill="#1F3A5F"/>
+<text id="t10" data-owner="table" data-kind="panel" x="1052.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">区分</text>
+<text id="t11" data-owner="table" data-kind="panel" x="1396.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">現状の件数</text>
+<text id="t12" data-owner="table" data-kind="panel" x="1466.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">1件</text>
+<text id="t13" data-owner="table" data-kind="panel" x="1586.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">現状の時間</text>
+<text id="t14" data-owner="table" data-kind="panel" x="1716.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">将来の件数</text>
+<text id="t15" data-owner="table" data-kind="panel" x="1786.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">1件</text>
+<text id="t16" data-owner="table" data-kind="panel" x="1906.3" y="172.0" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="end">将来の時間</text>
+<rect x="1044.2727272727273" y="183" width="870" height="31" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t17" data-owner="table" data-kind="panel" x="1052.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="start">番号あり・一致</text>
+<text id="t18" data-owner="table" data-kind="panel" x="1396.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">144,000件※</text>
+<text id="t19" data-owner="table" data-kind="panel" x="1466.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">2.0分</text>
+<text id="t20" data-owner="table" data-kind="panel" x="1586.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">4,800時間</text>
+<text id="t21" data-owner="table" data-kind="panel" x="1716.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">178,997件</text>
+<text id="t22" data-owner="table" data-kind="panel" x="1786.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">0分</text>
+<text id="t23" data-owner="table" data-kind="panel" x="1906.3" y="203.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">0時間</text>
+<rect x="1044.2727272727273" y="214" width="870" height="31" fill="#F8FAFC" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t24" data-owner="table" data-kind="panel" x="1052.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="start">番号あり・不一致</text>
+<text id="t25" data-owner="table" data-kind="panel" x="1396.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">※に含む</text>
+<text id="t26" data-owner="table" data-kind="panel" x="1466.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">—</text>
+<text id="t27" data-owner="table" data-kind="panel" x="1586.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">—</text>
+<text id="t28" data-owner="table" data-kind="panel" x="1716.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">22,123件</text>
+<text id="t29" data-owner="table" data-kind="panel" x="1786.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">5.0分</text>
+<text id="t30" data-owner="table" data-kind="panel" x="1906.3" y="234.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">1,844時間</text>
+<rect x="1044.2727272727273" y="245" width="870" height="31" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t31" data-owner="table" data-kind="panel" x="1052.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="start">番号なし・上位300社</text>
+<text id="t32" data-owner="table" data-kind="panel" x="1396.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">67,200件</text>
+<text id="t33" data-owner="table" data-kind="panel" x="1466.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">9.5分</text>
+<text id="t34" data-owner="table" data-kind="panel" x="1586.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">10,640時間</text>
+<text id="t35" data-owner="table" data-kind="panel" x="1716.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">10,080件</text>
+<text id="t36" data-owner="table" data-kind="panel" x="1786.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">9.5分</text>
+<text id="t37" data-owner="table" data-kind="panel" x="1906.3" y="265.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">1,596時間</text>
+<rect x="1044.2727272727273" y="276" width="870" height="31" fill="#F8FAFC" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t38" data-owner="table" data-kind="panel" x="1052.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="start">番号なし・その他の取引先</text>
+<text id="t39" data-owner="table" data-kind="panel" x="1396.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">28,800件</text>
+<text id="t40" data-owner="table" data-kind="panel" x="1466.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">9.5分</text>
+<text id="t41" data-owner="table" data-kind="panel" x="1586.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">4,560時間</text>
+<text id="t42" data-owner="table" data-kind="panel" x="1716.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">28,800件</text>
+<text id="t43" data-owner="table" data-kind="panel" x="1786.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">9.5分</text>
+<text id="t44" data-owner="table" data-kind="panel" x="1906.3" y="296.0" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="end">4,560時間</text>
+<rect x="1044.2727272727273" y="307" width="870" height="31" fill="#EEF2F7" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t45" data-owner="table" data-kind="panel" x="1052.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="start">照合の合計</text>
+<text id="t46" data-owner="table" data-kind="panel" x="1396.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">240,000件</text>
+<text id="t47" data-owner="table" data-kind="panel" x="1466.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">5.0分</text>
+<text id="t48" data-owner="table" data-kind="panel" x="1586.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">20,000時間</text>
+<text id="t49" data-owner="table" data-kind="panel" x="1716.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">240,000件</text>
+<text id="t50" data-owner="table" data-kind="panel" x="1786.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">2.0分</text>
+<text id="t51" data-owner="table" data-kind="panel" x="1906.3" y="327.0" font-size="13" fill="#1A1A1A" font-weight="bold" text-anchor="end">8,000時間</text>
+<text id="t52" data-owner="table" data-kind="panel" x="1044.3" y="360.0" font-size="12.5" fill="#5B6676" font-weight="normal" text-anchor="start"><tspan x="1044.3" dy="0.0">施策1の12,000時間のうち、取引先の記載による分が7,140時間（1-1）、自動照合による分が4,860時間（1-3）。記載が進まなければ自動照合の効果も小さい。※現状は一</tspan><tspan x="1044.3" dy="16.5">致・不一致を分けて測っていない</tspan></text>
+<text id="t53" data-owner="panel" data-kind="panel" x="32.0" y="1050.0" font-size="15" fill="#1F3A5F" font-weight="bold" text-anchor="start">判断基準（J）と例外の区分（E）：手順書の「判断基準」「例外処理」の章と同じ番号</text>
+<circle cx="45.0" cy="1075" r="12" fill="#B54708"/>
+<text id="t54" data-owner="panel" data-kind="panel" x="45.0" y="1079.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J1</text>
+<text id="t55" data-owner="panel" data-kind="panel" x="70.0" y="1079.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">発注番号あり：読み取った10桁の番号が購買システムに存在し、消込の済んでいない発注に当たる。桁の誤り・存在しない番号は「なし」として照会に回す</text>
+<circle cx="45.0" cy="1107" r="12" fill="#B54708"/>
+<text id="t56" data-owner="panel" data-kind="panel" x="45.0" y="1111.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J2</text>
+<text id="t57" data-owner="panel" data-kind="panel" x="70.0" y="1111.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">一致の条件：①請求の数量が検収済みの数量以下 ②単価が発注単価と同じ ③税抜金額が数量×単価と同じ ④消費税額の差が端数処理による1円未満の範囲。4つすべてを満たすときだけ人が見ない</text>
+<circle cx="45.0" cy="1139" r="12" fill="#B54708"/>
+<text id="t58" data-owner="panel" data-kind="panel" x="45.0" y="1143.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">J3</text>
+<text id="t59" data-owner="panel" data-kind="panel" x="70.0" y="1143.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">照会の期限：発注者は1営業日以内に回答する。過ぎると発注者の課長に自動で通知し、2営業日を過ぎると経理課長が購買担当に連絡する</text>
+<circle cx="45.0" cy="1171" r="12" fill="#B54708"/>
+<text id="t60" data-owner="panel" data-kind="panel" x="45.0" y="1175.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">E1</text>
+<text id="t61" data-owner="panel" data-kind="panel" x="70.0" y="1175.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">検収の未登録：発注者に検収の登録を求める。登録されると自動で照合し直す（T-07-2と同じ）</text>
+<circle cx="1225.0" cy="1075" r="12" fill="#B54708"/>
+<text id="t62" data-owner="panel" data-kind="panel" x="1225.0" y="1079.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">E2</text>
+<text id="t63" data-owner="panel" data-kind="panel" x="1250.0" y="1079.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">数量・単価の差：発注者が発注の訂正か、取引先への訂正請求書の依頼かを決める。訂正請求書は新しい請求書として受け付ける</text>
+<circle cx="1225.0" cy="1107" r="12" fill="#B54708"/>
+<text id="t64" data-owner="panel" data-kind="panel" x="1225.0" y="1111.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">E3</text>
+<text id="t65" data-owner="panel" data-kind="panel" x="1250.0" y="1111.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">番号の誤記・1枚に複数の発注：正しい番号を照会で確かめて登録し、発注ごとに明細を分けて照合する。取引先には次回から直すよう依頼する</text>
+<circle cx="1225.0" cy="1139" r="12" fill="#B54708"/>
+<text id="t66" data-owner="panel" data-kind="panel" x="1225.0" y="1143.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">E4</text>
+<text id="t67" data-owner="panel" data-kind="panel" x="1250.0" y="1143.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">支払条件・振込先の相違：照合では直さず保留にし、経理課長が取引先マスタと契約を確かめる（振込口座の変更は図4のT-18〜T-21）</text>
+</svg>

@@ -1,0 +1,514 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif">
+<defs><marker id="m_file" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C6D1F"/></marker><marker id="m_bk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A8C80"/></marker><marker id="m_tape" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A8A8A"/></marker></defs><rect x="0" y="0" width="2400" height="1350" fill="#ffffff"/>
+<text x="40.0" y="58.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="30" font-weight="700" fill="#1F3A5F" text-anchor="start">現行システム構成図（実査ベース・120システム）</text>
+<text x="40.0" y="92.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="16" fill="#5B6676" text-anchor="start">自社データセンター1か所に全システムが集中し、待機系がない。保守期限が3年以内のシステムが38、旧台帳に載っていないシステムが16ある</text>
+<text x="2360.0" y="58.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="18" font-weight="700" fill="#5B6676" text-anchor="end">図1／4</text>
+<text x="2360.0" y="92.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="15" fill="#5B6676" text-anchor="end">住宅設備メーカーR社（架空）</text>
+<text x="40.0" y="1332.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#5B6676" text-anchor="start">出典：システム資産の実査（120システム、主管部門への聞き取り62回、稼働記録・通信記録の分析）。架空データ。区画番号（D01〜D10）とシステム名は移行方式判定台帳の「構成図の区画」「表示名」と対応する。</text>
+<rect x="30.0" y="140.0" width="330.0" height="880.0" rx="10" fill="#F4FAF3" stroke="#3E7D3E" stroke-width="2.2"/>
+<rect x="44.0" y="125.0" width="109.0" height="30.0" rx="6" fill="#3E7D3E" stroke="#3E7D3E" stroke-width="1"/>
+<text x="56.0" y="146.1" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="start">拠点・工場</text>
+<rect x="470.0" y="140.0" width="1480.0" height="880.0" rx="10" fill="#F6F8FA" stroke="#5B6B7F" stroke-width="2.2"/>
+<rect x="484.0" y="125.0" width="357.0" height="30.0" rx="6" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+<text x="496.0" y="146.1" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="start">自社データセンター（1か所・待機系なし）</text>
+<text x="853.0" y="134.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6B7F" text-anchor="start">契約満了まで30か月（2029年6月末）</text>
+<rect x="2030.0" y="140.0" width="340.0" height="880.0" rx="10" fill="#FDF9F1" stroke="#9A6A1C" stroke-width="2.2"/>
+<rect x="2044.0" y="125.0" width="211.0" height="30.0" rx="6" fill="#9A6A1C" stroke="#9A6A1C" stroke-width="1"/>
+<text x="2056.0" y="146.1" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="start">外部の取引先・サービス</text>
+<rect x="486.0" y="175.0" width="300.0" height="92.0" rx="6" fill="#F1F1F1" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="495.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">工場直結（D03の一部）</text>
+<text x="777.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">4</text>
+<rect x="494.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">工場実行管理</text>
+<rect x="639.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">設備監視</text>
+<rect x="494.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">検査データ収集</text>
+<rect x="639.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">搬送制御</text>
+<rect x="486.0" y="277.0" width="300.0" height="281.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="495.0" y="298.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D01 販売・受注</text>
+<text x="777.0" y="298.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">18</text>
+<rect x="494.0" y="309.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="495.0" y="310.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="505.0" y="325.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">受注管理</text>
+<rect x="639.0" y="309.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="640.0" y="310.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="650.0" y="325.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">納期回答</text>
+<rect x="494.0" y="336.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="352.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">見積管理</text>
+<rect x="639.0" y="336.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="352.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">仕様選定支援</text>
+<rect x="494.0" y="363.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="379.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">販売実績照会</text>
+<rect x="639.0" y="363.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="379.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">価格マスタ</text>
+<rect x="494.0" y="390.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="406.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">与信管理</text>
+<rect x="639.0" y="390.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="406.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">代理店ポータル</text>
+<rect x="494.0" y="417.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="433.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">SR予約</text>
+<rect x="639.0" y="417.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="433.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">販促物発注</text>
+<rect x="494.0" y="444.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="460.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">カタログ管理</text>
+<rect x="639.0" y="444.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="460.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">販売店在庫照会</text>
+<rect x="494.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">問い合わせ管理</text>
+<rect x="639.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">商談管理</text>
+<rect x="494.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="495.0" y="499.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="505.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧型番価格照会</text>
+<rect x="639.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="650.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">展示会受付</text>
+<rect x="494.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="505.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">販促物在庫照会</text>
+<rect x="639.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">SR予約（旧）</text>
+<rect x="486.0" y="568.0" width="300.0" height="146.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="495.0" y="589.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D02 施工・リフォーム</text>
+<text x="777.0" y="589.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">8</text>
+<rect x="494.0" y="600.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="616.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施工店向け発注</text>
+<rect x="639.0" y="600.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="616.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">リフォームプラン</text>
+<rect x="494.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="495.0" y="628.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="505.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施工管理</text>
+<rect x="639.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施工事例検索</text>
+<rect x="494.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="505.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施工店管理</text>
+<rect x="639.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="650.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">現場写真管理</text>
+<rect x="494.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="505.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">リフォーム顧客</text>
+<rect x="639.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="650.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施工店研修予約</text>
+<rect x="794.0" y="175.0" width="300.0" height="254.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="803.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D03 生産・品質</text>
+<text x="1085.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">16</text>
+<rect x="802.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="208.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">生産計画</text>
+<rect x="947.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">需要予測</text>
+<rect x="802.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="235.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">資材所要量計算</text>
+<rect x="947.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="948.0" y="235.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="958.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">不良分析</text>
+<rect x="802.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="262.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">設備保全</text>
+<rect x="947.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">品質記録</text>
+<rect x="802.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">工程管理</text>
+<rect x="947.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">金型管理</text>
+<rect x="802.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">試験データ管理</text>
+<rect x="947.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="958.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">環境データ管理</text>
+<rect x="802.0" y="342.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="358.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">作業標準書</text>
+<rect x="947.0" y="342.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="358.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">品質クレーム</text>
+<rect x="802.0" y="369.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="385.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">製造実績収集</text>
+<rect x="947.0" y="369.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="948.0" y="370.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="958.0" y="385.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧金型台帳</text>
+<rect x="802.0" y="396.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="813.0" y="412.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">環境集計（旧）</text>
+<rect x="947.0" y="396.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="412.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">原価試算（部門）</text>
+<rect x="794.0" y="439.0" width="300.0" height="146.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="803.0" y="460.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D04 調達・購買</text>
+<text x="1085.0" y="460.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">8</text>
+<rect x="802.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="472.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">購買管理</text>
+<rect x="947.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="948.0" y="472.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="958.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">取引先マスタ</text>
+<rect x="802.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="499.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">購買見積依頼</text>
+<rect x="947.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">サプライヤ発注</text>
+<rect x="802.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">購買実績分析</text>
+<rect x="947.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">輸入管理</text>
+<rect x="802.0" y="552.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="568.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">調達品質監査</text>
+<rect x="947.0" y="552.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="948.0" y="553.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="958.0" y="568.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧取引先評価</text>
+<rect x="794.0" y="595.0" width="300.0" height="173.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="803.0" y="616.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D05 物流</text>
+<text x="1085.0" y="616.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">9</text>
+<rect x="802.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="628.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">出荷管理</text>
+<rect x="947.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="948.0" y="628.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="958.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">倉庫管理</text>
+<rect x="802.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="803.0" y="655.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="813.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">配送計画</text>
+<rect x="947.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">運送会社連携</text>
+<rect x="802.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">在庫引当</text>
+<rect x="947.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="958.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">入出庫実績</text>
+<rect x="802.0" y="708.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="813.0" y="724.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">物流費精算</text>
+<rect x="947.0" y="708.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="958.0" y="724.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">独自在庫照会</text>
+<rect x="802.0" y="735.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="813.0" y="751.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">出荷実績（物流）</text>
+<rect x="1102.0" y="175.0" width="300.0" height="173.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="1111.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D06 アフターサービス</text>
+<text x="1393.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">10</text>
+<rect x="1110.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="208.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">サービス受付</text>
+<rect x="1255.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="208.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">修理手配</text>
+<rect x="1110.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="235.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">保証登録</text>
+<rect x="1255.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">補修部品照会</text>
+<rect x="1110.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1121.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">点検予約</text>
+<rect x="1255.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">応対履歴</text>
+<rect x="1110.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1121.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">技術サービス情報</text>
+<rect x="1255.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">サービス員派遣</text>
+<rect x="1110.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="316.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧製品部品照会</text>
+<rect x="1255.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">部品照会（部門）</text>
+<rect x="1102.0" y="358.0" width="300.0" height="173.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="1111.0" y="379.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D07 設計・開発</text>
+<text x="1393.0" y="379.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">9</text>
+<rect x="1110.0" y="390.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="391.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="406.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">部品表管理</text>
+<rect x="1255.0" y="390.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="391.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="406.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">図面管理</text>
+<rect x="1110.0" y="417.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1121.0" y="433.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">技術文書管理</text>
+<rect x="1255.0" y="417.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="433.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">試作品管理</text>
+<rect x="1110.0" y="444.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1121.0" y="460.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">製品認証データ</text>
+<rect x="1255.0" y="444.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="460.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">設計変更管理</text>
+<rect x="1110.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1121.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">規格適合管理</text>
+<rect x="1255.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="472.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">試作品（旧）</text>
+<rect x="1110.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="499.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧図面検索</text>
+<rect x="1102.0" y="541.0" width="300.0" height="200.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="1111.0" y="562.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D08 会計・経営管理</text>
+<text x="1393.0" y="562.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">12</text>
+<rect x="1110.0" y="573.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="574.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="589.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">総勘定元帳</text>
+<rect x="1255.0" y="573.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="574.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="589.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">原価計算</text>
+<rect x="1110.0" y="600.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="601.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="616.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">債権管理</text>
+<rect x="1255.0" y="600.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="601.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="616.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">債務・支払</text>
+<rect x="1110.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="628.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">固定資産</text>
+<rect x="1255.0" y="627.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1256.0" y="628.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1266.0" y="643.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">連結会計</text>
+<rect x="1110.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="655.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">予算管理</text>
+<rect x="1255.0" y="654.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="670.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">管理会計</text>
+<rect x="1110.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1121.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">経営指標ボード</text>
+<rect x="1255.0" y="681.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1266.0" y="697.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">原価差異分析</text>
+<rect x="1110.0" y="708.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1111.0" y="709.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1121.0" y="724.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">請求書発行</text>
+<rect x="1255.0" y="708.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1266.0" y="724.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">証憑保管</text>
+<rect x="1410.0" y="175.0" width="300.0" height="254.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="1419.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D09 人事・総務</text>
+<text x="1701.0" y="196.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">15</text>
+<rect x="1418.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">給与計算</text>
+<rect x="1563.0" y="207.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1564.0" y="208.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1574.0" y="223.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">勤怠管理</text>
+<rect x="1418.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1419.0" y="235.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1429.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">経費精算</text>
+<rect x="1563.0" y="234.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="250.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">ワークフロー</text>
+<rect x="1418.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">契約書管理</text>
+<rect x="1563.0" y="261.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="277.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">人事評価</text>
+<rect x="1418.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1419.0" y="289.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1429.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">教育研修管理</text>
+<rect x="1563.0" y="288.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="304.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">施設予約</text>
+<rect x="1418.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">安全衛生管理</text>
+<rect x="1563.0" y="315.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="331.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">人事情報</text>
+<rect x="1418.0" y="342.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="358.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">組織マスタ</text>
+<rect x="1563.0" y="342.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1574.0" y="358.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">安否確認</text>
+<rect x="1418.0" y="369.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1429.0" y="385.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">日報集計</text>
+<rect x="1563.0" y="369.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1574.0" y="385.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">社内アンケート</text>
+<rect x="1418.0" y="396.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1429.0" y="412.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">研修動画（旧）</text>
+<rect x="1410.0" y="439.0" width="300.0" height="200.0" rx="6" fill="#FFFFFF" stroke="#8A97A8" stroke-width="1.3"/>
+<text x="1419.0" y="460.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">D10 情報系・共通</text>
+<text x="1701.0" y="460.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#5B6676" text-anchor="end">11</text>
+<rect x="1418.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">データ連携基盤</text>
+<rect x="1563.0" y="471.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1564.0" y="472.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1574.0" y="487.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">ジョブ管理</text>
+<rect x="1418.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1419.0" y="499.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1429.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">帳票出力基盤</text>
+<rect x="1563.0" y="498.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="514.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">データ蓄積基盤</text>
+<rect x="1418.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">分析レポート</text>
+<rect x="1563.0" y="525.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="541.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">IT資産管理</text>
+<rect x="1418.0" y="552.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="1429.0" y="568.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">メール配信基盤</text>
+<rect x="1563.0" y="552.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="568.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">文書管理</text>
+<rect x="1418.0" y="579.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="1419.0" y="580.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="1429.0" y="595.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">文書管理（営業）</text>
+<rect x="1563.0" y="579.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1574.0" y="595.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">ヘルプデスク</text>
+<rect x="1418.0" y="606.0" width="139.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="1429.0" y="622.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">社内ポータル</text>
+<rect x="1722.0" y="172.0" width="213.0" height="140.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="228.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">インターネット出入口</text>
+<text x="1828.5" y="247.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">公開Web・メール・</text>
+<text x="1828.5" y="266.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">営業拠点のVPN</text>
+<rect x="1722.0" y="326.0" width="213.0" height="290.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="438.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">ファイル転送サーバ</text>
+<text x="1828.5" y="457.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">（EDI・夜間バッチ）</text>
+<text x="1828.5" y="476.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">ファイル連携 464本</text>
+<text x="1828.5" y="495.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">夜間バッチ 545本</text>
+<text x="1828.5" y="514.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">API連携 84本</text>
+<rect x="1722.0" y="630.0" width="213.0" height="74.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="663.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">社内ディレクトリ（認証）</text>
+<text x="1828.5" y="682.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">個別ID 56システム</text>
+<rect x="1722.0" y="716.0" width="213.0" height="80.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="742.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">サーバ基盤</text>
+<text x="1828.5" y="761.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">物理86台・仮想610台</text>
+<text x="1828.5" y="780.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">平均CPU使用率14%</text>
+<rect x="1722.0" y="808.0" width="213.0" height="68.0" rx="5" fill="#F7F0E6" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="838.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">空調・無停電電源</text>
+<text x="1828.5" y="857.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">3年目に更新 9.0億円</text>
+<rect x="1722.0" y="888.0" width="213.0" height="116.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="1828.5" y="932.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">バックアップ</text>
+<text x="1828.5" y="951.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">週1回テープに取得</text>
+<text x="1828.5" y="970.5" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">外部倉庫へ搬送</text>
+<rect x="486.0" y="862.0" width="300.0" height="142.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="636.0" y="910.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">拠点接続（コアネットワーク）</text>
+<text x="636.0" y="929.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">専用線の終端（本社・主力工場）</text>
+<text x="636.0" y="948.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">広域閉域網の終端</text>
+<text x="636.0" y="967.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">インターネットVPNの終端</text>
+<rect x="794.0" y="862.0" width="916.0" height="142.0" rx="5" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.3"/>
+<text x="806.0" y="886.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">データ連携と認証の現状（台帳の集計）</text>
+<rect x="806.0" y="902.0" width="378.7" height="26.0" rx="0" fill="#8C6D1F" stroke="#fff" stroke-width="1"/>
+<text x="812.0" y="920.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">ファイル 464本（42%）</text>
+<rect x="1184.7" y="902.0" width="444.8" height="26.0" rx="0" fill="#B38F3A" stroke="#fff" stroke-width="1"/>
+<text x="1190.7" y="920.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">夜間バッチ 545本（50%）</text>
+<rect x="1629.4" y="902.0" width="68.6" height="26.0" rx="0" fill="#3C8D3C" stroke="#fff" stroke-width="1"/>
+<text x="1698.0" y="948.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#3C8D3C" text-anchor="end">API 84本（8%）</text>
+<text x="806.0" y="951.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">連携 1,093本（送受信の延べ数）のうち 92% がファイルと夜間バッチ。障害時の影響範囲が追えない</text>
+<text x="806.0" y="970.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">認証：社内ディレクトリと連携 64システム、個別ID 56システム（退職者IDの棚卸しが手作業）</text>
+<rect x="50.0" y="165.0" width="290.0" height="90.0" rx="5" fill="#FFFFFF" stroke="#3E7D3E" stroke-width="1.4"/>
+<text x="195.0" y="187.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#3E7D3E" text-anchor="middle">主力工場（第1工場）</text>
+<text x="195.0" y="210.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">生産設備・検査装置・搬送機</text>
+<text x="195.0" y="229.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">工場直結4システムと直結</text>
+<rect x="50.0" y="300.0" width="290.0" height="92.0" rx="5" fill="#FFFFFF" stroke="#3E7D3E" stroke-width="1.4"/>
+<text x="195.0" y="322.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#3E7D3E" text-anchor="middle">本社（東京）</text>
+<text x="195.0" y="345.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">利用者 約2,100人</text>
+<text x="195.0" y="364.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">情報システム部・各本部</text>
+<rect x="50.0" y="560.0" width="290.0" height="72.0" rx="5" fill="#FFFFFF" stroke="#3E7D3E" stroke-width="1.4"/>
+<text x="195.0" y="582.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#3E7D3E" text-anchor="middle">第2〜第5工場（4拠点）</text>
+<text x="195.0" y="605.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">生産計画・品質記録を利用</text>
+<rect x="50.0" y="660.0" width="290.0" height="72.0" rx="5" fill="#FFFFFF" stroke="#3E7D3E" stroke-width="1.4"/>
+<text x="195.0" y="682.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#3E7D3E" text-anchor="middle">物流センター（3拠点）</text>
+<text x="195.0" y="705.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">出荷・倉庫・配送</text>
+<rect x="50.0" y="930.0" width="290.0" height="74.0" rx="5" fill="#FFFFFF" stroke="#3E7D3E" stroke-width="1.4"/>
+<text x="195.0" y="952.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#3E7D3E" text-anchor="middle">営業拠点・ショールーム</text>
+<text x="195.0" y="975.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">38拠点（VPNで接続）</text>
+<path d="M 340.0 221.0 L 486.0 221.0" fill="none" stroke="#1F3A5F" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="408.0" y="242.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#1F3A5F" text-anchor="start">専用線</text>
+<text x="408.0" y="260.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#1F3A5F" text-anchor="start">遅延10ミリ秒</text>
+<text x="408.0" y="278.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#1F3A5F" text-anchor="start">以内</text>
+<path d="M 340.0 346.0 L 430.0 346.0 L 430.0 884.0 L 486.0 884.0" fill="none" stroke="#1F3A5F" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="372.0" y="319.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#1F3A5F" text-anchor="start">専用線</text>
+<text x="372.0" y="337.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#1F3A5F" text-anchor="start">1経路のみ</text>
+<path d="M 340.0 596.0 L 402.0 596.0" fill="none" stroke="#3A8FB7" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 340.0 696.0 L 402.0 696.0" fill="none" stroke="#3A8FB7" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M 402.0 596.0 L 402.0 934.0 L 486.0 934.0" fill="none" stroke="#3A8FB7" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="363.0" y="783.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#2C7096" text-anchor="start">広域</text>
+<text x="363.0" y="801.8" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#2C7096" text-anchor="start">閉域網</text>
+<path d="M 340.0 984.0 L 486.0 984.0" fill="none" stroke="#C0661A" stroke-width="2.6" stroke-dasharray="9 6" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="372.0" y="976.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="12" fill="#C0661A" text-anchor="start">VPN</text>
+<rect x="2050.0" y="174.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="198.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">施工店・工務店（約2,800社）</text>
+<text x="2200.0" y="220.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">Web発注（インターネット）</text>
+<path d="M 1935.0 205.0 L 2050.0 205.0" fill="none" stroke="#C0661A" stroke-width="2.6" stroke-dasharray="9 6" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="248.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="272.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">一般顧客</text>
+<text x="2200.0" y="294.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">SR予約・保証登録（Web）</text>
+<path d="M 1935.0 279.0 L 2050.0 279.0" fill="none" stroke="#C0661A" stroke-width="2.6" stroke-dasharray="9 6" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="330.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="354.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">販売代理店（約120社）</text>
+<text x="2200.0" y="376.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">受発注データ（ファイル）</text>
+<path d="M 1935.0 361.0 L 2050.0 361.0" fill="none" stroke="#8C6D1F" stroke-width="2.4" stroke-dasharray="12 4 3 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="404.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="428.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">部品サプライヤ（約450社）</text>
+<text x="2200.0" y="450.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">電子発注（ファイル）</text>
+<path d="M 1935.0 435.0 L 2050.0 435.0" fill="none" stroke="#8C6D1F" stroke-width="2.4" stroke-dasharray="12 4 3 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="478.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="502.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">運送会社（6社）</text>
+<text x="2200.0" y="524.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">出荷指示・配送実績（ファイル）</text>
+<path d="M 1935.0 509.0 L 2050.0 509.0" fill="none" stroke="#8C6D1F" stroke-width="2.4" stroke-dasharray="12 4 3 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="552.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="576.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">金融機関（4行）</text>
+<text x="2200.0" y="598.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">振込・入金データ（ファイル）</text>
+<path d="M 1935.0 583.0 L 2050.0 583.0" fill="none" stroke="#8C6D1F" stroke-width="2.4" stroke-dasharray="12 4 3 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<rect x="2050.0" y="916.0" width="300.0" height="62.0" rx="5" fill="#FFFFFF" stroke="#9A6A1C" stroke-width="1.4"/>
+<text x="2200.0" y="940.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#9A6A1C" text-anchor="middle">テープ保管倉庫（委託）</text>
+<text x="2200.0" y="962.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="middle">週1回搬送・30世代保管</text>
+<path d="M 1935.0 947.0 L 2050.0 947.0" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="4 4" marker-end="url(#m_tape)" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="1372.0" cy="543.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1372.0" y="548.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="1680.0" cy="177.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1680.0" y="182.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="1110.9" cy="129.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1110.9" y="134.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<circle cx="1736.0" cy="902.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1736.0" y="907.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1736.0" cy="340.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1736.0" y="345.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<circle cx="1736.0" cy="644.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1736.0" y="649.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<circle cx="1736.0" cy="730.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1736.0" y="735.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<circle cx="430.0" cy="600.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="430.0" y="605.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<circle cx="1736.0" cy="822.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1736.0" y="827.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<rect x="30.0" y="1048.0" width="700.0" height="262.0" rx="6" fill="#FFFFFF" stroke="#B8C2CE" stroke-width="1.2"/>
+<text x="44.0" y="1074.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start">凡例</text>
+<rect x="46.0" y="1092.0" width="110.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<rect x="47.0" y="1093.0" width="5.0" height="21.0" rx="1" fill="#D23C3C" stroke="none" stroke-width="0"/>
+<text x="57.0" y="1108.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">受注管理</text>
+<text x="166.0" y="1108.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">保守期限が3年以内（OSかDB）</text>
+<rect x="46.0" y="1122.0" width="110.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="57.0" y="1138.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">日報集計</text>
+<text x="166.0" y="1138.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">旧台帳に未記載（実査で発見）</text>
+<rect x="46.0" y="1152.0" width="110.0" height="23.0" rx="3" fill="#FFFFFF" stroke="#7F8C9D" stroke-width="1.1"/>
+<text x="57.0" y="1168.2" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">与信管理</text>
+<text x="166.0" y="1168.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">上記以外</text>
+<path d="M 430.0 1103.0 L 490.0 1103.0" fill="none" stroke="#1F3A5F" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="502.0" y="1108.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">専用線（閉域・帯域保証）</text>
+<path d="M 430.0 1133.0 L 490.0 1133.0" fill="none" stroke="#3A8FB7" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="502.0" y="1138.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">広域閉域網（拠点間）</text>
+<path d="M 430.0 1163.0 L 490.0 1163.0" fill="none" stroke="#C0661A" stroke-width="2.6" stroke-dasharray="9 6" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="502.0" y="1168.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">インターネット（暗号化）</text>
+<path d="M 430.0 1193.0 L 490.0 1193.0" fill="none" stroke="#8C6D1F" stroke-width="2.4" stroke-dasharray="12 4 3 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="502.0" y="1198.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">ファイル転送（EDI・夜間）</text>
+<path d="M 430.0 1223.0 L 490.0 1223.0" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="butt" stroke-linejoin="round"/>
+<text x="502.0" y="1228.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">テープの搬送（週1回）</text>
+<rect x="46.0" y="1258.0" width="26.0" height="18.0" rx="3" fill="#F4FAF3" stroke="#3E7D3E" stroke-width="2"/>
+<text x="80.0" y="1272.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">拠点・工場</text>
+<rect x="246.0" y="1258.0" width="26.0" height="18.0" rx="3" fill="#F6F8FA" stroke="#5B6B7F" stroke-width="2"/>
+<text x="280.0" y="1272.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">自社データセンター</text>
+<rect x="446.0" y="1258.0" width="26.0" height="18.0" rx="3" fill="#FDF9F1" stroke="#9A6A1C" stroke-width="2"/>
+<text x="480.0" y="1272.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">外部</text>
+<circle cx="60.0" cy="1294.0" r="11" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="60.0" y="1298.7" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="78.0" y="1299.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#222" text-anchor="start">現状の課題（右の表と対応）</text>
+<rect x="750.0" y="1048.0" width="1620.0" height="262.0" rx="6" fill="#FFFFFF" stroke="#B8C2CE" stroke-width="1.2"/>
+<text x="764.0" y="1074.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start">現状の課題と目標構成（図2）での手当て</text>
+<circle cx="778.0" cy="1112.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="778.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="798.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">保守期限3年以内が38システム（32%）</text>
+<text x="798.0" y="1140.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 廃止7・置換4・再構築3・基盤更新24ですべて解消</text>
+<circle cx="778.0" cy="1180.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="778.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="798.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">旧台帳に未記載が16システム</text>
+<text x="798.0" y="1208.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 主管部門を確定し、台帳を設計審査の入口にする</text>
+<circle cx="778.0" cy="1248.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="778.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="798.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">単一拠点で待機系がない</text>
+<text x="798.0" y="1276.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ S区分12は別地域に待機系、復旧訓練は3→12</text>
+<circle cx="1308.0" cy="1112.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1308.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1328.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">バックアップは週1回のテープのみ</text>
+<text x="1328.0" y="1140.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ A区分は1時間、B区分は24時間の復旧点に</text>
+<circle cx="1308.0" cy="1180.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1308.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1328.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">連携の92%がファイル・夜間バッチ</text>
+<text x="1328.0" y="1208.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 連携基盤を第2波の最初に移し、新規はAPI</text>
+<circle cx="1308.0" cy="1248.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1308.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1328.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">個別IDが56システム</text>
+<text x="1328.0" y="1276.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 統合IDと多要素認証に寄せる（設計標準5.3）</text>
+<circle cx="1838.0" cy="1112.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1838.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="1858.0" y="1117.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">平均CPU使用率14%で常時稼働</text>
+<text x="1858.0" y="1140.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 常時稼働をやめ、検証環境は夜間停止</text>
+<circle cx="1838.0" cy="1180.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1838.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="1858.0" y="1185.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">本社との専用線が1経路</text>
+<text x="1858.0" y="1208.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 本社と主力工場から別々に2経路</text>
+<circle cx="1838.0" cy="1248.0" r="12" fill="#C0392B" stroke="none" stroke-width="1"/>
+<text x="1838.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="1858.0" y="1253.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">空調・無停電電源の更新が3年目に9.0億円</text>
+<text x="1858.0" y="1276.0" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif" font-size="13" fill="#1F6FB5" text-anchor="start">→ 契約満了で退去し、更新を避ける</text>
+</svg>

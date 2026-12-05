@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2800 1176" width="2800" height="1176" font-family="Noto Sans CJK JP, Meiryo UI, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="arr_r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B42318"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A8CA3"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6DB5"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker></defs>
+<rect x="0" y="0" width="2800" height="1176" fill="#FFFFFF"/>
+<text id="t1" data-owner="title" data-kind="title" x="32.0" y="46.0" font-size="26" fill="#1F3A5F" font-weight="bold" text-anchor="start">図4 承認と支払前の統制（将来）：100万円未満（件数の90%）は2段で確定し、段数に代えて重複検知・抜き取り検査・口座変更の職務分離を置く</text>
+<text id="t2" data-owner="title" data-kind="title" x="32.0" y="78.0" font-size="14" fill="#5B6676" font-weight="normal" text-anchor="start">施策3-1〜3-4。承認の時間は12,000→6,600時間（担当3,000・課長3,000・部長300・経理部長300）。統制番号（C-）は業務手順書の「統制」と同じ。架空データ</text>
+<rect x="2636.1" y="18" width="139.9" height="66" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+<text id="t3" data-owner="chip" data-kind="chip" x="2706.1" y="47.0" font-size="22" fill="#1F3A5F" font-weight="bold" text-anchor="middle">月360件</text>
+<text id="t4" data-owner="chip" data-kind="chip" x="2706.1" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">抜き取り検査（2%）</text>
+<rect x="2429.2" y="18" width="196.9" height="66" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+<text id="t5" data-owner="chip" data-kind="chip" x="2527.7" y="47.0" font-size="22" fill="#0F766E" font-weight="bold" text-anchor="middle">2段</text>
+<text id="t6" data-owner="chip" data-kind="chip" x="2527.7" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">100万円未満の承認（現状4段）</text>
+<rect x="2224.0" y="18" width="195.2" height="66" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+<text id="t7" data-owner="chip" data-kind="chip" x="2321.6" y="47.0" font-size="22" fill="#0F766E" font-weight="bold" text-anchor="middle">6,600時間</text>
+<text id="t8" data-owner="chip" data-kind="chip" x="2321.6" y="72.0" font-size="12" fill="#5B6676" font-weight="normal" text-anchor="middle">承認の年間時間（現状12,000）</text>
+<line x1="24" y1="96" x2="2776" y2="96" stroke="#1F3A5F" stroke-width="2"/>
+<rect x="193.0" y="106" width="511.2" height="50" rx="4" fill="#2C7A6F" stroke="none"/>
+<path d="M694.2,110 L702.2,131.0 L694.2,152" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text id="t9" data-owner="phase" data-kind="phase" x="448.6" y="123.0" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="448.6" dy="0.0">全件：1・2段目</tspan><tspan x="448.6" dy="16.6">担当→課長（0.75分×2）</tspan></text>
+<rect x="710.2" y="106" width="511.2" height="50" rx="4" fill="#2C7A6F" stroke="none"/>
+<path d="M1211.4,110 L1219.4,131.0 L1211.4,152" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text id="t10" data-owner="phase" data-kind="phase" x="965.8" y="123.0" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="965.8" dy="0.0">100万円以上だけ：3・4段目</tspan><tspan x="965.8" dy="16.6">部長→経理部長（2.4万件）</tspan></text>
+<rect x="1227.4" y="106" width="511.2" height="50" rx="4" fill="#3E5C80" stroke="none"/>
+<path d="M1728.6,110 L1736.6,131.0 L1728.6,152" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text id="t11" data-owner="phase" data-kind="phase" x="1483.0" y="123.0" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="1483.0" dy="0.0">支払前の検知と支払</tspan><tspan x="1483.0" dy="16.6">月4回の一括処理（現行どおり）</tspan></text>
+<rect x="1744.6" y="106" width="338.8" height="50" rx="4" fill="#3E5C80" stroke="none"/>
+<path d="M2073.4,110 L2081.4,131.0 L2073.4,152" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text id="t12" data-owner="phase" data-kind="phase" x="1914.0" y="123.0" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="1914.0" dy="0.0">事後の検査と見直し</tspan><tspan x="1914.0" dy="16.6">月次</tspan></text>
+<rect x="2089.4" y="106" width="683.6" height="50" rx="4" fill="#7A4A12" stroke="none"/>
+<path d="M2763.0,110 L2771.0,131.0 L2763.0,152" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text id="t13" data-owner="phase" data-kind="phase" x="2431.2" y="123.0" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="2431.2" dy="0.0">振込口座の変更（職務分離）</tspan><tspan x="2431.2" dy="16.6">施策3-3／過去の誤払い事故の原因への手当て</tspan></text>
+<rect x="30" y="106" width="150" height="50" fill="#DCE4EE"/>
+<text id="t14" data-owner="phase" data-kind="phase" x="105.0" y="136.0" font-size="13" fill="#1F3A5F" font-weight="bold" text-anchor="middle">工程（1件・年間）</text>
+<rect x="30" y="164" width="2746" height="110" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="164" width="150" height="110" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t60" data-owner="lane:L1" data-kind="lane" x="105.0" y="224.2" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">取引先</text>
+<rect x="30" y="274" width="2746" height="150" fill="#F6F8FB" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="274" width="150" height="150" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t61" data-owner="lane:L2" data-kind="lane" x="105.0" y="336.6" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">起票部門</text>
+<text id="t62" data-owner="lane:L2" data-kind="lane" x="105.0" y="360.1" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle"><tspan x="105.0" dy="0.0">担当・課長・部長・購買</tspan><tspan x="105.0" dy="15.6">担当</tspan></text>
+<rect x="30" y="424" width="2746" height="150" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="424" width="150" height="150" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t63" data-owner="lane:L3" data-kind="lane" x="105.0" y="494.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle"><tspan x="105.0" dy="0.0">経理部長・経理課</tspan><tspan x="105.0" dy="19.5">長</tspan></text>
+<rect x="30" y="574" width="2746" height="150" fill="#F6F8FB" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="574" width="150" height="150" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t64" data-owner="lane:L4" data-kind="lane" x="105.0" y="644.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">経理</text>
+<text id="t65" data-owner="lane:L4" data-kind="lane" x="105.0" y="668.0" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle">統制担当・登録担当</text>
+<rect x="30" y="724" width="2746" height="190" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1"/>
+<rect x="30" y="724" width="150" height="190" fill="#1F3A5F" stroke="#FFFFFF" stroke-width="1"/>
+<text id="t66" data-owner="lane:L5" data-kind="lane" x="105.0" y="806.6" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">システム</text>
+<text id="t67" data-owner="lane:L5" data-kind="lane" x="105.0" y="830.1" font-size="12" fill="#D6E0EC" font-weight="normal" text-anchor="middle"><tspan x="105.0" dy="0.0">ワークフロー・会計・取</tspan><tspan x="105.0" dy="15.6">引先マスタ</tspan></text>
+<path d="M351.2,781.0 L448.6,781.0 L448.6,396.9" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M523.8,349.0 L545.8,349.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M621.0,387.6 L621.0,781.0 L731.4,781.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M793.4,739.0 L793.4,349.0 L890.6,349.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="799.0" y="397.6" width="190.8" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t68" data-owner="edge:TD3&gt;T12" data-kind="elabel" x="800.0" y="410.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">はい 10%：24,000件・1,404億円</text>
+<path d="M855.4,781.0 L1235.4,781.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="859.4" y="757.6" width="210.5" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t69" data-owner="edge:TD3&gt;T14" data-kind="elabel" x="861.4" y="771.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">いいえ 90%：216,000件は2段で確定</text>
+<path d="M1041.0,349.0 L1138.2,349.0 L1138.2,451.1" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1213.4,499.0 L1310.6,499.0 L1310.6,754.5" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1385.8,781.0 L1421.0,781.0" fill="none" stroke="#2F6DB5" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<path d="M1483.0,739.0 L1483.0,698.3" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="1489.0" y="713.6" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t70" data-owner="edge:TD4&gt;T142" data-kind="elabel" x="1491.0" y="727.0" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">あり</text>
+<path d="M1545.0,781.0 L1655.4,781.0 L1655.4,696.9" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="1547.0" y="757.6" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t71" data-owner="edge:TD4&gt;T15" data-kind="elabel" x="1549.0" y="771.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">なし</text>
+<path d="M1558.2,649.0 L1580.2,649.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M1655.4,601.1 L1655.4,219.0 L1752.8,219.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="1704.8" y="195.6" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t72" data-owner="edge:T15&gt;T17" data-kind="elabel" x="1706.8" y="209.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">振込</text>
+<path d="M1695.4,696.9 L1695.4,843.2" fill="none" stroke="#7A8CA3" stroke-width="1.3" stroke-dasharray="2 3" marker-end="url(#arr_g)"/>
+<path d="M1730.6,649.0 L1752.6,649.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-dasharray="6 3" marker-end="url(#arr_t)"/>
+<path d="M1903.0,649.0 L1938.2,649.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-dasharray="6 3" marker-end="url(#arr_t)"/>
+<path d="M2000.2,607.0 L2000.2,539.1" fill="none" stroke="#B42318" stroke-width="1.8" stroke-dasharray="7 4" marker-end="url(#arr_r)"/>
+<rect x="2006.2" y="581.6" width="29.0" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t73" data-owner="edge:TD5&gt;T162" data-kind="elabel" x="2008.2" y="595.0" font-size="12.5" fill="#B42318" font-weight="bold" text-anchor="start">はい</text>
+<path d="M2000.2,691.0 L2000.2,757.0" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="2006.2" y="699.6" width="41.5" height="16.1" fill="#FFFFFF" fill-opacity="0.85"/>
+<text id="t74" data-owner="edge:TD5&gt;ZC" data-kind="elabel" x="2008.2" y="713.0" font-size="12.5" fill="#B54708" font-weight="bold" text-anchor="start">いいえ</text>
+<path d="M2172.6,245.5 L2172.6,322.5" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M2172.6,375.5 L2172.6,608.9" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M2247.8,649.0 L2345.0,649.0 L2345.0,539.1" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M2172.6,689.1 L2172.6,843.2" fill="none" stroke="#7A8CA3" stroke-width="1.3" stroke-dasharray="2 3" marker-end="url(#arr_g)"/>
+<path d="M2420.2,499.0 L2517.4,499.0 L2517.4,754.5" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<path d="M2592.6,781.0 L2689.8,781.0 L2689.8,546.9" fill="none" stroke="#1F3A5F" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="201.2" y="757.0" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t75" data-owner="Z0" data-kind="label" x="276.2" y="786.0" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">照合済み 24万件</text>
+<rect x="373.4" y="301.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t76" data-owner="T10" data-kind="label" x="448.6" y="325.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="448.6" dy="0.0">1段目：担当が内</tspan><tspan x="448.6" dy="18.5">容を確かめ申請</tspan></text>
+<line x1="381.4" y1="351.9" x2="515.8" y2="351.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t77" data-owner="T10" data-kind="label" x="448.6" y="369.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="448.6" dy="0.0">0.75分×24万件</tspan><tspan x="448.6" dy="15.6">3,000時間</tspan></text>
+<rect x="373.4" y="283.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t78" data-owner="T10" data-kind="num" x="378.4" y="296.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-10</text>
+<rect x="496.0" y="283.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t79" data-owner="T10" data-kind="tag" x="509.9" y="296.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-1</text>
+<rect x="545.8" y="310.4" width="150.4" height="77.3" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t80" data-owner="T11" data-kind="label" x="621.0" y="334.5" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle">2段目：課長が承認</text>
+<line x1="553.8" y1="342.7" x2="688.2" y2="342.7" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t81" data-owner="T11" data-kind="label" x="621.0" y="360.5" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="621.0" dy="0.0">0.75分×24万件</tspan><tspan x="621.0" dy="15.6">3,000時間</tspan></text>
+<rect x="545.8" y="292.4" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t82" data-owner="T11" data-kind="num" x="550.8" y="305.9" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-11</text>
+<rect x="668.4" y="292.4" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t83" data-owner="T11" data-kind="tag" x="682.3" y="305.9" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-1</text>
+<polygon points="793.4,739.0 855.4,781.0 793.4,823.0 731.4,781.0" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t84" data-owner="TD3" data-kind="label" x="793.4" y="777.1" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="793.4" dy="0.0">100万円</tspan><tspan x="793.4" dy="17.2">以上？</tspan></text>
+<rect x="731.4" y="743.0" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t85" data-owner="TD3" data-kind="num" x="736.4" y="756.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-D3</text>
+<rect x="890.6" y="301.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t86" data-owner="T12" data-kind="label" x="965.8" y="325.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="965.8" dy="0.0">3段目：部長が発</tspan><tspan x="965.8" dy="18.5">注との差額を確認</tspan></text>
+<line x1="898.6" y1="351.9" x2="1033.0" y2="351.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t87" data-owner="T12" data-kind="label" x="965.8" y="369.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="965.8" dy="0.0">0.75分×2.4万件</tspan><tspan x="965.8" dy="15.6">300時間</tspan></text>
+<rect x="890.6" y="283.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t88" data-owner="T12" data-kind="num" x="895.6" y="296.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-12</text>
+<rect x="1013.2" y="283.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t89" data-owner="T12" data-kind="tag" x="1027.1" y="296.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-4</text>
+<rect x="1063.0" y="451.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t90" data-owner="T13" data-kind="label" x="1138.2" y="475.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1138.2" dy="0.0">4段目：経理部長</tspan><tspan x="1138.2" dy="18.5">が支払条件を確認</tspan></text>
+<line x1="1071.0" y1="501.9" x2="1205.4" y2="501.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t91" data-owner="T13" data-kind="label" x="1138.2" y="519.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="1138.2" dy="0.0">0.75分×2.4万件</tspan><tspan x="1138.2" dy="15.6">300時間</tspan></text>
+<rect x="1063.0" y="433.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t92" data-owner="T13" data-kind="num" x="1068.0" y="446.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-13</text>
+<rect x="1185.6" y="433.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t93" data-owner="T13" data-kind="tag" x="1199.5" y="446.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-4</text>
+<rect x="1235.4" y="754.5" width="150.4" height="53.0" rx="10" fill="#E8F1FB" stroke="#2F6DB5" stroke-width="1.6"/>
+<text id="t94" data-owner="T14" data-kind="label" x="1310.6" y="776.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1310.6" dy="0.0">重複支払の疑い</tspan><tspan x="1310.6" dy="18.5">を支払前に検知</tspan></text>
+<rect x="1235.4" y="736.5" width="35.2" height="18" rx="2" fill="#2F6DB5"/>
+<text id="t95" data-owner="T14" data-kind="num" x="1240.4" y="750.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-14</text>
+<rect x="1358.0" y="736.5" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t96" data-owner="T14" data-kind="tag" x="1371.9" y="750.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-2</text>
+<polygon points="1483.0,739.0 1545.0,781.0 1483.0,823.0 1421.0,781.0" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t97" data-owner="TD4" data-kind="label" x="1483.0" y="777.1" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1483.0" dy="0.0">重複の疑</tspan><tspan x="1483.0" dy="17.2">いあり？</tspan></text>
+<rect x="1421.0" y="743.0" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t98" data-owner="TD4" data-kind="num" x="1426.0" y="756.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-D4</text>
+<rect x="1407.8" y="599.7" width="150.4" height="98.7" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t99" data-owner="T142" data-kind="label" x="1483.0" y="623.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1483.0" dy="0.0">原本と支払履歴</tspan><tspan x="1483.0" dy="18.5">を確かめ、重複</tspan><tspan x="1483.0" dy="18.5">なら止める</tspan></text>
+<line x1="1415.8" y1="668.9" x2="1550.2" y2="668.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t100" data-owner="T142" data-kind="label" x="1483.0" y="686.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle">月20件×10分（見込み）</text>
+<rect x="1407.8" y="581.7" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t101" data-owner="T142" data-kind="num" x="1412.8" y="595.2" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-14-2</text>
+<rect x="1530.4" y="581.7" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t102" data-owner="T142" data-kind="tag" x="1544.3" y="595.2" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-2</text>
+<rect x="1580.2" y="601.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t103" data-owner="T15" data-kind="label" x="1655.4" y="625.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1655.4" dy="0.0">支払データ作成・振</tspan><tspan x="1655.4" dy="18.5">込・入金消込（月4回）</tspan></text>
+<line x1="1588.2" y1="651.9" x2="1722.6" y2="651.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t104" data-owner="T15" data-kind="label" x="1655.4" y="669.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="1655.4" dy="0.0">2.0分</tspan><tspan x="1655.4" dy="15.6">8,000時間</tspan></text>
+<rect x="1580.2" y="583.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t105" data-owner="T15" data-kind="num" x="1585.2" y="596.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-15</text>
+<rect x="1752.8" y="195.0" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t106" data-owner="T17" data-kind="label" x="1827.8" y="224.0" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">入金を確認</text>
+<rect x="1752.8" y="177.0" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t107" data-owner="T17" data-kind="num" x="1757.8" y="190.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-17</text>
+<rect x="1752.6" y="601.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t108" data-owner="T16" data-kind="label" x="1827.8" y="625.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="1827.8" dy="0.0">100万円未満から</tspan><tspan x="1827.8" dy="18.5">抜き取って検査</tspan></text>
+<line x1="1760.6" y1="651.9" x2="1895.0" y2="651.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t109" data-owner="T16" data-kind="label" x="1827.8" y="669.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="1827.8" dy="0.0">月360件×5分</tspan><tspan x="1827.8" dy="15.6">年360時間</tspan></text>
+<rect x="1752.6" y="583.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t110" data-owner="T16" data-kind="num" x="1757.6" y="596.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-16</text>
+<rect x="1875.2" y="583.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t111" data-owner="T16" data-kind="tag" x="1889.1" y="596.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-2</text>
+<polygon points="2000.2,607.0 2062.2,649.0 2000.2,691.0 1938.2,649.0" fill="#FFFBEB" stroke="#B54708" stroke-width="1.6"/>
+<text id="t112" data-owner="TD5" data-kind="label" x="2000.2" y="645.1" font-size="13" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2000.2" dy="0.0">指摘率</tspan><tspan x="2000.2" dy="17.2">1%超？</tspan></text>
+<rect x="1938.2" y="611.0" width="35.9" height="18" rx="2" fill="#B54708"/>
+<text id="t113" data-owner="TD5" data-kind="num" x="1943.2" y="624.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-D5</text>
+<rect x="1925.0" y="458.9" width="150.4" height="80.2" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t114" data-owner="T162" data-kind="label" x="2000.2" y="483.0" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2000.2" dy="0.0">該当する費目・部</tspan><tspan x="2000.2" dy="18.5">門だけ3段に戻す</tspan></text>
+<line x1="1933.0" y1="509.7" x2="2067.4" y2="509.7" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t115" data-owner="T162" data-kind="label" x="2000.2" y="527.5" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle">全体は戻さない</text>
+<rect x="1925.0" y="440.9" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t116" data-owner="T162" data-kind="num" x="1930.0" y="454.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-16-2</text>
+<rect x="2047.6" y="440.9" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t117" data-owner="T162" data-kind="tag" x="2061.5" y="454.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-2</text>
+<rect x="1925.2" y="757.0" width="150.0" height="48.0" rx="24.0" fill="#1F3A5F" stroke="#1F3A5F"/>
+<text id="t118" data-owner="ZC" data-kind="label" x="2000.2" y="786.0" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">継続（月次で報告）</text>
+<rect x="2097.4" y="192.5" width="150.4" height="53.0" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t119" data-owner="R0" data-kind="label" x="2172.6" y="214.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2172.6" dy="0.0">振込口座の変更</tspan><tspan x="2172.6" dy="18.5">を書面で依頼</tspan></text>
+<rect x="2097.4" y="174.5" width="46.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t120" data-owner="R0" data-kind="num" x="2102.4" y="188.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-18-0</text>
+<rect x="2097.4" y="322.5" width="150.4" height="53.0" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t121" data-owner="T18" data-kind="label" x="2172.6" y="344.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2172.6" dy="0.0">購買担当が変更を申</tspan><tspan x="2172.6" dy="18.5">請（依頼書を添付）</tspan></text>
+<rect x="2097.4" y="304.5" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t122" data-owner="T18" data-kind="num" x="2102.4" y="318.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-18</text>
+<rect x="2220.0" y="304.5" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t123" data-owner="T18" data-kind="tag" x="2233.9" y="318.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-3</text>
+<rect x="2097.4" y="608.9" width="150.4" height="80.2" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t124" data-owner="T19" data-kind="label" x="2172.6" y="633.0" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2172.6" dy="0.0">登録担当が折り返</tspan><tspan x="2172.6" dy="18.5">し確認し仮登録</tspan></text>
+<line x1="2105.4" y1="659.7" x2="2239.8" y2="659.7" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t125" data-owner="T19" data-kind="label" x="2172.6" y="677.5" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle">申請者とは別の者</text>
+<rect x="2097.4" y="590.9" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t126" data-owner="T19" data-kind="num" x="2102.4" y="604.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-19</text>
+<rect x="2220.0" y="590.9" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t127" data-owner="T19" data-kind="tag" x="2233.9" y="604.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-3</text>
+<rect x="2269.8" y="458.9" width="150.4" height="80.2" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t128" data-owner="T20" data-kind="label" x="2345.0" y="483.0" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2345.0" dy="0.0">経理課長が</tspan><tspan x="2345.0" dy="18.5">変更を承認</tspan></text>
+<line x1="2277.8" y1="509.7" x2="2412.2" y2="509.7" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t129" data-owner="T20" data-kind="label" x="2345.0" y="527.5" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle">月40件×5分（見込み）</text>
+<rect x="2269.8" y="440.9" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t130" data-owner="T20" data-kind="num" x="2274.8" y="454.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-20</text>
+<rect x="2392.4" y="440.9" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t131" data-owner="T20" data-kind="tag" x="2406.3" y="454.4" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-3</text>
+<rect x="2442.2" y="754.5" width="150.4" height="53.0" rx="10" fill="#E8F1FB" stroke="#2F6DB5" stroke-width="1.6"/>
+<text id="t132" data-owner="TA" data-kind="label" x="2517.4" y="776.8" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2517.4" dy="0.0">新口座を有効にし、</tspan><tspan x="2517.4" dy="18.5">初回支払を保留</tspan></text>
+<rect x="2442.2" y="736.5" width="46.2" height="18" rx="2" fill="#2F6DB5"/>
+<text id="t133" data-owner="TA" data-kind="num" x="2447.2" y="750.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-20-2</text>
+<rect x="2564.8" y="736.5" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t134" data-owner="TA" data-kind="tag" x="2578.7" y="750.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-3</text>
+<rect x="2614.6" y="451.1" width="150.4" height="95.8" rx="4" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.6"/>
+<text id="t135" data-owner="T21" data-kind="label" x="2689.8" y="475.2" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2689.8" dy="0.0">経理部長が初</tspan><tspan x="2689.8" dy="18.5">回支払を確認</tspan></text>
+<line x1="2622.6" y1="501.9" x2="2757.0" y2="501.9" stroke="#D0D5DD" stroke-width="1"/>
+<text id="t136" data-owner="T21" data-kind="label" x="2689.8" y="519.7" font-size="12" fill="#475467" font-weight="normal" text-anchor="middle"><tspan x="2689.8" dy="0.0">金額にかかわらず</tspan><tspan x="2689.8" dy="15.6">支払前に確認</tspan></text>
+<rect x="2614.6" y="433.1" width="35.2" height="18" rx="2" fill="#1F3A5F"/>
+<text id="t137" data-owner="T21" data-kind="num" x="2619.6" y="446.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start">T-21</text>
+<rect x="2737.2" y="433.1" width="27.8" height="18" rx="9" fill="#0F766E"/>
+<text id="t138" data-owner="T21" data-kind="tag" x="2751.1" y="446.6" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3-3</text>
+<path d="M2102.6,850.2 A70.0,7 0 0 1 2242.6,850.2 V894.2 A70.0,7 0 0 1 2102.6,894.2 Z" fill="#EEF4FA" stroke="#5B7A99" stroke-width="1.3"/>
+<path d="M2102.6,850.2 A70.0,7 0 0 0 2242.6,850.2" fill="none" stroke="#5B7A99" stroke-width="1.3"/>
+<text id="t139" data-owner="DB" data-kind="label" x="2172.6" y="868.5" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle"><tspan x="2172.6" dy="0.0">取引先マスタ</tspan><tspan x="2172.6" dy="18.5">（振込口座）</tspan></text>
+<path d="M1585.4,850.2 A70.0,7 0 0 1 1725.4,850.2 V894.2 A70.0,7 0 0 1 1585.4,894.2 Z" fill="#EEF4FA" stroke="#5B7A99" stroke-width="1.3"/>
+<path d="M1585.4,850.2 A70.0,7 0 0 0 1725.4,850.2" fill="none" stroke="#5B7A99" stroke-width="1.3"/>
+<text id="t140" data-owner="DB2" data-kind="label" x="1655.4" y="877.7" font-size="14" fill="#1A1A1A" font-weight="normal" text-anchor="middle">会計システム（支払）</text>
+<line x1="825.4" y1="657.0" x2="817.4" y2="755.0" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="817.4" cy="755.0" r="3.5" fill="#1F3A5F"/>
+<rect x="811.4" y="623.0" width="481.2" height="34.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="817.4" y="627.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t141" data-owner="bubble:C-01" data-kind="bnum" x="837.0" y="644.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-01</text>
+<text id="t142" data-owner="bubble:C-01" data-kind="btext" x="862.6" y="644.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start">経路は金額で自動に決まり、申請者は選べない</text>
+<line x1="1182.2" y1="367.0" x2="1182.2" y2="451.1" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="1182.2" cy="451.1" r="3.5" fill="#1F3A5F"/>
+<rect x="1156.2" y="323.0" width="481.2" height="44.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="1162.2" y="332.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t143" data-owner="bubble:C-02" data-kind="bnum" x="1181.8" y="349.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-02</text>
+<text id="t144" data-owner="bubble:C-02" data-kind="btext" x="1207.4" y="341.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start"><tspan x="1207.4" dy="0.0">3段目は発注との差額、4段目は支払条件を</tspan><tspan x="1207.4" dy="16.0">確かめる。同じ画面を4人が見る形をやめる</tspan></text>
+<line x1="1513.0" y1="517.0" x2="1513.0" y2="599.7" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="1513.0" cy="599.7" r="3.5" fill="#1F3A5F"/>
+<rect x="1328.6" y="473.0" width="308.8" height="44.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="1334.6" y="482.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t145" data-owner="bubble:C-03" data-kind="bnum" x="1354.2" y="499.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-03</text>
+<text id="t146" data-owner="bubble:C-03" data-kind="btext" x="1379.8" y="491.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start"><tspan x="1379.8" dy="0.0">同一取引先・同一金額の</tspan><tspan x="1379.8" dy="16.0">請求を支払前に止める</tspan></text>
+<line x1="2030.2" y1="367.0" x2="2030.2" y2="458.9" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="2030.2" cy="458.9" r="3.5" fill="#1F3A5F"/>
+<rect x="1673.4" y="323.0" width="407.2" height="44.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="1679.4" y="332.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t147" data-owner="bubble:C-04" data-kind="bnum" x="1699.0" y="349.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-04</text>
+<text id="t148" data-owner="bubble:C-04" data-kind="btext" x="1724.6" y="341.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start"><tspan x="1724.6" dy="0.0">指摘率1%超（月4件以上）なら、</tspan><tspan x="1724.6" dy="16.0">該当の費目・部門だけ3段に戻す</tspan></text>
+<line x1="2375.0" y1="367.0" x2="2375.0" y2="458.9" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="2375.0" cy="458.9" r="3.5" fill="#1F3A5F"/>
+<rect x="2268.6" y="323.0" width="234.8" height="44.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="2274.6" y="332.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t149" data-owner="bubble:C-05" data-kind="bnum" x="2294.2" y="349.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-05</text>
+<text id="t150" data-owner="bubble:C-05" data-kind="btext" x="2319.8" y="341.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start"><tspan x="2319.8" dy="0.0">申請・登録・承認</tspan><tspan x="2319.8" dy="16.0">を別の者が行う</tspan></text>
+<line x1="2719.8" y1="367.0" x2="2719.8" y2="451.1" stroke="#1F3A5F" stroke-width="1.4"/>
+<circle cx="2719.8" cy="451.1" r="3.5" fill="#1F3A5F"/>
+<rect x="2531.4" y="323.0" width="236.6" height="44.0" rx="8" fill="#EEF2F7" stroke="#1F3A5F" stroke-width="1.4"/>
+<rect x="2537.4" y="332.0" width="39.2" height="26" rx="13" fill="#1F3A5F"/>
+<text id="t151" data-owner="bubble:C-06" data-kind="bnum" x="2557.0" y="349.3" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-06</text>
+<text id="t152" data-owner="bubble:C-06" data-kind="btext" x="2582.6" y="341.5" font-size="12.5" fill="#1F3A5F" font-weight="bold" text-anchor="start"><tspan x="2582.6" dy="0.0">変更後の初回支払は</tspan><tspan x="2582.6" dy="16.0">経理部長が確かめる</tspan></text>
+<line x1="2086.4" y1="164" x2="2086.4" y2="914" stroke="#7A4A12" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text id="t15" data-owner="table" data-kind="panel" x="32.0" y="949.0" font-size="15" fill="#1F3A5F" font-weight="bold" text-anchor="start">決裁権限表（改定案）：100万円未満で3・4段目が働いた例は年108件・訂正62万円。100万円以上では差戻し312件・訂正2.19億円で、段数を残す</text>
+<rect x="32" y="962" width="1420" height="30" fill="#1F3A5F"/>
+<text id="t16" data-owner="table" data-kind="panel" x="40.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">金額帯</text>
+<text id="t17" data-owner="table" data-kind="panel" x="230.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">件数・支払金額</text>
+<text id="t18" data-owner="table" data-kind="panel" x="450.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">3・4段目の差戻し／うち訂正</text>
+<text id="t19" data-owner="table" data-kind="panel" x="700.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">現行</text>
+<text id="t20" data-owner="table" data-kind="panel" x="930.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">改定後</text>
+<text id="t21" data-owner="table" data-kind="panel" x="1160.0" y="981.5" font-size="12.5" fill="#FFFFFF" font-weight="bold" text-anchor="start">段数に代えて置く統制</text>
+<rect x="32" y="992" width="1420" height="30" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t22" data-owner="table" data-kind="panel" x="40.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">100万円未満</text>
+<text id="t23" data-owner="table" data-kind="panel" x="230.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">216,000件（90%）・396億円</text>
+<text id="t24" data-owner="table" data-kind="panel" x="450.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">108件（0.05%）／9件・62万円</text>
+<text id="t25" data-owner="table" data-kind="panel" x="700.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">担当→課長→部長→経理部長</text>
+<text id="t26" data-owner="table" data-kind="panel" x="930.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">担当→課長（2段）</text>
+<text id="t27" data-owner="table" data-kind="panel" x="1160.0" y="1011.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">C-01・C-03・C-04</text>
+<rect x="32" y="1022" width="1420" height="30" fill="#F8FAFC" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t28" data-owner="table" data-kind="panel" x="40.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">100万円以上1,000万円未満</text>
+<text id="t29" data-owner="table" data-kind="panel" x="230.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">21,600件（9%）・774億円</text>
+<text id="t30" data-owner="table" data-kind="panel" x="450.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">216件（1.0%）／41件・3,900万円</text>
+<text id="t31" data-owner="table" data-kind="panel" x="700.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">同上（4段）</text>
+<text id="t32" data-owner="table" data-kind="panel" x="930.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">変更なし（4段）</text>
+<text id="t33" data-owner="table" data-kind="panel" x="1160.0" y="1041.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">C-02（段ごとの確認項目）</text>
+<rect x="32" y="1052" width="1420" height="30" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t34" data-owner="table" data-kind="panel" x="40.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">1,000万円以上</text>
+<text id="t35" data-owner="table" data-kind="panel" x="230.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">2,400件（1%）・630億円</text>
+<text id="t36" data-owner="table" data-kind="panel" x="450.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">96件（4.0%）／22件・1.8億円</text>
+<text id="t37" data-owner="table" data-kind="panel" x="700.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">同上（4段）</text>
+<text id="t38" data-owner="table" data-kind="panel" x="930.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">変更なし（4段）</text>
+<text id="t39" data-owner="table" data-kind="panel" x="1160.0" y="1071.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">C-02（段ごとの確認項目）</text>
+<rect x="32" y="1082" width="1420" height="30" fill="#F8FAFC" stroke="#D0D5DD" stroke-width="0.8"/>
+<text id="t40" data-owner="table" data-kind="panel" x="40.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">振込口座の登録・変更</text>
+<text id="t41" data-owner="table" data-kind="panel" x="230.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">—</text>
+<text id="t42" data-owner="table" data-kind="panel" x="450.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">—</text>
+<text id="t43" data-owner="table" data-kind="panel" x="700.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">経理担当1人で登録</text>
+<text id="t44" data-owner="table" data-kind="panel" x="930.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">申請・登録・承認を分離</text>
+<text id="t45" data-owner="table" data-kind="panel" x="1160.0" y="1101.5" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">C-05・C-06</text>
+<text id="t46" data-owner="table" data-kind="panel" x="32.0" y="1134.0" font-size="12.5" fill="#5B6676" font-weight="normal" text-anchor="start">境界を50万円（件数の82%）にする代案は、50万〜100万円の差戻しが年11件で訂正がないため採らない。内部監査室と合意できない場合の代案として3か月目の判定に残す</text>
+<text id="t47" data-owner="panel" data-kind="panel" x="1500.0" y="949.0" font-size="15" fill="#1F3A5F" font-weight="bold" text-anchor="start">統制の一覧（統制番号C-は業務手順書と同じ）</text>
+<circle cx="1513.0" cy="974" r="12" fill="#1F3A5F"/>
+<text id="t48" data-owner="panel" data-kind="panel" x="1513.0" y="978.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-01</text>
+<text id="t49" data-owner="panel" data-kind="panel" x="1550.0" y="978.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">承認経路の自動判定（T-D3）：金額でワークフローが経路を決め、申請者は変えられない。毎月、経路の設定と実績の件数を照らし合わせる</text>
+<circle cx="1513.0" cy="1003" r="12" fill="#1F3A5F"/>
+<text id="t50" data-owner="panel" data-kind="panel" x="1513.0" y="1007.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-02</text>
+<text id="t51" data-owner="panel" data-kind="panel" x="1550.0" y="1007.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">段ごとの確認項目（T-12・T-13）：3段目は発注との差額、4段目は支払条件。確認した項目をワークフローに記録する</text>
+<circle cx="1513.0" cy="1032" r="12" fill="#1F3A5F"/>
+<text id="t52" data-owner="panel" data-kind="panel" x="1513.0" y="1036.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-03</text>
+<text id="t53" data-owner="panel" data-kind="panel" x="1550.0" y="1036.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">重複支払の検知（T-14・T-14-2）：同一取引先で、請求書番号が同じか、同一金額で請求日の差が30日以内なら支払を保留する</text>
+<circle cx="1513.0" cy="1061" r="12" fill="#1F3A5F"/>
+<text id="t54" data-owner="panel" data-kind="panel" x="1513.0" y="1065.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-04</text>
+<text id="t55" data-owner="panel" data-kind="panel" x="1550.0" y="1065.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">抜き取り検査（T-16・T-D5）：100万円未満から月360件。指摘率1%超で該当の費目・部門だけ3段に戻す</text>
+<circle cx="1513.0" cy="1090" r="12" fill="#1F3A5F"/>
+<text id="t56" data-owner="panel" data-kind="panel" x="1513.0" y="1094.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-05</text>
+<text id="t57" data-owner="panel" data-kind="panel" x="1550.0" y="1094.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">口座変更の職務分離（T-18〜T-20）：申請・登録・承認を別の者が行い、登録済みの連絡先に折り返して確かめる</text>
+<circle cx="1513.0" cy="1119" r="12" fill="#1F3A5F"/>
+<text id="t58" data-owner="panel" data-kind="panel" x="1513.0" y="1123.5" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C-06</text>
+<text id="t59" data-owner="panel" data-kind="panel" x="1550.0" y="1123.0" font-size="12.5" fill="#1A1A1A" font-weight="normal" text-anchor="start">変更後の初回支払の確認（T-21）：金額にかかわらず経理部長が支払前に確かめる</text>
+</svg>

@@ -2648,7 +2648,7 @@ function ConsultingThinkingHub() {
   const [tabHist, setTabHist] = useState([]);
   const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
   // 開いているタブを URL に残す（#consulting/<タブ>）
-  useNovaHubRoute("consulting", [tab === "basics" ? "" : tab], (p) => { const ok = ["basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "basics"); });
+  useNovaHubRoute("consulting", [tab === "basics" ? "" : tab], (p) => { const ok = ["basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "basics"); });
   // アクティブな子コンポーネントの深い操作履歴（無ければタブ履歴を戻る）
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -2709,7 +2709,7 @@ function ConsultingThinkingHub() {
   const goSkill = (id) => { setSkillFocus(id); setTab("cskills"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
   const goQuiz = (d) => { setQuizDom(d); setTab("quiz"); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); };
   const tabDefs = [
-    ["cmap", { ja: "コンサルタント地図", en: "Consultant Map" }], ["cskills", { ja: "スキル体系", en: "Skills" }], ["cdiag", { ja: "自己診断", en: "Self-Check" }],
+    ["cmap", { ja: "コンサルタント地図", en: "Consultant Map" }], ["cskills", { ja: "スキル体系", en: "Skills" }], ["cdiag", { ja: "自己診断", en: "Self-Check" }], ["couts", { ja: "アウトプット集", en: "Deliverables" }], ["cai", { ja: "AI・データ系の詳細", en: "AI & Data Detail" }],
     ["basics", L.tabs.basics], ["quiz", L.tabs.quiz], ["daily", L.daily], ["mock", L.tabs.mock], ["grand", L.tabs.grand], ["cases", L.tabs.cases],
     ["diagrams", L.tabs.diagrams], ["confuse", L.tabs.confuse],
     ["glossary", L.tabs.glossary], ["atlas", L.tabs.atlas], ["srs", L.tabs.srs], ["progress", L.tabs.progress],
@@ -2775,6 +2775,8 @@ function ConsultingThinkingHub() {
             {tab === "cmap" && <CareerMapTab lang={lang} goSkill={goSkill} />}
             {tab === "cskills" && <CareerSkillsTab lang={lang} focus={skillFocus} goQuiz={goQuiz} />}
             {tab === "cdiag" && <CareerDiagTab lang={lang} goSkill={goSkill} />}
+            {tab === "couts" && <CareerOutputsTab lang={lang} goSkill={goSkill} />}
+            {tab === "cai" && <CareerAiTab lang={lang} />}
             {tab === "quiz" && <QuizTab key={"q" + quizDom} lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} initDomain={quizDom} />}
             {tab === "basics" && <BasicsTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} />}
             {tab === "daily" && <DailyTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} srDue={srDue} onGoReview={() => setTab("srs")} />}

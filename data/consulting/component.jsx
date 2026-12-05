@@ -53,7 +53,64 @@ function CcBlock({ b }) {
     </div>
   );
   if (k === "kpi") return <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,170px),1fr))", gap: 8, margin: "6px 0" }}>{v.map((x, i) => <div key={i} style={{ background: "#F6F8FC", borderRadius: 8, padding: "8px 10px" }}><div style={{ fontSize: 17, fontWeight: 800, color: C.ink }}>{x[0]}</div><div style={{ fontSize: 11.5, color: C.sub }}>{x[1]}</div>{x[2] ? <div style={{ fontSize: 11.5, marginTop: 2 }}>{x[2]}</div> : null}</div>)}</div>;
+  if (k === "column" || k === "waterfall") return <CcBarChart items={v} unit={b[2] || ""} hl={k === "column" ? b[3] : -1} wf={k === "waterfall"} />;
+  if (k === "matrix") {
+    const cells = b[3] || [], hl = b[4];
+    const cell = (i) => cells[i] ? <div style={{ background: i === hl ? "#FFF4D6" : "#F6F8FC", border: `1px solid ${i === hl ? C.gold : C.line}`, borderRadius: 8, padding: "7px 9px", fontSize: 12, lineHeight: 1.6 }}><b style={{ display: "block", marginBottom: 2 }}>{cells[i][0]}</b>{cells[i][1]}</div> : <div />;
+    return (
+      <div style={{ margin: "8px 0" }}>
+        <div style={{ fontSize: 11.5, color: C.sub, marginBottom: 4 }}>↑ 縦：{b[2][0]}（上段＝{b[2][2]}、下段＝{b[2][1]}）</div>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: 6 }}>{cell(0)}{cell(1)}{cell(2)}{cell(3)}</div>
+        <div style={{ fontSize: 11.5, color: C.sub, marginTop: 4, textAlign: "right" }}>横：{b[1][0]}（左＝{b[1][1]}、右＝{b[1][2]}） →</div>
+      </div>
+    );
+  }
+  if (k === "gantt") {
+    const n = b[2] || 12, ms = b[4] || [];
+    const grid = { display: "grid", gridTemplateColumns: `minmax(130px,210px) repeat(${n},minmax(14px,1fr))`, alignItems: "center", columnGap: 1 };
+    return (
+      <div style={{ overflowX: "auto", margin: "8px 0" }}>
+        <div style={{ minWidth: 380 }}>
+          <div style={{ ...grid, fontSize: 10.5, color: C.sub, marginBottom: 3 }}><span style={{ textAlign: "right", paddingRight: 8 }}>{b[3]}</span>{Array.from({ length: n }, (_, i) => <span key={i} style={{ textAlign: "center" }}>{i + 1}</span>)}</div>
+          {v.map(([t, s, e, o], i) => (
+            <div key={i} style={{ ...grid, borderTop: `1px solid ${C.line}`, padding: "3px 0" }}>
+              <span style={{ fontSize: 11.5, lineHeight: 1.45, paddingRight: 8 }}>{t}<span style={{ display: "block", fontSize: 10.5, color: C.sub }}>{o}</span></span>
+              <span style={{ gridColumn: `${s + 1} / ${e + 2}`, height: 12, background: C.blue, borderRadius: 3, opacity: 0.85 }} />
+            </div>
+          ))}
+          {ms.length ? <div style={{ borderTop: `1px solid ${C.line}`, paddingTop: 5, fontSize: 11.5, lineHeight: 1.6 }}><b>節目：</b>{ms.slice().sort((x, y) => x[0] - y[0]).map((m, i) => <span key={i} style={{ marginRight: 10 }}>◆{m[0]}　{m[1]}</span>)}</div> : null}
+        </div>
+      </div>
+    );
+  }
   return <div style={{ ...pre, color: C.sub }}>{typeof v === "string" ? v : JSON.stringify(v)}</div>;
+}
+
+// 縦棒と滝グラフを横棒で描く（狭い画面でも読める）。滝グラフ：start/end は0からの棒、up/down は前の累計から浮かせた棒
+function CcBarChart({ items, unit, hl, wf }) {
+  let run = 0;
+  const rows = items.map(([l, val, t]) => {
+    const n = Number(val) || 0;
+    if (!wf) return { l, n, a: Math.min(0, n), z: Math.max(0, n), note: t, col: C.blue };
+    if (t === "start" || t === "end") { run = n; return { l, n, a: Math.min(0, n), z: Math.max(0, n), col: C.ink }; }
+    const a0 = run; run = t === "down" ? run - n : run + n;
+    return { l, n: t === "down" ? -n : n, a: Math.min(a0, run), z: Math.max(a0, run), col: t === "down" ? C.crimson : C.green };
+  });
+  const lo = Math.min(0, ...rows.map((r) => r.a)), hi = Math.max(...rows.map((r) => r.z), 1), span = hi - lo || 1;
+  const fmt = (x) => Number(x).toLocaleString("ja-JP", { maximumFractionDigits: 2 });
+  return (
+    <div style={{ margin: "8px 0" }}>
+      {rows.map((r, i) => (
+        <div key={i} style={{ display: "grid", gridTemplateColumns: "minmax(0,38%) minmax(0,1fr) auto", gap: 8, alignItems: "center", fontSize: 12, marginBottom: 4 }}>
+          <span style={{ lineHeight: 1.4, fontWeight: i === hl ? 800 : 400 }}>{r.l}</span>
+          <span style={{ position: "relative", height: 12, background: "#EEF2F7", borderRadius: 3 }}>
+            <span style={{ position: "absolute", top: 0, bottom: 0, left: `${(r.a - lo) / span * 100}%`, width: `${Math.max(0.8, (r.z - r.a) / span * 100)}%`, background: i === hl ? C.gold : r.col, borderRadius: 3 }} />
+          </span>
+          <span style={{ whiteSpace: "nowrap", color: C.inkSoft }}><b>{wf && r.col !== C.ink && r.n > 0 ? "+" : ""}{fmt(r.n)}</b>{unit}{r.note ? <span style={{ color: C.sub }}>（{r.note}）</span> : null}</span>
+        </div>
+      ))}
+    </div>
+  );
 }
 
 // 弱い例 → 筋の良い例（考えた順序・見直しの観点・違い）
@@ -295,6 +352,264 @@ function CareerDiagTab({ lang, goSkill }) {
           ))}
         </Card>
       ))}
+    </div>
+  );
+}
+
+// ---------- 4. アウトプット集（報告書の骨子27件・現物の束12個・形式の選び方） ----------
+const CCO_KIND = { summary: "エグゼクティブサマリー", issue: "背景と解くべき問い", analysis: "現状分析と原因の特定", options: "選択肢の比較と推奨", core: "推奨案の中身", impact: "効果と投資", plan: "実行計画", risk: "リスクと対応", decision: "ご判断いただきたいこと" };
+const ccoUrl = (p) => "consulting-outputs/" + p.replace(/^files\//, "").split("/").map(encodeURIComponent).join("/");
+const ccoStatus = (id) => {
+  const pend = CCO.pending.filter((r) => r[1] === id);
+  if (CCO.pkgs[id]) return pend.length ? ["束あり（一部は未作成）", C.amber] : ["束あり", C.green];
+  if (CCO.decks[id]) return ["報告書の骨子のみ（束は未作成）", C.blue];
+  return ["未作成", C.sub];
+};
+function CcoTable({ head, rows, widths }) {
+  return (
+    <div style={{ overflowX: "auto", margin: "6px 0" }}>
+      <table style={{ borderCollapse: "collapse", fontSize: 12, width: "100%", minWidth: 460 }}>
+        <thead><tr>{head.map((h, i) => <th key={i} style={{ textAlign: "left", background: "#F1F4F9", border: `1px solid ${C.line}`, padding: "5px 7px", width: widths ? widths[i] : undefined }}>{h}</th>)}</tr></thead>
+        <tbody>{rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j} style={{ border: `1px solid ${C.line}`, padding: "5px 7px", verticalAlign: "top", lineHeight: 1.65, fontWeight: j === 0 && head.length > 2 ? 700 : 400 }}>{c}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  );
+}
+function CcoDeck({ d, goSkill }) {
+  const [pg, setPg] = useState(0);
+  const p = d.pages[pg];
+  const btn = (on) => ({ fontSize: 12, minWidth: 30, padding: "4px 7px", borderRadius: 6, cursor: "pointer", border: `1px solid ${on ? C.ink : C.line}`, background: on ? C.ink : "#fff", color: on ? "#fff" : C.txt });
+  return (
+    <div>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 4, margin: "8px 0" }}>{d.pages.map((x, i) => <button key={i} data-pg={i} title={CCO_KIND[x.kind] || x.kind} onClick={() => setPg(i)} style={btn(i === pg)}>{i + 1}</button>)}</div>
+      <div style={{ border: `1px solid ${C.line}`, borderTop: `4px solid ${C.ink}`, borderRadius: 8, padding: "12px 14px", background: "#fff" }}>
+        <div style={{ fontSize: 11.5, color: C.sub, fontWeight: 700 }}>{pg + 1} / {d.pages.length}　{CCO_KIND[p.kind] || p.kind}</div>
+        <div style={{ fontFamily: serif, fontSize: 16, fontWeight: 700, lineHeight: 1.5, margin: "4px 0 8px" }}>{p.title}</div>
+        <CcBlocks blocks={p.body} />
+        {p.sowhat ? <div style={{ fontSize: 12.5, lineHeight: 1.7, background: "#EEF4FF", borderLeft: `3px solid ${C.blue}`, padding: "7px 10px", marginTop: 8 }}><b>このページで言いたいこと：</b>{p.sowhat}</div> : null}
+        {p.source ? <div style={{ fontSize: 11, color: C.sub, marginTop: 6 }}>出所：{p.source}</div> : null}
+        {p.skills && p.skills.length ? <div style={{ marginTop: 8, fontSize: 11.5, color: C.sub }}>使っているスキル：{p.skills.map((id) => { const s = ccSkill(id); return s ? <button key={id} onClick={() => goSkill(id)} style={{ fontSize: 11.5, border: `1px solid ${C.line}`, background: "#fff", borderRadius: 10, padding: "1px 8px", marginRight: 4, marginBottom: 3, cursor: "pointer", color: C.blue }}>{s.name}</button> : <span key={id} style={{ marginRight: 4 }}>{id}</span>; })}</div> : null}
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", marginTop: 8 }}>
+        <button disabled={pg === 0} onClick={() => setPg(pg - 1)} style={{ ...btn(false), opacity: pg === 0 ? 0.4 : 1 }}>← 前のページ</button>
+        <button disabled={pg === d.pages.length - 1} onClick={() => setPg(pg + 1)} style={{ ...btn(false), opacity: pg === d.pages.length - 1 ? 0.4 : 1 }}>次のページ →</button>
+      </div>
+    </div>
+  );
+}
+function CcoMemo({ m }) {
+  const [open, setOpen] = useState(false);
+  if (!m) return null;
+  return (
+    <Card style={{ marginBottom: 14 }}>
+      <button onClick={() => setOpen(!open)} style={{ fontSize: 13, fontWeight: 800, border: "none", background: "transparent", padding: 0, cursor: "pointer", color: C.ink, fontFamily: sans }}>{open ? "▲" : "▼"} 舞台裏 — 資料には書かれないが、作る過程で起きたこと</button>
+      {open ? (
+        <div>
+          {ccH("想定される反対意見と応答")}<CcoTable head={["反対意見", "応答"]} widths={["42%"]} rows={m.objections || []} />
+          {ccH("案件上の制約と、どう折り合ったか")}<CcoTable head={["制約", "折り合い方"]} widths={["42%"]} rows={m.constraints || []} />
+          {ccH("上位者（パートナー）が初稿をどう直したか")}<CcoTable head={["初稿の記述", "指摘", "修正後の記述"]} rows={m.redlines || []} />
+          {ccH("判断が分かれた点")}<ul style={{ margin: 0, paddingLeft: 20 }}>{(m.forks || []).map((x, i) => <li key={i} style={{ fontSize: 12.5, lineHeight: 1.7 }}>{x}</li>)}</ul>
+        </div>
+      ) : null}
+    </Card>
+  );
+}
+function CcoPkg({ k }) {
+  const p = CCO.pkgs[k];
+  return (
+    <Card style={{ marginBottom: 14, borderTop: `4px solid ${C.teal}` }}>
+      <div style={{ fontSize: 11.5, fontWeight: 800, color: C.teal }}>現物の束（ダウンロードできる）</div>
+      <div style={{ fontFamily: serif, fontSize: 16, fontWeight: 700, lineHeight: 1.5, margin: "4px 0 8px" }}>{p.title}</div>
+      {p.dl.map(([h, t], i) => <div key={i} style={{ fontSize: 12.5, lineHeight: 1.7, marginBottom: 4 }}><b>{h}：</b>{t}</div>)}
+      {p.why ? <>{ccH(p.why[0])}<div style={{ fontSize: 12.5, lineHeight: 1.75 }}>{p.why[1]}</div></> : null}
+      {ccH(`入っているファイル（${p.files.length}点）`)}
+      {p.files.map((f) => (
+        <div key={f.id} style={{ border: `1px solid ${C.line}`, borderRadius: 8, padding: "9px 11px", marginBottom: 8, background: "#FBFCFE" }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "baseline" }}>
+            {f.role ? ccPill(f.role, f.role === "主役" ? C.crimson : C.sub) : null}
+            <b style={{ fontSize: 13.5 }}>{f.title}</b><span style={{ fontSize: 11.5, color: C.sub }}>{f.fmt}</span>
+          </div>
+          {f.fu.map(([h, t], i) => <div key={i} style={{ fontSize: 12, lineHeight: 1.65, marginTop: 3 }}><b>{h}：</b>{t}</div>)}
+          {f.hl && f.hl.length ? <ul style={{ margin: "5px 0 0", paddingLeft: 18 }}>{f.hl.map((x, i) => <li key={i} style={{ fontSize: 12, lineHeight: 1.65 }}>{x}</li>)}</ul> : null}
+          <div style={{ marginTop: 6, display: "flex", flexWrap: "wrap", gap: 6 }}>{f.dl.map((u) => <a key={u} href={ccoUrl(u)} download target="_blank" rel="noopener" style={{ fontSize: 12, fontWeight: 700, color: "#fff", background: C.ink, borderRadius: 6, padding: "4px 10px", textDecoration: "none" }}>↓ {u.split("/").pop()}</a>)}</div>
+        </div>
+      ))}
+      {p.rel ? <div style={{ fontSize: 12, lineHeight: 1.7, color: C.inkSoft, background: "#F6F8FC", borderRadius: 8, padding: "7px 10px" }}>{p.rel}</div> : null}
+    </Card>
+  );
+}
+function CareerOutputsTab({ lang, goSkill }) {
+  const [sel, setSel] = useState(null);
+  const top = useRef(null);
+  const open = (k) => { setSel(k); setTimeout(() => { try { top.current && top.current.scrollIntoView({ block: "start" }); } catch (e) { /* 何もしない */ } }, 0); };
+  const nDeck = Object.keys(CCO.decks).length, nPkg = Object.keys(CCO.pkgs).length;
+  if (sel) {
+    const t = CC.types[ccTypeIdx(sel)], f = CCO.fmap[sel], d = CCO.decks[sel], st = ccoStatus(sel);
+    const pend = CCO.pending.filter((r) => r[1] === sel);
+    return (
+      <div ref={top}>
+        <CcEnNote lang={lang} />
+        <button onClick={() => setSel(null)} style={{ fontSize: 12.5, background: "#fff", border: `1px solid ${C.line}`, borderRadius: 8, padding: "6px 12px", cursor: "pointer", marginBottom: 12 }}>← アウトプット集の一覧</button>
+        <Card style={{ marginBottom: 14, borderTop: `4px solid ${ccGroupCol[sel[0]]}` }}>
+          <div style={{ fontSize: 11.5, fontWeight: 800, color: ccGroupCol[sel[0]] }}>{sel}・{(CC.groups.find((g) => g[0] === sel[0]) || [])[1]}</div>
+          <h2 style={{ fontFamily: serif, fontSize: 20, margin: "4px 0 8px" }}>{t[1]}</h2>
+          <div style={{ fontSize: 13, lineHeight: 1.75 }}><b>主役の形式：</b>{f[0]}（{f[1]}）<br /><b>束に入るもの：</b>{f[2]}</div>
+          <div style={{ marginTop: 8 }}>{ccPill(st[0], st[1])}</div>
+          {pend.length ? <div style={{ fontSize: 12.5, lineHeight: 1.7, background: "#F6F7F9", borderRadius: 8, padding: "7px 10px", marginTop: 8 }}><b>未作成：</b>{pend.map((r) => r[2]).join("／")}</div> : null}
+        </Card>
+        {d ? (
+          <>
+            <Card style={{ marginBottom: 14 }}>
+              <div style={{ fontSize: 11.5, fontWeight: 800, color: C.blue }}>経営への報告書（全{d.pages.length}ページの骨子）</div>
+              <div style={{ fontFamily: serif, fontSize: 16, fontWeight: 700, lineHeight: 1.5, margin: "4px 0 6px" }}>{d.title}</div>
+              <div style={{ fontSize: 12.5, lineHeight: 1.75 }}><b>題材：</b>{d.client}<br /><b>状況：</b>{d.context}<br /><b>読み手：</b>{d.audience}</div>
+              <CcoDeck key={sel} d={d} goSkill={goSkill} />
+            </Card>
+            <CcoMemo m={d.memo} />
+          </>
+        ) : null}
+        {CCO.pkgs[sel] ? <CcoPkg k={sel} /> : null}
+        <div style={{ fontSize: 11.5, color: C.sub, lineHeight: 1.7 }}>※ 企業・数値はすべて架空。ダウンロードするファイルは受け取った成果物そのもの（Word・Excel・PowerPoint・図・コード）。</div>
+      </div>
+    );
+  }
+  return (
+    <div ref={top}>
+      <CcEnNote lang={lang} />
+      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>アウトプット集 — 種類ごとの「何を作るか」の見本</h2>
+      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 12px" }}>30種類それぞれの主役の成果物と形式。経営への報告書の骨子{nDeck}件（各11ページ）はこの画面で読め、現物の束{nPkg}個（Word・Excel・PowerPoint・図・コード）はダウンロードできる。題材の企業・数値はすべて架空。</p>
+      <Card style={{ marginBottom: 14 }}>
+        <div style={{ fontSize: 14, fontWeight: 800, marginBottom: 4 }}>形式は「受け取った人が何をするか」で選ぶ</div>
+        <CcoTable head={["受け取った人がすること", "形式", "例"]} widths={["24%", "30%"]} rows={CCO.principle} />
+      </Card>
+      {CC.groups.map((g) => (
+        <div key={g[0]} style={{ marginBottom: 16 }}>
+          <div style={{ fontSize: 13, fontWeight: 800, color: ccGroupCol[g[0]], margin: "0 0 6px" }}>{g[0]}　{g[1]}</div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,250px),1fr))", gap: 8 }}>
+            {CC.types.filter((t) => t[0][0] === g[0]).map((t) => {
+              const st = ccoStatus(t[0]), f = CCO.fmap[t[0]];
+              return (
+                <button key={t[0]} onClick={() => open(t[0])} style={{ textAlign: "left", cursor: "pointer", background: "#fff", border: `1px solid ${C.line}`, borderLeft: `4px solid ${st[1]}`, borderRadius: 8, padding: "9px 11px", fontFamily: sans }}>
+                  <div style={{ fontSize: 11, color: C.sub }}>{t[0]}</div>
+                  <div style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.45, color: C.txt }}>{t[1]}</div>
+                  <div style={{ fontSize: 11.5, color: C.sub, marginTop: 3, lineHeight: 1.5 }}>主役：{f[0]}｜{f[1]}</div>
+                  <div style={{ fontSize: 11, fontWeight: 700, color: st[1], marginTop: 4 }}>{st[0]}</div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+// ---------- 5. AI・データ系の詳細（9種類・3階層のスキル・境界・8レンズの点検・動向と出典） ----------
+const ccxName = (k) => (CC.types[ccTypeIdx(k)] || [k, k])[1];
+function CcxSrcChip({ code }) {
+  const s = CC.x.src[code], chk = (CC.srcCheck || {})[code];
+  return <span title={s ? s[0] : code} style={{ display: "inline-block", fontSize: 10.5, fontWeight: 700, border: `1px solid ${chk ? (chk.ok ? C.green : C.amber) : C.line}`, color: chk ? (chk.ok ? C.green : C.amber) : C.sub, borderRadius: 8, padding: "0 6px", marginRight: 3, marginBottom: 2 }}>{code}</span>;
+}
+function CcxSkill({ s }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div style={{ borderTop: `1px solid ${C.line}`, padding: "7px 0" }}>
+      <button onClick={() => setOpen(!open)} style={{ width: "100%", textAlign: "left", border: "none", background: "transparent", padding: 0, cursor: "pointer", fontFamily: sans, color: C.txt }}>
+        <span style={{ fontSize: 11, color: C.sub, marginRight: 6 }}>{s.id}</span>{s.new ? <b style={{ color: C.amber }}>★</b> : null}<b style={{ fontSize: 13.5 }}>{s.name}</b>
+        <span style={{ display: "block", fontSize: 12, color: C.sub, lineHeight: 1.6 }}>{s.defn}</span>
+      </button>
+      {open ? (
+        <div style={{ marginTop: 6 }}>
+          <CcoTable head={["要素スキル", "内容（手法・成果物）", "根拠"]} widths={["28%", "", "18%"]} rows={s.el.map((e) => [<span key="n">{e.new ? <b style={{ color: C.amber }}>★</b> : null}{e.name}</span>, e.desc, <span key="s">{e.src.map((c) => <CcxSrcChip key={c} code={c} />)}</span>])} />
+          {ccH("職位ごとの到達基準")}
+          {s.rank.map((r, j) => <div key={j} style={{ display: "grid", gridTemplateColumns: "minmax(0,140px) minmax(0,1fr)", gap: 8, fontSize: 12, lineHeight: 1.6, padding: "3px 0" }}><b>{CC.ranks[j]}</b><span>{r}</span></div>)}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,240px),1fr))", gap: 8, marginTop: 8 }}>
+            <div style={{ fontSize: 12, lineHeight: 1.65, background: "#EEF8F1", borderRadius: 8, padding: "7px 10px" }}><b>到達を示す証拠（マネージャー水準）</b><br />{s.proof}</div>
+            <div style={{ fontSize: 12, lineHeight: 1.65, background: "#FDF2F2", borderRadius: 8, padding: "7px 10px" }}><b>よくあるつまずき</b><br />{s.trap}</div>
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+function CareerAiTab({ lang }) {
+  const X = CC.x;
+  const [sub, setSub] = useState("types");
+  const [ty, setTy] = useState(X.order[0]);
+  const [star, setStar] = useState(false);
+  const [bf, setBf] = useState("");
+  const subs = [["types", "9種類と位置づけ"], ["skills", "3階層のスキル"], ["bound", "境界の判定ルール"], ["lens", "8つの視点で点検"], ["news", "最新動向と出典"]];
+  const tbtn = (on) => ({ fontSize: 12.5, fontWeight: 700, padding: "6px 12px", borderRadius: 8, cursor: "pointer", border: `1px solid ${on ? C.ink : C.line}`, background: on ? C.ink : "#fff", color: on ? "#fff" : C.txt, fontFamily: sans });
+  const nStar = X.order.reduce((a, k) => a + X.tree[k].reduce((b, d) => b + d.skills.filter((s) => s.new).length, 0), 0);
+  return (
+    <div>
+      <CcEnNote lang={lang} />
+      <h2 style={{ fontFamily: serif, fontSize: 22, margin: "0 0 6px" }}>AI・データ系の詳細 — 9種類・{X.nsk}スキル・{X.nel}要素</h2>
+      <p style={{ fontSize: 13, color: C.sub, lineHeight: 1.75, margin: "0 0 10px" }}>AI・データ系（D）だけを、領域 → スキル → 要素スキルの3階層まで分けたもの。各スキルに5職位の到達基準、到達を示す証拠、よくあるつまずきを付けている。★は2025〜2026年の動向で新しく求められるようになったもの。</p>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 14 }}>{subs.map(([k, n]) => <button key={k} onClick={() => setSub(k)} style={tbtn(sub === k)}>{n}</button>)}</div>
+      {sub === "types" ? (
+        <>
+          <Card style={{ marginBottom: 14, borderTop: `4px solid ${C.amber}` }}>
+            <div style={{ fontSize: 14, fontWeight: 800, marginBottom: 6 }}>要点（3行）</div>
+            <ol style={{ margin: 0, paddingLeft: 20 }}>{X.exec.map((x, i) => <li key={i} style={{ fontSize: 13, lineHeight: 1.75 }}>{x}</li>)}</ol>
+          </Card>
+          <CcoTable head={["種類", "提供価値（成果物）", "位置づけ", "旧分類との関係と変更理由", "AI基本計画の人材像", "DSS ver.2.0の近い類型", "領域／スキル／要素", "★の比率"]}
+            rows={X.order.map((k) => { const m = X.meta[k], c = X.cnt[k]; return [<span key="t"><span style={{ color: C.sub }}>{k}</span><br />{ccxName(k)}</span>, m[0], m[1], <span key="r"><b>{m[2]}</b><br /><span style={{ color: C.sub }}>{m[3]}</span></span>, m[4], m[5], `${c[0]}／${c[1]}／${c[2]}`, `${Math.round(c[3] * 100)}%`]; })} />
+          {ccH("分かったこと")}
+          {X.insights.map(([h, t], i) => <Card key={i} style={{ marginBottom: 8, padding: 14 }}><div style={{ fontSize: 13.5, fontWeight: 800, lineHeight: 1.55, marginBottom: 4 }}>{h}</div><div style={{ fontSize: 12.5, lineHeight: 1.75 }}>{t}</div></Card>)}
+        </>
+      ) : null}
+      {sub === "skills" ? (
+        <>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginBottom: 10 }}>
+            <select value={ty} onChange={(e) => setTy(e.target.value)} style={{ fontSize: 13, padding: "6px 8px", borderRadius: 8, border: `1px solid ${C.line}`, background: "#fff", fontFamily: sans }}>{X.order.map((k) => <option key={k} value={k}>{k} {ccxName(k)}</option>)}</select>
+            <label style={{ fontSize: 12.5 }}><input type="checkbox" checked={star} onChange={(e) => setStar(e.target.checked)} /> ★（新しく求められるもの）を含むスキルだけ　<span style={{ color: C.sub }}>全体で★のスキル {nStar}</span></label>
+          </div>
+          <div style={{ fontSize: 12.5, lineHeight: 1.7, color: C.sub, marginBottom: 10 }}>{X.meta[ty][0]}</div>
+          {X.tree[ty].map((d) => {
+            const ss = d.skills.filter((s) => !star || s.new || s.el.some((e) => e.new));
+            if (!ss.length) return null;
+            return <Card key={d.name} style={{ marginBottom: 10, padding: 14 }}><div style={{ fontSize: 13.5, fontWeight: 800, marginBottom: 4 }}>{d.name}</div>{ss.map((s) => <CcxSkill key={s.id} s={s} />)}</Card>;
+          })}
+          <div style={{ fontSize: 11.5, color: C.sub }}>スキル名を押すと、要素スキル・職位ごとの到達基準・証拠・つまずきが開く。</div>
+        </>
+      ) : null}
+      {sub === "bound" ? (
+        <>
+          <p style={{ fontSize: 13, lineHeight: 1.75, margin: "0 0 10px" }}>境界をあいまいにしたまま契約すると、成果の責任が宙に浮く。案件の初期に、このルールで成果物と担当を分けておく。</p>
+          <div style={{ display: "flex", gap: 6, marginBottom: 10 }}>{[["", "すべて"], ["AI系の内側", "AI系の内側"], ["他の系統との境界", "他の系統との境界"]].map(([k, n]) => <button key={n} onClick={() => setBf(k)} style={tbtn(bf === k)}>{n}</button>)}</div>
+          <CcoTable head={["組み合わせ", "重なる論点", "どちらの仕事か"]} widths={["28%", "20%"]} rows={X.boundary.filter((b) => !bf || b[4] === bf).map((b) => [`${b[0]} ${ccxName(b[0])} × ${b[1]} ${ccxName(b[1])}`, b[2], b[3]])} />
+        </>
+      ) : null}
+      {sub === "lens" ? (
+        <>
+          <p style={{ fontSize: 13, lineHeight: 1.75, margin: "0 0 8px" }}>8つの専門家の視点でこのスキル体系を独立に点検した結果（元の成果物の記載）。</p>
+          <CcoTable head={["視点", "結論", "欠けがちなスキル（種類）", "価値が上がるスキル", "価値が下がるスキル", "最大の懸念", "他の視点への検証依頼"]} rows={X.lens} />
+          {ccH("対立点とトレードオフ")}<CcoTable head={["対立", "何がぶつかるか", "統合の方向"]} widths={["20%"]} rows={X.conflict} />
+          {ccH("統合提言")}{X.synth.map((s, i) => <div key={i} style={{ fontSize: 13, lineHeight: 1.75, background: "#fff", border: `1px solid ${C.line}`, borderRadius: 8, padding: "8px 11px", marginBottom: 6 }}>{s}</div>)}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: 10 }}>
+            <div>{ccH("仮定一覧")}<ul style={{ margin: 0, paddingLeft: 20 }}>{X.assume.map((x, i) => <li key={i} style={{ fontSize: 12.5, lineHeight: 1.7 }}>{x}</li>)}</ul></div>
+            <div>{ccH("この見立てが覆る条件")}<ul style={{ margin: 0, paddingLeft: 20 }}>{X.falsify.map((x, i) => <li key={i} style={{ fontSize: 12.5, lineHeight: 1.7 }}>{x}</li>)}</ul></div>
+          </div>
+        </>
+      ) : null}
+      {sub === "news" ? (
+        <>
+          <CcoTable head={["日付", "出来事", "影響する種類", "スキル要件への影響", "出典"]} widths={["13%"]} rows={X.trends.map((t) => [t[0], t[1], t[2], t[3], <span key="s">{t[4].split("・").map((c) => <CcxSrcChip key={c} code={c} />)}</span>])} />
+          {ccH("出典と参照先")}
+          <div style={{ fontSize: 12, color: C.sub, lineHeight: 1.7, marginBottom: 8 }}>{CC.srcCheckNote || "参照先は元の成果物の記載。法令・ガイドラインは、実務で使う前に必ず原文の最新版を確かめること。"}</div>
+          {Object.entries(X.src).map(([code, s]) => {
+            const chk = (CC.srcCheck || {})[code];
+            return (
+              <div key={code} style={{ borderTop: `1px solid ${C.line}`, padding: "7px 0" }}>
+                <div style={{ fontSize: 12.5, lineHeight: 1.6 }}><CcxSrcChip code={code} /> <b>{s[0]}</b></div>
+                {chk ? <div style={{ fontSize: 11.5, color: chk.ok ? C.green : C.amber, lineHeight: 1.6 }}>{chk.ok ? "確認済み" : "未確認"}（{chk.date}）{chk.note ? "：" + chk.note : ""}</div> : null}
+                <div style={{ fontSize: 12, lineHeight: 1.7 }}>{s[1].map(([n, u], i) => <div key={i}>・<a href={u} target="_blank" rel="noopener noreferrer" style={{ color: C.blue }}>{n}</a></div>)}</div>
+              </div>
+            );
+          })}
+        </>
+      ) : null}
     </div>
   );
 }
