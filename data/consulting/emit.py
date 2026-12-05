@@ -89,7 +89,7 @@ for r in o["pending"]:
 need(len(o["pkgs"]) + sum(r[0] == "束が未作成" for r in o["pending"]) == 30, "束あり＋束が未作成 が30種類にならない")
 # ---- AI動向の出典の確認記録（任意）----
 chk_path = os.path.join(HERE, "sources_check.json")
-src_check, src_note = {}, None
+src_check, src_note, trend_check = {}, None, {}
 if os.path.exists(chk_path):
     ck = json.load(open(chk_path, encoding="utf-8"))
     src_note = ck.get("note")
@@ -97,9 +97,15 @@ if os.path.exists(chk_path):
         need(code in x["src"], f"確認記録の出典 {code} が一覧に無い")
         need(re.fullmatch(r"20\d\d-\d\d-\d\d", r.get("date", "")) is not None and isinstance(r.get("ok"), bool), f"確認記録 {code} の形")
         src_check[code] = {"ok": r["ok"], "date": r["date"], "note": r.get("note", "")}
+    for i, r in ck.get("trends", {}).items():
+        need(i.isdigit() and int(i) < len(x["trends"]), f"確認記録の動向 {i} が無い")
+        need(r.get("event") == x["trends"][int(i)][1], f"確認記録の動向 {i} の出来事が表と違う（表を直したら確かめ直す）")
+        need(isinstance(r.get("ok"), bool), f"確認記録の動向 {i} の形")
+    trend_check = {i: {"ok": r["ok"], "note": r.get("note", "")} for i, r in ck.get("trends", {}).items()}
 if bad:
     print("\n".join(bad)); sys.exit(1)
 d["srcCheck"] = src_check
+d["trendCheck"] = trend_check
 if src_note: d["srcCheckNote"] = src_note
 comp = open(os.path.join(HERE, "component.jsx"), encoding="utf-8").read()
 js = json.dumps(d, ensure_ascii=False, separators=(",", ":"))

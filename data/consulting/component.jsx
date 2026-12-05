@@ -595,7 +595,7 @@ function CareerAiTab({ lang }) {
       ) : null}
       {sub === "news" ? (
         <>
-          <CcoTable head={["日付", "出来事", "影響する種類", "スキル要件への影響", "出典"]} widths={["13%"]} rows={X.trends.map((t) => [t[0], t[1], t[2], t[3], <span key="s">{t[4].split("・").map((c) => <CcxSrcChip key={c} code={c} />)}</span>])} />
+          <CcoTable head={["日付", "出来事", "影響する種類", "スキル要件への影響", "出典"].concat(Object.keys(CC.trendCheck || {}).length ? ["出典での確認"] : [])} widths={["13%"]} rows={X.trends.map((t, i) => { const ck = (CC.trendCheck || {})[String(i)]; const row = [t[0], t[1], t[2], t[3], <span key="s">{t[4].split("・").map((c) => <CcxSrcChip key={c} code={c} />)}</span>]; return Object.keys(CC.trendCheck || {}).length ? row.concat([ck ? <span key="c" style={{ color: ck.ok ? C.green : C.amber }}><b>{ck.ok ? "確認済み" : "未確認"}</b>{ck.note ? <span style={{ display: "block", color: C.sub, fontSize: 11 }}>{ck.note}</span> : null}</span> : <span key="c" style={{ color: C.sub }}>—</span>]) : row; })} />
           {ccH("出典と参照先")}
           <div style={{ fontSize: 12, color: C.sub, lineHeight: 1.7, marginBottom: 8 }}>{CC.srcCheckNote || "参照先は元の成果物の記載。法令・ガイドラインは、実務で使う前に必ず原文の最新版を確かめること。"}</div>
           {Object.entries(X.src).map(([code, s]) => {
