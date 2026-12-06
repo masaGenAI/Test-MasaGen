@@ -78,7 +78,9 @@
 .sw a{color:var(--blue-d);text-decoration:none;font-weight:600}
 .sw a:hover{text-decoration:underline}
 .sw button{font-family:inherit}
-.sw-side{background:linear-gradient(180deg,var(--nav),var(--nav2));color:#B8C6DE;padding:22px 14px 28px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.sw-side{background:linear-gradient(180deg,var(--nav),var(--nav2));color:#B8C6DE;padding:22px 14px 72px;position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.28) transparent}
+.sw-side::-webkit-scrollbar{width:8px}.sw-side::-webkit-scrollbar-thumb{background:rgba(255,255,255,.28);border-radius:8px}.sw-side::-webkit-scrollbar-track{background:transparent}
+@media (max-height:820px){.sw-side{padding-top:16px}.sw-logo{padding-bottom:12px}.sw-meter{padding:9px 12px;margin-bottom:12px}.sw-grp{margin-bottom:8px}.sw-grp-h{margin-bottom:2px}.sw-nav{padding:6px 10px;font-size:14px}}
 .sw-logo{display:flex;align-items:center;gap:10px;padding:0 8px 18px}
 .sw-logo-m{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#3B82F6,#1E3A8A);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(37,99,235,.45);flex-shrink:0}
 .sw-logo-t{color:#fff;font-weight:800;font-size:14px;letter-spacing:-.01em;line-height:1.2;white-space:nowrap}
@@ -2378,13 +2380,22 @@
     const toggle = (k) => { const c = { ...checked }; if (c[k]) delete c[k]; else c[k] = 1; setChecked(c); save(CHECK_KEY, c); };
     const done = FACTS.filter((f) => f.v || checked[f.key]).length;
     const go = (k) => { setPg(k); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) {} };
+    // 左メニューの高さを、画面に見えている部分にそろえる。ハブの上にあるポータルのバーはスクロールで流れるので、
+    // 100vh のままだとページの先頭ではメニューの下端がバーの高さぶん画面外に出る（拡大表示で最後の項目が見えなくなる）
+    const sideRef = useRef(null);
+    useEffect(() => {
+      const fit = () => { const el = sideRef.current; if (!el) return; const top = Math.max(0, el.getBoundingClientRect().top); el.style.height = Math.max(240, window.innerHeight - top) + "px"; };
+      fit();
+      window.addEventListener("scroll", fit, { passive: true }); window.addEventListener("resize", fit);
+      return () => { window.removeEventListener("scroll", fit); window.removeEventListener("resize", fit); };
+    }, []);
     const grp = groupOf(pg);
     // カードの見出し（.sw-ch）を押すとカードの中身を畳む。React の再描画では className を変えないので状態は保たれる。
     const shutCard = (ev) => { const t = ev.target; const h = t && t.closest ? t.closest(".sw-card > .sw-ch") : null; if (!h || t.closest("button, a, select, input, label")) return; h.parentElement.classList.toggle("sw-shut"); };
     return (
       <div className="sw">
         <style>{CSS}</style>
-        <aside className="sw-side" aria-label={tx("Side Work Hub のメニュー", "Side Work Hub menu")}>
+        <aside ref={sideRef} className="sw-side" aria-label={tx("Side Work Hub のメニュー", "Side Work Hub menu")}>
           <div className="sw-logo">
             <span className="sw-logo-m"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 6h16v12H4zM10 9l5 3-5 3z" /></svg></span>
             <span><span className="sw-logo-s">SIDE WORK HUB</span><div className="sw-logo-t">{tx("SNS副業ダッシュボード", "Social media dashboard")}</div></span>
