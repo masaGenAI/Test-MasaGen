@@ -415,16 +415,6 @@
 @media (max-width:1180px){.sw-slides{grid-template-columns:repeat(2,minmax(0,1fr))}.sw-funnel{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:1180px){.sw-g5{grid-template-columns:repeat(3,minmax(0,1fr))}.sw-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.sw-g3{grid-template-columns:repeat(2,minmax(0,1fr))}.sw-g-7-5{grid-template-columns:1fr}.sw-vow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){
-  .sw{grid-template-columns:1fr}
-  .sw-side{display:none}
-  .sw-main{padding:0 16px 72px}
-  .sw-mnav{display:block;position:sticky;top:0;z-index:5;background:var(--nav);margin:0 -16px 18px;padding:10px 12px 8px}
-  .sw-mnav-s{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
-  .sw-mnav-s button{border:0;background:rgba(255,255,255,.07);border-radius:8px;padding:7px 2px;font-size:12px;font-weight:700;color:#B8C6DE;cursor:pointer;white-space:nowrap}
-  .sw-mnav-s button.on{background:var(--blue);color:#fff}
-  .sw-mnav-i{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;padding-top:8px}
-  .sw-mnav-i button{flex:0 0 auto;border:0;background:none;padding:2px 0 4px;font-size:12.5px;color:#93A6C6;border-bottom:2px solid transparent;cursor:pointer}
-  .sw-mnav-i button.on{color:#fff;font-weight:800;border-bottom-color:var(--sky)}
   .sw-h1{font-size:22px}
   .sw-stamp{display:none}
   .sw-g2,.sw-g3,.sw-g4,.sw-vow{grid-template-columns:1fr}
@@ -475,7 +465,34 @@
   .sw-mx-r{font-size:10.5px}
   .sw-mx-c{padding:6px;min-height:56px}
   .sw-mx .sw-chip{font-size:10.5px;padding:1px 6px}
-}`;
+}
+@media (min-width:701px) and (max-width:1100px){
+  .sw{grid-template-columns:208px minmax(0,1fr)}
+  .sw-side{padding-left:10px;padding-right:10px}
+  .sw-logo{gap:8px;padding-left:4px;padding-right:4px}
+  .sw-logo-t{font-size:12.5px}
+  .sw-logo-s{font-size:9.5px;letter-spacing:.12em}
+  .sw-meter{margin-left:2px;margin-right:2px;padding:9px 10px}
+  .sw-meter-l{font-size:10.5px;gap:6px}
+  .sw-meter-l b{white-space:nowrap}
+  .sw-nav{gap:8px;padding-left:8px;padding-right:8px;font-size:13.5px}
+  .sw-grp-h{padding:0 8px;letter-spacing:.12em}
+  .sw-main{padding:22px 20px 72px}
+}
+/* 左メニューを上のタブに替えるのは 700px 以下だけ（拡大表示 125%〜150% のノートPCでは左メニューを出す） */
+@media (max-width:700px){
+  .sw{grid-template-columns:1fr}
+  .sw-side{display:none}
+  .sw-main{padding:0 16px 72px}
+  .sw-mnav{display:block;position:sticky;top:0;z-index:5;background:var(--nav);margin:0 -16px 18px;padding:10px 12px 8px}
+  .sw-mnav-s{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+  .sw-mnav-s button{border:0;background:rgba(255,255,255,.07);border-radius:8px;padding:7px 2px;font-size:12px;font-weight:700;color:#B8C6DE;cursor:pointer;white-space:nowrap}
+  .sw-mnav-s button.on{background:var(--blue);color:#fff}
+  .sw-mnav-i{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;padding-top:8px}
+  .sw-mnav-i button{flex:0 0 auto;border:0;background:none;padding:2px 0 4px;font-size:12.5px;color:#93A6C6;border-bottom:2px solid transparent;cursor:pointer}
+  .sw-mnav-i button.on{color:#fff;font-weight:800;border-bottom-color:var(--sky)}
+}
+`;
 
   // ---------- アイコン（線画） ----------
   const ICONS = {
