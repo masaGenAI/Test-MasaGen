@@ -136,7 +136,9 @@ def main():
         seen = set()
         for q in Q["quotes"]:
             w = f"quotes/{q.get('q', '')[:12]}"
-            need(q.get("kind") in ("sports", "anime"), f"{w}: kind")
+            need(q.get("kind") in ("sports", "anime", "business"), f"{w}: kind（sports・anime・business）")
+            need(q.get("field") and q.get("role"), f"{w}: field・role が要る")
+            need(all(isinstance(x, dict) and x.get("ch") and x.get("t") and str(x.get("url", "https://")).startswith("https://") for x in q.get("src") or []), f"{w}: src は ch・t と https の url")
             need(q.get("theme") in THEMES, f"{w}: theme が一覧に無い")
             need(q.get("speaker") and q.get("q") and q.get("src"), f"{w}: speaker・q・src が要る")
             k = (q.get("q"), q.get("speaker")); need(k not in seen, f"{w}: 重複"); seen.add(k)

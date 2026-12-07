@@ -1594,7 +1594,7 @@ function renderExplore(){
   if(S.view==='prizes' && !pzOn) S.view = people.length ? 'people' : 'inst';
   var seg = (both || pzOn) ? '<div class="seg2" role="tablist">'+(people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'（'+INST.length+'）</button>':'')+(pzOn?'<button data-v="prizes" class="'+(S.view==='prizes'?'on':'')+'">文学賞の受賞者年表</button>':'')+'</div>' : '';
   if(hasIntro()) seg = '<div class="seg2" role="tablist"><button data-v="intro" class="'+(S.view==='intro'?'on':'')+'">入門</button>'+(seg ? seg.replace(/^<div class="seg2" role="tablist">/, '') : (people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'</button>':'')+'</div>');
-  if(hasQcol()) seg = seg ? seg.replace(/<\/div>$/, '<button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">スポーツ・アニメの名言</button></div>') : '<div class="seg2" role="tablist"><button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">スポーツ・アニメの名言</button></div>';
+  if(hasQcol()) seg = seg ? seg.replace(/<\/div>$/, '<button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">名言コレクション</button></div>') : '<div class="seg2" role="tablist"><button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">名言コレクション</button></div>';
   if(S.view==='qcol' && hasQcol()){ renderQcol(m, seg); return; }
   if(S.view==='intro' && hasIntro()){ renderIntro(m, seg); return; }
   if(S.view==='prizes'){ m.innerHTML = seg+'<div id="pz"></div>'; bindSeg(m); drawPrizes(); return; }
@@ -1774,12 +1774,12 @@ function renderQcol(m, seg){
   var th = {}; byF.forEach(function(q){ th[q.theme] = (th[q.theme]||0) + 1; });
   if(S.qt && !th[S.qt]) S.qt = '';
   var xs = byF.filter(function(q){ return !S.qt || q.theme===S.qt; });
-  var nS = all.filter(function(q){return q.kind==='sports';}).length, nA = all.length - nS;
+  var nS = all.filter(function(q){return q.kind==='sports';}).length, nA = all.filter(function(q){return q.kind==='anime';}).length, nB = all.filter(function(q){return q.kind==='business';}).length;
   var btn = function(attr, v, on, label, n){ return '<button data-'+attr+'="'+esc(v)+'" class="'+(on?'on':'')+'">'+esc(label)+(n!=null?'<small>'+n+'</small>':'')+'</button>'; };
-  var h = seg + '<div class="panel"><div class="eyebrow">QUOTES · SPORTS & ANIME</div><h2 style="font-size:22px;margin:4px 0 6px">スポーツ選手・アニメの名言</h2>'+
+  var h = seg + '<div class="panel"><div class="eyebrow">QUOTES · SPORTS, ANIME & BUSINESS</div><h2 style="font-size:22px;margin:4px 0 6px">スポーツ・アニメ・ビジネスの名言</h2>'+
     '<p class="hint" style="margin:0">'+esc(Q.note)+'（'+esc(Q.asof)+' 時点・'+all.length+'件）</p>';
-  h += '<div class="qc-lab">種類</div><div class="qc-ctl">'+btn('qk','all',S.qk==='all','すべて',all.length)+btn('qk','sports',S.qk==='sports','スポーツ選手',nS)+btn('qk','anime',S.qk==='anime','アニメ・漫画',nA)+'</div>';
-  h += '<div class="qc-lab">競技・作品</div><div class="qc-ctl">'+btn('qf','',!S.qf,'すべて')+Object.keys(fields).sort(function(a,b){return fields[b]-fields[a];}).map(function(f){ return btn('qf',f,S.qf===f,f,fields[f]); }).join('')+'</div>';
+  h += '<div class="qc-lab">種類</div><div class="qc-ctl">'+btn('qk','all',S.qk==='all','すべて',all.length)+btn('qk','sports',S.qk==='sports','スポーツ選手',nS)+btn('qk','anime',S.qk==='anime','アニメ・漫画',nA)+(nB?btn('qk','business',S.qk==='business','ビジネス',nB):'')+'</div>';
+  h += '<div class="qc-lab">競技・作品・分類</div><div class="qc-ctl">'+btn('qf','',!S.qf,'すべて')+Object.keys(fields).sort(function(a,b){return fields[b]-fields[a];}).map(function(f){ return btn('qf',f,S.qf===f,f,fields[f]); }).join('')+'</div>';
   h += '<div class="qc-lab">テーマ</div><div class="qc-ctl">'+btn('qt','',!S.qt,'すべて')+Q.themes.filter(function(t){return th[t];}).map(function(t){ return btn('qt',t,S.qt===t,t,th[t]); }).join('')+'</div></div>';
   var bySp = {}, order = [];
   xs.forEach(function(q){ if(!bySp[q.speaker]){ bySp[q.speaker] = []; order.push(q.speaker); } bySp[q.speaker].push(q); });
