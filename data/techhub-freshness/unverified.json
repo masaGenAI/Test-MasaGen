@@ -632,7 +632,7 @@
  {
   "area": "postmortem-industry",
   "tab": "industry",
-  "current_text": "DBS：2025年にS$10億到達を公表／パナソニック コネクト：年18.6万→45万時間／三菱UFJ：月22万時間／Morgan Stanley採用率98%／中国製造業AI適用率19.9%→25.9%／Siemens Industrial Copilot／IEA 945TWh／セブン-イレブン9割短縮／IKEA 8,500人／Walmart My Assistant／Wells Fargo 年2億回",
+  "current_text": "DBS：2025年にS$10億到達を公表／パナソニック コネクト：年18.6万→45万時間／三菱UFJ：月22万時間／Morgan Stanley採用率98%／中国製造業AI適用率19.9%→25.9%／Siemens Industrial Copilot／IEA 約950TWh（2026年4月版）／セブン-イレブン9割短縮／IKEA 8,500人／Walmart My Assistant／Wells Fargo 年2億回",
   "concern": "企業発表ベースの数字で、新しい決算・発表で更新されている可能性がある。",
   "why": "dbs.com・news.panasonic.com・mufg.jp・morganstanley.com・news.siemens.com・7andi.com・ikea.com・corporate.walmart.com は許可リスト外、iea.org は403で、原文を開けなかった。（今回は製品名・モデル名の焦点外のため再確認していない）",
   "first_seen": "2026-11-12",
@@ -914,15 +914,6 @@
   "current_text": "AIエージェントは内製＋購入のハイブリッドが主流 ハイブリッド57%（既製品購入41%）…前四半期51%から上昇｜KPMG「AI Quarterly Pulse Survey Q3 2025」",
   "concern": "四半期調査で、検索結果では Q4 2025 と Q3 2026（2026年7月24日〜8月25日調査）まで出ている。「前四半期」という相対表現のまま1年前の値を示している。新しい四半期のハイブリッド比率は見つけられなかった。",
   "why": "kpmg.com が許可ホストに無い。同じ理由で KPMG×メルボルン大学の信頼調査（46%・48%・70%）も未確認。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "データセンター電力消費（予測） 945TWh（2030年）｜2024年415TWh→2030年約945TWh｜IEA「Energy and AI」",
-  "concern": "検索結果では IEA が2026年に更新版「Key questions on energy and AI」を出し、2025年485TWh→2030年約950TWh と報告（中心見通しは2025年版とほぼ同じ）。起点の年と数字を新しい版に合わせる余地がある。",
-  "why": "www.iea.org は 403 で開けなかった。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
   "first_seen": "2026-11-12",
   "last_tried": "2026-11-13"
  },

@@ -552,6 +552,20 @@
     "arctic-extract"
    ],
    "how": "今の主力モデルとして書く箇所は Cortex AI（マルチモデル）や Arctic Embed に。LLM の Arctic を挙げるなら終了日を1回だけ添える。2024年の公開など当時の出来事はそのまま"
+  },
+  {
+   "old": "945TWh",
+   "now": "IEA「Key Questions on Energy and AI」（2026年4月）：データセンター電力 2025年約485TWh→2030年約950TWh（約2倍）。945TWh は前の版（Energy and AI、2025年4月。2024年415TWh→2030年約945TWh）の値",
+   "source": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "as_of": "2026-12-07",
+   "ok_near": [
+    "前の版",
+    "previous edition",
+    "2025年4月",
+    "April 2025",
+    "Apr 2025"
+   ],
+   "how": "今の見通しとして書く箇所は約950TWh（IEA、2026年4月）に。945TWh を出すなら「前の版（2025年4月）」と版を書く。※iea.org は403で本文を開けず、検索に載ったIEAの要旨の文で確認した二次確認（要再確認）"
   }
  ]
 }
