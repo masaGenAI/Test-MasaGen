@@ -57,6 +57,11 @@
       "hub": "liberalarts"
     },
     {
+      "prefix": "nova-app/public/liberal-arts-quotes.js",
+      "hub": "liberalarts",
+      "what": "名言コレクション（スポーツ・アニメ。全部入りの版だけ）"
+    },
+    {
       "prefix": "nova-app/public/gartner-figs/",
       "hub": "megatech",
       "tab": "noteissues",
