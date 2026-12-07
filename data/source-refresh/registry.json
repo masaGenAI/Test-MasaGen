@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -43,6 +43,48 @@
    "cadence_days": 27,
    "last_run": null
   },
+  "bs:note/aiia": {
+   "key": "bs:note/aiia",
+   "hub": "booksummary",
+   "platform": "note",
+   "path": [
+    "note",
+    "aiia"
+   ],
+   "title": "IA Insight Lab｜AI×内部監査",
+   "sub": "生成AIと内部監査・AIガバナンス",
+   "count": 140,
+   "latest": "2026-10-04",
+   "sample_url": "https://note.com/hirotsuchida/n/nedf8028d4a28",
+   "url_hint": "https://note.com/hirotsuchida",
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://note.com/hirotsuchida",
+   "collect": null,
+   "memo": "2026-12-08にダイジェストから一括登録（有料・会員限定の本文は入れていない）。月次で追いかけるかは未決。"
+  },
+  "bs:note/aijinzai": {
+   "key": "bs:note/aijinzai",
+   "hub": "booksummary",
+   "platform": "note",
+   "path": [
+    "note",
+    "aijinzai"
+   ],
+   "title": "AI人材育成（note人気記事）",
+   "sub": "「AI 人材育成」の検索上位記事（複数の筆者）",
+   "count": 100,
+   "latest": "2026-09-23",
+   "sample_url": "https://note.com/ai_native_career/n/nd0537cb55dd5",
+   "url_hint": "https://note.com/ai_native_career",
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://note.com/ai_native_career",
+   "collect": null,
+   "memo": "2026-12-08にダイジェストから一括登録（有料・会員限定の本文は入れていない）。月次で追いかけるかは未決。"
+  },
   "bs:note/chang": {
    "key": "bs:note/chang",
    "hub": "booksummary",
@@ -63,6 +105,27 @@
    "cadence_days": 27,
    "last_run": null
   },
+  "bs:note/genfuture": {
+   "key": "bs:note/genfuture",
+   "hub": "booksummary",
+   "platform": "note",
+   "path": [
+    "note",
+    "genfuture"
+   ],
+   "title": "Generative Future｜梶谷健人",
+   "sub": "生成AIの技術動向・事業戦略・働き方（無料記事）",
+   "count": 39,
+   "latest": "2026-09-03",
+   "sample_url": "https://note.com/kajiken0630/n/nc74463157769",
+   "url_hint": "https://note.com/kajiken0630",
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://note.com/kajiken0630",
+   "collect": null,
+   "memo": "2026-12-08にダイジェストから一括登録（有料・会員限定の本文は入れていない）。月次で追いかけるかは未決。"
+  },
   "bs:note/midcon": {
    "key": "bs:note/midcon",
    "hub": "booksummary",
@@ -82,6 +145,27 @@
    "active": true,
    "cadence_days": 27,
    "last_run": null
+  },
+  "bs:note/pursuit": {
+   "key": "bs:note/pursuit",
+   "hub": "booksummary",
+   "platform": "note",
+   "path": [
+    "note",
+    "pursuit"
+   ],
+   "title": "Pursuit inc.",
+   "sub": "企業のAI導入・データ主権・実装の勘所",
+   "count": 61,
+   "latest": "2026-10-03",
+   "sample_url": "https://note.com/pursuit_inc/n/n592e27170669",
+   "url_hint": "https://note.com/pursuit_inc",
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://note.com/pursuit_inc",
+   "collect": null,
+   "memo": "2026-12-08にダイジェストから一括登録（有料・会員限定の本文は入れていない）。月次で追いかけるかは未決。"
   },
   "bs:note/shia2n": {
    "key": "bs:note/shia2n",
