@@ -61,7 +61,12 @@ def fig(where, f):
 
 
 def main():
-    D = load()
+    path = sys.argv[sys.argv.index("--html") + 1] if "--html" in sys.argv else None
+    only = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else None
+    D = load(path) if path else load()
+    if only:
+        D["data"] = {k: v for k, v in D["data"].items() if k in only}
+        D["intro"] = {k: v for k, v in (D.get("intro") or {}).items() if k in only}
     doms = {d["id"]: d for d in D["domains"]}
     eras = D.get("eras", {})
     ntriv = 0

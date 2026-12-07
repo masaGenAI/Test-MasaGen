@@ -43,11 +43,16 @@ for did in sorted(os.listdir(W)):
                 for fg in ch.get("figs_add", []):
                     if not any(x.get("title") == fg.get("title") for x in e.get("figs", [])):
                         e.setdefault("figs", []).append(fg); n["figs"] += 1
-if "--dry" in sys.argv:
-    tmp = HTML + ".dry"; open(tmp, "w", encoding="utf-8").write(open(HTML, encoding="utf-8").read()); save(D, tmp)
-    print("（--dry：書かずに検査）", n); os.remove(tmp); sys.exit(0)
-save(D)
 chk = os.path.join(os.path.dirname(os.path.abspath(__file__)), "check_la.py")
+if "--dry" in sys.argv:
+    # 書き込まずに検査だけ（作業フォルダの担当者が自分の分を確かめる）。--only <領域id> でその領域だけ報告
+    import tempfile
+    fd, tmp = tempfile.mkstemp(suffix=".html"); os.close(fd)
+    open(tmp, "w", encoding="utf-8").write(open(HTML, encoding="utf-8").read()); save(D, tmp)
+    args = [sys.executable, "-I", chk, "--html", tmp] + (["--only", sys.argv[sys.argv.index("--only") + 1]] if "--only" in sys.argv else [])
+    r = subprocess.run(args, capture_output=True, text=True); os.remove(tmp)
+    print("（--dry：書かずに検査）", n); print(r.stdout.strip()); sys.exit(r.returncode)
+save(D)
 r = subprocess.run([sys.executable, "-I", chk], capture_output=True, text=True)
 if r.returncode != 0:
     save(before); print(r.stdout[-3000:]); print("検査に通らないので元に戻した"); sys.exit(1)
