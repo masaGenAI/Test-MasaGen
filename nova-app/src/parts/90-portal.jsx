@@ -386,24 +386,36 @@ function novaLogStudy() {
   } catch (e) {}
 }
 // ---------- デイリー記録（Others） ----------
-// Cowork の「デイリータスク トラッカー」で手動記録になっている Others 9項目を、Nova で日々つけるための台帳。
-// Nova にすでにある記録（資格の回答・Language Hub・Book Summary・学習トラッカー）は、保存のたびに日付つきで自動計上し、
-// もう一度入力させない。Nova の外でやること（English (ELZA) など）はワンタップで記録する。
+// 毎日つける12項目（4グループ）の台帳。もとは Cowork の「デイリータスク トラッカー」の Others 9項目だった。
+// Nova にすでにある記録（TechHub・Consulting Hub・資格の回答・Finance Hub・Language Hub・Book Summary・学習トラッカー）は、
+// 保存のたびに日付つきで自動計上し、もう一度入力させない。Nova の外でやること（English (ELZA) など）はワンタップで記録する。
 const NOVA_DAILY_KEY = "nova_daily_v1";
-// name と並びは Cowork のトラッカーの Others と同じ
+// 2026-12 に Nova 側で12項目・4グループに作り直した（Cowork の Notion トラッカーとは名前・数が違う）。
+// id は端末に保存済みの記録（nova_daily_v1）のキーなので変えない（Reading→Book Summary も名前だけ変えた）。並びは画面の順。
 const NOVA_DAILY_CATS = [
-  { id: "E", name: "English (ELZA)" },
-  { id: "L", name: "Languages（ES/DE）", hub: "languagehub", src: ["Language Hub のスペイン語・ドイツ語（クイズ・聞き流し・単語）", "Language Hub Spanish/German (quiz, listening, vocab)"] },
-  { id: "R", name: "Reading", hub: "booksummary", src: ["Book Summary の既読チェック・書籍クイズ、学習トラッカーの書籍", "Book Summary read checks and quizzes; Learning Tracker books"] },
-  { id: "EL", name: "E-learning", hub: "tracker", src: ["学習トラッカーの講座・Udemy・Tools の更新", "Learning Tracker course, Udemy and tools updates"] },
-  { id: "CT", name: "Certification", hub: "certification", src: ["Certification Hub の問題・模試の回答", "Certification Hub question and mock-exam answers"] },
-  { id: "H", name: "Hand-skills" },
-  { id: "GF", name: "GFS" },
-  { id: "S", name: "Selfcare" },
-  { id: "J", name: "Journaling" },
+  { id: "TH", g: "core", name: "TechHub", hub: "megatech", src: ["TechHub のクイズ・確認テスト・道場とケースの完了", "TechHub quizzes, checks, dojo and case completions"] },
+  { id: "CO", g: "core", name: "Consulting Hub", hub: "consulting", src: ["Consulting Hub の問題・復習カード・完了チェック", "Consulting Hub questions, review cards and done checks"] },
+  { id: "CT", g: "core", name: "Certification", hub: "certification", src: ["Certification Hub の問題・模試の回答", "Certification Hub question and mock-exam answers"] },
+  { id: "FN", g: "core", name: "Finance Hub", hub: "finance", src: ["Finance Hub のクイズ・仕訳の回答と完了チェック", "Finance Hub quiz and journal answers, done checks"] },
+  { id: "E", g: "lang", name: "English (ELZA)" },
+  { id: "L", g: "lang", name: "Languages（ES/DE）", hub: "languagehub", src: ["Language Hub のスペイン語・ドイツ語（クイズ・聞き流し・単語）", "Language Hub Spanish/German (quiz, listening, vocab)"] },
+  { id: "R", g: "input", name: "Book Summary", hub: "booksummary", src: ["Book Summary の既読チェック・書籍クイズ、学習トラッカーの書籍", "Book Summary read checks and quizzes; Learning Tracker books"] },
+  { id: "EL", g: "input", name: "E-learning", hub: "tracker", src: ["学習トラッカーの講座・Udemy・Tools の更新", "Learning Tracker course, Udemy and tools updates"] },
+  { id: "H", g: "life", name: "Hand-skills" },
+  { id: "GF", g: "life", name: "GFS" },
+  { id: "S", g: "life", name: "Selfcare" },
+  { id: "J", g: "life", name: "Journaling" },
 ];
+// グループ（この順）。name・desc は [日本語, 英語]
+const NOVA_DAILY_GROUPS = [
+  { id: "core", name: ["① 本業・専門（Mastery Track の本線）", "① Core work (Mastery Track)"], desc: ["Nova のハブでの学習は自動で付く", "Activity in the Nova hubs counts automatically"] },
+  { id: "lang", name: ["② 語学", "② Languages"], desc: ["英語は Nova の外、スペイン語・ドイツ語は Language Hub で自動", "English outside Nova; Spanish/German count from Language Hub"] },
+  { id: "input", name: ["③ インプット", "③ Input"], desc: ["本と講座。Nova での記録は自動で付く", "Books and courses; Nova records count automatically"] },
+  { id: "life", name: ["④ 心身・生活", "④ Mind & body"], desc: ["Nova の外でやること。タップで記録", "Outside Nova; tap to record"] },
+];
+const NOVA_DAILY_GROUP_UI_KEY = "nova_daily_groups_v1"; // グループの開閉（閉じたグループの id: true）
 // 自動計上の単位（表示用）[日本語, 英語]
-const NOVA_DAILY_UNIT = { q: ["問", " Q"], min: ["分", " min"], mat: ["教材", " items"], v: ["語", " words"], sum: ["件既読", " read"], item: ["件更新", " updated"] };
+const NOVA_DAILY_UNIT = { q: ["問", " Q"], min: ["分", " min"], mat: ["教材", " items"], v: ["語", " words"], sum: ["件既読", " read"], item: ["件更新", " updated"], done: ["件完了", " done"] };
 // Notion の Others 行の「Day N」は 2026-06-01 を Day 1 として数えている（Day 119＝9/27、Day 156＝11/3 で確認）
 const NOVA_DAILY_DAY1 = Date.UTC(2026, 5, 1);
 function novaDailyDayNo(day) {
@@ -478,17 +490,75 @@ function novaDailyMeasure(k, raw) {
     let n = 0; Object.values((v && v.q) || {}).forEach((r) => { n += Number(r && r.seen) || 0; });
     return { cat: "R", m: { q: n } };
   }
+  // TechHub の確認テスト（CheckEngine）：分野ごとの { c: 正答, a: 解答 } の a の合計
+  if (NOVA_DAILY_TH_STATS_RE.test(k)) {
+    let n = 0; if (v && typeof v === "object") Object.values(v).forEach((d) => { n += Number(d && d.a) || 0; });
+    return { cat: "TH", m: { q: n } };
+  }
+  // TechHub のクラウド学習：progress[分野].attempts の合計（progress の無い形は測れないので null）
+  if (k === "cloud_study_progress_v2") {
+    if (!v || !v.progress || typeof v.progress !== "object") return null;
+    let n = 0; Object.values(v.progress).forEach((p) => { n += Number(p && p.attempts) || 0; });
+    return { cat: "TH", m: { q: n } };
+  }
+  // TechHub のケース・認定問題のクリア（解いた問題の id: true）
+  if (NOVA_DAILY_TH_CLEARED_RE.test(k)) return { cat: "TH", m: { q: novaDailyCountTrue(v) } };
+  // 各ハブの完了チェック（id: true）
+  if (NOVA_DAILY_TH_DONE_RE.test(k)) return { cat: "TH", m: { done: novaDailyCountTrue(v) } };
+  if (NOVA_DAILY_CO_DONE_RE.test(k)) return { cat: "CO", m: { done: novaDailyCountTrue(v) } };
+  if (NOVA_DAILY_FN_DONE_RE.test(k)) return { cat: "FN", m: { done: novaDailyCountTrue(v) } };
   return null;
+}
+// TechHub の確認テスト（CheckEngine の storeKey）と、その完了チェック（storeKey の _stats_ を _done_ にしたもの）
+const NOVA_DAILY_TH_STATS_RE = /^(itsec|axcheck_core|axcheck_ax|noteissue|slalom|govdojo|aistack)_stats_v\d+$/;
+const NOVA_DAILY_TH_DONE_RE = /^((itsec|axcheck_core|axcheck_ax|noteissue|slalom|govdojo|aistack)_done|megatech_dojo_done|cloud_dojo_cat_done|gafa_theme_done|gafa_devlang_done|sg_l1_curriculum_done)_v\d+$/;
+const NOVA_DAILY_TH_CLEARED_RE = /^sg_(cases_cleared|cases_missed|playbook_cleared|cert_cleared)_v\d+$/;
+const NOVA_DAILY_CO_DONE_RE = /^consulting_(domain|case|diagram|atlas)_done_v\d+$/;
+const NOVA_DAILY_FN_DONE_RE = /^(finance_sec_done_v1|finance_(quiztheme|mock)_done_v1:.+)$/;
+// 1問答えるたびに、その問題の項目が書き換わる保存（累計の数を持たない）。書き換わった項目の数を数える。
+// ok：数える項目の条件（Consulting の復習カードは、まだ一度も採点していない登録だけのカードを数えない）
+function novaDailyDiffRule(k) {
+  if (k === "gafa_srs_v1" || k === "acad_quiz_score_v1") return { cat: "TH", u: "q" };
+  if (/^kb_.+_progress_v1$/.test(k)) return { cat: "FN", u: "q" };
+  if (k === "consulting-thinking-hub-v1" || k === "consulting_atlas_quiz_v1") return { cat: "CO", u: "q" };
+  if (k === "csr:cards:v1") return { cat: "CO", u: "q", ok: (c) => !!c && ((Number(c.reps) || 0) > 0 || (Number(c.lapses) || 0) > 0) };
+  return null;
+}
+// 1回の書き込みでこれより多く変わったら、取り込み・移し替え（バックアップの取り込み、添字の付け替えなど）とみなして数えない
+const NOVA_DAILY_BULK = 30;
+const NOVA_DAILY_LAST_RAW = {};
+function novaDailyOnDiff(k, oldRaw, newRaw) {
+  const rule = novaDailyDiffRule(k);
+  if (!rule) return;
+  const nr = typeof newRaw === "string" ? newRaw : JSON.stringify(newRaw);
+  const prevRaw = oldRaw === undefined ? NOVA_DAILY_LAST_RAW[k] : oldRaw;
+  NOVA_DAILY_LAST_RAW[k] = nr;
+  if (prevRaw === undefined) return;
+  let a = {}, b = null;
+  try { if (prevRaw != null) a = JSON.parse(prevRaw) || {}; b = JSON.parse(nr); } catch (e) { return; }
+  if (!b || typeof b !== "object" || typeof a !== "object") return;
+  let n = 0;
+  Object.keys(b).forEach((id) => {
+    if (rule.ok && !rule.ok(b[id])) return;
+    if (JSON.stringify(b[id]) !== JSON.stringify(a[id])) n++;
+  });
+  if (n > 0 && n <= NOVA_DAILY_BULK) novaDailyAdd(rule.cat, { [rule.u]: n });
+}
+// 自動計上の対象の保存キーか
+function novaDailyWatched(k) {
+  return NOVA_DAILY_CERT_RE.test(k) || !!NOVA_DAILY_LH_KEYS[k] || NOVA_DAILY_TH_STATS_RE.test(k) || k === "cloud_study_progress_v2" || NOVA_DAILY_TH_CLEARED_RE.test(k)
+    || NOVA_DAILY_TH_DONE_RE.test(k) || NOVA_DAILY_CO_DONE_RE.test(k) || NOVA_DAILY_FN_DONE_RE.test(k) || !!novaDailyDiffRule(k);
 }
 const NOVA_DAILY_LAST = {};
 // oldRaw：書き込み前の値（文字列）／null＝まだ無い／undefined＝読めない（このときは前回測った値と比べる）
 function novaDailyOnWrite(k, oldRaw, newRaw) {
+  if (novaDailyDiffRule(k)) { novaDailyOnDiff(k, oldRaw, newRaw); return; }
   const nw = novaDailyMeasure(k, newRaw);
   if (!nw) return;
   let old;
   if (oldRaw === undefined) old = NOVA_DAILY_LAST[k];
   else if (oldRaw === null) old = {};
-  else { const o = novaDailyMeasure(k, oldRaw); old = o ? o.m : {}; }
+  else { const o = novaDailyMeasure(k, oldRaw); old = o ? o.m : NOVA_DAILY_LAST[k]; } // 前の値が測れない形なら、前回測った値と比べる（無ければ数えない）
   NOVA_DAILY_LAST[k] = nw.m;
   if (!old) return;
   const inc = {};
@@ -514,7 +584,9 @@ function novaDailyOnTracker(k, oldRaw, newRaw) {
   if (el) novaDailyAdd("EL", { item: el });
   if (rd) novaDailyAdd("R", { item: rd });
 }
-// window.storage.set（資格の各ページ・Language Hub が使う保存口）を一度だけ包み、書き込み前後の差を数える
+// window.storage.set（TechHub・Consulting Hub・資格の各ページ・Finance Hub・Language Hub が使う保存口）を一度だけ包み、
+// 書き込み前後の差を数える。3つのハブは localStorage.setItem を直接は使っていない（使うのは開閉・メモなど数えない保存だけ）ので、
+// localStorage.setItem は包まない。
 function novaDailyHook() {
   try {
     const st = typeof window !== "undefined" ? window.storage : null;
@@ -523,7 +595,7 @@ function novaDailyHook() {
     st.set = function (k, v) {
       try {
         const key = String(k);
-        if (NOVA_DAILY_CERT_RE.test(key) || NOVA_DAILY_LH_KEYS[key]) {
+        if (novaDailyWatched(key)) {
           let oldRaw; try { oldRaw = window.localStorage.getItem(key); } catch (e) { oldRaw = undefined; }
           novaDailyOnWrite(key, oldRaw, v);
         }
@@ -2360,8 +2432,9 @@ function PortalLibrary({ lang, onResume }) {
   );
 }
 
-// ポータルの「デイリー記録（Others）」。今日の9項目はいつも見えていて、タップで記録する。
-// 開くと日付の切り替え・メモ・月の一覧が出る。台帳は novaDailyRead/novaDailySave（nova_daily_v1）。
+// ポータルの「デイリー記録（Others）」。今日の12項目は4グループに分けていつも見えていて、タップで記録する。
+// グループは見出しで開閉できる（開閉は nova_daily_groups_v1。読めなければ全部開いて描く）。
+// 全体を開くと日付の切り替え・メモ・月の一覧が出る。台帳は novaDailyRead/novaDailySave（nova_daily_v1）。
 function PortalDaily({ lang, onResume }) {
   const en = lang === "en";
   const [o, setO] = useState(() => novaDailyRead());
@@ -2369,6 +2442,16 @@ function PortalDaily({ lang, onResume }) {
   const [sel, setSel] = useState(() => novaLocalDay());
   const [open, setOpen] = useState(false);
   const [noteFor, setNoteFor] = useState(null);
+  // 閉じているグループ（id: true）。端末に覚えるだけなので、読めない・書けないときは全部開いた状態で描く
+  const [gClosed, setGClosed] = useState(() => {
+    try { const v = JSON.parse(window.localStorage.getItem(NOVA_DAILY_GROUP_UI_KEY) || "null"); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; } catch (e) { return {}; }
+  });
+  const toggleGroup = (g) => setGClosed((p) => {
+    const n = { ...p };
+    if (n[g]) delete n[g]; else n[g] = true;
+    try { window.localStorage.setItem(NOVA_DAILY_GROUP_UI_KEY, JSON.stringify(n)); } catch (e) {}
+    return n;
+  });
   useEffect(() => {
     const re = () => {
       setO(novaDailyRead());
@@ -2430,10 +2513,28 @@ function PortalDaily({ lang, onResume }) {
     return (
       <button key={c.id} type="button" onClick={() => tap(day, c.id)} aria-pressed={s === "done" || s === "auto"}
         title={(c.name + " — " + stLabel(s)) + (at ? " · Nova: " + at : "")}
-        style={{ display: "inline-flex", alignItems: "center", gap: 6, minHeight: big ? 38 : 34, padding: big ? "6px 12px" : "5px 10px", borderRadius: 999, border: "1px solid " + k.bd, background: k.bg, color: k.fg, fontSize: 12.5, fontWeight: 600, cursor: "pointer", fontFamily: NOVA_SANS, textDecoration: s === "off" ? "line-through" : "none" }}>
+        style={{ display: "inline-flex", alignItems: "center", flexWrap: "wrap", maxWidth: "100%", boxSizing: "border-box", textAlign: "left", gap: 6, minHeight: big ? 38 : 34, padding: big ? "6px 12px" : "5px 10px", borderRadius: 999, border: "1px solid " + k.bd, background: k.bg, color: k.fg, fontSize: 12.5, fontWeight: 600, cursor: "pointer", fontFamily: NOVA_SANS, textDecoration: s === "off" ? "line-through" : "none" }}>
         <span aria-hidden="true" style={{ fontSize: 12 }}>{s === "done" || s === "auto" ? "✓" : s === "off" ? "×" : "○"}</span>
         <span>{c.name}</span>
         {at && s !== "none" ? <span style={{ fontSize: 10.5, fontWeight: 500, opacity: s === "done" ? 0.92 : 1 }}>{(s === "done" ? "· " : "") + "Nova " + at}</span> : null}
+      </button>
+    );
+  };
+  // グループの見出し（グループ名・説明・その日の n/m）。押すと開閉する
+  const catsOf = (g) => NOVA_DAILY_CATS.filter((c) => c.g === g.id);
+  const groupHead = (g, day) => {
+    const cats = catsOf(g);
+    const dn = cats.filter((c) => novaDailyIsDone(rec(day), c.id)).length;
+    const closed = !!gClosed[g.id];
+    return (
+      <button type="button" aria-expanded={!closed} onClick={() => toggleGroup(g.id)} data-nova-daily-group={g.id}
+        style={{ display: "flex", alignItems: "center", gap: 8, width: "100%", boxSizing: "border-box", minHeight: 32, background: "none", border: "none", padding: "3px 0", cursor: "pointer", textAlign: "left", fontFamily: NOVA_SANS, color: NOVA.ink }}>
+        <span aria-hidden="true" style={{ color: NOVA.sub, fontSize: 9, width: 9, flexShrink: 0 }}>{closed ? "▸" : "▾"}</span>
+        <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", lineHeight: 1.3 }}>
+          <span style={{ fontSize: 12.5, fontWeight: 700 }}>{g.name[en ? 1 : 0]}</span>
+          {!closed ? <span style={{ fontSize: 10.5, color: NOVA.sub }}>{g.desc[en ? 1 : 0]}</span> : null}
+        </span>
+        <span style={{ fontSize: 11, color: NOVA.sub, flexShrink: 0, whiteSpace: "nowrap" }}>{day === today ? (en ? "Today" : "今日") : md(day)} <b style={{ color: dn === cats.length ? NOVA.accent : NOVA.ink }}>{dn}</b>/{cats.length}</span>
       </button>
     );
   };
@@ -2456,14 +2557,21 @@ function PortalDaily({ lang, onResume }) {
             <span style={{ fontFamily: NOVA_SERIF, fontSize: 15.5, fontWeight: 700, color: NOVA.ink, letterSpacing: 0.2 }}>Daily Others</span>
             <span style={{ fontSize: 8.5, fontWeight: 800, letterSpacing: 1.2, color: "#fff", background: NOVA.accent, borderRadius: 999, padding: "2px 8px" }}>{en ? "DAILY" : "日々の記録"}</span>
           </div>
-          <span style={{ fontSize: 10.5, color: NOVA.sub, letterSpacing: 0.3 }}>{en ? "Others of the Cowork task tracker · Nova activity counts automatically" : "Cowork トラッカーの Others を記録・Nova での学習は自動で付く"}</span>
+          <span style={{ fontSize: 10.5, color: NOVA.sub, letterSpacing: 0.3 }}>{en ? NOVA_DAILY_CATS.length + " daily items in " + NOVA_DAILY_GROUPS.length + " groups · Nova activity counts automatically" : "毎日の" + NOVA_DAILY_CATS.length + "項目を" + NOVA_DAILY_GROUPS.length + "つのグループで記録・Nova での学習は自動で付く"}</span>
         </div>
         <span style={{ flex: 1 }} />
         <span style={{ fontSize: 11.5, color: NOVA.sub, flexShrink: 0 }}>{en ? "Today" : "今日"} <b style={{ color: NOVA.accent }}>{doneToday}</b>/{NOVA_DAILY_CATS.length}</span>
       </div>
       <NovaRule margin="6px 0 10px" />
       {!open ? (
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>{NOVA_DAILY_CATS.map((c) => chip(today, c, false))}</div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+          {NOVA_DAILY_GROUPS.map((g) => (
+            <div key={g.id}>
+              {groupHead(g, today)}
+              {!gClosed[g.id] ? <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 3, paddingLeft: 17 }}>{catsOf(g).map((c) => chip(today, c, false))}</div> : null}
+            </div>
+          ))}
+        </div>
       ) : (
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 10 }}>
@@ -2475,7 +2583,10 @@ function PortalDaily({ lang, onResume }) {
             <span style={small}>{novaDailyDoneIds(dSel).length}/{NOVA_DAILY_CATS.length} {en ? "done" : "完了"}</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-            {NOVA_DAILY_CATS.map((c) => {
+            {NOVA_DAILY_GROUPS.map((g) => (
+            <div key={g.id} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+            {groupHead(g, sel)}
+            {gClosed[g.id] ? null : catsOf(g).map((c) => {
               const s = novaDailyStatus(dSel, c.id);
               const note = (dSel.n && dSel.n[c.id]) || "";
               return (
@@ -2493,10 +2604,12 @@ function PortalDaily({ lang, onResume }) {
                     <textarea defaultValue={note} maxLength={300} rows={2} placeholder={en ? "Optional note" : "任意のメモ"}
                       onBlur={(e) => setNote(sel, c.id, e.target.value)}
                       style={{ display: "block", width: "100%", boxSizing: "border-box", marginTop: 6, border: "1px solid " + NOVA.line, borderRadius: 6, padding: "6px 8px", fontSize: 13, fontFamily: NOVA_SANS, color: NOVA.ink, background: "#FFFFFF" }} />
-                  ) : note ? <div style={{ fontSize: 12, color: NOVA.ink, marginTop: 4, whiteSpace: "pre-wrap" }}>✎ {note}</div> : null}
+                  ) : note ? <div style={{ fontSize: 12, color: NOVA.ink, marginTop: 4, whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>✎ {note}</div> : null}
                 </div>
               );
             })}
+            </div>
+            ))}
           </div>
           {/* 月の一覧 */}
           <div style={{ marginTop: 14 }}>
@@ -2504,10 +2617,12 @@ function PortalDaily({ lang, onResume }) {
             <div role="group" aria-label={en ? "Month overview" : "月の一覧"} style={{ display: "grid", gridTemplateColumns: "clamp(64px, 24%, 92px) repeat(" + nDays + ", minmax(0, 1fr))", gap: 2, alignItems: "center" }}>
               <span />
               {daysOfMonth.map((day, i) => <span key={day} style={{ fontSize: 8.5, color: NOVA.sub, textAlign: "center" }}>{(i + 1) % 5 === 0 || i === 0 ? i + 1 : ""}</span>)}
-              {NOVA_DAILY_CATS.map((c) => {
+              {NOVA_DAILY_CATS.map((c, ci) => {
                 const cnt = daysOfMonth.filter((day) => novaDailyIsDone(rec(day), c.id)).length;
+                const g = ci === 0 || NOVA_DAILY_CATS[ci - 1].g !== c.g ? NOVA_DAILY_GROUPS.find((x) => x.id === c.g) : null;
                 return (
                   <React.Fragment key={c.id}>
+                    {g ? <span style={{ gridColumn: "1 / -1", fontSize: 9.5, fontWeight: 700, color: NOVA.sub, marginTop: ci ? 4 : 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{g.name[en ? 1 : 0]}</span> : null}
                     <span style={{ fontSize: 10.5, color: NOVA.ink, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }} title={c.name}>{c.name.replace(/（.*）| \(.*\)/, "")} <span style={{ color: NOVA.sub }}>{cnt}</span></span>
                     {daysOfMonth.map((day) => {
                       const fut = day > today;
@@ -2698,7 +2813,7 @@ function novaHashHub() {
   try { const h = (window.location.hash || "").replace(/^#\/?/, "").split(/[/?]/)[0]; return NOVA_HUBS.includes(h) ? h : null; } catch (e) { return null; }
 }
 function ProjectNova() {
-  novaDailyHook(); // デイリー記録（Others）の自動計上：資格・Language Hub の保存口を一度だけ包む（2回目以降は何もしない）
+  novaDailyHook(); // デイリー記録（Others）の自動計上：各ハブの保存口（window.storage.set）を一度だけ包む（2回目以降は何もしない）
   const [lang, setLang] = useState("ja");
   // 最初の描画からハッシュのハブを使う（null で始めると、下の書き戻しが深い位置を消してしまう）
   const [active, setActive] = useState(() => novaHashHub());

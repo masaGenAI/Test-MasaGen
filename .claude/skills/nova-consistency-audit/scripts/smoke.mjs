@@ -47,12 +47,14 @@ console.log('  ' + pick(t, /問題は合計[^。]+。/));
 console.log('  ' + pick(t, /\d+\/\d+資格/));
 
 // 2. 各ハブを開く（開けること・実行時エラーがないこと）
+// ポータルの「Daily Others」にも TechHub・Consulting Hub・Finance Hub という名前の記録ボタンがあるので、そこは除いてハブの入口を押す
+const hubLink = (h) => page.getByText(h, { exact: true }).and(page.locator(':not([data-nova-daily] *)')).first();
 const hubs = ['Consulting Hub', 'TechHub', 'Finance Hub', 'Certification Hub', 'Language Hub', 'Linguistics Hub', 'Book-Summary', 'Learning Tracker', 'Anything Memo', 'Training Hub', 'Side Work Hub'];
 console.log('■ ハブ');
 for (const h of hubs) {
   await page.goto(DIST); await page.waitForTimeout(2200);
   const before = errors.length;
-  await page.getByText(h, { exact: true }).first().click(); await page.waitForTimeout(2200);
+  await hubLink(h).click(); await page.waitForTimeout(2200);
   console.log(`  ${h}: ${errors.length === before ? 'OK' : 'エラーあり'}`);
 }
 
@@ -66,7 +68,7 @@ const tabKeys = [...mt.matchAll(/\{ id: "([a-z0-9_]+)", k: "(tab_[a-z0-9_]+)" \}
 const label = (k) => { const m = mt.match(new RegExp(k + ': \\["([^"]+)"')); return m ? m[1] : null; };
 const names = [...new Set(tabKeys.map(label).filter(Boolean))];
 await page.goto(DIST); await page.waitForTimeout(2500);
-await page.getByText('TechHub', { exact: true }).first().click(); await page.waitForTimeout(1500);
+await hubLink('TechHub').click(); await page.waitForTimeout(1500);
 const before = errors.length;
 const missing = [];
 for (const n of names) {
