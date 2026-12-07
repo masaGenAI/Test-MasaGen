@@ -55,6 +55,19 @@ def fig(where, f):
     for k in FIG_REQ[t]:
         need(f.get(k) not in (None, "", []), f"{where}: 図「{f.get('title', '')}」({t}) に {k} が無い")
     need(L(f.get("title")) <= 30, f"{where}: 図の題が長い（30字まで）")
+    # 描画関数（fgLab）は文字列か {l: …} しか読まない。{t: …} などで書くとラベルが空のまま描かれる
+    def lab_ok(o): return (isinstance(o, str) and o.strip()) or (isinstance(o, dict) and isinstance(o.get("l"), str) and o["l"].strip())
+    for k in ("levels", "steps", "sets", "layers", "rings"):
+        if isinstance(f.get(k), list):
+            need(all(lab_ok(o) for o in f[k]), f"{where}: 図「{f.get('title', '')}」の {k} に文字列か l の無い要素がある（ラベルが空で描かれる）")
+    if t == "tree" and isinstance(f.get("root"), dict):
+        def walk(n): return lab_ok(n) and all(walk(c) for c in n.get("children") or [])
+        need(walk(f["root"]), f"{where}: 図「{f.get('title', '')}」の木に l の無い節がある")
+    for k, req in (("events", ("y", "l")), ("items", ("l", "v")), ("marks", ("v", "l"))):
+        if t in ("timeline", "bars", "numline") and isinstance(f.get(k), list):
+            need(all(isinstance(o, dict) and all(o.get(r) not in (None, "") for r in req) for o in f[k]), f"{where}: 図「{f.get('title', '')}」の {k} に {'/'.join(req)} の無い要素がある")
+    if t == "matrix" and isinstance(f.get("cells"), list):
+        need(all(isinstance(c, dict) and c.get("t") for c in f["cells"]), f"{where}: 図「{f.get('title', '')}」の cells に t の無い要素がある")
     if t == "timeline":
         ys = [e.get("y") for e in f.get("events", [])]
         need(all(isinstance(y, int) for y in ys), f"{where}: 年表の年が整数でない")
