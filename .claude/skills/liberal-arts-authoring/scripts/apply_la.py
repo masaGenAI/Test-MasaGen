@@ -3,6 +3,7 @@
 usage (リポジトリのルートで):
   python3 -I .claude/skills/liberal-arts-authoring/scripts/apply_la.py <work_dir> [--dry]
 work_dir/<領域id>/ に置くもの（どれも任意）:
+  （patch*.json・new*.json は分けて置いてよい）
   intro.json   入門 {"title","lead","stages":[{t,n}],"maps":[図],"keys":[{t,n}],"start":[名前],"startNote"}
   patch.json   既存への追記 {"people": {id: {"why","path":[{y,t,n?}]}}, "items": {id: {"why","cmp":[{t,n}],"figs_add":[図]}}}
   new.json     新しい人物・項目 {"people":[人物...], "items":[項目...]}（既存と同じ形。同じ id は置き換え）
@@ -22,16 +23,15 @@ for did in sorted(os.listdir(W)):
     f = os.path.join(d, "intro.json")
     if os.path.exists(f):
         D.setdefault("intro", {})[did] = json.load(open(f, encoding="utf-8")); n["intro"] += 1
-    f = os.path.join(d, "new.json")
-    if os.path.exists(f):
+    import glob
+    for f in sorted(glob.glob(os.path.join(d, "new*.json"))):  # 大きい領域は new_1.json・new_2.json のように分けてよい
         nw = json.load(open(f, encoding="utf-8"))
         for kind, key in (("people", "newp"), ("items", "newi")):
             arr = M.setdefault(kind, []); pos = {e["id"]: i for i, e in enumerate(arr)}
             for e in nw.get(kind, []):
                 if e["id"] in pos: arr[pos[e["id"]]] = e
                 else: arr.append(e); n[key] += 1
-    f = os.path.join(d, "patch.json")
-    if os.path.exists(f):
+    for f in sorted(glob.glob(os.path.join(d, "patch*.json"))):  # patch_people.json・patch_items.json のように分けてよい
         pt = json.load(open(f, encoding="utf-8"))
         for kind in ("people", "items"):
             byid = {e["id"]: e for e in M.get(kind, [])}
