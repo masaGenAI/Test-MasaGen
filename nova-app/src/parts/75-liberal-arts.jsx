@@ -40,9 +40,11 @@ const LiberalArtsModule = (function () {
         } catch (e) { /* ignore */ }
       };
       window.addEventListener("message", onMsg);
-      novaHubHtml("liberal-arts.html").then((src) => {
+      // 名言コレクション（スポーツ・アニメ）は全部入りの版だけにある別ファイル。無ければ（公開版・ファイルを直接開いたとき）付けない
+      const quotes = novaHubHtml("liberal-arts-quotes.js").then((js) => js.startsWith("window.LA_QUOTES") ? "<script>" + js + "</" + "script>" : "", () => "");
+      Promise.all([novaHubHtml("liberal-arts.html"), quotes]).then(([src, qjs]) => {
         if (!alive) return;
-        const html = src.replace("<head>", "<head>" + bridge);
+        const html = src.replace("<head>", "<head>" + bridge + qjs);
         url = URL.createObjectURL(new Blob([html], { type: "text/html" }));
         iframe.src = url;
         setSt("ok");

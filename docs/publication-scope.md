@@ -9,7 +9,7 @@
 | 作り方 | `npm run build:public` | `npm run build` |
 | 使う場面 | GitHub Pages に出す（`.github/workflows/deploy-pages.yml`） | 自分の PC で開く |
 | Book-Summary | **入れない**（開くと「公開版には入れていません」と、ログインが要るサイトへのリンクが出る） | 入る |
-| 外すもの | `booksummaryhub.html`・`booksummary-*.js`・`kindle-figs/`・横断検索の書名索引 | なし |
+| 外すもの | `booksummaryhub.html`・`booksummary-*.js`・`kindle-figs/`・横断検索の書名索引・`liberal-arts-quotes.js`（リベラルアーツの「スポーツ・アニメの名言」。Book-Summary の YouTube・Instagram の要約から抜き出したもの） | なし |
 | それ以外のハブ | 同じ | 同じ |
 
 切り替えは `nova-app/vite.config.js` の `mode === "public"` の1か所。アプリ側は `NOVA_PUBLIC_BUILD`（`src/parts/60-embedded/010-html-loader.jsx`）を見る。

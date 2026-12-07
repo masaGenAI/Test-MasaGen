@@ -61,11 +61,12 @@ function bookIndex() {
 }
 
 // 公開版（npm run build:public＝vite build --mode public。GitHub Pages に出すビルド）には、Book-Summary の中身を入れない：
-//   - dist から booksummaryhub.html・booksummary-*.js・kindle-figs/ を外す
+//   - dist から booksummaryhub.html・booksummary-*.js・kindle-figs/・liberal-arts-quotes.js を外す
 //   - ポータルの横断検索に出す書名の索引（__NOVA_BOOK_INDEX__）を空にする
 //   - アプリ側は __NOVA_PUBLIC__ を見て、Book-Summary を開いたときに「ローカル版のみ」の案内を出す
 // 理由と、全部入りの版（npm run build）の使い方は docs/publication-scope.md。
-const PUBLIC_DROP = ["booksummaryhub.html", "kindle-figs"];
+// liberal-arts-quotes.js：Book-Summary に取り込んだ YouTube・Instagram の要約から抜き出した名言（リベラルアーツの「スポーツ・アニメの名言」）
+const PUBLIC_DROP = ["booksummaryhub.html", "kindle-figs", "liberal-arts-quotes.js"];
 function novaPublicStrip() {
   let outDir = "dist", logger = null;
   return {

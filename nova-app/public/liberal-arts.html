@@ -329,6 +329,24 @@
   .keys button b{display:block;font-size:14.5px;color:var(--accent);}
   .starts{display:flex;flex-wrap:wrap;gap:8px;}
   .starts button{border:1px solid var(--accent);background:var(--paper);color:var(--accent);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700;cursor:pointer;}
+
+  /* 名言コレクション（スポーツ・アニメ）。データは全部入りの版だけにある liberal-arts-quotes.js */
+  .qc-ctl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;}
+  .qc-ctl button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 13px;font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer;}
+  .qc-ctl button.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .qc-ctl small{opacity:.75;margin-left:4px;font-weight:500;}
+  .qc-lab{font-size:12.5px;font-weight:800;color:var(--muted);margin:12px 0 2px;letter-spacing:.04em;}
+  .qc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px;margin-top:14px;align-items:start;}
+  .qc-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;}
+  .qc-who{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;}
+  .qc-who b{font-size:18px;}
+  .qc-who span{font-size:13px;color:var(--muted);}
+  .qc-field{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);border-radius:999px;padding:1px 10px;}
+  .qc-q{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;}
+  .qc-q p{margin:0;font-size:16px;line-height:1.75;font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-weight:600;}
+  .qc-meta{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.6;}
+  .qc-th{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 8px;margin-right:6px;}
+  .qc-meta a{color:var(--navy);}
 </style>
 </head>
 <body>
@@ -398,6 +416,7 @@ function setRegion(r){
   ERAIDS = ERAIDS.concat(more);
   BANDS = ((((D.bands||{})[S.domain])||{})[r]) || er;
   if(S.view==='intro' && !hasIntro()) S.view = 'people';
+  if(S.view==='qcol' && !hasQcol()) S.view = 'people';
   if(S.view==='people' && !people.length && INST.length) S.view = 'inst';
   if(S.view==='inst' && !INST.length && people.length) S.view = 'people';
   if(S.view==='prizes' && !pzHas()) S.view = people.length ? 'people' : 'inst';
@@ -1229,6 +1248,7 @@ var FIGT = {
 };
 
 function figSvg(f){ var fn = FIGT[f && f.type]; if(!fn) return ''; try{ return fn(f); }catch(e){ return ''; } }
+window.__laFigSvg = figSvg; // 検査（liberal-arts-authoring/scripts/render_check.mjs）が図を描けるか確かめるため
 function figsHTML(e){
   var fs = (e && e.figs) || []; if(!fs.length) return '';
   return '<div class="sec">図解</div>' + fs.map(function(f){
@@ -1574,6 +1594,8 @@ function renderExplore(){
   if(S.view==='prizes' && !pzOn) S.view = people.length ? 'people' : 'inst';
   var seg = (both || pzOn) ? '<div class="seg2" role="tablist">'+(people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'（'+INST.length+'）</button>':'')+(pzOn?'<button data-v="prizes" class="'+(S.view==='prizes'?'on':'')+'">文学賞の受賞者年表</button>':'')+'</div>' : '';
   if(hasIntro()) seg = '<div class="seg2" role="tablist"><button data-v="intro" class="'+(S.view==='intro'?'on':'')+'">入門</button>'+(seg ? seg.replace(/^<div class="seg2" role="tablist">/, '') : (people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'</button>':'')+'</div>');
+  if(hasQcol()) seg = seg ? seg.replace(/<\/div>$/, '<button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">スポーツ・アニメの名言</button></div>') : '<div class="seg2" role="tablist"><button data-v="qcol" class="'+(S.view==='qcol'?'on':'')+'">スポーツ・アニメの名言</button></div>';
+  if(S.view==='qcol' && hasQcol()){ renderQcol(m, seg); return; }
   if(S.view==='intro' && hasIntro()){ renderIntro(m, seg); return; }
   if(S.view==='prizes'){ m.innerHTML = seg+'<div id="pz"></div>'; bindSeg(m); drawPrizes(); return; }
   if(S.view==='inst'){
@@ -1740,6 +1762,41 @@ function renderIntro(m, seg){
   m.innerHTML = h; bindSeg(m);
   m.querySelectorAll('.starts [data-n]').forEach(function(b){ b.onclick=function(){ var n=b.dataset.n; if(byName[n]) showPerson(byName[n].id, true); else showInst(iByName[n].id, true); }; });
   m.querySelectorAll('.keys [data-k]').forEach(function(b){ b.onclick=function(){ var n=b.dataset.k; if(byName[n]) showPerson(byName[n].id, true); else if(iByName[n]) showInst(iByName[n].id, true); }; });
+}
+function hasQcol(){ return S.domain==='meigen' && window.LA_QUOTES && (window.LA_QUOTES.quotes||[]).length; }
+function renderQcol(m, seg){
+  var Q = window.LA_QUOTES, all = Q.quotes;
+  S.qk = S.qk || 'all'; S.qt = S.qt || ''; S.qf = S.qf || '';
+  var byK = all.filter(function(q){ return S.qk==='all' || q.kind===S.qk; });
+  var fields = {}; byK.forEach(function(q){ fields[q.field] = (fields[q.field]||0) + 1; });
+  if(S.qf && !fields[S.qf]) S.qf = '';
+  var byF = byK.filter(function(q){ return !S.qf || q.field===S.qf; });
+  var th = {}; byF.forEach(function(q){ th[q.theme] = (th[q.theme]||0) + 1; });
+  if(S.qt && !th[S.qt]) S.qt = '';
+  var xs = byF.filter(function(q){ return !S.qt || q.theme===S.qt; });
+  var nS = all.filter(function(q){return q.kind==='sports';}).length, nA = all.length - nS;
+  var btn = function(attr, v, on, label, n){ return '<button data-'+attr+'="'+esc(v)+'" class="'+(on?'on':'')+'">'+esc(label)+(n!=null?'<small>'+n+'</small>':'')+'</button>'; };
+  var h = seg + '<div class="panel"><div class="eyebrow">QUOTES · SPORTS & ANIME</div><h2 style="font-size:22px;margin:4px 0 6px">スポーツ選手・アニメの名言</h2>'+
+    '<p class="hint" style="margin:0">'+esc(Q.note)+'（'+esc(Q.asof)+' 時点・'+all.length+'件）</p>';
+  h += '<div class="qc-lab">種類</div><div class="qc-ctl">'+btn('qk','all',S.qk==='all','すべて',all.length)+btn('qk','sports',S.qk==='sports','スポーツ選手',nS)+btn('qk','anime',S.qk==='anime','アニメ・漫画',nA)+'</div>';
+  h += '<div class="qc-lab">競技・作品</div><div class="qc-ctl">'+btn('qf','',!S.qf,'すべて')+Object.keys(fields).sort(function(a,b){return fields[b]-fields[a];}).map(function(f){ return btn('qf',f,S.qf===f,f,fields[f]); }).join('')+'</div>';
+  h += '<div class="qc-lab">テーマ</div><div class="qc-ctl">'+btn('qt','',!S.qt,'すべて')+Q.themes.filter(function(t){return th[t];}).map(function(t){ return btn('qt',t,S.qt===t,t,th[t]); }).join('')+'</div></div>';
+  var bySp = {}, order = [];
+  xs.forEach(function(q){ if(!bySp[q.speaker]){ bySp[q.speaker] = []; order.push(q.speaker); } bySp[q.speaker].push(q); });
+  order.sort(function(a,b){ return bySp[b].length - bySp[a].length; });
+  h += '<div class="qc-grid">'+order.map(function(sp){
+    var qs = bySp[sp], q0 = qs[0];
+    return '<div class="qc-card"><div class="qc-who"><b>'+esc(sp)+'</b><span class="qc-field">'+esc(q0.field)+'</span><span>'+esc(q0.role)+'</span><span>'+qs.length+'件</span></div>'+
+      (q0.fieldNote ? '<div class="qc-meta">※ '+esc(q0.fieldNote)+'</div>' : '')+
+      qs.map(function(q){ return '<div class="qc-q"><p>「'+esc(q.q)+'」</p><div class="qc-meta"><span class="qc-th">'+esc(q.theme)+'</span>'+esc(q.context||'')+
+        (q.variant ? '<br>別の表記：「'+esc(q.variant)+'」' : '')+
+        '<br>出典：'+q.src.map(function(s){ return esc(s.ch)+'「'+(s.url ? '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.t)+'</a>' : esc(s.t))+'」'; }).join('／')+'</div></div>'; }).join('')+'</div>';
+  }).join('')+'</div>';
+  if(!xs.length) h += '<div class="panel empty" style="margin-top:14px">条件に合う名言はありません。</div>';
+  m.innerHTML = h; bindSeg(m);
+  m.querySelectorAll('[data-qk]').forEach(function(b){ b.onclick=function(){ S.qk=b.dataset.qk; S.qf=''; S.qt=''; renderExplore(); }; });
+  m.querySelectorAll('[data-qf]').forEach(function(b){ b.onclick=function(){ S.qf=b.dataset.qf; S.qt=''; renderExplore(); }; });
+  m.querySelectorAll('[data-qt]').forEach(function(b){ b.onclick=function(){ S.qt=b.dataset.qt; renderExplore(); }; });
 }
 function trivHTML(e){
   var ts = e.trivia||[]; if(!ts.length) return '';
