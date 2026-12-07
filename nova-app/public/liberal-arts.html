@@ -257,6 +257,78 @@
 .tl-wrap .bar:hover .wm{stroke:#000;stroke-width:1.4}
 .wm-key{display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.6);vertical-align:middle;margin:0 2px}
 .wm-key.wa{border-radius:1px;transform:rotate(45deg);background:#F6C343;width:7px;height:7px}
+
+  /* ===== 読みやすさの調整（2026-12）：文字を大きく・灰色を濃く・図解を大きく・右の詳細を切らずに全部見せる ===== */
+  :root{ --muted:#4B5563; }
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --muted:#B4BDCB; } }
+  :root[data-theme="dark"]{ --muted:#B4BDCB; }
+  html,body{font-size:15px;}
+  .wrap,#app{max-width:1280px;}
+  .eyebrow{font-size:12px;}
+  h1{font-size:30px;}
+  .lead{font-size:14.5px;}
+  .dgroup{padding:14px 16px;}
+  .dgroup h2{font-size:15px;}
+  .dgroup .gnote{font-size:12.5px;margin:3px 0 10px;}
+  .dchip{font-size:14.5px;padding:7px 14px;}
+  .tab{font-size:15px;padding:10px 16px;}
+  .seg2 button{font-size:14.5px;padding:7px 18px;}
+  .panel{padding:18px 20px;}
+  .panel h2{font-size:16.5px;margin-bottom:10px;}
+  .hint{font-size:13px;}
+  .pbtn{font-size:14px;padding:6px 11px;}
+  .pbtn b{font-size:12px;}
+  .fam-h,.era-h{font-size:14.5px;}
+  .fam-h span,.era-h span{font-size:12.5px;}
+  .bar text{font-size:12.5px;}
+  .axis text{font-size:11px;}
+  @media (min-width:1000px){ .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);} }
+  @media (min-width:901px){ #card{position:static;max-height:none;overflow:visible;} }
+  .card h3{font-size:26px;}
+  .card .sub{font-size:13px;}
+  .tag{font-size:12px;}
+  .tagline{font-size:16px;line-height:1.6;margin:10px 0 12px;}
+  .sec{font-size:13.5px;letter-spacing:.06em;margin:22px 0 8px;padding:0 0 6px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;}
+  .sec::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--accent);flex:0 0 auto;}
+  .works{gap:8px;}
+  .works li{font-size:14.5px;line-height:1.75;padding:3px 0 3px 12px;}
+  .anec{font-size:14.5px;line-height:1.8;}
+  .anec li{margin:6px 0;}
+  .trv{font-size:14.5px;}
+  .rchip{font-size:13.5px;padding:4px 12px;}
+  .legend{font-size:12px;}
+  .word p{font-size:14px;}
+  .btn{font-size:14px;padding:8px 16px;}
+  .empty{font-size:14.5px;}
+  .exp{font-size:14.5px;}
+  .src{font-size:12px;}
+  .fig{margin:12px 0;}
+  .figsvg{padding:14px;}
+  .figsvg svg{height:auto;width:100%;max-width:560px;max-height:440px;}
+  .dg .figsvg svg{max-width:560px;}
+  .dg.sm .figsvg svg{max-width:340px;}
+  .staff .figsvg svg{height:120px;width:auto;max-width:none;}
+  .fig figcaption{font-size:13px;}
+  .why{margin:4px 0 0;padding:12px 16px;border-radius:12px;background:var(--accent-soft);font-size:14.5px;line-height:1.85;}
+  .why p{margin:0;}
+  .cmp{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  .cmp li{font-size:14px;line-height:1.75;background:var(--soft);border-radius:10px;padding:8px 12px;}
+  .cmp b{display:block;font-size:14.5px;}
+  .card ol.tlw{font-size:14.5px;}
+  /* 入門 */
+  .intro-lead{font-size:16px;line-height:1.95;margin:0;}
+  .intro-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:14px;}
+  @media (max-width:900px){ .intro-grid{grid-template-columns:minmax(0,1fr);} }
+  .stages{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st;}
+  .stages li{counter-increment:st;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;}
+  .stages li::before{content:counter(st);width:30px;height:30px;border-radius:15px;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px;}
+  .stages b{display:block;font-size:15px;}
+  .stages span{display:block;font-size:14px;line-height:1.75;color:var(--ink);}
+  .keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px;}
+  .keys button{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.6;cursor:pointer;}
+  .keys button b{display:block;font-size:14.5px;color:var(--accent);}
+  .starts{display:flex;flex-wrap:wrap;gap:8px;}
+  .starts button{border:1px solid var(--accent);background:var(--paper);color:var(--accent);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700;cursor:pointer;}
 </style>
 </head>
 <body>
@@ -325,6 +397,7 @@ function setRegion(r){
   var more = []; people.concat(INST).forEach(function(e){ if(e.era && ERAIDS.indexOf(e.era)<0 && more.indexOf(e.era)<0) more.push(e.era); });
   ERAIDS = ERAIDS.concat(more);
   BANDS = ((((D.bands||{})[S.domain])||{})[r]) || er;
+  if(S.view==='intro' && !hasIntro()) S.view = 'people';
   if(S.view==='people' && !people.length && INST.length) S.view = 'inst';
   if(S.view==='inst' && !INST.length && people.length) S.view = 'people';
   if(S.view==='prizes' && !pzHas()) S.view = people.length ? 'people' : 'inst';
@@ -1183,7 +1256,7 @@ function render(){
   if(DM.note) h += '<p class="note">'+esc(DM.note)+'</p>';
   h += '<p class="src">※ 試作版。人物・作品・逸話・雑学は概説書に広く載っている内容にとどめていますが、出典の照合はこれからです。真偽が定まらない逸話は「伝わる」と書いています。人物の絵は、髪型・ひげ・めがね・時代の装いなど広く知られた特徴をもとにした似顔絵風のイメージで、実物の肖像ではありません。</p>';
   el('app').innerHTML = h;
-  el('app').querySelectorAll('[data-d]').forEach(function(b){ b.onclick=function(){ loadDomain(b.dataset.d); S.sel=null; S.isel=null; S.word=null; S.q=null; S.qOnly=null; S.view='people'; setRegion(S.region); render(); }; });
+  el('app').querySelectorAll('[data-d]').forEach(function(b){ b.onclick=function(){ loadDomain(b.dataset.d); S.sel=null; S.isel=null; S.word=null; S.q=null; S.qOnly=null; S.view=hasIntro()?'intro':'people'; setRegion(S.region); render(); }; });
   el('app').querySelectorAll('#regseg [data-r]').forEach(function(b){ b.onclick=function(){ if(S.region===b.dataset.r) return; S.sel=null; S.isel=null; S.word=null; S.q=null; S.qOnly=null; S.view='people'; setRegion(b.dataset.r); render(); }; });
   el('app').querySelectorAll('[data-t]').forEach(function(b){ b.onclick=function(){ S.tab=b.dataset.t; S.q=null; render(); }; });
   var fi = el('lafind'); fi.oninput = function(){ S.find = fi.value; drawFind(); }; drawFind();
@@ -1500,6 +1573,8 @@ function renderExplore(){
   var both = people.length && INST.length, pzOn = pzHas();
   if(S.view==='prizes' && !pzOn) S.view = people.length ? 'people' : 'inst';
   var seg = (both || pzOn) ? '<div class="seg2" role="tablist">'+(people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'（'+INST.length+'）</button>':'')+(pzOn?'<button data-v="prizes" class="'+(S.view==='prizes'?'on':'')+'">文学賞の受賞者年表</button>':'')+'</div>' : '';
+  if(hasIntro()) seg = '<div class="seg2" role="tablist"><button data-v="intro" class="'+(S.view==='intro'?'on':'')+'">入門</button>'+(seg ? seg.replace(/^<div class="seg2" role="tablist">/, '') : (people.length?'<button data-v="people" class="'+(S.view==='people'?'on':'')+'">'+esc(DM.pl)+'（年表）</button>':'')+(INST.length?'<button data-v="inst" class="'+(S.view==='inst'?'on':'')+'">'+esc(DM.ils)+'</button>':'')+'</div>');
+  if(S.view==='intro' && hasIntro()){ renderIntro(m, seg); return; }
   if(S.view==='prizes'){ m.innerHTML = seg+'<div id="pz"></div>'; bindSeg(m); drawPrizes(); return; }
   if(S.view==='inst'){
     m.innerHTML = seg+'<div class="grid"><div><div class="panel"><h2>'+esc(DM.ils)+'の一覧</h2><div id="ilist"></div></div></div><div><div class="panel card" id="card"></div></div></div>';
@@ -1615,8 +1690,10 @@ function showPerson(id, scroll){
   S.tab='explore'; S.view='people'; S.sel=id; S.word=null; mark(id);
   var ch = p.region!==S.region; if(ch) setRegion(p.region);
   if(ch || !el('tl')) render(); else { drawList(); drawTimeline(); drawCard(); }
-  if(scroll && window.matchMedia('(max-width:900px)').matches && el('card')) el('card').scrollIntoView({behavior:'smooth',block:'start'});
+  cardIntoView(scroll);
 }
+// 右の詳細が画面の外にあるときだけ、詳細の先頭まで動かす（狭い画面では常に）
+function cardIntoView(scroll){ var c = el('card'); if(!scroll || !c) return; var r = c.getBoundingClientRect(); if(window.matchMedia('(max-width:900px)').matches || r.top < 0 || r.top > window.innerHeight * 0.6) c.scrollIntoView({behavior:'smooth',block:'start'}); }
 var pick = showPerson;
 function drawIList(){
   var cats = (DM.cats||[]).slice(); INST.forEach(function(x){ if(cats.indexOf(x.category)<0) cats.push(x.category); });
@@ -1635,13 +1712,35 @@ function showInst(id, scroll){
   S.tab='explore'; S.view='inst'; S.isel=id; S.word=null; mark(id,1);
   var ch = x.region!==S.region; if(ch) setRegion(x.region);
   if(ch || !el('ilist')) render(); else { drawIList(); drawICard(); }
-  if(scroll && window.matchMedia('(max-width:900px)').matches && el('card')) el('card').scrollIntoView({behavior:'smooth',block:'start'});
+  cardIntoView(scroll);
 }
 var pickInst = showInst;
 
 /* ---------- 人物カードと関連語 ---------- */
 function kindOf(w){ if(byName[w]) return 'person'; if(iByName[w]) return 'inst'; return gloss[w] ? gloss[w].kind : 'term'; }
 function legendHTML(){ return '<div class="legend">'+Object.keys(KIND_LABEL).map(function(k){ return '<span><i style="background:'+KIND_COLOR[k]+'"></i>'+kindLabel(k)+'</span>'; }).join('')+'</div>'; }
+function hasIntro(){ return !!(D.intro && D.intro[S.domain]); }
+// 人物「なぜ重要か」・項目「背景と意義」（why）、人物「生涯の節目」（path）、項目「似たものとの違い」（cmp）
+function whyHTML(e, label){ return e.why ? '<div class="sec">'+label+'</div><div class="why"><p>'+esc(e.why)+'</p></div>' : ''; }
+function pathHTML(p){
+  var ps = (p.path||[]).slice().sort(function(a,b){ return a.y-b.y; }); if(!ps.length) return '';
+  var f = figSvg({type:'timeline', title:'生涯の節目', events: ps.map(function(x){ return {y:x.y, l:x.t.length>12 ? x.t.slice(0,12)+'…' : x.t}; })});
+  return '<div class="sec">生涯の節目</div>'+(f ? '<figure class="fig dg"><div class="figsvg">'+f+'</div></figure>' : '')+
+    '<ol class="tlw">'+ps.map(function(x){ return '<li><b>'+yr(x.y)+'</b>'+esc(x.t)+(x.n?' <span>— '+esc(x.n)+'</span>':'')+'</li>'; }).join('')+'</ol>';
+}
+function cmpHTML(x){ var cs = x.cmp||[]; if(!cs.length) return ''; return '<div class="sec">似たものとの違い</div><ul class="cmp">'+cs.map(function(c){ return '<li><b>'+esc(c.t)+'</b>'+esc(c.n)+'</li>'; }).join('')+'</ul>'; }
+function renderIntro(m, seg){
+  var I = D.intro[S.domain];
+  var h = seg + '<div class="panel"><div class="eyebrow">'+esc(DM.en||'')+' · 入門</div><h2 style="font-size:22px;margin:4px 0 10px">'+esc(I.title||DM.ja+'の入門')+'</h2><p class="intro-lead">'+esc(I.lead)+'</p></div>';
+  h += '<div class="intro-grid"><div class="panel"><h2>流れでつかむ</h2><ol class="stages">'+(I.stages||[]).map(function(x){ return '<li><div><b>'+esc(x.t)+'</b><span>'+esc(x.n)+'</span></div></li>'; }).join('')+'</ol></div>';
+  h += '<div class="panel"><h2>見取り図</h2>'+(I.maps||[]).map(function(f){ var svg = figSvg(f); return svg ? '<figure class="fig dg"><div class="figsvg">'+svg+'</div><figcaption><b>'+esc(f.title||'')+'</b>'+(f.caption?'　'+esc(f.caption):'')+'</figcaption></figure>' : ''; }).join('')+'</div></div>';
+  if((I.keys||[]).length) h += '<div class="panel" style="margin-top:16px"><h2>まず押さえる言葉</h2><div class="keys">'+I.keys.map(function(k){ return '<button data-k="'+esc(k.t)+'"><b>'+esc(k.t)+'</b>'+esc(k.n)+'</button>'; }).join('')+'</div></div>';
+  var st = (I.start||[]).filter(function(n){ return byName[n] || iByName[n]; });
+  if(st.length) h += '<div class="panel" style="margin-top:16px"><h2>ここから読む</h2><p class="hint" style="margin:0 0 10px">'+esc(I.startNote||'最初に開くとつながりが見えやすい人物・項目')+'</p><div class="starts">'+st.map(function(n){ return '<button data-n="'+esc(n)+'">'+esc(n)+'</button>'; }).join('')+'</div></div>';
+  m.innerHTML = h; bindSeg(m);
+  m.querySelectorAll('.starts [data-n]').forEach(function(b){ b.onclick=function(){ var n=b.dataset.n; if(byName[n]) showPerson(byName[n].id, true); else showInst(iByName[n].id, true); }; });
+  m.querySelectorAll('.keys [data-k]').forEach(function(b){ b.onclick=function(){ var n=b.dataset.k; if(byName[n]) showPerson(byName[n].id, true); else if(iByName[n]) showInst(iByName[n].id, true); }; });
+}
 function trivHTML(e){
   var ts = e.trivia||[]; if(!ts.length) return '';
   return '<div class="sec">雑学（へぇ〜）</div><ul class="trv">'+ts.map(function(t){ return '<li>'+esc(t.f)+'</li>'; }).join('')+'</ul>';
@@ -1651,8 +1750,10 @@ function drawCard(){
   if(!p){ c.innerHTML = '<div class="empty">左の年表か一覧から、'+esc(DM.pl)+'を選んでください。<br>例：'+esc(people.slice(0,3).map(function(x){return x.name;}).join('、'))+'</div>'; return; }
   var h = '<div><span class="tag" style="background:'+eraColor(p.era)+'">'+esc(p.era)+'</span><span class="hint">'+life(p)+(p.died?'年':'現在')+' ・ '+esc(p.country||'')+'</span></div>'+
     '<h3>'+avatar(p)+esc(p.name)+'</h3><div class="sub">'+esc(p.full||'')+(p.en?' / '+esc(p.en):'')+'</div><div class="tagline">'+esc(p.tagline)+'</div>';
+  h += whyHTML(p, 'なぜ重要か');
   h += '<div class="sec">'+esc(DM.wl)+'</div><ul class="works">'+(p.works||[]).map(function(w){ return '<li><b>'+esc(w.t)+'</b>'+(w.n?' <span>— '+esc(w.n)+'</span>':'')+'</li>'; }).join('')+'</ul>';
   if((p.tlw||[]).length) h += '<div class="sec">作品の年表（発表年）</div><ol class="tlw">'+p.tlw.slice().sort(function(a,b){ return a.y-b.y; }).map(function(w){ return '<li><b>'+yr(w.y)+'</b>'+esc(w.t)+(w.n?' <span>— '+esc(w.n)+'</span>':'')+'</li>'; }).join('')+'</ol>';
+  h += pathHTML(p);
   h += motifFigures(p.id);
   h += figsHTML(p);
   h += '<div class="sec">逸話</div><ul class="anec">'+(p.anecdotes||[]).map(function(a){ return '<li>'+esc(a)+'</li>'; }).join('')+'</ul>';
@@ -1688,8 +1789,10 @@ function drawICard(){
   var h = '<div><span class="tag" style="background:'+KIND_COLOR.inst+'">'+esc(x.category)+'</span><span class="hint">'+esc(x.when||'')+(x.where?' ・ '+esc(x.where):'')+'</span></div>'+
     '<h3>'+esc(x.name)+'</h3><div class="sub">'+esc(x.full||'')+(x.en?' / '+esc(x.en):'')+'</div><div class="tagline">'+esc(x.tagline)+'</div>'+(DM.id==='hana'?ktHTML(x):'')+instFigure(x.id)+figsHTML(x);
   if(DM.id!=='hana') h += ktHTML(x);
+  h += whyHTML(x, '背景と意義');
   if((x.facts||[]).length) h += '<div class="sec">しくみと歴史</div>'+li(x.facts);
   if((x.famous||[]).length) h += '<div class="sec">代表例・使い手・事例</div>'+li(x.famous);
+  h += cmpHTML(x);
   h += '<div class="sec">逸話</div><ul class="anec">'+(x.anecdotes||[]).map(function(a){ return '<li>'+esc(a)+'</li>'; }).join('')+'</ul>';
   h += trivHTML(x);
   var cs = (iComp[x.id]||[]).map(function(id){return byId[id];});
@@ -1865,6 +1968,7 @@ function answer(i){
 }
 
 loadDomain('music');
+if(hasIntro()) S.view = 'intro';
 render();
 })();
 
