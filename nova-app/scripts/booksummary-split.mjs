@@ -54,7 +54,7 @@ const LAZY_READERS = {
 const PROVIDED = [...INDEXED, ...Object.keys(LAZY_READERS)];
 // 本の項目のうち、本を開いたとき（と全文検索）にだけ使うもの。索引には入れず、本文のファイルに入れる
 const BODY_FIELDS = ["oneLiner", "overview", "points", "takeaway", "notes", "figs", "concepts", "diagram",
-  "srcNote", "url", "publisher", "format", "pages", "price", "asin", "refUnmentioned", "shelf"];
+  "url", "publisher", "format", "pages", "price", "asin", "refUnmentioned", "shelf"];
 // BODY_FIELDS と同じ名前のプロパティを読んでよい関数。本を開いたあとにだけ呼ばれるか、本の以外のもの
 // （テーマ総括・出典の総括の points など）を読む関数
 const BODY_READERS = [

@@ -8431,22 +8431,34 @@ function sortSelectHTML(listId){
     '<option value="rating">★評価が高い順</option>' +
     '<option value="unread">未読を先に</option>' +
     '<option value="read">既読を先に</option>' +
-    '<option value="year">刊行が新しい順</option>' +
-    '<option value="year_asc">刊行が古い順</option>' +
+    '<option value="new">新しい順</option>' +
+    '<option value="old">古い順</option>' +
     '</select>';
+}
+/* 記事・動画（YouTube・note・Instagram）の公開日。本は日付を持たないので空 */
+function pubDate(b){
+  const src = ((b.srcPaths || [])[0] || [])[0];
+  if(src !== 'yt' && src !== 'note' && src !== 'ig') return '';
+  const m = /\d{4}-\d{2}-\d{2}/.exec(b.srcNote || '');
+  return m ? m[0] : '';
 }
 function sortRows(container, mode){
   if(!container) return;
   const rows = Array.prototype.slice.call(container.querySelectorAll('.index-row'));
   const ord = r => parseInt(r.dataset.order || '0', 10);
-  const yr = r => { const e = BOOK_INDEX[r.dataset.bookId]; return e ? (parseInt((e.book.year || '').replace(/\D/g, ''), 10) || 0) : 0; };
+  /* 公開日。無ければ刊行年（同じ年の記事より前の扱い）。どちらも無いものは末尾に置く */
+  const when = r => { const e = BOOK_INDEX[r.dataset.bookId]; return e ? (pubDate(e.book) || String(e.book.year || '').replace(/\D/g, '').slice(0, 4)) : ''; };
   rows.sort((a, b) => {
     const ia = a.dataset.bookId, ib = b.dataset.bookId;
     if(mode === 'rating'){ const d = getRating(ib) - getRating(ia); if(d) return d; return ord(a) - ord(b); }
     if(mode === 'unread'){ const d = (isChecked(ia)?1:0) - (isChecked(ib)?1:0); if(d) return d; return ord(a) - ord(b); }
     if(mode === 'read'){ const d = (isChecked(ib)?1:0) - (isChecked(ia)?1:0); if(d) return d; return ord(a) - ord(b); }
-    if(mode === 'year'){ const d = yr(b) - yr(a); if(d) return d; return ord(a) - ord(b); }
-    if(mode === 'year_asc'){ const ya = yr(a) || 9999, yb = yr(b) || 9999; if(ya !== yb) return ya - yb; return ord(a) - ord(b); }
+    if(mode === 'new' || mode === 'old'){
+      const da = when(a), db = when(b);
+      if(da === db) return ord(a) - ord(b);
+      if(!da || !db) return da ? -1 : 1;
+      return (da < db ? -1 : 1) * (mode === 'old' ? 1 : -1);
+    }
     return ord(a) - ord(b);
   });
   rows.forEach(r => container.appendChild(r));
@@ -8608,6 +8620,7 @@ function openThemeGroup(path, i){
     <p class="detail-sub">${trail.join(' › ')} ・ ${g.books.length} ${unitFor(path)}</p>
     ${themeNoteHTML(path, g.key)}
     <div class="index-header-eyebrow"><span>INDEX</span></div>
+    ${g.books.length > 1 ? `<div class="list-controls"><span class="lc-label">並べ替え</span>${sortSelectHTML('list-'+viewId)}</div>` : ''}
     <div class="index-list" id="list-${viewId}"></div>
     ${backBtnBottomHTML(node ? node.title : 'SOURCES')}
   `;
@@ -8792,7 +8805,7 @@ function bookRowHTML(book, color){
       <p class="row-title">${book.title}<span class="row-memo ${hasMemo(book.id)?'on':''}" title="メモあり">✎</span></p>
       <p class="row-sub">${book.kind === 'theme' ? 'テーマ解説回' + (hasVal(book.author) ? ' ・ ' + book.author : '') : (hasVal(book.author) ? book.author : '')}</p>
     </div>
-    <span class="row-meta filled">${book.year || ''}</span>
+    <span class="row-meta filled">${pubDate(book) || book.year || ''}</span>
     <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
   `;
 }
@@ -9059,8 +9072,8 @@ function openCategory(cat, color){
             <option value="rating">★評価が高い順</option>
             <option value="unread">未読を先に</option>
             <option value="read">既読を先に</option>
-            <option value="year">刊行が新しい順</option>
-            <option value="year_asc">刊行が古い順</option>
+            <option value="new">新しい順</option>
+            <option value="old">古い順</option>
           </select>
           <div class="cat-filter" role="group" aria-label="既読フィルタ">
             <button class="catf-btn active" data-filter="all" onclick="setCatFilter('${viewId}', this)">すべて</button>
