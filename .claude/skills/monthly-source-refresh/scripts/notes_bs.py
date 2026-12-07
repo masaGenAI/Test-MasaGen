@@ -87,7 +87,7 @@ def check(batch, lines, src_dir=None, since=None):
         # 長さ：同じアカウントの既存記事の実測（5〜95%点を少し広げた範囲）
         mine = [x for x in old if acct_of(x) == acct] or old
         for name, val, vals in [("oneLiner", len(b["oneLiner"]), [len(x.get("oneLiner", "")) for x in mine]),
-                                ("overview", len(b["overview"]), [len(x.get("overview", "")) for x in mine]),
+                                ("overview", len(b["overview"]), [len(x["overview"]) for x in mine if x.get("overview")]),
                                 ("takeaway", len(b["takeaway"]), [len(x.get("takeaway", "")) for x in mine]),
                                 ("要点の数", len(b["points"]), [len(x.get("points", [])) for x in mine])]:
             r = band(vals, floor=1)
