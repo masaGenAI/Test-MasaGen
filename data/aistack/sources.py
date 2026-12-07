@@ -1,4 +1,4 @@
-# AIスタック図解・クイズの出典台帳（2026-12-01 に本文で確認した事実だけを載せる）
+# AIスタック図解・クイズの出典台帳（2026-12-01・02 と 2026-12-07 に本文で確認した事実だけを載せる）
 # status: "verified"（一次情報の本文で確認） / "verified-secondary"（一次情報を引用した報道で確認）
 #         / "unfetched"（サイトが取得を拒否。標準番号など変わらない事実のみに使う）
 SOURCES = {
@@ -95,10 +95,13 @@ SOURCES = {
                "SaaS→PaaS→IaaSの順に顧客の責任が増える", "データ・ID・アクセス管理・利用ポリシーと行為の説明責任は常に顧客",
                "信頼境界：利用者→エージェント→ツール→他のエージェント"]),
     "aiguide": dict(
-        name=["総務省・経済産業省「AI事業者ガイドライン（第1.1版）」", "MIC & METI, AI Guidelines for Business (v1.1)"],
-        date="2025-03-28", url="https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/pdf/20250328_1.pdf", status="verified",
+        name=["総務省・経済産業省「AI事業者ガイドライン（第1.2版）」", "MIC & METI, AI Guidelines for Business (v1.2)"],
+        date="2026-03-31", url="https://www.soumu.go.jp/main_content/001064279.pdf",
+        url2="https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20260331_report.html", status="verified",
+        # 2026-12-01 は第1.1版（2025-03-28）で確認。2026-12-07 に第1.2版の本編で、下の4つの事実が同じであることを確かめ直した
         facts=["AI開発者・AI提供者・AI利用者の3主体", "AI利用者＝事業活動においてAIシステム・サービスを利用する事業者",
-               "業務外利用者＝事業活動以外でAIを利用する者、または便益を受け損失を被りうる者", "1つの事業者が複数の役割を兼ねうる"]),
+               "業務外利用者＝事業活動以外でAIを利用する者、または便益を受け損失を被りうる者", "1つの事業者が複数の役割を兼ねうる",
+               "第1.2版は2026年3月31日に総務省・経済産業省が公表（第1.1版は2025年3月28日）"]),
     "nist_rmf": dict(
         name=["NIST AI Risk Management Framework", "NIST AI Risk Management Framework"],
         date="2023-01-26", url="https://www.nist.gov/itl/ai-risk-management-framework", status="verified",
@@ -160,6 +163,94 @@ SOURCES = {
         name=["Accenture 2026会計年度第1四半期決算（SEC 8-K）", "Accenture Q1 FY2026 results (SEC 8-K)"],
         date="2025-12-18", url="https://www.sec.gov/Archives/edgar/data/1467373/000146737325000221/q1fy26earnings8-kexhibit.htm",
         status="verified", facts=["Advanced AIの新規受注22億ドル（2025年11月30日終了の四半期）"]),
+    # ---- 2026-12-07 追加：利用者の資料「AIビジネスの構造と利益プールの偏在（詳細版）」の照合で、出典の本文で確かめた事実 ----
+    "iea26": dict(
+        name=["IEA「Key Questions on Energy and AI」", "IEA, \"Key Questions on Energy and AI\""],
+        date="2026-04", url="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+        status="verified-secondary",
+        note="iea.org はボット確認（403）で本文を開けず、検索エンジンに載ったIEAの要旨の本文で確認（2026-12-07）：'doubling from 485 TWh in 2025 to 950 TWh in 2030'",
+        facts=["データセンター電力 2025年約485TWh→2030年約950TWh（約2倍）"]),
+    "epoch26b": dict(
+        name=["Epoch AI「The plunging price of thought」", "Epoch AI, \"The plunging price of thought\""],
+        date="2026-09-22", url="https://epoch.ai/publications/the-plunging-price-of-thought", status="verified",
+        facts=["一定の性能を得る費用は2023年以降、四半期あたり約47%下がった（年13分の1）",
+               "対象は数学・自然科学・ゲームの5つのベンチマークで、一定の性能に達する費用（トークン単価ではない）",
+               "数学は四半期50〜52%、ゲーム系のパズルは39〜43%の低下"]),
+    "tsmc_q3_26": dict(
+        name=["TSMC 2026年第3四半期決算（SEC 6-K）", "TSMC Q3 2026 results (SEC 6-K)"],
+        date="2026-10-15", url="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+        status="verified",
+        facts=["2026年第3四半期の売上467.2億ドル（前年比+41.2%）", "粗利率66.4%・営業利益率58.7%・純利益率51.1%",
+               "2nmがウエハー売上の8%、3nmが33%"]),
+    "skh_q3_26": dict(
+        name=["SK hynix 2026年第3四半期決算", "SK hynix Q3 2026 results"],
+        date="2026-10", url="https://news.skhynix.com/q3-2026-business-results/",
+        url2="https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil",
+        status="verified",
+        note="会社のニュースルームの本文（'operating margin of 80 percent'）で照合役が確認（2026-12-07）。売上104.6兆ウォン・営業利益83.3兆ウォンから計算すると79.7%",
+        facts=["2026年第3四半期（7〜9月）の営業利益率80%（売上104.6兆ウォン・営業利益83.3兆ウォン）"]),
+    "avgo_q3fy26": dict(
+        name=["Broadcom 2026年度第3四半期決算（SEC 8-K）", "Broadcom Q3 FY2026 results (SEC 8-K)"],
+        date="2026-09-02", url="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+        status="verified",
+        facts=["AI半導体売上167億ドル（前年比+221%、前四半期比+54%）、2026年8月2日終了の四半期",
+               "第4四半期のAI半導体売上見通し217億ドル（前年比+236%）"]),
+    "amzn_q3_26": dict(
+        name=["Amazon 2026年第3四半期 四半期報告書（SEC 10-Q）", "Amazon Q3 2026 Form 10-Q"],
+        date="2026-10-30", url="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        status="verified",
+        facts=["AWSの売上459.84億ドル・営業利益177.73億ドル（営業利益率38.7%、2026年7〜9月）",
+               "1年超の契約で未計上の約束は約5,780億ドル（2026年9月30日、Amazon全体、加重平均の残存期間6.1年）"]),
+    "goog_q3_26": dict(
+        name=["Alphabet 2026年第3四半期決算（SEC 8-K・10-Q）", "Alphabet Q3 2026 results (SEC 8-K, 10-Q)"],
+        date="2026-10-29", url="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+        url2="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm", status="verified",
+        facts=["Google Cloudの売上307.09億ドル・営業利益111.21億ドル（営業利益率36.2%、2026年7〜9月）",
+               "前年同期のGoogle Cloudは売上151.57億ドル・営業利益35.94億ドル（23.7%）",
+               "受注残（revenue backlog）5,677億ドル、うちGoogle Cloud 5,608億ドル（2026年9月30日）"]),
+    "msft_q1fy27": dict(
+        name=["Microsoft 2027年度第1四半期 四半期報告書（SEC 10-Q）", "Microsoft Q1 FY2027 Form 10-Q"],
+        date="2026-10-28", url="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        status="verified",
+        facts=["商業部分の残存履行義務6,770億ドル（2026年9月30日、加重平均の期間約2.3年）",
+               "残存履行義務の約30%を12か月以内に売上として計上する見込み"]),
+    "orcl_q1fy27": dict(
+        name=["Oracle 2027年度第1四半期決算（SEC 8-K）", "Oracle Q1 FY2027 results (SEC 8-K)"],
+        date="2026-09-10", url="https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+        status="verified",
+        facts=["残存履行義務（RPO）6,640億ドル（前年比+2,090億ドル、2026年8月31日）", "OCI（IaaS）売上74億ドル（前年比+121%）"]),
+    "crwv_q3_26": dict(
+        name=["CoreWeave 2026年第3四半期 四半期報告書（SEC 10-Q）", "CoreWeave Q3 2026 Form 10-Q"],
+        date="2026-11-12", url="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+        status="verified",
+        facts=["2026年7〜9月の売上の約30%と約24%が上位2社（ほかに10%以上の顧客なし）"]),
+    "srv_life": dict(
+        name=["各社のSEC提出書類：サーバー・ネットワーク機器の耐用年数", "Company SEC filings: useful lives of servers and network equipment"],
+        date="2026", url="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K",
+        urls={"Amazon 10-K（2025年度）": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-K",
+              "Alphabet 10-K（2025年度）": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-K",
+              "Meta 10-K（2025年度）": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-K",
+              "Microsoft 10-K（2025年度）": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-K",
+              "CoreWeave 10-K（2025年度）": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-K",
+              "Oracle 10-Q（2026年8月31日）": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"},
+        status="verified",
+        facts=["Amazon：2025年1月1日から一部のサーバー・ネットワーク機器を6年から5年に短縮（AI・機械学習の技術進歩が速いため）",
+               "Meta：2025年1月から大半のサーバー・ネットワーク資産を5.5年に延長（2025年の減価償却費29.2億ドル減）",
+               "Alphabet：サーバー・ネットワーク機器は通常6年", "Microsoft：サーバー・ネットワーク機器は2〜6年",
+               "CoreWeave：データセンターの計算機器を2023年1月に5年から6年へ", "Oracle：主にサーバー・ネットワーク機器で、見積耐用年数6年"]),
+    "anth_424b4": dict(
+        name=["Anthropic 目論見書（SEC 424B4、2026年11月18日付）", "Anthropic prospectus (SEC 424B4, dated 18 Nov 2026)"],
+        date="2026-11-18", url="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+        status="verified",
+        facts=["売上 2024年3.86億ドル・2025年45.85億ドル・2026年1〜9月332.42億ドル（前年同期25.45億ドル）",
+               "2026年1〜9月の売上原価48.12億ドル。売上原価のほぼ全てが顧客向けの処理の計算・インフラ費",
+               "研究開発費（2026年1〜9月192.40億ドル）は主にモデル開発・研究・社内利用の計算・インフラ費",
+               "計算・インフラ費の総額は2026年1〜9月188.08億ドル（売上の57%）", "2026年1〜9月の営業損失12.60億ドル",
+               "会社は粗利率を開示していない。（売上−売上原価）÷売上＝85.5%は本タブの計算"]),
+    "eu_omnibus": dict(
+        name=["欧州委員会「AI Omnibus enters into force」", "European Commission, \"AI Omnibus enters into force\""],
+        date="2026-07-27", url="https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force", status="verified",
+        facts=["高リスクAI（附属書III）の規則は2027年12月2日から適用", "製品に組み込まれた高リスクAI（附属書I）の規則は2028年8月2日から適用"]),
 }
 
 # 300問化で一次資料の本文から追加で確かめた事実（2026-12-02）

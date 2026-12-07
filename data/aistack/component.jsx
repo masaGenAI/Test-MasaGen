@@ -129,7 +129,7 @@ function AiStackDetail({ en, item, lens }) {
           <div key={i} style={{ borderLeft: `2px solid ${C.line}`, paddingLeft: 9 }}>
             <div style={{ fontSize: 11.5, color: C.muted }}>{L(f.k)}</div>
             <div style={{ fontSize: 14, fontWeight: 800, color: C.text }}>{L(f.v)}</div>
-            <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.6 }}><AiStackTypeBadge t={f.t} en={en} />{L(f.p)}{" · "}<AiStackSrc id={f.s} en={en} /></div>
+            <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.6 }}><AiStackTypeBadge t={f.t} en={en} />{L(f.p)}{" · "}{[].concat(f.s).map((id, j) => <span key={id}>{j ? (en ? "; " : "・") : null}<AiStackSrc id={id} en={en} /></span>)}</div>
           </div>
         ))}
       </div>
@@ -325,7 +325,7 @@ function TabAiStack() {
         <ol style={{ margin: 0, paddingLeft: 20, fontSize: 13, lineHeight: 1.85 }}>
           {AISTACK_LEAD.map((x, i) => <li key={i}>{L(x)}</li>)}
         </ol>
-        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked on 1–2 Dec 2026: most against the source text, some only via press reports or by standard number (marked on each line and in the source list). Each line states its definition and period." : "数値は2026年12月1〜2日に確認。多くは出典の本文で、一部は報道経由・規格番号のみ（各行と出典一覧に明記）。各行に定義と期間を明記。"}</div>
+        <div style={{ fontSize: 11, color: C.dim, marginTop: 6 }}>{en ? "Figures checked on 1–2 and 7 Dec 2026: most against the source text, some only via press reports or by standard number (marked on each line and in the source list). Each line states its definition and period." : "数値は2026年12月1〜2日・7日に確認。多くは出典の本文で、一部は報道経由・規格番号のみ（各行と出典一覧に明記）。各行に定義と期間を明記。"}</div>
       </Card>
 
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 12 }} role="tablist" aria-label={en ? "Views" : "表示"}>
@@ -392,7 +392,7 @@ function TabAiStack() {
                 introEn={`Comprehension questions across ${AISTACK_DOMAINS.length} AI-stack themes; explanations of figures name the source and date. `} />
             : <GovExam en={en} bank={AISTACK_BANK} />}
         </FoldSection>
-        <FoldSection id="aistack-sources" title={en ? "Sources (checked 1–2 Dec 2026)" : "出典（2026年12月1〜2日に確認）"} color={C.muted} meta={en ? `${srcIds.length} sources` : `${srcIds.length}件`}>
+        <FoldSection id="aistack-sources" title={en ? "Sources (checked 1–2 and 7 Dec 2026)" : "出典（2026年12月1〜2日・7日に確認）"} color={C.muted} meta={en ? `${srcIds.length} sources` : `${srcIds.length}件`}>
           <ol style={{ margin: "8px 0 14px", paddingLeft: 22, fontSize: 12, lineHeight: 1.9 }}>
             {srcIds.map((id) => (
               <li key={id}><AiStackSrc id={id} en={en} /> <span style={{ color: C.dim, fontSize: 11 }}>— {L(AISTACK_STATUS[AISTACK_SRC[id].st] || ["", ""])}</span></li>
