@@ -106,7 +106,8 @@ def main():
                         ps = e["path"]; ys = [x.get("y") for x in ps]
                         need(3 <= len(ps) <= 7, f"{w}: path が {len(ps)}個（3〜7）")
                         need(all(isinstance(y, int) for y in ys) and len(set(ys)) == len(ys), f"{w}: path の年が整数でないか重複")
-                        hi = e.get("died") or 2026
+                        # 没年が無い人（存命、または古代で没年不詳）は、生年から110年までを生涯とみなす（死後の出来事を生涯の節目に入れない）
+                        hi = e.get("died") or min(2026, e["born"] + 110)
                         need(all(isinstance(y, int) and e["born"] <= y <= hi for y in ys), f"{w}: path の年が生没年（{e['born']}〜{hi}）の外")
                         need(all(1 <= L(x.get("t")) <= 26 for x in ps), f"{w}: path の t は26字まで")
                 else:
