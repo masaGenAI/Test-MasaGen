@@ -1,6 +1,6 @@
 ---
 name: liberal-arts-authoring
-description: Liberal Arts Hub（nova-app/public/liberal-arts.html の LA_DATA）の人物・項目・入門・図解・雑学を追加・書き足し・検査するときと、名言コレクション（スポーツ選手・アニメの名言。nova-app/public/liberal-arts-quotes.js）を作り直すときの手順と道具。「リベラルアーツに人物を足して」「入門を書いて」「図解を増やして」「解説を厚く」「名言を集めて」などの依頼では必ずこのスキルを使う。
+description: Liberal Arts Hub（nova-app/public/liberal-arts.html の LA_DATA）の人物・項目・入門・図解・雑学を追加・書き足し・検査するときと、名言コレクション（スポーツ選手・アニメ・ビジネスの名言。nova-app/public/liberal-arts-quotes.js）を足す・作り直すときの手順と道具。「リベラルアーツに人物を足して」「入門を書いて」「図解を増やして」「解説を厚く」「名言を集めて」などの依頼では必ずこのスキルを使う。
 ---
 
 # Liberal Arts Hub の原稿の追加・書き足し
@@ -33,10 +33,14 @@ description: Liberal Arts Hub（nova-app/public/liberal-arts.html の LA_DATA）
 概説書・百科事典に広く載っている定説だけを書く。年・数値・帰属は書き手と別の検算役が二重に確かめ、確かめられない細部は書かない。
 真偽が定まらない逸話は「〜と伝わる」と書く（画面の注記どおり）。
 
-## 名言コレクション（スポーツ選手・アニメ）
-- 材料は Book-Summary に取り込み済みの YouTube・Instagram の要約（`booksummaryhub.html` の YT_BOOKS・IG_BOOKS）。言葉は要約にある文字列をそのまま使い、発言者が明記されたものだけ。出典ごとに照合してから入れる。
-- `liberal-arts-quotes.js` は Book-Summary 由来なので**公開版に入れない**（`vite.config.js` の PUBLIC_DROP。`docs/publication-scope.md`）。ポータル側（`src/parts/75-liberal-arts.jsx`）が読み込み、無ければ名言の画面は出ない。
-- 2026-12-07 時点：82件（スポーツ80・アニメ・漫画2）。フォロー中の出典にアニメの台詞はほとんど無い（作品名が例えに出るだけ）。
+## 名言コレクション（スポーツ選手・アニメ・ビジネス）
+- `kind` は sports・anime・business。画面は 名言・格言 › 名言コレクション。種類・競技（作品・分類）・テーマで絞り込める。
+- はじめの82件は Book-Summary に取り込み済みの YouTube・Instagram の要約（`booksummaryhub.html` の YT_BOOKS・IG_BOOKS）から、要約にある文字列をそのまま使ったもの（出典はその要約）。
+- それ以外は、広く知られた言葉を WebSearch で「言葉・話者（作品）が同じ結果に出る」ことを確かめて足したもの（src の id は "web"、url は確かめたページ）。別の検算役が出典のページを開いて再確認する。ページが開けない（ネットワークの許可が無い）ときは、検算役が自分の知識で言葉・話者を確かめられたものだけ残し、確かめられないものは入れずに取っておく。
+- 他人の言葉が有名人の言葉として広まった俗説は入れない（例：ジョブズ「ハングリーであれ」、ディズニー「夢見ることができれば」、フォード「できると思えばできる」、サンドバーグ「完璧を目指すより終わらせろ」）。
+- WebSearch は1ターン200回までで、3人で分けると足りなくなる。多く足すときはターンを分ける。
+- `liberal-arts-quotes.js` は Book-Summary 由来の分を含むので**公開版に入れない**（`vite.config.js` の PUBLIC_DROP。`docs/publication-scope.md`）。ポータル側（`src/parts/75-liberal-arts.jsx`）が読み込み、無ければ名言の画面は出ない。
+- 2026-12-07 時点：281件（スポーツ114・アニメ・漫画75・ビジネス92）。見送り：スポーツ30件（Number Web 出典で、言葉をページで確かめられなかったもの。number.bunshun.jp を開ける環境で集め直す）。
 
 ## 確認
 `check_la.py --quotes` 問題0 → `render_check.mjs` 描けない0 → `npm run build`・`build:public` → smoke・stale_scan。

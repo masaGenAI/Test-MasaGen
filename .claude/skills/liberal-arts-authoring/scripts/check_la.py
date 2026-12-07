@@ -21,7 +21,7 @@ FIG_REQ = {"pyramid": ["levels"], "flow": ["steps"], "cycle": ["steps"], "venn":
            "stars": ["points"], "flower": ["shape"], "garden": ["items"], "drink": ["items"], "sky": ["items"], "icon": ["items"]}
 EXPLAIN = {"pyramid", "flow", "cycle", "venn", "tree", "axes", "matrix", "layers", "rings", "bars", "table", "timeline", "numline"}
 PAD = [re.compile(x) for x in ["と考えられる", "(?<!ちら)とも言える", "なお、", "言うまでもなく", "ではないだろうか"]]
-OK_CHARS = set("杮")  # cp932 に無いが正しい日本語の字（杮落とし）
+OK_CHARS = set("杮嬴")  # cp932 に無いが正しい日本語の字（杮落とし、嬴政＝秦の始皇帝・『キングダム』）
 bad = []
 
 
