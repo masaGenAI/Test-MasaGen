@@ -40,7 +40,7 @@ description: Liberal Arts Hub（nova-app/public/liberal-arts.html の LA_DATA）
 - 他人の言葉が有名人の言葉として広まった俗説は入れない（例：ジョブズ「ハングリーであれ」、ディズニー「夢見ることができれば」、フォード「できると思えばできる」、サンドバーグ「完璧を目指すより終わらせろ」）。
 - WebSearch は1ターン200回までで、3人で分けると足りなくなる。多く足すときはターンを分ける。
 - `liberal-arts-quotes.js` は Book-Summary 由来の分を含むので**公開版に入れない**（`vite.config.js` の PUBLIC_DROP。`docs/publication-scope.md`）。ポータル側（`src/parts/75-liberal-arts.jsx`）が読み込み、無ければ名言の画面は出ない。
-- 2026-12-07 時点：281件（スポーツ114・アニメ・漫画75・ビジネス92）。見送り：スポーツ30件（Number Web 出典で、言葉をページで確かめられなかったもの。number.bunshun.jp を開ける環境で集め直す）。
+- 2026-12-07 時点：377件（スポーツ159・アニメ・漫画91・ビジネス127）。2回に分けて集めた（1回目199件・2回目96件）。2回目のアニメは56件中40件を、検算役が言葉を確かめられず外した（出典サイトが作業環境から開けないため）。見送り：スポーツ30件（Number Web 出典で、言葉をページで確かめられなかったもの。number.bunshun.jp を開ける環境で集め直す）。
 
 ## 確認
 `check_la.py --quotes` 問題0 → `render_check.mjs` 描けない0 → `npm run build`・`build:public` → smoke・stale_scan。
