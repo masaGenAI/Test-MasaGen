@@ -57,6 +57,8 @@ RULES = [
     ("flierの冊数", r"(\d[\d,]*)\s*冊(?:（1冊=1タスク）)", "Book.flier", None),
     ("YouTubeの件数", r"YouTube\s*(\d[\d,]*)\s*件", "Book.youtube", None),
     ("noteの件数", r"note\s*(\d[\d,]*)\s*件", "Book.note", None),
+    ("Kindleの冊数", r"Kindle\s*(\d[\d,]*)\s*冊", "Book.kindle", None),
+    ("Instagramの件数", r"Instagram\s*(\d[\d,]*)\s*件", "Book.instagram", None),
     # 「用語50個を説明できる」のような学習目標の個数は辞典の問題数ではないので外す（2026-12-05、Consulting Hub のスキル体系で誤検知）
     ("用語辞典の問題数", r"用語(?:辞典)?\s*(\d[\d,]*)(?![\d,]|\s*個)", "MCQS.glossary(用語：*)", r"用語辞典|用語\d"),
     ("技術道場の問題数", r"クイズ\s*[—-]?\s*全?\s*(\d[\d,]*)\s*問", "MCQS.total", r"技術道場|MCQS|qz_title"),
@@ -90,7 +92,7 @@ def is_data_line(line):
 
 
 # Book-Summary の出典を並べて書いている箇所（ポータルのタグなど）が、実在する出典を全部挙げているか。
-SOURCE_WORDS = {"flier": "flier", "kindle": "Kindle", "yt": "YouTube", "note": "note"}
+SOURCE_WORDS = {"flier": "flier", "kindle": "Kindle", "yt": "YouTube", "note": "note", "ig": "Instagram"}
 
 
 def source_list_gaps(line):

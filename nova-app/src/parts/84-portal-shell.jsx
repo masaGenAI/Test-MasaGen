@@ -191,16 +191,18 @@ function IconMemo({ color, size }) {
 }
 
 // 目次タグの数字は各ハブの実データから数える。手書きのタグは、
-// Book-Summary に YouTube・note を足しても「flier・Kindle・YouTube」のままだった。
+// Book-Summary に出典を足しても出典名と件数が古いまま残った。
 let __novaStats = null;
 const novaStats = () => {
   if (__novaStats) return __novaStats;
   const hs = __NOVA_HUB_STATS__;
   const sum = (rows) => rows.reduce((a, r) => a + r.qn, 0);
+  const fin = FinanceHubModule.MQ_SECTIONS || [];
   __novaStats = {
-    books: hs.books, yt: hs.yt, note: hs.note, flier: hs.flier, listOnly: hs.listOnly,
-    mega: sum(BOOTCAMP_QUEST.mega), cons: sum(BOOTCAMP_QUEST.cons),
+    books: hs.books, yt: hs.yt, note: hs.note, ig: hs.ig || 0, kindle: hs.kindle || 0, flier: hs.flier, listOnly: hs.listOnly,
+    mega: sum(BOOTCAMP_QUEST.mega), cons: sum(BOOTCAMP_QUEST.cons), consDomains: ConsultingHubModule.MASTERY_COUNTS.domains.length,
     tabs: MegaTechHubModule.TAB_COUNT, ling: LinguisticsHubModule.FIELD_STATS,
+    fin: { sections: fin.length, fields: fin.reduce((a, g) => a + g.items.length, 0) },
     la: hs.la,
   };
   return __novaStats;

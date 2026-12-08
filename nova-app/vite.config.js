@@ -30,9 +30,14 @@ function hubStats() {
   const la = read("./public/liberal-arts.html");
   const cnt = (s, needle) => { let n = 0, i = s.indexOf(needle); while (i >= 0) { n++; i = s.indexOf(needle, i + needle.length); } return n; };
   const flierPart = h.slice(h.indexOf("const DATA = ["), h.indexOf("const THEME_SYNTHESIS"));
+  const kStart = h.indexOf("const KINDLE_BOOKS = [");
+  const kindlePart = kStart < 0 ? "" : h.slice(kStart, h.indexOf("\n];", kStart));
   return {
     books: cnt(h, '"oneLiner":'), yt: cnt(h, '{"id":"yt_'), note: cnt(h, '{"id":"note_'),
+    ig: (h.match(/\{"id": ?"ig_/g) || []).length, // IG_BOOKS は「"id": "ig_…」と空白入りで書かれている
     flier: (flierPart.match(/"oneLiner":/g) || []).length, listOnly: cnt(h, '"listOnly":true'),
+    // Kindle：要約のある本（Kindle for Web）。Kindle for apps の本は一覧だけ（listOnly）なので数えない
+    kindle: (kindlePart.match(/"oneLiner":/g) || []).length,
     la: { people: (la.match(/"born":\d+/g) || []).length, inst: (la.match(/"people":\[/g) || []).length, trivia: (la.match(/"f":"/g) || []).length, domains: (la.match(/"ready":(true|false)/g) || []).length,
       // Mastery Track の自由選択トラック（OPT-LA）用：領域 [id, ja, en, group] とグループ [id, ja]
       doms: [...la.matchAll(/\{"id":"([a-z_]+)","ja":"([^"]+)","en":"([^"]+)","group":"([a-z]+)","ready":(?:true|false)/g)].map((m) => [m[1], m[2], m[3], m[4]]),
@@ -99,11 +104,13 @@ export default defineConfig(({ mode }) => {
           // 資格ごとのキット（Station_*）も別ファイルにし、開いた資格のものだけ読み込む。CLF・SAA はハブの一覧・ポータルが中身
           // （WEAK_TABLE・GLOSSARY）を読むので切り出さない
           nested: { match: "^Station_", skip: ["Station_CLF", "Station_SAA"], minBytes: 100 * 1024, keyPrefix: "cert-" } },
-        // WEAK_KEYS：弱点レーダーが読む保存キーと見出し
-        { decl: "FinanceHubModule", key: "finance", name: "Finance Hub", values: ["WEAK_KEYS"], byLang: ["PORTAL_INDEX"] },
-        { decl: "ConsultingHubModule", key: "consulting", name: "Consulting Hub", values: [], byLang: ["PORTAL_INDEX"] },
-        // FIELD_STATS：目次タグの分類数・分野数（弱点レーダーの WEAK_TABLE は関数なので、記録があるときだけ novaHubReady で読み込んで使う）
-        { decl: "LinguisticsHubModule", key: "linguisticshub", name: "Linguistics Hub", values: ["FIELD_STATS"], byLang: ["PORTAL_INDEX"] },
+        // WEAK_KEYS：弱点レーダーが読む保存キーと見出し／MQ_SECTIONS：Mastery Track の自由選択トラックと目次タグ（セクション・分野の名前だけ）
+        { decl: "FinanceHubModule", key: "finance", name: "Finance Hub", values: ["WEAK_KEYS", "MQ_SECTIONS"], byLang: ["PORTAL_INDEX"] },
+        // MASTERY_COUNTS：Mastery Track の Consulting の行と目次タグの問題数（件数だけ）
+        { decl: "ConsultingHubModule", key: "consulting", name: "Consulting Hub", values: ["MASTERY_COUNTS"], byLang: ["PORTAL_INDEX"] },
+        // FIELD_STATS：目次タグの分類数・分野数／MQ_FIELDS：Mastery Track の自由選択トラック（分類・分野の名前だけ）
+        // （弱点レーダーの WEAK_TABLE は関数なので、記録があるときだけ novaHubReady で読み込んで使う）
+        { decl: "LinguisticsHubModule", key: "linguisticshub", name: "Linguistics Hub", values: ["FIELD_STATS", "MQ_FIELDS"], byLang: ["PORTAL_INDEX"] },
         { decl: "SideWorkHubModule", key: "sidework", name: "Side Work Hub", values: [], byLang: [] },
       ],
     }),

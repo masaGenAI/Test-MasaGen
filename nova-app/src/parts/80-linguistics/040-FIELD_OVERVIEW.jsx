@@ -3938,6 +3938,9 @@ function LinguisticsHub() {
 }
   // ポータルの目次タグに分野数を出すため。
   LinguisticsHub.FIELD_STATS = { cats: CATEGORIES.length, fields: CATEGORIES.reduce((a, c) => a + (c.fields || []).length, 0) };
+  // Mastery Track の自由選択トラック（OPT-LING）用：カテゴリ＝グループ、分野＝1タスク（知識表現の小項目は分野に含める）。
+  // チェックは通し番号（t0, t1, …）で保存されるので、分野を足すなら最後のカテゴリの末尾に足すと記録がずれない。
+  LinguisticsHub.MQ_FIELDS = CATEGORIES.map((c) => ({ g: [c.ja, c.en], items: (c.fields || []).map((f) => [f.ja, f.en]) }));
   // 弱点レーダー用：進捗（"分類:分野:問題id" = 正解済み、"wrong:分類:分野:問題id" = 間違えた）から分類ごとの解答数・正解数を数える
   LinguisticsHub.WEAK_TABLE = (prog) => {
     if (!prog || typeof prog !== "object") return [];

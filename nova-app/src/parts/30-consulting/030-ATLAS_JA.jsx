@@ -3797,6 +3797,14 @@ function ProgressTab({ lang, stats, resetAll, importAll, tt, t }) {
     </div>
   );
 }
+  // ポータルの Mastery Track・目次タグが問題数を実データから数えるための集計（件数だけ。ビルド時に計算して埋め込む：vite.config.js の values）。
+  //   domains: [{ id, ja, en, q: 応用クイズの問題数, lv: [Lv1〜Lv4 の問題数], glossary: 基礎暗記（用語辞典）の語数 }]
+  //   GLOSSARY・CONFUSE には空き要素（単独のカンマ）があるので、実要素だけを数える
+  ConsultingThinkingHub.MASTERY_COUNTS = {
+    applied: Q.length, glossary: GLOSSARY_N, confuse: CONFUSE.filter(Boolean).length, cases: CASES.filter(Boolean).length,
+    domains: DOMAINS.map((d) => ({ id: d.id, ja: d.ja, en: d.en, q: Q.filter((x) => x.d === d.id).length,
+      lv: [1, 2, 3, 4].map((l) => Q.filter((x) => x.d === d.id && x.lv === l).length), glossary: GLOSSARY.filter((g) => g && g.d === d.id).length })),
+  };
   // ポータルの横断検索に出すタブ
   ConsultingThinkingHub.PORTAL_INDEX = (en) => Object.entries(L.tabs).map(([k, v]) => ({ label: v[en ? "en" : "ja"], sub: en ? "Consulting Hub tab" : "Consulting Hub のタブ", hash: "consulting/" + k, extra: [v.ja, v.en].join(" ") }));
 

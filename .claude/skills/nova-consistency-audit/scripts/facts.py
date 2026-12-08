@@ -180,10 +180,17 @@ def main():
         note = b.count('{"id":"note_')
         ig = len(re.findall(r'\{"id": ?"ig_', b))  # IG_BOOKS は「"id": "ig_…」と空白入りで書かれている
         allb = b.count('"oneLiner":')
+        # flier は DATA（THEME_SYNTHESIS の前まで）、Kindle は KINDLE_BOOKS の要約がある本（アプリ専用の本は一覧だけで要約なし）。
+        # 以前は「全体−YouTube−note−Instagram」を flier としていて、Kindle の要約まで flier に数えていた（vite.config.js の hubStats と同じ数え方にそろえた）
+        fl = b[b.index("const DATA = ["):b.index("const THEME_SYNTHESIS")]
+        ks = b.find("const KINDLE_BOOKS = [")
+        kp = b[ks:b.index("\n];", ks)] if ks >= 0 else ""
         f["Book.youtube"] = yt
         f["Book.note"] = note
         f["Book.instagram"] = ig
-        f["Book.flier"] = allb - yt - note - ig
+        f["Book.flier"] = fl.count('"oneLiner":')
+        f["Book.kindle"] = kp.count('"oneLiner":')
+        f["Book.kindle_listonly"] = kp.count('"listOnly":true')
         f["Book.total"] = allb
         src = array_after(b, "const SOURCES = [")
         f["Book.sources"] = [re.match(r"\{\s*id:\s*['\"]([^'\"]+)", e).group(1) for e in src]

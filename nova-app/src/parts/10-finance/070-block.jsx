@@ -121,6 +121,10 @@
   // 弱点レーダー用：セクションごとのクイズの正誤（kb_<セクション>_progress_v1 = { 問題id: { picked, correct } }）の保存キーと見出し。
   // 関数ではなく素のデータにしておく（ビルドではこのハブを開いたときに読み込むので、ポータルが読むこの値はビルド時に計算して埋め込む）
   App.WEAK_KEYS = SECTIONS.map((x) => ({ key: "kb_" + x.id + "_progress_v1", label: [(x.no ? x.no + ". " : "") + (x.title ? x.title.ja : x.id), (x.no ? x.no + ". " : "") + (x.title ? x.title.en : x.id)] }));
+  // Mastery Track の自由選択トラック（OPT-FIN）用：セクション＝グループ、分野（domains）＝1タスク。素のデータだけを渡す
+  // （ビルドではこのハブを開いたときに読み込むので、ポータルが最初の描画で読むこの値はビルド時に計算して埋め込む。vite.config.js の values）。
+  // チェックは通し番号（t0, t1, …）で保存されるので、分野を足すならセクションの末尾・最後のセクションに足すと記録がずれない。
+  App.MQ_SECTIONS = SECTIONS.map((x) => ({ g: [x.title ? x.title.ja : x.id, x.title ? x.title.en : x.id], items: (x.domains || []).map((d) => [d.ja, d.en]) }));
   // ポータルの横断検索に出すセクション
   App.PORTAL_INDEX = (en) => SECTIONS.map((x) => ({ label: (x.no ? x.no + ". " : "") + (x.title ? x.title[en ? "en" : "ja"] : x.id), sub: (en ? "Finance · " : "Finance・") + (x.sub ? x.sub[en ? "en" : "ja"] : ""), hash: "finance/" + x.id, extra: x.title ? [x.title.ja, x.title.en, x.sub && x.sub.ja].join(" ") : "" }));
   return App;
