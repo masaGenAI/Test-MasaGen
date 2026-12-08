@@ -1013,7 +1013,7 @@ const BOOTCAMP_QUEST = {
     { id: "Q-M6", name: ["エージェント", "Agents"], ...mqRow("エージェント"), s: 2, e: 2, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 5 },
     { id: "Q-M7", name: ["アーキテクチャ", "Architecture"], ...mqRow("アーキテクチャ"), s: 2, e: 2, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
     { id: "Q-MCHKC", name: ["理解度チェック 基礎", "Comprehension check — Core"], qn: MQC.checkCore.n, s: 2, e: 3, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.checkCore) },
-    { id: "Q-MSTACK", name: ["AIスタック（層・責任分界・お金の流れ）", "AI stack (layers, responsibility, money flows)"], qn: MQC.aistack.n, s: 2, e: 3, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.aistack) },
+    { id: "Q-MSTACK", name: ["AIスタック", "AI stack"], qn: MQC.aistack.n, s: 2, e: 3, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.aistack) },
     { id: "Q-M8", name: ["基盤", "Infrastructure"], ...mqRow("基盤"), s: 3, e: 3, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 7 },
     { id: "Q-M9", name: ["AI駆動開発", "AI-Driven Dev"], ...mqRow("AI駆動開発"), s: 3, e: 3, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 8 },
     { id: "Q-M10", name: ["セキュリティ", "Security"], ...mqRow("セキュリティ"), s: 3, e: 4, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 9 },
