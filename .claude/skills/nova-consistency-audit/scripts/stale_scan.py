@@ -135,6 +135,25 @@ for h in HTML:
     if h.exists():
         rows += scan(h, h.name)
 
+# Mastery Track：TechHub の行（BOOTCAMP_QUEST の mega・practice）が並び順 MQ_TECH_ORDER に入っているか。
+# 入れ忘れた行は最後の PLAYBOOK の下に回り、利用者から見えにくくなる（2026-12 に AIスタックの行がそうなっていた）。
+def mastery_order_gaps(path):
+    src = path.read_text(encoding="utf-8")
+    try:
+        a, b = src.index("const BOOTCAMP_QUEST"), src.index("const MQ_TECH_ORDER")
+        c = src.index("const MQ_TECH_GROUPS", b)
+    except ValueError:
+        return []
+    seg, order_seg = src[a:b], src[b:c]
+    ids = re.findall(r'\{\s*id:\s*"(Q-M[A-Z0-9-]*)",\s*name:\s*\["([^"]*)"', seg) + re.findall(r'\{"id":\s*"(Q-P\d+)",\s*"name":\s*\["([^"]*)"', seg)
+    order = set(re.findall(r'"(Q-[A-Z0-9-]+)"', order_seg))
+    line_of = lambda i: src.count("\n", 0, src.index(f'"{i}"', a)) + 1
+    return [("MISMATCH", path.name, line_of(i), "Mastery Track の並び順の漏れ", f"{i} {n}", "MQ_TECH_ORDER に入れる", "")
+            for i, n in ids if i not in order]
+
+
+rows += mastery_order_gaps(JSX)
+
 show_review = "--review" in sys.argv
 order = {"MISMATCH": 0, "OK": 1, "REVIEW": 2}
 counts = {k: sum(1 for r in rows if r[0] == k) for k in order}

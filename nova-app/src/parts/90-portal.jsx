@@ -1105,7 +1105,7 @@ const optLeaves = (row) => row.tasks.reduce((a, g) => a.concat(g.items), []);
 // TechHub の行は週を割り当てず、TechHub のタブの並び（基礎 → AX実務 → 道場・リサーチ → AIフォーサイト → PLAYBOOK）で上から進める。
 // 各行の s/e は、¼刻みの記録（日数＝週数×7）を保つためだけに残している（バーの位置には使わない）。
 const MQ_TECH_ORDER = [
-  { g: ["基礎", "CORE"], ids: ["Q-P1", "Q-P10", "Q-MCHKC"] },
+  { g: ["基礎", "CORE"], ids: ["Q-P1", "Q-MSTACK", "Q-P10", "Q-MCHKC"] },   // TechHub の基礎タブの並び（戦略・論点・コンサル → AIスタック → 暗黙知 → ファクトブック → 理解度チェック）
   { g: ["AX実務", "AX PRACTICE"], ids: ["Q-P2", "Q-P11", "Q-P13", "Q-P18", "Q-P14", "Q-P16", "Q-MSLQ", "Q-P15", "Q-P3", "Q-P4", "Q-P5", "Q-P6", "Q-P20", "Q-MCHKA"] },
   { g: ["道場・リサーチ", "DOJO & RESEARCH"], ids: ["Q-M1", "Q-M2", "Q-M3", "Q-M4", "Q-M5", "Q-M6", "Q-M7", "Q-M8", "Q-M9", "Q-M10", "Q-M11", "Q-M12", "Q-M13", "Q-M14", "Q-MK", "Q-MDEV", "Q-MBANK", "Q-MARCH", "Q-MSAINT", "Q-MOTHER", "Q-MACAD", "Q-P24", "Q-P7", "Q-MGOV", "Q-MGOVS", "Q-P12", "Q-P19", "Q-MITSEC", "Q-P8", "Q-P23", "Q-P9", "Q-P17", "Q-MNOTE"] },
   { g: ["AIフォーサイト", "AI FORESIGHT"], ids: ["Q-P22"] },
@@ -1115,7 +1115,7 @@ const MQ_TECH_GROUPS = (() => {
   const all = BOOTCAMP_QUEST.mega.concat(BOOTCAMP_QUEST.practice), byId = {}, used = {};
   all.forEach((r) => { byId[r.id] = r; });
   const gs = MQ_TECH_ORDER.map((g) => ({ g: g.g, rows: g.ids.filter((id) => byId[id] && !used[id] && (used[id] = true)).map((id) => byId[id]) }));
-  const rest = all.filter((r) => !used[r.id]);   // 並びに書き忘れた行も消さずに最後へ
+  const rest = all.filter((r) => !used[r.id]);   // 並びに書き忘れた行も消さずに最後へ（PLAYBOOK の下に紛れて見つけにくい。行を足したら MQ_TECH_ORDER にも足す。stale_scan.py が漏れを MISMATCH にする）
   if (rest.length) gs[gs.length - 1].rows = gs[gs.length - 1].rows.concat(rest);
   return gs;
 })();
