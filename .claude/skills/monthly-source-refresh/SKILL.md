@@ -8,14 +8,14 @@ description: Project Nova が入力に使っている外部ソース（YouTube 1
 外部ソースの新着を、取り込み済みの続きから足す。対象と期間は台帳が決める。
 書く品質は既存の項目の実測に合わせ、スクリプトが範囲外・重複・根拠にない数・簡体字を止める。
 
-## どこに何が入るか（2026-12-01 時点、31ソース）
+## どこに何が入るか（2026-12-14 時点、39ソース）
 
 | 台帳の key | ソース | 入る先 | 差し込みの道具 |
 |---|---|---|---|
 | `bs:yt/<channel>`（15） | YouTube | Book-Summary `YT_BOOKS` | youtube-summary-authoring の `apply_yt.py` |
 | `bs:ig/<account>`（2） | Instagram | Book-Summary `IG_BOOKS` | youtube-summary-authoring の `apply_ig.py` |
-| `bs:note/<account>`（4） | note | Book-Summary `NOTE_BOOKS` | **`scripts/notes_bs.py`** |
-| `th:<corpus>`（11） | note・YouTube・Instagram（Gartner）・Web | TechHub `NOTE_ARTICLES`・`NOTE_ART_EN`・`NOTE_CORPORA` | **`scripts/notes_th.py`** |
+| `bs:note/<account>`（8） | note | Book-Summary `NOTE_BOOKS` | **`scripts/notes_bs.py`** |
+| `th:<corpus>`（14） | note・YouTube・Instagram（Gartner）・Web・X（xslide・xthink・xax） | TechHub `NOTE_ARTICLES`・`NOTE_ART_EN`・`NOTE_CORPORA` | **`scripts/notes_th.py`** |
 
 Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足したものはログインが要るサイトとローカル版にだけ出る。
 

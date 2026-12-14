@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-14",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -57,12 +57,12 @@
    "latest": "2026-10-04",
    "sample_url": "https://note.com/hirotsuchida/n/nedf8028d4a28",
    "url_hint": "https://note.com/hirotsuchida",
-   "active": true,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://note.com/hirotsuchida",
    "collect": "note：アカウントの記事一覧を新しい順に見て、取り込む期間の記事を集める。取り込むのは無料公開の記事だけ（有料・会員限定は入れない）。形は既存の項目にそろえた短い形（論点・要点「エビデンス（数値・出典）」1つ・実務示唆・概要）",
-   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。"
+   "active": true,
+   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "bs:note/aijinzai": {
    "key": "bs:note/aijinzai",
@@ -78,12 +78,12 @@
    "latest": "2026-09-23",
    "sample_url": "https://note.com/ai_native_career/n/nd0537cb55dd5",
    "url_hint": "https://note.com/ai_native_career",
-   "active": true,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://note.com/search?context=note&q=AI%20%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90",
    "collect": "note：「AI 人材育成」で検索した人気記事のうち、取り込む期間に公開されたものを集める（筆者は複数）。取り込むのは無料公開の記事だけ（有料・会員限定は入れない）。形は既存の項目にそろえた短い形（論点・要点「エビデンス（数値・出典）」1つ・実務示唆。概要は書けるなら入れる）",
-   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。"
+   "active": true,
+   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "bs:note/chang": {
    "key": "bs:note/chang",
@@ -119,12 +119,12 @@
    "latest": "2026-09-03",
    "sample_url": "https://note.com/kajiken0630/n/nc74463157769",
    "url_hint": "https://note.com/kajiken0630",
-   "active": true,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://note.com/kajiken0630",
    "collect": "note：アカウントの記事一覧を新しい順に見て、取り込む期間の記事を集める。取り込むのは無料公開の記事だけ（有料・会員限定は入れない）。形は既存の項目にそろえた短い形（論点・要点「エビデンス（数値・出典）」1つ・実務示唆・概要）",
-   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。"
+   "active": true,
+   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "bs:note/midcon": {
    "key": "bs:note/midcon",
@@ -160,12 +160,12 @@
    "latest": "2026-10-03",
    "sample_url": "https://note.com/pursuit_inc/n/n592e27170669",
    "url_hint": "https://note.com/pursuit_inc",
-   "active": true,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://note.com/pursuit_inc",
    "collect": "note：アカウントの記事一覧を新しい順に見て、取り込む期間の記事を集める。取り込むのは無料公開の記事だけ（有料・会員限定は入れない）。形は既存の項目にそろえた短い形（論点・要点「エビデンス（数値・出典）」1つ・実務示唆・概要）",
-   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。"
+   "active": true,
+   "memo": "2026-12-08にダイジェストから一括登録し、同日に月次の対象にした。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "bs:note/shia2n": {
    "key": "bs:note/shia2n",
@@ -708,6 +708,63 @@
    "active": true,
    "cadence_days": 27,
    "last_run": null
+  },
+  "th:xax": {
+   "key": "th:xax",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "xax",
+   "title": "コンサルマンの発信に見るAXとコンサル業界動向",
+   "sub": "X（@mr_grayhair コンサルマン＠FlowX）の投稿のうち、転職サポート関連を除いたいいね上位30件",
+   "count": 30,
+   "latest": "2026-12-07",
+   "period": "2026-10-14〜2026-12-07",
+   "sample_url": "https://x.com/mr_grayhair/status/2130075845738078411",
+   "url_hint": null,
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://x.com/mr_grayhair",
+   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
+  },
+  "th:xslide": {
+   "key": "th:xslide",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "xslide",
+   "title": "AI資料作成・業務自動化の実践知（うちた）",
+   "sub": "X（@uchita_success）のAI資料作成・業務自動化の投稿のうちいいね上位30件",
+   "count": 30,
+   "latest": "2026-12-07",
+   "period": "2026-05-09〜2026-12-07",
+   "sample_url": "https://x.com/uchita_success/status/2130063118755893664",
+   "url_hint": null,
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://x.com/uchita_success",
+   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
+  },
+  "th:xthink": {
+   "key": "th:xthink",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "xthink",
+   "title": "望月安迪に学ぶ思考法と仕事術",
+   "sub": "X（@andymochizuki）の「コンサル的仕事術・思考法・読書案内」上位30件",
+   "count": 30,
+   "latest": "2026-12-08",
+   "period": "2026-07-13〜2026-12-08",
+   "sample_url": "https://x.com/andymochizuki/status/2130303449594253716",
+   "url_hint": null,
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://x.com/andymochizuki",
+   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
   }
  }
 }
