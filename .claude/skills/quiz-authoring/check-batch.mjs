@@ -39,7 +39,8 @@ if (!ok || ak === undefined) { console.error('could not find option/answer keys 
 
 const errors = [], warnings = [];
 const seenQ = new Map();
-let answerIsLongest = 0, counted = 0, expected = 0;
+let answerIsLongest = 0, counted = 0, expected = 0, uniqN = 0, uniqAns = 0;
+const rankCount = {};
 const posCount = {};
 
 rows.forEach((r, i) => {
@@ -56,9 +57,14 @@ rows.forEach((r, i) => {
   const mx = Math.max(...L);
   counted++; expected += 1 / t.length;
   posCount[a] = (posCount[a] || 0) + 1;
-  // 悪用の再現: 最長を選ぶ（同点は先頭優先）で正解が選ばれてはいけない
-  if (L[a] === mx && L.indexOf(mx) === a) at(`"pick the longest option" selects the answer (${L.join('/')}, answer at ${a})`);
+  // 長さの手がかりは1問ずつではなくバッチ全体の率で見る（下の集計）。
+  // 1問ずつ「最長を選ぶと正解ならエラー」にしていた頃は、正解がただ1つの最長になる問題を作れず、
+  // 「ただ1つの最長は必ず誤り」＝最長を消すだけで1択減らせるバッチばかりになった（2026-12）。
   if (L[a] === mx) answerIsLongest++;
+  // 正解の長さの順位（長い順・同点は表示順で先のものを上）。0 なら「最長を選ぶ（同点は先頭）」で当たる
+  const rank = L.filter((x, j) => x > L[a] || (x === L[a] && j < a)).length;
+  rankCount[rank] = (rankCount[rank] || 0) + 1;
+  if (L.filter((x) => x === mx).length === 1) { uniqN++; if (L[a] === mx) uniqAns++; }
 
   const blob = [r[qk] || '', ...t, r.exp || r.e || '', r.expJa || ''].join(' ');
   for (const ch of blob) if (SIMPLIFIED.has(ch)) { at(`simplified-Chinese character ${ch}`); break; }
@@ -110,9 +116,32 @@ const rate = counted ? answerIsLongest / counted : 0;
 console.log(`items: ${n}`);
 if (n < 100) errors.push(`batch has ${n} questions; the project minimum is 100`);
 
-console.log(`answer-is-longest: ${(rate * 100).toFixed(0)}% (want roughly ${(wantRate * 100).toFixed(0)}%)`);
-if (rate > wantRate * 1.6) warnings.push(`the answer is the longest option too often — "pick the longest" pays off`);
-if (rate < wantRate / 3) warnings.push(`the answer is almost never the longest — "discard the longest" becomes a free elimination; vary which option is longest`);
+// 長さの手がかり（両方向）。帯はビルド側（nova-app/scripts/validate-quiz.mjs）と同じく
+// 偶然(1/選択肢数)の 1/2〜1.5倍。
+const pct = (x) => `${(x * 100).toFixed(0)}%`;
+const hit = counted ? (rankCount[0] || 0) / counted : 0;
+console.log(`answer-is-longest (ties included): ${pct(rate)} (want roughly ${pct(wantRate)})`);
+console.log(`"pick the longest, ties to the first" hits: ${pct(hit)}`);
+if (hit > wantRate * 1.5) errors.push(`"pick the longest option" wins ${pct(hit)} of the time (limit ${pct(wantRate * 1.5)})`);
+else if (hit > wantRate * 1.25) warnings.push(`"pick the longest option" wins ${pct(hit)} of the time`);
+if (rate < wantRate / 2) errors.push(`the answer is the longest option only ${pct(rate)} of the time — "discard the longest" is a free elimination`);
+// 同点で 25% に見せかけても、ただ1つの最長が必ず誤りなら「最長を消す」が効く。ここを別に見る
+if (uniqN >= 20) {
+  const u = uniqAns / uniqN;
+  console.log(`items with a single longest option: ${uniqN}, of which the answer is that option: ${uniqAns} (${pct(u)})`);
+  if (u < wantRate / 2) errors.push(`when one option is clearly the longest it is the answer only ${pct(u)} of the time — "discard the single longest" is a free elimination`);
+  if (u > wantRate * 1.5) errors.push(`when one option is clearly the longest it is the answer ${pct(u)} of the time — "pick the single longest" pays off`);
+}
+// 正解の長さの順位の分布。「2番目に長いものを選ぶ」「最短を選ぶ」も同じ欠陥
+const ranks = Object.keys(rankCount).sort();
+console.log(`answer length rank (0 = longest): ${ranks.map((k) => `${k}:${pct(rankCount[k] / counted)}`).join(' ')}`);
+// 同じく、どの順位も偶然の 1/2 を下回らない（0 番が少なすぎると「表示順で最初の最長を消す」が効く）
+const nOpt = Math.round(1 / wantRate);
+for (let k = 0; k < nOpt; k++) {
+  const share = (rankCount[k] || 0) / counted;
+  if (k !== 0 && share > wantRate * 1.6) errors.push(`the answer is the length-rank-${k} option ${pct(share)} of the time — "pick by length" still pays off`);
+  if (share < wantRate / 2) errors.push(`the answer is almost never the length-rank-${k} option (${pct(share)}) — "discard by length" is a free elimination`);
+}
 
 const pos = Object.keys(posCount).sort();
 const posLine = pos.map((k) => `${k}:${(posCount[k] / counted * 100).toFixed(0)}%`).join(' ');
