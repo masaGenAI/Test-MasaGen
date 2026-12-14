@@ -2640,7 +2640,7 @@ function ReviewTab({ lang = "ja", pool = [], stats = null }) {
   );
 }
 
-// ---------- ハブの構成（5つの区分とタブ）とホーム ----------
+// ---------- ハブの構成（6つの区分とタブ）とホーム ----------
 const HUB_TABS = {
   home: { ja: "ホーム", en: "Home" },
   cmap: { ja: "コンサルタント地図", en: "Consultant Map", d: ["30種類の仕事と、それぞれに要るスキル・成果物", "30 consulting roles and what each needs"] },
@@ -2658,6 +2658,10 @@ const HUB_TABS = {
   mock: { ...L.tabs.mock, d: ["範囲を選んで本番形式で解く", "Exam-style, scope of your choice"] },
   grand: { ...L.tabs.grand, d: ["全範囲から出題する総合模試", "Full-scope mock exam"] },
   srs: { ...L.tabs.srs, d: ["間違えた問題を忘れる前に解き直す", "Redo misses before you forget"] },
+  bpr: { ...L.tabs.bpr, d: ["業務改革を8つの段階で。業務フロー図の演習つき", "Process reform in eight stages, with a flowchart drill"] },
+  delivery: { ...L.tabs.delivery, d: ["プロジェクトの流れ・職位の役割・16のスキルと型", "Project flow, roles, 16 skills with templates"] },
+  tools: { ...L.tabs.tools, d: ["関数・操作・スライドの書き方・グラフ選択ドリル", "Functions, slide rules, chart-choice drill"] },
+  practicequiz: { ...L.tabs.practicequiz, d: ["実務の型から出す4択を1問ずつ", "Four-option questions on the practice patterns"] },
   cdiag: { ja: "自己診断", en: "Self-Check", d: ["目指す種類・職位までの差と、鍛える順", "Your gap to a target role and rank"] },
   progress: { ...L.tabs.progress, d: ["分野別の正答率と記録の書き出し", "Accuracy by domain, export"] },
 };
@@ -2666,6 +2670,7 @@ const HUB_SECS = [
   { id: "career", ja: "キャリア", en: "Career", tabs: ["cmap", "cskills", "couts", "cai"], lead: ["どんな仕事があり、何ができればよいか。目指す姿を描く", "What the work is and what it takes"], col: C.gold },
   { id: "learn", ja: "学ぶ", en: "Learn", tabs: ["basics", "diagrams", "atlas", "glossary", "confuse"], lead: ["思考の型と用語を、定義と図で押さえる", "Patterns and terms, by definition and diagram"], col: C.blue },
   { id: "train", ja: "鍛える", en: "Train", tabs: ["daily", "quiz", "cases", "mock", "grand", "srs"], lead: ["問題とケースを解いて、使える力にする", "Turn it into skill by solving"], col: C.crimson },
+  { id: "practice", ja: "実務の型", en: "Practice", tabs: ["bpr", "delivery", "tools", "practicequiz"], lead: ["業務改革の進め方、プロジェクトの回し方、Excel・PowerPoint の基本を型で覚える", "How to run process reform, deliver a project, and use Excel & PowerPoint"], col: C.violet },
   { id: "review", ja: "振り返る", en: "Review", tabs: ["cdiag", "progress"], lead: ["現在地を測り、次に鍛える所を決める", "Measure where you are, pick what is next"], col: C.teal },
 ];
 const hubSecOf = (tab) => HUB_SECS.find((x) => x.tabs.includes(tab)) || HUB_SECS[0];
@@ -2686,7 +2691,7 @@ function HubHome({ lang, go, srDue, stats }) {
       <div style={{ background: `linear-gradient(135deg, ${C.ink} 0%, ${C.inkSoft} 100%)`, color: "#fff", borderRadius: 16, padding: "26px 24px", marginBottom: 18 }}>
         <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: 1.4, color: C.gold }}>CONSULTING HUB</div>
         <h2 style={{ fontFamily: serif, fontSize: 28, lineHeight: 1.35, margin: "6px 0 8px" }}>{en ? "Thinking skills and the shape of the work, in one place" : "考える力と、仕事の型を一か所で"}</h2>
-        <p style={{ fontSize: 14, lineHeight: 1.85, color: "#C9D3E3", margin: 0, maxWidth: 680 }}>{en ? "See which roles exist and what they need, learn the patterns, train on questions and cases, then measure where you are." : "どんな仕事があり何が要るかを知り、思考の型を学び、問題とケースで鍛え、現在地を測る。この順に回すためのハブ。"}</p>
+        <p style={{ fontSize: 14, lineHeight: 1.85, color: "#C9D3E3", margin: 0, maxWidth: 680 }}>{en ? "See which roles exist and what they need, learn the patterns, train on questions and cases, pick up the practical routines, then measure where you are." : "どんな仕事があり何が要るかを知り、思考の型を学び、問題とケースで鍛え、実務の型を身につけ、現在地を測る。この順に回すためのハブ。"}</p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 16 }}>
           {kpis.map(([n, l]) => <div key={l} style={{ background: "rgba(255,255,255,.07)", border: "1px solid rgba(255,255,255,.14)", borderRadius: 10, padding: "8px 14px", minWidth: 110 }}><div style={{ fontFamily: serif, fontSize: 22, fontWeight: 700 }}>{n}</div><div style={{ fontSize: 11.5, color: "#A9B6CC" }}>{l}</div></div>)}
         </div>
@@ -2727,7 +2732,7 @@ function ConsultingThinkingHub() {
   const [tabHist, setTabHist] = useState([]);
   const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
   // 開いているタブを URL に残す（#consulting/<タブ>）
-  useNovaHubRoute("consulting", [tab === "home" ? "" : tab], (p) => { const ok = ["home", "basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
+  useNovaHubRoute("consulting", [tab === "home" ? "" : tab], (p) => { const ok = ["home", "basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai", "bpr", "delivery", "tools", "practicequiz"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
   // アクティブな子コンポーネントの深い操作履歴（無ければタブ履歴を戻る）
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -2867,6 +2872,10 @@ function ConsultingThinkingHub() {
             {tab === "cdiag" && <CareerDiagTab lang={lang} goSkill={goSkill} />}
             {tab === "couts" && <CareerOutputsTab lang={lang} goSkill={goSkill} />}
             {tab === "cai" && <CareerAiTab lang={lang} />}
+            {tab === "bpr" && <PracticeBprTab lang={lang} />}
+            {tab === "delivery" && <PracticeDeliveryTab lang={lang} />}
+            {tab === "tools" && <PracticeToolsTab lang={lang} />}
+            {tab === "practicequiz" && <PracticeQuizTab lang={lang} go={(id) => { setTab(id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} />}
             {tab === "quiz" && <QuizTab key={"q" + quizDom} lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} initDomain={quizDom} />}
             {tab === "basics" && <BasicsTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} />}
             {tab === "daily" && <DailyTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} srDue={srDue} onGoReview={() => setTab("srs")} />}
@@ -3802,6 +3811,9 @@ function ProgressTab({ lang, stats, resetAll, importAll, tt, t }) {
   //   GLOSSARY・CONFUSE には空き要素（単独のカンマ）があるので、実要素だけを数える
   ConsultingThinkingHub.MASTERY_COUNTS = {
     applied: Q.length, glossary: GLOSSARY_N, confuse: CONFUSE.filter(Boolean).length, cases: CASES.filter(Boolean).length,
+    // 実務の型（027-PRACTICE）：実務クイズの問題数と、その内訳（業務改革・デリバリー・ツールの順）。段階・スキル・ドリルの数も
+    practice: PRACTICE_QUIZ.length, practiceT: PR_T.map(([t]) => PRACTICE_QUIZ.filter((x) => x.t === t).length),
+    practiceStages: PRACTICE.bpr.stages.length, practiceSkills: PRACTICE.delivery.skills.length, practiceDrill: PRACTICE.tools.chart_drill.length,
     domains: DOMAINS.map((d) => ({ id: d.id, ja: d.ja, en: d.en, q: Q.filter((x) => x.d === d.id).length,
       lv: [1, 2, 3, 4].map((l) => Q.filter((x) => x.d === d.id && x.lv === l).length), glossary: GLOSSARY.filter((g) => g && g.d === d.id).length })),
   };

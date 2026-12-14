@@ -521,7 +521,7 @@ const NOVA_DAILY_FN_DONE_RE = /^(finance_sec_done_v1|finance_(quiztheme|mock)_do
 function novaDailyDiffRule(k) {
   if (k === "gafa_srs_v1" || k === "acad_quiz_score_v1") return { cat: "TH", u: "q" };
   if (/^kb_.+_progress_v1$/.test(k)) return { cat: "FN", u: "q" };
-  if (k === "consulting-thinking-hub-v1" || k === "consulting_atlas_quiz_v1") return { cat: "CO", u: "q" };
+  if (k === "consulting-thinking-hub-v1" || k === "consulting_atlas_quiz_v1" || k === "consulting_practice_quiz_v1" || k === "consulting_practice_drill_v1") return { cat: "CO", u: "q" };
   if (k === "csr:cards:v1") return { cat: "CO", u: "q", ok: (c) => !!c && ((Number(c.reps) || 0) > 0 || (Number(c.lapses) || 0) > 0) };
   return null;
 }
@@ -897,10 +897,11 @@ const BOOTCAMP_MILE_CAP = [
 // 資格の説明（BOOTCAMP_TASKS）と 2ハブの計画（BOOTCAMP_HUBS）からも読むので、それより前に置く（const は上から順に評価される）。
 const MQC = MegaTechHubModule.MASTERY_COUNTS;
 const MQCC = ConsultingHubModule.MASTERY_COUNTS;
-// Consulting の数：応用クイズ（ドメイン i の問題数）・基礎暗記の辞典・紛らわしい＋ケース・合計
+// Consulting の数：応用クイズ（ドメイン i の問題数）・基礎暗記の辞典・紛らわしい＋ケース・実務クイズ（実務の型）・合計
 const mqcQ = (...ids) => ids.reduce((a, i) => a + MQCC.domains[i].q, 0);
 const MQCC_CX = MQCC.confuse + MQCC.cases;
-const MQCC_TOTAL = MQCC.applied + MQCC.glossary + MQCC_CX;
+const MQCC_PR = MQCC.practice || 0;
+const MQCC_TOTAL = MQCC.applied + MQCC.glossary + MQCC_CX + MQCC_PR;
 // 2ハブ 並行トラック（Finance除外）。
 const BOOTCAMP_HUBS = [
   { id: "HUB-MEGATECH", isHub: true, hub: "megatech", s: 1, e: 19, label: ["TechHub", "TechHub"], sub: ["クイズ＋実務コンテンツ＋用語辞典（辞書）。問題数は Mastery Track の行が各バンクから数える", "quiz banks + practice + glossary; counts come from the banks via the Mastery Track rows"],
@@ -909,12 +910,12 @@ const BOOTCAMP_HUBS = [
     mile: [{ k: "c1", label: ["基礎", "Core"] }, { k: "c2", label: ["AX実務", "AX practice"] }, { k: "c3", label: ["道場・リサーチ", "Dojo & research"] }, { k: "c4", label: ["AIフォーサイト・PLAYBOOK", "AI foresight & Playbook"] }],
     plan: [["基礎", "戦略・論点・全体像・暗黙知の形式知化・定量データ＋理解度チェック 基礎", "Strategy, issues, service map, tacit knowledge, factbook + core comprehension checks"], ["AX実務", "価値ドライバー〜エージェント棚・AGI・ASI（Slalom変革道場のスキルクイズを含む）＋理解度チェック AX実務", "Value drivers through the agent shelf and AGI/ASI (incl. the Slalom skill quiz) + AX comprehension checks"], ["道場・リサーチ", "技術道場（14テーマ・Key Numbers・開発・クラウド・アーキテクチャ演習・SA面接ほか）・AIアーキテクト道場・先端メニュー・セキュリティ・ガバナンス道場・ITセキュリティ基盤・失敗学・AI出力品質・企業研究・実務論点マップ", "Technical dojo (14 themes, Key Numbers, dev, cloud, architecture drills, SA interview, others), architect academy, frontier menu, security & governance dojo, IT security, postmortems, AI output quality, companies, issue map"], ["AIフォーサイト・PLAYBOOK", "AIフォーサイトの7タブ＋PLAYBOOK 8本", "AI foresight (7 tabs) + 8 playbooks"]],
     udemy: ["○未: Amazon Bedrock 生成AIウェブアプリ構築（RAG編/エージェント編）", "○未: Google Cloud Vertex AI ML/MLOps入門"], books: ["○未: LangChain/LangGraphによるRAG・AIエージェント実践入門", "○未: 世界一やさしいRAG構築入門（Azure OpenAI）", "○未: AIエージェントの教科書"] },
-  { id: "HUB-CONSULTING", isHub: true, hub: "consulting", s: 1, e: 7, label: ["Consulting Hub", "Consulting Hub"], sub: [`${MQCC.domains.length}ドメイン＋用語・ケース＋コンサルタント地図・スキル体系・アウトプット集`, `${MQCC.domains.length} domains + glossary, cases, consultant map, skills & deliverables`],
+  { id: "HUB-CONSULTING", isHub: true, hub: "consulting", s: 1, e: 7, label: ["Consulting Hub", "Consulting Hub"], sub: [`${MQCC.domains.length}ドメイン＋用語・ケース＋コンサルタント地図・スキル体系・アウトプット集＋実務の型`, `${MQCC.domains.length} domains + glossary, cases, consultant map, skills & deliverables + practice patterns`],
     // 問題数は Consulting Hub のデータから数える（ConsultingHubModule.MASTERY_COUNTS）。手書きの数は問題を足すたびに古くなる
     note: [`${MQCC.domains.length}つの思考ドメイン（論点思考・仮説思考を含む）。資格と別ドメイン＝実質の追加負荷。毎日20問ずつ積む。`, `${MQCC.domains.length} thinking domains incl. issue and hypothesis thinking — the real added load; ~20 Q/day.`],
-    pace: [`${nf(MQCC_TOTAL)}問（応用${nf(MQCC.applied)}＋基礎暗記の辞典${nf(MQCC.glossary)}・紛らわしい/ケース${MQCC_CX}）。資格と別ドメインの追加負荷。`, `${nf(MQCC_TOTAL)} Q (${nf(MQCC.applied)} applied + ${nf(MQCC.glossary)} glossary + ${MQCC_CX} confusables/cases); ~20 Q/day.`],
+    pace: [`${nf(MQCC_TOTAL)}問（応用${nf(MQCC.applied)}＋基礎暗記の辞典${nf(MQCC.glossary)}・紛らわしい/ケース${MQCC_CX}・実務クイズ${MQCC_PR}）。資格と別ドメインの追加負荷。`, `${nf(MQCC_TOTAL)} Q (${nf(MQCC.applied)} applied + ${nf(MQCC.glossary)} glossary + ${MQCC_CX} confusables/cases + ${MQCC_PR} practice); ~20 Q/day.`],
     mile: [{ k: "c1", label: ["M1: 基礎暗記＋ロジカル/批判/水平（W1–2）", "M1: Glossary + Logical/Critical/Lateral"] }, { k: "c2", label: ["M2: 創造/構造化/DX（W3–4）", "M2: Creative/Structuring/DX"] }, { k: "c3", label: ["M3: AI＋紛らわしい・ケース（W4–5）", "M3: AI + confusables/cases"] }, { k: "c4", label: ["M4: 論点思考/仮説思考（W5–7）", "M4: Issue/Hypothesis thinking"] }],
-    plan: [["W1–2", `基礎暗記の辞典（${MQCC.glossary}語）＋ロジカル / クリティカル / ラテラル（${nf(mqcQ(0, 1, 2))}問）`, `Glossary (${MQCC.glossary}) + Logical / Critical / Lateral (${nf(mqcQ(0, 1, 2))} Q)`], ["W3–4", `クリエイティブ / 構造化 / DX（${nf(mqcQ(3, 4, 5))}問）`, `Creative / Structuring / DX (${nf(mqcQ(3, 4, 5))} Q)`], ["W4–5", `AI（${nf(mqcQ(6))}問）＋紛らわしい・ケース（${MQCC_CX}）`, `AI (${nf(mqcQ(6))} Q) + confusables/cases (${MQCC_CX})`], ["W5–7", `論点思考 / 仮説思考（${nf(mqcQ(7, 8))}問）。以降は誤答の復習`, `Issue / Hypothesis thinking (${nf(mqcQ(7, 8))} Q), then review mistakes`]],
+    plan: [["W1–2", `基礎暗記の辞典（${MQCC.glossary}語）＋ロジカル / クリティカル / ラテラル（${nf(mqcQ(0, 1, 2))}問）`, `Glossary (${MQCC.glossary}) + Logical / Critical / Lateral (${nf(mqcQ(0, 1, 2))} Q)`], ["W3–4", `クリエイティブ / 構造化 / DX（${nf(mqcQ(3, 4, 5))}問）`, `Creative / Structuring / DX (${nf(mqcQ(3, 4, 5))} Q)`], ["W4–5", `AI（${nf(mqcQ(6))}問）＋紛らわしい・ケース（${MQCC_CX}）`, `AI (${nf(mqcQ(6))} Q) + confusables/cases (${MQCC_CX})`], ["W5–7", `論点思考 / 仮説思考（${nf(mqcQ(7, 8))}問）＋実務の型（実務クイズ${MQCC_PR}問）。以降は誤答の復習`, `Issue / Hypothesis thinking (${nf(mqcQ(7, 8))} Q) + practice patterns (${MQCC_PR} Q), then review mistakes`]],
     udemy: [`ハブ内の${nf(MQCC_TOTAL)}問で完結（外部講座は任意）`], books: ["○未: ロジカルシンキング / シン・ロジカルシンキング", "○未: 考える技術・書く技術（＋スライド編）", "○未: 仮説思考（内田和成）"] },
 ];
 // 資格の学習タスク（MegaTech/コンサルの分野チェックリストと粒度を揃える）。
@@ -1048,6 +1049,9 @@ const BOOTCAMP_QUEST = {
     { id: "Q-C7", name: ["論点思考", "Issue Thinking"], qn: MQCC.domains[7].q, s: 5, e: 6, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, cats: [{"n": ["論点とは・問いの立て方", "What is an issue"], "q": 29}, {"n": ["問いを疑う", "Challenge the question"], "q": 29}, {"n": ["絞り込み", "Narrowing"], "q": 29}, {"n": ["構造化", "Structuring"], "q": 29}, {"n": ["区別と悪癖", "Distinctions & habits"], "q": 29}, {"n": ["AX商談の論点", "AX deal issues"], "q": 28}, {"n": ["業界シナリオ", "Industry scenarios"], "q": 28}, {"n": ["ケース総合", "Integrated cases"], "q": 29}, {"n": ["追加問題（2026-10）", "Added (2026-10)"], "q": 7}] },
     { id: "Q-C8", name: ["仮説思考", "Hypothesis Thinking"], qn: MQCC.domains[8].q, s: 6, e: 7, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, cats: [{"n": ["仮説とは・言い切り", "What is a hypothesis"], "q": 29}, {"n": ["So What/Why So", "So what / why so"], "q": 29}, {"n": ["初期仮説", "Initial hypotheses"], "q": 29}, {"n": ["検証設計", "Test design"], "q": 29}, {"n": ["進化と棄却", "Evolve & discard"], "q": 29}, {"n": ["バイアス・悪癖", "Biases & habits"], "q": 28}, {"n": ["AX商談の仮説", "AX deal hypotheses"], "q": 28}, {"n": ["データ断片→仮説", "Fragments to hypothesis"], "q": 29}, {"n": ["追加問題（2026-10）", "Added (2026-10)"], "q": 7}] },
     { id: "Q-CX", name: ["紛らわしい・ケース", "Confusables & cases"], qn: MQCC_CX, s: 5, e: 5, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, mk: "cons", mi: 7 },
+    // 実務の型（2026-12 追加。行は末尾に足す）：実務クイズの問題数と内訳（業務改革・デリバリー・ツール）は Consulting Hub のデータから数える
+    { id: "Q-CP", name: ["実務の型​（実務クイズ）", "Practice patterns quiz"], qn: MQCC_PR, s: 7, e: 7, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE,
+      cats: [["業務改革", "Process reform"], ["デリバリー", "Delivery"], ["Excel・PowerPoint", "Excel & PowerPoint"]].map((n, i) => ({ n, q: (MQCC.practiceT || [])[i] || 0 })) },
   ],
 };
 // 任意学習（時間がある日だけ・スケジュール外の記録用）。週割りは持たず「随時」バンド。

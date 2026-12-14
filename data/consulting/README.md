@@ -23,3 +23,19 @@ D8・D9 の `README.md.zip` は受け取った時点で中身が空（0件）だ
 - 開閉（折りたたみ）は TechHub と同じ決まり：主な中身は開いたまま、補助の中身は畳む。畳んでも見出しに要約（件数・名前・進み具合）を出す。開け閉めは端末に覚え（`consulting_fold_v1`、キーは 画面:節）、畳める節が2つ以上の画面には「すべて開く／すべて閉じる」を出す。部品は `component.jsx` の `CcFoldScope`・`CcFoldBar`・`CcFold`。
 - スキルから応用クイズへのリンクは `component.jsx` の `CC_SKILL_QUIZ`。
 - AI動向の出典は `sources_check.json` に、開いた本文で確かめた点だけを「確認済み」として記録する（検索結果の抜粋だけは未確認）。動向の表を直したら、`emit.py` が記録との食い違いで止まるので確かめ直す。2026-12-05 時点（通信許可を足して再確認）で動向19件中15件・出典15件中13件が確認済み。残りは相手のサイトが拒否して開けない出典（McKinsey 本文・Forbes・AAIF のページ）か、本文に記載が無いもの（AIGP の FRIA）。
+
+## practice/ — 区分「実務の型」（`#consulting/bpr`・`delivery`・`tools`・`practicequiz`）
+部品 `nova-app/src/parts/30-consulting/027-PRACTICE.jsx` は `data/consulting/practice/` から生成する。部品を手で直さず、ここを直して `python3 data/consulting/practice/emit.py` で作り直す（`--from <dir>` を付けると、先に `<dir>` の bpr/delivery/tools/quiz.json をここへ写す）。
+
+| ファイル | 中身 |
+|---|---|
+| `bpr.json` | 業務改革の進め方：8段階（ねらい・やること・成果物・落とし穴・確認・コツ）、業務フロー図の演習（聞き取りメモ・模範解答のスイムレーン。判断の next は1つ目が「はい」・2つ目が「いいえ」）、ギャップ分析の表、優先順位の2×2 |
+| `delivery.json` | デリバリーの基本：提案から最終報告までの流れ、職位5つ、スキル16（手順・型・確認・落とし穴・例） |
+| `tools.json` | Excel・PowerPoint の基本：関数、Excel・PowerPoint の操作、スライドの書き方、グラフの選び方、グラフ選択ドリル、ショートカット |
+| `quiz.json` | 実務クイズ（`[{t, ref, q, o[4], a, x}]`）。無ければ0問で作り、画面は「準備中」を出す。差し込む前に `node .claude/skills/quiz-authoring/check-batch.mjs` を通す |
+| `component.jsx` | 画面（4つのタブ） |
+| `emit.py` | 形と件数（8段階・職位5・スキル16・選択肢4つ・正解の番号0〜3・判断の分岐2本・ドリルの正解と誤答の重なりなど）を検査して部品を書く |
+
+- 中身は書き下ろし。題材の会社・数値はすべて架空。日本語だけ。
+- 実務クイズの記録は `consulting_practice_quiz_v1`（問題の添字で保存）、グラフ選択ドリルは `consulting_practice_drill_v1`。**問題は末尾に足すだけ**にし、途中に挿したり並べ替えたりしない（記録がずれる）。実務クイズの選択肢は保存した順のまま出す（長さの偏りの検査がその順を前提にしているため）。ドリルの選択肢だけ決まった順に並べ替える。
+- 問題数はポータルの Mastery Track の行「実務の型（実務クイズ）」（`Q-CP`、Consulting の行の末尾）と目次タグに `MASTERY_COUNTS.practice` から入る。
