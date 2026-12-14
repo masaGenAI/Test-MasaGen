@@ -721,12 +721,31 @@
    "period": "2026-10-14〜2026-12-07",
    "sample_url": "https://x.com/mr_grayhair/status/2130075845738078411",
    "url_hint": null,
+   "url": "https://x.com/mr_grayhair",
+   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
+   "active": false,
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。",
+   "cadence_days": 27,
+   "last_run": null
+  },
+  "th:xdocs": {
+   "key": "th:xdocs",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "xdocs",
+   "title": "かずなりが紹介した公開資料集",
+   "sub": "X（@MacopeninSUTABA）が紹介した公開資料204件（2026-09-24〜2026-12-08の投稿）",
+   "count": 204,
+   "latest": "2026-12-08",
+   "period": "2026-09-24〜2026-12-08",
+   "sample_url": "https://www.meti.go.jp/meti_lib/report/2025FY/report_202606121020_0.pdf",
+   "url_hint": null,
    "active": false,
    "cadence_days": 27,
    "last_run": null,
-   "url": "https://x.com/mr_grayhair",
-   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
-   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
+   "url": "https://x.com/MacopeninSUTABA",
+   "collect": "X：自分では集めない（ログインが要る）。利用者が渡す資料リンク一覧（doclinks 形式）から notes_th.py で取り込む。資料の中身は開かず、紹介投稿の説明だけを根拠にする",
+   "memo": "2026-12-14に利用者が渡した資料リンク一覧（2026-12-09取得、204資料）から登録。月次では集めず、新しい一覧を渡されたときに足す。"
   },
   "th:xslide": {
    "key": "th:xslide",
@@ -740,12 +759,12 @@
    "period": "2026-05-09〜2026-12-07",
    "sample_url": "https://x.com/uchita_success/status/2130063118755893664",
    "url_hint": null,
-   "active": false,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://x.com/uchita_success",
    "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
-   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
+   "active": false,
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "th:xthink": {
    "key": "th:xthink",
@@ -759,12 +778,12 @@
    "period": "2026-07-13〜2026-12-08",
    "sample_url": "https://x.com/andymochizuki/status/2130303449594253716",
    "url_hint": null,
-   "active": false,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://x.com/andymochizuki",
    "collect": "X：自分では集めない（ログインが要る）。利用者が渡す sns-channel-digest 形式のダイジェスト（上位30件など）から notes_th.py で取り込む",
-   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。"
+   "active": false,
+   "memo": "2026-12-14に利用者が渡したダイジェスト（2026-12-09取得）から登録。月次では集めず、新しいダイジェストを渡されたときに足す。",
+   "cadence_days": 27,
+   "last_run": null
   }
  }
 }
