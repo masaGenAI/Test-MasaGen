@@ -529,7 +529,7 @@ function NoteArticleViewInner({ en }) {
                   {a.f ? <GtThumb id={a.f} en={en} /> : null}
                   <NoteField label={a.k === "gartner" ? (en ? (ae && ae.e ? "What the image shows (as read by the digest author)" : "What the image shows (in Japanese)") : "画像の読取内容") : (en ? (ae && ae.e ? "Figures cited" : "Figures cited (in Japanese)") : "エビデンス（数値・出典）")} value={(ae && ae.e) || a.e} />
                   <NoteField label={en ? "Practical implication" : "実務示唆"} value={(ae && ae.a) || a.a} color={C.wine} />
-                  {a.u && <div style={{ marginTop: 10 }}><a href={a.u} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11, color: C.teal, wordBreak: "break-all" }}>{a.u.indexOf("youtube.com") !== -1 ? (en ? "Watch the video" : "動画を開く") : a.u.indexOf("instagram.com") !== -1 ? (en ? "Open the post" : "投稿を開く") : (en ? "Open the article" : "記事を開く")}</a>{a.f ? <span style={{ fontSize: 11, color: C.muted, marginLeft: 8 }}>{en ? "Figure " : "図解 "}{a.f}</span> : null}</div>}
+                  {a.u && <div style={{ marginTop: 10 }}><a href={a.u} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11, color: C.teal, wordBreak: "break-all" }}>{a.u.indexOf("youtube.com") !== -1 ? (en ? "Watch the video" : "動画を開く") : a.u.indexOf("instagram.com") !== -1 || /^https:\/\/(x|twitter)\.com\//.test(a.u) ? (en ? "Open the post" : "投稿を開く") : a.k === "xdocs" ? (en ? "Open the document" : "資料を開く") : (en ? "Open the article" : "記事を開く")}</a>{a.f ? <span style={{ fontSize: 11, color: C.muted, marginLeft: 8 }}>{en ? "Figure " : "図解 "}{a.f}</span> : null}</div>}
                 </div>
               )}
             </Card>
