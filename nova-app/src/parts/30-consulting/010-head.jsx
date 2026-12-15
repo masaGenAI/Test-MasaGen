@@ -42,7 +42,7 @@ const L = {
     confuse: { ja: "混同注意", en: "Confusables" }, glossary: { ja: "用語集", en: "Glossary" },
     atlas: { ja: "体系図", en: "Atlas" },
     progress: { ja: "進捗", en: "Progress" }, srs: { ja: "間隔反復", en: "Spaced Rep" },
-    bpr: { ja: "業務改革の進め方", en: "Process Reform" }, delivery: { ja: "デリバリーの基本", en: "Delivery Basics" },
+    bpr: { ja: "業務改革の進め方", en: "Process Reform" }, change: { ja: "チェンジマネジメント", en: "Change Management" }, delivery: { ja: "デリバリーの基本", en: "Delivery Basics" },
     tools: { ja: "Excel・PowerPoint の基本", en: "Excel & PowerPoint" }, practicequiz: { ja: "実務クイズ", en: "Practice Quiz" },
   },
   check: { ja: "回答する", en: "Check" }, next: { ja: "次の問題", en: "Next" }, prev: { ja: "前へ", en: "Back" },
