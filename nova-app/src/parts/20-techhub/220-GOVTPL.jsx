@@ -1652,8 +1652,8 @@ function TabAiQuality() {
 const STORE_KEY = "gafa_hub_v1";
 
 // ---------- TechHub 横断検索（タブ・用語・定量データ・規制・業界・事例・ユースケース・ひな形・企業・問題） ----------
-const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], quiz: ["問題", "Questions"] };
-const THS_ORDER = ["tab", "uc", "tpl", "reg", "ind", "lex", "inc", "fb", "rule", "co", "quiz"];
+const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
+const THS_ORDER = ["tab", "uc", "tpl", "reg", "ind", "lex", "inc", "fb", "rule", "co", "aidd", "quiz"];
 function thsTabFromHash() {
   try { const m = (window.location.hash || "").replace(/^#\/?/, "").match(/^megatech\/([a-z0-9_]+)(?:[/?]|$)/); return m && TABS.some((x) => x.id === m[1]) ? m[1] : null; } catch (e) { return null; }
 }
@@ -1680,6 +1680,7 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     GOVDOJO_INCIDENTS.forEach((x) => add("inc", L(x.t), x.date + (x.org ? " ・ " + L(x.org) : ""), x.t.join(" "), () => goHash("#megatech/govdojo/incidents?id=" + x.id)));
     MEGATECH_FACTBOOK.forEach((it) => add("fb", en ? (it.hEn || it.h) : it.h, en ? (it.vEn || it.v) : it.v, [it.h, it.hEn, it.src].filter(Boolean).join(" "), () => setJump({ tab: "factbook", fbq: it.h })));
     COMPANIES.forEach((c) => add("co", c.name, c.org || "", c.prod || "", () => setTab("companies")));
+    AIDD_LIB.items.forEach((d) => add("aidd", (en && d.titleEn) || d.title, (en && d.pubEn) || d.pub, [d.title, d.titleEn, d.pub, d.pubEn, d.id].filter(Boolean).join(" "), () => setJump({ tab: "aidd", aiddId: d.id })));
     return out;
   }, [lang]);
   const parts = q.trim().split(/[\s　]+/).map(normalizeSearch).filter(Boolean);
@@ -1867,7 +1868,7 @@ function GafaHub() {
           const NAV_G = [
             { g: ["基礎", "CORE"], col: C.gold, ids: ["strategy", "issues", "consult", "aistack", "tacit", "factbook", "checkcore"] },
             { g: ["AX実務", "AX PRACTICE"], col: C.teal, ids: ["value", "assess", "toolbox", "xform", "bpr", "gfirm", "slalom", "sglobal", "proposal", "salesdojo", "casework", "wdrill", "livedojo", "industry", "agentshelf", "agi", "checkax"] },
-            { g: ["道場・リサーチ", "DOJO & RESEARCH"], col: C.wine, ids: ["dojo", "architect", "archcase", "frontier", "govdojo", "itsec", "postmortem", "aiquality", "companies", "noteissues", "lexicon"] },
+            { g: ["道場・リサーチ", "DOJO & RESEARCH"], col: C.wine, ids: ["dojo", "aidd", "architect", "archcase", "frontier", "govdojo", "itsec", "postmortem", "aiquality", "companies", "noteissues", "lexicon"] },
             { g: ["AIフォーサイト", "AI FORESIGHT"], col: C.fore, ids: ["fs_macro", "fs_market", "fs_client", "fs_craft", "fs_library", "fs_refresh", "fs_collection"] },
           ];
           const curG = NAV_G.find((g) => g.ids.includes(tab)) || NAV_G[0];
@@ -1945,6 +1946,7 @@ function GafaHub() {
         {tab === "companies" && <TabCompanies key={resetKey} />}
         {tab === "lexicon" && <TabLexicon key={resetKey} />}
         {tab === "noteissues" && <TabNoteIssues key={resetKey} />}
+        {tab === "aidd" && <TabAidd key={resetKey} />}
         {FS_VIEWS[tab] && <TabForesight key={resetKey + tab} view={tab} />}
         </FoldScope>
         </HubBackCtx.Provider>
