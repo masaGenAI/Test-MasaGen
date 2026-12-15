@@ -1051,7 +1051,7 @@ const BOOTCAMP_QUEST = {
     { id: "Q-CX", name: ["紛らわしい・ケース", "Confusables & cases"], qn: MQCC_CX, s: 5, e: 5, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, mk: "cons", mi: 7 },
     // 実務の型（2026-12 追加。行は末尾に足す）：実務クイズの問題数と内訳（業務改革・デリバリー・ツール）は Consulting Hub のデータから数える
     { id: "Q-CP", name: ["実務の型​（実務クイズ）", "Practice patterns quiz"], qn: MQCC_PR, s: 7, e: 7, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE,
-      cats: [["業務改革", "Process reform"], ["デリバリー", "Delivery"], ["Excel・PowerPoint", "Excel & PowerPoint"]].map((n, i) => ({ n, q: (MQCC.practiceT || [])[i] || 0 })) },
+      cats: [["業務改革", "Process reform"], ["デリバリー", "Delivery"], ["Excel・PowerPoint", "Excel & PowerPoint"], ["チェンジマネジメント", "Change management"]].map((n, i) => ({ n, q: (MQCC.practiceT || [])[i] || 0 })) },
   ],
 };
 // 任意学習（時間がある日だけ・スケジュール外の記録用）。週割りは持たず「随時」バンド。

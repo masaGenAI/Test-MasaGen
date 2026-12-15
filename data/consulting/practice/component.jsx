@@ -1,11 +1,12 @@
-// ============ 実務の型（業務改革の進め方・デリバリーの基本・Excel・PowerPoint の基本・実務クイズ） ============
+// ============ 実務の型（業務改革の進め方・チェンジマネジメント・デリバリーの基本・Excel・PowerPoint の基本・実務クイズ） ============
 // 原稿：data/consulting/practice/*.json（書き下ろし。題材の会社・数値はすべて架空）。部品は data/consulting/practice/emit.py で作る。部品を手で直さない。
 // 中身は日本語だけ（英語の表示では見出しだけ英語にし、「日本語のみ」と出す）。
 // 見た目の共通部品（CcHead・CcFold・CcFoldScope・CcFoldBar・CcEnNote・ccPill）は 025-CAREER.jsx のものを使う。
 
 const PR_QKEY = "consulting_practice_quiz_v1";   // 実務クイズの解答記録 { 問題の添字: { ok, t } }（添字は PRACTICE_QUIZ の並び。問題は末尾に足すだけ）
 const PR_DKEY = "consulting_practice_drill_v1";  // グラフ選択ドリルの解答記録 { ドリルの添字: { ok, t } }
-const PR_T = [["業務改革", "bpr", C.blue], ["デリバリー", "delivery", C.teal], ["ツール", "tools", C.gold]];
+// 実務クイズの範囲（t の値・開くタブ・色）。並びは Mastery Track の内訳（MASTERY_COUNTS.practiceT）の順。足すときは末尾に足す
+const PR_T = [["業務改革", "bpr", C.blue], ["デリバリー", "delivery", C.teal], ["ツール", "tools", C.gold], ["チェンジ", "change", C.violet]];
 const PR_KIND = { start: ["開始", C.green, "#E7F8EF"], task: ["作業", C.blue, "#EEF2FF"], decision: ["判断", C.amber, "#FFF4E0"], doc: ["帳票", C.violet, "#F3EFFF"], end: ["終了", C.crimson, "#FDECEE"] };
 const PR_MONO = "ui-monospace, Menlo, Consolas, monospace";
 const prLoad = async (k) => { try { const r = await window.storage.get(k); return r && r.value ? JSON.parse(r.value) || {} : {}; } catch (e) { return {}; } };
@@ -263,12 +264,226 @@ function PracticeBprTab({ lang }) {
       <CcFold id="matrix" defaultOpen title={B.priority_matrix.title} meta={B.priority_matrix.cells.map((c) => c.t.replace(/^.*（|）$/g, "")).join("・")}>
         <PrMatrix m={B.priority_matrix} />
       </CcFold>
+      <div style={{ margin: "22px 0 6px", paddingBottom: 6, borderBottom: `1px solid ${C.line}` }}>
+        <div style={{ fontSize: 11.5, fontWeight: 800, color: C.violet, letterSpacing: 0.5 }}>DEEP DIVE</div>
+        <div style={{ fontFamily: serif, fontSize: 19, fontWeight: 700, color: C.ink }}>段階を深掘りする道具</div>
+      </div>
+      <CcFold id="asis" defaultOpen title={B.asis_tools.title} meta={`${B.asis_tools.tools.length}つの道具・段階②で使う`}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{B.asis_tools.lead}</p>
+        <PrAsisTools tools={B.asis_tools.tools} />
+      </CcFold>
+      <CcFold id="depth" defaultOpen title={B.depth.title} meta={`浅い分析と深い分析 ${B.depth.rows.length}例・段階④で使う`}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{B.depth.lead}</p>
+        <PrTable head={B.depth.cols} rows={B.depth.rows} min={820} />
+        {prH("深さを確かめる3つの問い")}
+        <PrBullets items={B.depth.tests} mark="?" col={C.violet} />
+      </CcFold>
+      <CcFold id="patterns" defaultOpen title={B.patterns.title} meta={`${B.patterns.items.length}つの問い・段階⑤で使う`}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{B.patterns.lead}</p>
+        <PrTable head={["打ち手", "自分に問うこと", "例（架空のB社など）"]} rows={B.patterns.items.map((x, i) => [(i + 1) + ". " + x.t, x.q, x.ex])} min={640} />
+        {prNote(<><b>コツ：</b>{B.patterns.note}</>)}
+      </CcFold>
       <div style={{ fontSize: 11.5, color: C.sub, lineHeight: 1.7 }}>※ 一般的な進め方を書き下ろしたもの。会社名・数値はすべて架空。</div>
     </div></CcFoldScope>
   );
 }
 
-// ---------- 2. デリバリーの基本 ----------
+// 現状把握の道具箱：道具を選んで中身を見る（1つずつ開く）
+function PrAsisTools({ tools }) {
+  const [i, setI] = useState(0);
+  const x = tools[i];
+  return (
+    <div>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 }} role="tablist" aria-label="現状把握の道具">
+        {tools.map((t, k) => <button key={t.id} role="tab" aria-selected={k === i} className="cc-btn" onClick={() => setI(k)} style={prChip(k === i, C.violet)}>{k + 1}. {t.t}</button>)}
+      </div>
+      <div style={{ border: `1px solid ${C.line}`, borderLeft: `3px solid ${C.violet}`, borderRadius: 10, padding: "10px 14px", background: "#fff" }}>
+        <div style={{ fontSize: 15, fontWeight: 800, color: C.ink }}>{x.t}</div>
+        {prNote(<><b>何のために：</b>{x.purpose}</>, C.violet, "#F6F3FF")}
+        {prH(`進め方（${x.how.length}）`)}
+        <PrTN items={x.how.map((n) => ({ t: "", n }))} col={C.violet} />
+        {x.sheet ? <>{prH(x.sheet.title, "横にスクロールできる。数値は架空")}<PrTable head={x.sheet.cols} rows={x.sheet.rows} min={760} /></> : null}
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: "4px 22px" }}>
+          <div>{prH("終わったかの確認")}<PrChecklist key={x.id} items={x.check} col={C.violet} /></div>
+          <div>{prH("よくある落とし穴")}<PrBullets items={[x.pit]} mark="✕" col={C.crimson} /></div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ---------- 2. チェンジマネジメント ----------
+// 4つの局面：気持ちの高さを曲線で示す（形は説明用の模式図で、測った値ではない）
+function PrCurve({ stages }) {
+  const W = 640, H = 150, xs = [80, 230, 400, 560], ys = [58, 112, 92, 40];
+  const d = `M20,48 C60,48 ${xs[0] - 20},${ys[0]} ${xs[0]},${ys[0]} S${xs[1] - 50},${ys[1]} ${xs[1]},${ys[1]} S${xs[2] - 60},${ys[2]} ${xs[2]},${ys[2]} S${xs[3] - 60},${ys[3]} ${xs[3]},${ys[3]} L620,36`;
+  const col = [C.sub, C.crimson, C.amber, C.green];
+  return (
+    <div style={{ overflowX: "auto", border: `1px solid ${C.line}`, borderRadius: 10, background: "#fff", WebkitOverflowScrolling: "touch", marginBottom: 10 }}>
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label="変化を受け止める4つの局面の模式図" style={{ display: "block", fontFamily: sans }}>
+        <line x1="20" x2="620" y1="132" y2="132" stroke={C.line} />
+        <text x="22" y="146" fontSize="10.5" fill={C.sub}>時間 →</text>
+        <text x="22" y="16" fontSize="10.5" fill={C.sub}>受け入れの度合い・仕事の調子（模式図）</text>
+        <path d={d} fill="none" stroke={C.violet} strokeWidth="2.4" />
+        {stages.map((s, i) => (
+          <g key={i}>
+            <circle cx={xs[i]} cy={ys[i]} r="6" fill="#fff" stroke={col[i]} strokeWidth="2.4" />
+            <text x={xs[i]} y={ys[i] + (i === 1 || i === 2 ? 24 : -12)} textAnchor="middle" fontSize="12.5" fontWeight="800" fill={col[i]}>{i + 1}. {s.t}</text>
+          </g>
+        ))}
+      </svg>
+    </div>
+  );
+}
+// パワーマップ：上ほど影響力が大きく、右ほど賛成。cells の並びは [大・反対, 大・賛成, 小・反対, 小・賛成]（emit.py が確かめる）
+function PrPowerMap({ m, people }) {
+  const cell = (c, col, bg, who) => (
+    <div style={{ background: bg, border: `1.5px solid ${col}`, borderRadius: 10, padding: "10px 11px", minWidth: 0 }}>
+      <div style={{ fontSize: 13, fontWeight: 800, color: col, lineHeight: 1.45 }}>{c.t}</div>
+      <div style={{ fontSize: 12.3, lineHeight: 1.7, color: C.txt, marginTop: 3 }}>{c.n}</div>
+      {who && who.length ? <div style={{ marginTop: 6 }}>{who.map((w) => <span key={w} style={{ display: "inline-block", fontSize: 12, fontWeight: 700, background: "#fff", border: `1px solid ${col}`, color: C.ink, borderRadius: 999, padding: "2px 9px", margin: "0 5px 4px 0" }}>{w}</span>)}</div> : null}
+    </div>
+  );
+  const ax = { fontSize: 11.5, fontWeight: 800, color: C.sub };
+  const at = (p, s) => (people || []).filter((x) => x.power === p && x.stance === s).map((x) => x.who);
+  const mid = (people || []).filter((x) => x.stance === "中立/不明");
+  return (
+    <div>
+      <div style={{ display: "grid", gridTemplateColumns: "22px minmax(0,1fr) minmax(0,1fr)", gap: 8, alignItems: "stretch" }}>
+        <div style={{ ...ax, gridRow: "1 / 3", writingMode: "vertical-rl", transform: "rotate(180deg)", textAlign: "center" }}>{m.y}　小 ← → 大</div>
+        {cell(m.cells[0], C.crimson, "#FDEEEF", people && at("大", "反対"))}
+        {cell(m.cells[1], C.green, "#E9F8F0", people && at("大", "賛成"))}
+        {cell(m.cells[2], C.amber, "#FFF6E8", people && at("小", "反対"))}
+        {cell(m.cells[3], C.blue, "#EEF3FF", people && at("小", "賛成"))}
+        <div />
+        <div style={{ ...ax, gridColumn: "2 / 4", textAlign: "center" }}>{m.x}　反対 ← → 賛成</div>
+      </div>
+      {mid.length ? <div style={{ fontSize: 12.5, color: C.sub, marginTop: 8 }}>中立・不明（早めに会って確かめる）：{mid.map((x) => <span key={x.who} style={{ display: "inline-block", fontSize: 12, fontWeight: 700, background: "#fff", border: `1px dashed ${C.sub}`, color: C.ink, borderRadius: 999, padding: "2px 9px", margin: "0 5px 4px 0" }}>{x.who}（影響力{x.power}）</span>)}</div> : null}
+    </div>
+  );
+}
+function PrPowerExercise({ ex, m }) {
+  const [show, setShow] = useState(false);
+  return (
+    <div style={{ background: "#fff", border: `1px solid ${C.line}`, borderTop: `4px solid ${C.amber}`, borderRadius: 12, padding: "14px 16px 16px", marginBottom: 14 }}>
+      <div style={{ fontSize: 11.5, fontWeight: 800, color: C.amber, letterSpacing: 0.5 }}>EXERCISE</div>
+      <h3 style={{ fontFamily: serif, fontSize: 19, margin: "2px 0 8px", color: C.ink }}>{ex.title}</h3>
+      <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{ex.company}</p>
+      {prH(`関係者のメモ（${ex.memo.length}件）`)}
+      <div style={{ background: "#FBFAF6", border: `1px dashed ${C.line}`, borderRadius: 8, padding: "8px 12px" }}><PrBullets items={ex.memo} mark="—" /></div>
+      {prNote(<><b>課題：</b>{ex.task}</>, C.amber, "#FFF6E8")}
+      <button className="cc-btn" aria-expanded={show} onClick={() => setShow(!show)} style={prBtn(!show)}>{show ? "模範解答を隠す" : "模範解答を見る"}</button>
+      {show ? (
+        <div style={{ marginTop: 14 }}>
+          {prH("模範解答：パワーマップ")}
+          <PrPowerMap m={m} people={ex.answer} />
+          {prH("だれに・何をするか")}
+          <PrTable head={["関係者", "影響力", "姿勢", "働きかけ"]} rows={ex.answer.map((x) => [x.who, x.power, x.stance, x.act])} min={640} />
+          {prH("読み解きのポイント")}
+          <PrTN items={ex.notes.map((n) => ({ t: "", n }))} col={C.amber} />
+          {prH("自己採点の観点")}
+          <PrChecklist items={ex.rubric} col={C.amber} />
+        </div>
+      ) : null}
+    </div>
+  );
+}
+function PracticeChangeTab({ lang }) {
+  const X = PRACTICE.change;
+  return (
+    <CcFoldScope scope="pchg"><div>
+      <CcEnNote lang={lang} />
+      <CcHead eyebrow="PRACTICE · CHANGE MANAGEMENT" title="チェンジマネジメント — 人が動いて初めて改革になる" lead={X.lead}
+        stats={[[String(X.curve.stages.length), "局面"], [String(X.roles.length), "役割"], [String(X.commitment.levels.length), "関わりの段階"], [String(X.resistance.length), "抵抗の種類"]]} />
+      {prH(X.curve.title)}
+      <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.curve.lead}</p>
+      <PrCurve stages={X.curve.stages} />
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,220px),1fr))", gap: 8, marginBottom: 8 }}>
+        {X.curve.stages.map((s, i) => (
+          <div key={i} style={{ background: "#fff", border: `1px solid ${C.line}`, borderTop: `3px solid ${[C.sub, C.crimson, C.amber, C.green][i]}`, borderRadius: 10, padding: "9px 11px" }}>
+            <div style={{ fontSize: 11, fontWeight: 800, color: [C.sub, C.crimson, C.amber, C.green][i] }}>局面 {i + 1}</div>
+            <div style={{ fontSize: 15, fontWeight: 800, color: C.ink }}>{s.t}</div>
+            <div style={{ fontSize: 12.3, lineHeight: 1.7, color: C.sub, marginTop: 3 }}>{s.voice}</div>
+            <div style={{ fontSize: 12.3, lineHeight: 1.7, marginTop: 4 }}><b>見える兆し：</b>{s.sign}</div>
+            <div style={{ fontSize: 12.3, lineHeight: 1.7, marginTop: 4 }}><b>支援する側がすること：</b>{s.act}</div>
+          </div>
+        ))}
+      </div>
+      {prNote(<><b>切替直後の落ち込み：</b>{X.curve.dip}</>, C.violet, "#F6F3FF")}
+      <CcFoldBar />
+      <CcFold id="roles" defaultOpen title="推進の役割" meta={X.roles.map((r) => r.t.replace(/（.*）/, "")).join("・")}>
+        <PrTable head={["役割", "だれが", "何をするか", "よくある失敗"]} rows={X.roles.map((r) => [r.t, r.who, r.does, r.pit])} min={820} />
+      </CcFold>
+      <CcFold id="commit" defaultOpen title={X.commitment.title} meta={X.commitment.levels.map((l) => l.t).join(" → ")}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.commitment.lead}</p>
+        <ol style={{ listStyle: "none", padding: 0, margin: 0 }}>
+          {X.commitment.levels.map((l, i) => (
+            <li key={i} style={{ display: "grid", gridTemplateColumns: "34px minmax(0,1fr)", gap: 10, padding: "8px 0", borderTop: i ? `1px solid ${C.line}` : "none", marginLeft: `${Math.min(i, 5) * 2}%` }}>
+              <span style={{ width: 30, height: 30, borderRadius: 8, background: C.violet, opacity: 0.45 + i * 0.11, color: "#fff", fontWeight: 800, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span>
+              <span style={{ minWidth: 0 }}><b style={{ fontSize: 14, color: C.ink }}>{l.t}</b>
+                <span style={{ display: "block", fontSize: 12.5, lineHeight: 1.7 }}><span style={{ color: C.sub }}>確かめ方：</span>{l.sign}</span>
+                <span style={{ display: "block", fontSize: 12.5, lineHeight: 1.7 }}><span style={{ color: C.sub }}>次の段に上げる働きかけ：</span>{l.push}</span></span>
+            </li>
+          ))}
+        </ol>
+      </CcFold>
+      <CcFold id="power" defaultOpen title={X.powermap.title} meta={`作り方${X.powermap.steps.length}手順・4つの区画`}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.powermap.lead}</p>
+        <PrPowerMap m={X.powermap} />
+        {prH(`作り方（${X.powermap.steps.length}）`)}
+        <PrTN items={X.powermap.steps.map((n) => ({ t: "", n }))} col={C.violet} />
+        {X.powermap.cautions.map((c, i) => <React.Fragment key={i}>{prNote(<><b>注意：</b>{c}</>, C.crimson, "#FDEEEF")}</React.Fragment>)}
+      </CcFold>
+      <PrPowerExercise ex={X.exercise} m={X.powermap} />
+      <CcFold id="stake" title={X.stakeholder.title} meta={`${X.stakeholder.rows.length}つのまとまり × ${X.stakeholder.cols.length - 1}つの観点`}>
+        <PrTable head={X.stakeholder.cols} rows={X.stakeholder.rows} min={900} />
+      </CcFold>
+      <CcFold id="msg" title={X.messages.title} meta={`伝える中身${X.messages.themes.length}つ・相手別の例${X.messages.examples.length}`}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.messages.lead}</p>
+        <PrTN items={X.messages.themes} col={C.violet} />
+        {prH("例：相手に合わせた芯の文（架空のB社）")}
+        <PrTable head={["相手", "芯の文"]} rows={X.messages.examples} min={520} />
+        {prH("伝え方の決まり")}
+        <PrBullets items={X.messages.rules} mark="・" col={C.violet} />
+      </CcFold>
+      <CcFold id="plan" title={X.comm_plan.title} meta={`${X.comm_plan.rows.length}つの時期・${X.comm_plan.cols.slice(1).join("・")}`}>
+        <PrTable head={X.comm_plan.cols} rows={X.comm_plan.rows} min={980} />
+      </CcFold>
+      <CcFold id="chan" title="伝える手段の使い分け" meta={`${X.channels.length}つの手段`}>
+        <PrTable head={["手段", "向いていること", "気をつけること"]} rows={X.channels.map((c) => [c.t, c.good, c.bad])} min={640} />
+      </CcFold>
+      <CcFold id="resist" defaultOpen title="抵抗の5つの型と向き合い方" meta={X.resistance.map((r) => r.t).join("・")}>
+        <PrTable head={["型", "よく聞く声", "背景", "向き合い方"]} rows={X.resistance.map((r) => [r.t, r.voice, r.why, r.act])} min={820} />
+      </CcFold>
+      <CcFold id="board" title={X.board.title} meta={X.board.cols.join(" → ")}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.board.lead}</p>
+        <div style={{ display: "grid", gridTemplateColumns: `repeat(${X.board.cols.length}, minmax(96px,1fr))`, gap: 6, overflowX: "auto", marginBottom: 8 }}>
+          {X.board.cols.map((c, i) => <div key={c} style={{ background: "#F1F4F9", border: `1px solid ${C.line}`, borderRadius: 8, padding: "6px 8px", fontSize: 12.5, fontWeight: 800, color: C.ink, textAlign: "center" }}>{c}</div>)}
+        </div>
+        <PrBullets items={X.board.rules} mark="・" col={C.violet} />
+      </CcFold>
+      <CcFold id="kpi" defaultOpen title={X.kpi.title} meta={X.kpi.layers.map((l) => l.t.replace(/（.*）/, "")).join(" → ")}>
+        <p style={{ fontSize: 13, lineHeight: 1.8, margin: "0 0 8px" }}>{X.kpi.lead}</p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,230px),1fr))", gap: 8 }}>
+          {X.kpi.layers.map((l, i) => (
+            <div key={i} style={{ background: "#fff", border: `1px solid ${C.line}`, borderTop: `3px solid ${[C.sub, C.violet, C.green][i % 3]}`, borderRadius: 10, padding: "9px 11px" }}>
+              <div style={{ fontSize: 14, fontWeight: 800, color: C.ink }}>{l.t}</div>
+              <div style={{ fontSize: 12.3, lineHeight: 1.7, color: C.txt, margin: "3px 0 5px" }}>{l.n}</div>
+              <PrBullets items={l.ex} mark="▸" col={[C.sub, C.violet, C.green][i % 3]} />
+            </div>
+          ))}
+        </div>
+        <PrBullets items={X.kpi.tips} mark="・" col={C.violet} />
+      </CcFold>
+      <CcFold id="pit" title="チェンジマネジメントのよくある失敗" meta={`${X.pitfalls.length}つ`}>
+        <PrBullets items={X.pitfalls} mark="✕" col={C.crimson} />
+      </CcFold>
+      <div style={{ fontSize: 11.5, color: C.sub, lineHeight: 1.7 }}>※ 一般的な考え方を書き下ろしたもの。会社・人物・数値はすべて架空。</div>
+    </div></CcFoldScope>
+  );
+}
+
+// ---------- 3. デリバリーの基本 ----------
 function PrSkill({ s, col }) {
   return (
     <CcFold id={s.id} title={s.t} accent={col} meta={`手順${s.steps.length}・型「${s.template.title}」・確認${s.check.length}`}>
@@ -328,7 +543,7 @@ function PracticeDeliveryTab({ lang }) {
   );
 }
 
-// ---------- 3. Excel・PowerPoint の基本 ----------
+// ---------- 4. Excel・PowerPoint の基本 ----------
 function PrSkillCards({ items, col }) {
   return (
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,300px),1fr))", gap: 10 }}>
@@ -423,9 +638,14 @@ function PracticeToolsTab({ lang }) {
   );
 }
 
-// ---------- 4. 実務クイズ（記録は consulting_practice_quiz_v1 に { 添字: { ok, t } }） ----------
+// ---------- 5. 実務クイズ（記録は consulting_practice_quiz_v1 に { 添字: { ok, t } }） ----------
 // ref（問題の元になった所）を画面上の場所の名前にする。知らない ref はそのまま出す
 const PR_REF = {
+  depth: "業務改革の進め方 › 分析を症状で止めない", patterns: "業務改革の進め方 › 打ち手の型",
+  c_curve: "チェンジマネジメント › 変化を受け止める4つの局面", c_roles: "チェンジマネジメント › 推進の役割", c_commit: "チェンジマネジメント › 関わりの深さの6段階",
+  c_power: "チェンジマネジメント › パワーマップ", c_ex: "チェンジマネジメント › 演習：パワーマップ", c_stake: "チェンジマネジメント › 関係者分析表",
+  c_msg: "チェンジマネジメント › キーメッセージ", c_plan: "チェンジマネジメント › コミュニケーション計画", c_chan: "チェンジマネジメント › 伝える手段の使い分け",
+  c_resist: "チェンジマネジメント › 抵抗の5つの型", c_board: "チェンジマネジメント › 見える化ボード", c_kpi: "チェンジマネジメント › 進み具合と成果の測り方",
   flow: "業務改革の進め方 › 演習：業務フロー図", gap: "業務改革の進め方 › ギャップ分析の表", matrix: "業務改革の進め方 › 施策の優先順位付け",
   roles: "デリバリーの基本 › 職位ごとの役割", chart: "Excel・PowerPoint の基本 › グラフの選び方", chart2: "Excel・PowerPoint の基本 › グラフの選び方",
   slide: "Excel・PowerPoint の基本 › スライドの書き方",
@@ -438,6 +658,8 @@ const prRefLabel = (ref) => {
   if (!ref) return null;
   const st = PRACTICE.bpr.stages.find((s) => s.id === ref);
   if (st) return "業務改革の進め方 › " + st.t;
+  const at = PRACTICE.bpr.asis_tools.tools.find((s) => s.id === ref);
+  if (at) return "業務改革の進め方 › 現状把握の道具箱 › " + at.t;
   const sk = PRACTICE.delivery.skills.find((s) => s.id === ref);
   if (sk) return "デリバリーの基本 › " + sk.t;
   if (PR_REF[ref]) return PR_REF[ref];
@@ -463,7 +685,7 @@ function PracticeQuizTab({ lang, go }) {
   useEffect(() => { let ok = true; prLoad(PR_QKEY).then((v) => { if (!ok) return; recRef.current = v; setRec(v); build("all", "all", v); setLoaded(true); }); return () => { ok = false; }; }, []);
   const head = (
     <CcHead eyebrow="PRACTICE · QUIZ" title="実務クイズ — 型を使えるかを確かめる"
-      lead="業務改革の進め方・デリバリーの基本・Excel・PowerPoint の基本から出す4択。1問ずつ解き、選ぶと正解と解説が出る。解いた記録は端末に残り、ポータルの Mastery Track・今日の記録にも数える。" />
+      lead="業務改革の進め方・チェンジマネジメント・デリバリーの基本・Excel・PowerPoint の基本から出す4択。1問ずつ解き、選ぶと正解と解説が出る。解いた記録は端末に残り、ポータルの Mastery Track・今日の記録にも数える。" />
   );
   if (!N) return (
     <div>
@@ -472,7 +694,7 @@ function PracticeQuizTab({ lang, go }) {
       <Card style={{ textAlign: "center", padding: "28px 20px" }}>
         <div style={{ fontSize: 30 }}>🛠</div>
         <div style={{ fontSize: 16, fontWeight: 800, color: C.ink, marginTop: 6 }}>準備中</div>
-        <div style={{ fontSize: 13, color: C.sub, lineHeight: 1.8, marginTop: 4 }}>実務クイズの問題を作っているところ。先に「業務改革の進め方」「デリバリーの基本」「Excel・PowerPoint の基本」を読んでおくと解きやすい。</div>
+        <div style={{ fontSize: 13, color: C.sub, lineHeight: 1.8, marginTop: 4 }}>実務クイズの問題を作っているところ。先に「業務改革の進め方」「チェンジマネジメント」「デリバリーの基本」「Excel・PowerPoint の基本」を読んでおくと解きやすい。</div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "center", marginTop: 14 }}>
           {PR_T.map(([l, id, col]) => <button key={id} className="cc-btn" onClick={() => go && go(id)} style={prChip(false, col)}>{HUB_TABS[id].ja} →</button>)}
         </div>
