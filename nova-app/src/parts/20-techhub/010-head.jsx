@@ -48,6 +48,7 @@ const UI = {
   tab_fs_library: ["情報源ライブラリ", "Source Library"],
   tab_fs_refresh: ["月次メンテナンス", "Monthly Refresh"],
   tab_fs_collection: ["コレクション", "Collection"],
+  tab_aidd: ["AI駆動開発 資料", "AI-Driven Dev Library"],
   tab_architect: ["AIアーキテクト道場", "Architect Academy"],
   tab_archcase: ["アーキテクチャ事例", "Architecture Cases"],
   tab_govdojo: ["セキュリティ・ガバナンス道場", "Security & Governance Dojo"],

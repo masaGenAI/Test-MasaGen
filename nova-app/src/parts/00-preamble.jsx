@@ -23,6 +23,8 @@ const itL = (c, k, en) => (c ? (en && c[k + "En"]) || c[k] : "");
 import ITSEC_TAX from "./data/itsec-taxonomy.json";
 import ITSEC_SCEN from "./data/itsec-scenarios.json";
 import ITSEC_PRAC from "./data/itsec-practice.json";
+// TechHub「AI駆動開発 資料」の資料一覧・示唆（2026-12-15 調査）。技術道場の問題の src はここの id を指す
+import AIDD_LIB from "./data/aidd-library.json";
 
 // =============================================================================
 // QUIZ SAVE SLOT — ゲームのセーブのように、クイズの途中経過を1スロット保存/再開する
