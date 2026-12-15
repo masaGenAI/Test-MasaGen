@@ -47,7 +47,8 @@
   [
    "itsec",
    "checks-notes",
-   "dojo-quiz"
+   "dojo-quiz",
+   "aidd-library"
   ],
   [
    "foresight-library-a",
@@ -510,7 +511,7 @@
     "www.nist.gov",
     "digital-strategy.ec.europa.eu"
    ],
-   "hint": "技術道場のクイズ MCQS（全5,000問）。全問は読まない。年（2023〜2026）・「最新」「現在」・モデル名（GPT / Claude / Gemini / Llama など）・製品名・料金・上限値・統計の数字・規制の日付を含む問題を grep で洗い出し、正解や解説が今の事実と食い違うものを探す。クイズなので置換案は is_quiz: true（正解の番号と選択肢の長さの釣り合いを崩さない。崩れるなら unverified に理由を書く）。"
+   "hint": "技術道場のクイズ MCQS。全問は読まない。年（2023〜2026）・「最新」「現在」・モデル名（GPT / Claude / Gemini / Llama など）・製品名・料金・上限値・統計の数字・規制の日付を含む問題を grep で洗い出し、正解や解説が今の事実と食い違うものを探す。クイズなので置換案は is_quiz: true（正解の番号と選択肢の長さの釣り合いを崩さない。崩れるなら unverified に理由を書く）。 src を持つ問題（AI駆動開発 資料ライブラリの資料にもとづく問題）は aidd-library の範囲で資料と一緒に見る。"
   },
   {
    "key": "slalom-global",
@@ -769,6 +770,31 @@
     "www.gartner.com"
    ],
    "hint": "タブ aistack。部品 215-AISTACK.jsx は生成物なので手で直さない。data/aistack/ の sources.py（台帳）・data_src.py（図）・quiz_src.py（クイズ）を直し、README の手順（build_bank.py → check-batch → emit_part.py）で作り直す。時点のある数字：Menlo（年1回、次は2027年11月頃）、NVIDIA の四半期決算（粗利率・データセンター売上・見通し）、ICONIQ（半年ごと）、Gartner の AI 支出予測（本家はボット確認で取得不可。報道で確認）、IDC Japan、Epoch AI の推計。粗利率のカードは同じ時期の数字だけを並べる。クイズは添字で記録するので並べ替え・削除はしない。"
+  },
+  {
+   "key": "aidd-library",
+   "title": "AI駆動開発 資料ライブラリ",
+   "tabs": [
+    "aidd"
+   ],
+   "cadence": "quarterly",
+   "consts": [
+    "AIDD_*"
+   ],
+   "files": [
+    "nova-app/src/data/aidd-library.json"
+   ],
+   "hosts": [
+    "speakerdeck.com",
+    "www.ipa.go.jp",
+    "services.google.com",
+    "insights.bcg.com",
+    "labs.cloudsecurityalliance.org",
+    "arxiv.org",
+    "www.slideshare.net",
+    "home.jeita.or.jp"
+   ],
+   "hint": "タブ aidd（原稿 nova-app/src/data/aidd-library.json）。資料の要旨・主要データは各資料が書いたことなので直さない（記事の要約と同じ扱い）。点検するのは (1) 全リンクが開けるか・移転していないか（1件ずつ。ボット確認や403は「未確認」に回し、回避しない）、(2) 定点資料（DORA・IPA の DX動向・JEITA の報告書・Thoughtworks Technology Radar・BCG の調査など）に新しい版が出ていないか、(3) 示唆6観点の文が、資料の差し替えや削除で根拠を失っていないか。資料を差し替え・削除したら、技術道場 MCQS のうち src がその資料 id の問題も一緒に直す（quiz-authoring。問題の添字は変えない）。"
   }
  ]
 }
