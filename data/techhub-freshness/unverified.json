@@ -1,77 +1,5 @@
 [
  {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "[\"Chronicle / reCAPTCHA\", \"証跡集約とボット対策\"]、[\"Terraform / Deployment Manager\", ...]、[\"Recommendations AI\", \"レコメンド\"]",
-  "concern": "Chronicle は Google Security Operations（Google SecOps）へ改称（クイズ解説は2024年4月と記載）。Deployment Manager は廃止方向、Recommendations AI は Vertex AI Search for commerce 系へ再編されている可能性。",
-  "why": "Google Cloud の該当ページが取得不能（docs.cloud.google.com 名前解決不可）か本文が切れており、改称・廃止日を確認できなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "[\"Azure OpenAI / Foundry\", \"GPT中心の生成AI基盤\"]、[\"Custom Vision / Video Indexer\", ...]",
-  "concern": "Azure AI Foundry は Microsoft Foundry に改称済み（Learn で確認）で、Azure OpenAI は「Azure OpenAI in Foundry Models」と呼ばれる。ただし「Azure OpenAI / Foundry」は誤りとまでは言えず置換案は出していない。Custom Vision は終了予定（クイズ解説は2028年9月25日）だが本セッションで未確認。",
-  "why": "改称の事実は Learn で確認したが、表現が誤りか好みかの境界で、事実を断定できる箇所が無い。Custom Vision の終了日は一次情報を開いていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "[\"Neptune / QLDB\", \"グラフDBと改ざん検知の台帳DB\"]（比較表 AWS データベース。他に 144920/144926 行の早見表にも QLDB）",
-  "concern": "Amazon QLDB は 2025-07-31 に提供終了（移行先は Aurora PostgreSQL）とされ、比較表・早見表は現役のように載っている。BANK の解説は既に提供終了と書いている。",
-  "why": "AWS 公式の QLDB ドキュメント（docs.aws.amazon.com/qldb/…）と AWS Database Blog の移行記事は、開いても 404 か QLDB の記載なし。クラスメソッドの記事は名前解決できず開けない。検索要約しか根拠がないので直さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "[\"23ai VECTOR / HeatWave\", ...]（比較表 OCI）、GLOSSARY/早見表の「23ai」「23ai / SELECT AI」",
-  "concern": "Oracle Database 23ai は 2025-10-14 に Oracle AI Database 26ai に置き換わったとされる。BANK の 141626・141692・141693 行、CLOUD_DATA の OCI 行、早見表 DiagDbType は 23ai のまま（141710・142007 行は既に 26ai（旧 23ai））。",
-  "why": "www.oracle.com は 403、blogs.oracle.com・docs.oracle.com は名前解決できず、一次情報の本文を開けなかった。検索結果の要約だけでは直さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "GLOSSARY「市場シェア」：2026年時点でAWS約30%、Azure約20〜25%、GCP約10%、OCIは3%前後とされる（英訳は CLOUD_GLOSSARY_EN）",
-  "concern": "Synergy Research の 2026年Q2（2026-07-30 発表）は AWS 28%・Microsoft 20%・Google 15%と検索結果の要約にあり、GCP 約10%は古い疑いが強い。",
-  "why": "www.srgresearch.com と、それを報じた二次サイト（datacenterdynamics・itpro・petri）が名前解決できず開けなかった。OCI の 3% の出典も未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "Amazon Q Business は2026年7月31日から新規顧客の受付を終了（BANK 141701 行の解説、CLOUD_DATA は日付なし）",
-  "concern": "受付終了の日付が 7月31日で合っているか。",
-  "why": "AWS の Q Business ドキュメントは『no longer open to new customers』とだけ書いていて日付が無い。日付は直さず残す（受付終了そのものは確認済み）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "Agent Platform（旧Vertex AI）の安全フィルタ・AutoML・ラベリング・蒸留・RAG Engine（BANK 141698・141699・141706・141717・141728・141732 行）",
-  "concern": "これらの機能に、Pipelines・Feature Store・Model Registry・Model Monitoring のような新しい正式名があるか。",
-  "why": "Google の名称変更表にこれらの行が無い（RAG Engine は新旧とも同じ表記）。新名称を作らず、基盤名の旧称だけを直した。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "cloud-dojo",
-  "tab": "dojo",
-  "current_text": "『Amazon Quick』の記述（本範囲では BANK 141701 と CLOUD_DATA の2か所を直す。他の範囲の 123946・140351・154782・175790・176042・176056・176244 行付近にも残る）",
-  "concern": "Amazon Quick は 2026-11-09 に AWS Quick へ改称。他の範囲（architect-sa など）の記述も同じ改称の対象。",
-  "why": "担当範囲外なので置換案は出していない。別の担当者の範囲で確かめて直す。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
   "area": "architect-sa",
   "tab": "architect",
   "current_text": "ARCH_SECTIONS・ACAD_QUIZ の例示「Haiku/GPT-4o-mini相当」「GPT-4クラス」",
@@ -144,276 +72,6 @@
   "last_tried": "2026-11-12"
  },
  {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "AgentKit（Agent Builder/Evalsは2026年11月30日に提供終了予定）",
-  "concern": "終了予定日まで19日。11月30日を過ぎると「予定」のままでは古くなる。日付そのものも一次情報で確かめられていない。",
-  "why": "再試行：OpenAI Python SDK の変更履歴（v3.50.0・2026-11-12 まで）に Agent Builder／AgentKit の語は無く、openai.com 系は開けない。11月30日の終了予定は未確認のまま（期限は未到来）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "…ChatGPT Enterpriseの業務統合、Secure MCP Tunnel、評価とファインチューニング。",
-  "concern": "「Secure MCP Tunnel」という名称と現在の提供状況が未確認。",
-  "why": "OpenAI 公式ページを開けず、公式 SDK の更新履歴にも該当語が無かった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Apple Intelligence（Siri AI・iOS 27で2026年9月に英語ベータ開始）・オンデバイスML・Private Cloud Compute",
-  "concern": "記述は二次情報と一致するが、現在もベータ・英語のみかは未確認。iOS 27.3 のベータが11月3日に出ており、対応範囲が近く変わる可能性がある。",
-  "why": "apple.com・support.apple.com・machinelearning.apple.com はこの環境の許可外。Wikipedia では iOS 27 が 2026-09-14 公開、Siri AI はベータ、最新版は 27.2.1（11月9日）、EU と中国は開始時に対象外と確認できた。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Apple｜AIML (Apple Intelligence)",
-  "concern": "組織名「AIML」が現状と合わない可能性。2025年12月1日に Giannandrea 氏の退任と、AI 組織の Federighi 氏（Subramanya 氏）・Khan 氏・Cue 氏への再編が発表されたとされる。",
-  "why": "Apple ニュースルームと配信元（businesswire）を開けず、検索結果の要約しか見られていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Gemini Enterprise（旧Agentspace）",
-  "concern": "Google Cloud の製品ページ（cloud.google.com/gemini-enterprise）の題が「Gemini for business: The universal work agent」になっている。製品名が変わったのか、売り出し方の表記だけなのか不明。",
-  "why": "Google の docs 検索結果の要約は「2025-10-09 に Agentspace は Gemini Enterprise の一部になった」と一致するが、公式ページ本文で改称の文は開けなかった（Gemini Enterprise のリリースノートは先頭10万字に該当文なし、残りは未読）。名称は変更の兆候なし。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "CUDA・NIM・NeMo・Dynamo-Triton（旧Triton Inference Server）・DGX Cloud",
-  "concern": "DGX Cloud を顧客向け製品として並べているが、NVIDIA の公式ページは「DGX Cloud is NVIDIA's internal cloud environment for building and operating AI at scale to support NVIDIA's most demanding internal AI use cases.」と自社内向けの環境として説明している。",
-  "why": "同じページに「NVIDIA DGX Cloud with AWS／Google Cloud／Microsoft Azure／OCI」の提供案内も残っており、外販をやめたとは断定できない。縮小の報道は検索結果の要約しか見られていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Amazon Q（Q Businessは2026年7月31日以降は新規顧客の受付終了、…）",
-  "concern": "新規受付の終了と移行先（Amazon Quick）は公式ドキュメントで確認できたが、「2026年7月31日」という日付は開いたページの本文に無かった。",
-  "why": "再確認：Q Business の availability-change ページ（新規顧客の受付終了・Quick への移行）は開けたが、本文に「2026年7月31日」の日付は無い。日付だけ未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Muse Spark（2026年4月・Superintelligence Labs初のモデル）／2026年4月公開のMuse Sparkはウェイト非公開でMeta AIに搭載",
-  "concern": "「Superintelligence Labs 初のモデル」「ウェイト非公開」と、Muse Wonder の公開日（2026-10-12 と報道）・位置づけを一次情報で確かめられていない。",
-  "why": "about.fb.com と research.meta.ai は許可外。ai.meta.com では Muse Spark（2026-04-08）と Muse Spark 1.1（2026-07-09）の記事、および研究ページの説明文にある「the new Muse Wonder series」までしか確認できなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "…ADK v1.0とA2A本番、managed MCPサーバ…",
-  "concern": "「A2A本番」「managed MCPサーバ」の現在の提供状況は未確認（アプリの文は今は「ADK 2.0（Python版は2026年5月にGA）」に直っている）。",
-  "why": "docs.cloud.google.com の関連ページは本文を確かめきれず、ADK 2.0 の GA 日は GitHub のリリース一覧（v2.14.1＝11月12日が最新、2.x が現行）では確認できなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "実装事例 › 各社エージェント基盤の競争：Amazon AgentCore、Google Agentspace/Vertex、Microsoft Agent Service、Salesforce Agentforce等 ／ 比較表 Google 行：Agentspace / Vertex",
-  "concern": "同じタブの Google カードは「Gemini Enterprise（旧Agentspace）」「Gemini Enterprise Agent Platform（旧Vertex AI）」と書いており、タブ内で名称が食い違う。",
-  "why": "Google は companies-a の担当範囲。置換が衝突しないよう、こちらからは置換案を出していない。Google Cloud のブログ（2026-05-13）で「Gemini Enterprise Agent Platform」の表記は見た。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "Oracle カード：OCI Generative AI・OCI Enterprise AI・Autonomous AI Database（旧Autonomous Database）・Fusion AI ／ 比較表 Oracle 行：OCI Gen AI｜Fusion AI",
-  "concern": "カードの最終確認（2026-10-25）の翌日から Oracle AI World 2026 が開かれており、検索結果では Fusion Agentic Applications・Fusion Claw・Oracle AI Workspace（OpenAI との協業）などが出ている。「Fusion AI」は正式な製品名ではなく、エージェント基盤の正式名は Oracle AI Agent Studio for Fusion Applications とみられる。",
-  "why": "再試行：oracle.com は403、Google Cloud ブログ（2026-11-06）で「Oracle Autonomous AI Database」「Fusion AI Agent Studio」の表記を前回見たのみ。Oracle 公式ページの本文は開けない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "ServiceNow カード：Now Assist（生成AIアシスト）、AI Agents（自律ワークフロー）、Now LLM/連携モデル… ／ 逆質問例「Now Assist導入で…」／ 比較表：Now LLM｜AI Agents / Now Assist",
-  "concern": "検索結果の要約では、製品内のラベルや文書で Now Assist・Moveworks・AI Experience の表記が ServiceNow Otto に改められたとある。Now Assist の名称が今も製品名として残っているかは不明。",
-  "why": "servicenow.com は名前解決できず開けない。検索結果の要約では、Otto が Now Assist・Moveworks・AI Experience を『reimagined as ServiceNow Otto』と統合し、Now Assist の公式ページは『Otto は Now Assist の改称ではない』と書くとある。Now Assist が現役の製品名かを本文で確かめられない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "Salesforce カード：Einstein Trust Layer（ガードレール/マスキング）",
-  "concern": "公式の Trusted AI ページは見出しと本文で「Salesforce Trust Layer」を使い、「Einstein Trust Layer」は FAQ に1回だけ残る。改称された可能性がある。",
-  "why": "検索結果の要約では、Salesforce の金融向けページが「Agentforce Trust Layer（formerly Einstein Trust Layer）」、Trailhead に「Meet the Agentforce Trust Layer」があるが、help.salesforce.com の主な記事は今も Einstein Trust Layer。両表記が併存し、改称の発表日を確定できない（ページ本文は開けていない）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "日本市場：漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）。",
-  "concern": "2026年版が出ている（アプリの別の箇所は 2026-07-29 のプレスリリースを既に引用している）。二次情報では、シャドーAI関与は43%、AIガバナンスの欠如は68%に更新されている。担当の定数（COMPANIES・CASES・COMPARE）の外だが、同じタブ内にある。",
-  "why": "www.ibm.com がネットワーク許可外で原典を開けない。数字は二次情報（検索結果の要約）だけ。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "実装事例 › 業界横断調査（Databricks / Gartner）：エージェント搭載エンタープライズアプリは5%未満→40%へ急拡大予測。9割超の企業がAIスプロールを懸念。",
-  "concern": "Gartner の予測は「2025年の5%未満→2026年末までに40%」で、対象年が目前だが文中に年が無い。「9割超がAIスプロールを懸念」は Databricks・Gartner のどちらの調査か特定できなかった。",
-  "why": "gartner.com が 403 で開けない。AIスプロールの出典は探し切れていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "PKSHA Technology：対話AI（PKSHA ChatAgent〔旧PKSHA Chatbot・2025年8月改称〕・PKSHA VoiceAgent / AIヘルプデスク）",
-  "concern": "製品名・改称時期・経営陣に変更がないか。検索結果の要約では ChatAgent の名称は継続、2026年に PKSHA Dialogue の本格提供、PKSHA Voice AI の API 提供（8月）、VideoTouch の子会社化（6月）があり、代表は上野山勝也氏のまま。アプリの記述と矛盾する情報は見当たらなかった。",
-  "why": "2026-11-13 に再試行。pkshatech.com・prtimes.jp・it.impress.co.jp がこのセッションの通信許可の外で、本文を開けなかった（検索要約のみ）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エクサウィザーズ：法人向け生成AI「exaBase AI」〔旧exaBase 生成AI・2026年7月1日改称〕",
-  "concern": "改称の日付（7月1日）と提供会社。検索要約では「2026年7月より exaBase AI に名称変更」、提供は Exa Enterprise AI、親会社の代表取締役社長CEOは春田真氏で、アプリと矛盾しない。",
-  "why": "2026-11-13 に再試行。exawizards.com が通信許可の外で開けなかった。日付（1日）までは要約で確認できていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ABEJA：エンタープライズプラットフォーム事業（旧デジタルプラットフォーム事業・2026年4月に名称変更）",
-  "concern": "名称変更の時期。検索要約では 2026-04-14 に変更を発表しており、アプリと一致する見込み。2026年8月期の通期決算は確認できていない。",
-  "why": "2026-11-13 に再試行。abejainc.com・TDnet の開示PDF（jpx.co.jp、finboard）が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
-  "concern": "経営陣・事業名の変更。検索要約では代表取締役CEO 椎橋徹夫氏・COO兼CTO 藤原弘将氏のままで、社名変更やTOBの情報は無い。「AGT-X」立ち上げという見出しがあり、事業の柱の説明が変わっている可能性がある。",
-  "why": "2026-11-13 に再試行。laboro.ai と決算説明の本文を開けなかった（通信許可の外）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ギブリー：Track（Track Test・Track Talent Assessmentなど）・法人向け生成AI研修/導入支援・DX人材事業",
-  "concern": "主力の生成AI製品名。検索要約では 2026年の発表は「MANA Studio」「MANA Buddy」「Givery AIスキル標準 /2026」が中心で、アプリの製品欄に MANA Studio が無い。Track Test の名称が現行かも確認できていない。",
-  "why": "2026-11-13 に再試行。givery の公式サイト・prtimes.jp・webtan.impress.co.jp が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
-  "concern": "体制の記述は営業資料が根拠で、公開情報では確かめられない。検索要約ではシリーズCで総額60億円の調達、2026-08-26 に JAPAN & AI SUMMIT 2026 を開催、代表は永井元治氏。",
-  "why": "2026-11-13 に再試行。公開の一次情報に「9ドメイン/27オファリング」の記載が見つからず、公式サイトも通信許可の外。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：日本法人は2019年設立・2021年本格始動、港区愛宕。",
-  "concern": "Slalom 日本語サイトの Who we are は「2020 日本で設立されました」と表示しており、アプリの「2019年設立」（JETRO の2021年の告知が根拠）と1年ずれる。所在地（愛宕グリーンヒルズMORIタワー7F）は公式サイトで確認できた。",
-  "why": "2026-11-13 に再試行。JETRO のページ（jetro.go.jp）が通信許可の外で開けず、登記上の設立年月を確かめられなかった。どちらが正しいか決められない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：規模は資料により差（全社 約1万〜1.3万人／売上 約30億ドル）。",
-  "concern": "公式の人数・売上が出ていないか。公式サイトのリリース定型文（2026-08-06）は「54 offices in 12 countries」とだけ書き、人数・売上は載せていない。日本語サイトは「11カ国、45拠点」と古い数字のまま。",
-  "why": "2026-11-13 に再試行。公式の人数・売上の記載が見つからなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "シャドーAI起因の情報漏洩コスト +67万ドル／漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）",
-  "concern": "2026年版が出ている模様。検索要約（二次記事）では世界平均 499万ドル、シャドーAI関与は 43%（前年20%）、AIガバナンス未整備 68%（前年63%）。+67万ドルに当たる新しい差額は要約では不明。",
-  "why": "2026-11-13 に再試行。ibm.com・newsroom.ibm.com と二次記事（techrepublic.com、bakerdonelson.com）がいずれも通信許可の外で、本文を開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
-  "concern": "McKinsey「The state of AI in 2026: On the road to ROI」が出ている模様。検索要約ではAI利用は引き続き約9割、エージェントをスケール中は全体で約2割・大企業で40%。",
-  "why": "2026-11-13 に再試行。mckinsey.com が HTTP 503 を返し本文を取得できなかった（回避はしていない）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "AIのROIを完全達成した企業 28%／57%が『期待値が高すぎた』と回答。投資規律とROI設計が課題（Gartner 2026）",
-  "concern": "検索要約によると、出典は Gartner の 2026-04-07 のリリースで、28% は「インフラ・運用（I&O）部門のAIユースケースのうち、完全に成功しROI期待を満たした割合」（I&Oリーダー782人の調査）。アプリの「企業」という主語と対象範囲が合わない疑いがある。57% の定義も要約では2通りあり確定できない。",
-  "why": "2026-11-13 に再試行。gartner.com が HTTP 403 を返し本文を開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
-  "concern": "2027年末までの予測なので期限は過ぎていないが、Gartner が更新した予測を出していないかは未確認。",
-  "why": "2026-11-13 に再試行。gartner.com が 403 で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "国内 生成AI市場規模 1,016億→8,028億円／2024→2028、CAGR84.4%。JEITAは2030年に1兆7,774億円と別予測（IDC Japan）",
-  "concern": "IDC Japan の 2024年11月発表の予測。検索要約では CAGR 84.4% の期間は 2023〜2028年とされ、アプリの「2024→2028」と期間の書き方がずれる可能性がある。IDC の 2026-03-18 の発表は国内AI市場全体（2025年 2兆3,725億円→2029年 6兆8,897億円、CAGR 36.0%）で、生成AI単独の新しい予測は見つからなかった。",
-  "why": "2026-11-13 に再試行。生成AI単独の後継予測と、2024年11月の原発表の本文を開けていない（it.impress.co.jp は通信許可の外）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
-  "concern": "2025-11-25 公表の値として正しいことは NRI のリリースで確認した。例年11月下旬に次の回が出るため、2026年版が近く公表される可能性がある。",
-  "why": "2026-11-13 に再試行。2026-11-11 時点で 2026年版のリリースは検索で見つからず、NRI のニュース一覧ページは一覧が表示されなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "面接準備（INTERVIEW_PLAYBOOK）：「LP16項目に案件をマッピング」",
-  "concern": "Amazon の Leadership Principles の数（16）が今も同じか。古い疑いは弱い。",
-  "why": "2026-11-13 に再試行。amazon.jobs・aboutamazon.com が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "dojo-quiz",
   "tab": "dojo-quiz",
   "current_text": "デジタル市場法(DMA)とAIの関係…現時点でAIシステム自体は中核的プラットフォームサービス(CPS)として指定されていない",
@@ -446,42 +104,6 @@
   "current_text": "OpenAIが Assistants API の後継として打ち出したエージェント向けAPI（Responses API）",
   "concern": "Assistants API の廃止日（2026年中と案内）が過ぎている可能性。",
   "why": "platform.openai.com が開けず、openai-python の変更履歴にも記載なし。解説は『段階的廃止を告知した』と過去形で、現状でも誤りではない。",
-  "first_seen": "2026-11-13",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "2026年12月2日 同意のない性的画像・CSAM生成AIの禁止が適用（予定）／マーキング猶予の終了（2026年12月2日）",
-  "concern": "期限は未到来。欧州委員会ページは「2026年12月に適用」とのみ書き具体日は無い。12月2日の根拠はOJ本文(EUR-Lex)で、ボット確認のため本調査では読めていない",
-  "why": "今回は製品名・サービス名の改称・終了だけが焦点で、規制の中身・期限は見ていない（前回から変化なし）。EUR-Lex が取得不可。二次情報(法律事務所)のみ",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "us-co-sb26-189 / X.AI v. Weiser の差止め状況",
-  "concern": "2026年10月下旬時点の二次報道(JD Supra, Jones Walker等)で、司法長官の規則は未確定・PI申立て未開始。11月以降の変化は確認できず",
-  "why": "今回は製品名・サービス名の改称・終了だけが焦点で、規制の中身・期限は見ていない（前回から変化なし）。州司法長官ページ・裁判所記録を開いていない(検索結果のみ)",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "in-it-rules-synthetic-content-2026: 第二次改正案が確定したかは未確認",
-  "concern": "検索では2026年2月の改正のみ確認。第二次案の確定は見つからず",
-  "why": "今回は製品名・サービス名の改称・終了だけが焦点で、規制の中身・期限は見ていない（前回から変化なし）。MeitY/官報の一次ページを開いていない",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "Copilot Studio のコンテンツモデレーションは定義済みの有害カテゴリが対象で、Microsoft 365 Copilot のガバナンス・安全制御には…（lowcode.json、出典 security-and-governance）",
-  "concern": "Microsoft Learn の licensing ページは製品を「Microsoft Copilot」と呼んでおり、「Microsoft 365 Copilot」の呼称が整理中の可能性。",
-  "why": "出典ページ該当文での呼称を開いて確かめていない。Purview DLP の「Microsoft 365 Copilot location」は Learn に現存するため直さない。",
   "first_seen": "2026-11-13",
   "last_tried": "2026-11-13"
  },
@@ -546,33 +168,6 @@
   "concern": "McKinsey は2026年版の State of AI を出しているとの二次情報があり、数字が変わっている可能性がある。S&P と ISO 42001 の件数も新しい値がある可能性。",
   "why": "www.mckinsey.com は 503、www.spglobal.com は許可リスト外で開けない。（今回は製品名・モデル名の焦点外のため再確認していない）",
   "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "事例中の Azure OpenAI Service 表記（ARCH_AG・ARCH_OFC の個別事例、Azure AI Document Intelligence など）",
-  "concern": "当時の構成の記述なので現行名への書き換えは不要と判断。",
-  "why": "Azure AI Document Intelligence の現行名は未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_AG の構成図（Orchestrator Claude Sonnet 4.5、Nova 2 Lite など）",
-  "concern": "事例の公開時点のモデル名で、歴史的記述として正しい可能性が高い。",
-  "why": "原典（findy-tools.io）はこの環境から開けない。当時の名前のまま残す方針（focus.md）に従い変更しない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "AgentKit（Agent Builder/Evalsは2026年11月30日に提供終了予定）（TH_EN の会社紹介文）",
-  "concern": "提供終了日 2026-11-30 は今日（2026-11-13）より後でまだ有効。",
-  "why": "WebSearch の要約では OpenAI の deprecations ページに 2026-11-30 とあるが、developers.openai.com が名前解決できず原文を開けなかった。",
-  "first_seen": "2026-11-13",
   "last_tried": "2026-11-13"
  },
  {
@@ -1017,51 +612,6 @@
   "last_tried": "2026-11-13"
  },
  {
-  "area": "lexicon-frontier",
-  "tab": "lexicon",
-  "current_text": "部門ごとに無統制にAIツール・エージェントが増殖する状態。2026年調査では9割超の企業が懸念を表明。",
-  "concern": "古い疑いは低い。検索結果の要約では OutSystems「State of AI Development 2026」（2026年4月公表、94%がAIスプロールを懸念）と合っている。ただし出典名が本文に無い。",
-  "why": "www.outsystems.com と報道各社のページが、このセッションのネットワーク許可外で開けなかった。検索結果の要約だけなので確認済みにしていない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "lexicon",
-  "current_text": "能力のしきい値に安全策を紐づける段階的枠組み（ASL-1〜4+、生物安全レベルに倣う）。",
-  "concern": "RSP v3.x の本文が今も ASL-1〜4+ の階段をこの形で定義しているかは確かめられていない。改訂の説明記事は ASL-4 以降を「ほぼ未定義」とし、RSP を組み替えたと述べているので、括弧内の説明はさらに直す必要があるかもしれない。",
-  "why": "RSP 本文 PDF が許可外で取得できず、定義の中身は未確認のまま（製品名の観点では Claude の世代記述は無い）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "XIII. 横断記事の要点 — 27本（FT_ART の出典リンク https://findy-tools.io/articles/... 27件。表示は archcase タブ）",
-  "concern": "出典リンク切れ・移転の有無。",
-  "why": "findy-tools.io が許可外で開けなかった。27件とも未点検。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "FT_STAT・FT_TOOL・FT_FORK・FT_ARCH に出る製品名（Azure OpenAI Service、AWS Chatbot、Looker Studio、Vertex AI、Dataplex Universal Catalog、dbt Cloud など）",
-  "concern": "収集後に改称された製品名が含まれる可能性がある。",
-  "why": "FT_STAT 等は『公開されたままの層別構成・2026年9月収集』の引用データ（quoted_consts）なので名称は書き換えない方針。個々の改称（例: Azure OpenAI Service→Azure OpenAI in Foundry Models、Vertex AI→Agent Platform）の有無は引用データのため直さず、ここに記録だけ残す",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "製造ラインへのヒューマノイド導入は…実際のライン投入例はまだ少なく、多くは実証実験の段階にある。",
-  "concern": "2026年に量産・ライン投入の発表が増えており、「萌芽」の評価が今も妥当かは要確認。",
-  "why": "定性的な評価で、一次情報（各社の発表）のサイトが許可外で開けなかった。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "dojo-certs",
   "tab": "dojo-certs (CISSP_DOMAINS)",
   "current_text": "CISSP 8ドメイン（セキュリティとリスクマネジメント〜ソフトウェア開発セキュリティ）",
@@ -1149,42 +699,6 @@
   "concern": "時点が明記された注記の代表だけ確認。残りの製品名・料金・版は個別に開いていない。",
   "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。時間内に全件は見られず。",
   "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "toolbox-proposal",
-  "tab": "proposal",
-  "current_text": "PROP_BATTLE/営業用: 「Intercom Finの解決1件$0.99が公開参照例」",
-  "concern": "料金改定の有無",
-  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。fin.ai / www.fin.ai が名前解決不可。検索要約では$0.99だが本文未確認",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "toolbox-proposal",
-  "tab": "proposal",
-  "current_text": "FIN_GATE: 2025年Amazonがサーバー耐用年数を6年→5年へ、IFRIC 2021年アジェンダ決定、日本基準の自社利用ソフトウェア(5年以内)",
-  "concern": "会計基準の改正・新情報の有無",
-  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。時間配分上、出典を開けるホストが無く未着手",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "toolbox-proposal",
-  "tab": "proposal",
-  "current_text": "DBS S$10億(2025年)、MIT 完全内製の成功率約1/3",
-  "concern": "新しい年次版の有無",
-  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。出典ホストが開けず未確認",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "toolbox-proposal",
-  "tab": "proposal",
-  "current_text": "Intercom Fin（PROP_BATTLE・CONTRACT_FORMS・SALES_DRILLS・クイズなど約40か所の『Intercom Fin』）",
-  "concern": "Intercom 社は2026-05-12に社名を Fin へ変更し、Intercom の名称はヘルプデスク製品に残ると複数の記事・検索結果が伝える。製品名『Fin（AIエージェント）』自体は変わらないため誤りとは言い切れない。','$0.99/解決』の現行単価も未確認。",
-  "why": "intercom.com・fin.ai・ideas.fin.ai・cxtoday.com が開けず、検索の要約文のみが根拠で原文を控えられない。クイズ多数に及び、置換の要否は人の判断が必要。",
-  "first_seen": "2026-11-13",
   "last_tried": "2026-11-13"
  },
  {
@@ -1456,5 +970,545 @@
   "why": "拒否されたサイトは回避していない。別の公式の根拠（自社の別ドメイン、SEC）が無いものは推測で埋めない。",
   "first_seen": "2026-11-14",
   "last_tried": "2026-11-14"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "CUDA・NIM・NeMo・Dynamo-Triton（旧Triton Inference Server）・DGX Cloud",
+  "concern": "DGX Cloud を顧客向け製品として並べているが、NVIDIA の公式ページは「DGX Cloud is NVIDIA's internal cloud environment for building and operating AI at scale to support NVIDIA's most demanding internal AI use cases.」と自社内向けの環境として説明している。",
+  "why": "同じページに「NVIDIA DGX Cloud with AWS／Google Cloud／Microsoft Azure／OCI」の提供案内も残っており、外販をやめたとは断定できない。縮小の報道は検索結果の要約しか見られていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "…ChatGPT Enterpriseの業務統合、Secure MCP Tunnel、評価とファインチューニング。",
+  "concern": "「Secure MCP Tunnel」という名称と現在の提供状況が未確認。",
+  "why": "検索結果に developers.openai.com の公式ページ（secure-mcp-tunnels）と公式ブログが出るが、developers.openai.com は名前解決できず本文を開けなかった。openai.com 側に該当ページは見つからず。名称は存在する兆候あり、現状の提供段階は未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Apple Intelligence（Siri AI・iOS 27で2026年9月に英語ベータ開始）・オンデバイスML・Private Cloud Compute",
+  "concern": "現在もベータか、対応言語・地域（EU・中国の扱い）がどうなったか。検索結果の要約では iOS 27.2 で仏・日・韓・葡・西語が追加、27.3 ベータでさらに追加、EU は未提供とされる。",
+  "why": "apple.com（newsroom 含む）は名前解決できず本文を開けなかった。記述の「2026年9月に英語ベータ開始」は過去の事実として矛盾は見つからないが、一次情報では未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Apple｜AIML (Apple Intelligence)",
+  "concern": "組織名「AIML」が現状と合うか。Apple の2025年12月1日の発表では Giannandrea 氏が退任（2026年春）し、Subramanya 氏が AI 担当VPとして Federighi 氏の下で Foundation Models・ML研究・AI安全性を率い、残りは Khan 氏と Cue 氏へ移るとされる。",
+  "why": "apple.com の newsroom は開けず、検索結果の要約だけ。「AIML」という部門名が今も使われているかは確かめられない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Gemini Enterprise（旧Agentspace）",
+  "concern": "「旧Agentspace」の改称を一次情報で確かめられない。",
+  "why": "開いた Google Cloud の2026-04-22付ブログと名称変更表には Agentspace の語が無い。cloud.google.com/gemini-enterprise の題は「Gemini for business」で、既存の「Gemini Enterprise」顧客向けの案内が残る。検索結果では cloud.google.com/products/agentspace の題が「Gemini for enterprise」。名称の経緯は未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Amazon Q（Q Businessは2026年7月31日以降は新規顧客の受付終了、…）",
+  "concern": "受付終了の日付が資料で食い違う：AWS の「Service Availability Updates」（2026年6月）は「2026年7月30日から新規顧客はアクセス不可」、Q Business のドキュメントは検索結果の要約では7月31日。開けた Q Business の availability-change と what-is のページ本文には日付が無かった。",
+  "why": "一次情報どうしで30日・31日が割れ、どちらかを断定できない。受付終了と Amazon Quick への移行推奨自体は確認済み。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Muse Spark（2026年4月・Superintelligence Labs初のモデル）／2026年4月公開のMuse Sparkはウェイト非公開でMeta AIに搭載",
+  "concern": "「Superintelligence Labs 初のモデル」「ウェイト非公開」。",
+  "why": "Meta AI Research のページは Muse Spark の各版の日付までで、ウェイトの公開状況や「初のモデル」の位置づけは書かれていない（Muse Image/Video を「Superintelligence Labs 初のメディア生成モデル」とする文のみ）。about.fb.com は開けず。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "…ADK v1.0とA2A本番、managed MCPサーバ…（現行の文は「ADK 2.0（Python版は2026年5月にGA）とA2A本番、managed MCPサーバ」）",
+  "concern": "「ADK 2.0（Python版は2026年5月にGA）」「A2A本番」「managed MCPサーバ」の現在の提供状況。",
+  "why": "Gemini Enterprise Agent Platform のリリースノート先頭10万字（71千字は未読）に該当記載なし。ai.google.dev は開けず。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Dynamo-Triton（旧Triton Inference Server）",
+  "concern": "改称の事実（2025-03-18）は検索結果の要約で確認できるが、NVIDIA の本文は開けていない。",
+  "why": "developer.nvidia.com と docs.nvidia.com は名前解決できず。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "実装事例 › 各社エージェント基盤の競争：Amazon AgentCore、Google Agentspace/Vertex、Microsoft Agent Service、Salesforce Agentforce等 ／ 比較表 Google 行：Agentspace / Vertex",
+  "concern": "同じタブの Google カードは「Gemini Enterprise（旧Agentspace）」「Gemini Enterprise Agent Platform（旧Vertex AI）」と書いており、タブ内で名称が食い違う。",
+  "why": "Google は companies-a の担当範囲で置換を衝突させないため案を出さない。Google Cloud 側の本文はこの回で再確認していない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "Oracle カード：OCI Generative AI・OCI Enterprise AI・Autonomous AI Database（旧Autonomous Database）・Fusion AI ／ 比較表 Oracle 行：OCI Gen AI｜Fusion AI",
+  "concern": "カードの最終確認（2026-10-25）の翌日から Oracle AI World 2026 が開かれており、検索結果では Fusion Agentic Applications・Fusion Claw・Oracle AI Workspace（OpenAI との協業）などが出ている。「Fusion AI」は正式な製品名ではなく、エージェント基盤の正式名は Oracle AI Agent Studio for Fusion Applications とみられる。",
+  "why": "oracle.com は 403（AI World 2026 の 2026-10-26 付プレスリリースは検索結果に出るが本文を開けない）。『Fusion AI』が正式名か、Oracle AI Agent Studio for Fusion Applications 等への置換が妥当かを本文で確かめられない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "ServiceNow カード：Now Assist（生成AIアシスト）、AI Agents（自律ワークフロー）、Now LLM/連携モデル… ／ 逆質問例「Now Assist導入で…」／ 比較表：Now LLM｜AI Agents / Now Assist",
+  "concern": "検索結果の要約では、製品内のラベルや文書で Now Assist・Moveworks・AI Experience の表記が ServiceNow Otto に改められたとある。Now Assist の名称が今も製品名として残っているかは不明。",
+  "why": "newsroom.servicenow.com / investor.servicenow.com / docs.servicenow.com は名前解決できない・許可外。Otto 発表（2026年5月）と Now Assist の現況を一次情報の本文で確かめられない。アプリは既に Otto を併記している。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "Salesforce カード：Einstein Trust Layer（ガードレール/マスキング）",
+  "concern": "公式の Trusted AI ページは見出しと本文で「Salesforce Trust Layer」を使い、「Einstein Trust Layer」は FAQ に1回だけ残る。改称された可能性がある。",
+  "why": "salesforce.com/artificial-intelligence/trusted-ai/ を開いた：本文は『Salesforce Trust Layer』が主で『Einstein Trust Layer』が1回残り、『Agentforce Trust Layer』や改称の注記は無い。改称を本文で確認できず、help/trailhead は許可外。直さない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "日本市場：漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）。",
+  "concern": "2026年版が出ている（アプリの別の箇所は 2026-07-29 のプレスリリースを既に引用している）。二次情報では、シャドーAI関与は43%、AIガバナンスの欠如は68%に更新されている。担当の定数（COMPANIES・CASES・COMPARE）の外だが、同じタブ内にある。",
+  "why": "www.ibm.com / newsroom.ibm.com は許可外。2026年版（2026-07-29公開）の数字は二次情報（検索要約）だけで、原典を開けていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "実装事例 › 業界横断調査（Databricks / Gartner）：エージェント搭載エンタープライズアプリは5%未満→40%へ急拡大予測。9割超の企業がAIスプロールを懸念。",
+  "concern": "Gartner の予測は「2025年の5%未満→2026年末までに40%」で、対象年が目前だが文中に年が無い。「9割超がAIスプロールを懸念」は Databricks・Gartner のどちらの調査か特定できなかった。",
+  "why": "gartner.com は403、AIスプロールの出典も特定できず。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "PKSHA Technology：対話AI（PKSHA ChatAgent〔旧PKSHA Chatbot・2025年8月改称〕・PKSHA VoiceAgent / AIヘルプデスク）",
+  "concern": "製品名・改称時期・経営陣に変更がないか。検索結果の要約では ChatAgent の名称は継続、2026年に PKSHA Dialogue の本格提供、PKSHA Voice AI の API 提供（8月）、VideoTouch の子会社化（6月）があり、代表は上野山勝也氏のまま。アプリの記述と矛盾する情報は見当たらなかった。",
+  "why": "2026-11-13 に再試行。pkshatech.com・prtimes.jp・it.impress.co.jp がこのセッションの通信許可の外で、本文を開けなかった（検索要約のみ）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "エクサウィザーズ：法人向け生成AI「exaBase AI」〔旧exaBase 生成AI・2026年7月1日改称〕",
+  "concern": "改称の日付（7月1日）と提供会社。検索要約では「2026年7月より exaBase AI に名称変更」、提供は Exa Enterprise AI、親会社の代表取締役社長CEOは春田真氏で、アプリと矛盾しない。",
+  "why": "2026-11-13 に再試行。exawizards.com が通信許可の外で開けなかった。日付（1日）までは要約で確認できていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "ABEJA：エンタープライズプラットフォーム事業（旧デジタルプラットフォーム事業・2026年4月に名称変更）",
+  "concern": "名称変更の時期。検索要約では 2026-04-14 に変更を発表しており、アプリと一致する見込み。2026年8月期の通期決算は確認できていない。",
+  "why": "2026-11-13 に再試行。abejainc.com・TDnet の開示PDF（jpx.co.jp、finboard）が通信許可の外で開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
+  "concern": "経営陣・事業名の変更。検索要約では代表取締役CEO 椎橋徹夫氏・COO兼CTO 藤原弘将氏のままで、社名変更やTOBの情報は無い。「AGT-X」立ち上げという見出しがあり、事業の柱の説明が変わっている可能性がある。",
+  "why": "2026-11-13 に再試行。laboro.ai と決算説明の本文を開けなかった（通信許可の外）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "ギブリー：Track（Track Test・Track Talent Assessmentなど）・法人向け生成AI研修/導入支援・DX人材事業",
+  "concern": "主力の生成AI製品名。検索要約では 2026年の発表は「MANA Studio」「MANA Buddy」「Givery AIスキル標準 /2026」が中心で、アプリの製品欄に MANA Studio が無い。Track Test の名称が現行かも確認できていない。",
+  "why": "2026-11-13 に再試行。givery の公式サイト・prtimes.jp・webtan.impress.co.jp が通信許可の外で開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
+  "concern": "体制の記述は営業資料が根拠で、公開情報では確かめられない。検索要約ではシリーズCで総額60億円の調達、2026-08-26 に JAPAN & AI SUMMIT 2026 を開催、代表は永井元治氏。",
+  "why": "2026-11-13 に再試行。公開の一次情報に「9ドメイン/27オファリング」の記載が見つからず、公式サイトも通信許可の外。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Slalom：日本法人は2019年設立・2021年本格始動、港区愛宕。",
+  "concern": "Slalom 日本語サイトの Who we are は「2020 日本で設立されました」と表示しており、アプリの「2019年設立」（JETRO の2021年の告知が根拠）と1年ずれる。所在地（愛宕グリーンヒルズMORIタワー7F）は公式サイトで確認できた。",
+  "why": "2026-11-13 に再試行。JETRO のページ（jetro.go.jp）が通信許可の外で開けず、登記上の設立年月を確かめられなかった。どちらが正しいか決められない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Slalom：規模は資料により差（全社 約1万〜1.3万人／売上 約30億ドル）。",
+  "concern": "公式の人数・売上が出ていないか。公式サイトのリリース定型文（2026-08-06）は「54 offices in 12 countries」とだけ書き、人数・売上は載せていない。日本語サイトは「11カ国、45拠点」と古い数字のまま。",
+  "why": "2026-11-13 に再試行。公式の人数・売上の記載が見つからなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "シャドーAI起因の情報漏洩コスト +67万ドル／漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）",
+  "concern": "2026年版が出ている模様。検索要約（二次記事）では世界平均 499万ドル、シャドーAI関与は 43%（前年20%）、AIガバナンス未整備 68%（前年63%）。+67万ドルに当たる新しい差額は要約では不明。",
+  "why": "2026-11-13 に再試行。ibm.com・newsroom.ibm.com と二次記事（techrepublic.com、bakerdonelson.com）がいずれも通信許可の外で、本文を開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
+  "concern": "McKinsey「The state of AI in 2026: On the road to ROI」が出ている模様。検索要約ではAI利用は引き続き約9割、エージェントをスケール中は全体で約2割・大企業で40%。",
+  "why": "2026-11-13 に再試行。mckinsey.com が HTTP 503 を返し本文を取得できなかった（回避はしていない）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "AIのROIを完全達成した企業 28%／57%が『期待値が高すぎた』と回答。投資規律とROI設計が課題（Gartner 2026）",
+  "concern": "検索要約によると、出典は Gartner の 2026-04-07 のリリースで、28% は「インフラ・運用（I&O）部門のAIユースケースのうち、完全に成功しROI期待を満たした割合」（I&Oリーダー782人の調査）。アプリの「企業」という主語と対象範囲が合わない疑いがある。57% の定義も要約では2通りあり確定できない。",
+  "why": "2026-11-13 に再試行。gartner.com が HTTP 403 を返し本文を開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
+  "concern": "2027年末までの予測なので期限は過ぎていないが、Gartner が更新した予測を出していないかは未確認。",
+  "why": "2026-11-13 に再試行。gartner.com が 403 で開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "国内 生成AI市場規模 1,016億→8,028億円／2024→2028、CAGR84.4%。JEITAは2030年に1兆7,774億円と別予測（IDC Japan）",
+  "concern": "IDC Japan の 2024年11月発表の予測。検索要約では CAGR 84.4% の期間は 2023〜2028年とされ、アプリの「2024→2028」と期間の書き方がずれる可能性がある。IDC の 2026-03-18 の発表は国内AI市場全体（2025年 2兆3,725億円→2029年 6兆8,897億円、CAGR 36.0%）で、生成AI単独の新しい予測は見つからなかった。",
+  "why": "2026-11-13 に再試行。生成AI単独の後継予測と、2024年11月の原発表の本文を開けていない（it.impress.co.jp は通信許可の外）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
+  "concern": "2025-11-25 公表の値として正しいことは NRI のリリースで確認した。例年11月下旬に次の回が出るため、2026年版が近く公表される可能性がある。",
+  "why": "2026-11-13 に再試行。2026-11-11 時点で 2026年版のリリースは検索で見つからず、NRI のニュース一覧ページは一覧が表示されなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "面接準備（INTERVIEW_PLAYBOOK）：「LP16項目に案件をマッピング」",
+  "concern": "Amazon の Leadership Principles の数（16）が今も同じか。古い疑いは弱い。",
+  "why": "2026-11-13 に再試行。amazon.jobs・aboutamazon.com が通信許可の外で開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "lexicon",
+  "current_text": "部門ごとに無統制にAIツール・エージェントが増殖する状態。2026年調査では9割超の企業が懸念を表明。",
+  "concern": "古い疑いは低い。検索結果の要約では OutSystems「State of AI Development 2026」（2026年4月公表、94%がAIスプロールを懸念）と合っている。ただし出典名が本文に無い。",
+  "why": "www.outsystems.com と sdtimes.com がこの環境の許可外で開けなかった。検索結果の要約（2026年4月公表・回答者1,900人・94%が懸念）は見たが、本文は開けていないため確認済みにしない",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "lexicon",
+  "current_text": "能力のしきい値に安全策を紐づける段階的枠組み（ASL-1〜4+、生物安全レベルに倣う）。",
+  "concern": "RSP v3.x の本文が今も ASL-1〜4+ の階段をこの形で定義しているかは確かめられていない。改訂の説明記事は ASL-4 以降を「ほぼ未定義」とし、RSP を組み替えたと述べているので、括弧内の説明はさらに直す必要があるかもしれない。",
+  "why": "v3.x の本文PDFは開けなかった。公式の更新履歴ページ（anthropic.com/rsp-updates）と v3 告知は開け、現行が v3.4（2026-07-08）であること、告知が『ASL-4以降はほぼ未定義と意図的にした』と書くことは確認した。ただし v3.x の本文が今も ASL-1〜4+ の階段をこの形で定義するかは告知にも更新履歴にも書かれておらず、括弧内の説明を直す根拠が無い",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "frontier",
+  "current_text": "XIII. 横断記事の要点 — 27本（FT_ART の出典リンク https://findy-tools.io/articles/... 27件。表示は archcase タブ）",
+  "concern": "出典リンク切れ・移転の有無。",
+  "why": "findy-tools.io が許可外（名前解決に失敗）で開けない。27件とも未点検",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "frontier",
+  "current_text": "FT_STAT・FT_TOOL・FT_FORK・FT_ARCH に出る製品名（Azure OpenAI Service、AWS Chatbot、Looker Studio、Vertex AI、Dataplex Universal Catalog、dbt Cloud など）",
+  "concern": "収集後に改称された製品名が含まれる可能性がある。",
+  "why": "製品名の改称は確認できた（Vertex AI は2026-04-22に Gemini Enterprise Agent Platform へ発展、cloud.google.com の公式ブログ）。ただし FT_STAT 等は『2026年9月収集の引用データ』で名称を書き換えない方針のため、直さず記録だけ残す。他の名称（Azure OpenAI Service、AWS Chatbot、Looker Studio、Dataplex等）は今回開けていない",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "frontier",
+  "current_text": "製造ラインへのヒューマノイド導入は…実際のライン投入例はまだ少なく、多くは実証実験の段階にある。",
+  "concern": "2026年に量産・ライン投入の発表が増えており、「萌芽」の評価が今も妥当かは要確認。",
+  "why": "検索結果の要約（BMW×Figure は2026年2月時点で『パイロット』、Agility×Toyota Canada 商用契約、Atlas の量産は2027販売・Hyundai工場展開は2028目標）は『実証段階が中心』と矛盾しなかったが、各社の一次発表は開けていない。『萌芽』評価は確認済みにしない",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "[\"Azure OpenAI / Foundry\", \"GPT中心の生成AI基盤\"]、[\"Custom Vision / Video Indexer\", ...]",
+  "concern": "Azure AI Foundry は Microsoft Foundry に改称済み（Learn で確認）で、Azure OpenAI は「Azure OpenAI in Foundry Models」と呼ばれる。ただし「Azure OpenAI / Foundry」は誤りとまでは言えず置換案は出していない。Custom Vision は終了予定（クイズ解説は2028年9月25日）だが本セッションで未確認。",
+  "why": "改称の事実は Learn で確認したが、表現が誤りか好みかの境界で、事実を断定できる箇所が無い。Custom Vision の終了日は一次情報を開いていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-12"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "[\"Neptune / QLDB\", \"グラフDBと改ざん検知の台帳DB\"]（比較表 AWS データベース。他に 144920/144926 行の早見表にも QLDB）",
+  "concern": "Amazon QLDB は 2025-07-31 に提供終了とされ、比較表（CLOUD_DATA の AWS データベース）と早見表（Specialized 行）に現役のように載る",
+  "why": "docs.aws.amazon.com/qldb の2ページは 404、infoq は名前解決不可。AWS 公式本文を開けず、検索要約だけが根拠のため直さない（BANK の解説は既に提供終了と記載）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "[\"23ai VECTOR / HeatWave\", ...]（比較表 OCI）、GLOSSARY/早見表の「23ai」「23ai / SELECT AI」",
+  "concern": "Oracle Database 23ai は Oracle AI Database 26ai に置き換わった（2025-10-14）。CLOUD_DATA OCI 行・早見表・BANK 一部が 23ai のまま",
+  "why": "oracle.com は 403、blogs/docs.oracle.com は開けない。検索要約のみで本文未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "GLOSSARY「市場シェア」：2026年時点でAWS約30%、Azure約20〜25%、GCP約10%、OCIは3%前後とされる（英訳は CLOUD_GLOSSARY_EN）",
+  "concern": "GCP 約10% は古い疑いが強い（Synergy 2026年Q2 は AWS 28・Microsoft 20・Google 15 と検索要約）。BANK の『AWS約30%』も 28% と差がある",
+  "why": "srgresearch・theregister・itpro 等が開けず、本文で数字を確認できない。調査会社で数字が変わるため断定しない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "Amazon Q Business は2026年7月31日から新規顧客の受付を終了（BANK 141701 行の解説、CLOUD_DATA は日付なし）",
+  "concern": "Amazon Q Business の新規受付終了日が 7月31日で合っているか",
+  "why": "AWS の Q Business ページは『no longer open to new customers』のみで日付なし。受付終了自体は確認済みだが日付は未確認のまま持ち越し。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "Agent Platform（旧Vertex AI）の安全フィルタ・AutoML・ラベリング・蒸留・RAG Engine（BANK 141698・141699・141706・141717・141728・141732 行）",
+  "concern": "Agent Platform の安全フィルタ・AutoML・蒸留等の新名称",
+  "why": "Google の名称変更表で AutoML は『AutoML on Gemini Enterprise Agent Platform』、RAG Engine は同名、他の項目は表に行が無い。AutoML 行が BANK 141706 等のどの記述に当たるか文脈未確認のため置換案は出さない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "cloud-dojo",
+  "tab": "dojo",
+  "current_text": "『Amazon Quick』の記述（本範囲では BANK 141701 と CLOUD_DATA の2か所を直す。他の範囲の 123946・140351・154782・175790・176042・176056・176244 行付近にも残る）",
+  "concern": "『Amazon Quick』→『AWS Quick』改称（2026-11-09）",
+  "why": "AWS の Q Business ページは現在も『Amazon Quick』と表記しており、改称は一次情報で確認できず。担当範囲外の箇所も多い。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "事例中の Azure OpenAI Service 表記（ARCH_AG・ARCH_OFC の個別事例、Azure AI Document Intelligence など）",
+  "concern": "当時の構成の記述なので現行名への書き換えは不要と判断。",
+  "why": "Azure AI Document Intelligence の現行名は未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-12"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_OFC 東芝：MVPは3か月で構築と公表。2026年の製品化を計画",
+  "concern": "出典記事（Microsoft 事例 2025/11/14）は「2026年には商品としてリリースされる計画」と書く。検索結果の要約では東芝が 2026-06-18 に「AIリコメンドサービス」（SMTライン向け、AIエージェントによる原因分析・対策提示）の提供を開始したとあり、製品化が済んでいる可能性が高い。ただし同一の製品かは原文で確かめていない。",
+  "why": "東芝の公式ページ（www.global.toshiba）と報道（monoist.itmedia.co.jp・zaikei.co.jp）がこの環境から開けず、検索要約のみ。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_TOOLS 早見表（モデル層・Azure）：Azure OpenAI Service",
+  "concern": "Microsoft Learn は現在「Azure OpenAI in Microsoft Foundry models」「Foundry Models sold by Azure」と呼ぶ。旧称との対応を示す公式の改称表は見つからず、「旧Azure OpenAI Service」と書けるか未確認。",
+  "why": "改称（旧→新）を明言する一次情報が無く、直すと推測になる。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_TOOLS 早見表（データ層・Azure）：Azure AI Search（ほかケース図にも同名）",
+  "concern": "Microsoft Learn の見出しは「What is Foundry IQ (Azure AI Search)?」。ブランド変更の途中で、旧新どちらを主名称とするか公式に明言がない。",
+  "why": "改称と断定できる記述が無い（両名を併記している）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG の構成図（Orchestrator Claude Sonnet 4.5、Nova 2 Lite など）",
+  "concern": "事例の公開時点のモデル名で歴史的記述として正しい可能性が高い。",
+  "why": "原典（findy-tools.io）はこの環境から開けない。当時の名前のまま残す方針に従い変更しない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG KDDI 事例図の「MCPサーバ App Runner」",
+  "concern": "AWS App Runner は新規顧客の受付を終了済み（既存顧客は継続利用可）。事例の当時の構成としては正しいが、新規構築の参考として使う読者向けの注記が無い。",
+  "why": "事例の記述なので書き換えない。注記を足すかは編集判断（事実の誤りではない）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "PROP_BATTLE/営業用: 「Intercom Finの解決1件$0.99が公開参照例」",
+  "concern": "料金改定の有無",
+  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。fin.ai / www.fin.ai が名前解決不可。検索要約では$0.99だが本文未確認",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "FIN_GATE: 2025年Amazonがサーバー耐用年数を6年→5年へ、IFRIC 2021年アジェンダ決定、日本基準の自社利用ソフトウェア(5年以内)",
+  "concern": "会計基準の改正・新情報の有無",
+  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。時間配分上、出典を開けるホストが無く未着手",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "DBS S$10億(2025年)、MIT 完全内製の成功率約1/3",
+  "concern": "新しい年次版の有無",
+  "why": "今回は製品名・モデル名に絞った点検のため料金・会計基準・統計は再確認せず（前回の理由のまま持ち越し）。出典ホストが開けず未確認",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "Intercom Fin（PROP_BATTLE・CONTRACT_FORMS・SALES_DRILLS・クイズなど約40か所の『Intercom Fin』）",
+  "concern": "Intercom 社は2026-05-12に社名を Fin へ変更し、Intercom の名称はヘルプデスク製品に残ると複数の記事・検索結果が伝える。製品名『Fin（AIエージェント）』自体は変わらないため誤りとは言い切れない。','$0.99/解決』の現行単価も未確認。",
+  "why": "intercom.com・fin.ai・ideas.fin.ai・cxtoday.com が開けず、検索の要約文のみが根拠で原文を控えられない。クイズ多数に及び、置換の要否は人の判断が必要。",
+  "first_seen": "2026-11-13",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "FIN_GATE: IFRIC 2021年アジェンダ決定、日本基準の自社利用ソフトウェア(原則5年以内)",
+  "concern": "会計基準の改正・新情報の有無",
+  "why": "IFRS財団・ASBJ・企業会計基準委員会のページを開いて確かめる時間がなく未着手（Amazonの耐用年数の部分は確認済）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "toolbox",
+  "current_text": "購入の成功率約67%に対し完全内製は約3分の1（MIT NANDA）",
+  "concern": "「約3分の1」は『内製は購入の1/3の頻度で成功』とも『成功率33%』とも読まれ、報告書本文の表現と合うか",
+  "why": "報告書PDFの本文を開けず、報道要約のみ（購入・提携約67%、内製はその3分の1／約33%の2通りの記述）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "casework",
+  "current_text": "データセンター電力需要は2030年に約950TWh（IEA、2026年4月の見通し。2025年の約2倍）",
+  "concern": "数値・時点の一次確認",
+  "why": "iea.org が名前解決不可・403。検索結果のIEA要約では485TWh(2025)→950TWh(2030)で一致するが、原文を控えられない。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "toolbox-proposal",
+  "tab": "proposal",
+  "current_text": "DBS S$10億(2025年)",
+  "concern": "DBS年次報告書の原文",
+  "why": "www.dbs.com が名前解決不可。Forresterの記事（2026-01-22）で『record S$1 billion』を確認、一次は未確認のため要再確認扱い。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "us-co-sb26-189 / X.AI v. Weiser の差止め状況",
+  "concern": "検索結果の二次情報では、コロラド州司法省が2026年11月19日に最終規則を公表（法律事務所の記事のみ、規則の施行は州務長官への公表の20日後）と読め、規則採択後28日で申立てという時計が動くため12月中旬に差止め申立てがあり得る。一方、司法長官ページは8月の草案のまま。",
+  "why": "coag.gov・courtlistener・wiley.law・dwt.com が名前解決できず一次情報を開けなかった。二次情報の食い違いも未解消。「司法長官の規則は未確定」の書き方が古い可能性（要再確認）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "in-it-rules-synthetic-content-2026: 第二次改正案が確定したかは未確認",
+  "concern": "検索では2026年2月10日公布・2月20日施行の改正のみ。第二次改正は見つからず。",
+  "why": "MeitY・官報の一次ページを開けていない（検索結果の要約のみ）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "FERC/NERC 計算負荷：基準案は策定中、確定・承認は未確認（industries.json の電力）",
+  "concern": "二次情報（法律事務所）では、NERCが2026年10月21日に登録基準の承認をFERCへ申立て済みとあり、「策定中」の記述は古い可能性。",
+  "why": "FERCの2026年7月16日命令（12月31日までに提出）は一次で確認済みだが、NERCの申立て自体は NERC/FERC の一次ページを開けていない（dwt.com は取得不可）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "EUR-Lex の AI Omnibus 本文（規則(EU) 2026/1744）と第50条(2)猶予日",
+  "concern": "12月2日は欧州委員会FAQ・ページで確認したが、条文は未読。",
+  "why": "eur-lex がボット確認のため取得不可。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
  }
 ]

@@ -2,79 +2,107 @@
  "areas": {
   "companies-a": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 3,
+   "last_attempt": "2026-12-16",
+   "fixed": 4,
    "partial": 0,
    "rejected": 0,
-   "unverified": 9,
-   "checked_ok": 12,
+   "unverified": 8,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "www.servicenow.com",
-    "news.sap.com",
-    "www.snowflake.com(403)",
-    "www.oracle.com(403)",
+    "www.apple.com",
     "apple.com",
-    "pkshatech.com",
-    "exawizards.com",
-    "www.abejainc.com"
+    "developers.openai.com",
+    "help.openai.com",
+    "ai.google.dev",
+    "developer.nvidia.com",
+    "docs.nvidia.com",
+    "devblogs.microsoft.com",
+    "www.neowin.net"
    ],
-   "coverage": "cand-companies-a の残り（Vertex AI×1=SOURCES、Gemini 3×2=COMPANIES）と近い期限・「最新」を全部見た。COMPANIES の製品欄・アーキテクト観点・よく聞かれる問いから製品名・モデル名を grep し、Google・Amazon・Microsoft・Anthropic・OpenAI・Meta・Databricks を一次情報で照合（Q Business／Amazon Quick／Foundry／Agentspace／Agent Builder／Project Mariner／Claude Cowork／GPT-5 系は既に旧名注記や時点つきで手当て済みのため直さない）。SOURCES は製品名の入る項目（vertex・azureai・aoai・bedrock）を照合。Snowflake CoWork／CoCo・NVIDIA Dynamo-Triton は検索結果の要約のみ（Snowflake のページは403）で、ページ本文は開けておらず checked_ok にも入れていない。ServiceNow・SAP・Salesforce・Oracle・Apple・IBM・NVIDIA の製品名は本文を開けていない。料金・統計・人名は焦点外で未確認。",
-   "last_checked": "2026-11-13",
+   "coverage": "carry 9件は全て処理（findings 1・unverified 6・checked_ok 2に振り分け）。出典を開いて照合した項目は約30件（OpenAI・Google・Meta・Anthropic・Amazon・Microsoft・NVIDIA）。COMPANIES の Google/Amazon/Meta/Apple/Microsoft/Anthropic/OpenAI/NVIDIA の製品・アーキ・確認日の行を読み、COMPARE（比較表）は『Claude』『GPT』など総称のみで誤りなし。CASES は Agent 基盤の競争の一般記述のみで固有の古い事実なし。見ていない範囲：面接・職種・採用ループの記述（roles/loop/fit/asks/edge/ask_them）、Project Mariner 終了日、Apple Foundation Models 第3世代の詳細、Anthropic の IPO・Mythos 5.2 の追記要否（アプリに該当記述なし／Mythos は検証済み組織向けで未追記のまま）、企業の時価総額・調達額（COMPANIES の担当行には記述なし）。Gemini API 側の Argon の自動切替（検索要約が12月15日と述べたが ai.google.dev は開けず、Cloud 側の版表では Argon の廃止日は2027-10-1…",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "www.servicenow.com",
-    "news.sap.com",
+    "www.apple.com",
     "apple.com",
-    "pkshatech.com",
-    "exawizards.com",
-    "www.abejainc.com"
+    "developers.openai.com",
+    "help.openai.com",
+    "ai.google.dev",
+    "developer.nvidia.com",
+    "docs.nvidia.com",
+    "devblogs.microsoft.com",
+    "www.neowin.net"
    ]
   },
   "companies-b": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
+   "last_attempt": "2026-12-16",
    "fixed": 0,
    "partial": 0,
    "rejected": 0,
    "unverified": 6,
-   "checked_ok": 2,
+   "checked_ok": 10,
    "blocked_hosts": [
-    "www.servicenow.com",
+    "newsroom.servicenow.com",
+    "investor.servicenow.com",
+    "docs.servicenow.com",
+    "trailhead.salesforce.com",
+    "help.salesforce.com",
+    "developer.salesforce.com",
     "www.oracle.com(403)",
-    "docs.snowflake.com",
     "www.ibm.com",
+    "research.ibm.com",
+    "www.palantir.com",
+    "www.sap.com",
+    "news.sap.com",
+    "www.helpnetsecurity.com",
+    "www.marktechpost.com",
+    "www.techtarget.com",
+    "itbrief.com.au",
+    "docs.databricks.com",
+    "www.snowflake.com(403)",
     "www.gartner.com(403)"
    ],
-   "coverage": "CASES・COMPARE の製品名・モデル名を grep で全て洗い出した（GPT-/Claude 世代名・Bard・PaLM・CodeWhisperer・Cognitive Services・Vertex・Q Business・Bedrock Agents などの旧名は残っていない）。Google・Amazon・Microsoft の名称は一次情報で照合。cand-companies-b の Gemini 3×2 は COMPANIES（companies-a の受け持ち、置換案は check-companies-a.json）。ServiceNow・Salesforce・Oracle・Snowflake の製品名は本文を開けず unverified。事例中の数字・IBM 調査の新版・Gartner の予測は焦点外で未確認のまま持ち越し。",
-   "last_checked": "2026-11-13",
+   "coverage": "companies-b 8社の prod/arch 欄と比較表の製品名を grep し、出典を開けたのは Databricks（Microsoft Learn の Azure Databricks 文書経由）、Salesforce（salesforce.com 2ページ）、Snowflake（docs.snowflake.com 1ページ）のみ。Oracle・ServiceNow・SAP・IBM・Palantir は一次情報の本文を開けず、検索要約だけでは確認済みにしない方針で unverified/見送り。未確認で見ていない：IBM Granite 4.2（2026-08-25）、SAP Business AI Platform（2026年5月）、Snowflake Arctic LLM 提供終了（2026-04-28）、DBRX 提供終了、Palantir 製品名、各社経営陣・買収・業績の記述（本文に数値の記載がほぼ無い）。CASES・COMPARE は COMPARE の製品名のみ照合。指定のリポジトリ R（worktree）は存在せず、読み取りは /home/user/Test-MasaGen の本体を使った。",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "www.servicenow.com",
-    "docs.snowflake.com",
-    "www.ibm.com"
+    "newsroom.servicenow.com",
+    "investor.servicenow.com",
+    "docs.servicenow.com",
+    "trailhead.salesforce.com",
+    "help.salesforce.com",
+    "developer.salesforce.com",
+    "www.ibm.com",
+    "research.ibm.com",
+    "www.palantir.com",
+    "www.sap.com",
+    "news.sap.com"
    ]
   },
   "companies-c": {
-   "status": "checked",
-   "last_attempt": "2026-11-13",
+   "status": "blocked",
+   "last_attempt": "2026-12-16",
    "fixed": 0,
    "partial": 0,
    "rejected": 0,
-   "unverified": 15,
-   "checked_ok": 3,
+   "unverified": 0,
+   "checked_ok": 0,
    "blocked_hosts": [
     "www.pkshatech.com",
+    "laboro.ai",
     "exawizards.com",
     "www.abejainc.com",
-    "www.ibm.com",
-    "www.gartner.com",
-    "www.mckinsey.com"
+    "givery.co.jp",
+    "flux.jp"
    ],
-   "coverage": "cand-companies-c の『最新』7件と 26.7% を見た。INTERVIEW_PLAYBOOK・ROLES_GUIDE・REVERSE_Q・DELIVERY_MODELS・JP_MARKET の製品名・モデル名を grep し、旧世代名・旧名の現役記述は無いのを確認（Gemini Enterprise Agent Platform〈旧Vertex AI〉などは既に手当て済み）。日本企業の製品名（PKSHA・exaBase・ABEJA・Laboro・ギブリー・FLUX・Slalom）の出典ホストは全て名前解決できず開けなかった（pkshatech.com・exawizards.com・abejainc.com を再試行）ため、前回の未確認を全て持ち越した。IBM／Gartner／McKinsey／IDC／NRI の統計の新版は焦点外で未確認。",
+   "coverage": "出典に届かず未点検",
    "last_checked": "2026-11-13",
    "proxy_blocked": [
     "www.pkshatech.com",
+    "laboro.ai",
     "exawizards.com",
     "www.abejainc.com",
-    "www.ibm.com"
+    "givery.co.jp",
+    "flux.jp"
    ]
   },
   "factbook-a": {
@@ -131,28 +159,27 @@
   },
   "lexicon-frontier": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
+   "last_attempt": "2026-12-16",
    "fixed": 0,
    "partial": 0,
    "rejected": 0,
    "unverified": 5,
-   "checked_ok": 6,
+   "checked_ok": 8,
    "blocked_hosts": [
-    "docs.snowflake.com",
-    "www.snowflake.com(403)",
-    "www.techzine.eu",
+    "www.outsystems.com",
+    "sdtimes.com",
+    "docs.nvidia.com",
     "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "findy-tools.io"
    ],
-   "coverage": "LEXICON・LEX_ALIASES・FRONTIER_DOMAINS・FT_FORK・FT_THEME・FT_META 等（areas.json の quoted_consts＝FT_STAT・FT_TOOL・FT_ART・FT_ARCH は除外）を古い製品名・モデル名で grep。FT_FORK は Claude Code/Cursor/Devin/Snowflake 等の『ペア件数』のみで改称対象なし。『最新・現行・主力』と書いたモデル世代の記述は無し。FRONTIER_DOMAINS 約9.3万字は Claude/GPT/Gemini/Vertex/Bedrock/Agentspace 等の語がほぼ無かった。製造ヒューマノイドの評価・OutSystems 出典は製品名と関係しないため見ていない。",
-   "last_checked": "2026-11-13",
+   "coverage": "carry 5件は全て unverified に入れた。LEXICON は具体的なモデル名・製品名・年・版を grep し、DeepSeek-V2/R1、MCP、A2A、Mercury、RSP版、キャッシュ料金、NVIDIA Dynamo、vLLM、Mamba/Jamba を抽出。出典を開いて照合できたのは RSP更新履歴・RSP v3告知・Claude料金表・MCP寄贈の告知・AWS Mercury記事・Google Vertex AI改称ブログの6件で、A2A・ACP/UCP/AP2・ヒューマノイド・Dynamo は検索結果の要約のみ（確認済みにしていない）。LEXICONとFRONTIER_DOMAINSの本文には古いと確かめられた記述は見つからず、findings は0件。候補の『古い時点』5件は FT_ART（記事要約データ・書き換えない方針）内で『最新値は要確認・2026年10月確認』と注記済みのため直さない。『最新』12件は一般語または2026年11月時点と明記済みで、古くなった記述なし。見ていない範囲：LEXICON の各語のうち上記以外（約160語の大半）、LEX_ALIASES、FT_TOOL/FT_STAT/FT_ARCH/FT_ART の個別の製品名・数字（引用データ）、FRONTIER_DOMAINS の個別の技術動向の詳細。照合は15件に届かず（開けたホ…",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "docs.snowflake.com",
-    "www.techzine.eu",
+    "www.outsystems.com",
+    "sdtimes.com",
+    "docs.nvidia.com",
     "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "findy-tools.io"
    ]
   },
   "foresight-briefs": {
@@ -183,32 +210,28 @@
   },
   "cloud-dojo": {
    "status": "checked",
-   "last_attempt": "2026-11-12",
-   "fixed": 41,
+   "last_attempt": "2026-12-16",
+   "fixed": 1,
    "partial": 0,
    "rejected": 0,
    "unverified": 6,
-   "checked_ok": 14,
+   "checked_ok": 12,
    "blocked_hosts": [
-    "www.srgresearch.com",
-    "www.oracle.com (403)",
-    "blogs.oracle.com",
     "docs.oracle.com",
-    "dev.classmethod.jp",
-    "www.datacenterdynamics.com",
-    "www.itpro.com",
-    "petri.com"
+    "blogs.oracle.com",
+    "www.oracle.com(403)",
+    "www.srgresearch.com",
+    "www.theregister.com",
+    "www.infoq.com"
    ],
-   "coverage": "見た範囲：cand-cloud-dojo.md の残り131件（Vertex AI 約103・Kendra 7・Bedrock Agents 5・Amazon Q Business 2・AD B2C・Amazon Forecast・Anomaly Detector・Cache for Redis・Fraud Detector・Migration Hub）を全部確認し、BANK（141561〜142042）の Vertex 26問・Kendra・Bedrock Agents・Q Business・Redis・QuickSight と、CLOUD_DATA・DIFF_TOPICS・4社対応図の該当行を原稿で読んだ。直した：BANK の Vertex AI 26問（基盤名は Agent Platform（旧Vertex AI）、Vertex AI Search は Agent Search、Pipelines/Feature Store/Model Registry/Model Monitoring は名称変更表の新名、Vertex AI Search for commerce は AI Commerce Search）、Kendra 1問（状態を添える）、Bedrock Agents 2問（正解の選択肢を AgentCore に）、Q Business 1問（受付終了を添える）、Ama…",
-   "last_checked": "2026-11-12",
+   "coverage": "carry 8件は全て findings/checked_ok/unverified に振り分け。残りの語（Vertex AI・Kendra・Bedrock Agents・Fraud Detector・Forecast・Migration Hub・Cache for Redis・Anomaly Detector・AD B2C・Deployment Manager・Custom Vision）は、BANK では既に時点と状態つきの注記があり正しいと確認、CLOUD_KW はキーワード列挙で事実の主張ではないため直さない。Migration Hub のみ終了日の追記案。見ていない範囲：BANK 全体（約320KB）は時点注記つきの問題が中心で全問は読んでいない、GLOSSARY・CLOUD_GLOSSARY_EN・CLOUD_DOJO_EN の固有名詞は市場シェアと23ai以外は精査せず、OCI の記述は公式ページを開けず未確認。リポジトリは worktree が存在しなかったためメインの /home/user/Test-MasaGen（読み取りのみ）を R として使用。",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "www.srgresearch.com",
-    "blogs.oracle.com",
     "docs.oracle.com",
-    "dev.classmethod.jp",
-    "www.datacenterdynamics.com",
-    "www.itpro.com",
-    "petri.com"
+    "blogs.oracle.com",
+    "www.srgresearch.com",
+    "www.theregister.com",
+    "www.infoq.com"
    ]
   },
   "dojo-certs": {
@@ -243,21 +266,29 @@
   },
   "archcase": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 4,
-   "partial": 0,
-   "rejected": 1,
-   "unverified": 2,
-   "checked_ok": 9,
+   "last_attempt": "2026-12-16",
+   "fixed": 0,
+   "partial": 1,
+   "rejected": 0,
+   "unverified": 5,
+   "checked_ok": 13,
    "blocked_hosts": [
+    "findy-tools.io",
     "developers.openai.com",
-    "findy-tools.io"
+    "www.neowin.net",
+    "www.zaikei.co.jp",
+    "monoist.itmedia.co.jp",
+    "www.global.toshiba"
    ],
-   "coverage": "見た範囲：cand-archcase の『古いと確かめた語の残り』Vertex AI 9件を全て（ARCH_GUIDE・ARCH_TOOLS・ARCH_CASES・ARCH_FREQ・ARCH_AG）と、近い期限2件・『最新』2件。ARCH_GUIDE/TOOLS/FREQ/CASES/AG/OFC と TH_EN（154782行）を製品名・モデル名の語で grep（Vertex AI・Agent Builder・Agentspace・Q Developer/Business・Bedrock Agents・Kendra・Claude 2/3・GPT-3/4/5・Gemini・Copilot Studio・Azure OpenAI・Document Intelligence 等）。直した語：Vertex AI（ARCH_GUIDE 2か所+英訳、ARCH_FREQ 1か所+注記2か所）、Vertex AI Agent Builder、Vertex AI Search（ARCH_TOOLS・ARCH_FREQ）、Semantic Kernel（後継併記）。直さず残した語：ARCH_CASES の Vertex AI／Vertex AI Vector Search（findy-tools の事例）、ARCH_AG の図の Vertex AI Search・Claude／Vertex AI…",
-   "last_checked": "2026-11-13",
+   "coverage": "候補は全件確認：近い期限2件（東芝の「2026年の製品化」＝unverified）、「最新」2件（GREE 事例の一般的な文で時点依存なし）。Vertex AI の残り6か所は、ZOZO・GREE の事例図、ARCH_FREQ の横断集計（事例の技術の集計）で、当時の事実として残した（直さない）。ARCH_TOOLS・ARCH_SPECS・ARCH_AG・ARCH_OFC・ARCH_CASES から約25の製品名・事例リンクを見て、うち14件を出典で照合。前回の持ち越し3件は、Document Intelligence＝checked_ok、AgentKit＝finding、findy-tools＝unverified（未開）。見ていない範囲：ARCH_AG・ARCH_OFC の個別事例の数値・構成図（原典は findy-tools.io 等で開けない）、BTM・JAPANNEXT の本文（途中までしか取得できず）、Firebase Hosting・Cloud Build・CodePipeline など早見表の汎用サービス名（改称の兆候は見つからず個別には開いていない）。AgentKit の置換は 4 種（OpenAI 会社紹介の日本語・英語、TH_EN の日本語キーと英語値）。",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
+    "findy-tools.io",
     "developers.openai.com",
-    "findy-tools.io"
+    "www.neowin.net",
+    "www.zaikei.co.jp",
+    "monoist.itmedia.co.jp",
+    "www.global.toshiba"
    ]
   },
   "architect-sa": {
@@ -275,39 +306,49 @@
   },
   "toolbox-proposal": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 0,
+   "last_attempt": "2026-12-16",
+   "fixed": 1,
    "partial": 0,
    "rejected": 0,
    "unverified": 4,
-   "checked_ok": 2,
+   "checked_ok": 9,
    "blocked_hosts": [
-    "www.intercom.com",
-    "fin.ai",
-    "ideas.fin.ai",
-    "www.cxtoday.com"
+    "www.dbs.com",
+    "iea.org"
    ],
-   "coverage": "TBX_*・WSX_*・PROP_*・FULL_PROPOSAL・LAB_*・SALES_DRILLS・DISC_QS・CASE_CARDS から製品名を grep。該当は ChatGPT／GPTs／Agentforce／Splunk／Intercom Fin／Devin／Sierra のみ（Vertex・Bedrock・Copilot・Gemini・Claude 等の主力モデル名は範囲内に無い）。Agentforce と Splunk は検索で改称なしを確認、Intercom Fin は未確認として持ち越し。ChatGPT／GPTs は一般名称として今も有効のため照合せず。Devin・Sierra は未照合。",
-   "last_checked": "2026-11-13",
+   "coverage": "carry 4件はすべて処理（$0.99・Intercom改称＝確認済で原稿は反映済み、Amazon耐用年数＝確認済、DBS・MIT＝二次情報のみで一部未確認、IFRIC/日本基準＝未着手）。照合は約15件（Fin料金、Intercom改称、Amazon 10-K、DBS、Menlo、AI事業者ガイドライン1.2版、AI推進法、コロラド、EU AIオムニバス、総務省45.6%、IEA、BCG、パーソル総研1,775万時間（二次のみ・2024-10推計が最新）、Moderna 750 GPTs（OpenAI事例・二次のみ））。見ていない範囲：TBX の Evals ツール名（固有名詞が少なく、TBX_EVAL_OPS 等はツール名を含まないため）、PF3_PLANS・LAB_*・CONTRACT_FORMS の料金・単価の個別照合、salesdojo・livedojo の個別事例、data/govdojo/facts.json との機械的な突き合わせ（コロラド・AI事業者ガイドライン・AI推進法は原稿内の文言を目視で確認したのみ）。モデル価格は担当定数内に記述が無かった。cand の『最新と書く』21件は『最新版管理』『今年度』等の一般語で時点依存の事実ではなく、過ぎた予定のIEA・古い時点の総務省は上記で確認。",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "www.intercom.com",
-    "fin.ai",
-    "ideas.fin.ai",
-    "www.cxtoday.com"
+    "www.dbs.com",
+    "iea.org"
    ]
   },
   "govdojo": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 2,
+   "last_attempt": "2026-12-16",
+   "fixed": 3,
    "partial": 0,
    "rejected": 0,
    "unverified": 4,
-   "checked_ok": 11,
-   "blocked_hosts": [],
-   "coverage": "data/govdojo の lowcode.json・kit.json・usecases.json の Microsoft 製品名（Copilot Studio・Agent Builder・Agent 365・Foundry・Entra Agent ID・Purview・Sentinel・Dataverse・Copilot Agent Kit 等）を Microsoft Learn で照合（11件の checked_ok＋改称1件）。regs/industries/compare/templates/kit の中には Vertex・Bedrock・Q Developer・GPT-5 の語は無く、AWS・Google・Salesforce の製品名は道場データに無い（Q Developer・GPT-5 は jsx の他範囲の定数にあり、Q Developer は既に2027年4月30日サポート終了と書かれていた）。industries.json の ChatGPT／Bing は事例の記述で対象外。見ていない箇所：jsx の GOVDOJO_BANK（判定演習）に『GitHub Copilot ハーネス』が約20か所残っている（行 165347・186219・197916・197934・197948・197954 付近。dojo-quiz 範囲の仕事。クイズの選択肢や、『GitHub…",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": []
+   "checked_ok": 10,
+   "blocked_hosts": [
+    "www.williamfry.com",
+    "coag.gov",
+    "www.courtlistener.com",
+    "wiley.law",
+    "www.dwt.com",
+    "www.ferc.gov(news は403、PDF は可)",
+    "eur-lex.europa.eu(未試行・既知のボット確認)"
+   ],
+   "coverage": "carry 4件を最初に確認（EU12月2日=確認済み・findingへ、Colorado/India/…=unverified、Copilot呼称=checked_ok）。compare.json upcoming の過ぎた予定（2026-12-02の2件）と、NIST・EU・CRA・FERC・日本AI基本計画・Microsoft製品名を一次で照合。MAS AIリスク管理指針（2026年10月7日発行、2027年10月7日効力）は検索要約のみで未開封のため checked_ok に入れていない。見ていない範囲：industries.json の16業界の個別出典の大半、米国州法（テキサス等）、ISO、EUR-Lex本文、日本の個人情報保護法改正（施行政令）。GOVDOJO_BANK の問題文（「2026年10月時点」と時点つき）は直さず、NISTの問題の解説（2026年10月30日時点）も時点つきの記述として残した。meta.json の asof は未更新（全件確認ではないため）。",
+   "last_checked": "2026-12-16",
+   "proxy_blocked": [
+    "www.williamfry.com",
+    "coag.gov",
+    "www.courtlistener.com",
+    "wiley.law",
+    "www.dwt.com"
+   ]
   },
   "slalom-global": {
    "status": "checked",
@@ -441,6 +482,32 @@
     "counterpointresearch.com(許可外)"
    ],
    "coverage": "新設時（2026-12-01〜02）に台帳の29出典を本文で確認して作成。NVIDIA は自社のプレスリリースで再確認、Gartner・CMA・A2A・Rapidus は報道で確認、ISO/IEC 42001 は規格番号のみ。クイズ300問は正解を伏せた解き直しで全問一致。"
+  },
+  "aidd-library": {
+   "status": "blocked",
+   "last_attempt": "2026-12-16",
+   "fixed": 0,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 0,
+   "checked_ok": 0,
+   "blocked_hosts": [
+    "speakerdeck.com",
+    "insights.bcg.com",
+    "labs.cloudsecurityalliance.org",
+    "arxiv.org",
+    "www.slideshare.net",
+    "home.jeita.or.jp"
+   ],
+   "coverage": "出典に届かず未点検",
+   "proxy_blocked": [
+    "speakerdeck.com",
+    "insights.bcg.com",
+    "labs.cloudsecurityalliance.org",
+    "arxiv.org",
+    "www.slideshare.net",
+    "home.jeita.or.jp"
+   ]
   }
  },
  "runs": [
@@ -587,6 +654,51 @@
    "partial": 0,
    "rejected": 0,
    "unverified": 72
+  },
+  {
+   "date": "2026-12-16",
+   "areas": [
+    "companies-a",
+    "companies-b",
+    "companies-c",
+    "lexicon-frontier"
+   ],
+   "fixed": 4,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 19
+  },
+  {
+   "date": "2026-12-16",
+   "areas": [
+    "cloud-dojo",
+    "archcase",
+    "toolbox-proposal"
+   ],
+   "fixed": 2,
+   "partial": 1,
+   "rejected": 0,
+   "unverified": 15
+  },
+  {
+   "date": "2026-12-16",
+   "areas": [
+    "govdojo"
+   ],
+   "fixed": 3,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 4
+  },
+  {
+   "date": "2026-12-16",
+   "areas": [
+    "aidd-library"
+   ],
+   "fixed": 0,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 0
   }
  ]
 }

@@ -43,8 +43,8 @@
      "Make AI-generated output identifiable (watermark, label, machine-readable mark)"
     ],
     "why": [
-     "偽情報・誤認を防ぐ。EUは提供者に機械可読の表示を求める（2026年8月前に出した生成AIは2026年12月2日まで猶予）",
-     "Prevents deception. The EU requires providers to mark outputs machine-readably (grace period to 2 December 2026 for generative AI placed on the market before 2 August 2026)"
+     "偽情報・誤認を防ぐ。EUは提供者に機械可読の表示を求める（2026年8月前に出した生成AIの猶予は2026年12月2日で終了）",
+     "Prevents deception. The EU requires providers to mark outputs machine-readably (the grace period for generative AI placed on the market before 2 August 2026 ended on 2 December 2026)"
     ],
     "src": [
      {

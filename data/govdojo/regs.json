@@ -1275,8 +1275,8 @@
    "US AI Action Plan"
   ],
   "status": [
-   "2025年7月に公表された連邦政府の政策文書（行動計画）。法律・規則ではなく「推奨される政策行動」の一覧。NISTは2026年10月30日時点で、AI RMF 1.0の改定が行動計画の一環として進行中と表示している。",
-   "Federal policy document published in July 2025. It is a list of recommended policy actions, not a statute or regulation. As of October 30, 2026, NIST states that AI RMF 1.0 is being revised as part of the Action Plan."
+   "2025年7月に公表された連邦政府の政策文書（行動計画）。法律・規則ではなく「推奨される政策行動」の一覧。NISTは2026年12月9日に、AI RMFの初の改定案（SI RMF 2.0のドラフト）を公表し、2027年2月8日まで意見を募集している（最終版は未確認）。",
+   "Federal policy document published in July 2025. It is a list of recommended policy actions, not a statute or regulation. On December 9, 2026, NIST released a draft first update to the AI RMF (the SI RMF 2.0 draft), with comments open until February 8, 2027; a final version is unconfirmed."
   ],
   "dates": [
    {
@@ -1366,7 +1366,7 @@
     ]
    }
   ],
-  "note": "「推奨される政策行動」のうち、実際に実施されたものは個別に確認が必要（例: 州法への対抗は2025年12月のEO 14365、LLM調達はEO 14319とOMB M-26-04で具体化）。NIST AI RMFの改定版の公表は未確認。"
+  "note": "「推奨される政策行動」のうち、実際に実施されたものは個別に確認が必要（例: 州法への対抗は2025年12月のEO 14365、LLM調達はEO 14319とOMB M-26-04で具体化）。NIST AI RMFは2026年12月9日に改定案（SI RMF 2.0のドラフト）が公表され、最終版は未確認。"
  },
  {
   "id": "us-eo-14365",
@@ -1964,8 +1964,8 @@
    "NIST AI RMF"
   ],
   "status": [
-   "AI RMF 1.0は2023年1月26日、生成AIプロファイル（NIST AI 600-1）は2024年7月26日に公表。いずれも任意利用。NISTは2026年10月30日時点で、AI RMF 1.0はホワイトハウスAI行動計画の一環として改定中と表示している。2026年4月7日には重要インフラ向けプロファイルのコンセプトノートを公表した。改定版の公表は未確認。",
-   "AI RMF 1.0 was released on January 26, 2023 and the Generative AI Profile (NIST AI 600-1) on July 26, 2024; both are for voluntary use. As of October 30, 2026 NIST states that AI RMF 1.0 is being revised as part of the White House AI Action Plan. A concept note for a critical-infrastructure profile was released on April 7, 2026. Publication of the revised framework is unconfirmed."
+   "AI RMF 1.0は2023年1月26日、生成AIプロファイル（NIST AI 600-1）は2024年7月26日に公表。いずれも任意利用。NISTは2026年12月9日に、改定案（SI RMF 2.0のドラフト）を公表し、2027年2月8日まで意見を募集している。2026年4月7日には重要インフラ向けプロファイルのコンセプトノートを公表した。最終版の公表は未確認。",
+   "AI RMF 1.0 was released on January 26, 2023 and the Generative AI Profile (NIST AI 600-1) on July 26, 2024; both are for voluntary use. On December 9, 2026 NIST released a draft update (the SI RMF 2.0 draft), with comments open until February 8, 2027. A concept note for a critical-infrastructure profile was released on April 7, 2026. Publication of the final revised framework is unconfirmed."
   ],
   "dates": [
    {
@@ -2345,8 +2345,8 @@
    "EU AI Act"
   ],
   "status": [
-   "発効済み。2026年8月2日に原則適用となり、高リスクAIの規則は2027年12月2日（Annex III）／2028年8月2日（Annex I）から適用（AI Omnibusによる延期後の日程）。AI Omnibusで加わった禁止（同意のない性的画像・児童性的虐待素材を生成するAI）は2026年12月から適用予定",
-   "In force; generally applicable since 2 Aug 2026; high-risk rules apply from 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I) after the AI Omnibus; the prohibition added by the AI Omnibus (AI generating non-consensual intimate content or CSAM) is due to apply from December 2026"
+   "発効済み。2026年8月2日に原則適用となり、高リスクAIの規則は2027年12月2日（Annex III）／2028年8月2日（Annex I）から適用（AI Omnibusによる延期後の日程）。AI Omnibusで加わった禁止（同意のない性的画像・児童性的虐待素材を生成するAI）は2026年12月2日から適用",
+   "In force; generally applicable since 2 Aug 2026; high-risk rules apply from 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I) after the AI Omnibus; the prohibition added by the AI Omnibus (AI generating non-consensual intimate content or CSAM) has applied since 2 December 2026"
   ],
   "dates": [
    {
@@ -2536,8 +2536,8 @@
    {
     "d": "2026-12-02",
     "ev": [
-     "同意のない性的画像・児童性的虐待素材を生成するAIの禁止が適用（予定）",
-     "Prohibition on AI generating non-consensual intimate content and CSAM applies (scheduled)"
+     "同意のない性的画像・児童性的虐待素材を生成するAIの禁止が適用開始（2026年12月2日から）",
+     "Prohibition on AI generating non-consensual intimate content and CSAM applies (from 2 December 2026)"
     ]
    },
    {
@@ -2859,8 +2859,8 @@
    "AI Act Art. 50"
   ],
   "status": [
-   "2026年8月2日から適用中。2026年8月2日より前に上市した生成AIのマーキング義務には2026年12月2日までの猶予（AI Omnibusによる改正）。委員会のガイドラインと行動規範は公表済み",
-   "Applying since 2 Aug 2026; a grace period until 2 December 2026 for marking in generative AI systems placed on the market before that date (AI Omnibus); guidelines and a Code of Practice are published"
+   "2026年8月2日から適用中。2026年8月2日より前に上市した生成AIのマーキング義務の猶予は2026年12月2日で終了し、以後は義務が適用される（AI Omnibusによる改正）。委員会のガイドラインと行動規範は公表済み",
+   "Applying since 2 Aug 2026; the grace period for marking in generative AI systems placed on the market before that date ended on 2 December 2026 (AI Omnibus); guidelines and a Code of Practice are published"
   ],
   "dates": [
    {
