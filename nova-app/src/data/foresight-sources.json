@@ -30,7 +30,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s002",
@@ -63,7 +63,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s003",
@@ -96,7 +96,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s004",
@@ -129,7 +129,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s005",
@@ -162,7 +162,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s006",
@@ -195,7 +195,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s007",
@@ -228,7 +228,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s008",
@@ -261,7 +261,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s009",
@@ -294,7 +294,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s010",
@@ -327,7 +327,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s011",
@@ -360,7 +360,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s012",
@@ -393,7 +393,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s013",
@@ -426,7 +426,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s014",
@@ -459,7 +459,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s015",
@@ -492,7 +492,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s016",
@@ -525,7 +525,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s017",
@@ -558,7 +558,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s018",
@@ -591,7 +591,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s019",
@@ -624,7 +624,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s020",
@@ -657,7 +657,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s021",
@@ -690,7 +690,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s022",
@@ -723,7 +723,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s023",
@@ -756,7 +756,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s024",
@@ -789,7 +789,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s025",
@@ -822,7 +822,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s026",
@@ -855,7 +855,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s027",
@@ -888,7 +888,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s028",
@@ -921,7 +921,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s029",
@@ -954,7 +954,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s030",
@@ -987,7 +987,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s031",
@@ -1020,7 +1020,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s032",
@@ -1052,8 +1052,8 @@
    "To be confirmed"
   ],
   "jp": false,
-  "status": "ok",
-  "checked": "2026-10-12"
+  "status": "reachable",
+  "checked": "2026-12-16"
  },
  {
   "id": "s033",
@@ -1086,7 +1086,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s034",
@@ -1119,7 +1119,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s035",
@@ -1152,7 +1152,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s036",
@@ -1185,7 +1185,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s037",
@@ -1218,7 +1218,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s038",
@@ -1251,7 +1251,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s039",
@@ -1284,7 +1284,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s040",
@@ -1317,7 +1317,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s041",
@@ -1350,7 +1350,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s042",
@@ -1383,7 +1383,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s043",
@@ -1416,7 +1416,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s044",
@@ -1449,7 +1449,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s045",
@@ -1482,7 +1482,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s046",
@@ -1515,7 +1515,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s047",
@@ -1548,7 +1548,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s048",
@@ -1581,7 +1581,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s049",
@@ -1614,7 +1614,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s050",
@@ -1647,7 +1647,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s051",
@@ -1680,7 +1680,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s052",
@@ -1713,7 +1713,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s053",
@@ -1746,7 +1746,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s054",
@@ -1779,7 +1779,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s055",
@@ -1812,7 +1812,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s056",
@@ -1845,7 +1845,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s057",
@@ -1878,7 +1878,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s058",
@@ -1911,7 +1911,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s059",
@@ -1944,7 +1944,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s060",
@@ -1977,7 +1977,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s061",
@@ -2010,7 +2010,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s062",
@@ -2043,7 +2043,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s063",
@@ -2076,7 +2076,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s064",
@@ -2109,7 +2109,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s065",
@@ -2142,7 +2142,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s066",
@@ -2175,7 +2175,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s067",
@@ -2207,8 +2207,8 @@
    "To be confirmed"
   ],
   "jp": false,
-  "status": "reachable",
-  "checked": "2026-10-12"
+  "status": "ok",
+  "checked": "2026-12-16"
  },
  {
   "id": "s068",
@@ -2241,7 +2241,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s069",
@@ -2274,7 +2274,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s070",
@@ -2307,7 +2307,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s071",
@@ -2340,7 +2340,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s072",
@@ -2373,7 +2373,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s073",
@@ -2406,7 +2406,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s074",
@@ -2439,7 +2439,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s075",
@@ -2472,7 +2472,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s076",
@@ -2505,7 +2505,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s077",
@@ -2538,7 +2538,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s078",
@@ -2571,7 +2571,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s079",
@@ -2604,7 +2604,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s080",
@@ -2637,7 +2637,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s081",
@@ -2670,7 +2670,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s082",
@@ -2684,7 +2684,7 @@
    "AWS What's New"
   ],
   "org": "Amazon Web Services",
-  "url": "https://aws.amazon.com/new/",
+  "url": "https://aws.amazon.com/jp/new/",
   "desc": [
    "AWS の発表・サービス提供開始・ニュースを英語で読める、グローバル版の「What's New at AWS」ページ",
    "Global English-language AWS What's New page listing AWS announcements, launches, news and innovations."
@@ -2703,7 +2703,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s083",
@@ -2736,7 +2736,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s084",
@@ -2769,7 +2769,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s085",
@@ -2802,7 +2802,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s086",
@@ -2835,7 +2835,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s087",
@@ -2868,7 +2868,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s088",
@@ -2901,7 +2901,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s089",
@@ -2934,7 +2934,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s090",
@@ -2967,7 +2967,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s091",
@@ -3000,7 +3000,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s092",
@@ -3033,7 +3033,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s093",
@@ -3066,7 +3066,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s094",
@@ -3098,8 +3098,8 @@
    "To be confirmed"
   ],
   "jp": false,
-  "status": "ok",
-  "checked": "2026-10-12"
+  "status": "reachable",
+  "checked": "2026-12-16"
  },
  {
   "id": "s095",
@@ -3132,7 +3132,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s096",
@@ -3165,7 +3165,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s097",
@@ -3198,7 +3198,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s098",
@@ -3231,7 +3231,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s099",
@@ -3264,7 +3264,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s100",
@@ -3296,8 +3296,8 @@
    "To be confirmed"
   ],
   "jp": false,
-  "status": "reachable",
-  "checked": "2026-10-12"
+  "status": "ok",
+  "checked": "2026-12-16"
  },
  {
   "id": "s101",
@@ -3329,8 +3329,8 @@
    "Free"
   ],
   "jp": false,
-  "status": "reachable",
-  "checked": "2026-10-12"
+  "status": "ok",
+  "checked": "2026-12-16"
  },
  {
   "id": "s102",
@@ -3363,7 +3363,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s103",
@@ -3396,7 +3396,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s104",
@@ -3429,7 +3429,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s105",
@@ -3462,7 +3462,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s106",
@@ -3528,7 +3528,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s108",
@@ -3560,8 +3560,8 @@
    "To be confirmed"
   ],
   "jp": false,
-  "status": "ok",
-  "checked": "2026-10-12"
+  "status": "reachable",
+  "checked": "2026-12-16"
  },
  {
   "id": "s109",
@@ -3594,7 +3594,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s110",
@@ -3627,7 +3627,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s111",
@@ -3660,7 +3660,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s112",
@@ -3693,7 +3693,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s113",
@@ -3726,7 +3726,7 @@
   ],
   "jp": true,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s114",
@@ -3759,7 +3759,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s115",
@@ -3792,7 +3792,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s116",
@@ -3825,7 +3825,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s117",
@@ -3858,7 +3858,7 @@
   ],
   "jp": false,
   "status": "unverified",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s118",
@@ -3891,7 +3891,7 @@
   ],
   "jp": false,
   "status": "unverified",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s119",
@@ -3924,7 +3924,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s120",
@@ -3957,7 +3957,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s121",
@@ -3990,7 +3990,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s122",
@@ -4023,7 +4023,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s123",
@@ -4056,7 +4056,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s124",
@@ -4089,7 +4089,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s125",
@@ -4122,7 +4122,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s126",
@@ -4155,7 +4155,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s127",
@@ -4188,7 +4188,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s128",
@@ -4221,7 +4221,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s129",
@@ -4253,8 +4253,8 @@
    "Partly paid (reports are purchased; insights are free)"
   ],
   "jp": false,
-  "status": "reachable",
-  "checked": "2026-10-12"
+  "status": "ok",
+  "checked": "2026-12-16"
  },
  {
   "id": "s130",
@@ -4287,7 +4287,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s131",
@@ -4320,7 +4320,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s132",
@@ -4353,7 +4353,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s133",
@@ -4386,7 +4386,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s134",
@@ -4419,7 +4419,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s135",
@@ -4452,7 +4452,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s136",
@@ -4485,7 +4485,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s137",
@@ -4518,7 +4518,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s138",
@@ -4551,7 +4551,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s139",
@@ -4584,7 +4584,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s140",
@@ -4598,7 +4598,7 @@
    "FDA: AI-Enabled Medical Devices"
   ],
   "org": "米国FDA",
-  "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
+  "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
   "desc": [
    "米国で販売認可されたAI搭載医療機器の検索可能なリスト（網羅的ではない旨の注記あり）",
    "Searchable list of FDA-authorised AI-enabled medical devices (noted as non-exhaustive)"
@@ -4617,7 +4617,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s141",
@@ -4650,7 +4650,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s142",
@@ -4683,7 +4683,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s143",
@@ -4716,7 +4716,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s144",
@@ -4749,7 +4749,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s145",
@@ -4782,7 +4782,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s146",
@@ -4815,7 +4815,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s147",
@@ -4848,7 +4848,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s148",
@@ -4881,7 +4881,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s149",
@@ -4914,7 +4914,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s150",
@@ -4947,7 +4947,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s151",
@@ -4980,7 +4980,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s152",
@@ -5013,7 +5013,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s153",
@@ -5027,7 +5027,7 @@
    "AI Utilization and AI-Driven DX Promotion"
   ],
   "org": "IPA",
-  "url": "https://www.ipa.go.jp/digital/ai/transformation.html",
+  "url": "https://www.ipa.go.jp/archive/digital/ai/transformation.html",
   "desc": [
    "IPAのAI関連調査・ガイド群への入口",
    "Entry point to IPA's AI-related surveys and guides."
@@ -5046,7 +5046,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s154",
@@ -5079,7 +5079,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s155",
@@ -5112,7 +5112,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s156",
@@ -5145,7 +5145,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s157",
@@ -5178,7 +5178,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s158",
@@ -5211,7 +5211,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s159",
@@ -5244,7 +5244,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s160",
@@ -5277,7 +5277,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s161",
@@ -5343,7 +5343,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s163",
@@ -5376,7 +5376,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s164",
@@ -5409,7 +5409,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s165",
@@ -5442,7 +5442,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s166",
@@ -5475,7 +5475,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s167",
@@ -5508,7 +5508,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s168",
@@ -5541,7 +5541,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s169",
@@ -5574,7 +5574,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s170",
@@ -5607,7 +5607,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s171",
@@ -5640,7 +5640,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s172",
@@ -5673,7 +5673,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s173",
@@ -5706,7 +5706,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s174",
@@ -5739,7 +5739,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s175",
@@ -5772,7 +5772,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s176",
@@ -5804,8 +5804,8 @@
    "Free"
   ],
   "jp": false,
-  "status": "reachable",
-  "checked": "2026-10-12"
+  "status": "ok",
+  "checked": "2026-12-16"
  },
  {
   "id": "s177",
@@ -5838,7 +5838,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s178",
@@ -5870,8 +5870,8 @@
    "Free"
   ],
   "jp": false,
-  "status": "ok",
-  "checked": "2026-10-12"
+  "status": "reachable",
+  "checked": "2026-12-16"
  },
  {
   "id": "s179",
@@ -5904,7 +5904,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s180",
@@ -5937,7 +5937,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s181",
@@ -5970,7 +5970,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s182",
@@ -6003,7 +6003,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s183",
@@ -6036,7 +6036,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s184",
@@ -6069,7 +6069,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s185",
@@ -6102,7 +6102,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s186",
@@ -6135,7 +6135,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s187",
@@ -6168,7 +6168,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s188",
@@ -6201,7 +6201,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s190",
@@ -6234,7 +6234,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s191",
@@ -6267,7 +6267,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s192",
@@ -6300,7 +6300,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s193",
@@ -6333,7 +6333,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s195",
@@ -6366,7 +6366,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s196",
@@ -6399,7 +6399,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s197",
@@ -6432,7 +6432,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s198",
@@ -6465,7 +6465,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s199",
@@ -6498,7 +6498,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s200",
@@ -6531,7 +6531,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s202",
@@ -6564,7 +6564,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s205",
@@ -6597,7 +6597,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s206",
@@ -6629,8 +6629,8 @@
    "Free"
   ],
   "jp": false,
-  "status": "ok",
-  "checked": "2026-10-12"
+  "status": "reachable",
+  "checked": "2026-12-16"
  },
  {
   "id": "s207",
@@ -6663,7 +6663,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s208",
@@ -6696,7 +6696,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s209",
@@ -6729,7 +6729,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s210",
@@ -6762,7 +6762,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s211",
@@ -6795,7 +6795,7 @@
   ],
   "jp": false,
   "status": "reachable",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s212",
@@ -6828,7 +6828,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s213",
@@ -6861,7 +6861,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s214",
@@ -6894,7 +6894,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s215",
@@ -6927,7 +6927,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s216",
@@ -6960,7 +6960,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s217",
@@ -6993,7 +6993,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s218",
@@ -7026,7 +7026,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s219",
@@ -7059,7 +7059,7 @@
   ],
   "jp": false,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s220",
@@ -7092,7 +7092,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s221",
@@ -7125,7 +7125,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s222",
@@ -7158,7 +7158,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s223",
@@ -7191,7 +7191,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s224",
@@ -7224,7 +7224,7 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-12"
+  "checked": "2026-12-16"
  },
  {
   "id": "s225",
@@ -7257,6 +7257,6 @@
   ],
   "jp": true,
   "status": "ok",
-  "checked": "2026-10-13"
+  "checked": "2026-12-16"
  }
 ]

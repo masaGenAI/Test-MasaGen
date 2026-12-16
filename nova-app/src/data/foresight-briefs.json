@@ -1413,9 +1413,14 @@
    "毎月1日に自動点検",
    "Automated check on the 1st of every month"
   ],
-  "checked": "2026-10-12",
-  "next": "2026-11-01",
+  "checked": "2026-12-16",
+  "next": "2027-01-01",
   "log": [
+   {
+    "d": "2026-12-16",
+    "ja": "全220件を自動点検（届いた 218件・ネットワークの許可の外で点検できず前回の状態を残した 2件）。変化 13件（確認済み 188・応答あり 30・未確認 2）。",
+    "en": "Checked all 220 links (218 reached; 2 outside the network allowlist kept their previous status); 13 changed (verified 188, reachable 30, pending 2)."
+   },
    {
     "d": "2026-10-12",
     "ja": "初回登録。全219件を自動点検し、切れていたリンクを差し替え、移転したリンクを移転先に更新。各ブリーフの「直近の読み」を情報源のページから作成。",

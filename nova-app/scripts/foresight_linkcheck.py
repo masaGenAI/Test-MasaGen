@@ -19,7 +19,8 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[1] / "src/data"
 SRC = DATA / "foresight-sources.json"
 BRIEFS = DATA / "foresight-briefs.json"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+# ブラウザのふりはしない（自動アクセスを断るサイトは reachable として記録し、回避しない）
+UA = "Mozilla/5.0 (compatible; ProjectNova-linkcheck/1.1; monthly source check)"
 
 
 def check(url: str, http1: bool = False) -> dict:
@@ -54,15 +55,24 @@ def main() -> int:
     with cf.ThreadPoolExecutor(12) as ex:
         results = list(ex.map(lambda s: check(s["url"]), sources))
     today = dt.date.today().isoformat()
-    changes = []
+    changes, skipped = [], []
+    host = lambda u: re.sub(r"^https?://([^/]+).*$", r"\1", u)
     for s, r in zip(sources, results):
-        new_url = r["final"] if r["kind"] in ("ok", "pending") and r["final"].rstrip("/") != s["url"].rstrip("/") else s["url"]
+        if r["kind"] == "pending":
+            # この環境のネットワーク設定で届かない＝今回は点検できていない。前回の状態と点検日を残す
+            skipped.append(f"{s['id']} {host(s['url'])}")
+            continue
+        new_url = r["final"] if r["kind"] == "ok" and r["final"].rstrip("/") != s["url"].rstrip("/") else s["url"]
+        if new_url != s["url"] and new_url.split("?")[0].rstrip("/") == s["url"].split("?")[0].rstrip("/"):
+            new_url = s["url"]  # 検索条件が付いただけの転送は移転とみなさない
         if r["kind"] != s["status"] or new_url != s["url"]:
             changes.append(f"{s['id']} {s['name'][0]}: {s['status']} -> {r['kind']}" + (f"（移転 {new_url}）" if new_url != s["url"] else "") + f" [HTTP {r['code']}]")
         s["status"], s["url"], s["checked"] = r["kind"], new_url, today
     counts = {k: sum(s["status"] == k for s in sources) for k in ("ok", "reachable", "pending", "unverified")}
     print(f"点検 {len(sources)}件: {counts}")
     print("変化 %d件" % len(changes))
+    print("ネットワークの許可の外で点検できなかった %d件（前回の状態を残す）" % len(skipped))
+    if skipped: print("  " + ", ".join(sorted({x.split(' ', 1)[1] for x in skipped})))
     for c in changes:
         print("  " + c)
     if "--apply" in sys.argv:
@@ -73,8 +83,8 @@ def main() -> int:
         nxt = (dt.date.today().replace(day=1) + dt.timedelta(days=32)).replace(day=1)
         meta["next"] = nxt.isoformat()
         meta["log"].insert(0, {"d": today,
-                               "ja": f"全{len(sources)}件を自動点検。変化 {len(changes)}件（確認済み {counts['ok']}・応答あり {counts['reachable']}・未確認 {counts['pending'] + counts['unverified']}）。",
-                               "en": f"Checked all {len(sources)} links; {len(changes)} changed (verified {counts['ok']}, reachable {counts['reachable']}, pending {counts['pending'] + counts['unverified']})."})
+                               "ja": f"全{len(sources)}件を自動点検（届いた {len(sources) - len(skipped)}件・ネットワークの許可の外で点検できず前回の状態を残した {len(skipped)}件）。変化 {len(changes)}件（確認済み {counts['ok']}・応答あり {counts['reachable']}・未確認 {counts['pending'] + counts['unverified']}）。",
+                               "en": f"Checked all {len(sources)} links ({len(sources) - len(skipped)} reached; {len(skipped)} outside the network allowlist kept their previous status); {len(changes)} changed (verified {counts['ok']}, reachable {counts['reachable']}, pending {counts['pending'] + counts['unverified']})."})
         del meta["log"][12:]
         BRIEFS.write_text(json.dumps(briefs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
