@@ -63,6 +63,22 @@
     "フォーサイト技法",
     "Foresight Craft"
    ]
+  },
+  {
+   "id": "E",
+   "en": "Security & Governance",
+   "name": [
+    "守りの論点を判断に落とす",
+    "Turning defence into decisions"
+   ],
+   "desc": [
+    "AIの脅威・脆弱性、標準とフレームワーク、規制と当局、事故の記録、各社の安全情報、日本の指針。守りの論点を、経営とプロジェクトの判断に落とすためのレンズ。",
+    "AI threats and vulnerabilities, standards and frameworks, regulators, incident records, vendors' safety disclosures and Japan's guidelines. A lens for turning defensive issues into management and project decisions."
+   ],
+   "tab": [
+    "セキュリティ・ガバナンス",
+    "Security & Governance"
+   ]
   }
  ],
  "briefs": [

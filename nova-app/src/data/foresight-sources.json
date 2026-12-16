@@ -8809,5 +8809,1325 @@
   "jp": true,
   "status": "pending",
   "checked": ""
+ },
+ {
+  "id": "e001",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "OWASP GenAI Security Project",
+   "OWASP GenAI Security Project"
+  ],
+  "org": "OWASP",
+  "url": "https://genai.owasp.org/",
+  "desc": [
+   "LLM・エージェントのセキュリティを扱う OWASP の公開プロジェクト。Top 10、チートシート、四半期ごとの攻撃事例まとめ（Exploit Roundup）を出す",
+   "OWASP's open project on LLM and agent security, publishing the Top 10 lists, cheat sheets and a quarterly exploit roundup."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e002",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "OWASP Top 10 for LLM Applications 2026",
+   "OWASP Top 10 for LLM Applications 2026"
+  ],
+  "org": "OWASP",
+  "url": "https://genai.owasp.org/top-10-for-llm-applications-2026/",
+  "desc": [
+   "LLMアプリの主要リスク10項目（プロンプトインジェクション等）と対策をまとめた2026年版",
+   "The 2026 edition of the ten key risks for LLM applications (prompt injection and more) with mitigations."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e003",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "OWASP Top 10 for Agentic Applications 2026",
+   "OWASP Top 10 for Agentic Applications 2026"
+  ],
+  "org": "OWASP",
+  "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+  "desc": [
+   "自律的に動くAIエージェント特有のリスク10項目と対策をまとめた2026年版",
+   "The 2026 edition of the ten risks specific to autonomous AI agents, with mitigations."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e004",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "MITRE ATLAS",
+   "MITRE ATLAS"
+  ],
+  "org": "MITRE",
+  "url": "https://atlas.mitre.org/",
+  "desc": [
+   "AIシステムへの攻撃の戦術・手法と実事例を ATT&CK 形式で整理したナレッジベース",
+   "A knowledge base of tactics, techniques and real-world case studies of attacks on AI systems, in ATT&CK style."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "e005",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "NIST AI 100-2 E2025 敵対的機械学習の分類と用語",
+   "NIST AI 100-2 E2025: Adversarial Machine Learning taxonomy"
+  ],
+  "org": "NIST",
+  "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+  "desc": [
+   "回避・汚染・プライバシー攻撃など敵対的機械学習の攻撃と緩和策を体系化した NIST の報告書（2025年3月版）",
+   "NIST's report organising adversarial machine learning attacks (evasion, poisoning, privacy) and mitigations (March 2025 edition)."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e006",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "Microsoft AI Red Team",
+   "Microsoft AI Red Team"
+  ],
+  "org": "Microsoft",
+  "url": "https://learn.microsoft.com/en-us/security/ai-red-team/",
+  "desc": [
+   "Microsoft の AI レッドチームによる手引き集。レッドチームの作り方、PyRIT、脅威モデリング、100製品の検証から得た教訓",
+   "Guidance from Microsoft's AI Red Team: building red teams, PyRIT, threat modelling and lessons from red teaming 100 products."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e007",
+  "layer": "E",
+  "sub": [
+   "脅威・脆弱性",
+   "Threats & vulnerabilities"
+  ],
+  "name": [
+   "情報セキュリティ10大脅威",
+   "Information Security 10 Major Threats (IPA)"
+  ],
+  "org": "IPA",
+  "url": "https://www.ipa.go.jp/security/10threats/index.html",
+  "desc": [
+   "前年に社会的影響が大きかった情報セキュリティの脅威を、組織・個人の別に毎年順位づけして公表",
+   "IPA's annual ranking of the information security threats with the greatest social impact in the previous year, for organisations and individuals."
+  ],
+  "freq": [
+   "年次",
+   "Annual"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e008",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "NIST AI 600-1 生成AIプロファイル",
+   "NIST AI 600-1: Generative AI Profile"
+  ],
+  "org": "NIST",
+  "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+  "desc": [
+   "AI RMF 1.0 を生成AIに当てはめ、生成AI特有のリスクと推奨行動を示した分野横断のプロファイル",
+   "A cross-sector profile applying AI RMF 1.0 to generative AI, setting out its distinctive risks and suggested actions."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e009",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "NIST IR 8596 Cyber AI Profile（初期草案）",
+   "NIST IR 8596: Cyber AI Profile (initial draft)"
+  ],
+  "org": "NIST",
+  "url": "https://csrc.nist.gov/pubs/ir/8596/iprd",
+  "desc": [
+   "サイバーセキュリティフレームワーク 2.0 の枠組みで、AIシステムのサイバーリスク管理とAIによる防御を整理する草案（2025年12月公開）",
+   "A draft that uses the Cybersecurity Framework 2.0 to organise cyber risk management for AI systems and AI-enabled defence (published December 2025)."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e010",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "ISO/IEC 23894:2023 AIのリスクマネジメント",
+   "ISO/IEC 23894:2023 — AI risk management guidance"
+  ],
+  "org": "ISO/IEC",
+  "url": "https://www.iso.org/standard/77304.html",
+  "desc": [
+   "AIを開発・利用する組織向けに、ISO 31000 を土台としたリスクマネジメントの指針を示す国際規格",
+   "An international standard giving AI developers and users risk management guidance built on ISO 31000."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "国際",
+   "International"
+  ],
+  "fee": [
+   "有料（規格本文）／概要無料",
+   "Paid (standard text) / overview free"
+  ],
+  "jp": false,
+  "status": "reachable",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e011",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "CSA AI Controls Matrix",
+   "CSA AI Controls Matrix"
+  ],
+  "org": "Cloud Security Alliance",
+  "url": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix",
+  "desc": [
+   "クラウド上のAIシステム向けのベンダー中立な統制項目集。CCM を土台に ISO 42001・NIST AI RMF などと対応づける",
+   "A vendor-neutral control framework for AI systems in the cloud, built on CCM and mapped to ISO 42001, the NIST AI RMF and others."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e012",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "CSA CSAI Foundation（旧 AI Safety Initiative）",
+   "CSA CSAI Foundation (formerly AI Safety Initiative)"
+  ],
+  "org": "Cloud Security Alliance",
+  "url": "https://cloudsecurityalliance.org/csai-foundation",
+  "desc": [
+   "CSA の AI 安全の取り組み。エージェントの統制、AIリスクの観測、最新の研究成果を公開する",
+   "CSA's AI safety programme, publishing work on agent control, AI risk observation and its latest research."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e013",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "OECD AI原則",
+   "OECD AI Principles"
+  ],
+  "org": "OECD",
+  "url": "https://oecd.ai/en/ai-principles",
+  "desc": [
+   "信頼できるAIのための OECD 原則と、各国の政策への反映状況を示すページ",
+   "The OECD principles for trustworthy AI and how they are reflected in national policies."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "国際",
+   "International"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e014",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "MIT AI Risk Repository",
+   "MIT AI Risk Repository"
+  ],
+  "org": "MIT FutureTech",
+  "url": "https://airisk.mit.edu/",
+  "desc": [
+   "既存のフレームワークから集めたAIリスクを原因別・領域別に分類したデータベース",
+   "A database of AI risks drawn from existing frameworks, classified by cause and by domain."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "e015",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "IAPP AI Governance Profession Report",
+   "IAPP AI Governance Profession Report"
+  ],
+  "org": "IAPP",
+  "url": "https://iapp.org/resources/article/ai-governance-profession-report",
+  "desc": [
+   "組織のAIガバナンス体制・担当者・予算の実態を調査した IAPP の報告書（2025年版は Credo AI と共同）",
+   "IAPP's survey report on how organisations staff, structure and fund AI governance (2025 edition with Credo AI)."
+  ],
+  "freq": [
+   "年次",
+   "Annual"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料(一部会員)",
+   "Free (some members-only)"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e016",
+  "layer": "E",
+  "sub": [
+   "標準・フレームワーク",
+   "Standards & frameworks"
+  ],
+  "name": [
+   "ISACA AI リソース",
+   "ISACA Artificial Intelligence resources"
+  ],
+  "org": "ISACA",
+  "url": "https://www.isaca.org/resources/artificial-intelligence",
+  "desc": [
+   "AI監査・AIセキュリティ・AIリスクの記事、白書、研修と資格（AAIA・AAIR）の案内",
+   "Articles, white papers, training and credentials (AAIA, AAIR) on AI audit, AI security and AI risk."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "一部有料",
+   "Partly paid"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e017",
+  "layer": "E",
+  "sub": [
+   "規制・当局",
+   "Regulation & authorities"
+  ],
+  "name": [
+   "European AI Office（欧州AIオフィス）",
+   "European AI Office"
+  ],
+  "org": "European Commission",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+  "desc": [
+   "EU AI法の執行と汎用AIモデルの監督を担う欧州委員会の組織。施策・改正（AIオムニバス）の動きを掲載",
+   "The Commission body enforcing the AI Act and supervising general-purpose AI models, with its initiatives and amendments such as the AI omnibus."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "EU",
+   "EU"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e018",
+  "layer": "E",
+  "sub": [
+   "規制・当局",
+   "Regulation & authorities"
+  ],
+  "name": [
+   "汎用AIの行動規範（GPAI Code of Practice）",
+   "General-Purpose AI Code of Practice"
+  ],
+  "org": "European Commission",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+  "desc": [
+   "汎用AIモデルの提供者が AI法の安全・透明性・著作権の義務を満たすための行動規範",
+   "The code helping general-purpose AI model providers meet the AI Act's safety, transparency and copyright obligations."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "EU",
+   "EU"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e019",
+  "layer": "E",
+  "sub": [
+   "規制・当局",
+   "Regulation & authorities"
+  ],
+  "name": [
+   "NCSC Guidelines for secure AI system development",
+   "NCSC Guidelines for secure AI system development"
+  ],
+  "org": "UK NCSC",
+  "url": "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+  "desc": [
+   "英国 NCSC が各国当局と共同で出した、AIシステムの設計・開発・運用の各段階のセキュリティ指針",
+   "Security guidelines for each stage of designing, developing and operating AI systems, issued by the UK NCSC with partner agencies."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "英国",
+   "UK"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e020",
+  "layer": "E",
+  "sub": [
+   "規制・当局",
+   "Regulation & authorities"
+  ],
+  "name": [
+   "AI Cyber Security Code of Practice",
+   "AI Cyber Security Code of Practice"
+  ],
+  "org": "英国政府（DSIT）",
+  "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice",
+  "desc": [
+   "AIシステムのサイバーセキュリティ対策を定めた英国政府の実践規範と実装ガイド",
+   "The UK government's code of practice and implementation guide on cyber security measures for AI systems."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "英国",
+   "UK"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e021",
+  "layer": "E",
+  "sub": [
+   "規制・当局",
+   "Regulation & authorities"
+  ],
+  "name": [
+   "CISA Artificial Intelligence",
+   "CISA Artificial Intelligence"
+  ],
+  "org": "CISA",
+  "url": "https://www.cisa.gov/ai",
+  "desc": [
+   "米国のサイバーセキュリティ当局 CISA の、AIに関する取り組みとガイダンスの入口ページ",
+   "The entry page to AI work and guidance from CISA, the US cyber security agency."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "reachable",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e022",
+  "layer": "E",
+  "sub": [
+   "事故・インシデント",
+   "Incidents"
+  ],
+  "name": [
+   "AIAAIC Repository",
+   "AIAAIC Repository"
+  ],
+  "org": "AIAAIC",
+  "url": "https://www.aiaaic.org/aiaaic-repository",
+  "desc": [
+   "AI・アルゴリズムに関わる事故や論争を集めた独立の公開データベース",
+   "An independent public database of incidents and controversies involving AI and algorithms."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "e023",
+  "layer": "E",
+  "sub": [
+   "事故・インシデント",
+   "Incidents"
+  ],
+  "name": [
+   "AIセキュリティ短信",
+   "AI Security Bulletin (IPA)"
+  ],
+  "org": "IPA",
+  "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+  "desc": [
+   "国内外の公開情報から、AIセキュリティの動向と注意すべきインシデント事例を月ごとにまとめた IPA の短信",
+   "IPA's monthly bulletin of AI security trends and notable incidents drawn from public information in Japan and abroad."
+  ],
+  "freq": [
+   "月次",
+   "Monthly"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e024",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "OpenAI Safety",
+   "OpenAI Safety"
+  ],
+  "org": "OpenAI",
+  "url": "https://openai.com/safety-alignment/",
+  "desc": [
+   "OpenAI の安全・アライメントの研究と公開文書（モデル仕様、監視、悪用対策の報告など）の一覧",
+   "OpenAI's list of safety and alignment research and publications, including the Model Spec, monitoring and misuse-disruption reports."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e025",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Anthropic Transparency Hub",
+   "Anthropic Transparency Hub"
+  ],
+  "org": "Anthropic",
+  "url": "https://www.anthropic.com/transparency",
+  "desc": [
+   "Claude 各モデルの能力・安全評価の要約と、責任ある開発のプロセスを公開するページ",
+   "Summaries of each Claude model's capabilities and safety evaluations, and Anthropic's responsible development processes."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e026",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Anthropic Responsible Scaling Policy",
+   "Anthropic Responsible Scaling Policy"
+  ],
+  "org": "Anthropic",
+  "url": "https://www.anthropic.com/responsible-scaling-policy",
+  "desc": [
+   "能力の水準に応じて安全対策を引き上げる Anthropic の方針（RSP）と改訂の記録",
+   "Anthropic's policy for raising safeguards as capabilities grow (RSP), with its revision history."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e027",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Google AI Principles",
+   "Google AI Principles"
+  ],
+  "org": "Google",
+  "url": "https://ai.google/principles/",
+  "desc": [
+   "Google のAI原則と、責任あるAIの取り組み・報告書をまとめたページ",
+   "Google's AI Principles and its responsible AI work and reports."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "e028",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Microsoft Responsible AI",
+   "Microsoft Responsible AI"
+  ],
+  "org": "Microsoft",
+  "url": "https://www.microsoft.com/en-us/ai/responsible-ai",
+  "desc": [
+   "Microsoft の責任あるAIの原則、Responsible AI Standard、ツールと実践の案内",
+   "Microsoft's responsible AI principles, Responsible AI Standard, tools and practices."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e029",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Microsoft Responsible AI Transparency Report",
+   "Microsoft Responsible AI Transparency Report"
+  ],
+  "org": "Microsoft",
+  "url": "https://www.microsoft.com/en-us/corporate-responsibility/topics/responsible-ai/reports/transparency-report/",
+  "desc": [
+   "Microsoft の責任あるAIの年次報告（2026年版はエージェント型AIの脅威モデリングや標準の改訂を報告）",
+   "Microsoft's annual responsible AI report (the 2026 edition covers agentic AI threat modelling and its updated standard)."
+  ],
+  "freq": [
+   "年次",
+   "Annual"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e030",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "Microsoft Trust Center",
+   "Microsoft Trust Center"
+  ],
+  "org": "Microsoft",
+  "url": "https://www.microsoft.com/en-us/trust-center",
+  "desc": [
+   "Microsoft のセキュリティ・プライバシー・コンプライアンスと信頼できるAIの取り組みをまとめたページ",
+   "Microsoft's hub for security, privacy, compliance and trustworthy AI."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e031",
+  "layer": "E",
+  "sub": [
+   "ベンダーの安全・信頼情報",
+   "Vendor safety & trust"
+  ],
+  "name": [
+   "AWS Responsible AI",
+   "AWS Responsible AI"
+  ],
+  "org": "AWS",
+  "url": "https://aws.amazon.com/ai/responsible-ai/",
+  "desc": [
+   "AWS の責任あるAIの方針と、AI Service Cards などの透明性・安全のための資料とツール",
+   "AWS's responsible AI approach, with AI Service Cards and other transparency and safety resources and tools."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e032",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "AI事業者ガイドライン（総務省掲載ページ）",
+   "AI Guidelines for Business (MIC page)"
+  ],
+  "org": "総務省・経済産業省",
+  "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html",
+  "desc": [
+   "AIの開発者・提供者・利用者向けの統一的な指針。第1.2版（2026年3月）、チェックリスト、活用の手引き（案）、英訳を掲載",
+   "Unified guidelines for AI developers, providers and users; carries Ver 1.2 (March 2026), the checklist, a draft usage handbook and English translations."
+  ],
+  "freq": [
+   "年次",
+   "Annual"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e033",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "AI法（人工知能関連技術の研究開発及び活用の推進に関する法律）",
+   "Japan's AI Promotion Act"
+  ],
+  "org": "内閣府",
+  "url": "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+  "desc": [
+   "2025年9月に全面施行されたAI法の概要・法文・関連資料",
+   "Overview, text and related materials for Japan's AI Act, fully in force since September 2025."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e034",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "AIの適正性確保に関する指針",
+   "Guidelines on ensuring the appropriateness of AI"
+  ],
+  "org": "内閣府",
+  "url": "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_guideline.html",
+  "desc": [
+   "AI法にもとづき人工知能戦略本部が決定した、AIの研究開発・活用の適正性確保の指針（2025年12月）と各府省のガイドライン一覧",
+   "The guidelines on appropriate AI research, development and use decided by the AI Strategy Headquarters under the AI Act (December 2025), with a list of ministries' guidelines."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e035",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "AIセーフティに関するレッドチーミング手法ガイド",
+   "Guide to Red Teaming Methodology on AI Safety"
+  ],
+  "org": "AISI（日本）",
+  "url": "https://aisi.go.jp/output/output_framework/guide_to_red_teaming_methodology_on_ai_safety/",
+  "desc": [
+   "AIシステムへのレッドチーミングの進め方を示す AISI のガイド（第1.10版で RAG などの実施例を追加）",
+   "Japan AISI's guide to red teaming AI systems (Version 1.10 added worked examples such as RAG)."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e036",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "AIセーフティに関する評価観点ガイド",
+   "Guide to Evaluation Perspectives on AI Safety"
+  ],
+  "org": "AISI（日本）",
+  "url": "https://aisi.go.jp/output/output_framework/guide_to_evaluation_perspective_on_ai_safety/",
+  "desc": [
+   "AIセーフティ評価の観点と評価項目の例を示す AISI のガイド（2026年7月の第1.20版でAIエージェントに対応）",
+   "Japan AISI's guide to AI safety evaluation perspectives and example items (Version 1.20 of July 2026 covers AI agents)."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e037",
+  "layer": "E",
+  "sub": [
+   "日本の指針・機関",
+   "Japanese guidelines & bodies"
+  ],
+  "name": [
+   "IPA AIセキュリティ",
+   "IPA AI Security"
+  ],
+  "org": "IPA",
+  "url": "https://www.ipa.go.jp/digital/ai/security/index.html",
+  "desc": [
+   "AI特有のセキュリティ課題の整理と、利用者・開発者向けの参考資料、IPA の調査結果をまとめたページ",
+   "IPA's page on AI-specific security issues, with reference materials for users and developers and its survey results."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e038",
+  "layer": "E",
+  "sub": [
+   "評価・安全性研究",
+   "Evaluation & safety research"
+  ],
+  "name": [
+   "METR",
+   "METR"
+  ],
+  "org": "METR",
+  "url": "https://metr.org/",
+  "desc": [
+   "最先端のAIエージェントの能力と危険な能力を評価する非営利の研究機関。評価報告と研究を公開",
+   "A nonprofit evaluating the capabilities and dangerous capabilities of frontier AI agents, publishing assessments and research."
+  ],
+  "freq": [
+   "随時",
+   "As needed"
+  ],
+  "region": [
+   "米国",
+   "US"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e039",
+  "layer": "E",
+  "sub": [
+   "評価・安全性研究",
+   "Evaluation & safety research"
+  ],
+  "name": [
+   "AI Index 2026 Responsible AI章",
+   "AI Index 2026: Responsible AI chapter"
+  ],
+  "org": "Stanford HAI",
+  "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai",
+  "desc": [
+   "安全性・公平性・透明性・ガバナンスの観点で責任あるAIの現状と測定の空白をまとめた章",
+   "The chapter on the state of responsible AI across safety, fairness, transparency and governance, and the measurement gaps that remain."
+  ],
+  "freq": [
+   "年次（毎年4月ごろ）",
+   "Annual (around April)"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
+ },
+ {
+  "id": "e040",
+  "layer": "E",
+  "sub": [
+   "評価・安全性研究",
+   "Evaluation & safety research"
+  ],
+  "name": [
+   "MLCommons AILuminate",
+   "MLCommons AILuminate"
+  ],
+  "org": "MLCommons",
+  "url": "https://mlcommons.org/ailuminate/",
+  "desc": [
+   "対話型AIのハザード応答を測るリスク評価ベンチマークと、ジェイルブレイク耐性の評価",
+   "A risk assessment benchmark for how chat AI responds to hazards, plus jailbreak resilience evaluation."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "グローバル",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "ok",
+  "checked": "2026-12-16"
  }
 ]

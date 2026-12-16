@@ -2627,8 +2627,8 @@ function CheckEngine({ bank, domains, storeKey, jp, intro, introEn, noTitle, par
 function TabCheckCore() { return <CheckEngine bank={CHECK_CORE_BANK} domains={CHECK_DOMAINS_CORE} storeKey="axcheck_core_stats_v1" jp="理解度チェック — 基礎（論点・全体像・定量データ・統制・事例）" intro="論点マップ・全体像・定量データ・統制の理解を確認します。" />; }
 function TabCheckAx() { return <CheckEngine bank={CHECK_AX_BANK} domains={CHECK_DOMAINS_AX} storeKey="axcheck_ax_stats_v1" jp="理解度チェック — AX実務（価値・提案・競合・業界・AGI）" intro="価値ドライバー・診断・提案の型・業界別・AGIタブの理解を確認します。" />; }
 
-// ============ AIフォーサイト（4レイヤーのブリーフ・情報源ライブラリ・月次メンテナンス・コレクション） ============
-// ブリーフと情報源は src/data/foresight-*.json。情報源の確認状態は月次メンテナンス（scripts/foresight_linkcheck.py）が更新する。
+// ============ AIフォーサイト（レイヤー別のブリーフ・情報源ライブラリ・月次メンテナンス・コレクション） ============
+// ブリーフと情報源は src/data/foresight-*.json。レイヤー E（セキュリティ・ガバナンス）は情報源ライブラリだけにあり、ブリーフのタブは持たない。情報源の確認状態は月次メンテナンス（scripts/foresight_linkcheck.py）が更新する。
 const FS_VIEWS = { fs_macro: "A", fs_market: "B", fs_client: "C", fs_craft: "D", fs_library: "lib", fs_refresh: "refresh", fs_collection: "col" };
 const FS_STATUS = {
   ok: [["開いて確認済み", "Verified"], C.teal],
@@ -2637,6 +2637,9 @@ const FS_STATUS = {
   unverified: [["未確認", "Unverified"], C.dim],
 };
 const FS_SRC = Object.fromEntries(FORESIGHT_SOURCES.map((s) => [s.id, s]));
+// ブリーフを持つレイヤー（タブ）の数と、情報源ライブラリのレイヤーの数（説明文はこの数から作る）
+const FS_BRIEF_LAYERS = FORESIGHT.layers.filter((l) => FORESIGHT.briefs.some((b) => b.layer === l.id));
+const FS_LIB_LAYERS = FORESIGHT.layers.filter((l) => FORESIGHT_SOURCES.some((s) => s.layer === l.id));
 const FS_COL_KEY = "techhub_foresight_collection_v1";
 const FS_PICK = (v, en) => (Array.isArray(v) ? v[en ? 1 : 0] || v[0] : v || "");
 
@@ -2757,7 +2760,7 @@ function FsLibrary({ en }) {
         <input className="gh-input" value={q} onChange={(e) => setQ(e.target.value)} aria-label={en ? "Search name, publisher or content" : "名称・運営・内容で検索"} placeholder={en ? "Search name, publisher or content" : "名称・運営・内容で検索"} style={{ flex: 1, minWidth: 180 }} />
         <select className="gh-select" value={ly} onChange={(e) => { setLy(e.target.value); setSub(""); }}>
           <option value="">{en ? "All layers" : "すべてのレイヤー"}</option>
-          {FORESIGHT.layers.map((l) => <option key={l.id} value={l.id}>{FS_PICK(l.tab, en)}</option>)}
+          {FS_LIB_LAYERS.map((l) => <option key={l.id} value={l.id}>{FS_PICK(l.tab, en)}</option>)}
         </select>
         <select className="gh-select" value={sub} onChange={(e) => setSub(e.target.value)}>
           <option value="">{en ? "All categories" : "すべての区分"}</option>
@@ -2774,7 +2777,7 @@ function FsLibrary({ en }) {
       <FsFollowChips en={en} fw={fw} setFw={setFw} />
       <FsLegend en={en} />
       <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 8 }} data-fs="count">{rows.length} {en ? "sources" : "件"}</div>
-      {!q && !ly && !sub && !rg && !st && !fw ? FORESIGHT.layers.map((l) => {
+      {!q && !ly && !sub && !rg && !st && !fw ? FS_LIB_LAYERS.map((l) => {
         // 絞り込み・検索をしていないときは、レイヤーごとに折りたたむ
         const its = rows.filter((s) => s.layer === l.id);
         if (!its.length) return null;
@@ -2968,7 +2971,7 @@ function FsCollection({ en }) {
         <input className="gh-input" value={q} onChange={(e) => setQ(e.target.value)} aria-label={en ? "Search your collection" : "コレクションを検索"} placeholder={en ? "Search your collection" : "コレクションを検索"} style={{ flex: 1, minWidth: 180 }} />
         <select className="gh-select" value={ly} onChange={(e) => setLy(e.target.value)}>
           <option value="">{en ? "All layers" : "すべてのレイヤー"}</option>
-          {FORESIGHT.layers.map((l) => <option key={l.id} value={l.id}>{FS_PICK(l.tab, en)}</option>)}
+          {FORESIGHT.layers.filter((l) => all.some((x) => x.layer === l.id)).map((l) => <option key={l.id} value={l.id}>{FS_PICK(l.tab, en)}</option>)}
           <option value="other">{en ? "Other" : "その他"}</option>
         </select>
         <select className="gh-select" value={src} onChange={(e) => setSrc(e.target.value)}>
@@ -3017,8 +3020,8 @@ function TabForesight({ view }) {
     <div>
       <SectionTitle jp="AIフォーサイト ── 兆しを読み、経営の論点に変える" en="AI Foresight ── Read the signals, shape the agenda" />
       <div style={{ fontSize: 13, color: C.muted, lineHeight: 1.8, marginBottom: 14 }}>
-        {en ? "Technology, capital, market consensus, regulation and Japan's structural shifts. Read AI-driven change through four layers and translate it into the language of the client's agenda and our proposals. Sources live in one Source Library, refreshed every month."
-            : "技術の進歩、資本の流れ、市場の通説、規制、そして日本固有の構造。AIをめぐる変化を4つのレイヤーで捉え、顧客の経営アジェンダと提案の言葉に翻訳する。情報源は情報源ライブラリに一元化し、毎月メンテナンスする。"}
+        {en ? `Technology, capital, market consensus, regulation and Japan's structural shifts. Read AI-driven change through ${FS_BRIEF_LAYERS.length} layers of briefs and translate it into the language of the client's agenda and our proposals. Sources live in one Source Library of ${FORESIGHT_SOURCES.length} sources across ${FS_LIB_LAYERS.length} layers, including Security & Governance, refreshed every month.`
+            : `技術の進歩、資本の流れ、市場の通説、規制、そして日本固有の構造。AIをめぐる変化を${FS_BRIEF_LAYERS.length}つのレイヤーのブリーフで捉え、顧客の経営アジェンダと提案の言葉に翻訳する。情報源は、セキュリティ・ガバナンスを加えた${FS_LIB_LAYERS.length}つのレイヤー・${FORESIGHT_SOURCES.length}件の情報源ライブラリに一元化し、毎月メンテナンスする。`}
       </div>
       {L ? (
         <div>

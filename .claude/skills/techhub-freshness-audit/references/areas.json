@@ -668,7 +668,7 @@
   },
   {
    "key": "foresight-library-b",
-   "title": "AIフォーサイト情報源ライブラリ（C層以降）とコレクション",
+   "title": "AIフォーサイト情報源ライブラリ（C・D・E層）とコレクション",
    "tabs": [
     "fs_library",
     "fs_collection"
@@ -694,9 +694,15 @@
     "www.mri.co.jp",
     "www.jri.co.jp",
     "www.weforum.org",
-    "www.oecd.org"
+    "www.oecd.org",
+    "genai.owasp.org",
+    "csrc.nist.gov",
+    "aisi.go.jp",
+    "digital-strategy.ec.europa.eu",
+    "www.ncsc.gov.uk",
+    "www8.cao.go.jp"
    ],
-   "hint": "AIフォーサイトの情報源ライブラリ（原稿は nova-app/src/data/foresight-sources.json）のうち、層 A・B 以外の全層（C 以降）と、fs_collection（原稿は nova-app/src/data/foresight-collection.json・foresight-collection-themes.json）の既定の項目。全リンクについて、(1) 開けるか・移転していないか（curl -sS -o /dev/null -w \"%{http_code} %{url_effective}\" -L --max-time 25 を1件ずつ。ボット確認や403は「未確認」に回し、回避しない）、(2) 定点資料に新しい版が出ていないか、を点検する。新版は公式ページで確かめたものだけ findings にする。"
+   "hint": "AIフォーサイトの情報源ライブラリ（原稿は nova-app/src/data/foresight-sources.json）のうち、層 A・B 以外の全層（C 経営アジェンダ・D フォーサイト技法・E セキュリティ・ガバナンス。E は OWASP・NIST・各国当局・AISI・IPA・各社の安全情報のページ）と、fs_collection（原稿は nova-app/src/data/foresight-collection.json・foresight-collection-themes.json）の既定の項目。全リンクについて、(1) 開けるか・移転していないか（curl -sS -o /dev/null -w \"%{http_code} %{url_effective}\" -L --max-time 25 を1件ずつ。ボット確認や403は「未確認」に回し、回避しない）、(2) 定点資料に新しい版が出ていないか、を点検する。新版は公式ページで確かめたものだけ findings にする。"
   },
   {
    "key": "govdojo",
