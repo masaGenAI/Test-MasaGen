@@ -37,6 +37,7 @@
 
 ## 確かめ方
 - Web 検索と取得を使う。道具に WebSearch / WebFetch が無ければ ToolSearch で `select:WebSearch,WebFetch` を読み込む。Microsoft の文書（learn.microsoft.com）は Microsoft Learn の MCP（`select:mcp__Microsoft_Learn__microsoft_docs_search,mcp__Microsoft_Learn__microsoft_docs_fetch`）で読める。
+- WebFetch はこの環境のネットワーク許可を使わないので、許可済みのホストでも「名前解決できない」と出ることがある。そのときは Bash の `curl -sSL --max-time 30 <URL>` で本文を取る（ブラウザの UA を付けない＝ブラウザのふりをしない。ログイン・ボット確認・403 は回避せず未確認へ）。取得した HTML は `python3 -I` でテキストにして読む（2026-12 の点検で、企業の公式サイトを WebFetch では読めず curl では読めた）。
 - **一次情報を優先**（企業の公式発表・公式ドキュメント・官公庁・規格団体・決算資料）。ニュース記事だけが根拠のときは confidence を「要再確認」にする。
 - 自分の記憶（学習データ）には締切があり、それ以降は知らない。**記憶だけで「古い」「正しい」と決めない。** 必ずページを開いて、該当箇所の原文（source_quote）を控える。検索結果の要約文だけを根拠にしない。
 - この環境は開けるホストが限られていることがある。「許可リストの外」「プロキシが拒否」「名前解決に失敗」で開けないホストは、別の一次情報を1〜2回探し、無ければ **すぐ unverified に回して** `blocked_hosts` にホスト名を書く（開けないページを繰り返し試さない）。主な出典のほとんどが開けない場合は、原稿の洗い出しだけ済ませ、結果に `"blocked": true` を付けて早めに終える。
