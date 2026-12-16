@@ -1869,6 +1869,7 @@ function GafaHub() {
             { g: ["AX実務", "AX PRACTICE"], col: C.teal, ids: ["value", "assess", "toolbox", "xform", "bpr", "gfirm", "slalom", "sglobal", "proposal", "salesdojo", "casework", "wdrill", "livedojo", "industry", "agentshelf", "agi", "checkax"] },
             { g: ["道場・リサーチ", "DOJO & RESEARCH"], col: C.wine, ids: ["dojo", "architect", "archcase", "frontier", "govdojo", "itsec", "postmortem", "aiquality", "companies", "noteissues", "lexicon"] },
             { g: ["AIフォーサイト", "AI FORESIGHT"], col: C.fore, ids: ["fs_macro", "fs_market", "fs_client", "fs_craft", "fs_library", "fs_refresh", "fs_collection"] },
+            { g: ["AIツール・エージェント", "AI TOOLS & AGENTS"], col: C.wineInk, ids: ["aitools", "aiagents", "airelated"] },
           ];
           const curG = NAV_G.find((g) => g.ids.includes(tab)) || NAV_G[0];
           const curT = TABS.find((x) => x.id === tab);
@@ -1946,6 +1947,9 @@ function GafaHub() {
         {tab === "lexicon" && <TabLexicon key={resetKey} />}
         {tab === "noteissues" && <TabNoteIssues key={resetKey} />}
         {FS_VIEWS[tab] && <TabForesight key={resetKey + tab} view={tab} />}
+        {tab === "aitools" && <TabAiTools key={resetKey} />}
+        {tab === "aiagents" && <TabAiAgents key={resetKey} />}
+        {tab === "airelated" && <TabAiRelated key={resetKey} onTab={setTab} />}
         </FoldScope>
         </HubBackCtx.Provider>
       </div>

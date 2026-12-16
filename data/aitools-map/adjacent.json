@@ -1,0 +1,508 @@
+{
+ "tools": [
+  {
+   "id": "deepseek-v4-1-flash",
+   "vendor": "DeepSeek",
+   "name": "DeepSeek V4.1 Flash（1214版）",
+   "genre": "オープンウェイトLLM",
+   "date": "初出 2026-09（公式ニュース記事 news260910「DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient」。日付は本文で未確認）",
+   "latest": "2026-12-14 DeepSeek-V4.1-Flash-1214 に更新（Web・アプリ・API）。前の版は 2026-10-17 の 1017版",
+   "check": "search",
+   "what": "中国 DeepSeek のオープンウェイト LLM。1214版は NVIDIA と Huawei の Ascend 950DT の両方で学習したと公式チェンジログが記す。",
+   "can": [
+    "並列のツール呼び出しでツール結果の待ち回数を減らし、エンドツーエンドのタスク時間を大きく縮めた（総出力長は前版並み）",
+    "長時間タスクでのコンピューターの自律操作が大きく向上した",
+    "3Dモデリングを含むプロジェクト構築や、カーネル作成・基盤設計などモデルの自己学習に関わる能力が向上した",
+    "API は deepseek-flash のモデル名のまま最新版を呼べ、呼び出し方法と料金は変わらない",
+    "重みを Hugging Face（deepseek-ai/DeepSeek-V4.1-Flash-1214）で MIT ライセンスで公開した（ライセンスはまとめサイトの記載）",
+    "1017版（2026-10-17）では Search・Fetch API を開放し、2026-10-31 16:00 UTC から課金を始めた"
+   ],
+   "edge": [
+    {"text": "1017版と比べて Terminal Bench 4.1 で 61.1、OSWorld V2.1 で 83.3 に向上した（コーディングエージェントの数値は Claude Code のハーネスで測定）", "by": "vendor", "src": "https://api-docs.deepseek.com/updates/"},
+    {"text": "Bloomberg は、1214版がコーディングと科学的推論で前版を上回ると報じた", "by": "independent", "src": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips"},
+    {"text": "OpenRouter の利用トークン数ランキング（2026-12-15 までの集計）で DeepSeek V4.1 Flash 1017 が首位", "by": "independent", "src": "https://openrouter.ai/rankings"}
+   ],
+   "limits": [
+    "API の具体的な料金額は検索結果で確認できなかった",
+    "Hugging Face には第三者の量子化版・検閲外し版が多数あり、公式は deepseek-ai の repo だけ"
+   ],
+   "src": [
+    "https://api-docs.deepseek.com/updates/",
+    "https://api-docs.deepseek.com/news/news261214/",
+    "https://api-docs.deepseek.com/news/news261017/",
+    "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   ],
+   "conflict": "Hugging Face の 1017版のページに「December 3, 2026」の表記があり、公式チェンジログの 2026-10-17 と食い違う。Alibaba Cloud Model Studio は 1214版を 2026-12-15 の公開として載せている（地域ごとの掲載の遅れの可能性）。"
+  },
+  {
+   "id": "alibaba-qwen4",
+   "vendor": "Alibaba（Qwen）",
+   "name": "Qwen4（Qwen4-Max／Qwen4-35B-A3B）",
+   "genre": "オープンウェイトLLM",
+   "date": "初出 2026-11-15（Qwen4-Max。公式ブログの日付表記。11-16 とする表記もある）",
+   "latest": "2026-12-04 Qwen4-35B-A3B の重みを Apache 2.0 で公開（第三者の記載。12-03 とする記載もある）",
+   "check": "search",
+   "what": "Qwen の第4世代。旗艦の Qwen4-Max は API 専用（重みは非公開）、小型の Qwen4-35B-A3B はオープンウェイトで手元の機械でも動かせる。",
+   "can": [
+    "Qwen4-Max：新しい Qwen4 アーキテクチャ、2.4兆パラメータの基盤、ネイティブの画像理解、100万トークンの文脈（公式ブログ）",
+    "Qwen4-Max：自律的に計画と改良を続ける24時間型の長時間エージェントを打ち出し、使える初版を早く渡して改良版を出し続ける（第三者記事は Live Delivery と呼ぶ）",
+    "Qwen4-Max：Web検索・ツール呼び出し・構造化出力に対応し、OpenAI と Anthropic の API と互換（Alibaba Cloud のドキュメント）",
+    "Qwen4-35B-A3B：ネイティブのマルチモーダル MoE で、テキスト・画像・動画を入力でき、文脈は100万トークン（Alibaba Cloud）",
+    "Qwen4-35B-A3B：ディスク上の57Bのうち20Bを n-gram の参照表に充て、SSD や RAM に逃がすことで控えめなハードでも動く（Tom's Hardware）",
+    "Ollama v0.40.21 で Qwen4-35B-A3B に対応した（第三者のまとめ）"
+   ],
+   "edge": [
+    {"text": "Work360 で Xhigh・High 設定のトークン使用量がそれぞれ約24%・35%減り、タスク当たり平均コストが $4.43 から $1.67（62%減）になった。比較対象は自社の旧モデル（Qwen3.8-Max）", "by": "vendor", "src": "https://qwen.ai/blog?id=qwen4-max"}
+   ],
+   "limits": [
+    "Qwen4-Max は重み非公開で、QwenCloud・API での提供",
+    "Qwen4-Max の料金は入力 $1.50／出力 $4.50（100万トークン当たり）と Alibaba Cloud のコミュニティ記事にあるが、公式の価格表では確認していない"
+   ],
+   "src": [
+    "https://qwen.ai/blog?id=qwen4-max",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+    "https://www.alibabacloud.com/blog/qwen4-max-explained-what-alibaba-clouds-new-flagship-model-can-do_603825",
+    "https://huggingface.co/blog/qwen4",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware"
+   ],
+   "conflict": "Qwen4-Max の日付：公式ブログは 2026/11/15 と 2026/11/16 の両方の表記が検索結果に出る。Alibaba Cloud のモデル公開一覧は qwen4-max を 2026-12-07 としている。Qwen4-35B-A3B のアクティブパラメータは 3B（第三者）と約3.8B（Hugging Face ブログ）、公開日は 12-03 と 12-04 で食い違う。"
+  },
+  {
+   "id": "mistral-large-4",
+   "vendor": "Mistral AI",
+   "name": "Mistral Large 4（Le Chonk）",
+   "genre": "オープンウェイトLLM",
+   "date": "初出 2026-10-06（パブリックプレビュー。TechCrunch の記事日付）",
+   "latest": "2026-10-29 前後に重みを Hugging Face で公開。同社は 2026-10-29 に音声エージェント向け Voxtral 3、2026-12-02 に 1.2B のオープンウェイト埋め込みモデル Mistral Multimodal Embed（Clipstral）も出した",
+   "check": "search",
+   "what": "仏 Mistral AI の約1兆パラメータの MoE マルチモーダルモデル。欧州の自社データセンターで NVIDIA Grace Blackwell 3,800基を使って一から学習した。",
+   "can": [
+    "重みを FP8 と NVFP4 で公開した（mistralai/Mistral-Large-4-1T-A52B）",
+    "トークン当たりのアクティブパラメータは49B（埋め込み層・出力層を含めると52B）",
+    "エージェント型コーディングとサイバー防御を前面に出している",
+    "商用・非商用の両方で使える"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Coding Agent Index で 48%、首位のオープンウェイト GLM-5.3 と実質同率で、タスク当たりのトークンは平均47%少ない", "by": "vendor", "src": "https://mistral.ai/news/mistral-large-4-oss/"},
+    {"text": "Artificial Analysis Intelligence Index v5 で 26、欧米のオープンウェイトで最高（中国のオープンウェイト上位はこれより高い）", "by": "vendor", "src": "https://mistral.ai/news/mistral-large-4-oss/"},
+    {"text": "Artificial Analysis の Cyber Index のうち、実在の脆弱性を再現して修正するテストで 82%、全モデル中最高", "by": "vendor", "src": "https://mistral.ai/news/mistral-large-4-oss/"},
+    {"text": "B3 Agent Security Benchmark で攻撃の 97.1% に耐えた（プレビュー版は 93.3%）", "by": "vendor", "src": "https://mistral.ai/news/mistral-large-4-oss/"}
+   ],
+   "limits": [
+    "ライセンスは Mistral Ecosystem Open-Weight License（MIT の改変版）。モデルをサービスとして提供する事業には別途商用ライセンスが要る",
+    "上の数値はいずれも Mistral の発表によるもので、独立の検証は見つからなかった"
+   ],
+   "src": [
+    "https://mistral.ai/news/mistral-large-4-oss/",
+    "https://mistral.ai/news/mistral-large-4/",
+    "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/",
+    "https://fortune.com/2026/10/29/mistral-releases-new-model-large-4-and-claims-top-open-model-for-agentic-coding-and-cyber-defense/",
+    "https://www.euronews.com/2026/10/29/mistral-releases-latest-ai-model-for-download-giving-companies-more-control-over-their-cyb"
+   ],
+   "conflict": "重みの公開日は 10-27 予定（Yahoo）と 10-29（Euronews・Wikipedia）で食い違う。Terminal-Bench は自社発表が Terminal-Bench 4.0 で 41、Hugging Face のカードでは公式 Terminal-Bench 4.1 リーダーボードで 27.6 と、版とハーネスで大きく違う。"
+  },
+  {
+   "id": "moonshot-kimi-k3-1-pro",
+   "vendor": "Moonshot AI",
+   "name": "Kimi K3.1 Pro",
+   "genre": "オープンウェイトLLM",
+   "date": "初出 2026-10-24（K3.1 シリーズ最初のモデル。10-23 とする記事もある）",
+   "latest": "Hugging Face の公式 repo（moonshotai/Kimi-K3.1-Pro）で重みを公開済み。公開日は未確認（発表時に 2026-11-04 までに公開すると表明）",
+   "check": "search",
+   "what": "中国 Moonshot AI のネイティブ・マルチモーダルなエージェント向け LLM。前の世代 Kimi K3 は 2026-07-16 に出た。",
+   "can": [
+    "総パラメータ 2.8T・アクティブ 104B、文脈は100万トークン、重みは MXFP4（活性は MXFP8）",
+    "高速版 Kimi K3.1 Pro Highspeed も同時に出した（API 名 kimi-k3.1-pro／kimi-k3.1-pro-highspeed）"
+   ],
+   "edge": [
+    {"text": "モデルカードで Terminal-Bench 4.0 が 65.7、GPQA Diamond が 94.2。比較表の相手は Claude、GPT-6 Astra、DeepSeek-V4.1-Flash-1017、GLM-5.3", "by": "vendor", "src": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"},
+    {"text": "Artificial Analysis Intelligence Index でオープンウェイト最高の 46 とする第三者ブログがある（AA 本体では未確認）", "by": "independent", "src": "https://huggingface.co/blog/OpenUncensored/uncensored-kimi-k3-1-pro"}
+   ],
+   "limits": [
+    "ライセンスの条件は検索結果で確認できなかった",
+    "Moonshot はこのモデルのハッキング能力を意図的に削ったと述べたと報じられた（The Next Web）",
+    "同名の非公式 repo や検閲外し版が多数あり、公式は moonshotai の repo だけ"
+   ],
+   "src": [
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "https://www.unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series/",
+    "https://thenextweb.com/news/moonshot-kimi-k3-1-pro-open-weight-cyber",
+    "https://www.caixinglobal.com/2026-10-26/moonshot-ai-launches-more-powerful-kimi-model-102497310.html",
+    "https://fortune.com/2026/07/16/moonshots-kimi-k3-pushes-chinese-ai-into-fable-level-territory/"
+   ],
+   "conflict": "前世代 Kimi K3 の総パラメータは 2.7T（Fortune）と約2.8T（Moonshot・他媒体）で食い違う。K3.1 Pro の発表日は 10-23 と 10-24 の記載がある。"
+  },
+  {
+   "id": "xai-grok-4-7",
+   "vendor": "xAI",
+   "name": "Grok 4.7",
+   "genre": "主要LLM（xAI）",
+   "date": "初出 2026-09-21",
+   "latest": "2026-12-16 時点の最新は Grok 4.7。Grok 5 は未リリースで日付も未発表",
+   "check": "search",
+   "what": "xAI の旗艦モデル。xAI はコーディングと知識労働で自社最高のモデルと位置づける。",
+   "can": [
+    "難しいタスクで長く取り組み、自分の出力をより注意深く確かめる（xAI の説明）",
+    "Grok 4.6 より大きい新しい基盤モデルに、より長い強化学習を足した",
+    "文脈は 500k トークン。出力速度2倍・価格2倍の fast 版がある",
+    "Cursor、Grok Build、Grok API、他社のプラットフォームで使える"
+   ],
+   "edge": [],
+   "limits": [
+    "料金は 100万トークン当たり 入力 $2／キャッシュ入力 $0.50／出力 $6（プロンプト20万トークン未満）",
+    "Grok 5 は 2026年1月の資金調達の発表で「学習中」とされたきり、日付は出ていない",
+    "ベンチマークの主張は xAI 自身の発表だけで、独立の検証は見つからなかった"
+   ],
+   "src": [
+    "https://x.ai/news/grok-4-7",
+    "https://x.ai/api/changelog",
+    "https://docs.x.ai/developers/release-notes?release=2026-10-9b9dfeba"
+   ],
+   "conflict": "xAI のページの一部で社名が「SpaceXAI」「SpaceX Super Intelligence」と表記されている（改称かどうかは未確認）。Musk が 2026-11-10 に Grok 5 は「2〜3か月で」と述べたとする情報は第三者記事だけ。"
+  },
+  {
+   "id": "perplexity-comet-teammates",
+   "vendor": "Perplexity",
+   "name": "Perplexity（Comet ブラウザ・Teammates・Agent API）",
+   "genre": "AIブラウザ・検索",
+   "date": "初出 Comet の iPhone 版 2026-03（検索結果の記載）",
+   "latest": "2026-12-10 Agent API のエージェントがブラウザを使えるようになった（公式ブログ）",
+   "check": "search",
+   "what": "AI検索の Perplexity が、AIブラウザ Comet と、仕事を任せる Teammates、開発者向け Agent API を広げている。",
+   "can": [
+    "Comet iOS v26.42.0（2026-11）で iPhone・iPad でも Web 拡張機能が使えるようになった",
+    "Comet iOS v26.38.0（2026-10-02）で Comet Assistant からブラウザのタスクを始められるようになった（第三者の changelog）",
+    "2026-12-07 ワークフロー・スケジュール・承認ルール込みの Pre-built Teammates を出した",
+    "2026-12-08 アラートを調べ封じ込め計画と修正案を用意する Security Teammates を出した",
+    "2026-12-09 共有 Projects で複数の Teammates と同僚が成果物を共同で編集できるようになった",
+    "2026-12-03 Agent API の Code Mode：ツール呼び出しの往復を並列スクリプト1本に置き換える",
+    "2026-12-10 Agent API のエージェントが Chromium ブラウザで、検索や fetch で届かないページを文字として読める",
+    "Batch API で最大5万件のリクエストを JSONL でまとめて投げられる"
+   ],
+   "edge": [
+    {"text": "Code Mode で WANDR のスコアが上がり、コストは下がった", "by": "vendor", "src": "https://www.perplexity.ai/hub/blog"}
+   ],
+   "limits": [
+    "Comet iOS の拡張機能は旧 MV2 拡張に対応せず、完全版の uBlock Origin は使えないとのレビューがある（第三者）",
+    "2026年11〜12月の Comet デスクトップ版（Mac・Windows）の更新は検索で見つからなかった"
+   ],
+   "src": [
+    "https://www.perplexity.ai/hub/blog",
+    "https://docs.perplexity.ai/docs/resources/changelog",
+    "https://piunikaweb.com/2026/11/02/perplexity-comet-browser-extensions-ios/",
+    "https://piunikaweb.com/2026/10/20/perplexity-updates-comet-browser-iphone-duo/",
+    "https://agenticindex.io/change-log/perplexity-comet"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "granola",
+   "vendor": "Granola",
+   "name": "Granola",
+   "genre": "会議・メモAI",
+   "date": "初出 2024-05",
+   "latest": "2026-10-29 音声入力（ディクテーション）を全プランで回数無制限で提供（TechCrunch）",
+   "check": "search",
+   "what": "会議に録音ボットを入れず、端末で音声を拾って自分のメモと合わせて議事メモを作る AI ノート。",
+   "can": [
+    "2026-02-04 Granola MCP：Claude・ChatGPT・Cursor などの AI ツールから会議メモを読める",
+    "2026-07-01 Android アプリ：対面の会話を録って macOS・Windows・iOS と同期する",
+    "2026-07-01 Granola Chat をエージェント型に作り直し、メモ・Team Space・共有分を横断して行内の出典つきで答え、Recipes を追加した",
+    "2026-07-28 Apple Watch アプリ：文字盤から文字起こしを始められる（TechCrunch）",
+    "2026-10-29 Wispr に対抗するディクテーション機能を追加した（TechCrunch）"
+   ],
+   "edge": [],
+   "limits": [
+    "Android 版は電話・ビデオ通話の文字起こしに対応しない（公式ブログの比較表）",
+    "ディクテーションの iOS・Windows 対応は「近日」とされた",
+    "競合の Otter・Fireflies もボットなしの録音モードを足しており、Notion の Meeting Notes も直接の競合とされる（比較記事による）"
+   ],
+   "src": [
+    "https://www.granola.ai/updates",
+    "https://www.granola.ai/blog/granola-for-android-ai-meeting-notes-for-mixed-device-teams",
+    "https://techcrunch.com/2026/07/28/granola-launches-an-apple-watch-app/",
+    "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/"
+   ],
+   "conflict": "一部のページでメタデータの日付と本文の日付が食い違う。上の日付は本文に書かれた公開日による。"
+  },
+  {
+   "id": "meta-ai-glasses-muse-charm",
+   "vendor": "Meta",
+   "name": "Meta の AI グラス（Ray-Ban Meta Audio・Ray-Ban Meta Gen 3）と Muse Charm",
+   "genre": "AIデバイス",
+   "date": "初出 2026-09-23（Meta Connect 2026）",
+   "latest": "Ray-Ban Meta Audio の予約を 2026-10-13 に開始",
+   "check": "search",
+   "what": "Meta Connect 2026 で発表した AI グラスの新しいラインと、Meta の AI エージェント Muse と話すためのペンダント型の手持ち端末。",
+   "can": [
+    "Ray-Ban Meta Audio：Meta 初のカメラなしグラス。43g、最大12時間（ケース併用で48時間）、$349 から",
+    "Ray-Ban Meta（Gen 3）：細いフレームと Meta AI を呼ぶボタン、$449 から",
+    "AI グラスで、エージェントの名前を呼ぶだけで Muse を手ぶらで使える",
+    "聴こえの補助（FDA のクリアランスを得たソフト機能。18歳以上の軽度〜中等度の難聴が対象）",
+    "Meta Ray-Ban Display は米国でオンライン注文できるようになり（$799）、英・加・独・仏・伊に広げた",
+    "Muse Charm：グラスをかけていないときに Muse と話し、周りを見せる一番早い手段と位置づけた",
+    "Meta VR Glasses は 2027年春に $1,299 で発売予定（Quest 3 の5分の1の軽さ、処理は有線のパック）"
+   ],
+   "edge": [],
+   "limits": [
+    "Muse Charm の価格・発売日・仕様は検索結果で確認できなかった（2026年12月の年末商戦に出すとする第三者記事はある）",
+    "$299 の AI グラスが Muse Spark を載せた最初のハードとする記事（UC Today）があるが、Meta の発表では確認していない"
+   ],
+   "src": [
+    "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/",
+    "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
+    "https://www.cnbc.com/2026/09/23/mark-zuckerberg-1299-meta-vr-glasses-ai-agent.html",
+    "https://techcrunch.com/2026/09/23/meta-introduces-camera-free-ai-glasses/",
+    "https://www.engadget.com/2267230/everything-announced-at-meta-connect-2026/"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "n8n-v3",
+   "vendor": "n8n",
+   "name": "n8n（v3）",
+   "genre": "エージェント作成（ノーコード）",
+   "date": "初出 v3 安定版 3.4.1（公式ブログは 2026-12-01 から既定版、コミュニティ投稿は 2026-11-26 公開）",
+   "latest": "3.6（2026-12-08、公式ドキュメント）。GitHub には 3.7.1 と 3.6.5（2026-12-16）がある",
+   "check": "search",
+   "what": "ワークフロー自動化の n8n。画面でつなぐワークフローに AI エージェントを組み込み、外部のアプリやチャットから呼べる。",
+   "can": [
+    "2026-12-01 から v3 が n8n Cloud・Docker Hub・GitHub の既定版になった",
+    "3.3（2026-11-17）：自作アプリから n8n のエージェントを呼ぶ API チャネルと、エージェントのアーカイブ・復元",
+    "3.6（2026-12-08）：Command Bar に Assistant タブ。n8n Assistant が自己ホストの Business・Enterprise プランでも使える",
+    "2026-12-14 の公式ブログ：Microsoft Teams と WhatsApp のエージェントチャネル、Enterprise 向けの SCIM 2.0",
+    "AI エージェントが特定のツールを実行する前に人の承認を求められる（2.0 以降の機能として複数の記事が挙げる）"
+   ],
+   "edge": [],
+   "limits": [
+    "自己ホストは Docker だけになり、npm・npx でのインストールは非対応",
+    "Function・Item Lists・Cron・Interval などの旧ノードを削除した",
+    "Code ノードの既定タイムアウトが5分から1分に短くなった（N8N_RUNNERS_TASK_TIMEOUT で変更可）",
+    "ロールバックはできない。1.x からは 2.x を経由して上げる",
+    "2.x は少なくとも 2027-12-01 までセキュリティ・重大バグの修正が続くが、新機能は v3 だけ"
+   ],
+   "src": [
+    "https://blog.n8n.io/n8n-v3-is-here/",
+    "https://docs.n8n.io/changelog/release-notes",
+    "https://docs.n8n.io/changelog/v30-breaking-changes",
+    "https://github.com/n8n-io/n8n/releases",
+    "https://community.n8n.io/t/n8n-version-3-is-now-stable/333164"
+   ],
+   "conflict": "1.x のサポート終了日は、公式ブログが 2027-01-31、10月の告知が 2026-12-31 と食い違う。3.4.1（初の安定版）の日付は 11-26 と 12-01 の記載がある。"
+  },
+  {
+   "id": "dify",
+   "vendor": "LangGenius",
+   "name": "Dify",
+   "genre": "エージェント作成（ノーコード）",
+   "date": "初出 最新版 1.21.0 は 2026-12-11",
+   "latest": "1.21.0（2026-12-11、GitHub の releases で Latest）",
+   "check": "search",
+   "what": "オープンソースの LLM アプリ開発基盤。ワークフロー、RAG、エージェント、モデル管理を画面で組める。",
+   "can": [
+    "1.21.0：個人エージェント、外部の A2A エージェントの利用、エージェントのガードレール強化",
+    "1.21.0：MCP ホストを Dify の OpenAPI エンドポイントに直接つなげる。アプリとエージェントのログを CSV で書き出せる",
+    "1.20.0（2026-11-18）：OpenTelemetry のトレース出力、ナレッジのアップロードのマルウェア検査、メッセージ経由での人の承認、Langfuse v4 対応（まとめサイトの記載）",
+    "1.16.0（2026-07）：エージェントのサンドボックス実行とスキルの仕組み（まとめサイトの記載）",
+    "1.13.0（2026-02-11）：人が途中で入力する Human Input ノード（まとめサイトの記載）"
+   ],
+   "edge": [],
+   "limits": [
+    "1.21.0 の破壊的変更：DIFY_AGENT_API_TOKEN が未設定だと保護されたルートが HTTP 503 を返す。export-app-messages を廃止し export-app-logs に置き換えた",
+    "1.21.0 のリリースノートに載った Alembic の head が古いとする Issue（#48502）がある",
+    "Enterprise 版は別の番号（v3.x）で、コミュニティ版と混同しないこと"
+   ],
+   "src": [
+    "https://github.com/langgenius/dify/releases",
+    "https://github.com/langgenius/dify/issues/48502",
+    "https://whatsnew.fyi/product/dify",
+    "https://freedom.tech/project/dify/"
+   ],
+   "conflict": "まとめサイトによっては最新版を 1.14.2 や 1.17.1 としており、古いまま残っている。"
+  },
+  {
+   "id": "ollama",
+   "vendor": "Ollama",
+   "name": "Ollama",
+   "genre": "ローカル実行",
+   "date": "初出 v0.40.0 は 9月25日（年は下の conflict を参照）",
+   "latest": "v0.40.22（2026-12-05、GitHub で Latest）。v0.40.23 はプレリリース候補（2026-12-14）",
+   "check": "search",
+   "what": "オープンウェイトのモデルを手元の PC でコマンド1つで動かすローカル実行ツール。",
+   "can": [
+    "v0.40.0：Apple Silicon で、MLX が対応するアーキテクチャのモデルは自動で MLX で動く",
+    "v0.40.1：クラウド利用量と残高の API をサーバー経由で扱える",
+    "v0.40.4：MLX ランナーの投機的デコードの信頼性を上げた",
+    "v0.40.10：NVIDIA Nemotron 3.5 Bolt E4B（画像と言語のモデル）を追加した",
+    "v0.40.17：統合 GPU で Vulkan が mmap を使うようになった",
+    "v0.40.21 で Qwen4-35B-A3B、v0.40.22 で MLX の会話ページングと Apple 端末での DeepSeek V4.1 Flash に対応した（第三者のまとめ）",
+    "v0.40.23-rc0 で llama.cpp を b13269 に更新した（第三者のまとめ）"
+   ],
+   "edge": [],
+   "limits": [
+    "最新版を名乗るまとめサイトが v0.40.21〜v0.40.23 でばらばら。確かめるなら GitHub の releases か ollama --version"
+   ],
+   "src": [
+    "https://github.com/ollama/ollama/releases",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.0",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.10",
+    "https://releasebot.io/updates/ollama"
+   ],
+   "conflict": "v0.40.0（9月25日）の年を検索の要約は 2025 としたが、v0.40.10（10月23日）が Nemotron 3.5、v0.40.17 が 11月10日、v0.40.22 が 2026-12-05 と続くので 2026 の可能性がある。決めつけない。"
+  },
+  {
+   "id": "lm-studio",
+   "vendor": "Element Labs（LM Studio）",
+   "name": "LM Studio",
+   "genre": "ローカル実行",
+   "date": "初出 0.4.0 は 2026-01-28（公式ブログ）",
+   "latest": "0.4.30（2026-12-05）",
+   "check": "search",
+   "what": "手元の PC でモデルを探して落とし、チャットやローカル API サーバーとして動かせるデスクトップアプリ。",
+   "can": [
+    "0.4.0：連続バッチ処理による並列リクエスト、GUI なしのデプロイ、状態を持つ REST API、UI の刷新",
+    "0.4.29（2026-11-25）：LM Link のページを作り直し、ネットワークと端末の一覧を横に並べた",
+    "0.4.30（2026-12-05）：チャット・ライブラリ・モデル検索・サーバーログの UI の応答を速くし、起動時に推論エンジンを再ダウンロードする不具合を直した"
+   ],
+   "edge": [],
+   "limits": [
+    "0.4.16（2026-06-04）で iPhone・iPad アプリ Locally と遠隔接続の LM Link を出したとする第三者記事があるが、公式では確認していない"
+   ],
+   "src": [
+    "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.30",
+    "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.29",
+    "https://lmstudio.ai/blog/0.4.0"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "arena-leaderboard",
+   "vendor": "Arena（旧 LMArena）",
+   "name": "Arena（arena.ai）",
+   "genre": "情報源・比較サイト",
+   "date": "初出 LMArena から Arena への改称 2026-02-10（Arena ブログの一覧の日付）",
+   "latest": "Agent Arena Index の改訂（6つの指数を追加）、Arena Safety Leaderboard、Arena 3D リーダーボードの公開（いずれも日付は未確認）",
+   "check": "search",
+   "what": "2つのモデルの回答を匿名で並べ、人の投票で順位を決める公開リーダーボード。テキスト・WebDev・画像・動画など分野ごとのボードがある。",
+   "can": [
+    "Agent Arena Index に Agentic Work・Coding・Chat・Task Outcomes・Tool Use・Steering の6つの指数を足した",
+    "Arena Safety Leaderboard：全体で 15.0% の実行で、モデルが有害な依頼を実質的に手助けしたと報告した",
+    "Leaderboard Changelog で順位の更新履歴を追える",
+    "月500万人超・150か国・月6,000万会話に届いていると自社で発表した"
+   ],
+   "edge": [],
+   "limits": [
+    "TechCrunch は、評価される側の企業から資金を受けている点を取り上げた（評価額17億ドル）",
+    "順位は投票がたまると動く。2026年12月初旬のテキスト首位は Gemini 4 Carbon とするまとめが多いが、スコアは 1527・1528・1538 と食い違い、本体ページでは確認していない"
+   ],
+   "src": [
+    "https://arena.ai/blog/lmarena-is-now-arena",
+    "https://news.lmarena.ai/leaderboard-changelog/",
+    "https://arena.ai/leaderboard/chat/text",
+    "https://techcrunch.com/video/the-leaderboard-you-cant-game-funded-by-the-companies-it-ranks/"
+   ],
+   "conflict": "改称の記事の日付は、ブログ一覧では 2026-02-10 だが、検索ツールのメタデータは一致しない。11月のまとめに Claude Mythos 5 が首位（1531）とするものがあり、他と合わない。"
+  },
+  {
+   "id": "artificial-analysis",
+   "vendor": "Artificial Analysis",
+   "name": "Artificial Analysis（Intelligence Index v5）",
+   "genre": "情報源・比較サイト",
+   "date": "初出 Intelligence Index v5 は 2026年10月下旬〜11月（第三者記事による。正確な日付は未確認）",
+   "latest": "v5.0.1 の表記が出ている（公開後に更新された）",
+   "check": "search",
+   "what": "独立の評価機関。複数のベンチマークをまとめた Intelligence Index のほか、Coding Agent Index・Cyber Index などの個別指数と、速度・価格の比較を出す。",
+   "can": [
+    "Intelligence Index v5 で、指数の60%を非公開のテストセットに移した（第三者記事）",
+    "Coding Agent Index・Cyber Index など分野別の指数があり、各社が発表で引用している（Mistral Large 4 など）",
+    "推論の強さ（max・high など）の設定ごとに別々に載せる"
+   ],
+   "edge": [],
+   "limits": [
+    "2026-12-13 付のまとめは、Claude Fable 5.2（max）64.8 が首位、GPT-6.3 Astra（max）64.0、GPT-6.2 Astra（max）62.2、Gemini 4 Neon 61.5、Gemini 4 Carbon 60.1 と載せる（第三者。本体ページでは未確認）",
+    "v5 の公開時は Claude Opus 5.5 が 58 で首位、GPT-6 Astra が 57 だった（第三者記事）"
+   ],
+   "src": [
+    "https://www.siliconreport.com/artificial-analysis-shifts-60-of-model-index-to-private-test-sets",
+    "https://www.benchleader.com/benchmarks/aa_intelligence_index_v5",
+    "https://explainx.ai/blog/artificial-analysis-intelligence-index-v5-opus-5-5-58-private-benchmarks-open-weight-gap-12-points-2026"
+   ],
+   "conflict": "Claude Fable 5.2 のスコアは 64.8 と 65 の記載がある（丸めか集計日の違いと思われるが、決めつけない）。11-07 時点では Gemini 4 Carbon（high）60 が首位とするまとめもある。"
+  },
+  {
+   "id": "epoch-ai",
+   "vendor": "Epoch AI",
+   "name": "Epoch AI（Epoch Capabilities Index・ベンチマークハブ）",
+   "genre": "情報源・比較サイト",
+   "date": "初出 ECI の方式変更 2026-11-04（ECI の changelog）",
+   "latest": "capabilities のページを 2026-12-10 に更新",
+   "check": "search",
+   "what": "AI の研究機関。多数のベンチマークを1つの能力の尺度（ECI）にまとめ、能力・計算量のトレンドのデータを公開している。",
+   "can": [
+    "2026-11-04 から、モデルの能力・ベンチマークの難しさ・傾きを Bayesian モデルで同時に推定する方式に変えた（以前はリッジ罰則つき非線形最小二乗）",
+    "新方式で不確実性の幅をより妥当に示し、モデル同士を直接比べられるとしている",
+    "2026年初めに APEX-Agents・ARC-AGI-2・HLE の3つのベンチマークを ECI に加えた"
+   ],
+   "edge": [],
+   "limits": [
+    "首位を Claude Fable 5.2 とするまとめが2つあるが、値は 173.4 と 174.2、2位も Gemini 4 Carbon 169.8 と GPT-6 Astra 169.2 で食い違い、Epoch 本体では確認していない"
+   ],
+   "src": [
+    "https://epoch.ai/data/eci-documentation/changelog",
+    "https://epoch.ai/topics/capabilities",
+    "https://epoch.ai/benchmarks"
+   ],
+   "conflict": "第三者のまとめどうしで ECI の値と2位のモデルが食い違う（上の limits）。"
+  },
+  {
+   "id": "official-release-notes",
+   "vendor": "OpenAI・Anthropic・Google ほか",
+   "name": "各社の公式リリースノート・チェンジログ（リリース追跡用）",
+   "genre": "情報源・比較サイト",
+   "date": "初出 常設ページ",
+   "latest": "Anthropic の Claude Platform release notes に 2026-12-16 の項目、OpenAI の Model Release Notes に 2026-11-17 の項目（検索時点）",
+   "check": "search",
+   "what": "モデルの公開・引退・API の変更を日付つきで載せる一次情報のページ。まとめサイトの日付が食い違うときの確かめ先になる。",
+   "can": [
+    "OpenAI：API Changelog（platform.openai.com/docs/changelog、月別）と Model Release Notes（help.openai.com、モデルの公開と引退）",
+    "Anthropic：Claude Platform release notes（API・SDK）と Claude apps release notes（アプリ側のモデル公開）",
+    "Google：Gemini API の Release notes（モデル公開・廃止・API 機能）と Gemini Apps release notes（消費者向けアプリ）",
+    "オープンウェイト・周辺ツール：DeepSeek API Change Log、xAI の API changelog、n8n・Dify・Ollama の GitHub releases、LM Studio の changelog",
+    "使われ方の目安：OpenRouter の rankings はモデルごとの利用トークン数を出す（2026-12-15 までの集計で DeepSeek V4.1 Flash 1017 が首位）"
+   ],
+   "edge": [],
+   "limits": [
+    "Gemini API の Release notes は検索のスナップショットで最新が 2026-05-07 と古く、実ページは未確認",
+    "ChatGPT Release Notes と GPT Release Notes の help ページは更新が止まっているように見える",
+    "OpenRouter の順位は OpenRouter 経由の利用量で、性能の順位ではない"
+   ],
+   "src": [
+    "https://platform.openai.com/docs/changelog",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://docs.anthropic.com/en/release-notes/api",
+    "https://docs.anthropic.com/en/release-notes/claude-apps",
+    "https://ai.google.dev/gemini-api/docs/changelog",
+    "https://gemini.google/us/release-notes/",
+    "https://api-docs.deepseek.com/updates/",
+    "https://x.ai/api/changelog",
+    "https://openrouter.ai/rankings"
+   ],
+   "conflict": ""
+  }
+ ],
+ "unverified": [
+  "WebFetch がこの環境のネットワーク制限で使えなかった（api-docs.deepseek.com・mistral.ai・docs.x.ai・qwen.ai がいずれも名前解決できない）。そのため全16件を検索結果の要約で確かめたもの（check: search）とし、公式ページの本文では読んでいない。",
+  "DeepSeek V4.1 Flash の API 料金の具体額と、重みのライセンス（MIT）は公式ページの本文で確認していない。",
+  "Qwen4-Max の料金（入力 $1.50／出力 $4.50）は Alibaba Cloud のコミュニティ記事だけが出典で、公式の価格表では未確認。",
+  "Kimi K3.1 Pro の重みの公開日とライセンス条件は確認できなかった。",
+  "Muse Charm の価格・発売日・仕様は検索結果に出なかった。",
+  "Grok 5 の時期についての Musk の発言（2026-11-10「2〜3か月で」）と、xAI の社名表記の変更は第三者記事だけで、公式で確認していない。",
+  "Arena・Artificial Analysis・Epoch AI の個々の順位とスコアは第三者のまとめによるもので、各サイトの本体ページでは確認していない（値もまとめどうしで食い違う）。",
+  "Ollama v0.40.0（9月25日）の年が 2025 か 2026 か決められなかった。",
+  "LM Studio の iPhone・iPad アプリ Locally（0.4.16）は第三者記事だけで、公式で確認していない。",
+  "Dify 1.20.0・1.16.0・1.13.0 の内容と日付はまとめサイトの記載で、GitHub の各 release ページは確認していない。",
+  "件数の上限（16件）のため入れなかったが、検索で確かめた候補：OpenAI が ChatGPT Atlas を 2026-08-09 に終了し、ブラウザ機能を ChatGPT デスクトップアプリと Chrome 拡張に移したこと（help.openai.com・TechCrunch）、OpenAI の最初の端末は 2027年2月より前には出荷しないと裁判資料にあること（Axios）、Z.ai の GLM-5.3（2026-08-14 公開、重みは8月下旬）。"
+ ]
+}

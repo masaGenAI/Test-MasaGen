@@ -1,0 +1,442 @@
+{
+ "tools": [
+  {
+   "id": "google-gemini-notebook",
+   "vendor": "Google",
+   "name": "Gemini Notebook（旧 NotebookLM）",
+   "genre": "文章（ライティング・リサーチ）",
+   "date": "初出 2023（Project Tailwind として。NotebookLM から Gemini Notebook への改名は 2026-07-16）",
+   "latest": "Gemini 4 への移行（Google の投稿は 2026-12-09。Google AI 加入者への展開は 2026-12-11 から）。その前に 2026-11-16 に「インタラクティブなサイト」を追加",
+   "check": "page",
+   "what": "自分が入れた資料（ソース）を根拠に、質問への回答・要約・学習用の成果物を作るリサーチ用ノート。2026-07-16 に NotebookLM から改名し、Gemini アプリや Google 検索とも行き来できるようにした。",
+   "can": [
+    "1つのノートに最大600件のソースを入れ、複雑な質問を対象を絞った検索に分けて調べる",
+    "チャットでの Web 検索を完全にオフにして、入れた資料だけで答えさせる（全員が使える）",
+    "ノートごとの安全なクラウド上のコンピュータでコードを書いて実行し、資料に基づくデータ分析を行う（2026-07-16 発表）",
+    "「make me a site」と頼むと、資料から学習ガイド・ダッシュボード・進捗表などのインタラクティブなサイトを作る（2026-11-16、Web で18歳以上に展開、モバイルは今後）",
+    "接続が切れてもバックグラウンドで処理を続け、戻ったときに結果を受け取れる",
+    "Gemini アプリの中でノートを作成・利用でき、単体の製品と同期する"
+   ],
+   "edge": [
+    {"text": "Gemini 4 への移行で、総ハルシネーションが93%減ったと Google は述べる（比較の基準は記事に明記されていない）", "by": "vendor", "src": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"},
+    {"text": "Google 独自の評価 NotebookBench で、Gemini 4 の回答が Gemini 3 の回答より「10回に9回近く」好まれたとする", "by": "vendor", "src": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"},
+    {"text": "引用の頻度が21%増え、ユーザーが役に立たないと評価した回答が33%減り、複雑な質問は33%超速く終わるとする（いずれも旧版との比較で、他社製品との比較ではない）", "by": "vendor", "src": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"}
+   ],
+   "limits": [
+    "Gemini 4 によるチャットの改善は Google AI の加入者向けに展開中。Web 検索のオフは全員が使える",
+    "Gemini Decisions API による応答の振り分けは「今後数週間で」提供予定（記事時点で未提供）",
+    "コード実行は改名時点では Google AI Ultra と一部の Workspace 契約が先行し、Pro には順次展開",
+    "インタラクティブなサイトはモバイルアプリでは未提供（今後）",
+    "93% などの数値はすべて Google 自身の評価で、独立した検証は見つからなかった"
+   ],
+   "src": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://9to5google.com/2026/12/09/gemini-4-notebook/"
+   ],
+   "conflict": "Gemini 4 移行の日付：Google の投稿は 2026-12-09 と報じられる一方、加入者への展開開始は 2026-12-11 とする報道がある（品質改善の記事本文には公開日の表示がなかった）。引用の21%増を「頻度」とする記述と「正確さ」とする記述が報道で混在する（Google の記事本文は頻度）。"
+  },
+  {
+   "id": "perplexity-deep-research",
+   "vendor": "Perplexity",
+   "name": "Perplexity Deep Research（Computer 内のリサーチ機能）",
+   "genre": "文章（ライティング・リサーチ）",
+   "date": "初出 2025（Deep Research）。2026-06-11 に Perplexity Computer の中に統合",
+   "latest": "Agent API の ultra 努力レベル追加（2026-11-05）、ultra が ultra@2026-12-01.0 を選ぶようになり Code Mode が有効に（2026-12 の更新）。Computer 側では 2026-11-17 に Multiagent レベルを追加",
+   "check": "search",
+   "what": "Web を大量に検索して、出典つきのレポートを作るリサーチ機能。2026年6月からはエージェント製品 Perplexity Computer の組み込みスキルになり、調査結果からレポート・ダッシュボード・スライドまで一度に作る。",
+   "can": [
+    "主張ごとにインライン引用をつけたレポートを作る（Perplexity の説明）",
+    "1つの依頼を20超の最先端モデルに分けて処理し、レポート・ダッシュボード・デッキを1回で作る（2026-06 の統合時の説明）",
+    "金融分野では Statista や PitchBook などの有料情報源も参照する",
+    "Agent API の ultra レベルでは、3つのエージェントが並行して全体を調べ、4つ目のエージェントが結果をまとめて最終回答を書く"
+   ],
+   "edge": [
+    {"text": "Perplexity が Harvard と作ったベンチマーク DRACO で、Perplexity Deep Research（Opus 4.6 使用時）が 70.5%、Gemini Deep Research が 59.0% とされる（Perplexity 自身が作成に関わった評価）", "by": "vendor", "src": "https://r2cdn.perplexity.ai/pplx-draco.pdf"},
+    {"text": "Agent API の ultra レベルは、ベンチマーク WANDR で 85.9%、1タスクあたり $21.71 と Perplexity は述べる", "by": "vendor", "src": "https://www.perplexity.ai/hub/blog/improvements-to-every-agent-api-effort-level"},
+    {"text": "Computer への統合後、Humanity's Last Exam・BrowseComp・DeepSearchQA で精度・分析の深さ・引用の質が上がったと Perplexity は述べる", "by": "vendor", "src": "https://www.perplexity.ai/hub/blog/deep-research-now-in-computer"}
+   ],
+   "limits": [
+    "Computer 内の新しい Deep Research は Pro と Max の加入者向けで、Web のみ（デスクトップ・モバイルアプリは未対応）とヘルプセンターは記す",
+    "Computer は当初 月額$200 の Max 限定で始まった（TechCrunch、2026-02）",
+    "Pro の実行回数の上限は二次情報で食い違っており、確かめられなかった",
+    "perplexity.ai は今回の環境から本文を開けず、検索結果の要約で確かめた"
+   ],
+   "src": [
+    "https://www.perplexity.ai/hub/blog/deep-research-now-in-computer",
+    "https://www.perplexity.ai/help-center/en/articles/2026102603-deep-research-and-model-council-in-computer",
+    "https://www.perplexity.ai/hub/blog/improvements-to-every-agent-api-effort-level",
+    "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent",
+    "https://docs.perplexity.ai/docs/resources/changelog",
+    "https://r2cdn.perplexity.ai/pplx-draco.pdf",
+    "https://techcrunch.com/2026/02/27/perplexitys-new-computer-is-another-bet-that-users-need-many-ai-models/"
+   ],
+   "conflict": "Pro の Deep Research の回数上限について「1日20回」と「月20回」の二次情報が食い違う。DRACO を「独立した著者による」と書く検索要約があったが、Perplexity が共同で作った評価のため vendor 扱いにした。エージェント製品 Perplexity Computer 本体は担当B（エージェント）と重なる可能性がある。"
+  },
+  {
+   "id": "openai-gpt-image-2-6",
+   "vendor": "OpenAI",
+   "name": "ChatGPT Images 2.6 / GPT-Image-2.6（Sunburst・Flare）",
+   "genre": "画像",
+   "date": "初出 2025（GPT Image）。Images 2.6 は 2026-11-04",
+   "latest": "Images 2.6（2026-11-04）。API では GPT-Image-2.6 Sunburst と GPT-Image-2.6 Flare の2モデル",
+   "check": "page",
+   "what": "ChatGPT・Codex・API で使える OpenAI の画像生成・編集モデル。2.6 では、速さ重視の Flare と、品質と編集の一貫性重視の Sunburst の2本立てになった。",
+   "can": [
+    "生成が前の版より50%速い（OpenAI の説明）",
+    "Flare は低品質設定で最短6秒ほどで画像を作り、ポスターや商品画像などのレイアウト品質を上げた",
+    "Sunburst は中・高品質設定で、より高品質な生成と、編集を重ねたときの一貫性を出す",
+    "キャラクター・商品・絵コンテを動かす GIF を作る",
+    "API で、画像に印をつけて直す場所を指定する（マークアップ）、SVG で書き出す、計画の深さを決める complexity パラメータを使う"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Text-to-Image アリーナ（AA-Image-T2I v2.1）で GPT Image 2.6 Sunburst (max) が1位（Elo 1264）、Flare (max) が2位（Elo 1228）", "by": "independent", "src": "https://artificialanalysis.ai/image/leaderboard/text-to-image"},
+    {"text": "Artificial Analysis の画像編集アリーナ（AA-Image-Editing v2.1）で Sunburst (max) が2位（Elo 1212）、Flare (max) が3位（Elo 1207）。1位は Microsoft AI の MAI-Image-2.7（Elo 1217）", "by": "independent", "src": "https://artificialanalysis.ai/image/leaderboard/editing"},
+    {"text": "Picsart が、より正確な結果・キャラクターの一貫性・生成の速さを挙げる（顧客の声で、比較対象は明示されていない）", "by": "vendor", "src": "https://openai.com/index/introducing-images-2-6/"}
+   ],
+   "limits": [
+    "ChatGPT と Codex の全プラン（デスクトップ・モバイル・Web）で世界提供。API で Sunburst と Flare を提供",
+    "発表ページに料金の数字はなく、API の料金ページを参照とする",
+    "発表ページにベンチマークや他社モデルとの比較はない。安全性の評価はシステムカードで説明するとしている",
+    "編集の多くには complexity を低く、要素や制約の多い場面には中・高を勧めている"
+   ],
+   "src": [
+    "https://openai.com/index/introducing-images-2-6/",
+    "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "https://artificialanalysis.ai/image/leaderboard/editing",
+    "https://www.marktechpost.com/2026/11/04/openai-gpt-image-2-6-flare-sunburst/"
+   ],
+   "conflict": "API のモデル ID を gpt-image-2.6-sunburst / -flare とする情報と gpt-image-2.5-… とする情報があり、公式文書で確かめられなかった。料金を「GPT-Image-2.5 と同じ、画像出力100万トークンあたり$30」とする二次情報があるが、公式ページに数字がなく未確認。Artificial Analysis の T2I の Elo は取得時期で 1261 と 1264 の2つの値が見えた（本文で確かめたのは 1264）。"
+  },
+  {
+   "id": "google-nano-banana-3",
+   "vendor": "Google",
+   "name": "Nano Banana 3",
+   "genre": "画像",
+   "date": "初出 2025（Nano Banana）。Nano Banana 3 は 2026-12-08",
+   "latest": "Nano Banana 3（2026-12-08 公開、ページの最終更新 2026-12-09）",
+   "check": "page",
+   "what": "Google の画像生成・編集モデル。写真の中の物体を選んで、その部分だけを直したり、1枚の画像をレイヤーに分けたりする、細かい編集に重点を置いた版。",
+   "can": [
+    "タップ・落書き・文章で物体を選び、場面の他の部分を変えずにその物体だけ編集する",
+    "1枚の画像を背景・物体・文字のレイヤーに分け、隠れていた部分を補って描く",
+    "物体を16進数の色コードで塗り替える、文字をフォント名で変える、背景を透明にする",
+    "API と Google Flow で SVG 出力を頼むと、編集できる文字と場面に合った効果つきで出す",
+    "Web 検索と Gemini の知識を使い、複数の参照画像でスタイルをそろえる",
+    "1K・2K で生成し、4K・8K に拡大する"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Text-to-Image アリーナ（AA-Image-T2I v2.1）で5位（Elo 1212）", "by": "independent", "src": "https://artificialanalysis.ai/image/leaderboard/text-to-image"},
+    {"text": "Artificial Analysis の画像編集アリーナ（AA-Image-Editing v2.1）で5位（Elo 1191、順位の幅は4〜8位）", "by": "independent", "src": "https://artificialanalysis.ai/image/leaderboard/editing"},
+    {"text": "Google は「これまでで最良の画像モデル」とし、複数回の編集での一貫性、人物・商品の識別のしやすさ、文字の描画と翻訳の読みやすさが上がったと述べる（自社の旧版との比較で、ベンチマークの数値はない）", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}
+   ],
+   "limits": [
+    "Gemini アプリ・Google 検索・Gemini Notebook で提供。Google Pics と Docs・Slides・Drive の画像機能は Google AI Pro・Ultra・AI Pro for Education の加入者向け。一部は18歳以上に限る",
+    "開発者向けは Gemini API の有料枠・Google AI Studio（有料 API キーか Pro・Ultra 加入）・Google Antigravity",
+    "SVG 出力や Flow の追加ツールなど、製品やプランによって使える機能が異なる",
+    "生成・編集した画像にはすべて SynthID の透かしと C2PA の来歴情報が入る",
+    "発表記事に料金の数字はない"
+   ],
+   "src": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "https://artificialanalysis.ai/image/leaderboard/editing",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   ],
+   "conflict": "Gemini アプリでレイヤー分割が使えるかについて、二次情報（実地テスト）は「アプリの機能一覧にはないが、指示すると3枚のレイヤーが返った」と書き、別の解説は「SVG の層出力は API 側の機能」とする。API の料金を「Nano Banana 2.1 と同じ」とする二次情報はあるが、公式の数字は確かめられなかった。"
+  },
+  {
+   "id": "google-gemini-omni",
+   "vendor": "Google",
+   "name": "Gemini Omni（Gemini Omni 1.2 Flash）",
+   "genre": "動画",
+   "date": "初出 2026-05-19（Google I/O 2026、Gemini Omni Flash）",
+   "latest": "Gemini Omni 1.2 Flash（2026-11-05 に一般提供）",
+   "check": "page",
+   "what": "文章・画像・音声・動画を入力に、動画を生成・編集する Google のモデル群。会話を続けながら動画を直せるのが特徴。",
+   "can": [
+    "3〜15秒の動画を1秒単位で指定して生成・編集する（1.1 の10秒から延長）",
+    "人物・商品・スタイルの画像、3秒までの動きの参照クリップ、音声の手がかりを条件に生成する",
+    "360p・720p で下書きし、1080p・4K に拡大する",
+    "追加の指示で、商品や背景の差し替え・照明や天気の変更・縦横比の変更などを、作り直さずに行う（複数ターンの編集）",
+    "口の動きが合った自然な発話、複数話者に対応する",
+    "顔・服・パッケージの文字・ブランドの色をカメラの角度が変わっても保つ（1.1 との比較での Google の説明）"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Text-to-Video アリーナ（AA-Video-T2V v2.1）で Gemini Omni Flash 1.2 が12位（Elo 1148）。1位は PixVerse V7（Elo 1209）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/text-to-video"},
+    {"text": "Artificial Analysis の Image-to-Video アリーナ（音声あり、AA-Video-I2V v2.1）で Gemini Omni Flash 1.2 が22位（Elo 1083）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/image-to-video"},
+    {"text": "720p で1秒あたり$0.07と、1.1 より30%安い（Google の説明。他社との比較ではない）", "by": "vendor", "src": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"}
+   ],
+   "limits": [
+    "Gemini API（Google AI Studio）・Google Cloud で一般提供。Flow・Google Vids（Google アカウントか Workspace で15秒の動画を追加料金なし）・Google Ads でも使える",
+    "Gemini アプリの15秒動画は Google AI Ultra 加入者に順次展開",
+    "速いスポーツの動き・急な台本の変更・複雑な物理はまだ改善中と Google は述べる",
+    "人の発話を変える機能は安全面から当面制限している",
+    "出力には SynthID の透かしが入る",
+    "発表記事に正式なベンチマークの数値はなく、比較は 1.1 との見本だけ"
+   ],
+   "src": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-2-flash",
+    "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   ],
+   "conflict": "検索結果の要約に「Gemini Omni Flash が Image-to-Video アリーナ（音声なし）で Elo 1366 で首位」という記述があったが、今回開いた Artificial Analysis のページでは音声なしの上位5位に Gemini Omni は入っていない（旧い版の表か、別の集計の可能性）。Gemini アプリで Omni が Veo を置き換えたとする報道と、Veo は他の Google アプリで残るとする報道がある。"
+  },
+  {
+   "id": "kuaishou-kling-4",
+   "vendor": "Kuaishou（快手、Kling AI）",
+   "name": "Kling 4.0",
+   "genre": "動画",
+   "date": "初出 2024（Kling）。Kling 4.0 は 2026-10-15 に正式公開（Flash 版の限定先行は 2026-09-28 から）",
+   "latest": "Kling 4.0（2026-10-15 に全ユーザーへ公開）",
+   "check": "search",
+   "what": "快手の動画生成モデル Kling の第4世代。1回の生成で最長30秒の動画を作り、多数の参照素材やキーフレームで内容を指定できる。",
+   "can": [
+    "1回の生成で最長30秒の動画を作る（Kuaishou の説明）",
+    "Omni Reference で最大15個の参照素材を組み合わせる",
+    "最大10枚のキーフレームを入れて流れを指定する",
+    "4K・ステレオ音声つきで生成する（二次情報）"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Image-to-Video アリーナ（音声あり、AA-Video-I2V v2.1）で9位（Elo 1137）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/image-to-video"},
+    {"text": "Artificial Analysis の Text-to-Video アリーナ（AA-Video-T2V v2.1）で14位（Elo 1143）。前の世代の Kling 3.0 1080p (Pro) は31位（Elo 1000）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/text-to-video"}
+   ],
+   "limits": [
+    "公開時点で、4K・1080p の10ビット HDR と開発者向け API は「近日提供」とされていた",
+    "正式版の利用に Kling Ultra の年額プランが必要とする二次情報が1件あるが、公式で確かめられなかった",
+    "Kuaishou の公式発表の本文は今回の環境から開けず、検索結果の要約で確かめた"
+   ],
+   "src": [
+    "https://letsdatascience.com/news/kling-ai-opens-kling-40-to-all-users-d9dc6422",
+    "https://fal.ai/learn/tools/what-is-kling-4-0",
+    "https://en.wikipedia.org/wiki/Kling_AI",
+    "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+    "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   ],
+   "conflict": "発表日が 2026-09-27 とする情報と 2026-09-28 とする情報がある（正式公開の 2026-10-15 は一致）。"
+  },
+  {
+   "id": "pixverse-v7",
+   "vendor": "PixVerse",
+   "name": "PixVerse V7",
+   "genre": "動画",
+   "date": "初出 2023（PixVerse）。V7 は 2026-12-15 公開とする二次情報（Artificial Analysis の表示は Dec 2026）",
+   "latest": "PixVerse V7（2026-12）",
+   "check": "search",
+   "what": "PixVerse の動画生成モデルの最新版。Artificial Analysis の Text-to-Video アリーナで現在1位の、今もっとも話題の新顔。",
+   "can": [
+    "音声つきで最長60秒・2K の動画を1回で生成する（PixVerse の公開ページの説明として報じられる）",
+    "プロンプトにタイムスタンプを書き、せりふ・カメラの動き・カット・視覚効果のタイミングを指定する",
+    "API 提供業者経由では3〜60秒、480p〜2K、8種類の縦横比を選べる（WaveSpeed の掲載）"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の Text-to-Video アリーナ（音声あり、AA-Video-T2V v2.1）で1位（Elo 1209）。2位は Alibaba の HappyWan（Elo 1197）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/text-to-video"},
+    {"text": "同じく音声なし（AA-Video-T2V-Silent v2.1）でも1位（Elo 1196、HappyWan と同点）", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/text-to-video"},
+    {"text": "Artificial Analysis の Image-to-Video アリーナ（音声あり）で HappyWan と並ぶ Elo 1186 の2位", "by": "independent", "src": "https://artificialanalysis.ai/video/leaderboard/image-to-video"}
+   ],
+   "limits": [
+    "公式の料金・1秒あたりのクレジットは未公表とする二次情報がある",
+    "公開から間もなく、PixVerse の公式発表の本文は今回の環境から開けなかった（検索結果の要約で確認）",
+    "名称 V7・V7 Mini を「仮の名前」と書く提供先ページがある"
+   ],
+   "src": [
+    "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+    "https://www.producthunt.com/products/pixverse?launch=pixverse-v7",
+    "https://wavespeed.ai/models/pixverse/pixverse-v7/text-to-video"
+   ],
+   "conflict": "検索結果に「PixVerse V7 が1位、ページは245日前のもの」とする表示があったが、今回開いた Artificial Analysis のページでは公開月が Dec 2026 と表示されている。公開日 2026-12-15 は二次情報のみで、公式発表で確かめていない。"
+  },
+  {
+   "id": "elevenlabs-v4-scribe-v3",
+   "vendor": "ElevenLabs",
+   "name": "Eleven v4 / v4 Turbo（読み上げ）と Scribe v3 / v3 Live（文字起こし）",
+   "genre": "音声（読み上げ・文字起こし）",
+   "date": "初出 2022（ElevenLabs の読み上げ）。Eleven v4 は 2026-09-28、Scribe v3 は 2026-11-10",
+   "latest": "Scribe v3・Scribe v3 Live（2026-11-10）。読み上げは Eleven v4・v4 Turbo（2026-09-28）",
+   "check": "search",
+   "what": "音声 AI の専業企業 ElevenLabs の読み上げモデルと文字起こしモデル。v4 はオーディオブックやナレーション向け、v4 Turbo はリアルタイムの音声エージェント向け、Scribe v3 は録音と会話中の文字起こし向け。",
+   "can": [
+    "Eleven v4：90超の言語で読み上げ、1回の上限は v3 の倍の10,000文字。複数の感情タグを重ねて順番どおりに表現させる",
+    "Eleven v4：10秒の音声で声をクローンする（ElevenLabs の説明）、Professional Voice Clone を再び使える",
+    "Eleven v4 Turbo：低遅延でリアルタイムの音声エージェントに使う",
+    "Scribe v3：102言語の文字起こし、話者の区別、用語や数字の書式の指定",
+    "Scribe v3 Live：話しながら文字にする（中央値150ミリ秒の遅延）、リアルタイムでも話者ラベルをつける"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の音声読み上げアリーナで Eleven v4 Turbo が2位（Elo 1345）、Eleven v4 が4位（Elo 1341）。1位は Alibaba の Qwen-Audio-3.1-TTS-Plus（Elo 1357）", "by": "independent", "src": "https://artificialanalysis.ai/text-to-speech/leaderboard"},
+    {"text": "Artificial Analysis の文字起こしの誤り率（AA-WER v2.2）で Scribe v3 が 1.95% で2〜3位タイ（1位は Alibaba Cloud の Fun-Realtime-ASR-preview の 1.73%）", "by": "independent", "src": "https://artificialanalysis.ai/speech-to-text/non-streaming"},
+    {"text": "v4 は2026年9月の Artificial Analysis 読み上げアリーナで1位になり、目隠しの一対比較で約75%の聞き手に好まれたと ElevenLabs は述べる", "by": "vendor", "src": "https://techcrunch.com/2026/09/28/elevenlabs-new-v4-speech-model-supports-more-expression-control-and-90-languages/"},
+    {"text": "Scribe v3 は Scribe v2 より102言語で単語の誤りが27%少なく、FLEURS の誤り率（一括処理）が 16.94% から 12.38% に下がったと ElevenLabs は述べる", "by": "vendor", "src": "https://elevenlabs.io/blog/scribe-v3"}
+   ],
+   "limits": [
+    "v4 と v4 Turbo は ElevenAgents・ElevenCreative・API で提供。Scribe v3 Live は ElevenAgents で提供",
+    "料金は二次情報で v4 が1,000文字あたり$0.08、Turbo が$0.04（公式で未確認）",
+    "elevenlabs.io は今回の環境から本文を開けず、検索結果の要約で確かめた"
+   ],
+   "src": [
+    "https://techcrunch.com/2026/09/28/elevenlabs-new-v4-speech-model-supports-more-expression-control-and-90-languages/",
+    "https://elevenlabs.io/blog/scribe-v3",
+    "https://artificialanalysis.ai/text-to-speech/leaderboard",
+    "https://artificialanalysis.ai/speech-to-text/non-streaming"
+   ],
+   "conflict": "v4 Turbo の遅延を「最初の発話まで中央値約150ミリ秒」とする情報と「推論の中央値約100ミリ秒」とする情報がある。ElevenLabs は9月時点のアリーナ1位を述べるが、今回開いた Artificial Analysis の表では v4 Turbo が2位、v4 が4位（時期の違い）。"
+  },
+  {
+   "id": "alibaba-qwen-audio-3-1-tts",
+   "vendor": "Alibaba（Qwen）",
+   "name": "Qwen-Audio-3.1-TTS（Plus・Flash・Next）",
+   "genre": "音声（読み上げ）",
+   "date": "初出 2026-09-23（Qwen-Audio-3.1 シリーズ）",
+   "latest": "多言語の拡張（2026-11-26 の Qwen の投稿。読み上げが65言語・中国語の6方言に）",
+   "check": "search",
+   "what": "Alibaba の Qwen チームが Alibaba Cloud Model Studio で提供する音声モデル群のうち読み上げ部分。高品質の Plus、低遅延の Flash、話し声・効果音・環境音をまとめて作る Next がある。",
+   "can": [
+    "Plus：感情・口調・話す速さをタグで細かく指定し、ストリーミングで読み上げる（声のクローンや吹き替え向け）",
+    "Flash：音声アシスタントや顧客対応など、低遅延が要る用途に使う",
+    "Next：文章・タイムスタンプ・参照音声から、話し声・効果音・環境音を混ぜた音声を1回で作る（中国語と英語、ポッドキャスト用に最長240秒）",
+    "読み上げは65言語と中国語の6方言に対応（2026-11-26 の拡張）"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の音声読み上げアリーナで Qwen-Audio-3.1-TTS-Plus が1位（Elo 1357）。2位は ElevenLabs の Eleven v4 Turbo（Elo 1345）", "by": "independent", "src": "https://artificialanalysis.ai/text-to-speech/leaderboard"},
+    {"text": "読み上げの料金を約70%下げたとされる", "by": "vendor", "src": "https://ai-tldr.dev/releases/alibaba-qwen-audio-3-1/"}
+   ],
+   "limits": [
+    "すべてクラウドでの提供で、重みの公開（オープンウェイト）はない",
+    "Plus の料金は中国（北京）リージョンで10,000文字あたり0.2米ドルと Model Studio の文書に記載（検索結果の要約で確認）",
+    "Flash はシンガポール・中国（北京）・ドイツ（フランクフルト）で提供",
+    "Alibaba Cloud の文書は今回の環境から本文を開けず、検索結果の要約で確かめた"
+   ],
+   "src": [
+    "https://artificialanalysis.ai/text-to-speech/leaderboard",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-plus",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next",
+    "https://x.com/Alibaba_Qwen/status/2125798914490249411",
+    "https://ai-tldr.dev/releases/alibaba-qwen-audio-3-1/"
+   ],
+   "conflict": "シリーズの公開は 2026-09-23 とされるが、Artificial Analysis は Qwen-Audio-3.1-TTS-Plus の公開を Oct 2026 と表示する。対応言語数は「16言語・20の方言地域」（初回公開時の記述とみられる）、「38言語」（第三者の掲載）、「65言語・6方言」（11月の拡張）と情報源で異なる。"
+  },
+  {
+   "id": "openai-gpt-live",
+   "vendor": "OpenAI",
+   "name": "GPT-Live（ChatGPT Voice の音声対話モデル）",
+   "genre": "音声（音声対話）",
+   "date": "初出 2026-07-08",
+   "latest": "ChatGPT の旧 Advanced / Standard Voice を 2026-12-11 に終了し GPT-Live が標準に。GPT-Live-1.1 は 2026-10-15（ChatGPT）、2026-11-20（API）",
+   "check": "page",
+   "what": "聞きながら同時に話せる（全二重）音声対話モデル。会話を続けたまま、検索や難しい推論を裏で最先端の文章モデルに任せる。ChatGPT Voice の標準モデルで、API でも使える。",
+   "can": [
+    "聞くと話すを同時に行い、短い相づち・素早いやりとり・考えている間は黙ることができる",
+    "会話を続けながら、検索・推論・複雑な作業を裏の最先端モデル（公開時は GPT-5.5）に任せる",
+    "推論レベル Instant・Medium・High を選ぶ",
+    "天気・株価・スポーツなどで画面に答えのカードを出す",
+    "API（2026-09-10）：割り込みへの対応、他社を含む裏の文章モデルへの委任、システムプロンプトで口調や速さを指定、電話回線への対応、音声認識の書き起こしと発話区切りの検出"
+   ],
+   "edge": [
+    {"text": "GPT-Live-1 と 1 mini は、5〜10分の会話で旧 Advanced Voice Mode より強く好まれたと OpenAI は述べる（自社評価）", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-live/"},
+    {"text": "GPQA・BrowseComp・τ³-Voice Telecom（社内の変種）で GPT-Live-1 が旧 Advanced Voice Mode を上回ったと OpenAI は述べる（比較対象は自社の旧モデル）", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-live/"},
+    {"text": "API 版で Full Duplex Bench の成績が GPT-Realtime-2.1 より30ポイント上がり、GPT-6 Astra（推論 medium）と組み合わせて Tau3 で1位と OpenAI は述べる（具体的な点数は記載なし）", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-live-1-in-the-api/"}
+   ],
+   "limits": [
+    "ChatGPT の Free は GPT-Live-1 mini、Go・Plus・Pro は GPT-Live-1 が標準。公開時は Business・Enterprise・Edu のワークスペースでは使えなかった",
+    "言語によっては発音にくせが出たり流暢さに欠けたりする",
+    "公開時点で、動画や画面共有を使う音声には非対応（ライブ動画と画面共有は旧 Advanced Voice のまま残るとする二次情報がある）",
+    "API の料金は前段の音声部分が1分あたり$0.05（裏の文章モデルの料金は別）",
+    "音声に SynthID の透かしを入れる（2026-07-31 の追記）"
+   ],
+   "src": [
+    "https://openai.com/index/introducing-gpt-live/",
+    "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
+    "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+    "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537"
+   ],
+   "conflict": "GPT-Live-1.1 の日付（ChatGPT で 2026-10-15、API で 2026-11-20、待機時$0.02/分）と旧ボイスの終了（2026-12-11）は検索結果の要約によるもので、本文で確かめたのは 2026-07-08 の公開記事と 2026-09-10 の API 記事だけ。"
+  },
+  {
+   "id": "suno-v6",
+   "vendor": "Suno",
+   "name": "Suno v6 / v6.1",
+   "genre": "音楽",
+   "date": "初出 2023（Suno）。v6 は 2026-09-09",
+   "latest": "v6.1・v6.1-wild（2026-12-14）",
+   "check": "search",
+   "what": "文章などから歌入りの曲を作る音楽生成サービス。v6 は Warner Music Group・BMG・Believe と組んで作った新世代のモデル群（v6・v6-wild・v6-mini）で、v6.1 はその改良版。",
+   "can": [
+    "曲の一部分を、ふつうの言葉で指示して直す（歌詞の1行だけを変えるなど）",
+    "複数の曲の要素を混ぜる（マッシュアップ）、雰囲気や参照から曲を作る",
+    "文章・音声・画像・動画を入力にして曲を作る（リリースノートの説明）",
+    "v6.1：こもった音と長い曲での品質低下を直し、細かな指示や角かっこの指定に従いやすくし、パート（ステム）の分離をきれいにした（Suno の説明）",
+    "v6.1-wild：v6.1 の改良に加え、予測しやすさと引き換えにメロディの幅を広げる"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の器楽曲アリーナ（AA-Music-Instrumental v1.1）で Suno v6 が1位（Elo 1145）、v6-mini が2位（Elo 1110）", "by": "independent", "src": "https://artificialanalysis.ai/music/arena?tab=leaderboard"},
+    {"text": "Artificial Analysis の歌入り曲アリーナ（AA-Music-Vocal v1.1）で Suno v6 が2位（Elo 1148）、v6-mini が3位（Elo 1139）。1位は ACE Studio の ACE Music v1（Elo 1155）。v6.1 はまだ載っていない", "by": "independent", "src": "https://artificialanalysis.ai/embed/music-generation-leaderboard/leaderboard/vocals"}
+   ],
+   "limits": [
+    "v6 と v6-wild は Pro・Premier の有料プラン、v6-mini は全員が使える。v6.1 と v6.1-wild は Pro・Premier・Platinum 向け",
+    "v6 の公開日に旧モデル（v4.5・v4.5+・v5・v5.5）を止めたとする二次情報がある。v6.1 の公開後も v6 は選べる（Suno のヘルプ）",
+    "v6.1 について Suno は試験結果を公表していない",
+    "suno.com は今回の環境から本文を開けず、検索結果の要約で確かめた"
+   ],
+   "src": [
+    "https://suno.com/blog/introducing-v6",
+    "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+    "https://help.suno.com/en/articles/15140993",
+    "https://axios.com/2026/09/09/suno-v6-ai-music-warner-bmg",
+    "https://artificialanalysis.ai/music/arena?tab=leaderboard",
+    "https://artificialanalysis.ai/embed/music-generation-leaderboard/leaderboard/vocals"
+   ],
+   "conflict": "歌入り曲アリーナの首位：検索結果の要約では Suno v6 が1位（Elo 1144）とされたが、今回開いた Artificial Analysis のページでは ACE Music v1 が1位（Elo 1155）、Suno v6 は2位（Elo 1148）。2026年11月の二次情報は「v6 が両アリーナで1位」と書く（取得時期の違いとみられる）。"
+  },
+  {
+   "id": "google-lyria-3-5",
+   "vendor": "Google",
+   "name": "Lyria 3.5",
+   "genre": "音楽",
+   "date": "初出 2026-07-29（Google Flow Music）。Gemini アプリ・Gemini API は 2026-09-04",
+   "latest": "Lyria 3.5（Gemini アプリ・API で 2026-09-04。API の公開プレビューは 2026-09-03 から）",
+   "check": "page",
+   "what": "Google の音楽生成モデル。Gemini アプリで誰でも、ジャンルや歌の有無を選んで曲を作れる。API では、Aメロ・サビ・ブリッジなどの構成をもつ曲を作れる。",
+   "can": [
+    "ジャンルを選ぶか言葉で説明し、歌入りか器楽かを選んで曲を作る",
+    "背景音楽や誕生日の歌などのテンプレートを使い、短い曲か長い曲かを選ぶ",
+    "API で、複数のヴァース・サビ・ブリッジのある曲を、文章や画像から 44.1kHz ステレオで作る"
+   ],
+   "edge": [
+    {"text": "Artificial Analysis の器楽曲アリーナ（AA-Music-Instrumental v1.1）で3〜6位の同順位帯（Elo 1069）。1位は Suno v6（Elo 1145）", "by": "independent", "src": "https://artificialanalysis.ai/music/arena?tab=leaderboard"},
+    {"text": "Artificial Analysis の歌入り曲アリーナ（AA-Music-Vocal v1.1）で7位（Elo 1054）", "by": "independent", "src": "https://artificialanalysis.ai/embed/music-generation-leaderboard/leaderboard/vocals"},
+    {"text": "Google は「これまでで最も音の良い音楽生成モデル」とし、より表情のある歌と豊かな編曲を挙げる（自社モデルとの比較のみ）", "by": "vendor", "src": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/"}
+   ],
+   "limits": [
+    "Gemini アプリ（Web・モバイル）で全ユーザーに世界提供。Gemini API・Google AI Studio・Flow Music・Google Vids でも使える",
+    "既存の曲を何度も直す編集はできず、1回の指示で生成するとする二次情報がある",
+    "API の料金を1曲$0.08・無料枠なしとする二次情報があるが、公式で確かめていない",
+    "リアルタイム生成の Lyria RealTime と Live Music API は 2026-12-15 に終了（自動の切り替えなし）"
+   ],
+   "src": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/",
+    "https://ai.google.dev/gemini-api/docs/models/lyria-3.5",
+    "https://artificialanalysis.ai/music/arena?tab=leaderboard",
+    "https://artificialanalysis.ai/embed/music-generation-leaderboard/leaderboard/vocals"
+   ],
+   "conflict": "公開日の起点が 2026-07-29（Flow Music）、2026-09-03（API の公開プレビュー）、2026-09-04（Gemini アプリと API の発表）と情報源で分かれる。Gemini での提供が完全に世界一斉かどうかも報道で表現が分かれる（Google の記事は全ユーザー・世界提供と書く）。"
+  }
+ ],
+ "unverified": [
+  "多くの公式サイト（techcrunch.com、elevenlabs.io、suno.com、pixverse.ai、perplexity.ai、alibabacloud.com、deepmind.google、help.openai.com、community.openai.com、workspaceupdates.googleblog.com、fal.ai、letsdatascience.com）が今回の環境のネットワーク設定で開けず、検索結果の要約でしか確かめられなかった。本文で開けたのは openai.com、blog.google、artificialanalysis.ai のみ",
+  "Artificial Analysis のリーダーボードにはページ上に最終更新日の表示がなく、順位と Elo は 2026-12-16 に開いた時点の値として記録した。取得時期によって値が変わる（例：画像 T2I で 1261 と 1264、歌入り曲の首位が Suno v6 か ACE Music v1 か）",
+  "Artificial Analysis の Text-to-Video ページで音声なし（audio-output=false）を指定しても、表示は音声ありの表と同じ上位5位だった。音声なしの全体の表は FAQ の上位5位しか確かめられていない",
+  "GPT-Image-2.6 の API モデル ID と料金（$30/100万画像出力トークンとする二次情報）",
+  "Nano Banana 3 の API 料金（二次情報の数字が不自然で、公式の数字は見つからなかった）",
+  "Kling 4.0 の利用に必要なプラン（Kling Ultra 年額とする二次情報1件のみ）と API の提供状況",
+  "PixVerse V7 の正確な公開日（2026-12-15 は二次情報）と料金",
+  "Eleven v4 の料金と Turbo の遅延の数字（二次情報どうしで食い違い）",
+  "Qwen-Audio-3.1-TTS-Plus の正確な公開日（シリーズは 2026-09-23、Artificial Analysis は Oct 2026 と表示）と対応言語数",
+  "GPT-Live-1.1 の公開日と、ChatGPT の旧ボイス終了（2026-12-11）後にライブ動画・画面共有がどう扱われているか（OpenAI のヘルプ記事を開けなかった）",
+  "Perplexity の Pro での Deep Research の回数上限",
+  "Gemini Notebook の Gemini 4 移行の公開日（記事本文に日付表示がなく、12-09 と 12-11 は報道による）",
+  "Google の Veo は最新が Veo 3.1（2025-10-15、Lite は 2026-03）で、Artificial Analysis の動画アリーナでも30位台のため今回は取り上げなかった。OpenAI の Sora はアプリが 2026-04-26、API が 2026-09-24 に終了したと複数の二次情報が書く（公式の終了告知は開いていない）"
+ ]
+}

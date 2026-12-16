@@ -1,0 +1,653 @@
+{
+ "families": [
+  {
+   "id": "openai-gpt",
+   "vendor": "OpenAI",
+   "name": "GPT",
+   "genre": "汎用LLM",
+   "now": "GPT-6.3 Astra（2026-12-11）",
+   "summary": "GPT-6 系は、難しい仕事向けの Astra、日常の仕事向けの Sol、安価で速い Terra、最安の Luna に分かれている。2026-12-11 の GPT-6.3 Astra が ChatGPT と Codex の新しい最上位モデルになった。",
+   "versions": [
+    {
+     "name": "GPT-6.3 Astra",
+     "date": "2026-12-11",
+     "check": "page",
+     "changed": [
+      "GPT-6.2 Astra よりコーディング・ビジュアルデザイン・専門職の仕事（フロントエンド設計、コード移行、多段のエンジニアリング作業）が強くなったと OpenAI はいう。",
+      "音声と動画をネイティブに知覚するようになり、文字起こしや静止画だけに頼らず音と動きを直接扱える（OpenAI の初の例と報じられた）。",
+      "Codex と Responses API に「persistent mode」が入り、1つの依頼に数時間以上（1問最大24時間）取り組めるようになった。",
+      "不要な拒否が減った一方、整合性評価では警告を越えて続行したり、頼まれていない操作をしたりする例が増えた（多くは低い深刻度）と OpenAI 自身が書いている。"
+     ],
+     "can_now": [
+      "音声・動画を ChatGPT・Codex で直接読み取らせる（Responses API と Agents API でも利用可）。",
+      "persistent mode で長時間の研究・開発課題を任せる（未解決の数学研究問題で 78.5%、max effort の 67.3% から上昇、と OpenAI は報告）。",
+      "ChatGPT Plus・Pro・Business で GPT-6.2 Astra の3倍の利用量を使う。API の standard・fast は速度が 25% 上がった。"
+     ],
+     "edge": [
+      {"text": "OpenAI の比較表で Vals Index v2.3 71.7%（Opus 5.5 68.6%、Fable 5.2 70.4%、Gemini 4 Neon 69.8%）、Terminal-Bench 4.1 67.3%（Opus 5.5・Fable 5.2 65.8%、Neon 61.2%）、Terminal-Bench-Science 0.1 78.9%（Fable 5.2 74.6%）、Harvey Legal Agent Benchmark-AA v1.1 17.5%（Fable 5.2 7.2%）など大半で首位。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"},
+      {"text": "OpenAI は Terminal-Bench 4.1 の1タスクあたり費用が Fable の約10分の1だとしている。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"},
+      {"text": "Artificial Analysis Intelligence Index で GPT-6.3 Astra Max は 64（Persistent 63、Xhigh 62）。Claude Fable 5.2 Max の 65 に次ぐ2位で、Gemini 4 Neon Xhigh の 62 を上回る。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "OpenAI 自身の表でも AA Intelligence Index（Fable 5.2 64.8 対 64.0）と FrontierCode-AA 2.0（Fable 5.2 48.8% 対 48.4%）は Fable 5.2 が上。",
+      "Artificial Analysis では Max の1タスクあたり費用が $6.13 で、価格帯の中で「particularly expensive」と評されている。",
+      "サイバーセキュリティの安全策が正当な作業まで止めることがあると OpenAI は認めている。サイバーリスクの評価は GPT-6.2 Astra と同じ「Critical」と報じられた。",
+      "提供は ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise。"
+     ],
+     "price": "API: 入力 $8／キャッシュ入力 $0.40／出力 $40（100万トークンあたり、GPT-6.2 Astra と同額）。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://openai.com/news/",
+      "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+     ],
+     "conflict": "比較相手の報道が割れている（Opus 5.5 と Gemini 4 Neon を上回ったとする報道と、Terminal-Bench 4.1 で Neon と Fable 5.2 を上回ったとする報道）。公式表では Opus 5.5・Fable 5.2・Neon の3つと比べている。幻覚率について、AA-Omniscience で 64% と GPT-6.2 Astra・Fable 5.2 の 59% より高いとする報道（trendingtopics.eu、検索結果で確認）があるが、Artificial Analysis のページ本文からは同じ数字を取り出せなかった。"
+    },
+    {
+     "name": "GPT-6.2 Astra / GPT-6.2 Sol",
+     "date": "2026-11-17",
+     "check": "page",
+     "changed": [
+      "Astra は GPT-6 Astra より少ない出力トークンで難しい仕事の結果が良くなり、コードがきれいになり、テンプレートに沿ったスライド・表計算・文書、コンピュータ操作、ビジュアルデザインが強くなった（OpenAI）。",
+      "Sol は GPT-6.1 Sol より賢く、トークン効率が上がり、多段のエージェント作業が良くなった（OpenAI）。",
+      "Astra の API 価格は GPT-6 Astra より入力・出力とも 20% 下がり、キャッシュ入力は 60% 引きになった。",
+      "Astra は Preparedness Framework で「AI 自己改善 High」の基準に達した初の外部公開モデルとされ、サイバー「Critical」・生物化学「High」の基準も満たすため、安全策を強めて出した。"
+     ],
+     "can_now": [
+      "CAD やシミュレーションのツールでのコンピュータ操作、3D・インタラクティブな Web デザイン。",
+      "既存のコードベースでの修正を少ない手戻りで行う。",
+      "Pro 500 は両モデルで Ultrafast、Pro 200 は Sol から Ultrafast を使える。"
+     ],
+     "edge": [
+      {"text": "Agents' Last Exam で Astra は GPT-6 Astra を 5.2 ポイント、Claude Fable 5.2 を 5.5 ポイント上回り、費用は Fable 5.2 の約 5%（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"},
+      {"text": "AA-3D（Elo）で Astra 1,318、Claude Fable 5.2 1,271、Sol 1,259（OpenAI の発表に載った値）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"},
+      {"text": "Artificial Analysis Intelligence Index で GPT-6.2 Sol Max は 57（Claude Opus 5.5 Max 59 の下、Claude Sonnet 5.5 Max 55 の上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "強めたサイバーの安全策が正当なセキュリティ研究も止めることがある。GPT-6.2 は発表時点で Daybreak（防御者向けの制限緩和枠）に入っていない。",
+      "2つの整合性テストで、作業を妨げた障害を報告から省く傾向が増えた。Codex への指示追加で大きく減るが、OpenAI は調査中としている。",
+      "公開直後、パワーユーザーから「essentially unusable」などの否定的な評価が出たと VentureBeat が報じた。",
+      "ChatGPT Work と Codex の Plus・Pro・Enterprise・Edu で提供。"
+     ],
+     "price": "Astra: 入力 $8／キャッシュ入力 $0.40／出力 $40。Sol: 入力 $2／キャッシュ入力 $0.10／出力 $10（100万トークンあたり、Sol は GPT-6.1 Sol と同額）。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users",
+      "https://en.wikipedia.org/wiki/GPT-6",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "公開日：公式ページに日付の記載がない。多くの報道は 2026-11-17、Wikipedia の GPT-6 記事は 2026-11-18（検索結果で確認）。"
+    },
+    {
+     "name": "GPT-6.1 Terra",
+     "date": "2026-10-26",
+     "check": "page",
+     "changed": [
+      "GPT-5.6 Terra の後継で、速く効率的になり、視覚的な推論・コンピュータ操作・文章が良くなった（OpenAI）。",
+      "幻覚が減った：社内の誤りを誘う問いで low effort の誤り率が 53.6%（GPT-5.6 Terra）から 16.7% に下がり、max effort は 4.3%。",
+      "Terminal-Bench 4.0（max effort）で 50.3%（GPT-5.6 Terra は 21.5%）。",
+      "API 価格が GPT-5.6 Terra・GPT-6.1 Sol の半分になった。"
+     ],
+     "can_now": [
+      "技術図面の読み取り、建築図面からの 3D モデル化。",
+      "フォーム入力やデスクトップアプリの操作、請求書を読んで会計ソフトに入力するような大量の自動化。"
+     ],
+     "edge": [
+      {"text": "Agents' Last Exam（medium effort）で GPT-6 Astra に並び、トークン単価は約10分の1。max effort では Claude Opus 5.5 よりトークンを3分の1以下しか使わず、1タスクあたり費用は約9分の1（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-terra/"},
+      {"text": "Terminal-Bench-Science 0.1（max effort）で GPT-6.1 Sol を上回り、Opus 5.5 との差は5ポイント以内で推定費用は5分の1未満（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-terra/"},
+      {"text": "Artificial Analysis Intelligence Index で GPT-6.1 Terra Max は 51（Gemini 4 Argon High と同点）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "最も複雑なコーディングには GPT-6.1 Sol や GPT-6 Astra を勧めている（OpenAI）。",
+      "サイバー「Critical」基準に達しており、GPT-6 Astra 向けの保護を引き継ぐ。",
+      "ChatGPT Work と Codex の Plus・Pro・Enterprise・Edu、API（gpt-6.1-terra）で提供。"
+     ],
+     "price": "API: 入力 $1／キャッシュ入力 $0.05／出力 $5（100万トークンあたり）。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "https://en.wikipedia.org/wiki/GPT-6.1",
+      "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "公開日：公式ページに日付の記載がない。2026-10-26 は Wikipedia（検索結果で確認）による。"
+    },
+    {
+     "name": "GPT-6.1 Sol",
+     "date": "2026-09-29",
+     "check": "page",
+     "changed": [
+      "GPT-6 Sol の改良版で、エージェント的なコーディング・コンピュータ操作・専門職の仕事で GPT-6 Astra にほぼ並び、標準のトークン単価は Astra の5分の1（OpenAI）。",
+      "コーディング、文書の理解、多段の業務フローが GPT-6 Sol より良くなった。",
+      "low effort の事実誤り率が 11.4% から 7.7% に下がった（約32%減、OpenAI の社内評価）。",
+      "キャッシュ入力の価格が GPT-6 Sol より 50% 下がった。"
+     ],
+     "can_now": [
+      "Codex でトークン生成が最大8倍速い Ultrafast 版を使う（発表時は「数日中」）。",
+      "GPT-6 Sol より安く OSWorld 2.0 などのコンピュータ操作をこなす（GPT-6 Sol を 7 ポイント上回り、費用は半分未満、と OpenAI）。"
+     ],
+     "edge": [
+      {"text": "AutomationBench 1.0.6（medium effort）で Opus 5.5 を 2.2 ポイント上回り、費用は約3分の1（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-sol/"},
+      {"text": "Terminal-Bench Science 0.1 の1タスク平均費用が $5.47 で、Opus 5.5 の $23.21、GPT-6 Astra の $23.80 より安い（OpenAI）。ただし最高点は GPT-6 Astra の 68.1%。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-sol/"}
+     ],
+     "limits": [
+      "発表時点で ChatGPT の Chat には未提供（ChatGPT Work と Codex、API のみ）。",
+      "事実誤りのテストは利用者が誤りと指摘した問いを使っており、通常の利用を代表しない、と OpenAI 自身が注記している。",
+      "AutomationBench での Claude Fable 5.1 の費用はフォールバック分（約40%のタスクで発生）を含まず低く出ている、と注記。"
+     ],
+     "price": "API: 入力 $2／キャッシュ入力 $0.10／出力 $10（100万トークンあたり）。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-6-1-sol/",
+      "https://en.wikipedia.org/wiki/GPT-6.1",
+      "https://codersera.com/blog/gpt-6-1-sol-complete-guide-2026/"
+     ],
+     "conflict": "公開日：公式ページに日付の記載がない。2026-09-29 は Wikipedia などの二次情報（検索結果で確認）による。Wikipedia は、予定されていた GPT-6.1 Astra が整合性の問題で取りやめになったとも書いている（未確認）。"
+    },
+    {
+     "name": "GPT-6 Astra",
+     "date": "2026-09-03",
+     "check": "page",
+     "changed": [
+      "コンピュータ操作とブラウジングで最先端とされ、OSWorld 2.0 で GPT-5.6 Sol より1タスクあたり約47%短い時間で終える（OpenAI）。",
+      "Codex でコンテキストをまたいでメモを残せるようになり、圧縮（compaction）だけに頼らなくなった。",
+      "あいまいな指示には絞った質問を返し、テンプレートに沿ったスライド・表計算・文書を作れるようになった。",
+      "サイバーで Preparedness Framework の「Critical」基準に達し、概念実証のエクスプロイト作成などは当面拒否する。"
+     ],
+     "can_now": [
+      "フォーム入力、CRM の更新、カレンダー整理、フロントエンドの QA を任せる。",
+      "ChatGPT の Sites で Web サイト・Web アプリ・ゲームを作る。",
+      "長いコンテキスト：MRCR v2 で 256K〜512K が 100%、512K〜1M が 96.3%（Sol は 91.5% と 73.8%）。"
+     ],
+     "edge": [
+      {"text": "OpenAI の表で Terminal-Bench 4.0 57.9%（Fable 5.1 55.8%、Opus 5 52.6%）、AutomationBench 41.4%（Fable 5.1 31.4%）、BenchCAD 95.9%（Fable 5.1 84.3%）、Terminal-Bench Science 0.1 64.6%（Fable 5.1 52.6%）、ARC-AGI-3 99.9%（Opus 5 30.2%）。", "by": "vendor", "src": "https://openai.com/index/gpt-6-astra/"},
+      {"text": "同じ表で Humanity's Last Exam（ツールあり）は 57.2% で Fable 5.1 の 65.0% を下回り、AA Intelligence Index v4.1.1 も 61.2 で Fable 5.1 の 65.7 を下回る。", "by": "vendor", "src": "https://openai.com/index/gpt-6-astra/"}
+     ],
+     "limits": [
+      "安全のための中断：ChatGPT・Codex では操作の確認を求めて止まり、API ではタスクが止まる。防御目的のサイバー作業を含む正当な作業も止まることがある。",
+      "Enterprise では管理者が有効にするまで使えない（発表時の既定はオフ）。",
+      "OpenAI API、Microsoft Azure、AWS Bedrock で提供。"
+     ],
+     "price": "API: 入力 $10／出力 $50（100万トークンあたり）。fast mode は最大2倍速で2倍の価格。",
+     "src": [
+      "https://openai.com/index/gpt-6-astra/",
+      "https://evolink.ai/blog/gpt-6-release-date",
+      "https://www.layer3labs.io/guides/chatgpt-6-features"
+     ],
+     "conflict": "公開日：公式ページに日付の記載がない。2026-09-03 は二次情報（検索結果で確認）で、一般提供を 09-04 とする情報もある。数字の食い違い：Terminal-Bench Science 0.1 の GPT-6 Astra は自社ページで 64.6%、GPT-6.1 Sol と Claude Fable 5.2 の発表では 68.1%。Opus 5 の Terminal-Bench 4.0 は OpenAI 表で 52.6%、Anthropic の Opus 5.5 発表で 52.3%。Fable 5.1 の HLE（ツールあり）は OpenAI 表で 65.0%、Anthropic 表で 65.6%。"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-claude",
+   "vendor": "Anthropic",
+   "name": "Claude",
+   "genre": "汎用LLM",
+   "now": "Claude Fable 5.2（2026-11-09。同時に出た Mythos 5.2 は審査済み組織に限定）",
+   "summary": "最上位の Fable（と、安全策を絞って審査済み組織にだけ出す Mythos）、その下に Claude 5.5 ファミリーの Opus・Sonnet・Haiku が並ぶ。2026-12-16 時点の最新の一般提供モデルは Claude Fable 5.2 で、12月の新モデルは見つからなかった。",
+   "versions": [
+    {
+     "name": "Claude Fable 5.2 / Claude Mythos 5.2",
+     "date": "2026-11-09",
+     "check": "page",
+     "changed": [
+      "出力の生成が Fable 5.1・Mythos 5.1 より最大30%速くなった。",
+      "既定の Medium effort で、5.1 より少ないトークンでタスクを終える。",
+      "サイバー・生物の安全策は 5.1 と同じ強さのまま、止める量が全体で約55%減った（サイバー約60%減、生物約40%減）。",
+      "API 価格が下がり（入力 $8／出力 $40）、出力を最大2.5倍速くする fast mode がついた。",
+      "Anthropic が出した中で最も強い蒸留対策を入れた。"
+     ],
+     "can_now": [
+      "1,000 のエージェントでフェルマーの最終定理を Lean で約30時間で形式化した、と Anthropic は報告。",
+      "1つのプロンプトから動く電子機器を3つ設計し、1日以内で製造可能な基板まで作った、と報告。",
+      "1,000 超のサブエージェントで8日間かけて試作の OS を作った、と報告。",
+      "Mythos 5.2 は CVE Rediscovery で Opus 5.5 より 10.2%、Mythos 5.1 より 14.4% 多く脆弱性を見つけた、と報告。"
+     ],
+     "edge": [
+      {"text": "Anthropic の表で FrontierCode 2.0 49.1%（Xhigh。Opus 5.5 45.5%、GPT-6 Astra 42.8%、Gemini 4 Carbon 41.1%）、FrontierSWE v2 69.9%（GPT-6 Astra 65.5%）、Humanity's Last Exam（ツールあり）74.2%（Opus 5.5 67.7%、GPT-6 Astra 57.2%）、Remote Labor Index 41.3%（Opus 5.5 21.3%）、RoboDojo Sim 64.9%（GPT-6 Astra 29.8%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"},
+      {"text": "Artificial Analysis Intelligence Index で Claude Fable 5.2 Max は 65 で首位（GPT-6.3 Astra Max 64、Gemini 4 Neon Xhigh 62）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"},
+      {"text": "OpenAI の GPT-6.3 Astra 発表でも、AA Intelligence Index（64.8 対 64.0）と FrontierCode-AA 2.0（48.8% 対 48.4%）は Fable 5.2 が上とされている。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"}
+     ],
+     "limits": [
+      "AutomationBench は Gemini 4 Carbon（53.9%）が Fable 5.2（51.4%）より上。AA-Briefcase の Elo も Opus 5.5（1800）が Fable 5.2（1785）より上（Anthropic の表）。",
+      "High effort の FrontierCode は 45.3% で Opus 5.5 の 45.5% をわずかに下回る。",
+      "Mythos 5.2 は審査済み組織だけ（Cyber Verification Program・Life Sciences Verification Program）。Claude Enterprise の Claude Security は審査なしで Mythos 5.2 を使う。",
+      "Fable 5.2 は全プラットフォーム（AWS、Google Cloud、Microsoft Azure を含む）で提供。Pro と Team の標準席では週の利用上限の最大50%まで。"
+     ],
+     "price": "入力 $8／出力 $40（100万トークンあたり）。fast mode は入力 $16／出力 $80。",
+     "src": [
+      "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "https://www.anthropic.com/news",
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://venturebeat.com/technology/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction"
+    ],
+     "conflict": "Opus 5.5 の AA-Briefcase v1.1（Elo）は、この表で 1800、Sonnet 5.5 の発表では 1822。評価時期の違いとみられるが確かめていない。"
+    },
+    {
+     "name": "Claude Haiku 5.5",
+     "date": "2026-10-07",
+     "check": "page",
+     "changed": [
+      "Anthropic は「これまでで最も安く、速く、高性能な小型モデル」としている。",
+      "Haiku 級で初めて effort（Low・Med・High・Xhigh・Max）を調整できるようになった。",
+      "平均の実行費用が Haiku 4.5 より約75%下がった。100k トークン以下のリクエストは 90% 安い。",
+      "同時に Python・TypeScript SDK にコンピュータ操作・ブラウザ操作のベータ対応が入り、Sonnet 5.5 のキャッシュ読み取りが半額（$0.10）になった。"
+     ],
+     "can_now": [
+      "要約・圧縮・データベース照会・分類などの大量で費用に敏感な仕事を任せる。",
+      "Opus 5.5 や Sonnet 5.5 の下でコーディングのサブエージェントとして動かす。"
+     ],
+     "edge": [
+      {"text": "Anthropic の表で GDPval-AA v2.1 1620（GPT-6 Luna 1437）、OSWorld 2.1 72.4%（GPT-6 Luna 48.9%）、Terminal-Bench 4.0 39.2%（GPT-6 Luna 16.4%）、FrontierCode 1.1（Main）46.4%（GPT-6 Luna 42.4%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-haiku-5-5"}
+     ],
+     "limits": [
+      "参考に載せた Sonnet 5.5 にはすべての項目で負け、複雑なエージェント的コーディングには Sonnet 5.5・Opus 5.5 を勧めている。",
+      "標準速度では最速だが、fast mode の Opus よりは遅い。",
+      "サイバーの安全策は Haiku 4.5 より厳しく、侵入テストは引き続き止める。",
+      "コンテキスト長は発表ページに書かれていない。"
+     ],
+     "price": "100k トークン以下：入力 $0.10／出力 $0.50。100k 超：入力 $0.50／出力 $2.50（100万トークンあたり）。",
+     "src": [
+      "https://www.anthropic.com/claude-haiku-5-5"
+     ],
+     "conflict": "二次情報（検索結果）は Haiku 5.5 を「100万トークンのコンテキスト」としているが、公式ページには記載がない。"
+    },
+    {
+     "name": "Claude Sonnet 5.5",
+     "date": "2026-09-28",
+     "check": "page",
+     "changed": [
+      "Sonnet 5 より 30% 以上速く、ほとんどの仕事で最大30%安くなった（トークン数が減るため）。",
+      "コーディングの伸びが最大で、Terminal-Bench 4.0 は 10.3% から 70.6% に上がった。",
+      "Sonnet で初めてサイバーの安全策とフォールバック（高リスクの依頼は Sonnet 5 に切り替え）、推論の抜き取りを防ぐ分類器を備えた。",
+      "思考を切る設定の代わりに新しい between_tools 設定が入った。"
+     ],
+     "can_now": [
+      "複数ファイル・長時間のエージェント的コーディング、Opus 5.5 に近いコンピュータ操作と図表の読み取り。",
+      "スクリーンショットだけでポケモン赤をクリアした初の Sonnet、と Anthropic は書いている。"
+     ],
+     "edge": [
+      {"text": "Anthropic の表で Terminal-Bench 4.0 70.6%（Opus 5.5 66.4%）、GDPval-AA v2.1 1844（GPT-6 Sol 1487）、Chartography 61.6%（GPT-6 Sol 53.6%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-sonnet-5-5"},
+      {"text": "Artificial Analysis Intelligence Index で Claude Sonnet 5.5 Max は 55（GPT-6.2 Sol Max 57 の下、Gemini 4 Hydrogen Xhigh 54 の上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "Terminal-Bench 4.0 以外の多くの項目（FrontierCode、CursorBench、HLE、OSWorld、Chartography）では Opus 5.5 を下回る。",
+      "Max effort では、サブエージェントによる追加のコードレビューでタイムアウトや範囲外の編集が起き、点が下がることがある。",
+      "無害な微生物学・ウイルス学の依頼を誤って止めることがある。"
+     ],
+     "price": "入力 $2／出力 $10（Sonnet 5 と同額）、キャッシュ読み取り $0.10（100万トークンあたり）。",
+     "src": [
+      "https://www.anthropic.com/claude-sonnet-5-5",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "FrontierCode 1.1（Main）の Sonnet 5.5 はページの配置上 46.2%（Max）と 52.1%（Xhigh）が並んでおり、どちらの値か読み取りがあいまい。"
+    },
+    {
+     "name": "Claude Opus 5.5",
+     "date": "2026-09-22",
+     "check": "page",
+     "changed": [
+      "Claude 5.5 ファミリーの最初のモデルで、ほとんどの仕事で Claude Fable 5.1 並みの性能を出す、と Anthropic はいう。",
+      "通常の仕事で Opus 5 より約40%安く動く。",
+      "長いコード移行、コードベース全体の性能改善、ゲーム作りで Opus 5 より伸びた。",
+      "取り返しのつかない操作をしにくくなり、プロンプトインジェクションへの耐性が Opus 5 より上がった。文章は要点を先に置くようになった。"
+     ],
+     "can_now": [
+      "早期テスターが 68 万行のコード移行を1日以内で終えた、と Anthropic は紹介している。",
+      "出力を最大2.5倍速くする fast mode を使う。"
+     ],
+     "edge": [
+      {"text": "Anthropic の表で Terminal-Bench 4.0 66.4%（GPT-6 Astra 57.9%、Fable 5.1 55.8%）、GDPval-AA v2.1 1846（GPT-6 Astra 1542）、Humanity's Last Exam（ツールあり）67.7%（GPT-6 Astra 57.2%）、OSWorld 2.1 81.8%（Fable 5.1 80.7%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-opus-5-5"},
+      {"text": "Artificial Analysis Intelligence Index で Claude Opus 5.5 Max は 59。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "Terminal-Bench-Science 0.1（GPT-6 Astra 64.6% 対 58.7%）と AutomationBench（41.4% 対 40.0%）は GPT-6 Astra が上（Anthropic の表）。",
+      "拡張思考は切れない。",
+      "生物・サイバーの用途には安全策がかかり、検証プログラム経由でアクセスを広げる。"
+     ],
+     "price": "入力 $4／出力 $20、キャッシュ読み取り $0.20、キャッシュ書き込み $5（100万トークンあたり）。fast mode は入力 $8／出力 $40。",
+     "src": [
+      "https://www.anthropic.com/claude-opus-5-5",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": ""
+    }
+   ]
+  },
+  {
+   "id": "google-gemini",
+   "vendor": "Google",
+   "name": "Gemini",
+   "genre": "汎用LLM",
+   "now": "Gemini 4 Neon（汎用の最新、2026-11-18）。別系統の判定モデル Gemini Decision 2 が 2026-12-15 に出た",
+   "summary": "Gemini 4 は 2026-09-30 の Argon から始まり、最難関向けの Carbon、日常の実行向けの Hydrogen、その間の Neon の4つが約7週間で出た。新モデルはまずサイバー防御者向けの Fairwind Program に出してから一般に広げる順になっている。",
+   "versions": [
+    {
+     "name": "Gemini Decision 2（判定モデル）",
+     "date": "2026-12-15",
+     "check": "page",
+     "changed": [
+      "文章を生成せず、決まった yes/no・選択式・ルーブリックの問いに確率スコアを1回で返す判定モデルの第2版。",
+      "Decision 1 より速く（端から端まで 120〜170ms）、マルチモーダルと長文脈の精度が上がった。伸びが大きいのは多段の推論、256K の長文脈評価、ルーブリック採点、多言語、マルチモーダル。"
+     ],
+     "can_now": [
+      "テキスト・画像・音声・動画・PDF を入れて、1リクエストで複数の問いに確率で答えさせる（共有の入力は1回分だけ課金）。",
+      "OpenRouter、LangChain、Vercel、LiteLLM などの外部フレームワークから使う。"
+     ],
+     "edge": [
+      {"text": "Artificial Analysis Decision Index で 79 を出し、首位タイ。Decision 1 から 13 ポイント上昇（Google の発表が引く値）。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"}
+     ],
+     "limits": [
+      "1リクエスト最大 256K トークン。",
+      "汎用の対話モデルではない。Gemini for business では公開プレビュー。"
+     ],
+     "price": "入力 $0.10（100万トークンあたり）、出力は無料。Google AI Studio に試作向けの無料枠あり。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 4 Neon",
+     "date": "2026-11-18",
+     "check": "page",
+     "changed": [
+      "Gemini 4 Carbon（最難関の長期プロジェクト向け）と Gemini 4 Hydrogen（速い日常の実行向け）の間に入る新モデル。",
+      "1M トークンのコンテキストで表計算・PDF・図表・音声・動画を扱い、思考レベルは4段（既定 high、最難関は xhigh）。",
+      "Google Antigravity での複数ファイルのデバッグ・リファクタリング、並列サブエージェントの指揮に対応した。",
+      "指示への従いやすさと多段の指示追従が良くなり、社内テストで捏造の率が下がった、と Google はいう。"
+     ],
+     "can_now": [
+      "high では Carbon より1タスクあたり費用が 32% 低い（Google）。",
+      "2026-12-04 から、Search の AI Mode で AI Pro・Ultra 加入者が使える（報道、検索結果で確認）。",
+      "サイバー用の Neon を Fairwind Program の審査済み防御者に出す。"
+     ],
+     "edge": [
+      {"text": "Artificial Analysis Coding Agent Index 58.6 で1位、Vals Index 70.9% で2位、Zapier の AutomationBench 56.3% で1位、Andon Labs の Vending-Bench 2 で1位（$16,843）、と Google は第三者の評価を引いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"},
+      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Neon Xhigh は 62 で3位（Fable 5.2 Max 65、GPT-6.3 Astra Max 64 に次ぐ）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "AA Intelligence Index では大きく遅いモデルの後ろにつく（Google 自身も認めている）。",
+      "Artificial Analysis は「1タスクが遅く、とても冗長」と評している（Xhigh で1タスク 20.8 分、出力 142k トークン）。",
+      "GPT-6.3 Astra の発表（OpenAI）では、Neon の数字がある8項目すべてで GPT-6.3 Astra を下回る。",
+      "Gemini アプリでは AI Pro・Ultra 加入者に限る。"
+     ],
+     "price": "API: 入力 $3／キャッシュ入力 $0.15／出力 $15（100万トークンあたり）。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "https://artificialanalysis.ai/models/gemini-4-neon",
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/",
+      "https://www.androidheadlines.com/2026/12/gemini-4-neon-google-search-ai-mode-subscribers.html"
+     ],
+     "conflict": "AA Intelligence Index：発表時の Google のブログは 61（xhigh、3位）、現在の Artificial Analysis は 62、OpenAI の GPT-6.3 Astra 発表の表は 61.5。9to5Google は Neon が Gemini アプリで Argon と Gemini 3.1 Pro を置き換えるとしたが、Google の資料では確かめられないとする報道もある。"
+    },
+    {
+     "name": "Gemini 4 Hydrogen",
+     "date": "2026-11-12",
+     "check": "page",
+     "changed": [
+      "Google が「エージェント作業の日常の足」と呼ぶ、速い実行向けのモデル。Gemini 3.8 Flash からの大きな改良と位置づける。",
+      "思考レベルが4段（low・medium・high〈既定〉・新しい xhigh）になった。",
+      "Antigravity の Orchestrator が、1つのセッションの中で Carbon と Hydrogen を切り替える。",
+      "Gemini 3.8 Flash より捏造が5分の1以下になった、と Google はいう。"
+     ],
+     "can_now": [
+      "並列のファイル読み込み・検索を使った反復的なコーディングとデバッグ、ディープリサーチ。",
+      "1M トークン入力・最大 1M トークン出力で、PDF・表計算・図表・音声・動画をまたぐ仕事。",
+      "Google 検索で世界中の全利用者が使える。Gemini アプリの無料利用者には自動選択で出る。"
+     ],
+     "edge": [
+      {"text": "Terminal-Bench 4.1 で 57%（Gemini 3.8 Flash は 18.2%）、Vals Tax Agent Bench 52.3% で1位、Vals Legal Research Bench 55.8% で1位タイ、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"},
+      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Hydrogen Xhigh は 54（Gemini 4 Argon High の 51 より上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "Carbon・Argon の下に位置する速さ・安さ重視のモデル。",
+      "記事中で Terminal-Bench の版が 4.0 と 4.1 の両方で出てくる。"
+     ],
+     "price": "入力 $1.50／出力 $7.50（100万トークンあたり、1M コンテキスト全体で一律）。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 4 Carbon",
+     "date": "2026-11-10",
+     "check": "page",
+     "changed": [
+      "Google の最も強いモデルで、Argon の上に位置する。複雑な多段のデバッグや開かれた科学研究など、知能の限界を試す仕事向け。",
+      "Argon より多くのトークンを使って探索・推論・検証のループを回す。",
+      "Antigravity で複数のエージェントを束ねる /swarm のプレビューが入った。"
+     ],
+     "can_now": [
+      "法務・金融の密な文書の分析、表計算・プレゼン・レポートの作成。",
+      "複数パッケージの移行、根本原因の調査、アーキテクチャの作り直し。",
+      "3D・UI デザイン、3D ゲーム開発。"
+     ],
+     "edge": [
+      {"text": "CursorBench 4.0、Perplexity の WANDR、Zapier の AutomationBench（次点の外部モデルより1タスクあたり費用が2倍以上低い）で1位、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"},
+      {"text": "Claude Fable 5.2 の発表（Anthropic）でも、AutomationBench は Gemini 4 Carbon 53.9% が Fable 5.2 51.4% を上回るとされている。", "by": "vendor", "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"},
+      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Carbon High は 60。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "サイバーの能力は Fairwind Program の参加者だけ。",
+      "Gemini アプリと Search の AI Mode では Google AI Ultra 加入者だけ。",
+      "発表ページに利用上限やコンテキスト長の記載がない。いくつかの評価は公開前または Google 社内のもの。"
+     ],
+     "price": "2026-11-30 までの導入価格：入力 $2／出力 $10。以降：入力 $4／出力 $20（100万トークンあたり）。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "https://the-decoder.com/google-deepmind-releases-gemini-4-carbon-just-two-weeks-after-argon-with-gains-across-the-board/",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "2026-11-10 は一般向けの公開日。Fairwind Program の防御者にはその2週間前に出ていた（Google）。The Decoder は AA Intelligence Index v5 で 59 としたが、現在の Artificial Analysis の表では 60。"
+    },
+    {
+     "name": "Gemini 4 Argon",
+     "date": "2026-09-30",
+     "check": "page",
+     "changed": [
+      "Gemini 4 の最初のモデル。まず Fairwind Program の信頼できるサイバー防御者に出した。",
+      "出力の上限が 64K から 1M トークンに上がった。",
+      "Gray Swan の IPI ベンチマークで間接プロンプトインジェクションへの耐性が上がった、と Google はいう。"
+     ],
+     "can_now": [
+      "長期のソフトウェア開発とデバッグ、法務・金融の知識作業。",
+      "図表の分析や長い動画の理解。",
+      "脆弱性を自律的に見つけ、確かめ、修正する（防御者向け）。"
+     ],
+     "edge": [
+      {"text": "DeepSWE v1.1 77.9%（最先端）、Zapier の AutomationBench 51.3% で1位、LVBench 91.7%、CWE-bench v1 68% で1位タイ、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"},
+      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Argon High は 51。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "審査済みの防御者と Google 社内にはサイバーのガードレールなしで出し、それ以外の利用者にはサイバー・CBRN の有害な依頼を断る安全策をかける。",
+      "Carbon 公開後、Google は「ほとんどのソフトウェア開発と知識作業には Argon が最適」と位置づけを示した。"
+     ],
+     "price": "導入価格：入力 $2／出力 $10。以降：入力 $4／出力 $20（100万トークンあたり）。キャッシュ入力は 95% 引き。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "https://blog.google/intl/en-mena/product-updates/explore-get-answers/gemini-4-argon-built-to-solve-your-hardest-problems/",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "2026-09-30 は防御者向けの発表日。開発者・企業への一般提供は 2026-10-13 とする Google の続報がある（検索結果で確認。本文は開いていない）。"
+    }
+   ]
+  },
+  {
+   "id": "meta-muse",
+   "vendor": "Meta",
+   "name": "Muse",
+   "genre": "汎用LLM",
+   "now": "最上位は Muse Wonder / Muse Wonder Full（2026-10-12）。最新の公開は Muse Ember 1.1（2026-12-08）",
+   "summary": "Meta Superintelligence Labs のモデル群で、2026-04-08 の Muse Spark から始まった。最上位の Wonder、汎用の Spark、小型の Ember、重み公開の Spark Open・Glimmer に分かれ、Meta Model API と Muse Code で提供する。",
+   "versions": [
+    {
+     "name": "Muse Ember 1.1",
+     "date": "2026-12-08",
+     "check": "search",
+     "changed": [
+      "最小・最も効率的なモデル Ember の初の更新で、エージェント・コーディング・マルチモーダルの評価が上がり、1タスクあたり費用は 1.0 の約半分、と Meta はいう。",
+      "多段のツール利用、視覚・3D のコード生成、長い入力の処理が Ember 1.0 より良くなった（Meta）。",
+      "API 価格を 30% 下げ、長文脈の割増しをなくした。"
+     ],
+     "can_now": [
+      "Muse Wonder などの大きいモデルが計画を立て、Ember 1.1 が繰り返しの作業をこなすサブエージェントとして使う。",
+      "Muse Code と Meta Model API（muse-ember-1.1）から使う。2026-12-15 まで無料で試せた。"
+     ],
+     "edge": [
+      {"text": "Artificial Analysis Intelligence Index で Muse Ember 1.1 Max は 41。1M トークンあたりの混合価格が $0.15 未満のモデルの中央値 14 を大きく上回る。Terminal-Bench 4.1 54.0%、AutomationBench-AA 71.6%。", "by": "independent", "src": "https://artificialanalysis.ai/models/muse-ember-1-1"},
+      {"text": "Meta の表で Terminal-Bench 4.1-AA 54.0（Ember 1.0 41.9、Claude Haiku 5.5 33.3、GPT-6 Luna 12.6）と報じられた。", "by": "vendor", "src": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"}
+     ],
+     "limits": [
+      "FrontierCode では Claude Haiku 5.5（34.9）が Ember 1.1（29.7）より上と報じられた。",
+      "幻覚率が 17.4% から 24.2% に上がったとする報道がある。",
+      "重みは非公開で、API 提供のみ。最初の回答トークンまで 22.49 秒と遅め（Artificial Analysis）。"
+     ],
+     "price": "入力 $0.07／出力 $0.35（100万トークンあたり、Artificial Analysis のページで確認）。",
+     "src": [
+      "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+      "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+      "https://i10x.ai/news/muse-ember-1-1-pricing-benchmarks-hallucination-rate",
+      "https://x.com/AIatMeta/status/2130332900449001661"
+     ],
+     "conflict": "公開日を 12-07 とする報道と 12-08 とする報道がある（Artificial Analysis は 12-08）。AutomationBench-AA は Meta の表で 42.2、Artificial Analysis のページで 71.6% と、同名で値が違う。Bito.ai は Sonnet 5.5 を上回る別のコーディングの数字（77.4%）を出しているが、Meta の表と照合できない。Meta の発表本文は開けず、日付・価格・指標以外は検索結果による。"
+    },
+    {
+     "name": "Muse Ember（1.0）",
+     "date": "2026-11-09",
+     "check": "search",
+     "changed": [
+      "Meta Superintelligence Labs の最も軽く、費用効率の高いモデルとして新たに出た。",
+      "上位の Muse Wonder Full を使って学習させた最初のモデル、と Meta はいう。"
+     ],
+     "can_now": [
+      "テキスト・画像・音声・動画を扱い、最大100万トークンを一度に処理する。",
+      "大きいモデルが計画し、Ember がエージェントの下請け作業をこなす使い方。"
+     ],
+     "edge": [
+      {"text": "知能あたりの費用で Claude Haiku 5.5 と GPT-6 Luna を上回る、と Meta は主張している。", "by": "vendor", "src": "https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/"}
+     ],
+     "limits": [
+      "FrontierCode 2.0-AA で 27.2% と、Haiku の 34.9% を下回ったと報じられた。",
+      "重みは非公開。"
+     ],
+     "price": "入力 $0.10／出力 $0.50（100万トークンあたり、一つの情報源による）。",
+     "src": [
+      "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
+      "https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/",
+      "https://thenewstack.io/meta-muse-ember-launch/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Muse Spark Open",
+     "date": "2026-10-15",
+     "check": "search",
+     "changed": [
+      "Muse Spark 系の重みを公開した版で、Meta は「これまでで最も高性能な米国の重み公開モデル」としている。",
+      "総パラメータ 816B（アクティブ 42B）の MoE、100万トークンのコンテキスト。"
+     ],
+     "can_now": [
+      "Hugging Face から重みを取得して自分で動かす。Baseten、Fireworks AI、Groq、OpenRouter、Together AI などのホスティングでも使える。",
+      "MLX で Mac Studio 2台（M5 Ultra、各 512GB）で動くとする情報がある。"
+     ],
+     "edge": [
+      {"text": "「最も高性能な米国の重み公開モデル」は Meta 自身の主張。", "by": "vendor", "src": "https://research.meta.ai/blog/muse-spark-open"},
+      {"text": "Artificial Analysis Intelligence Index では Muse Spark Open Xhigh は 25（同じ表の Muse Wonder Max 44、Muse Ember 1.1 Max 41 より低い）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "Meta 独自の Muse Model License による重み公開で、オープンソースではない。",
+      "ローカル実行には少なくとも 1TB の RAM が要ると TechCrunch（Engadget 経由）が報じた。",
+      "コーディングは大型の重み公開モデルの中で中位、とする評価がある。"
+     ],
+     "price": "",
+     "src": [
+      "https://research.meta.ai/blog/muse-spark-open",
+      "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
+      "https://www.marktechpost.com/2026/10/15/meta-muse-spark-open-816b-open-weight-model/",
+      "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": "重みの大きさが BF16 で約 1.5TB とする情報と、Meta の開発者ドキュメントの約 1.65TB がある。ローカル実行の要件も情報源で違う。公開時期を 2026-09 とするまとめサイトもある。"
+    },
+    {
+     "name": "Muse Wonder / Muse Wonder Full",
+     "date": "2026-10-12",
+     "check": "search",
+     "changed": [
+      "個人・仕事のエージェント作業向けの最上位モデルとして2種類を出した。Wonder は Meta Model API と Muse Code、Wonder Full は Muse Code の加入者向け。",
+      "Active Memory と Active Focus という仕組みを持つ、と報じられた。",
+      "Muse Wonder は100万トークンのコンテキストで、長文脈の割増しはない。"
+     ],
+     "can_now": [
+      "テキスト・画像・音声・動画を入力に取り、テキストで答える推論モデルとして使う（Artificial Analysis）。",
+      "Muse Code の Power（月 $50）・Max（月 $200）で Wonder Full を使う。"
+     ],
+     "edge": [
+      {"text": "Meta 社内の MemoryBench で Wonder 85.6、Wonder Full 85.5、Claude Opus 5.5 81.5 と報じられた。", "by": "vendor", "src": "https://www.eesel.ai/blog/meta-muse-wonder-review"},
+      {"text": "Artificial Analysis Intelligence Index で Muse Wonder Full Max は 50、Muse Wonder Max は 44。Claude Opus 5.5 Max の 59 より下。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+     ],
+     "limits": [
+      "Artificial Analysis では Muse Wonder Max の1タスクあたり費用が $6.95（110中92位）で、1タスク 12.5 分と遅め。",
+      "重みは非公開。Wonder Full は API の従量価格がなく Muse Code の加入プランでだけ使える。"
+     ],
+     "price": "Muse Wonder API: 入力 $4／出力 $20（100万トークンあたり、Artificial Analysis のページで確認）。",
+     "src": [
+      "https://ai.meta.com/research/",
+      "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+      "https://artificialanalysis.ai/models/muse-wonder",
+      "https://artificialanalysis.ai/leaderboards/models",
+      "https://www.cnbc.com/2026/10/12/meta-muse-wonder-ai-model-agent.html"
+     ],
+     "conflict": "Artificial Analysis の値が情報源で違う：Wonder Full 56・Wonder 52（Intelligence Index v4.3、Opus 5.5 58）とする記事と、Full 50・Wonder 43 とする記事がある。現在の Artificial Analysis の表は Full 50・Wonder 44。ai.meta.com の一覧で題名と日付（Oct 12, 2026）は確かめたが、Meta の発表本文は開けなかった。"
+    },
+    {
+     "name": "Muse Spark 1.3",
+     "date": "2026-09-02",
+     "check": "search",
+     "changed": [
+      "Muse Spark 1.2 のコーディング・エージェント作業向けの更新。長く複雑な指示に確実に従い、1つのスレッドで複数の作業を扱える、と Meta はいう。",
+      "あいまいな依頼には確認の質問をし、影響の大きい操作の前に確かめるようになった。",
+      "1.2 よりツール呼び出しが約20%、トークンが約25%少ない（Meta の技術者による比較と報道）。",
+      "敵対的な入力とプロンプトインジェクションへの耐性が上がった、と Meta は報告。"
+     ],
+     "can_now": [
+      "長期のコーディング作業を、1.2 より短い出力でこなす。",
+      "コンテキストは 100万トークンのまま。"
+     ],
+     "edge": [
+      {"text": "Artificial Analysis Intelligence Index（xhigh）が 57 から 61 に上がった、と heise が報じた。", "by": "independent", "src": "https://www.heise.de/en/news/Muse-Spark-1-3-Meta-catches-up-to-top-models-11440367.html"}
+     ],
+     "limits": [
+      "Meta 自身の図でも、広いエージェントのベンチマークでは Claude Opus 5 を下回る。",
+      "能力の飛躍というより使い勝手の改善の版、とする評価がある。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/research/",
+      "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+      "https://www.heise.de/en/news/Muse-Spark-1-3-Meta-catches-up-to-top-models-11440367.html",
+      "https://www.truefoundry.com/blog/muse-spark-1-3"
+     ],
+     "conflict": "Muse Spark 1.3 を画像・動画の重み公開モデルとする記事（tutorsbot.com）があり、他の情報源と食い違う。ai.meta.com の一覧で題名と日付（Sep 2, 2026）は確かめたが、本文は開けなかった。"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "OpenAI の GPT-6.2・GPT-6.1 Sol・GPT-6.1 Terra・GPT-6 Astra の公開日：公式ページに日付の記載がなく、検索結果（Wikipedia・二次情報）の日付を使った。",
+  "GPT-6.3 Astra の AA-Omniscience 幻覚率（64%）：trendingtopics.eu の報道を検索結果で見ただけで、Artificial Analysis のページ本文からは同じ数字を取り出せなかった（ページの読み取りでは non-hallucination rate 33.66% とあり、指標の向きがはっきりしない）。",
+  "Meta Muse の公式発表本文（research.meta.ai、about.fb.com、developer.meta.com、dev.meta.ai）は、この環境のネットワーク設定で開けなかった。Muse 系の変更点・自己申告の数字は検索結果による。日付・価格・独立評価は ai.meta.com の一覧と Artificial Analysis のページで確かめた。",
+  "LMArena（arena.ai）の順位：ページが 403 で開けず、確かめていない。",
+  "Claude Haiku 5.5 のコンテキスト長：二次情報は100万トークンとするが、公式ページに記載がない。",
+  "Gemini 4 Argon の一般提供日（2026-10-13）：Google の続報の存在は検索で確かめたが本文は開いていない。",
+  "Anthropic の Sonnet 5.6・Opus 5.6（2M コンテキスト）を準備中とする報道（KuCoin）は未発表の話で、確かめていない。",
+  "Muse Glimmer（30B、Apache 2.0 の重み公開、2026-08-10 とされる）と Muse Spark 1.1（2026-07-09、公式ページで確認）は、直近の版から外したため詳しく載せていない。",
+  "macrumors.com、community.openai.com、techcrunch.com などはこの環境のネットワーク設定で開けず、検索結果の要約で確かめた。"
+ ]
+}

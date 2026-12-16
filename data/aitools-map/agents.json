@@ -1,0 +1,166 @@
+{
+ "tools": [
+  {"id":"openai-skydive","vendor":"OpenAI","name":"Skydive","genre":"AIエージェント（PC操作）",
+   "date":"初出 2026-12-14","latest":"2026-12-14 発表（macOS 版 ChatGPT デスクトップアプリで提供開始）","check":"page",
+   "what":"話しかけるか文字で頼むと、ChatGPT が Mac の画面を見て、クリック・入力・アプリの切り替えをその場で行う操作モード。ChatGPT デスクトップアプリ（macOS）の機能として提供される。",
+   "can":[
+    "声と文字を同じセッションの中で切り替えて指示できる",
+    "作業中の様子を見ながら、途中で指示を足したり方向を変えたりできる",
+    "画面の上に文字・図・注釈を重ねて表示できる（チュートリアルでクリック位置を丸で囲むなど）",
+    "画面上の停止ボタンか Esc キー2回でいつでも止められる。マウスを動かすと人の操作が優先される",
+    "メッセージの送信やファイルの完全削除の前には数秒止まってから実行する"
+   ],
+   "edge":[
+    {"text":"OpenAI 自社の既存の ChatGPT コンピューター操作と比べて「10倍以上速い」。応答時間は同じモデル（GPT-6.1 Terra、Fast 階層）の既存機能と比べて Default 階層で17倍、Fastest 階層で26倍速い（他社製品との比較ではない）","by":"vendor","src":"https://openai.com/index/meet-skydive/"},
+    {"text":"OSWorld 2.1 で、既存機能（GPT-6.1 Terra）と同程度の正確さのまま、1タスクの所要時間が約11分から約2分になった（「5倍以上速い」）。人の所要時間の中央値は1タスク1.6時間とされる。正答率の数値は示されていない","by":"vendor","src":"https://openai.com/index/meet-skydive/"}
+   ],
+   "limits":[
+    "対応 OS は macOS のみ。Windows 版は「近く」とされ、日付は示されていない",
+    "対象は Pro（EEA・英国・スイスを除く）と Business Premium（全世界）。Plus と Business Standard には含まれない（検索結果で確認）",
+    "macOS 26 以降が必要とされる（ヘルプ記事の検索結果による。本文は未確認）",
+    "週あたりの利用枠は ChatGPT・Codex と共通。全枠を Skydive に使った場合の目安：Pro 100 は週5時間、Pro 200 は週10時間、Pro 500（Default）は週25時間、Pro 500（Fastest）は週2.7時間、Business Premium は週5時間。Fastest は Pro 500 のみ",
+    "画面の画像・動画とマイク音声は保存しない。ただし安全確認で懸念が出た場合、指示や発話の書き起こし、画面の文字要約、操作記録を保持することがある",
+    "アプリやサイトの応答の遅さに速度が左右され、操作の速さを制限するアプリもある"
+   ],
+   "src":["https://openai.com/index/meet-skydive/","https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac","https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"],
+   "conflict":"動かしているモデル：公式発表ページは「GPT-6 モデル群の進歩による」とだけ書き、GPT-6.1 Terra は比較の基準として名前が出るのみ。システムカードの補遺（検索結果）は Skydive が GPT-6.1 Terra を使うとする。速さ：見出しは「10倍以上」、応答時間は17倍／26倍、OSWorld 2.1 の所要時間は「5倍以上」で、どれを指すかで数字が変わる。料金：一部報道は「Pro は月100ドルから」とするが、公式ページに金額は書かれていない。"},
+
+  {"id":"meta-muse","vendor":"Meta","name":"Muse","genre":"AIエージェント（パーソナル）",
+   "date":"初出 2026-09-08","latest":"2026-12-07 EU 27か国で提供開始、2026-12 インドで提供開始（iOS・WhatsApp）","check":"search",
+   "what":"利用者の代わりにメール送信・旅行の予約・フォーム入力・交渉などを行う、個人向けの AI エージェント。目標を伝えると計画を立て、アプリを閉じた後も作業を進める。",
+   "can":[
+    "メールの送信、旅行の予約、フォームの入力、利用者に代わっての交渉",
+    "目標に合わせた計画づくりと、時間や手段の調整",
+    "アプリを閉じた後もバックグラウンドで作業を続ける",
+    "つなぐアプリを利用者が選び、いつでも接続を取り消せる（組み込みのコネクタつき）",
+    "インドでは Zomato・Swiggy・MakeMyTrip など約20社の現地パートナーとつながる（報道による）"
+   ],
+   "edge":[],
+   "limits":[
+    "利用者ごとの専用クラウド仮想マシン（Muse Secure VM）で動き、別のエージェント Sentinel がインターネットへの接続を管理する。完全に暗号化された Confidential VM は発表済みだが未提供とされる",
+    "メール送信や購入など重要な操作の前に利用者に確認する。パスワードや支払い手段は Muse から見えない（Meta の説明）",
+    "モデルは Muse Spark（Meta Superintelligence Labs の最初のモデル）",
+    "料金：無料枠あり。有料は月20ドルと月100ドルのプラン（CNBC）。報道では無料が週1億トークンまで、Power（月20ドル）が週5億、Maximum（月100ドル）が週30億トークンとされる",
+    "対象は18歳以上。2026-09 は米国（iOS・Android・muse.ai）で開始し、その後 EU（iOS・Android・Web・WhatsApp）、インド（iOS・WhatsApp、Android は後日）などに拡大。AI グラスは「近く」",
+    "学習への利用はオプトアウト方式（使わせたくない場合は利用者が拒否する必要がある）。セキュリティの主張は Meta 自身の説明で、公開時点で独立した監査は出ていないとされる"
+   ],
+   "src":["https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/","https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/","https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/","https://www.cnbc.com/2026/09/08/meta-personal-ai-agents-public-reckoning-privacy-safety.html","https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/","https://thenextweb.com/news/meta-muse-ai-agent-india-launch-whatsapp"],
+   "conflict":"提供地域：初期の報道は米国のみとし、別の解説は米国・カナダ・英国・EU・シンガポール・豪州、さらに日本（2026-10）を挙げる。Meta のヘルプセンターは「限定的なテスト中で、すべての地域では使えない」とするとの報道もある。トークン量つきの料金表は解説サイト由来で、Meta の公式ページの本文では確かめていない。インド向けの報道の一部は料金・利用上限が未公表としている。"},
+
+  {"id":"google-gemini-agent","vendor":"Google","name":"Gemini agent（Agent タブ）","genre":"AIエージェント（パーソナル）",
+   "date":"初出 2026-12-14（個人向けの新しい Gemini agent）","latest":"2026-12-15 オーストラリアでの提供を告知","check":"search",
+   "what":"Gemini アプリの「Agent」タブで、質問・継続中の計画・バックグラウンドの用事を1つの会話で扱う個人向けエージェント。受信箱や予定から先回りして知らせ、用事を裏で片づける。",
+   "can":[
+    "電話をかける、ネットで買い物をする、価格を見張る、サイトにログインする",
+    "メール・カレンダーなどつないだアプリから、必要な情報を先回りして出す",
+    "予算を決めて、代わりに購入する権限を与えられる",
+    "Gemini Live から話しかけながら、Gmail・カレンダー・ドライブ・ドキュメント・スプレッドシート・Web で並行して作業させられる"
+   ],
+   "edge":[],
+   "limits":[
+    "提供は米国・カナダ・オーストラリア・韓国のみ（Android・iOS・Web・macOS・Windows）。ほかの国は2027年初めの予定",
+    "無料だが無制限ではない。Gemini のタスクの計算量上限を共有し、同時に動かせるタスクは最大15件とされる。上位の Google AI プランは上限が高い（二次報道）",
+    "開始時の言語は米国・カナダ・豪州で英語、カナダで仏語、韓国で韓国語（二次報道）",
+    "Workspace との接続を断ると、エージェントとの会話は設定が終わるまで読み取り専用になる（二次報道）",
+    "2026-12-09 の Google Workspace の企業向け Gemini agent とは別の製品"
+   ],
+   "src":["https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/","https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/","https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html","https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"],
+   "conflict":"CNBC は、Google の個人向けエージェントの名前の付け直しは3回目（5月の Spark、Tasks に続く）と報じる。言語・同時タスク数などの細部は二次報道のみで、Google の発表本文では確かめていない。"},
+
+  {"id":"anthropic-claude-cowork","vendor":"Anthropic","name":"Claude Cowork（コンピューター操作・内蔵ブラウザ）","genre":"AIエージェント（PC操作）",
+   "date":"初出 2026-01-12（研究プレビュー）","latest":"2026-11 Cowork に内蔵ブラウザが入り、Chrome 拡張なしで閲覧可能に。チャットと Cowork の統合は Enterprise で 2026-10-23、Team で 2026-11-12 に一般提供","check":"search",
+   "what":"Claude Code の仕組みをコードを書かない業務に広げたエージェント。Claude デスクトップアプリで PC やブラウザを操作し、ファイル作業などをまとめて進める。2026年9月以降、通常のチャットと1つの画面に統合された。",
+   "can":[
+    "Cowork と Claude Code で、Claude にコンピューターを操作させる（macOS・Windows）",
+    "内蔵ブラウザでサイトを閲覧・操作する（macOS・Windows、Linux はベータ）。ログイン済みの自分の Chrome を使うこともできる",
+    "Chrome のサイドパネルから Cowork のセッションとして使える",
+    "Web・モバイルから作業を頼み、引き継げる",
+    "チャットと記憶を共有し、記憶を読む・直す・消すことができる",
+    "企業では管理者がプラグインの社内マーケットプレイスを作って配布できる"
+   ],
+   "edge":[],
+   "limits":[
+    "コンピューター操作は Pro・Max・Ultra で利用可。Team・Enterprise ではベータで、オーナーが有効にする必要があり、順次展開中",
+    "コンピューター操作は「Cowork」オプションで始めたタスクでは動かない（サポート記事の記述）",
+    "内蔵ブラウザはデスクトップアプリにあるため、セッションがクラウドで動いていてもアプリを開いてオンラインにしておく必要がある",
+    "HIPAA を有効にした組織では、オーナーが有効にするまで内蔵ブラウザは切られている",
+    "統合後の新しい画面に移った Pro・Max・Ultra では、元の「Chat」「Cowork」の分かれた画面に戻せない"
+   ],
+   "src":["https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork","https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork","https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude","https://claude.com/resources/articles/cowork-is-now-claude","https://techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/","https://claude.com/blog/cowork-chrome-side-panel"],
+   "conflict":"サポート記事の古い版は Pro・Max でもコンピューター操作をベータとしており、Enterprise の内蔵ブラウザの初期設定（既定で有効か、2026-09-10 から有効か）も版によって書き方が違う。新しい記事を採った。Team 組織でチャットと Cowork の統合画面が既定で有効になる日付は、2026-12-01・12-09・12-17 と情報源で食い違う（いずれも二次情報）。"},
+
+  {"id":"openai-codex","vendor":"OpenAI","name":"Codex","genre":"AIエージェント（コーディング）",
+   "date":"初出は未確認","latest":"2026-12-11 GPT-6.3 Astra を Codex に投入、持続モード（persistent mode）を追加","check":"page",
+   "what":"OpenAI のコーディングエージェント。デスクトップアプリ・CLI・クラウドでコードの作成・修正・テストを任せられる。2026-12-11 から最新モデル GPT-6.3 Astra を選べる。",
+   "can":[
+    "持続モード：1つの依頼に通常より長い時間をかけ、数時間、ときに1日以上ひとりで作業を続ける（Codex の設定で有効にする）",
+    "プロジェクトの書き方の決まりに従い、似た機能をチームがどう作ったかに学ぶ（GPT-6.3 Astra の説明）",
+    "失敗したテストを、開発者を呼ばずに自分で調べて直す方向に動きやすい（同上）",
+    "アプリのモデル選択か、CLI の /model で GPT-6.3 Astra を選べる（ChatGPT でログインする場合は CLI 0.177.1 以降、検索結果による）"
+   ],
+   "edge":[
+    {"text":"Terminal-Bench 4.1 で GPT-6.3 Astra は 67.3%・1タスク4.40ドル。Claude Opus 5.5 は 65.8%・14.30ドル、Claude Fable 5.2 は 65.8%・49.98ドル、Gemini 4 Neon は 61.2%・5.82ドル（モデル単体の比較）","by":"vendor","src":"https://openai.com/index/introducing-gpt-6-3-astra/"},
+    {"text":"Vals Code Migration v1.1 で GPT-6.3 Astra は 89.6%・46.77ドル。Claude Fable 5.2 は 85.8%・68.68ドル、Claude Opus 5.5 は 80.5%・72.30ドル、Gemini 4 Neon は 75.8%・18.09ドル。なお FrontierCode-AA 2.0 では Claude Fable 5.2（48.8%）が GPT-6.3 Astra（48.4%）をわずかに上回る","by":"vendor","src":"https://openai.com/index/introducing-gpt-6-3-astra/"}
+   ],
+   "limits":[
+    "GPT-6.3 Astra は ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise に順次提供",
+    "API 料金は GPT-6.2 Astra と同じで、100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドル。Codex 単体の料金は示されていない",
+    "Plus・Pro・Business では GPT-6.2 Astra に比べ利用量が3倍に増える",
+    "UAE での推論を必須とするワークスペースでは、Work と Codex で GPT-6.3 Astra を使えない（検索結果による）",
+    "2026-12-23 に GPT-5.6 Sol と GPT-5.6 Terra を Codex と ChatGPT Work から退役させる予定と報じられている（単独の二次報道）"
+   ],
+   "src":["https://openai.com/index/introducing-gpt-6-3-astra/","https://developers.openai.com/codex/whats-new/gpt-63-astra","https://beinsure.com/news/openai-updates-codex-with-gpt-6-3-astra/"],
+   "conflict":"Terminal-Bench 4.1 の費用について、発表文は「Fable の1タスク費用の10分の1」とするが、表の値（4.40ドル対49.98ドル）では約9分の1になる。ベンチマークはモデル単体の自己申告で、Codex というツールとしての独立評価ではない。OpenAI の発表ページには日付の表示が無く、2026-12-11 は検索結果（開発者向けページ・報道）による。"},
+
+  {"id":"github-copilot-fusion","vendor":"GitHub（Microsoft）","name":"GitHub Copilot Fusion","genre":"AIエージェント（コーディング）",
+   "date":"初出 2026-10-28（一般提供）","latest":"2026-12 上旬 全 Copilot プランで一般提供と告知、2026-11-17 Web・モバイル・Visual Studio に拡大","check":"search",
+   "what":"モデルを人が選ぶ代わりに、1回のやり取りごとに Copilot がどのモデル・どの手順を使うかを選び、組み合わせて動かす仕組み。研究プレビュー Project HydraFusion から生まれた。",
+   "can":[
+    "努力の段階を Standard・High・Max から選ぶ（Standard は日常の修正、High は機能開発やデバッグ、Max は大きなリファクタリングや移行などの長い作業向け）",
+    "Max は150を超える実行プランから選べる（Standard は少数）",
+    "VS Code・GitHub Copilot アプリ・Copilot CLI・JetBrains IDE、のちに Web・モバイル・Visual Studio で使える",
+    "JetBrains では従来の Auto（モデル自動選択）を置き換える"
+   ],
+   "edge":[
+    {"text":"GitHub 公式ブログは「Copilot Fusion：コーディングエージェントの中で1位、費用は3分の1」と述べる","by":"vendor","src":"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"},
+    {"text":"二次報道によれば、Artificial Analysis Coding Agent Index v2.1（2026-12-04）で Fusion Max が17エージェント中1位、1タスク4.13ドル。Opus 5.5 を使う Claude Code は12.61ドルで、得点は Fusion 60 対 58 とされる（Artificial Analysis の表は直接確かめていない）","by":"independent","src":"https://dev.to/peng_zhou_502d2d972ff7418/githubs-copilot-fusion-just-topped-the-coding-agent-index-at-413-a-task-and-the-win-is-about-1n8g"}
+   ],
+   "limits":[
+    "料金は Fusion が使った各モデルの標準単価で課金。2026-12-31 まで有料プランはモデル費用が30%引き",
+    "どのプランでどの段階・モデルまで使えるかは情報源で食い違う（下の conflict）",
+    "使えるモデルはプランと企業の設定によって変わる"
+   ],
+   "src":["https://blog.github.com/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/","https://blog.github.com/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/","https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/","https://venturebeat.com/orchestration/github-copilot-fusion-mixes-models-to-achieve-near-opus-5-5-coding-performance-at-half-the-per-task-cost"],
+   "conflict":"一般提供の日付：GitHub の changelog は 2026-10-28、一部の報道は 2026-12-07 に「全プランで一般提供」とする（12月の告知は全プラン拡大とみられるが未確認）。対象プラン：全段階が全プランとする情報と、High・Max は Pro+・Max・Business・Enterprise のみとする情報がある。「3分の1の費用」の数字は指数の版で変わり、v2.0（10月）では Fusion Max 5.59ドル対 Claude Code（Opus 5.5 Max）11.42ドルで、得点は2点下回ったとの分析がある。VentureBeat の見出しは「Opus 5.5 に近い性能を半分の費用で」としている。"},
+
+  {"id":"microsoft-autopilot","vendor":"Microsoft","name":"Microsoft Autopilot（Copilot）と Agent 365","genre":"AIエージェント（業務）",
+   "date":"初出 2026-06-02（Microsoft Scout として発表）","latest":"2026-11-17 Ignite 2026 で Autopilot を Frontier プログラムの顧客に展開開始、Agent 365 を拡張","check":"search",
+   "what":"Microsoft 365 の Copilot で動く、常時稼働の業務エージェント。指示を待たずにクラウドで動き、Teams のチャネルを見張る、メールのフォローアップ、定例作業、プロジェクト管理を行う。組織のエージェント全体は Agent 365 で管理する。",
+   "can":[
+    "指示なしで動き、利用者が寝ている間や別の作業中も仕事を続ける",
+    "Teams のチャネルの見張り、メールのフォローアップ、定例作業、プロジェクトの管理",
+    "同僚が Teams で利用者の Autopilot を @メンションして頼める",
+    "重要な操作の前に利用者に確認できる",
+    "Agent 365：組織に登録されたエージェントの管理。費用の追跡（Cost Management、プレビュー）、リスク評価（Dynamic Agent Risk、プレビュー）、他社（Anthropic・OpenAI・Salesforce など）のエージェントも対象に広げる"
+   ],
+   "edge":[],
+   "limits":[
+    "Autopilot は Frontier プログラムでの展開のみ。Microsoft Copilot・Agent 365・従量課金ポリシーを持つ顧客が対象で、管理者が Microsoft 365 管理センターで有効にする",
+    "料金は利用者ごとの定額ではなく従量課金（Cowork・Code・Autopilot や Astra・Fable などの最先端モデルも従量課金）",
+    "各インスタンスに専用の Microsoft Entra Agent ID と管理者（manager）が付き、IT がアクセス範囲を絞ったり止めたりでき、ログインと操作はそのエージェント名で記録される",
+    "Workspaces への持ち込みなど一部の機能は「近く」またはプライベートプレビュー"
+   ],
+   "src":["https://www.microsoft.com/en-us/copilot/features/autopilot","https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/","https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/","https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/","https://news.microsoft.com/events/ignite/2026/book-of-news/"],
+   "conflict":"位置づけ：Ignite のニュースは「長く動く個人の生産性エージェント」、Copilot ブログは「常時稼働のデジタルの同僚」と書き方が違う。Scout という旧名が残るページもある。Agent 365 の始まりは、Ignite 2025 で発表・パブリックプレビューとする資料と、2026年5月開始とする資料があり、食い違う。「Agent 365 に5,000万超のエージェントが登録」は二次のまとめ記事経由で、Microsoft の本文では確かめていない。"}
+ ],
+ "unverified": [
+  "WebFetch で本文を開けたのは openai.com だけ。about.fb.com と help.openai.com は今回の環境のネットワーク設定で名前が引けず開けなかったため、ほかの提供元ページ（Meta・Google・Anthropic・GitHub・Microsoft）は開くのを控え、検索結果の要約で確かめた（check は search）。",
+  "Skydive：macOS 26 以降が必要という条件、Plus・Business Standard が対象外という点は、ヘルプ記事の検索結果の要約だけで確かめた。システムカード補遺（GPT-6.1 Terra を使うという記述）も本文は未確認。",
+  "Meta Muse：料金表（週あたりのトークン量）と、日本・カナダ・シンガポールなどでの提供状況は解説サイト由来で、Meta の公式本文では確かめていない。",
+  "Gemini agent：同時タスク最大15件、開始時の対応言語、Workspace 未接続時に読み取り専用になる点は二次報道のみ。",
+  "Copilot Fusion：Artificial Analysis Coding Agent Index での順位・1タスク費用は、Artificial Analysis の表を直接見ていない。どのプランでどの段階が使えるかも未確定。",
+  "Codex：最初に公開された日付は今回確かめていない。GPT-6.3 Astra の投入日 2026-12-11 は OpenAI 発表ページに日付表示がなく、開発者向けページと報道の検索結果による。",
+  "Microsoft：Agent 365 の登録エージェント数（5,000万超）と開始時期は二次のまとめ記事による。",
+  "Anthropic の Claude in Chrome 単体の最新の更新日、Claude Code の12月の版（2.1.347・2.1.348 など）の内容は、集約サイトの情報しかなく採らなかった。"
+ ]
+}

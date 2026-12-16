@@ -1,0 +1,506 @@
+{
+  "_note": "図の配置だけを決める台帳（事実は書かない）。事実は families.json・agents.json・media.json・ecosystem.json・adjacent.json にあり、emit.py がここと混ぜて画面の部品を作る。",
+  "asof": "2026-12-16",
+  "timeline": {
+    "from": "2026-09-01",
+    "to": "2026-12-16"
+  },
+  "families": {
+    "openai-gpt": {
+      "col": "teal",
+      "short": {
+        "GPT-6.3 Astra": "6.3 Astra",
+        "GPT-6.2 Astra / GPT-6.2 Sol": "6.2 Astra/Sol",
+        "GPT-6.1 Terra": "6.1 Terra",
+        "GPT-6.1 Sol": "6.1 Sol",
+        "GPT-6 Astra": "6 Astra"
+      }
+    },
+    "anthropic-claude": {
+      "col": "gold",
+      "short": {
+        "Claude Fable 5.2 / Claude Mythos 5.2": "Fable 5.2",
+        "Claude Haiku 5.5": "Haiku 5.5",
+        "Claude Sonnet 5.5": "Sonnet 5.5",
+        "Claude Opus 5.5": "Opus 5.5"
+      }
+    },
+    "google-gemini": {
+      "col": "fore",
+      "short": {
+        "Gemini Decision 2（判定モデル）": "Decision 2",
+        "Gemini 4 Neon": "4 Neon",
+        "Gemini 4 Hydrogen": "4 Hydrogen",
+        "Gemini 4 Carbon": "4 Carbon",
+        "Gemini 4 Argon": "4 Argon"
+      }
+    },
+    "meta-muse": {
+      "col": "wineInk",
+      "short": {
+        "Muse Ember 1.1": "Ember 1.1",
+        "Muse Ember（1.0）": "Ember 1.0",
+        "Muse Spark Open": "Spark Open",
+        "Muse Wonder / Muse Wonder Full": "Wonder",
+        "Muse Spark 1.3": "Spark 1.3"
+      }
+    }
+  },
+  "aa_index": {
+    "name": "Artificial Analysis Intelligence Index",
+    "asof": "2026-12-16",
+    "max": 70,
+    "bars": [
+      {
+        "label": "Claude Fable 5.2 Max",
+        "value": 65,
+        "family": "anthropic-claude",
+        "version": "Claude Fable 5.2 / Claude Mythos 5.2"
+      },
+      {
+        "label": "GPT-6.3 Astra Max",
+        "value": 64,
+        "family": "openai-gpt",
+        "version": "GPT-6.3 Astra"
+      },
+      {
+        "label": "Gemini 4 Neon Xhigh",
+        "value": 62,
+        "family": "google-gemini",
+        "version": "Gemini 4 Neon"
+      },
+      {
+        "label": "Gemini 4 Carbon High",
+        "value": 60,
+        "family": "google-gemini",
+        "version": "Gemini 4 Carbon"
+      },
+      {
+        "label": "Claude Opus 5.5 Max",
+        "value": 59,
+        "family": "anthropic-claude",
+        "version": "Claude Opus 5.5"
+      },
+      {
+        "label": "GPT-6.2 Sol Max",
+        "value": 57,
+        "family": "openai-gpt",
+        "version": "GPT-6.2 Astra / GPT-6.2 Sol"
+      },
+      {
+        "label": "Claude Sonnet 5.5 Max",
+        "value": 55,
+        "family": "anthropic-claude",
+        "version": "Claude Sonnet 5.5"
+      },
+      {
+        "label": "Muse Wonder Full Max",
+        "value": 50,
+        "family": "meta-muse",
+        "version": "Muse Wonder / Muse Wonder Full"
+      },
+      {
+        "label": "Muse Ember 1.1 Max",
+        "value": 41,
+        "family": "meta-muse",
+        "version": "Muse Ember 1.1"
+      }
+    ]
+  },
+  "media_groups": [
+    {
+      "id": "text",
+      "name": [
+        "文章",
+        "Text"
+      ],
+      "prefix": "文章",
+      "col": "teal"
+    },
+    {
+      "id": "image",
+      "name": [
+        "画像",
+        "Image"
+      ],
+      "prefix": "画像",
+      "col": "gold"
+    },
+    {
+      "id": "video",
+      "name": [
+        "動画",
+        "Video"
+      ],
+      "prefix": "動画",
+      "col": "fore"
+    },
+    {
+      "id": "voice",
+      "name": [
+        "音声",
+        "Voice"
+      ],
+      "prefix": "音声",
+      "col": "wineInk"
+    },
+    {
+      "id": "music",
+      "name": [
+        "音楽",
+        "Music"
+      ],
+      "prefix": "音楽",
+      "col": "muted"
+    }
+  ],
+  "agent_cols": [
+    {
+      "id": "pc",
+      "name": [
+        "PC操作",
+        "Computer use"
+      ],
+      "col": "teal",
+      "genres": [
+        "AIエージェント（PC操作）"
+      ]
+    },
+    {
+      "id": "code",
+      "name": [
+        "コーディング",
+        "Coding"
+      ],
+      "col": "gold",
+      "genres": [
+        "AIエージェント（コーディング）"
+      ]
+    },
+    {
+      "id": "personal",
+      "name": [
+        "パーソナル",
+        "Personal"
+      ],
+      "col": "fore",
+      "genres": [
+        "AIエージェント（パーソナル）"
+      ]
+    },
+    {
+      "id": "work",
+      "name": [
+        "業務",
+        "Work"
+      ],
+      "col": "wineInk",
+      "genres": [
+        "AIエージェント（業務）"
+      ]
+    },
+    {
+      "id": "jarvis",
+      "name": [
+        "Jarvis系",
+        "Jarvis-style"
+      ],
+      "col": "muted",
+      "genres": [
+        "パーソナルアシスタント（Jarvis系）"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "id": "body",
+      "name": [
+        "エージェント本体",
+        "The agent itself"
+      ],
+      "tag": [
+        "指示を受けて手を動かす本体",
+        "The part that takes the request and does the work"
+      ],
+      "col": "gold",
+      "ids": [
+        "openai-codex",
+        "github-copilot-fusion",
+        "anthropic-claude-cowork"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": [
+        "知識・記憶",
+        "Knowledge & memory"
+      ],
+      "tag": [
+        "ノートや作業の記録をためて読ませる",
+        "Notes and work history the agent can read"
+      ],
+      "col": "fore",
+      "ids": [
+        "karpathy-llm-wiki",
+        "nashsu-llm-wiki",
+        "ar9av-obsidian-wiki",
+        "llm-wiki-claude-skills",
+        "obsidian-skills",
+        "tobi-qmd",
+        "claude-mem"
+      ]
+    },
+    {
+      "id": "connect",
+      "name": [
+        "道具をつなぐ",
+        "Connecting tools"
+      ],
+      "tag": [
+        "MCP で外の文書・ブラウザ・サービスにつなぐ",
+        "MCP links to outside docs, browsers and services"
+      ],
+      "col": "teal",
+      "ids": [
+        "context7-mcp",
+        "playwright-mcp",
+        "awesome-mcp-servers"
+      ]
+    },
+    {
+      "id": "input",
+      "name": [
+        "入力（音声）",
+        "Input (voice)"
+      ],
+      "tag": [
+        "長い指示を声で入れる",
+        "Speak long instructions instead of typing"
+      ],
+      "col": "wineInk",
+      "ids": [
+        "claude-code-voice",
+        "wispr-flow"
+      ]
+    },
+    {
+      "id": "parallel",
+      "name": [
+        "並列・自動化",
+        "Parallel & automation"
+      ],
+      "tag": [
+        "同時に走らせる・手順をスキルにする",
+        "Run several at once; turn routines into skills"
+      ],
+      "col": "muted",
+      "ids": [
+        "parallel-worktrees-claude-squad",
+        "vercel-skills-cli",
+        "anthropics-skills"
+      ]
+    }
+  ],
+  "github_genre": "活用事例（GitHub）",
+  "related_groups": [
+    {
+      "id": "open",
+      "name": [
+        "オープンウェイトLLM",
+        "Open-weight LLMs"
+      ],
+      "col": "teal",
+      "ids": [
+        "deepseek-v4-1-flash",
+        "alibaba-qwen4",
+        "mistral-large-4",
+        "moonshot-kimi-k3-1-pro"
+      ]
+    },
+    {
+      "id": "xai",
+      "name": [
+        "主要LLM（xAI）",
+        "Major LLM (xAI)"
+      ],
+      "col": "fore",
+      "ids": [
+        "xai-grok-4-7"
+      ]
+    },
+    {
+      "id": "browser",
+      "name": [
+        "AIブラウザ・検索",
+        "AI browser & search"
+      ],
+      "col": "gold",
+      "ids": [
+        "perplexity-comet-teammates"
+      ]
+    },
+    {
+      "id": "meeting",
+      "name": [
+        "会議・メモAI",
+        "Meeting notes"
+      ],
+      "col": "wineInk",
+      "ids": [
+        "granola"
+      ]
+    },
+    {
+      "id": "device",
+      "name": [
+        "AIデバイス",
+        "AI devices"
+      ],
+      "col": "muted",
+      "ids": [
+        "meta-ai-glasses-muse-charm"
+      ]
+    },
+    {
+      "id": "nocode",
+      "name": [
+        "エージェント作成（ノーコード）",
+        "No-code agent builders"
+      ],
+      "col": "teal",
+      "ids": [
+        "n8n-v3",
+        "dify"
+      ]
+    },
+    {
+      "id": "local",
+      "name": [
+        "ローカル実行",
+        "Run locally"
+      ],
+      "col": "fore",
+      "ids": [
+        "ollama",
+        "lm-studio"
+      ]
+    },
+    {
+      "id": "source",
+      "name": [
+        "情報源（一次）",
+        "Primary sources"
+      ],
+      "col": "gold",
+      "ids": [
+        "official-release-notes"
+      ]
+    },
+    {
+      "id": "compare",
+      "name": [
+        "比較サイト（独立評価）",
+        "Comparison sites (independent)"
+      ],
+      "col": "wineInk",
+      "ids": [
+        "arena-leaderboard",
+        "artificial-analysis",
+        "epoch-ai"
+      ]
+    }
+  ],
+  "follow_flow": [
+    {
+      "id": "primary",
+      "role": [
+        "一次情報",
+        "Primary"
+      ],
+      "name": [
+        "リリースノート",
+        "Release notes"
+      ],
+      "note": [
+        "いつ・何が出たかを確かめる",
+        "Check what shipped and when"
+      ],
+      "ids": [
+        "official-release-notes"
+      ]
+    },
+    {
+      "id": "independent",
+      "role": [
+        "独立評価",
+        "Independent"
+      ],
+      "name": [
+        "比較サイト",
+        "Comparison sites"
+      ],
+      "note": [
+        "自社発表の数字を第三者の順位と見比べる",
+        "Compare vendor claims with third-party rankings"
+      ],
+      "ids": [
+        "arena-leaderboard",
+        "artificial-analysis",
+        "epoch-ai"
+      ]
+    },
+    {
+      "id": "here",
+      "role": [
+        "まとめ",
+        "Summary"
+      ],
+      "name": [
+        "このタブ",
+        "These tabs"
+      ],
+      "note": [
+        "確かめた事実だけを印つきで並べる",
+        "Only checked facts, each marked by how it was checked"
+      ],
+      "ids": []
+    }
+  ],
+  "unverified_groups": [
+    {
+      "file": "families",
+      "name": [
+        "LLM（4系統）",
+        "LLMs (4 families)"
+      ]
+    },
+    {
+      "file": "media",
+      "name": [
+        "生成ツール",
+        "Generative tools"
+      ]
+    },
+    {
+      "file": "agents",
+      "name": [
+        "AIエージェント",
+        "AI agents"
+      ]
+    },
+    {
+      "file": "ecosystem",
+      "name": [
+        "Jarvis系・ナレッジ・GitHub・周辺ツール",
+        "Jarvis-style, knowledge, GitHub and add-ons"
+      ]
+    },
+    {
+      "file": "adjacent",
+      "name": [
+        "関連",
+        "Related"
+      ]
+    }
+  ]
+}

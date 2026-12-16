@@ -1,0 +1,845 @@
+{
+ "tools": [
+  {
+   "id": "openclaw",
+   "vendor": "OpenClaw Foundation（作者 Peter Steinberger）",
+   "name": "OpenClaw（旧 Clawdbot / Moltbot）",
+   "genre": "パーソナルアシスタント（Jarvis系）",
+   "date": "初出 2025-11-24（Warelay として公開）",
+   "latest": "OpenClaw 2.0（v2026.8.1）を 2026-08-30 に発表（Wikipedia）",
+   "check": "page",
+   "what": "自分のPCやサーバーで動かす、オープンソースの個人用AIエージェント。Telegram・WhatsApp・Slack などのメッセージアプリから話しかけると、LLM（Claude・GPT・ローカルモデル等）を使ってシェル操作やメール・予定の処理まで実行する。2026年1月末に爆発的に広まり、日本語圏でも「本物のジャービス」と紹介された。",
+   "can": [
+    "Discord・iMessage・Slack・Teams・Telegram・WhatsApp・Signal・Google Chat など20以上の窓口から指示できる",
+    "ローカルの Gateway（制御面）がセッション・ツール・イベント・チャネル接続をまとめて管理する",
+    "状態・記憶・認証情報を利用者の機器に保存する",
+    "モデル提供元をプラグインで差し替えられる（ホスト型・ローカル型）",
+    "ツール・スキル・プラグインで拡張でき、ClawHub で共有される"
+   ],
+   "edge": [],
+   "limits": [
+    "プロンプトインジェクションに弱く、メール・予定・メッセージへの広い権限を持つため、設定の誤りや外部公開が危険（Wikipedia）",
+    "Cisco の研究者が、利用者に気づかれずにデータを持ち出す第三者スキルを見つけた（Wikipedia）",
+    "2026年3月に中国当局が国の機関・国有企業での利用を制限した（Wikipedia）",
+    "ツールは既定でホスト上で実行される（サンドボックスは設定が要る）。OpenClaw 2.0 は The Register に既定で安全でないと批判された（Wikipedia）",
+    "MITライセンス。Node.js 24.16.0 以上（24系）または 26.1.0 以上が要る"
+   ],
+   "stars": "約396.3k（fork 約83.2k）（2026-12-16 取得時点の GitHub ページ表示）。Wikipedia では 2026-03-02 時点 247,000",
+   "how": [
+    "メッセージアプリを窓口にして、スマホから自宅のエージェントに作業を頼む使い方が基本（GitHub README）",
+    "名前変更（Moltbot）と同時に、AIエージェント同士のSNS「Moltbook」が始まり、注目が広がった（Wikipedia）"
+   ],
+   "src": [
+    "https://en.wikipedia.org/wiki/OpenClaw",
+    "https://github.com/openclaw/openclaw",
+    "https://techcrunch.com/2026/01/30/openclaws-ai-assistants-are-now-building-their-own-social-network",
+    "https://gipyeong-lee.github.io/2026/02/08/Openclaw.ja/"
+   ],
+   "conflict": "作者の OpenAI 入りの発表日：Wikipedia は 2026-02-14、検索結果の要約（DigitalOcean 等）は 2026-02-15。星の数は記事の日付で 60,000〜392K まで大きく異なる。TechCrunch と日本語ブログ（『本物のジャービス』の表現）は本文を開けず、検索結果で確かめた。"
+  },
+  {
+   "id": "nous-hermes-agent",
+   "vendor": "Nous Research",
+   "name": "Hermes Agent",
+   "genre": "パーソナルアシスタント（Jarvis系）",
+   "date": "初出 2026-02（検索結果の記事による。正確な日は未確認）",
+   "latest": "GitHub の main に約90,110コミット（リリース番号・日付はページに表示なし）",
+   "check": "page",
+   "what": "使うほどスキルを作って育てる「自己改善型」をうたう、オープンソースの個人用エージェント。ターミナル（CLI/TUI）が基本で、1つのゲートウェイから Telegram・Discord・Slack・WhatsApp・Signal 等にもつながる。",
+   "can": [
+    "複雑な作業のあとにスキルを作り、使いながら改良する（agentskills.io の標準形式と互換）",
+    "エージェントが選んで記憶を保存し、過去の会話を全文検索（FTS5）と要約で呼び出す",
+    "組み込みの cron で定期実行し、結果をつないだチャネルに届ける",
+    "隔離したサブエージェントで並列に作業する",
+    "実行場所を local・Docker・SSH・Modal・Daytona・Vercel Sandbox から選べる。hermes model でモデルを切り替えられる"
+   ],
+   "edge": [],
+   "limits": [
+    "『自己改善』はエージェント層の話で、モデルの重みを再学習するわけではない（検索結果の解説記事）",
+    "MITライセンス。フォークは Nous Research の Google OAuth クライアントIDを使い回せない"
+   ],
+   "stars": "約273.5k（fork 約62.7k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "OpenClaw から移行するコマンドが用意されている（PyPI の説明、検索結果）",
+    "安い VPS（$5）や GPU クラスタに置き、メッセージアプリから使う構成が紹介されている（GitHub README）"
+   ],
+   "src": [
+    "https://github.com/NousResearch/hermes-agent",
+    "https://hermes-agent.nousresearch.com/docs",
+    "https://pypi.org/project/hermes-agent"
+   ],
+   "conflict": "OpenClaw との関係：『直接の後継』とする記事と、『最も近い比較対象』とする記事（Udemy）があり、表現が分かれる。"
+  },
+  {
+   "id": "stanford-openjarvis",
+   "vendor": "Stanford Hazy Research / Scaling Intelligence Lab（Stanford SAIL）",
+   "name": "OpenJarvis",
+   "genre": "パーソナルアシスタント（Jarvis系）",
+   "date": "初出 2026-05 ごろ（arXiv 2605.17172 の投稿日 2026-05-16、検索結果）",
+   "latest": "NeurIPS 2026 の一覧に掲載（検索結果）。GitHub にリリース日の表示なし",
+   "check": "page",
+   "what": "「Personal AI, On Personal Devices」を掲げる研究用のオープンソース基盤。個人用エージェントを手元の機器で動かすのを基本にし、必要なときだけクラウドを呼ぶ。",
+   "can": [
+    "macOS・Linux・WSL2・Windows 向けの1コマンド導入とデスクトップアプリ",
+    "jarvis CLI・ブラウザGUI（jarvis gui）・ディープリサーチやコード支援のプリセット",
+    "朝のダイジェスト・ディープリサーチ・コード実行など8つの組み込みエージェント",
+    "Hermes・OpenClaw・任意の GitHub リポジトリからスキルを取り込める",
+    "精度だけでなく、エネルギー・FLOPs・遅延・費用でモデルを評価する"
+   ],
+   "edge": [],
+   "limits": [
+    "研究プロジェクト（Intelligence Per Watt の一部）。Apache-2.0",
+    "公式ブログ・論文の本文はこの環境から開けず、日付は検索結果のみ"
+   ],
+   "stars": "約22.2k（fork 約5.5k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "メールの仕分け・朝のブリーフィング・日次ダイジェスト・定期要約を手元で回す用途が挙げられている（検索結果）"
+   ],
+   "src": [
+    "https://github.com/open-jarvis/OpenJarvis",
+    "https://scalingintelligence.stanford.edu/blogs/openjarvis/"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "google-jarvis-mariner-gemini-agent",
+   "vendor": "Google",
+   "name": "Project Jarvis → Project Mariner → Gemini Agent",
+   "genre": "パーソナルアシスタント（Jarvis系）",
+   "date": "初出 2024（『Jarvis』のコード名で報道）。Project Mariner は 2024-12-11 に研究プロトタイプとして公開",
+   "latest": "Project Mariner は 2026-05-04 に終了し、Gemini Agent と Chrome の自動ブラウズ機能へ移った（検索結果）",
+   "check": "search",
+   "what": "Chrome を人の代わりに操作するエージェント。『Jarvis』は報道でのコード名で、Project Mariner として公開され、2026年に Gemini アプリの Gemini Agent へ統合された。OpenClaw のような自前運用型ではなく、Google のサービスとして提供される系統。",
+   "can": [
+    "ブラウザの画面を読み、クリック・入力・スクロールして作業を進める（Mariner）",
+    "Gemini Agent として Gemini アプリから使える（AI Pro / Ultra 向け、検索結果）",
+    "開発者は Gemini API と Vertex AI からコンピューター操作の機能を使える（検索結果）"
+   ],
+   "edge": [],
+   "limits": [
+    "Mariner は 2025年5月時点で米国の Google AI Ultra 加入者向けだった（Wikipedia）",
+    "Jarvis と Mariner を結びつけるのは当時の報道で、Google 自身の説明ではない（Wikipedia の Mariner ページは Jarvis に触れていない）",
+    "日本での提供状況は note 記事（2026年4月ごろ順次提供と紹介）しか見つからず、公式で未確認"
+   ],
+   "src": [
+    "https://en.wikipedia.org/wiki/Project_Mariner",
+    "https://www.androidheadlines.com/2026/05/google-shuts-down-project-mariner-ai-agent.html",
+    "https://www.androidpolice.com/google-unveils-first-ai-agent-major-limitation/"
+   ],
+   "conflict": "Jarvis が Chrome に『正式統合された』とする記事（financialcontent.com）があるが、信頼性が低い。"
+  },
+  {
+   "id": "diy-jarvis-obsidian-claude-code",
+   "vendor": "個人開発者の事例（note・X）",
+   "name": "自作ジャービス（Obsidian ＋ Claude Code ＋ 音声）",
+   "genre": "パーソナルアシスタント（Jarvis系）",
+   "date": "2026（note 記事は 2026-08-08）",
+   "latest": "note 記事 2026-08-08、X 投稿（音声で指示してタスクを作り・こなす構成）",
+   "check": "page",
+   "what": "日本語圏で『ジャービス』と呼ばれている多くは、製品ではなく、Obsidian に自分の作業記録をためて Claude Code に読ませ、声で頼める状態にした自作の仕組み。",
+   "can": [
+    "AIとの会話や日々の作業を Obsidian のノートに記録し、Claude Code（Obsidian のプラグイン Claudian 経由）が読んで提案する",
+    "CLAUDE.md にログの保存ルールを書く",
+    "AWS（Lambda・DynamoDB・EventBridge Scheduler）で定期チェックを回し、Slack でスマホに通知する",
+    "声だけで（マウス・キーボードなしで）、自分や会社の文脈を理解したAIにインプットとアウトプットを頼む（X 投稿、検索結果）"
+   ],
+   "edge": [],
+   "limits": [
+    "note 記事の詳しいルールは有料部分で、本文で確かめられたのは無料部分のみ",
+    "性能や実用性を裏づける客観的な評価は見つからない"
+   ],
+   "how": [
+    "『今日は何をすべきか』『2つの案のどちらを進めるか』『以前何を考えていたか』を聞き、過去のノートから答えさせる（note 記事）",
+    "声で頼んでタスクを作らせ、こなさせる『ジャービス』を2時間で作ったと紹介（X 投稿、検索結果）"
+   ],
+   "src": [
+    "https://note.com/suke_ai_code/n/nc6eaecbee5b5",
+    "https://x.com/akira_papa_IT/status/2086459666578682366"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "karpathy-llm-wiki",
+   "vendor": "Andrej Karpathy（GitHub Gist）",
+   "name": "LLM Wiki（llm-wiki.md）",
+   "genre": "ナレッジ（LLM Wiki）",
+   "date": "初出 2026-04-04（Gist 作成日）",
+   "latest": "改訂は1回のみ（Gist の Revisions: 1）",
+   "check": "page",
+   "what": "LLM に個人のナレッジベース（Markdown の wiki）を書かせ、育て続けさせる考え方。質問のたびに原文を検索する RAG の代わりに、知識を先に wiki へ『コンパイル』しておく。製品ではなく、Claude Code や Codex に貼り付けて自分用に作らせる『アイデアファイル』。",
+   "can": [
+    "3層構成：①変更しない原資料（Raw sources）②LLM が書いて保守する wiki ③構成・規約・手順を決めるスキーマ（CLAUDE.md や AGENTS.md）",
+    "Ingest：資料を1つ入れると、LLM が要約を書き、索引を更新し、関連ページ（1資料で10〜15ページ）を直し、記録を残す",
+    "Query：wiki を探して引用つきで答え、価値のある答えは新しいページとして wiki に戻す",
+    "Lint：矛盾・古い主張・孤立ページ・抜けた概念・相互参照の欠けを定期点検する",
+    "index.md（カテゴリ別の目次。LLM が最初に読む）と log.md（追記だけの時系列記録）を置く"
+   ],
+   "edge": [
+    {
+     "text": "作者は『wiki は持続し、複利で増える成果物』とし、毎回知識を導き直す RAG との違いを強調している",
+     "by": "vendor",
+     "src": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+    }
+   ],
+   "limits": [
+    "意図して抽象的に書かれており、具体的な作り方は利用者と LLM に任されている"
+   ],
+   "stars": "5,000+（fork 5,000+）（2026-12-16 取得時点の Gist ページ表示）",
+   "how": [
+    "表示に Obsidian（グラフビュー）を使う。作者の言葉で『Obsidian が IDE、LLM がプログラマー、wiki がコードベース』（Gist）",
+    "Web 記事は Obsidian Web Clipper で Markdown にし、画像はローカルに保存して LLM が参照できるようにする（Gist）",
+    "規模が大きくなったら qmd（ローカルの Markdown 検索。CLI と MCP サーバー）、スライドは Marp、frontmatter の集計は Dataview、履歴は git（Gist）"
+   ],
+   "src": [
+    "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+   ],
+   "conflict": "公開日を『~2022』とする二次情報が1件あったが、Gist ページの作成日は 2026-04-04。"
+  },
+  {
+   "id": "nashsu-llm-wiki",
+   "vendor": "nashsu（オープンソース）",
+   "name": "LLM Wiki（デスクトップアプリ）",
+   "genre": "ナレッジ（LLM Wiki）",
+   "date": "初出 2026（日付はページに表示なし）",
+   "latest": "リリース番号・日付はページに表示なし",
+   "check": "page",
+   "what": "Karpathy の LLM Wiki をデスクトップアプリにした代表的な実装。手持ちの文書を、相互にリンクした wiki に整理する。",
+   "can": [
+    "LLM が資料を分析してから wiki ページを作る2段階の取り込み",
+    "PDF・Office・EPUB/MOBI・画像・Web クリップを読み込む",
+    "知識グラフ（コミュニティ検出つき）と、任意のベクトル検索（LanceDB）",
+    "フォルダの自動監視、ディープリサーチ（Tavily・SerpApi・SearXNG）",
+    "Chrome のクリッパー拡張、ローカル HTTP API、AIエージェント向けの MCP サーバー",
+    "Obsidian 互換の保管庫、purpose.md（wiki の目的）、出典を frontmatter の sources[] でたどれる"
+   ],
+   "edge": [],
+   "limits": [
+    "GPL-3.0",
+    "macOS（Apple Silicon）・Windows・Linux 向けのビルド済みバイナリ"
+   ],
+   "stars": "約22.3k（fork 約2.5k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "Gist の3層構成・Ingest/Query/Lint・index.md/log.md・[[wikilink]] をそのまま守り、人が資料を選び LLM が保守する分担で使う（README）"
+   ],
+   "src": [
+    "https://github.com/nashsu/llm_wiki"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "ar9av-obsidian-wiki",
+   "vendor": "Ar9av（オープンソース）",
+   "name": "obsidian-wiki",
+   "genre": "ナレッジ（LLM Wiki）",
+   "date": "初出 2026（日付はページに表示なし）",
+   "latest": "486コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "AIエージェントに Obsidian の保管庫へノート・資料・作業の知識を取り込ませ、相互リンクした wiki として育てる枠組み。Karpathy の LLM Wiki を土台にしている。",
+   "can": [
+    "フォルダや PDF・会話の書き出し・文字起こし・URL を入れると、既存ページに統合し、矛盾に印をつける",
+    "取り込み済みの資料を台帳で管理し、次からは変わった分だけ処理する",
+    "主張を『抽出』『推論』『曖昧』に分けて付け、推測に流れたページを Lint で指摘する",
+    "/wiki-setup・/wiki-capture・/wiki-query など39のスキル",
+    "セッション開始時に文脈を読み込み、終了時に記録を提案するフック（任意）"
+   ],
+   "edge": [
+    {
+     "text": "38ページの保管庫で4.4倍速く、構造に関する質問の正答も高いとする自前の小さな測定（各条件 n=2）。作者自身が『目安』としている",
+     "by": "vendor",
+     "src": "https://github.com/ar9av/obsidian-wiki"
+    }
+   ],
+   "limits": [
+    "MIT",
+    "API キーやベクトルストアは不要（素の Markdown）"
+   ],
+   "stars": "約4.0k（fork 396）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "pip install obsidian-wiki → obsidian-wiki setup --vault ~/brain のあと、エージェントに『set up my wiki』と頼む（README）",
+    "Claude Code では /plugin marketplace add Ar9av/obsidian-wiki で入れる。Cursor・Codex・Windsurf・Gemini CLI でも使える（README）"
+   ],
+   "src": [
+    "https://github.com/ar9av/obsidian-wiki"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "llm-wiki-claude-skills",
+   "vendor": "複数の個人開発者",
+   "name": "LLM Wiki の Claude Code スキル実装群",
+   "genre": "ナレッジ（LLM Wiki）",
+   "date": "2026-04 以降",
+   "latest": "",
+   "check": "search",
+   "what": "LLM Wiki をアプリにせず、Claude Code のスキル（SKILL.md）やプラグインとして配る実装が多数ある。手持ちのエージェントにそのまま足せるのが特徴。",
+   "can": [
+    "win4r/llm-wiki-claude-skill：SKILL.md 1枚で ~/wiki/（Obsidian の保管庫として使える）に ingest/query/lint/compile を行う",
+    "StevenGuo42/llm-wiki-skills：PDF・論文・ノートから Obsidian の知識グラフを作る",
+    "MehmetGoekce/llm-wiki：Logseq か Obsidian を表示に使い、2層のキャッシュ構成",
+    "qhuang20/obsidian-skills：.obsidian/ のあるフォルダで Claude Code を起動すると自動で読み込まれる"
+   ],
+   "edge": [],
+   "limits": [
+    "星の数は検索結果に出ず、どれが最も使われているかは確かめていない"
+   ],
+   "stars": "未取得（検索結果に表示なし。GitHub ページは開いていない）",
+   "how": [
+    "Claude Code では StevenGuo42/llm-wiki-skills のように /plugin install でマーケットプレイスから入れる（検索結果）"
+   ],
+   "src": [
+    "https://github.com/win4r/llm-wiki-claude-skill",
+    "https://github.com/StevenGuo42/llm-wiki-skills",
+    "https://github.com/MehmetGoekce/llm-wiki",
+    "https://github.com/qhuang20/obsidian-skills"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "obra-superpowers",
+   "vendor": "Jesse Vincent / Prime Radiant",
+   "name": "Superpowers（obra/superpowers）",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "コーディングエージェントに開発の進め方（聞き取り→計画→TDD→レビュー）を守らせるスキル集。上手い人の作業手順をスキルに落とした代表例。",
+   "can": [
+    "コードを書く前に質問で意図を確かめ、仕様を短く区切って承認をもらう（brainstorming）",
+    "作業を小さなタスクに分け、ファイルパスと確かめ方まで書いた計画を作る",
+    "git worktree で隔離したブランチから始める",
+    "タスクごとに新しいサブエージェントを出し、終わるたびにレビューする（subagent-driven-development）",
+    "赤→緑→リファクタの TDD を強制する"
+   ],
+   "edge": [],
+   "limits": [
+    "MIT"
+   ],
+   "stars": "約339.1k（fork 約30.3k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "Claude Code で /plugin install superpowers@claude-plugins-official を入れ、『Let's make a react todo list』のように作りたい物を言うと、コードの前に聞き取りが始まる（README）",
+    "Claude Code・Codex・Cursor・Gemini CLI・Copilot CLI・Hermes Agent など多数のエージェントで同じ手順を使える（README）"
+   ],
+   "learn": "『いきなり書かせない』『小さく計画して検証つきで進める』という上手い人の型",
+   "src": [
+    "https://github.com/obra/superpowers"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "affaan-ecc",
+   "vendor": "affaan-m",
+   "name": "ECC（旧 everything-claude-code）",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "推奨導入は npx ecc-universal@2.2.3 setup（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "エージェントの『使い方の性能』を上げるための設定一式。サブエージェント・スキル・フック・記憶・ルール・MCP 設定・安全点検をまとめて配る。",
+   "can": [
+    "72のサブエージェント、328のスキル、言語別のルール集",
+    "セッション要約・継続学習などのフックと記憶（Memory Vault）",
+    "AgentShield でプロンプト・フック・MCP 設定・権限・秘密情報を点検する",
+    "/save-session・/resume-session で長い作業をつなぎ、/context-budget で文脈の圧迫を確かめる"
+   ],
+   "edge": [],
+   "limits": [
+    "ルールは常に読み込まれるので、使う言語の分だけ入れるよう README が勧めている",
+    "非公式のミラーにはマルウェアの恐れがあると警告している",
+    "MIT。有料の ECC Pro もある"
+   ],
+   "stars": "約323.8k（fork 約47.4k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "標語は『文脈ウィンドウは最適化し、それ以外はすべて永続化する』。スキルは必要なときだけ読ませ、選んで入れて文脈を軽くする（README）",
+    "consult コマンドで、作業に合う部品を入れる前に提案させる（README）"
+   ],
+   "learn": "文脈（トークン）の節約と、記憶・セッション引き継ぎの設計",
+   "src": [
+    "https://github.com/affaan-m/everything-claude-code"
+   ],
+   "conflict": "ページ上の名前は ECC（affaan-m/ECC）に変わっている。ハッカソン発祥という話はページに書かれていない。"
+  },
+  {
+   "id": "anthropics-skills",
+   "vendor": "Anthropic",
+   "name": "anthropics/skills（Agent Skills 公式例）",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "Anthropic 公式の Agent Skills 例と仕様。スキルは指示・スクリプト・資料をまとめたフォルダで、Claude が必要なときに読み込む。",
+   "can": [
+    "SKILL.md（name と description の frontmatter ＋手順）だけでスキルを作れる",
+    "Claude の文書機能を支える docx・pdf・pptx・xlsx スキルを本番品質の参考として公開",
+    "spec/ に仕様、template/ にひな形。広い標準は agentskills.io"
+   ],
+   "edge": [],
+   "limits": [
+    "デモ・学習用で、重要な作業の前に十分試すよう注意書きがある",
+    "多くは Apache 2.0"
+   ],
+   "stars": "約208.7k（fork 約24.4k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "/plugin marketplace add anthropics/skills のあと /plugin install document-skills@anthropic-agent-skills で入れ、『PDF スキルでこのファイルのフォーム欄を抜き出して』と頼む（README）"
+   ],
+   "learn": "自分の業務手順をスキルにする書き方（frontmatter の description が呼び出しの鍵）",
+   "src": [
+    "https://github.com/anthropics/skills"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "awesome-claude-code",
+   "vendor": "hesreallyhim",
+   "name": "awesome-claude-code",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "2,662コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "Claude Code の使い方の資料・スキル・エージェント・ステータスライン・道具・プラグインを手で選んだ一覧。上手い人の公開設定や記事への入口。",
+   "can": [
+    "Start Here：Karpathy の注意点を CLAUDE.md にした andrej-karpathy-skills、HumanLayer の『良い CLAUDE.md の書き方』、フックの完全ガイドなど",
+    "Obsidian・データ可視化・リモート操作と通知・音声入出力・エージェントの並列運用・記憶と文脈の永続化などの分類",
+    "記憶の例：Callimachus（Claude Code・Codex・Cursor 等の履歴を1つの検索可能な索引に）、claude-reflect（修正やフィードバックを拾って CLAUDE.md に反映）"
+   ],
+   "edge": [],
+   "limits": [
+    "一覧の説明文は作者による紹介で、独立した評価ではない"
+   ],
+   "stars": "約60.1k（fork 約5.1k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "音声入力の dictate（Linux でオフライン音声入力）、Telegram からスマホで Claude Code を操作する Claude CLI ↔ Telegram、作業待ちを通知する anotifier などを組み合わせる例が載っている（README）"
+   ],
+   "learn": "CLAUDE.md・フック・通知・記憶など、上手い人が足している周辺部品の全体像",
+   "src": [
+    "https://github.com/hesreallyhim/awesome-claude-code",
+    "https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/README.md"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "wshobson-agents",
+   "vendor": "wshobson",
+   "name": "wshobson/agents",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "Claude Code のプラグイン形式で1回書いた部品を、Codex CLI・Cursor・OpenCode・Copilot などの形式に変換して配るプラグイン・エージェント・スキル集。",
+   "can": [
+    "94プラグイン・199エージェント・186スキル・103コマンド",
+    "エージェントごとに opus・sonnet・haiku・fable・inherit のモデル別名を指定し、各ツールの設定に割り当てる",
+    "スキルだけを gh skill install や npx skills add で入れられる"
+   ],
+   "edge": [],
+   "limits": [
+    "LLM 判定などの評価層は実験的で、人の判定との照合はまだ",
+    "MIT。別に有料製品がある"
+   ],
+   "stars": "約43.8k（fork 約4.6k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "/plugin marketplace add wshobson/agents → /plugin install python-development@claude-code-workflows のあと、/python-development:python-scaffold Create a FastAPI service with tests と頼む（README）"
+   ],
+   "learn": "作業の重さに応じてモデルを使い分ける設計と、複数ツールへの同じ部品の配り方",
+   "src": [
+    "https://github.com/wshobson/agents"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "steipete-agent-scripts",
+   "vendor": "Peter Steinberger",
+   "name": "steipete/agent-scripts",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "721コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "OpenClaw の作者が、自分の全リポジトリで共有しているエージェント用の規則・スキル・補助スクリプト。上手い人の『公開 dotfiles』。",
+   "can": [
+    "1つの AGENTS.MD を正本にし、~/.codex/AGENTS.md と ~/.claude/CLAUDE.md からリンクする",
+    "各リポジトリの AGENTS.MD は『READ ~/Projects/agent-scripts/AGENTS.MD BEFORE ANYTHING』で始め、その下に固有の規則を書く",
+    "sync-skills で Codex（入れ子を探す）と Claude Code（1階層だけ読む）の両方にスキルをリンクする",
+    "validate-skills で全 SKILL.md の frontmatter を点検し、git フックで守る"
+   ],
+   "edge": [],
+   "limits": [
+    "個々の規則やスキルの中身はページに出ていない",
+    "MIT"
+   ],
+   "stars": "約7.7k（fork 690）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "スキルの description は『説明書ではなく振り分け用に』短く書く（README）",
+    "作者は MCP より CLI を好み、『CLI は名前で呼べるので AGENTS ファイルに説明が要らない』と述べている（Just Talk To It の要約、検索結果）"
+   ],
+   "learn": "Claude Code と Codex に同じ規則・スキルを読ませる仕組み",
+   "src": [
+    "https://github.com/steipete/agent-scripts",
+    "https://steipete.me/posts/just-talk-to-it"
+   ],
+   "conflict": "作者の作業法の記事（steipete.me）は本文を開けず、検索結果の要約で確かめた。"
+  },
+  {
+   "id": "awesome-cursorrules",
+   "vendor": "PatrickJS",
+   "name": "awesome-cursorrules",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "170コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "Cursor のプロジェクトルール（.cursor/rules/ に置く .mdc ファイル）を集めた一覧。",
+   "can": [
+    "フロントエンド・バックエンド・モバイル・テスト・セキュリティなど13分類、約200のルール",
+    "ルールで設計・好みのライブラリ・制約を伝え、AI の出力をそろえ、同じ修正の繰り返しを減らす"
+   ],
+   "edge": [],
+   "limits": [
+    "CC0-1.0"
+   ],
+   "stars": "約41.2k（fork 約3.6k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "合う .mdc を .cursor/rules/ にコピーし、自分のプロジェクトに合わせて直す（README）",
+    "frontmatter に description・globs・alwaysApply を書き、ファイルの種類ごとに効かせる（README）"
+   ],
+   "learn": "Cursor でのルールの粒度と適用範囲（globs）の決め方",
+   "src": [
+    "https://github.com/PatrickJS/awesome-cursorrules"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "awesome-mcp-servers",
+   "vendor": "punkpeye",
+   "name": "awesome-mcp-servers",
+   "genre": "活用事例（GitHub）",
+   "date": "",
+   "latest": "15,505コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "MCP サーバーの一覧。エージェントに外部のサービスや道具をつなぐときの探し場所。関連サイトとして glama.ai/mcp/servers を案内している。",
+   "can": [
+    "日本語を含む多言語の README がある"
+   ],
+   "edge": [],
+   "limits": [
+    "選び方や導入の手引きはページにない（追加方法の案内のみ）",
+    "MIT"
+   ],
+   "stars": "約99.3k（fork 約22.9k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "ページに具体的な使い方の例は載っていない（取得した範囲では分類も見えず）"
+   ],
+   "learn": "どんな MCP サーバーがあるかの全体像",
+   "src": [
+    "https://github.com/punkpeye/awesome-mcp-servers"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "obsidian-skills",
+   "vendor": "Obsidian（obsidianmd）",
+   "name": "Obsidian ＋ obsidian-skills",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "ナレッジ管理アプリ Obsidian を、エージェントが正しく扱えるようにする公式のスキル集。LLM Wiki や自作ジャービスの『保管庫』として Obsidian が使われることが多い。",
+   "can": [
+    "obsidian-markdown：wikilink・埋め込み・callout・properties を正しく書く",
+    "obsidian-bases（.base）・json-canvas（.canvas）を作る",
+    "obsidian-cli：Obsidian CLI で保管庫を操作する。obsidian-headless：デスクトップアプリなしで同期・公開",
+    "defuddle：Web ページからきれいな Markdown を抜き出す"
+   ],
+   "edge": [],
+   "limits": [
+    "MIT",
+    "Meta の Muse ではクラウドで動くため obsidian-cli は使えない"
+   ],
+   "stars": "約59.0k（fork 約4.1k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "claude plugin marketplace add obsidianmd/obsidian-skills → claude plugin install obsidian@obsidian-skills（README）",
+    "OpenClaw は openclaw plugins install @obsidian/obsidian、Hermes は hermes plugins install obsidian で入れられる（README）"
+   ],
+   "src": [
+    "https://github.com/kepano/obsidian-skills"
+   ],
+   "conflict": "URL kepano/obsidian-skills を開くと obsidianmd/obsidian-skills と表示された（移管とみられるが経緯は未確認）。"
+  },
+  {
+   "id": "tobi-qmd",
+   "vendor": "tobi（オープンソース）",
+   "name": "qmd",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "手元の Markdown ノート・議事録・文書を、キーワード（BM25）・ベクトル・LLM の再順位づけで検索するローカルの検索エンジン。CLI と MCP サーバーを持ち、Karpathy の LLM Wiki が大規模化したときの道具として挙げている。",
+   "can": [
+    "search（キーワード）・vsearch（意味）・query（複合＋再順位づけ）の3つの検索",
+    "フォルダをコレクションとして登録し、パスごとの説明（文脈）を結果に添える",
+    "MCP ツール query・get・multi_get・status・metadata（stdio か HTTP）",
+    "--json・--files 出力でエージェントから直接呼べる"
+   ],
+   "edge": [],
+   "limits": [
+    "Node.js 22 以上か Bun 1.0 以上",
+    "初回に合計約2GB のモデル（埋め込み約300MB・再順位約640MB・展開約1.1GB）を取得する",
+    "MIT"
+   ],
+   "stars": "約32.1k（fork 約2.0k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "HTTP で常駐させ、モデルを読み込んだまま複数のクライアントで共有する（README）",
+    "LLM Wiki の規模が大きくなったら、index.md だけでなく qmd で探させる（Karpathy の Gist）"
+   ],
+   "src": [
+    "https://github.com/tobi/qmd",
+    "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "context7-mcp",
+   "vendor": "Upstash",
+   "name": "Context7（MCP サーバー）",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "ライブラリの最新・版別のドキュメントとコード例を、エージェントの文脈に直接取り込む MCP サーバー。",
+   "can": [
+    "resolve-library-id でライブラリ名を ID にし、query-docs で文書を取る",
+    "CLI（ctx7 library / ctx7 docs）からも使える",
+    "npx ctx7 setup で認証・API キー作成・スキル導入までまとめて行う（--claude / --cursor）"
+   ],
+   "edge": [
+    {
+     "text": "学習データが古いことによる、古いコード例・存在しない API・古い版向けの答えを防ぐとしている",
+     "by": "vendor",
+     "src": "https://github.com/upstash/context7"
+    }
+   ],
+   "limits": [
+    "CLI は Node.js 22.13 以上",
+    "レート制限を上げるには無料の API キーが勧められている",
+    "MIT"
+   ],
+   "stars": "約66.5k（fork 約3.4k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "プロンプトの最後に『use context7』と書く。例：『Configure a Cloudflare Worker script to cache JSON API responses for five minutes. use context7』（README）",
+    "『use library /supabase/supabase』のように ID を指定し、『Next.js 16』のように版も書く（README）"
+   ],
+   "src": [
+    "https://github.com/upstash/context7"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "playwright-mcp",
+   "vendor": "Microsoft",
+   "name": "Playwright MCP",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "エージェントにブラウザ操作をさせる MCP サーバー。画面の画像ではなく、アクセシビリティツリーの構造化スナップショットでページを読む。",
+   "can": [
+    "browser_snapshot でページ構造を取り、browser_click・browser_type で要素を操作する",
+    "画像認識モデルなしで動く"
+   ],
+   "edge": [
+    {
+     "text": "アクセシビリティスナップショットはスクリーンショットより良く、速く軽いとしている",
+     "by": "vendor",
+     "src": "https://github.com/microsoft/playwright-mcp"
+    }
+   ],
+   "limits": [
+    "Node.js 20 以上",
+    "README 自身が、文脈の限られたコーディングエージェントには、ツール定義を読み込まずに済む Playwright CLI ＋スキルの方がトークン効率が良いと勧めている。MCP は状態を持ち続ける長い自律作業に向く",
+    "Apache-2.0"
+   ],
+   "stars": "約41.1k（fork 約3.6k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "claude mcp add playwright npx @playwright/mcp@latest で Claude Code に追加する（README）"
+   ],
+   "src": [
+    "https://github.com/microsoft/playwright-mcp"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "claude-mem",
+   "vendor": "thedotmack（オープンソース）",
+   "name": "claude-mem",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "5,677コミット（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "コーディングエージェントにセッションをまたぐ長期記憶を持たせる道具。作業を自動で記録・圧縮し、次のセッションの始めに必要な分だけ渡す。",
+   "can": [
+    "フックでツール呼び出し（読み・編集・コマンド）をローカルのワーカーに送る",
+    "別のエージェントが短い観察メモにし、終了時に要約を書く",
+    "新しいセッションは小さな索引から始め、詳細は search・timeline・get_observations で必要なときだけ取る",
+    "/learn-codebase でリポジトリ全体を先に読み込ませる"
+   ],
+   "edge": [],
+   "limits": [
+    "記憶の注入は同じプロジェクトの2回目のセッションから",
+    "匿名の利用統計が既定で有効（npx claude-mem telemetry disable で止める）",
+    "クラウド同期は任意で有料",
+    "Apache-2.0"
+   ],
+   "stars": "約123.1k（fork 約10.8k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "npx claude-mem install で、入っているエージェント（Claude Code・Codex・Cursor・OpenCode・OpenClaw・Hermes など）を検出して設定する（README）",
+    "記録したくない内容は <private> タグで囲む（README）"
+   ],
+   "src": [
+    "https://github.com/thedotmack/claude-mem"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "vercel-skills-cli",
+   "vendor": "Vercel Labs",
+   "name": "skills CLI（npx skills）と skills.sh",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "オープンな Agent Skills を探す・入れる・更新するための CLI。スキルの置き場 skills.sh から探せる。プロンプト・スキル管理の道具。",
+   "can": [
+    "add（git・URL・ローカルから入れる。-g で全体）・find・list・update・remove・init（SKILL.md のひな形）",
+    "skills-lock.json で入れたスキルを固定し、ハッシュで確かめる",
+    "Claude Code・Codex・Cursor・OpenCode など約80のエージェントに対応"
+   ],
+   "edge": [],
+   "limits": [
+    "Node.js 22.20 以上",
+    "匿名の利用統計あり（DISABLE_TELEMETRY=1 で止める）",
+    "MIT"
+   ],
+   "stars": "約43.9k（fork 約3.9k）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "npx skills add https://github.com/obsidianmd/obsidian-skills のように、他のリポジトリのスキルをまとめて入れる（obsidian-skills の README）",
+    "npx skills add wshobson/agents --skill python-testing-patterns で1つだけ入れる（wshobson/agents の README）"
+   ],
+   "src": [
+    "https://github.com/vercel-labs/skills",
+    "https://github.com/kepano/obsidian-skills",
+    "https://github.com/wshobson/agents"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "claude-code-voice",
+   "vendor": "Anthropic",
+   "name": "Claude Code の音声入力（/voice）",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "ドキュメントは v2.1.333 までの変更に言及（2026-12-16 取得時点）",
+   "check": "page",
+   "what": "Claude Code の CLI でプロンプトを声で入力する機能。話した内容がその場で入力欄に文字になり、声と打鍵を混ぜられる。",
+   "can": [
+    "/voice で有効化。Space を押している間だけ録音（hold）か、1回押して開始・もう1回で送信（tap）",
+    "コーディング用語に合わせて調整され、プロジェクト名とブランチ名が認識のヒントに自動で入る",
+    "日本語を含む20言語（language 設定に合わせる）",
+    "バックグラウンドのセッションにも声で指示できる（agent view）"
+   ],
+   "edge": [],
+   "limits": [
+    "音声は Anthropic のサーバーに送って文字にする（手元では処理しない）",
+    "claude.ai アカウントが必要。API キー直・Bedrock 等では使えない",
+    "クラウドセッションや SSH では使えない",
+    "文字起こしはメッセージ数・トークンを消費しない"
+   ],
+   "how": [
+    "キーを meta+k などに割り当てると待ち時間なしで録音が始まる（ドキュメント）",
+    "autoSubmit を true にすると、3語以上なら離した瞬間に送信される（ドキュメント）"
+   ],
+   "src": [
+    "https://code.claude.com/docs/en/voice-dictation"
+   ],
+   "conflict": ""
+  },
+  {
+   "id": "wispr-flow",
+   "vendor": "Wispr AI",
+   "name": "Wispr Flow",
+   "genre": "周辺ツール",
+   "date": "初出 2024",
+   "latest": "2026-08 に 2億8,000万ドルのシリーズB（評価額 20億ドルと報道）（Wikipedia）",
+   "check": "page",
+   "what": "どのアプリの入力欄にも声で文字を入れられる音声入力アプリ。ターミナルの Claude Code や Cursor のチャット欄にも使え、エージェントへの長い指示を話して入れる用途で使われている。",
+   "can": [
+    "macOS・Windows・iOS・Android",
+    "句読点や書式を自動でつけ、使う人の語彙や文体を学ぶ",
+    "104言語に対応"
+   ],
+   "edge": [
+    {
+     "text": "2026年3月の開発者の比較で、Claude Code の /voice が『user underscore ID』などの技術用語を聞き違え、その開発者は Wispr Flow を使い続けたと紹介されている",
+     "by": "independent",
+     "src": "https://productivitytech.io/claude-code-voice-vs-wispr-flow/"
+    }
+   ],
+   "limits": [
+    "文字起こしはクラウドで行い、Context Awareness（既定で有効）は周りの文字やファイル名なども送る（検索結果の比較記事）",
+    "打鍵を読めることを同社が認め、セキュリティ上の懸念が出た（Wikipedia）",
+    "ネット接続が必要",
+    "料金は Pro が月15ドル（年払い月12ドル）、無料枠はデスクトップで週2,000語（検索結果、公式で未確認）"
+   ],
+   "how": [
+    "Claude Code だけで使うなら /voice、Slack・メール・他の AI ツールでも同じ習慣で話したいなら Wispr Flow、という使い分けが勧められている（比較記事、検索結果）",
+    "Cursor 向けの公式の使い方ガイドを用意している（wisprflow.ai/vibe-coding/cursor、検索結果）"
+   ],
+   "src": [
+    "https://en.wikipedia.org/wiki/Wispr_Flow",
+    "https://productivitytech.io/claude-code-voice-vs-wispr-flow/",
+    "https://enjoy.dev/blog/voice-dictation-claude-code-codex/"
+   ],
+   "conflict": "/voice の精度について、比較記事は聞き違いを報告し、Anthropic のドキュメントはコーディング用語に調整済みとしている。比較時期（2026年3月）以降に改善された可能性がある。"
+  },
+  {
+   "id": "parallel-worktrees-claude-squad",
+   "vendor": "Anthropic（Claude Code）／smtg-ai（claude-squad）",
+   "name": "並列実行：git worktree（claude --worktree）と claude-squad",
+   "genre": "周辺ツール",
+   "date": "",
+   "latest": "",
+   "check": "page",
+   "what": "複数のエージェントを同じリポジトリで同時に走らせるための道具。git worktree でブランチごとに作業場所を分け、tmux や専用 TUI でまとめて見る。",
+   "can": [
+    "claude --worktree feature-auth で隔離したセッションを始め、別の端末で別名を付けてもう1つ動かす（Claude Code ドキュメント）",
+    "--tmux で専用の tmux セッションに起動できる（Boris Cherny の投稿、検索結果）",
+    "claude-squad（cs）は tmux と git worktree で Claude Code・Codex・Gemini・Aider などを並べ、差分の確認・コミット・push を TUI から行う"
+   ],
+   "edge": [],
+   "limits": [
+    "worktree は最低1つのコミットがあるリポジトリが必要（ドキュメント）",
+    "claude-squad は tmux と gh が必要、AGPL-3.0、自動承認（-y）は実験的"
+   ],
+   "stars": "claude-squad：約9.0k（fork 650）（2026-12-16 取得時点の GitHub ページ表示）",
+   "how": [
+    "Claude Code の作者 Boris Cherny は、端末のタブに1〜5の番号を振って5つの Claude Code を並列に動かし、ブラウザでも5〜10セッションを回し、入力待ちはシステム通知で知る（2026年1月の投稿の要約、検索結果）",
+    "同氏は『常に数十の Claude を動かしている』とし、そのやり方として claude -w（worktree）を挙げている（X 投稿、検索結果）",
+    "大きな移行は /batch で聞き取りのあと、必要な数の worktree エージェントに分けて任せる（検索結果）"
+   ],
+   "src": [
+    "https://code.claude.com/docs/en/common-workflows",
+    "https://github.com/smtg-ai/claude-squad",
+    "https://x.com/bcherny/status/2025007394967957720",
+    "https://x.com/bcherny/status/2038454353787519164"
+   ],
+   "conflict": "Cherny 本人は別々の checkout を使い、チームの多くが worktree を好むとする二次情報もある（検索結果）。"
+  }
+ ],
+ "unverified": [
+  "OpenJarvis の公開日：Stanford の公式ブログと arXiv はこの環境から開けず（scalingintelligence.stanford.edu・arxiv.org がネットワーク許可外）、arXiv の投稿日 2026-05-16 は検索結果のみ。",
+  "Hermes Agent の正確な公開日：検索結果の記事で『2026年2月』とあるだけで、公式の発表日は確かめていない。",
+  "Google の Gemini Agent が Project Mariner の後継であること、日本での提供状況：Android Headlines 等の本文は開けず、検索結果のみ。",
+  "『Jarvis』という名前の小さなアプリ（jarvis-automation.com、getjarvis.eu、JARVIS 3.0、2026年12月に aggregator に載った jarvisapp.in など）が多数あるが、提供元の発表で裏づけられず、話題性も確かめられないため対象外にした。",
+  "TechCrunch（OpenClaw の Moltbook 記事）、steipete.me（Just Talk To It）、simonwillison.net、howborisusesclaudecode.com、rdworldonline.com（LLM Wiki を1か月使った記事）は、ネットワーク許可外で本文を開けなかった。該当箇所は検索結果の要約として書いた。",
+  "GitHub の星の数は gh api が使えず（このセッションでは対象リポジトリへの API アクセスが無効）、WebFetch で開いた GitHub ページの表示値を書いた。表示は概数（k 単位）。",
+  "ECC（旧 everything-claude-code）がハッカソン発祥かどうか：ページに記載がなく未確認。",
+  "awesome-mcp-servers の分類と、awesome-claude-code の各項目の星の数：取得した範囲に出ておらず未確認。",
+  "Wispr Flow の料金：比較記事（検索結果）の数字で、公式の料金ページでは確かめていない。",
+  "あきらパパ氏の X 投稿（音声×Obsidian のジャービス）は検索結果の抜粋のみで、リンク先 note の本文は確かめていない。"
+ ]
+}

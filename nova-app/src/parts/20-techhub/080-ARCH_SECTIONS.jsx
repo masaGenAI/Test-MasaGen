@@ -500,7 +500,10 @@ const TABS = [
   { id: "fs_craft", k: "tab_fs_craft" },
   { id: "fs_library", k: "tab_fs_library" },
   { id: "fs_refresh", k: "tab_fs_refresh" },
-  { id: "fs_collection", k: "tab_fs_collection" }
+  { id: "fs_collection", k: "tab_fs_collection" },
+  { id: "aitools", k: "tab_aitools" },
+  { id: "aiagents", k: "tab_aiagents" },
+  { id: "airelated", k: "tab_airelated" }
 ];
 // ============ AIアーキテクト道場（役割/スキル/設計/学習/ユースケース/演習/思考/業界別） ============
 const ARCH_SECTIONS = [

@@ -1,0 +1,1348 @@
+{
+ "openai-gpt": [
+  {
+   "t": "商談後のお礼メールと会議メモの整理",
+   "how": "商談後のお礼メールの下書き、長い資料の要点整理、会議メモからの担当と期限の整理を依頼する。事実（料金・日付）は人が確認する。",
+   "who": "デジハク",
+   "platform": "Web",
+   "url": "https://biz.digital-hacks.jp/column/chatgpt-how-to-use/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "仕事を決めてからモデルを選ぶ",
+   "how": "指示に成果物と完成条件を含め、仕事に合うモデルを選ぶ流れで使う。",
+   "who": "AI活用ナビ",
+   "platform": "Web",
+   "url": "https://ai.l-labo.jp/articles/gpt-6-how-to-use-guide",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "画面をまたぐ定型作業をPC操作で任せる",
+   "how": "フォーム入力や表計算のデータ整形など定型作業から小さく試して導入する。",
+   "who": "sei-san-sei.com",
+   "platform": "Web",
+   "url": "https://www.sei-san-sei.com/blog/blog-0525.html",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "anthropic-claude": [
+  {
+   "t": "重い仕事を丸ごと任せるプロンプト設計",
+   "how": "手順を細かく書かず、目的・完了条件・制約・やらないことを渡す。頼んだ範囲以外は変更しない境界線を引く。",
+   "who": "willb-inc",
+   "platform": "Web",
+   "url": "https://willb-inc.com/blog/claude-fable-5-prompt-guide/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Fable 5の活用事例と注意点",
+   "how": "大量資料の重複洗い出しと統合案、資料化、分析、設計レビューなどに使う実例をまとめている。",
+   "who": "かりん＠生成AI活用術",
+   "platform": "note",
+   "url": "https://note.com/aikatsuyou_karin/n/nbdb08faf9ab8",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "確認したことだけ報告させる指定",
+   "how": "元に戻せない操作の前は確認させ、確認できていないことはそう報告させる。最後のテスト・レビューは人が持つ。",
+   "who": "nttdushijima（Zenn）",
+   "platform": "Web",
+   "url": "https://zenn.dev/nttdushijima/articles/c6f32d0369d87b",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-gemini": [
+  {
+   "t": "Deep Researchと添付資料から提案書の骨子を作る",
+   "how": "Deep Researchの結果と添付資料をもとに骨子を作り、Canvasでインフォグラフィックを生成する3ステップ。",
+   "who": "根本拓也@IT会社社長",
+   "platform": "note",
+   "url": "https://note.com/nemoto_itceo/n/n496e1a8c99f5",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Neonで資料を横断分析・写真から表を作る",
+   "how": "決算PDFと財務スプレッドシートを同時に読ませて整合性を確認する。手書き家計簿を撮影して表にする。軽いモデルで試し、浅ければNeonに切り替える。",
+   "who": "ルーティンラボ",
+   "platform": "Web",
+   "url": "https://rutinelabo.com/gemini-4-neon/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "長文業務は複数ステップをまとめて指示",
+   "how": "事業計画書や調査レポートなど長文は、検索意図の分析、見出し構成、本文と段階を一つの指示に入れる。",
+   "who": "ペンギンのAI研究室",
+   "platform": "Web",
+   "url": "https://penguinai777.hatenablog.com/entry/2026/10/05/160909",
+   "date": "2026-10-05",
+   "check": "search"
+  }
+ ],
+ "meta-muse": [
+  {
+   "t": "Muse Wonderをリサーチで使うときは他AIのレビューと併用",
+   "how": "リサーチは他のAIにレビューさせ、動画生成ではトークン設計を考え、Googleドライブ経由で他のAIと連携する。",
+   "who": "佐藤源彦@MBBS",
+   "platform": "note",
+   "url": "https://note.com/mbbs/n/n4d02fa7e57c0",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Muse Wonderのモデル呼び出しと出力上限",
+   "how": "APIではモデルIDにmuse-wonder-1.0を指定する。思考を分けるモードがないためmax_tokensを多めに取る。",
+   "who": "ルーティンラボ",
+   "platform": "Web",
+   "url": "https://rutinelabo.com/muse-wonder/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "中小企業の補助金書類・見積比較",
+   "how": "補助金申請の書類の洗い出しと段取り、複数見積もりの比較表作成に使う想定。",
+   "who": "aka-link",
+   "platform": "Web",
+   "url": "https://aka-link.net/meta-muse-wonder-ai-agent-sme/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "openai-skydive": [
+  {
+   "t": "画面を見せて声で操作を案内・代行させる",
+   "how": "Macのサイドバー下部のSkydiveを開き、Control＋Spaceで起動。文字と音声を切り替えながら指示する。まず低リスクの確認業務から試す。",
+   "who": "ai-revolution",
+   "platform": "Web",
+   "url": "https://ai-revolution.co.jp/media/what-is-openai-skydive/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "導入前に会社で決める3つ",
+   "how": "機密性の高い画面は閉じて使う、停止方法（停止ボタン・Esc2回・ショートカット）を共有するなど、運用を先に決める。",
+   "who": "スマートエイト",
+   "platform": "Web",
+   "url": "https://smart-eight.jp/blog/chatgpt-skydive",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "whisper.cppでローカル常時待機の音声エージェントを作る",
+   "how": "画面と声を送るSkydiveに対し、whisper.cppでローカル常時待機の音声エージェントを作る例。",
+   "who": "emi_ndk（Qiita）",
+   "platform": "Web",
+   "url": "https://qiita.com/emi_ndk/items/32857a326719e0a48ac7",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-gemini-agent": [
+  {
+   "t": "接続アプリを選び、ゴール・条件・確認点を書いて任せる",
+   "how": "接続するアプリを選び、ゴールと条件と確認ポイントを書いて依頼し、実行前の確認で承認・修正する3ステップ。",
+   "who": "ax-compass",
+   "platform": "Web",
+   "url": "https://ax-compass.me/gemini-agent-cases/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "毎月1日に請求書メールを確認する定期実行",
+   "how": "Gmail内の請求書を確認し、サブスクの値上げや終了間近の無料トライアルを通知させる。",
+   "who": "mouse LABO",
+   "platform": "Web",
+   "url": "https://www.mouse-jp.co.jp/mouselabo/entry/2026/09/16/100403",
+   "date": "2026-09-16",
+   "check": "search"
+  },
+  {
+   "t": "まず読み取りだけの業務から権限を足す",
+   "how": "共有したフォルダ・メールだけが対象になる設計を生かし、返信下書きや日程調整から始める。",
+   "who": "ai-garage",
+   "platform": "Web",
+   "url": "https://ai-garage.jp/news/gemini-agent-japan-how-to-use/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "anthropic-claude-cowork": [
+  {
+   "t": "フォルダ整理から経営会議向け報告書の初稿まで",
+   "how": "ファイル名の統一などから始め、議事録と調査メモのフォルダから現状報告書の初稿を作らせる。プロンプト例つき。",
+   "who": "本郷喜千",
+   "platform": "note",
+   "url": "https://note.com/yoshiyuki_hongoh/n/n897c2723180e",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "取り消しにくい操作は除いて自動承認",
+   "how": "社内資料の整理・作成に限って自動承認を使い、メール送信や購入は対象外にした。",
+   "who": "れべ",
+   "platform": "note",
+   "url": "https://note.com/ideal_hyssop417/n/n325a7b20bfc0",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "30の事例集",
+   "how": "業務別のCowork活用事例を30件まとめている。",
+   "who": "AI生活研究所",
+   "platform": "note",
+   "url": "https://note.com/ai_stroll/n/n4e8d9dd22515",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "openai-codex": [
+  {
+   "t": "AGENTS.mdを1枚置いて前提説明を省く",
+   "how": "リポジトリ直下に置き、ビルド・テストのコマンド、規約、禁止事項、完了条件を書く。同じ指示を繰り返したら移す。",
+   "who": "akira_papa_AI（Qiita）",
+   "platform": "Web",
+   "url": "https://qiita.com/akira_papa_AI/items/1cc7b489af37de6e674f",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "AGENTS.mdで暴走を防ぐ運用",
+   "how": "個人共通は~/.codex/AGENTS.md、場所ごとの事情は各フォルダに置く。最初は短く始め、足りないルールを足す。",
+   "who": "4q_sano（Qiita）",
+   "platform": "Web",
+   "url": "https://qiita.com/4q_sano/items/35630b71f07b06bb2b35",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "プロンプトの型と権限設定",
+   "how": "プロンプトの型からAGENTS.mdと権限設定まで実践手順を整理している。",
+   "who": "nextscale",
+   "platform": "Web",
+   "url": "https://nextscale.co.jp/blog/codex-how-to-use/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "github-copilot-fusion": [
+  {
+   "t": "強度とモード（Single・Cascade・Critique）の使い分け",
+   "how": "モデルピッカーでFusionを選び強度（Standard・High・Max）を決める。単純作業はSingle、難易度が読めない作業はCascade、認証・決済などはCritique。",
+   "who": "ai-revolution",
+   "platform": "Web",
+   "url": "https://ai-revolution.co.jp/media/github-copilot-fusion/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "複数ファイルの変更や原因不明の不具合に使う",
+   "how": "出力は通常のレビューと同じく差分確認とテスト実行をしてからマージする。",
+   "who": "newfacedesign",
+   "platform": "Web",
+   "url": "https://newfacedesign.com/blog/github-copilot-fusion",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "モデル自動ルーティングの考え方",
+   "how": "複数モデルのいいとこ取りで低コストと高性能を両立する仕組みの解説。",
+   "who": "microsoft（Zenn）",
+   "platform": "Web",
+   "url": "https://zenn.dev/microsoft/articles/261104-copilot-fuison",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "microsoft-autopilot": [
+  {
+   "t": "営業のメール・Teamsから提案書の下書き",
+   "how": "過去のメールやTeamsの会話から要点を整理し、提案内容の下書きを作る。",
+   "who": "discoveries",
+   "platform": "Web",
+   "url": "https://discoveries.co.jp/columns/ms-agent.html",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Agent 365をマーケで使う7つの活用シーン",
+   "how": "Copilot Studioで作ったエージェントをAgent 365のレジストリに紐づけて管理する運用例。",
+   "who": "ざわちゃんねる",
+   "platform": "note",
+   "url": "https://note.com/hanzawafuma/n/n63b7da75a0f7",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "エージェントビルダーで自作する",
+   "how": "Copilotのエージェントビルダーで業務用エージェントを自作する手順。",
+   "who": "日本HP",
+   "platform": "Web",
+   "url": "https://jp.ext.hp.com/techdevice/ai/microsoft-365-ai-agent-2/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "openclaw": [
+  {
+   "t": "AI秘書で毎朝のニュース収集をSlackへ",
+   "how": "毎朝必要なニュースを集めてSlackに送らせ、メッセージを一か所にまとめて優先度順に通知させる。",
+   "who": "まさ",
+   "platform": "note",
+   "url": "https://note.com/novel_lotus3651/n/ne0a70468ff7a",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "議事録からSalesforce登録・タスク割り当てまで",
+   "how": "会議の文字起こしを渡し、議事録整理、案件登録、タスク割り当てまで処理させる。",
+   "who": "岩ちゃん",
+   "platform": "note",
+   "url": "https://note.com/bewithyou_202312/n/ne8bc504f44a7",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Telegram連携とアクセス制御",
+   "how": "BotFatherでトークンを取得し、ペアリングを承認。dmPolicyはowner_onlyかallowlistにする。",
+   "who": "aidx-soken",
+   "platform": "Web",
+   "url": "https://aidx-soken.com/blog/openclaw/openclaw-telegram-bot-setup",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "秘書業務で週10時間浮いた",
+   "how": "毎朝8:30にタスク一覧をSlackへ投稿させる。",
+   "who": "deflag_nakamae（Zenn）",
+   "platform": "Web",
+   "url": "https://zenn.dev/deflag_nakamae/articles/2026-03-19-ai-secretary-automation",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "nous-hermes-agent": [
+  {
+   "t": "毎朝の予定・未読メール・ニュースをTelegramへ",
+   "how": "予定、未読メール、ニュースを要約してTelegramに送らせる。cronで定期実行する。",
+   "who": "MakeAI_CEO",
+   "platform": "X",
+   "url": "https://x.com/MakeAI_CEO/article/2063617932723470678",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "一度教えてスキル化して繰り返す",
+   "how": "ニュース要約や定例レポートを一度教えてスキルとして保存し、短い指示で繰り返す。/usageと/compressでコストを抑える。",
+   "who": "coopel",
+   "platform": "Web",
+   "url": "https://coopel.ai/column/post/hermes-agent/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "導入・モデル設定・Gateway連携",
+   "how": "hermes setup --portalでモデルとツールを有効にし、Gatewayでチャットアプリと連携する。",
+   "who": "zettai",
+   "platform": "Web",
+   "url": "https://zettai.co.jp/blog/hermes-agent-guide",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "stanford-openjarvis": [
+  {
+   "t": "朝のダイジェストを音声ブリーフィング",
+   "how": "プリセットのmorning-digestでメール・予定・健康・ニュースを読み上げさせる。",
+   "who": "Adam Digital",
+   "platform": "Web",
+   "url": "https://www.adamgodigital.com/guides/openjarvis",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Ollamaでローカル文書込みのディープリサーチ",
+   "how": "ローカル文書を含めてWeb検索し、引用付きで答えさせる。",
+   "who": "Ollama Blog",
+   "platform": "Web",
+   "url": "https://ollama.com/blog/openjarvis",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "インストールからjarvis doctorまで",
+   "how": "1行コマンドで導入し、jarvisで起動、jarvis doctorで動作確認する。",
+   "who": "claudecodeclub",
+   "platform": "Web",
+   "url": "https://www.claudecodeclub.ai/free-resources/openjarvis-stanford",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-jarvis-mariner-gemini-agent": [
+  {
+   "t": "Chrome拡張から買い物リストでカート作成",
+   "how": "拡張のチャット欄に買い物リストを渡し、食料品店でカートを作らせる。旅行・レシピ検索にも使う。",
+   "who": "weel",
+   "platform": "Web",
+   "url": "https://weel.co.jp/media/innovator/project-mariner/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Marinerの仕組みと他エージェントとの違い",
+   "how": "Chromeブラウザ拡張でできることと展望の整理。2024-2025年の情報が中心で古い版の話。",
+   "who": "ai-market",
+   "platform": "Web",
+   "url": "https://ai-market.jp/services/project-mariner/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "diy-jarvis-obsidian-claude-code": [
+  {
+   "t": "日曜に作った声で仕事が進む相棒",
+   "how": "マイク録音、文字起こし、Claudeに渡して回答、音声合成の1往復から始める。",
+   "who": "ryu",
+   "platform": "note",
+   "url": "https://note.com/thesaurus1/n/n411eea632053",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeとVOICEVOXで音声執事を3段階で作る",
+   "how": "段階を踏んで音声執事を作る手順。",
+   "who": "riri",
+   "platform": "note",
+   "url": "https://note.com/eager_quokka6979/n/n5ee2303d59d8",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "コピペで作る音声AI執事",
+   "how": "whisper.cppで音声認識し、claude -pに渡して合成音声で返す。まず1往復を成立させる。",
+   "who": "voixa（GitHub）",
+   "platform": "Web",
+   "url": "https://github.com/voixa/jarvis-build-guide",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Obsidian vaultを記憶にする構成",
+   "how": "頭脳をClaude CodeまたはCodex、記憶をObsidianのvault、手順書をスキル、そこに音声層を足す。",
+   "who": "cyrilXBT",
+   "platform": "X",
+   "url": "https://x.com/cyrilXBT/article/2047246104421388461",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "karpathy-llm-wiki": [
+  {
+   "t": "raw/wiki分離とCLAUDE.mdで運用",
+   "how": "raw/は読み取り専用、資料ごとに要約ページ、人物・ツールごとにページ、index.mdとlog.mdで管理する。新しい空のvaultで試す。",
+   "who": "MindStudio",
+   "platform": "Web",
+   "url": "https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-obsidian-codeex-second-brain",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Obsidianコミュニティプラグインで取り込みと質問",
+   "how": "プロバイダーとAPIキーを設定し、フォルダ単位で一括取り込み。サイドパネルで質問する。",
+   "who": "Karpathy LLM Wiki（Obsidian）",
+   "platform": "Web",
+   "url": "https://community.obsidian.md/plugins/karpathywiki",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeとLogseqで構築",
+   "how": "Claude Codeでwikiを作り保守させた手順。",
+   "who": "mehmetgoekce",
+   "platform": "Web",
+   "url": "https://mehmetgoekce.substack.com/p/i-built-karpathys-llm-wiki-with-claude",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "nashsu-llm-wiki": [
+  {
+   "t": "RAGとの違いを試した",
+   "how": "取り込んだ文書から相互リンク付きwikiが育つ点を比べた。先にプロバイダーとモデルの接続を確かめる。",
+   "who": "株式会社ホコサキ",
+   "platform": "note",
+   "url": "https://note.com/hokosaki_inc/n/n87c17ce1b834",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "プロジェクト作成から資料取り込みまで",
+   "how": "テンプレート選択、LLM設定、PDF・DOCX・MDの取り込み、チャット・グラフ・レビューで活用する。",
+   "who": "nashsu（GitHub README）",
+   "platform": "Web",
+   "url": "https://github.com/nashsu/llm_wiki/blob/main/README_JA.md",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "ar9av-obsidian-wiki": [
+  {
+   "t": "スキル導入と取り込みコマンド",
+   "how": "/plugin marketplace addで導入し、/wiki-ingestでフォルダ取り込み、/wiki-updateでリポジトリを蒸留する。",
+   "who": "Ar9av（GitHub README）",
+   "platform": "Web",
+   "url": "https://github.com/Ar9av/obsidian-wiki/blob/main/README.md",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "過去の会話履歴を取り込む",
+   "how": "/wiki-history-ingest claudeで過去のClaude会話をwikiに取り込む。",
+   "who": "Ar9av（GitHub）",
+   "platform": "Web",
+   "url": "https://github.com/ar9av/obsidian-wiki",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "llm-wiki-claude-skills": [
+  {
+   "t": "1つのSKILL.mdでingest・query・lint・compile",
+   "how": "~/.claude/skills/に置き、4操作でKarpathy式wikiを保守する。",
+   "who": "win4r（GitHub）",
+   "platform": "Web",
+   "url": "https://github.com/win4r/llm-wiki-claude-skill",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "各リポジトリのwiki/をコミット後フックで更新",
+   "how": "6プロジェクトで自己保守する知識ベースを作った事例。",
+   "who": "HackerNoon",
+   "platform": "Web",
+   "url": "https://hackernoon.com/how-i-built-a-self-maintaining-knowledge-base-for-6-projects-using-claude-code-and-karpathys-llm-wiki",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "基本構成の別実装",
+   "how": "Karpathy llm-wikiの方法論に基づく知識ベース用スキル。導入前に配布元とコードを確認する。",
+   "who": "sdyckjq-lab（GitHub）",
+   "platform": "Web",
+   "url": "https://github.com/sdyckjq-lab/llm-wiki-skill",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-gemini-notebook": [
+  {
+   "t": "GeminiとNotebookLMの連携で学習サイクルを回す",
+   "how": "Geminiで質問して回答を蓄積し、ノートブックのクイズやフラッシュカードで定着させる。",
+   "who": "遠藤 太一 taichi endoh",
+   "platform": "note",
+   "url": "https://note.com/taichi_endoh/n/n52e63d075e46",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "チャット履歴をノートのソースにする",
+   "how": "Gemini側の会話履歴を既存ノートブックにソースとして追加し、知識ベース化する。",
+   "who": "サムとラムのAI活用発信局",
+   "platform": "note",
+   "url": "https://note.com/samuraijuku_biz/n/n55d4b5dbf04a",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Gemini画面からノートブックを選んで質問",
+   "how": "Geminiのチャットで「+」を押し、NotebookLMの対象ノートブックを選んでそのソースを前提に質問する。同じアカウントでのログインが要る。",
+   "who": "アイシーティーリンク株式会社 公式ブログ",
+   "platform": "note",
+   "url": "https://note.com/ictlink/n/nca23a655c47f",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "perplexity-deep-research": [
+  {
+   "t": "競合・市場調査をDeep Researchで一括収集",
+   "how": "モード選択でDeep Researchを選び、具体的なテーマで質問する。生成後に対話で深掘りや日本市場への絞り込みを指示し、一次情報で検証する。",
+   "who": "マネーフォワード ビジネス",
+   "platform": "Web",
+   "url": "https://biz.moneyforward.com/ai/basic/6819/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "無料枠でのDeep Research体験と注意点",
+   "how": "調査の方向付けを細かく指定する機能は弱いので、プロンプトを工夫して再実行する。人命や金銭が絡む領域はソースを確認する。",
+   "who": "たぬ｜生成AIを使い倒す人",
+   "platform": "note",
+   "url": "https://note.com/tank_ai/n/nef173e5919bf",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "openai-gpt-image-2-6": [
+  {
+   "t": "ビジネス素材・図解のプロンプト集",
+   "how": "用途（プレゼン資料用など）と縦横比を添えて指示し、修正は作り直さず部分的な変更を伝える。",
+   "who": "しらき＠パワポ図解",
+   "platform": "note",
+   "url": "https://note.com/kumiko_shiraki/n/n91c37bf0dfcb",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "ChatGPT画像生成の基本とコツ",
+   "how": "「画像を作成」を押してプロンプトを貼る。主題・スタイル・雰囲気を1〜3文で伝える。",
+   "who": "tateta AI",
+   "platform": "note",
+   "url": "https://note.com/agile_jacana93/n/n3233c49620a6",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "gpt-image-2の実践プロンプト10選",
+   "how": "図解は3段階を左から右へ矢印でつなぎ文字は少数に絞る、など日本語入り図の指示例がある。日本語の文字崩れは確認が要る。",
+   "who": "チャエンのAI研究所",
+   "platform": "Web",
+   "url": "https://digirise.ai/chaen-ai-lab/chatgpt-image-2/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-nano-banana-3": [
+  {
+   "t": "Nano Bananaプロンプト14選と実務ワークフロー",
+   "how": "目的を決め、元画像を用意し、テンプレートプロンプトで生成して微調整し、必要なら外部ツールで仕上げる。",
+   "who": "ヒロ｜文筆家×生成AI研究家",
+   "platform": "note",
+   "url": "https://note.com/hiro_seki/n/n78fb484d29da",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "30例のプロンプト大全",
+   "how": "被写体・動作・背景・スタイルの4要素を自然な文章で書き、会話で少しずつ直す。",
+   "who": "株式会社AIworker",
+   "platform": "note",
+   "url": "https://note.com/ai__worker/n/n81cee068728a",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Nano Banana 2のビジネス活用9選",
+   "how": "広告バナーのたたき台、企画書の図解案、商品背景を変えた利用シーン案などに使う。",
+   "who": "チャエンのAI研究所",
+   "platform": "Web",
+   "url": "https://digirise.ai/chaen-ai-lab/nano-banana-pro-example/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-gemini-omni": [
+  {
+   "t": "Gemini Omni 2026年版ガイド",
+   "how": "Geminiアプリで「動画を作成」からOmni Flashを選ぶ。主役・シーン・カメラワーク・雰囲気の4要素を入れ、チャットで追加指示して直す。",
+   "who": "ヒロ｜文筆家×生成AI研究家",
+   "platform": "note",
+   "url": "https://note.com/hiro_seki/n/nfbf858049a92",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Gemini Omni Flashのプロンプト例",
+   "how": "テキストだけでも画像や動画を添えても生成できる。長尺はFlowでのシーンつなぎや延長で作る。",
+   "who": "チャエンのAI研究所",
+   "platform": "Web",
+   "url": "https://digirise.ai/chaen-ai-lab/gemini-omni-flash/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "kuaishou-kling-4": [
+  {
+   "t": "Kling AIの動画生成手順",
+   "how": "Text to VideoかImage to Videoを選び、被写体・環境・アクション・カメラの動き・スタイルを構造化して英語で書く。",
+   "who": "u.m.a.u.m.a【飲食店経営×生成AI】",
+   "platform": "note",
+   "url": "https://note.com/witty_ixora1236/n/n6e276f640335",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Kling AI 使い方とコツ（2026年12月）",
+   "how": "画像から動かす時はMotion Brushの範囲を狭めに始める。良い5〜10秒を作ってからExtendで延ばす。",
+   "who": "genai-ai.co.jp",
+   "platform": "Web",
+   "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-klingai-guide/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "KlingAIの特徴と使い方",
+   "how": "日本語で考えた内容を機械翻訳して英語プロンプトにする方法が紹介されている。",
+   "who": "ヒロ｜文筆家×生成AI研究家",
+   "platform": "note",
+   "url": "https://note.com/hiro_seki/n/ndb23afb1bb29",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "pixverse-v7": [
+  {
+   "t": "PixVerse AIの使い方ガイド",
+   "how": "被写体・背景・動き・カメラの動きを書き分ける。まず低解像度・5秒前後でテストしてクレジットを節約する。",
+   "who": "u.m.a.u.m.a【飲食店経営×生成AI】",
+   "platform": "note",
+   "url": "https://note.com/witty_ixora1236/n/nb8e2e56ed9a6",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "PixVerseとは？できること",
+   "how": "初心者向けに料金とできることを整理している。V7ではなく旧版の話を含む可能性がある。",
+   "who": "アル｜山梨AI・AIスタートクラブ",
+   "platform": "note",
+   "url": "https://note.com/aru_ai_illust/n/n0b9073492e0e",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "PixVerse V6の動画編集での活かし方",
+   "how": "AI映像は短く使い、不自然さが目立つ前にカットを切り替え、テロップや図解を重ねる。V6の記事（V7より前）。",
+   "who": "digital-hacks.jp",
+   "platform": "Web",
+   "url": "https://digital-hacks.jp/blog/video-editing/24572/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "elevenlabs-v4-scribe-v3": [
+  {
+   "t": "Eleven v4の使い方と動画編集での活かし方",
+   "how": "本番収録の前に仮ナレーションを作って尺とテンポを確認する。ボイスアイソレーターで雑音を抜き、Scribeで文字起こしして字幕を整える。",
+   "who": "digital-hacks.jp",
+   "platform": "Web",
+   "url": "https://digital-hacks.jp/blog/video-editing/24563/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Scribe v2の使い方と話者分離",
+   "how": "「Speech to Text」からScribe v2を選んで文字起こしする。話者分離でインタビュー字幕の下準備に使える。誤変換は人の目で確認する。Scribe v3より前の版の記事。",
+   "who": "ミラボ",
+   "platform": "Web",
+   "url": "https://miralab.co.jp/media/elevenlabs-scribe-v2/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "alibaba-qwen-audio-3-1-tts": [
+  {
+   "t": "Qwen3-TTSで日本語読み上げと声のクローン",
+   "how": "CustomVoice（プリセット話者）・VoiceDesign（自然言語で声を作る）・Base（参照音声でクローン）の3つを使い分ける。Qwen-Audio-3.1より前のQwen3-TTSの記事。",
+   "who": "NoLang",
+   "platform": "Web",
+   "url": "https://no-lang.com/learn/open-llm-comparison-tts",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Qwen3-TTSの声のクローンを試す",
+   "how": "参照音声とその書き起こしを渡して、その声で別の文章を読ませる。",
+   "who": "npaka",
+   "platform": "note",
+   "url": "https://note.com/npaka/n/nda90baec71aa",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "openai-gpt-live": [
+  {
+   "t": "音声モードを仕事に使い始めた",
+   "how": "電車の中で企画の課題を話しかけ、質問を返してもらって考えを整理する。",
+   "who": "AIスタートクラブ AI効率化オタク",
+   "platform": "note",
+   "url": "https://note.com/ai_start_up/n/n8464c914e794",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "話すだけでアイデアをタスク化するボイスモード活用術",
+   "how": "「記録を開始して。返事はしないで、私がストップと言うまで聞き取って」と指示し、終了後にタスクを抽出させる。",
+   "who": "Lifehacker Japan",
+   "platform": "Web",
+   "url": "https://www.lifehacker.jp/article/2512chatgpt-voice-mode-note-taking/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "音声でプラグイン・Workが使える",
+   "how": "声で頼む仕事と画面で確かめる仕事を分ける。",
+   "who": "ミーネクスト｜生成AI最新ニュース",
+   "platform": "note",
+   "url": "https://note.com/menext/n/nd69c0b5484ff",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "suno-v6": [
+  {
+   "t": "Sunoのプロンプトの基本",
+   "how": "ジャンル・テンポ・楽器・雰囲気を3〜5個に絞る。歌詞は[Verse][Chorus]などの構成タグで展開を指定する。",
+   "who": "be able to",
+   "platform": "Web",
+   "url": "https://able.hatenablog.com/entry/2026/06/28/085855",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Suno AIの使い方 曲の作り方5手順",
+   "how": "1回の作成で2曲できるので聴き比べて選ぶ。良かったテイクを土台に少しずつ寄せる。",
+   "who": "NoLang",
+   "platform": "Web",
+   "url": "https://no-lang.com/learn/suno-ai-music-guide",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "google-lyria-3-5": [
+  {
+   "t": "Geminiで曲を作る（Lyria 3）",
+   "how": "チャットのツールから「音楽を作成」を選び、ジャンルとプロンプトを入れる。写真をアップロードして雰囲気から曲を作る使い方もある。Lyria 3.5より前の版の記事。",
+   "who": "Gemini - Google の AI",
+   "platform": "note",
+   "url": "https://note.com/google_gemini/n/nc6d855ba7329",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Lyria 3を無料で使う入門",
+   "how": "無料アカウントで使え、初心者向けに手順を紹介している。無料版は30秒が基本。",
+   "who": "soundwitches",
+   "platform": "note",
+   "url": "https://note.com/soundwitches/n/n91493a835511",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "obsidian-skills": [
+  {
+   "t": "Claude Code上でobsidian-skillsを導入",
+   "how": "Claude Codeでマーケットプレイスのコマンドを2行打って入れる。Wikilinksやプロパティの扱いを覚える。記法や外部URL取得で使うようCLAUDE.mdに書くと確実。",
+   "who": "sutero（ステロ）",
+   "platform": "note",
+   "url": "https://note.com/sutero/n/n1e44caafe742",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "obsidian-skillsを試す",
+   "how": "調査内容を「後で学習したい」などの言葉でObsidianに保存させる使い方が紹介されている。",
+   "who": "plus",
+   "platform": "note",
+   "url": "https://note.com/plu_tra_/n/n0afc08b43a2e",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Obsidianに調査・実装内容をまとめるAgent Skills",
+   "how": "調査や実装のあと、フレーズでスキルが起動してノートにまとまる。",
+   "who": "devtatsu",
+   "platform": "Web",
+   "url": "https://zenn.dev/devtatsu/articles/claude-skills-obsidian",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "tobi-qmd": [
+  {
+   "t": "qmdでローカルAI検索",
+   "how": "BM25とベクトル検索とLLM再ランキングを組み合わせる。qmd collection add でコレクションを登録し、qmd embed のあと qmd query で検索する。",
+   "who": "Seiji Takahashi@ベースマキナ",
+   "platform": "note",
+   "url": "https://note.com/timakin/n/nbaa645e013c5",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeでObsidianを高速検索するqmd MCP設定",
+   "how": "MCPサーバーとして登録し、qmd_queryで検索、上位を要約、必要ならqmd_getで全文を取る。",
+   "who": "tumf",
+   "platform": "Web",
+   "url": "https://blog.tumf.dev/posts/diary/2026/2/10/qmd-obsidian-claude-code-mcp/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "context7-mcp": [
+  {
+   "t": "Context7でClaude Codeに最新ドキュメントを参照させる",
+   "how": "依頼文の末尾に「use context7」を付ける。ライブラリIDを指定すれば検索を省ける。",
+   "who": "matsuoka_kei",
+   "platform": "note",
+   "url": "https://note.com/matsuoka_kei/n/nbc198b8273ab",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Context7 MCPの入れ方（Claude CodeとCodex）",
+   "how": "claude mcp add でリモートHTTP方式で登録する。CLAUDE.mdに「ライブラリは必ずContext7で調べる」と書いて自動発動させる。",
+   "who": "touchai.jp",
+   "platform": "Web",
+   "url": "https://touchai.jp/blog/context7-how-to-use",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "playwright-mcp": [
+  {
+   "t": "Claude CodeのQA・スクショ・デモ動画をPlaywright MCPに任せる",
+   "how": "MCPで手動確認した手順をe2e配下のテストコードに書き起こす。破壊的操作の禁止と、テストを緩めて通すことの禁止を指示に入れる。",
+   "who": "m16_llc",
+   "platform": "Web",
+   "url": "https://zenn.dev/m16_llc/articles/claude-code-playwright-qa",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeとPlaywright MCPの対話型UI自動テスト",
+   "how": "claude mcp add playwright で追加し、前提・操作・期待結果を自然言語で伝える。うまく動いた操作を spec.ts に保存して再実行する。",
+   "who": "Qiita（kamome_susume）",
+   "platform": "Web",
+   "url": "https://qiita.com/kamome_susume/items/6ff4e7a8200b4a63dc91",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "claude-mem": [
+  {
+   "t": "claude-memの使い方",
+   "how": "記憶の置き場所と使う利用枠を先に決めてから入れる。",
+   "who": "オープンソース研究所",
+   "platform": "note",
+   "url": "https://note.com/opensourcelab/n/nab3122392c09",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude Codeに記憶を持たせる",
+   "how": "npx claude-mem install で入れる。npm install -g だけではフックが動かない。プロジェクトごとにフォルダを分ける。",
+   "who": "KURITA DAISUKE",
+   "platform": "note",
+   "url": "https://note.com/kuritadaisuke/n/nc7c4fe3161df",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "claude-memの設計とセットアップ",
+   "how": "秘密情報は伏せ字設定をオンにし、残したくない部分はprivateタグで囲む。",
+   "who": "zephel01",
+   "platform": "note",
+   "url": "https://note.com/zephel01/n/n6fcca4902248",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "vercel-skills-cli": [
+  {
+   "t": "npx skillsでスキルを追加・管理",
+   "how": "npx skills add <package> で入れ、--skill と -a でスキルとエージェントを指定する。npx skills find で検索し、update で更新する。",
+   "who": "vercel-labs（GitHub README）",
+   "platform": "Web",
+   "url": "https://github.com/vercel-labs/skills",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "npx skillsの実践ガイド",
+   "how": "プロジェクト単位とユーザー全体（-g）の導入を使い分け、skills-lock.jsonで復元する。",
+   "who": "DEV Community（toyama0919）",
+   "platform": "Web",
+   "url": "https://dev.to/toyama0919/managing-ai-agent-skills-with-npx-skills-a-practical-guide-2an8",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "claude-code-voice": [
+  {
+   "t": "Claude Codeの /voice で話してコードを書く",
+   "how": "Spaceを押している間だけ録音するhold方式と、tap方式がある。日本語はlanguage設定が必須。",
+   "who": "aki1990",
+   "platform": "Web",
+   "url": "https://zenn.dev/aki1990/articles/6e3008c2a1c180",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "/voiceの設定と限界",
+   "how": "短い指示はタイピング、長い方針説明は音声と使い分ける。音声で整理してから内容を確認して実行する。",
+   "who": "maahsachi.com",
+   "platform": "Web",
+   "url": "https://maahsachi.com/2026/09/26/voice-input-claudecode/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "wispr-flow": [
+  {
+   "t": "キーボードを捨てて音声入力だけで仕事を回す",
+   "how": "どのアプリでもSlackの返信やメール下書きを声で行う。",
+   "who": "Lappiiee",
+   "platform": "Web",
+   "url": "https://qiita.com/Lappiiee/items/46ed9222cab8538e73e8",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Wispr Flowの使い方と機能",
+   "how": "定型文を呼び出すSnippets機能と、句読点・改行の音声指示がある。機密情報は社内ルールとプライバシー設定を確認する。",
+   "who": "HodaPress",
+   "platform": "note",
+   "url": "https://note.com/hodapress/n/n7b9b87be10a6",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "parallel-worktrees-claude-squad": [
+  {
+   "t": "worktreeで並列セッションを走らせる",
+   "how": "claude --worktree <名前> で作業ディレクトリとブランチが作られる。依存パッケージと開発サーバーのポートは worktree ごとに分ける。.claude/worktrees/ は .gitignore に入れる。",
+   "who": "yossi-note",
+   "platform": "Web",
+   "url": "https://yossi-note.com/claude-code-series-part-63/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude Codeを複数・並列で動かす全手法",
+   "how": "git worktreeからエージェントチームまで比較している。claude-squadの記述は検索結果で確認できなかった。",
+   "who": "dotai.jp",
+   "platform": "Web",
+   "url": "https://dotai.jp/times/articles/464",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "deepseek-v4-1-flash": [
+  {
+   "t": "DeepSeek V4をClaude Codeの接続先にする",
+   "how": "日本語のnote記事では設定ファイルを切り替えるシェル関数で、DeepSeek V4とClaude Proを行き来する運用が紹介されている。",
+   "who": "Ei-chan",
+   "platform": "note",
+   "url": "https://note.com/ef_english_diary/n/n94ed04da1b00",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeでDeepSeek V4を使う設定",
+   "how": "Anthropic互換エンドポイントを ANTHROPIC_BASE_URL に指定し、メインに pro、サブエージェントに flash を割り当てる。V4.1ではなくV4の記事。",
+   "who": "Verdent Guides",
+   "platform": "Web",
+   "url": "https://www.verdent.ai/guides/deepseek-v4-in-claude-code",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "alibaba-qwen4": [
+  {
+   "t": "Qwen4-35B-A3Bを自分のPCで動かす",
+   "how": "Ollamaでモデル名 qwen4:35b-a3b を指定して実行する。4ビット量子化版は約33GB。",
+   "who": "らいと",
+   "platform": "note",
+   "url": "https://note.com/aiwriter0116/n/nfb655c01d529",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Qwen4をOllamaで動かし、Claude Codeの接続先にする",
+   "how": "日本語の読解はできるが、文章を書かせると混ざる場面があると報告している。",
+   "who": "秋葉原IT戦略研究所",
+   "platform": "note",
+   "url": "https://note.com/akb428/n/n9e44be055124",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Qwen4-Maxの日本語長文・画像・旧モデル比較",
+   "how": "日本語資料から数値や事実を拾う用途は実用的で、解釈部分は人が確認する前提が安全と評価している。",
+   "who": "AI-Bridge Lab",
+   "platform": "note",
+   "url": "https://note.com/doerstokyo_kb/n/nfaa26aa04b68",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "mistral-large-4": [
+  {
+   "t": "Le Chatの使い方入門（2026年版）",
+   "how": "ブラウザで登録して使う。PDFを添付して質問でき、Canvas機能で文書やコードを一緒に作る。Mistral Large 4ではなくLe Chat全般の記事。",
+   "who": "桜木蓮｜AIエンジニア7年目",
+   "platform": "note",
+   "url": "https://note.com/vast_knot3270/n/n302b25ba0315",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Mistral AI（Le Chat）の始め方",
+   "how": "無料AIとして始める入門。モデル名や無料枠は記事の時点で変わる。",
+   "who": "アル｜山梨AI・AIスタートクラブ",
+   "platform": "note",
+   "url": "https://note.com/aru_ai_illust/n/n6252ce048b8b",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "moonshot-kimi-k3-1-pro": [
+  {
+   "t": "Kimi K3を実装エージェントとして使う",
+   "how": "PRDからのプロトタイプ作成では、対象ユーザー・必須機能・今回は作らない範囲・確認手順を具体的に渡す。K3.1 Proより前のK3の記事。",
+   "who": "evolink_ai",
+   "platform": "Web",
+   "url": "https://zenn.dev/evolink_ai/articles/0031f0d1a32fd0",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Kimi K3の使い方（Web・CLI・VS Code・API）",
+   "how": "Kimi Code CLIで /model からK3を選ぶ。VS Code拡張では @ でファイルを指定する。APIはモデルID kimi-k3 をOpenAI互換で呼ぶ。",
+   "who": "manabinoyakata.com",
+   "platform": "Web",
+   "url": "https://manabinoyakata.com/2026/07/18/kimi-k3-setup-usage-guide/",
+   "date": "2026-07-18",
+   "check": "search"
+  }
+ ],
+ "xai-grok-4-7": [
+  {
+   "t": "Grok 4.7活用事例10選",
+   "how": "X上の記事。タイトルのみ確認し、中身は読めていない。",
+   "who": "MakeAI_CEO",
+   "platform": "X",
+   "url": "https://x.com/MakeAI_CEO/article/2102199115002372528",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Grok 4.20のリサーチの進め方",
+   "how": "一次情報を集め、差分を出し、根拠と反証を並べる順で進めると精度が安定する。Grok 4.7より前の版の記事。",
+   "who": "manabinoba.blog",
+   "platform": "Web",
+   "url": "https://manabinoba.blog/grok-4-20-guide/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Grokの業務活用の選び方",
+   "how": "業界ニュースの要約や競合の公開情報の整理など、誤りの影響が小さい作業から試す。",
+   "who": "genai-ai.co.jp",
+   "platform": "Web",
+   "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-grok4-guide-2/",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "perplexity-comet-teammates": [
+  {
+   "t": "Cometの使い方と業務活用のコツ",
+   "how": "サイドバーで要約・質問するComet Assistantと、フォーム入力などを代行するComet Agentを使い分ける。",
+   "who": "天汐香弓",
+   "platform": "note",
+   "url": "https://note.com/sugerpowder/n/nec0e1ddfe543",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Cometでフォーム入力・タブ横断リサーチを自動化",
+   "how": "複数サイトの情報を引用付きで整理し、最終判断は人が行う分業にする。",
+   "who": "文系エンジニアの日記",
+   "platform": "Web",
+   "url": "https://vegcale.com/2026/08/25/perplexity-comet-guide/",
+   "date": "2026-08-25",
+   "check": "search"
+  }
+ ],
+ "granola": [
+  {
+   "t": "ボットを使わないAI議事録Granolaを試す",
+   "how": "会議中は要点を手元にメモし、終了後にAIが録音とメモから議事録を作る。",
+   "who": "@DIME",
+   "platform": "Web",
+   "url": "https://dime.jp/genre/2114943/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Granola AIで会議メモを自動化するTips",
+   "how": "メモは箇条書きや単語で十分。生成後に必ず読み直し、定例や1on1などテンプレートを分ける。",
+   "who": "nyanchu-tech.com",
+   "platform": "Web",
+   "url": "https://nyanchu-tech.com/granola-ai%e3%81%a7%e4%bc%9a%e8%ad%b0%e3%83%a1%e3%83%a2%e3%82%92%e8%87%aa%e5%8b%95%e5%8c%96%ef%bd%9c%e8%ad%b0%e4%ba%8b%e9%8c%b2%e4%bd%9c%e6%88%90%e3%82%bc%e3%83%ad%e6%99%82%e9%96%93%e3%82%92%e5%ae%9f/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Granolaの使い方 ボットなし議事録",
+   "how": "無料のBasicは累計25ノートまで。有料プランでNotionやSlackへエクスポートできる（Businessプラン以上）。",
+   "who": "AI PICKSマガジン",
+   "platform": "Web",
+   "url": "https://aipicks.jp/mag/granola-complete-guide-2026",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "meta-ai-glasses-muse-charm": [
+  {
+   "t": "Ray-Ban Metaを使ってみた",
+   "how": "日本語パックを入れ、アクションボタン長押しでMeta AIに音声で頼む。Muse Charmの話ではない。",
+   "who": "KDDI Tech note",
+   "platform": "note",
+   "url": "https://tech-note.kddi.com/n/ne583deb858c7",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "仕事に最適なAIグラス",
+   "how": "音声でタスクやリマインダーを作成・確認する使い方を紹介している。",
+   "who": "Meta",
+   "platform": "Web",
+   "url": "https://www.meta.com/ai-glasses/best-ai-glasses-for-work/",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Meta Ray-Ban Displayの最新機能と活用法",
+   "how": "ディスプレイ付き上位機種の話。会話のテキスト化やスライド確認に触れている。",
+   "who": "AIこつこつ便り",
+   "platform": "note",
+   "url": "https://note.com/aikotukotudayori/n/n7903a6872e1d",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "n8n-v3": [
+  {
+   "t": "n8nのAI Agentノードの使い方",
+   "how": "AIが判断して複数のツール（Web検索・計算・別ワークフロー）を使い分ける。",
+   "who": "AX Base",
+   "platform": "note",
+   "url": "https://note.com/dify_base/n/n87350458f20a",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "初心者向けAIエージェントn8nワークフロー5選",
+   "how": "オーケストレーター型で複数のワーカーLLMに作業を分けて統合する構成を紹介している。n8n v3ではなく旧版の記事。",
+   "who": "D × MirAI｜AI一人会社をつくる",
+   "platform": "note",
+   "url": "https://note.com/life_to_ai/n/nc30f6c563016",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "n8nの使い方完全ガイド",
+   "how": "ChatGPTやClaudeを組み込み、メール要約やフォーム内容のAI分類をコードなしで作る。",
+   "who": "山上慧_KAC代表",
+   "platform": "note",
+   "url": "https://note.com/kei_tmt/n/n363fabcd8bd7",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "dify": [
+  {
+   "t": "Dify初心者講座 RAGの作り方",
+   "how": "ワークフローの開始ノードでテーマを入力し、知識取得ノードで検索して、LLMノードで文章を生成する。",
+   "who": "伊志嶺(LLMで業務改善する人)",
+   "platform": "note",
+   "url": "https://note.com/brave_quince241/n/n13640d7797d8",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "DifyのRAGチャットボットの先へ",
+   "how": "RAG搭載チャットボットを実運用で広げる応用編。",
+   "who": "RAKSUL TechBlog",
+   "platform": "Web",
+   "url": "https://techblog.raksul.com/entry/2025/12/15/103506",
+   "date": "2025-12-15",
+   "check": "search"
+  },
+  {
+   "t": "Difyの使い方は業務フローから",
+   "how": "入力を分け、ナレッジの範囲を決め、停止条件と人間確認の場所を置く。",
+   "who": "atsumell.com",
+   "platform": "Web",
+   "url": "https://www.atsumell.com/blog/dify-workflow-business-design",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "ollama": [
+  {
+   "t": "Claude CodeをOllamaで使う（2026年版）",
+   "how": "コンテキスト長の既定は4096で、Claude Codeには32K以上、64K推奨。OLLAMA_CONTEXT_LENGTH で広げる。",
+   "who": "zephel01",
+   "platform": "note",
+   "url": "https://note.com/zephel01/n/n36ff0e26e2e6",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Claude CodeをOllamaのローカルLLMで使う",
+   "how": "ANTHROPIC_BASE_URL に http://localhost:11434 を指定して claude --model で起動する。",
+   "who": "dai_mywk",
+   "platform": "Web",
+   "url": "https://zenn.dev/dai_mywk/articles/d491d5840f0f41",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "ローカルLLMをClaude Codeで使う完全ガイド",
+   "how": "メモリ16GBなら7b、32GBなら14b、64GBなら30bクラスという目安を示している。",
+   "who": "zephel01",
+   "platform": "note",
+   "url": "https://note.com/zephel01/n/nadbdb2194e4b",
+   "date": "",
+   "check": "search"
+  }
+ ],
+ "lm-studio": [
+  {
+   "t": "LM StudioでローカルAPIサーバーを立てる",
+   "how": "サーバーアイコンからモデルを選んで Start Server（localhost:1234）。OpenAI互換なので接続先URLを変えるだけでObsidianやVS Codeの拡張から使える。",
+   "who": "たねやつの木",
+   "platform": "Web",
+   "url": "https://www.taneyats.com/entry/start-lmstudio-3",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "LM StudioのAPI連携とAIキャラクターチャット",
+   "how": "ローカルAPIを呼ぶ実践ガイド。",
+   "who": "yuki-P",
+   "platform": "note",
+   "url": "https://note.com/yuki_tech/n/nc00c211a0ad8",
+   "date": "",
+   "check": "search"
+  },
+  {
+   "t": "Windowsで作るLM StudioのローカルLLMサーバー",
+   "how": "Windowsでサーバーを最小構成で立てる手順。",
+   "who": "A-Uta",
+   "platform": "note",
+   "url": "https://note.com/aoya_uta/n/n709045c2fe1b",
+   "date": "",
+   "check": "search"
+  }
+ ]
+}
