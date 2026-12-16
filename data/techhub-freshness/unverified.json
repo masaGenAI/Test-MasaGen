@@ -1107,141 +1107,6 @@
   "last_tried": "2026-12-16"
  },
  {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "PKSHA Technology：対話AI（PKSHA ChatAgent〔旧PKSHA Chatbot・2025年8月改称〕・PKSHA VoiceAgent / AIヘルプデスク）",
-  "concern": "製品名・改称時期・経営陣に変更がないか。検索結果の要約では ChatAgent の名称は継続、2026年に PKSHA Dialogue の本格提供、PKSHA Voice AI の API 提供（8月）、VideoTouch の子会社化（6月）があり、代表は上野山勝也氏のまま。アプリの記述と矛盾する情報は見当たらなかった。",
-  "why": "2026-11-13 に再試行。pkshatech.com・prtimes.jp・it.impress.co.jp がこのセッションの通信許可の外で、本文を開けなかった（検索要約のみ）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エクサウィザーズ：法人向け生成AI「exaBase AI」〔旧exaBase 生成AI・2026年7月1日改称〕",
-  "concern": "改称の日付（7月1日）と提供会社。検索要約では「2026年7月より exaBase AI に名称変更」、提供は Exa Enterprise AI、親会社の代表取締役社長CEOは春田真氏で、アプリと矛盾しない。",
-  "why": "2026-11-13 に再試行。exawizards.com が通信許可の外で開けなかった。日付（1日）までは要約で確認できていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ABEJA：エンタープライズプラットフォーム事業（旧デジタルプラットフォーム事業・2026年4月に名称変更）",
-  "concern": "名称変更の時期。検索要約では 2026-04-14 に変更を発表しており、アプリと一致する見込み。2026年8月期の通期決算は確認できていない。",
-  "why": "2026-11-13 に再試行。abejainc.com・TDnet の開示PDF（jpx.co.jp、finboard）が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
-  "concern": "経営陣・事業名の変更。検索要約では代表取締役CEO 椎橋徹夫氏・COO兼CTO 藤原弘将氏のままで、社名変更やTOBの情報は無い。「AGT-X」立ち上げという見出しがあり、事業の柱の説明が変わっている可能性がある。",
-  "why": "2026-11-13 に再試行。laboro.ai と決算説明の本文を開けなかった（通信許可の外）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ギブリー：Track（Track Test・Track Talent Assessmentなど）・法人向け生成AI研修/導入支援・DX人材事業",
-  "concern": "主力の生成AI製品名。検索要約では 2026年の発表は「MANA Studio」「MANA Buddy」「Givery AIスキル標準 /2026」が中心で、アプリの製品欄に MANA Studio が無い。Track Test の名称が現行かも確認できていない。",
-  "why": "2026-11-13 に再試行。givery の公式サイト・prtimes.jp・webtan.impress.co.jp が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
-  "concern": "体制の記述は営業資料が根拠で、公開情報では確かめられない。検索要約ではシリーズCで総額60億円の調達、2026-08-26 に JAPAN & AI SUMMIT 2026 を開催、代表は永井元治氏。",
-  "why": "2026-11-13 に再試行。公開の一次情報に「9ドメイン/27オファリング」の記載が見つからず、公式サイトも通信許可の外。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：日本法人は2019年設立・2021年本格始動、港区愛宕。",
-  "concern": "Slalom 日本語サイトの Who we are は「2020 日本で設立されました」と表示しており、アプリの「2019年設立」（JETRO の2021年の告知が根拠）と1年ずれる。所在地（愛宕グリーンヒルズMORIタワー7F）は公式サイトで確認できた。",
-  "why": "2026-11-13 に再試行。JETRO のページ（jetro.go.jp）が通信許可の外で開けず、登記上の設立年月を確かめられなかった。どちらが正しいか決められない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：規模は資料により差（全社 約1万〜1.3万人／売上 約30億ドル）。",
-  "concern": "公式の人数・売上が出ていないか。公式サイトのリリース定型文（2026-08-06）は「54 offices in 12 countries」とだけ書き、人数・売上は載せていない。日本語サイトは「11カ国、45拠点」と古い数字のまま。",
-  "why": "2026-11-13 に再試行。公式の人数・売上の記載が見つからなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "シャドーAI起因の情報漏洩コスト +67万ドル／漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）",
-  "concern": "2026年版が出ている模様。検索要約（二次記事）では世界平均 499万ドル、シャドーAI関与は 43%（前年20%）、AIガバナンス未整備 68%（前年63%）。+67万ドルに当たる新しい差額は要約では不明。",
-  "why": "2026-11-13 に再試行。ibm.com・newsroom.ibm.com と二次記事（techrepublic.com、bakerdonelson.com）がいずれも通信許可の外で、本文を開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
-  "concern": "McKinsey「The state of AI in 2026: On the road to ROI」が出ている模様。検索要約ではAI利用は引き続き約9割、エージェントをスケール中は全体で約2割・大企業で40%。",
-  "why": "2026-11-13 に再試行。mckinsey.com が HTTP 503 を返し本文を取得できなかった（回避はしていない）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "AIのROIを完全達成した企業 28%／57%が『期待値が高すぎた』と回答。投資規律とROI設計が課題（Gartner 2026）",
-  "concern": "検索要約によると、出典は Gartner の 2026-04-07 のリリースで、28% は「インフラ・運用（I&O）部門のAIユースケースのうち、完全に成功しROI期待を満たした割合」（I&Oリーダー782人の調査）。アプリの「企業」という主語と対象範囲が合わない疑いがある。57% の定義も要約では2通りあり確定できない。",
-  "why": "2026-11-13 に再試行。gartner.com が HTTP 403 を返し本文を開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
-  "concern": "2027年末までの予測なので期限は過ぎていないが、Gartner が更新した予測を出していないかは未確認。",
-  "why": "2026-11-13 に再試行。gartner.com が 403 で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "国内 生成AI市場規模 1,016億→8,028億円／2024→2028、CAGR84.4%。JEITAは2030年に1兆7,774億円と別予測（IDC Japan）",
-  "concern": "IDC Japan の 2024年11月発表の予測。検索要約では CAGR 84.4% の期間は 2023〜2028年とされ、アプリの「2024→2028」と期間の書き方がずれる可能性がある。IDC の 2026-03-18 の発表は国内AI市場全体（2025年 2兆3,725億円→2029年 6兆8,897億円、CAGR 36.0%）で、生成AI単独の新しい予測は見つからなかった。",
-  "why": "2026-11-13 に再試行。生成AI単独の後継予測と、2024年11月の原発表の本文を開けていない（it.impress.co.jp は通信許可の外）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
-  "concern": "2025-11-25 公表の値として正しいことは NRI のリリースで確認した。例年11月下旬に次の回が出るため、2026年版が近く公表される可能性がある。",
-  "why": "2026-11-13 に再試行。2026-11-11 時点で 2026年版のリリースは検索で見つからず、NRI のニュース一覧ページは一覧が表示されなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "面接準備（INTERVIEW_PLAYBOOK）：「LP16項目に案件をマッピング」",
-  "concern": "Amazon の Leadership Principles の数（16）が今も同じか。古い疑いは弱い。",
-  "why": "2026-11-13 に再試行。amazon.jobs・aboutamazon.com が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "lexicon-frontier",
   "tab": "lexicon",
   "current_text": "部門ごとに無統制にAIツール・エージェントが増殖する状態。2026年調査では9割超の企業が懸念を表明。",
@@ -1508,6 +1373,222 @@
   "current_text": "EUR-Lex の AI Omnibus 本文（規則(EU) 2026/1744）と第50条(2)猶予日",
   "concern": "12月2日は欧州委員会FAQ・ページで確認したが、条文は未読。",
   "why": "eur-lex がボット確認のため取得不可。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "エクサウィザーズ：法人向け生成AI「exaBase AI」〔旧exaBase 生成AI・2026年7月1日改称〕",
+  "concern": "改称の日付（7月1日）と提供会社。検索要約では「2026年7月より exaBase AI に名称変更」、提供は Exa Enterprise AI、親会社の代表取締役社長CEOは春田真氏で、アプリと矛盾しない。",
+  "why": "2026-11-13 に再試行。exawizards.com が通信許可の外で開けなかった。日付（1日）までは要約で確認できていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "ABEJA：エンタープライズプラットフォーム事業（旧デジタルプラットフォーム事業・2026年4月に名称変更）",
+  "concern": "名称変更の時期。検索要約では 2026-04-14 に変更を発表しており、アプリと一致する見込み。2026年8月期の通期決算は確認できていない。",
+  "why": "2026-11-13 に再試行。abejainc.com・TDnet の開示PDF（jpx.co.jp、finboard）が通信許可の外で開けなかった。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-11-13"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "PKSHA Technology：対話AI（PKSHA ChatAgent〔旧PKSHA Chatbot・2025年8月改称〕・PKSHA VoiceAgent / AIヘルプデスク）",
+  "concern": "公式 pkshatech.com で確認：PKSHA ChatAgent・PKSHA VoiceAgent は現行製品、社内向けは英語名「PKSHA AI Helpdesk」（アプリの『AIヘルプデスク』と同じ製品）、代表取締役は上野山勝也氏。未確認は『旧PKSHA Chatbot・2025年8月改称』の改称月のみ（検索要約は2025年7月とも書く）。",
+  "why": "公式サイトの現行ページに改称の記載が無く、2025年のお知らせ一覧は JS で取得できない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
+  "concern": "経営陣・事業名は未確認。",
+  "why": "laboro.ai はトップを含む全パスが HTTP 404（エラーページ本文のみ）で、会社概要を取得できない。www.laboro.ai は許可外。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "ギブリー：Track（Track Test・Track Talent Assessmentなど）・法人向け生成AI研修/導入支援・DX人材事業",
+  "concern": "公式 givery.co.jp で確認：『Track』は現役でスキルインテリジェンスプラットフォーム（導入650社以上、2026年12月に日本e-Learning大賞・HRテクノロジー大賞を受賞）、代表取締役社長は井手高志氏、AX事業に MANA。ただし『Track Test・Track Talent Assessment』という名称は公式の現行ページに見当たらず（Track Test は役員紹介に過去のプロダクトとして出るのみ）、アプリの記述がTrackの現在の説明（採用・育成・配置まで）より狭い可能性がある。MANA Studio は公式に記載を開けず。",
+  "why": "tracks.run・gomana.ai が許可外で製品ページを開けず、現行の製品名を確定できない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
+  "concern": "公式 flux.jp で確認：代表取締役CEO 永井元治氏、シリーズC ファーストクローズ総額60億円（2026-05-29）、JAPAN & AI SUMMIT 2026 は8月26日開催、連結従業員752名（2026年11月末）、サービスは FLUX Insight / Agent / Marketing。『9ドメイン/27オファリング』は営業資料ベースで公式サイトに記載が無く、確かめられない（アプリも資料ベースと明記）。",
+  "why": "公式サイトが許可外、公開の一次情報に記載なし。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Slalom：日本法人は2019年設立・2021年本格始動、港区愛宕。",
+  "concern": "公式日本語サイト（slalom.com/jp/ja/who-we-are）は「日本での事業を本格化／2020／日本で設立されました」と表示。アプリは「2019年6月設立・2021年3月本格始動」（JETRO告知）。法人の登記日と事業の起点で別の年を指している可能性があり、どちらが誤りとは決められない。所在地（港区愛宕2-5-1 愛宕グリーンヒルズMORIタワー7F）と日本の Country Lead 渡邉知志氏は公式サイトで確認済み。",
+  "why": "JETRO（www.jetro.go.jp）が許可外で、登記上の設立年月を確かめられない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Slalom：規模は資料により差（全社 約1万〜1.3万人／売上 約30億ドル）。",
+  "concern": "公式日本語サイトは「11カ国、45拠点」と表示（グローバル）。日本法人の人数・売上の公式記載は見つからない。米国サイトは12カ国に所在と表示。アプリの「約1万〜1.3万人／約30億ドル」は『資料により差』と範囲で断っており、公式で確かめる手段がない。",
+  "why": "公式に人数・売上の記載が無い。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "シャドーAI起因の情報漏洩コスト +67万ドル／漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）",
+  "concern": "検索結果（二次記事）では IBM 2026年版（2026-07-29公表）で世界平均499万ドル・シャドーAI関与43%（前年の2倍超）・AIガバナンス未整備68%（前年63%）。アプリは2025年版の値を『IBM 2025』と時点明記しているが、2026年版が最新。+67万ドルに当たる2026年の差額は二次記事で5.39百万ドル対4.63百万ドル（差0.76百万ドル）との記述があるが一次で未確認。",
+  "why": "ibm.com・newsroom.ibm.com・varonis.com・helpnetsecurity.com・asisonline.org が許可外で、本文を開けず。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
+  "concern": "McKinsey の2026年版の存在は検索要約のみ。数値は未確認。",
+  "why": "mckinsey.com が HTTP 503（2026-12-16 再試行）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "AIのROIを完全達成した企業 28%／57%が『期待値が高すぎた』と回答。投資規律とROI設計が課題（Gartner 2026）",
+  "concern": "Gartner 2026-04-07 リリースの『28%』の対象が I&O 部門のユースケースか企業全体かを確かめられない。",
+  "why": "gartner.com が HTTP 403。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
+  "concern": "Gartner が予測を更新したか未確認。",
+  "why": "gartner.com が HTTP 403。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "国内 生成AI市場規模 1,016億→8,028億円／2024→2028、CAGR84.4%。JEITAは2030年に1兆7,774億円と別予測（IDC Japan）",
+  "concern": "IDC Japan 生成AI市場予測の期間表記（2023→2028 か 2024→2028）と後継予測を確かめられない。",
+  "why": "IDC・it.impress.co.jp が許可外。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
+  "concern": "NRI「IT活用実態調査（2026年）」は2026-11-20公表（nri.com で開いて確認。566社、2026年9月調査）。生成AIは「導入済み（または導入推進中）」が73.1%と書かれ、2025年版の『導入済み』57.7%とは区分が違い、『導入済み』単独の2026年値は本文・PDFに無い。したがって57.7%を73.1%へ置換できない（定義違い）。アプリは『NRI 2025』と時点を明記しており、直ちに誤りではない。2026年版の『導入済み』単独値が分かれば更新する。",
+  "why": "『導入済み』単独の2026年値が公開資料に見当たらない（図2は画像）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "面接準備（INTERVIEW_PLAYBOOK）：「LP16項目に案件をマッピング」",
+  "concern": "LP の数（16）の現行性は未確認。古い疑いは弱い。",
+  "why": "amazon.jobs・aboutamazon.com が許可外。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "https://home.jeita.or.jp/system/seminar/pdf/seminar_yanoo.pdf",
+  "concern": "【確認済の事実】2026-12-16にHTTP 404（dead_link）。資料ライブラリ v25（NEC）。同サーバの別PDFは200。直し方（削除か差し替えか）は決められず。削除する場合は MCQS の src が v25／v26／v39 の問題各1問も要対応（insights の refs には含まれない）",
+  "why": "移転先を確かめられない（JEITAセミナー一覧が403、web.archive.org不許可）。置換案を作れないため未確認へ",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "https://home.jeita.or.jp/system/seminar/pdf/seminar_ogawa.pdf",
+  "concern": "【確認済の事実】2026-12-16にHTTP 404（dead_link）。資料ライブラリ v26（日立）。同サーバの別PDFは200。直し方（削除か差し替えか）は決められず。削除する場合は MCQS の src が v25／v26／v39 の問題各1問も要対応（insights の refs には含まれない）",
+  "why": "移転先を確かめられない（JEITAセミナー一覧が403、web.archive.org不許可）。置換案を作れないため未確認へ",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "https://home.jeita.or.jp/system/seminar/pdf/seminar_kobayashi.pdf",
+  "concern": "【確認済の事実】2026-12-16にHTTP 404（dead_link）。資料ライブラリ v39（富士通）。同サーバの別PDFは200。直し方（削除か差し替えか）は決められず。削除する場合は MCQS の src が v25／v26／v39 の問題各1問も要対応（insights の refs には含まれない）",
+  "why": "移転先を確かめられない（JEITAセミナー一覧が403、web.archive.org不許可）。置換案を作れないため未確認へ",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "v42 Technology Radar, Volume 32（2025-04）",
+  "concern": "検索結果ではVol.34（2026-04）、Vol.35（2026-11）が出ている。ただし v42 は特定の版（Vol.32）として書かれ『最新』とは書かれていないため誤りではなく、新版へ差し替えるかは判断事項。",
+  "why": "thoughtworks.com / www.thoughtworks.com がプロキシで許可されず、原文を開けていない（検索結果の要約のみ）",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "v65 State of AI-assisted Software Development 2025（DORA）",
+  "concern": "2026年版の有無。検索では2025年版が最新で、2026年版は見つからなかった（InfoQ Japan 2026-07 の『ai-dora-report』が別報告の可能性）",
+  "why": "dora.dev・www.infoq.com が許可されず本文を開けていない",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "v09 PwC, v24 METI(022_03_00), v60 METI(004_03_00), v64 BCG(2025-04)",
+  "concern": "リンクが開けるか",
+  "why": "HTTP 403（ボット確認／アクセス制限の可能性）。回避せず未確認",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "v12 Anthropic, v23/v34/v38 日立, v50 Greptile, v66 McKinsey, v67 JetBrains, v70 NTTデータ",
+  "concern": "リンクが開けるか・新版の有無",
+  "why": "プロキシが許可していないホストのため接続拒否（v40・v62・v65 の services.google.com は200で開けた）",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "JEITA seminar 3件（v25・v26・v39）の移転先",
+  "concern": "404の資料の移転先・代替の公開URL",
+  "why": "home.jeita.or.jp のセミナー一覧が403、web.archive.org も許可外。差し替え・削除の判断が要る（insights の refs には含まれず、MCQS には v25・v26・v39 の問題が各1問ある）",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "aidd-library",
+  "tab": "aidd",
+  "current_text": "スピーカーデック等（v03〜v05, v13〜v20 ほか約50件）の中身",
+  "concern": "リンク切れ以外の変化（削除・タイトル変更）",
+  "why": "HTTP 200/206 で開けることのみ確認。本文の再読はしていない",
   "first_seen": "2026-12-16",
   "last_tried": "2026-12-16"
  }

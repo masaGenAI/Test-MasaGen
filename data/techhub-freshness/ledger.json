@@ -79,30 +79,48 @@
    ]
   },
   "companies-c": {
-   "status": "blocked",
+   "status": "checked",
    "last_attempt": "2026-12-16",
    "fixed": 0,
    "partial": 0,
    "rejected": 0,
-   "unverified": 0,
-   "checked_ok": 0,
+   "unverified": 13,
+   "checked_ok": 12,
    "blocked_hosts": [
-    "www.pkshatech.com",
-    "laboro.ai",
-    "exawizards.com",
-    "www.abejainc.com",
-    "givery.co.jp",
-    "flux.jp"
+    "www.jetro.go.jp",
+    "prtimes.jp",
+    "www.amazon.jobs",
+    "newsroom.ibm.com",
+    "www.ibm.com",
+    "www.helpnetsecurity.com",
+    "www.varonis.com",
+    "www.asisonline.org",
+    "www.juas.or.jp",
+    "minkabu.jp",
+    "voix.jp",
+    "www.excite.co.jp",
+    "www.mckinsey.com(503)",
+    "www.gartner.com(403)",
+    "laboro.ai(全パス404)",
+    "tracks.run",
+    "gomana.ai",
+    "www.laboro.ai"
    ],
-   "coverage": "出典に届かず未点検",
-   "last_checked": "2026-11-13",
+   "coverage": "前回の未確認15件は全て再確認したが、直せた件は0（公式本文を開けたのは Slalom 日本サイト、総務省白書、NRI、IPA、PwC、Stanford HAI の各ページのみ）。JP_MARKET は総務省・NRI・Stanford・IPA・PwC 由来の行を照合（JUAS・IDC・Gartner・McKinsey・IBM・MIT NANDA・経産省は未照合）。PKSHA・エクサウィザーズ・ABEJA・ギブリー・FLUX は WebFetch では開けず、追加で Bash の curl で公式サイトを取得して確認した（Laboro.AI は laboro.ai の全パスが HTTP 404 で未確認）。DELIVERY_MODELS・職種別攻略・面接準備・逆質問の本文は走査しておらず（候補に日付つきの該当なし）。候補の『最新』8件のうち COMPANIES の OpenAI/IBM 行は担当外、REVERSE_Q の『最新動向』は一般語で対象外、26.7% は過去値として正しいので残した。 前回 unverified の15件のうち2件（exaBase AI 改称・ABEJA 事業名称変更）は公式で確認でき checked_ok に移した。",
+   "last_checked": "2026-12-16",
    "proxy_blocked": [
-    "www.pkshatech.com",
-    "laboro.ai",
-    "exawizards.com",
-    "www.abejainc.com",
-    "givery.co.jp",
-    "flux.jp"
+    "www.jetro.go.jp",
+    "prtimes.jp",
+    "www.amazon.jobs",
+    "newsroom.ibm.com",
+    "www.ibm.com",
+    "www.helpnetsecurity.com",
+    "www.varonis.com",
+    "www.asisonline.org",
+    "www.juas.or.jp",
+    "minkabu.jp",
+    "voix.jp",
+    "www.excite.co.jp"
    ]
   },
   "factbook-a": {
@@ -484,30 +502,46 @@
    "coverage": "新設時（2026-12-01〜02）に台帳の29出典を本文で確認して作成。NVIDIA は自社のプレスリリースで再確認、Gartner・CMA・A2A・Rapidus は報道で確認、ISO/IEC 42001 は規格番号のみ。クイズ300問は正解を伏せた解き直しで全問一致。"
   },
   "aidd-library": {
-   "status": "blocked",
+   "status": "checked",
    "last_attempt": "2026-12-16",
    "fixed": 0,
    "partial": 0,
    "rejected": 0,
-   "unverified": 0,
-   "checked_ok": 0,
+   "unverified": 9,
+   "checked_ok": 8,
    "blocked_hosts": [
-    "speakerdeck.com",
-    "insights.bcg.com",
-    "labs.cloudsecurityalliance.org",
-    "arxiv.org",
-    "www.slideshare.net",
-    "home.jeita.or.jp"
+    "thoughtworks.com",
+    "www.thoughtworks.com",
+    "dora.dev",
+    "www.infoq.com",
+    "web.archive.org",
+    "www.hitachi.co.jp",
+    "www.hitachi.com",
+    "resources.anthropic.com",
+    "www.greptile.com",
+    "mckinsey.com",
+    "resources.jetbrains.com",
+    "www.nttdata.com",
+    "(403) www.pwc.com",
+    "(403) www.meti.go.jp",
+    "(403) www.bcg.com"
    ],
-   "coverage": "出典に届かず未点検",
+   "coverage": "全95件のURLを curl で1件ずつ開閉確認（200/206＝開く 79、404＝3、403＝4、接続拒否＝9）。本文まで照合したのは v01・v10・v21・v52・v56・v63・v65・v69 の8件（日付・主要数値）と IPA DX動向の一覧。DORA・Thoughtworks Radar・McKinsey・JetBrains・日立・NTTデータ等はホスト不許可で原文を見ていない。スピーカーデック約50件は到達確認のみ。示唆6観点(i1〜i6)の refs に含まれる資料は、404の3件を含まず、根拠を失っていない。要旨・主要データは各資料の記述として直していない。",
    "proxy_blocked": [
-    "speakerdeck.com",
-    "insights.bcg.com",
-    "labs.cloudsecurityalliance.org",
-    "arxiv.org",
-    "www.slideshare.net",
-    "home.jeita.or.jp"
-   ]
+    "thoughtworks.com",
+    "www.thoughtworks.com",
+    "dora.dev",
+    "www.infoq.com",
+    "web.archive.org",
+    "www.hitachi.co.jp",
+    "www.hitachi.com",
+    "resources.anthropic.com",
+    "www.greptile.com",
+    "mckinsey.com",
+    "resources.jetbrains.com",
+    "www.nttdata.com"
+   ],
+   "last_checked": "2026-12-16"
   }
  },
  "runs": [
@@ -699,6 +733,17 @@
    "partial": 0,
    "rejected": 0,
    "unverified": 0
+  },
+  {
+   "date": "2026-12-16",
+   "areas": [
+    "companies-c",
+    "aidd-library"
+   ],
+   "fixed": 0,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 22
   }
  ]
 }
