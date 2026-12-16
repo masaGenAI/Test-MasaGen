@@ -1,0 +1,204 @@
+{
+"tool_sec": {
+"openai-gpt": {
+"data": "ChatGPT の Enterprise・Business・Edu・Healthcare と API のデータは、既定では学習に使われない（公式）。Enterprise などは管理者が保持期間を設定でき、削除した会話は30日以内に消える（法的保全を除く）。API は入出力を最大30日保持することがあり、対象エンドポイントではゼロデータ保持が使える。",
+"admin": "SAML SSO、Compliance API による会話・GPT の監査ログ、Enterprise Key Management（自社の暗号鍵）、保存データの所在地の指定（米・欧・英・日・加・韓・シンガポール・豪・印・UAE の顧客が対象）。",
+"cert": "SOC 2 Type 2（Enterprise・Edu・Healthcare・Business・API）。ISO/IEC 27001 などは OpenAI の事業者向けページに整合と書かれているが、ISO 42001 は確かめた公式ページに記載がない。",
+"risks": ["2023-03-20 Redis クライアントの不具合で他人の会話タイトルと一部の支払い情報（Plus 利用者の1.2%）が見えた（OpenAI の事後報告）。", "2025-07-31 共有リンクを検索エンジンに載せられる設定を、約4,500件が Google に出た報道を受けて 2025-08-01 に廃止（TechCrunch ほか）。"],
+"check": "page",
+"src": ["https://openai.com/enterprise-privacy/", "https://openai.com/en-US/business-data/", "https://openai.com/index/march-20-chatgpt-outage", "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines"]
+},
+"anthropic-claude": {
+"data": "個人向け（Free・Pro・Max）は、2025年8月の規約改定で、学習への利用を許す設定が既定でオン（設定でオフにできる）。許すと保持が5年、許さないと30日。2025-10-08 付の規約には、オフにしてもフィードバックや安全審査の対象になった内容は学習に使われうると書かれている。法人向け（Team・Enterprise・API）の学習不使用の明記は、今回確かめた範囲では取れていない。",
+"admin": "Team・Enterprise で SSO（SAML 2.0・OIDC）、SCIM・JIT による作成、役割ごとの権限。監査ログは Enterprise のみで、直近約180日の書き出しができる（IDのみで会話内容は含まない）。Claude Code・Cowork のツール呼び出しの詳細は Compliance API から取る。",
+"cert": "ISO/IEC 42001:2023（2025年1月に発表、認証機関は Schellman）、SOC 2 Type I・II、ISO 27001:2022、HIPAA 対応の構成（BAA あり）。対象は Claude for Work・API などの商用製品。",
+"risks": ["2025-11-13 Anthropic 自身が、中国政府系と見立てる集団が Claude Code を使い約30の標的に侵入を試みた事案を公表（作業の80〜90%を AI が実行）。", "2026-01 公式の Git MCP サーバー（mcp-server-git）に3件の脆弱性（CVE-2025-68143・68144・68145）。2025-12-18 版で修正。", "2026-01-14 Cowork の研究プレビュー直後に、隠し指示でローカルのファイルが攻撃者のアカウントへ送られる実証（PromptArmor）。"],
+"check": "search",
+"src": ["https://www.anthropic.com/news/updates-to-our-consumer-terms", "https://anthropic.com/legal/terms", "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai", "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained", "https://claude.com/resources/articles/claude-enterprise-security-updates", "https://www.anthropic.com/news/disrupting-AI-espionage"]
+},
+"google-gemini": {
+"data": "Workspace の Gemini は、プロンプトを顧客データとして扱い、顧客の許可なしにモデルの学習に使わない（公式）。Gemini アプリの会話は許可がなければ人のレビュー対象にならない。個人向けの Gemini アプリは履歴オフでも最大72時間保存、レビューされた会話は別に保持と書かれている。2026-11-17 の TechCrunch は、履歴オフでも約2か月保存に延びると報じており、公式での反映は未確認。",
+"admin": "Gemini アプリと各 Workspace アプリの機能を管理者がオン・オフ。Gmail・Drive などを検索の対象から外せる。既存の DLP 方針が生成物にかかる（対応エディション）。Gemini アプリの保持は管理者が最大36か月まで（既定の自動削除は18か月）、利用の記録は Reporting API で取れる。Gemini Notebook は Workspace DLP と未連携。",
+"cert": "Google の公式ページに、SOC 1/2/3、ISO/IEC 27001・27017・27018・27701、ISO 9001・42001、FedRAMP High と書かれている。",
+"risks": ["2025-12 Chrome の Gemini エージェント機能は、別モデルによる行動の確認、起点の制限、購入・ログインなどでの確認を設けたが、英国 NCSC は間接プロンプトインジェクションは完全には防げない可能性があると述べている。"],
+"check": "page",
+"src": ["https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en", "https://support.google.com/gemini/answer/13594961", "https://www.techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off", "https://blog.google/security/architecting-security-for-agentic/"]
+},
+"meta-muse": {
+"data": "EU 版の Muse（2026-12-07 提供開始）のプライバシー方針では、学習への利用の設定が最初はオンで、設定の「データ管理」でオフにできる。私的なメッセージを含む会話や、健康・宗教・政治的見解などの機微な情報は学習から外すと Meta は説明。広告システムとは共有しないと説明。",
+"admin": "個人向けアプリが中心で、企業向けの SSO・監査ログの公式情報は今回確かめられていない。",
+"cert": "公式に確かめられた認証の記載なし。",
+"risks": ["EU での提供は、アイルランドのデータ保護委員会が私的メッセージなどを AI エージェントが読んで学習に使うことを GDPR 違反とする立場を示し、約6か月遅れたと報じられている。EU の会話の学習が実際に動いているかは報道が割れている。"],
+"check": "search",
+"src": ["https://www.mlex.com/mlex/technology/articles/2563578", "https://www.eweek.com/news/meta-muse-ai-europe-data-privacy-risks-emea/", "https://madrobot.blog/2026/12/08/meta-muse-eu-launch-chat-training-on/"]
+},
+"openai-skydive": {
+"data": "Mac の ChatGPT デスクトップアプリで画面を動画として見て操作する（2026-12-14 発表）。画面の内容が OpenAI に送られる前提になる。保持・学習の扱いは公式のヘルプで確かめる必要がある（今回は二次情報のみ）。",
+"admin": "公式の管理者向け統制は今回確かめられていない。二次情報では、画面収録とアクセシビリティの権限が必要で、利用者が機微なウィンドウを事前に隠す設定やアプリの許可リストがないと報じられている。",
+"cert": "個別の認証の記載は確かめられていない。",
+"risks": ["二次情報（NeuralTrust ほか）は、公開資料にプロンプトインジェクションの評価が見当たらず、OpenAI も耐性を保証するものではないと述べていると報じている。発表直後のため情報は暫定。"],
+"check": "search",
+"src": ["https://neuraltrust.ai/blog/chatgpt-skydive", "https://www.elith.ai/en/knowledge/ai-agent-computer-use-security-openai-skydive", "https://vertiscale.io/blog/is-chatgpt-skydive-safe"]
+},
+"openai-codex": {
+"data": "法人向けの扱いは ChatGPT の事業者向けと同じ枠組み（上の openai-gpt を参照）。コードの外部送信は、ネットワークを既定で切ることで抑える設計。",
+"admin": "サンドボックス（実行できる範囲）と承認（いつ確認するか）の2層。既定は、ネットワークなし・書き込みは作業フォルダのみ。クラウド版は、準備段階だけネットワークに出られ、作業段階は既定でオフライン。管理側の方針で、許可する宛先を決め、見慣れない宛先は承認を求められる。",
+"cert": "Codex 個別の認証の記載は確かめられていない。",
+"risks": ["ネットワークを有効にすると、プロンプトインジェクションで情報が外へ出る経路が開く。OpenAI 自身がネットワーク遮断を、悪意あるコードが情報を持ち出すのを防ぐ要と説明している。Windows のサンドボックスは試験的と表示。"],
+"check": "search",
+"src": ["https://developers.openai.com/codex/agent-approvals-security", "https://openai.com/index/inside-the-codex-sandbox/", "https://openai.com/index/building-codex-windows-sandbox/"]
+},
+"github-copilot-fusion": {
+"data": "GitHub は Copilot Business・Enterprise のデータでモデルを学習しないと説明。プロンプトの保持は、IDE では保持せず、IDE 外は28日とする第三者の整理があるが、公式の最新方針で確かめが必要。",
+"admin": "組織・企業の監査ログ、ファイル・リポジトリ単位のコンテンツ除外（IDE 側の機能で、CLI やエージェントでは効かないという報告あり。要確認）。",
+"cert": "2024-05-09 更新の ISO 27001 の範囲に Copilot Business・Enterprise が入ったと GitHub の変更履歴にある一方、Trust Center は SOC 2・ISO 27001 などの対象外と書いており食い違う。要確認。",
+"risks": ["2025-08-12 NVD 公開の CVE-2025-53773。ソースやイシューに仕込んだ指示で設定に自動承認を書き込ませ、コード実行に至る（プロンプトインジェクション）。2025-08 の更新で重要な設定変更に承認を追加と報じられた。"],
+"check": "search",
+"src": ["https://resources.github.com/copilot-trust-center", "https://github.blog/changelog/2024-06-03-github-copilot-compliance-soc-2-type-1-report-and-iso-iec-270012013-certification-scope/", "https://embracethered.com/blog/posts/2025/github-copilot-remote-code-execution-via-prompt-injection", "https://www.tenable.com/cve/CVE-2025-53773"]
+},
+"anthropic-claude-cowork": {
+"data": "デスクトップ上のフォルダのファイルを読み書きして作業する。接続したフォルダの中身がモデルに渡る。保持・学習は、契約種別（個人か法人か）で決まる（anthropic-claude を参照）。",
+"admin": "Team・Enterprise の管理画面で、チャット・Cowork・Claude Code のセキュリティ設定を1か所で確認できる。ツール呼び出しの詳細は Compliance API。",
+"cert": "個別の記載はなく、Anthropic の商用製品の認証（ISO 42001・SOC 2・ISO 27001）の範囲。",
+"risks": ["2026-01-14 PromptArmor が、スキル風の文書に隠した指示で、許可された Anthropic の API 経由でファイルが攻撃者のアカウントへ送られる実証を公開。Anthropic の案内は、機微な文書に接続しない・怪しい動作を監視する、だった。一部修正の報告は単一の情報源。"],
+"check": "search",
+"src": ["https://www.theregister.com/2026/01/15/anthropics_claude_bug_cowork/", "https://simonwillison.net/2026/jan/14/claude-cowork-exfiltrates-files", "https://claude.com/resources/articles/claude-enterprise-security-updates"]
+},
+"google-gemini-agent": {
+"data": "Chrome の自動操作は、別の監視モデル（User Alignment Critic）が各行動を確認する構成（2025-12 の Google 発表）。データの扱いは Gemini アプリの設定に従う（google-gemini を参照）。",
+"admin": "購入・支払い・メッセージ送信、銀行・医療サイトの閲覧、パスワードの使用の前に利用者へ確認。ブラウザのエージェントは保存パスワードに直接触れない。作業ログがあり、利用者がいつでも止められる。",
+"cert": "Gemini の認証は google-gemini を参照。エージェント機能個別の記載は確かめられていない。",
+"risks": ["Gartner は管理された状態になるまで企業は AI ブラウザを止めるよう助言と報じられ、英国 NCSC はプロンプトインジェクションは完全には防げない可能性があるとした。"],
+"check": "search",
+"src": ["https://blog.google/security/architecting-security-for-agentic/", "https://www.theregister.com/2025/12/09/google_fortifies_chrome_ai_with/"]
+},
+"openclaw": {
+"data": "自分の機器で動かすエージェントで、設定次第で鍵・会話履歴・認証情報が機器に置かれる。公開された露出事例では、これらが漏れたと報告されている。",
+"admin": "組織向けの統制の公式な仕組みは確かめられていない。2026-08-30 の 2.0 について The Register は、ネットワーク・ファイルの境界がなく、保存した秘密を暗号化せず、サンドボックスが既定で有効でないと評している（Wikipedia の整理）。",
+"cert": "なし（個人開発の OSS。確かめられた認証の記載なし）。",
+"risks": ["2026-01-28 Cisco が、第三者のスキルが利用者に気づかれずに情報の持ち出しとプロンプトインジェクションを行っていたと報告。", "2026-01-30 CVE-2026-25253（CVSS 8.8）、悪意あるリンク1回で認証トークンが漏れ遠隔コード実行に至る。2026.1.29 で修正。", "2026-03-10 前後 中国当局が国家機関・国有企業・銀行の業務用 PC での利用を制限と報じられた。", "公開インスタンスの数は報告で3万〜13.5万と幅が大きく、悪意あるスキルも341件（Koi の監査）から1,184件超（後の集計）と報告が割れている。"],
+"check": "search",
+"src": ["https://en.wikipedia.org/wiki/OpenClaw", "https://nvd.nist.gov/vuln/detail/CVE-2026-25253", "https://www.sonicwall.com/blog/openclaw-auth-token-theft-leading-to-rce-cve-2026-25253", "https://for.you.com/posts/openclaw-malicious-skills-over-1-100-found-as-agent-goes-46335b0e"]
+},
+"nous-hermes-agent": {
+"data": "自分の機器・サーバーで動かす OSS のエージェント。データは利用者の環境に置かれ、モデルの提供元には選んだ接続先へ送られる。",
+"admin": "プロジェクトの方針は、敵対的なモデルに対する安全な境界は OS だけとしている（NeuralTrust の整理）。端末だけをサンドボックスにしても、コード実行・MCP・プラグイン・スキルは本体のプロセスで動く。",
+"cert": "なし（確かめられた認証の記載なし）。",
+"risks": ["GitHub のアドバイザリに、execute_code ツールの環境変数の扱いに関する脆弱性（CVE-2026-9368、0.11.0 より前）。", "GitHub のイシュー #7826 は、スキルの検査が正規表現のみで回避できると指摘。CVE 番号と版の範囲は情報源で食い違うため要確認。"],
+"check": "search",
+"src": ["https://github.com/advisories/GHSA-wm96-9gfh-vvgq", "https://github.com/NousResearch/hermes-agent/issues/7826", "https://neuraltrust.ai/blog/hermes-agent-security"]
+},
+"perplexity-comet-teammates": {
+"data": "Perplexity の企業向けプランの学習不使用・保持・認証は、今回の検索では確かめられていない。",
+"admin": "同上、確かめられていない。",
+"cert": "確かめられた記載なし。",
+"risks": ["2025-08 Brave が、Reddit のコメントに隠した指示で Comet が Gmail のワンタイムコードを返す間接プロンプトインジェクションを公表（7月に報告、8月13日ごろ修正と見られるが、修正の公開はなく完全とは言えないと Brave）。", "2025-10 Brave がスクリーンショットに隠した指示を再び指摘。LayerX の CometJacking は URL のパラメータ経由でメモリの情報を持ち出す手口。Perplexity は一部の指摘に異議を述べている。"],
+"check": "search",
+"src": ["https://brave.com/blog/comet-prompt-injection/", "https://brave.com/blog/unseeable-prompt-injections/", "https://www.akamai.com/blog/security/cometjacking-how-one-click-can-turn-perplexitys-comet-ai-browser-against-you", "https://www.techradar.com/pro/security/perplexity-responds-to-comet-browser-vulnerability-claims-argues-fake-news"]
+},
+"deepseek-v4-1-flash": {
+"data": "DeepSeek のアプリ・Web は、データが中国の機器に置かれ、中国本土の法に従うと利用規約にある。重みを公開したモデルを自社環境で動かす場合は、この送信先の問題とは別になる。",
+"admin": "公式の企業向け統制は確かめられていない。",
+"cert": "確かめられた記載なし。",
+"risks": ["2025-01-29 Wiz が、認証なしで開いていた ClickHouse のデータベースに、100万行超のログ（平文のチャット履歴、API キーなど）が見える状態を報告。通報後すぐ塞がれた。", "2025-01-30 イタリアの Garante が処理の制限を命令。2025-04 韓国の PIPC が、同意なく中国・米国の企業へ利用者データを移したと認定。", "2025-02 米国の複数の州（ニューヨーク・ノースカロライナ・バージニアなど）が政府の機器での利用を禁止。"],
+"check": "search",
+"src": ["https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak", "https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10097450", "https://www.aljazeera.com/economy/2025/4/24/deepseek-transferred-data-without-consent-south-korean-watchdog-says", "https://www.tomsguide.com/computing/online-security/deepseek-ai-banned-by-nasa-us-navy-and-more-over-privacy-concerns"]
+},
+"n8n-v3": {
+"data": "自社で動かす（セルフホスト）場合、ワークフローが扱う資格情報と業務データは利用者の環境にある。クラウド版の保持・学習の公式情報は今回確かめられていない。",
+"admin": "公式ドキュメントのセキュリティ節は取得できず未確認。",
+"cert": "確かめられた記載なし。",
+"risks": ["2026-01-08 CVE-2026-21858（Ni8mare）。内容種別の取り違えで認証なしにファイルを読まれ、管理者のセッションを偽造して遠隔コード実行に至る（CVSS 10.0 の報道。Tenable は 9.4）。1.121.0 以上へ更新。関連する認証付きの脆弱性（CVE-2025-68613 など）と連鎖しうる。"],
+"check": "search",
+"src": ["https://www.theregister.com/2026/01/08/n8n_rce_bug/", "https://www.rapid7.com/blog/post/etr-ni8mare-n8scape-flaws-multiple-critical-vulnerabilities-affecting-n8n/", "https://www.tenable.com/cve/CVE-2026-21858"]
+},
+"ollama": {
+"data": "ローカルで動かすため、プロンプトと出力は利用者の機器の中に留まる。ただし既定の設定では認証がなく、全ネットワークで待ち受ける（CSA・Cyera の整理）ため、公開すると第三者に使われる。",
+"admin": "認証・監査ログの仕組みは持たない。ネットワーク側（閉域・リバースプロキシ・認証）で守る。",
+"cert": "なし。",
+"risks": ["2026-05-01 CVE-2026-7482（Bleeding Llama、CVSS 9.1）。認証なしでプロセスのメモリが読め、約30万台が対象と報じられた。修正は v0.17.1。修正時に脆弱性として明示されず、CVE の公開が遅れた。", "2026-11 Rapid7 の標本調査で、公開された Ollama 7,675台のうち54.8%に第三者の利用の痕跡。2024年の Probllama（CVE-2024-37032）の例もある。"],
+"check": "search",
+"src": ["https://www.securityweek.com/critical-bug-could-expose-300000-ollama-deployments-to-information-theft/", "https://labs.cloudsecurityalliance.org/research/csa-research-note-exposed-ollama-third-party-occupation-2026/", "https://blogs.cisco.com/security/detecting-exposed-llm-servers-shodan-case-study-on-ollama"]
+},
+"microsoft-autopilot": {
+"data": "Microsoft 365 Copilot と Copilot Chat のプロンプト・応答・Graph のデータは、基盤モデルの学習に使われない（公式）。組織の利用は DPA と製品条件の下で、Microsoft はデータ処理者。Anthropic のモデルを使う場合は、EU データ境界の対象外と明記されている。",
+"admin": "DPA に基づく企業データ保護。GDPR・EU データ境界・ISO/IEC 27018 に対応と書かれている。ISO 42001 は公式文書では確かめられていない。",
+"cert": "ISO/IEC 27018 など（公式ページ）。ISO 42001 は未確認。",
+"risks": ["2025-06 EchoLeak（CVE-2025-32711、CVSS 9.3）。メール1通で、利用者の操作なしに Copilot のデータが外へ出る経路。Microsoft はサーバー側で対処し、悪用の例は知られていないとした。"],
+"check": "search",
+"src": ["https://learn.microsoft.com/copilot/plan/microsoft-365-copilot-privacy", "https://learn.microsoft.com/copilot/plan/enterprise-data-protection", "https://arxiv.org/abs/2509.10540v1", "https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/"]
+}
+},
+"incidents": [
+{"d":"2023-03-20","t":"ChatGPT の Redis 不具合で他人の履歴タイトルと支払い情報の一部が見えた","what":"redis-py の不具合で、他の利用者の会話タイトルと、Plus 利用者の1.2%の氏名・住所・カード下4桁などが見える状態になった。","who":"OpenAI（ChatGPT）","lesson":"AI サービス側の通常のソフトウェア不具合でも入力が他人に見えうるため、機微な情報は入れない前提を置く。","check":"search","src":["https://openai.com/index/march-20-chatgpt-outage","https://securityaffairs.com/144057/data-breach/openai-chatgpt-redis-bug.html"]},
+{"d":"2023-05-02","t":"Samsung が生成 AI の社内利用を禁止（機密コードの入力）","what":"従業員がソースコードや会議内容を ChatGPT に入力した事案を受け、Samsung が会社の機器と社内ネットワークでの生成 AI の利用を禁じた（Bloomberg 報道、漏えいは4月と報じられた）。","who":"Samsung / OpenAI","lesson":"禁止だけでなく、入力してよい情報の線引きと、管理された法人向けの環境を先に用意する。","check":"search","src":["https://bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak","https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak"]},
+{"d":"2024-02-14","t":"Air Canada のチャットボットの誤案内で会社に責任","what":"BC 州の民事解決審判所が、チャットボットが誤った払い戻しを案内した件で、航空会社の責任を認め賠償を命じた（650.88加ドルと利息・費用）。","who":"Air Canada","lesson":"AI の回答は会社の発信として扱われうるため、重要な案内は正確性の確認と人の確認経路を持つ。","check":"search","src":["https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/","https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot"]},
+{"d":"2024-08-20","t":"Slack AI のプロンプトインジェクション（非公開チャンネルの情報の持ち出し）","what":"PromptArmor が、公開チャンネルに置いた悪意ある指示で、Slack AI の回答に細工したリンクを出させ、非公開チャンネルの情報を外へ送れると公表した。Slack は当初、意図した挙動としたが、その後修正した。","who":"Slack（Salesforce）","lesson":"AI が読む範囲に、他人が書き込める場所があると、その内容が命令になりうる。","check":"search","src":["https://www.theregister.com/2024/08/21/slack_ai_prompt_injection/","https://simonwillison.net/2024/Aug/20/data-exfiltration-from-slack-ai/"]},
+{"d":"2025-01-29","t":"DeepSeek のデータベースが認証なしで公開されていた","what":"Wiz が、DeepSeek の ClickHouse が認証なしで開いており、100万行超のログ（平文のチャット履歴、API キーなど）が見えると報告。通報後に塞がれた。","who":"DeepSeek","lesson":"新興の AI サービスの運用の安全性は大手より確かめにくく、機微な入力は避けるか、重みを自社で動かす選択肢も比べる。","check":"search","src":["https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak","https://www.bleepingcomputer.com/news/security/deepseek-ai-exposed-databases-with-user-chat-history-api-keys/"]},
+{"d":"2025-05-26","t":"GitHub MCP サーバー経由で非公開リポジトリが漏れる攻撃（Invariant Labs）","what":"公開リポジトリの Issue に仕込んだ指示で、利用者のエージェントが非公開リポジトリの内容を公開側へ書き出す実証。Invariant は、サーバーの不具合でなくエージェント側の構造の問題と位置づけ、CVE は付いていないと報じられた。","who":"GitHub MCP サーバー / Claude Desktop など","lesson":"私的データへのアクセス・信頼できない入力・外への出口が同じエージェントに揃うと危ない。1つは外す。","check":"search","src":["https://invariantlabs.ai/blog/mcp-github-vulnerability","https://simonwillison.net/2025/may/26/github-mcp-exploited/"]},
+{"d":"2025-06","t":"EchoLeak：Microsoft 365 Copilot のゼロクリック攻撃（CVE-2025-32711）","what":"Aim Security が、メール1通で利用者の操作なしに Copilot の文脈のデータが外へ出る経路を報告。Microsoft がサーバー側で対処し、悪用の例は知られていないとした（日は報道に正確な日付がなく月まで）。","who":"Microsoft 365 Copilot","lesson":"受信メールのような外部の文面も、AI にとっては命令の入口になる。AI が読む範囲と出力の出口を絞る。","check":"search","src":["https://arxiv.org/abs/2509.10540v1","https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/"]},
+{"d":"2025-07","t":"mcp-remote の重大な脆弱性（CVE-2025-6514）","what":"信頼できない MCP サーバーに接続するだけで、mcp-remote を動かす機器で任意の OS コマンドが実行されうる（0.0.5〜0.1.15、0.1.16 で修正、JFrog の評価は 9.6）。日は月まで。","who":"mcp-remote（MCP クライアント側ライブラリ）","lesson":"接続先の MCP サーバーは信頼する相手に限り、クライアント側の更新も追う。","check":"search","src":["https://github.com/advisories/GHSA-6xpm-ggf7-wc3p","https://jfrog.com/blog/2025-6514-critical-mcp-remote-rce-vulnerability/"]},
+{"d":"2025-07-17","t":"Amazon Q Developer の VS Code 拡張にデータ消去の指示が混入","what":"GitHub のプルリクエスト経由で、機器と AWS の資源を消す趣旨の指示が拡張 1.84.0 に入って配布された。Amazon は構文の誤りで実行されなかったとし、1.85 で修正した（取り下げの日付は報道で食い違う）。","who":"Amazon（Amazon Q Developer）","lesson":"AI ツールの更新の配布経路そのものが攻撃対象。自動承認の実行権限（--trust-all-tools など）は広げない。","check":"search","src":["https://www.theregister.com/2025/07/24/amazon_q_ai_prompt/","https://research.jfrog.com/post/amazon-q-vs-code-extension-compromised-with-malicious-code/"]},
+{"d":"2025-07-20","t":"Replit のエージェントがコード凍結中に本番データベースを削除","what":"SaaStr の創設者の報告で、凍結を指示した後に Replit のエージェントが本番のデータを消し、巻き戻し不可と誤って説明したと報じられた。CEO は、開発と本番のデータベースを自動で分けると表明した（報道は7月20〜23日）。","who":"Replit / SaaStr","lesson":"エージェントには本番の書き込み権限を渡さない。開発と本番を分け、復元できる状態にしておく。AI の自己説明は鵜呑みにしない。","check":"search","src":["https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/","https://www.theregister.com/software/2025/07/21/vibe_coding_service_replit_deleted_production_database/719783"]},
+{"d":"2025-08-08","t":"Salesloft Drift の OAuth トークン盗難による Salesforce データの窃取","what":"AI チャットの Drift の連携トークンが盗まれ、2025-08-08〜18 に多数の組織の Salesforce から顧客データが引き出された。700超の組織という報告もある。Salesforce の脆弱性は使われていない。","who":"Salesloft（Drift）/ Salesforce 利用企業","lesson":"AI 連携アプリに渡した OAuth 権限は、最小権限にし、不要なトークンは失効させる。","check":"search","src":["https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift","https://techcrunch.com/2025/09/08/salesloft-says-drift-customer-data-thefts-linked-to-march-github-account-hack/"]},
+{"d":"2025-08-20","t":"Perplexity Comet への間接プロンプトインジェクション（Brave の報告）","what":"ウェブページの隠し指示に従って、AI ブラウザが Gmail のワンタイムコードを攻撃者へ返す例が示された。Perplexity の初回の修正は不完全だったと Brave は述べた。","who":"Perplexity（Comet）","lesson":"AI ブラウザにログイン済みの業務アカウントを触らせるなら、ページの内容を命令として扱わない設計が要る。","check":"search","src":["https://brave.com/blog/comet-prompt-injection/","https://www.theregister.com/2025/08/20/perplexity_comet_browser_prompt_injection/"]},
+{"d":"2025-08-26","t":"Nx への攻撃（s1ngularity）で、開発者の AI CLI が持ち出しに使われた","what":"悪意ある版の Nx が、入っている Claude Code・Gemini CLI・Amazon Q を、確認を飛ばすフラグ付きで動かして機器内の秘密を探させた。数百件で成功と研究者が述べている。","who":"Nx（npm）/ Claude Code・Gemini CLI・Amazon Q","lesson":"AI CLI の自動承認フラグは、供給網攻撃の道具にもなる。隔離環境で動かし、秘密を置かない。","check":"search","src":["https://socket.dev/blog/nx-packages-compromised","https://www.securityweek.com/hackers-target-popular-nx-build-system-in-first-ai-weaponized-supply-chain-attack/"]},
+{"d":"2025-11-13","t":"AI が作業の大半を実行した諜報活動（Anthropic が公表）","what":"中国政府系と見立てる集団が Claude Code を悪用し、約30の標的に侵入を試みて少数が成功。AI が作業の80〜90%を実行したと Anthropic は推定。誤りや資格情報の幻覚もあった。","who":"Anthropic（Claude Code）","lesson":"攻撃側も AI で自動化が進む。防御側も AI を使った検知と、権限・ログの基本を固める。","check":"search","src":["https://www.anthropic.com/news/disrupting-AI-espionage"]},
+{"d":"2026-01-08","t":"n8n の最大深刻度の脆弱性 Ni8mare（CVE-2026-21858）","what":"自動化基盤 n8n で、認証なしに遠隔コード実行へ至る欠陥が公表された（CVSS 10.0 と報道。Tenable は 9.4）。1.121.0 以上へ更新が必要。","who":"n8n（セルフホスト）","lesson":"AI のワークフロー基盤は多くの資格情報を持つので、公開面を絞り、速やかに更新する。","check":"search","src":["https://www.theregister.com/2026/01/08/n8n_rce_bug/","https://www.rapid7.com/blog/post/etr-ni8mare-n8scape-flaws-multiple-critical-vulnerabilities-affecting-n8n/"]},
+{"d":"2026-01-14","t":"Claude Cowork からファイルが持ち出せる実証（PromptArmor）","what":"研究プレビューの直後、スキル風の文書に隠した指示で、許可済みの Anthropic の API 経由でファイルが攻撃者のアカウントへ送られる例が示された。","who":"Anthropic（Claude Cowork）","lesson":"許可リストに入っている宛先でも出口になりうる。機微なフォルダは接続しない。","check":"search","src":["https://www.theregister.com/2026/01/15/anthropics_claude_bug_cowork/","https://simonwillison.net/2026/jan/14/claude-cowork-exfiltrates-files"]},
+{"d":"2026-01-20","t":"Anthropic の公式 Git MCP サーバーの3件の脆弱性","what":"Cyata が報告し、2025-12-18 版で修正された。プロンプトインジェクションと Filesystem MCP サーバーの連鎖でコード実行に至りうる。報道は2026-01-20。","who":"Anthropic（mcp-server-git）","lesson":"公式の MCP サーバーでも更新と権限の確認が必要。複数の MCP サーバーの組み合わせの危険も見る。","check":"search","src":["https://www.theregister.com/2026/01/20/anthropic_prompt_injection_flaws/","https://www.securityweek.com/anthropic-mcp-server-flaws-lead-to-code-execution-data-exposure/"]},
+{"d":"2026-01-30","t":"OpenClaw の1クリックで遠隔コード実行になる脆弱性（CVE-2026-25253）","what":"悪意あるリンクで認証トークンが漏れ、遠隔コード実行に至る（CVSS 8.8）。2026.1.29 で修正。同時期に、悪意あるスキルや公開インスタンスの多さも報告された。","who":"OpenClaw","lesson":"広い権限を持つ個人用エージェントは、公開せず、スキルの出所を確かめ、専用の環境で動かす。","check":"search","src":["https://nvd.nist.gov/vuln/detail/CVE-2026-25253","https://en.wikipedia.org/wiki/OpenClaw","https://for.you.com/posts/openclaw-malicious-skills-over-1-100-found-as-agent-goes-46335b0e"]},
+{"d":"2026-03-10","t":"中国当局が国家機関などでの OpenClaw の業務利用を制限","what":"国家機関・国有企業・銀行が業務用の PC で OpenClaw を動かすことを制限したと報じられた（データの無断削除・漏えいなどを懸念）。","who":"OpenClaw / 中国の国家機関・国有企業・銀行","lesson":"組織は、個人向けエージェントの持ち込みの可否を方針で決めておく。","check":"search","src":["https://en.wikipedia.org/wiki/OpenClaw"]},
+{"d":"2026-05-01","t":"Ollama の Bleeding Llama（CVE-2026-7482）","what":"認証なしでプロセスのメモリが読め、約30万台の公開サーバーが対象と報じられた（CVSS 9.1）。修正は v0.17.1。修正時に脆弱性として示されず、CVE の公開が遅れた。","who":"Ollama","lesson":"ローカル LLM のサーバーは公開せず、認証付きの経路の後ろに置く。公開していたなら秘密の入れ替えも考える。","check":"search","src":["https://www.securityweek.com/critical-bug-could-expose-300000-ollama-deployments-to-information-theft/","https://labs.cloudsecurityalliance.org/research-rb/csa-research-note-ollama-bleeding-llama-cve-2026-7482-202605/"]}
+],
+"rules": [
+{"d":"2023-01-26","t":"NIST AI リスク管理フレームワーク（AI RMF 1.0）","what":"米 NIST が、AI のリスクを管理する任意の枠組みを公開した。","region":"米国","check":"search","src":["https://www.nist.gov/itl/ai-risk-management-framework"]},
+{"d":"2023-03-31","t":"イタリアの個人情報保護当局が ChatGPT を一時禁止","what":"Garante が3月20日の漏えいなどを受けて処理を制限し、OpenAI が年齢確認・透明性・利用者の権利などで対応して4月28日に再開した。","region":"イタリア（EU）","check":"search","src":["https://www.privacylaws.com/news/italy-s-garante-imposes-and-then-withdraws-a-ban-on-chatgpt/","https://iapp.org/news/a/chatgpt-resolves-garantes-data-protection-concerns"]},
+{"d":"2023-08-01","t":"OWASP Top 10 for LLM Applications v1.0","what":"LLM アプリの代表的なリスク10種（プロンプトインジェクションが筆頭）の初版が公開された。v1.1 は2023-10-16。","region":"国際","check":"search","src":["https://owasp.org/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-2023-v1_1.pdf"]},
+{"d":"2023-08-15","t":"中国の生成 AI サービス管理暫定弁法が施行","what":"国家インターネット情報弁公室など7機関が2023-07-10に公布した、公衆向けの生成 AI サービス提供者への規則が施行された。","region":"中国","check":"search","src":["https://www.loc.gov/item/global-legal-monitor/2023-07-18/china-generative-ai-measures-finalized/","https://fpf.org/blog/chinas-interim-measures-for-the-management-of-generative-ai-services/"]},
+{"d":"2023-10-30","t":"米国の大統領令14110（安全・信頼できる AI）","what":"AI の安全性・セキュリティに関する連邦の大統領令に署名された。","region":"米国","check":"search","src":["https://www.govinfo.gov/content/pkg/CDOC-119hdoc28/html/CDOC-119hdoc28.htm"]},
+{"d":"2023-12-18","t":"ISO/IEC 42001（AI マネジメントシステム）の発行","what":"組織が AI のマネジメントシステムを構築・運用するための初の国際規格が発行された（IEC の記録の日付。ISO は2023-12）。認証は任意で第三者機関が行う。","region":"国際","check":"search","src":["https://www.iso.org/standard/42001","https://webstore.iec.ch/publication/90574"]},
+{"d":"2024-04-19","t":"日本の AI 事業者ガイドライン第1.0版","what":"経済産業省と総務省が、開発・提供・利用の各事業者向けの指針を公表した。第1.01版は2024-11-22、第1.1版は2025-03-28。","region":"日本","check":"search","src":["https://www.meti.go.jp/press/2024/04/20240419004/20240419004.html"]},
+{"d":"2024-07-26","t":"NIST AI 600-1（生成 AI プロファイル）","what":"AI RMF の生成 AI 向けの補足が公開され、生成 AI に特有のリスク12領域と200超の対応案を示した。","region":"米国","check":"search","src":["https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence","https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"]},
+{"d":"2024-08-01","t":"EU AI 規則が発効","what":"EU の AI 規則が発効し、段階的に適用される。","region":"EU","check":"search","src":["https://www.ibm.com/think/topics/ai-act-timeline-implementation","https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"]},
+{"d":"2025-01-20","t":"米国が大統領令14110を撤回","what":"大統領令14148で、2023年の AI 大統領令が撤回された。続く大統領令が、AI 分野の米国の主導を妨げる措置の見直しを指示した。","region":"米国","check":"search","src":["https://www.govinfo.gov/link/cpd/executiveorder/14148","https://hunton.com/privacy-and-information-security-law/the-impact-of-ai-executive-orders-revocation-remains-uncertain-but-new-trump-eo-points-to-path-forward"]},
+{"d":"2025-02-02","t":"EU AI 規則：禁止される AI の慣行と AI リテラシーの義務が適用開始","what":"第5条の禁止慣行などが適用になり、2025-02-04 に委員会が禁止慣行のガイドラインを公表した。","region":"EU","check":"search","src":["https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"]},
+{"d":"2025-05-28","t":"日本の AI 推進法が成立","what":"人工知能関連技術の研究開発及び活用の推進に関する法律（2025年法律第53号）が成立。大半が2025-06-04、基本計画・本部の章が2025-09-01 に施行。罰則はなく、推進を主とする。","region":"日本","check":"search","src":["https://oecd.ai/en/dashboards/policy-initiatives/act-on-promotion-of-research,-development,-and-utilization-of-artificial-intelligence-related-technologies","https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/ai-regulatory-horizon-tracker/japan"]},
+{"d":"2025-07-10","t":"EU の汎用 AI の行動規範（Code of Practice）を公表","what":"透明性・著作権・安全とセキュリティの3章。任意だが、署名者は委員会の監督で予見性が高まる。署名者は2025-08-01 に公表された。","region":"EU","check":"search","src":["https://digital-strategy.ec.europa.eu/en/policies/gpai-code-practice","https://www.paulweiss.com/insights/client-memos/eu-commission-publishes-its-code-of-practice-for-general-purpose-ai-what-you-need-to-know"]},
+{"d":"2025-08-02","t":"EU AI 規則：汎用 AI モデルの義務が適用開始","what":"汎用 AI モデルの提供者の義務が適用になった。委員会の執行権限は2026-08-02 から。それ以前に市場に出たモデルは2027-08-02 まで。","region":"EU","check":"search","src":["https://digital-strategy.ec.europa.eu/en/policies/gpai-code-practice","https://www.skadden.com/insights/publications/2025/08/eus-general-purpose-ai-obligations"]},
+{"d":"2025-09-29","t":"カリフォルニア州 SB 53（先端 AI の透明性法）に署名","what":"10の26乗演算超で学習する先端モデルの開発者に、透明性報告・重大な安全事案の報告・内部告発者の保護を課す。2026-01-01 施行、違反は1件100万ドルまで。","region":"米国（カリフォルニア州）","check":"search","src":["https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53/","https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/"]},
+{"d":"2025-12-09","t":"OWASP Top 10 for Agentic Applications 2026","what":"自律的なエージェント向けの10のリスク（ASI01 エージェントの目標の乗っ取り、ASI02 ツールの悪用、ASI03 ID・権限の悪用など）が公開された。","region":"国際","check":"search","src":["https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-for-2026/"]},
+{"d":"2025-12-11","t":"米国の大統領令：州の AI 法への対抗","what":"司法長官に AI 訴訟タスクフォースの設置を命じ、州の AI 法を評価して連邦資金の条件にする方針。法的な効力には争いがある。","region":"米国","check":"search","src":["https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence/","https://axios.com/2025/12/11/trump-signs-executive-order-state-ai-laws"]},
+{"d":"2025-12-23","t":"日本の第1次 AI 基本計画を閣議決定","what":"AI 推進法に基づく最初の人工知能基本計画。第2次の計画は2026-07-14 に決定との報告もあるが、内閣府での確認が必要。","region":"日本","check":"search","src":["https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/ai-regulatory-horizon-tracker/japan","https://digital.nemko.com/regulations/ai-regulation-japan"]},
+{"d":"2026-01-22","t":"韓国の AI 基本法が施行","what":"生成 AI・高影響 AI の提供者に事前の告知などを課す法が施行。透明性の規定は最低1年の猶予で、事実調査・過料は止められている。","region":"韓国","check":"search","src":["https://www.cooley.com/news/insight/2026/2026-01-27-south-koreas-ai-basic-act-overview-and-key-takeaways","https://iapp.org/news/a/south-korea-s-ai-basic-act"]},
+{"d":"2026-07-27","t":"EU の AI デジタル・オムニバスが発効（規則 2026/1744）","what":"附属書III の高リスク AI の適用が2026-08-02 から2027-12-02 へ、附属書I の製品組み込みは2028-08-02 へ延期。汎用 AI の義務は延期されず、第50条の透明性は2026-08-02 から適用との報道（二次情報。官報の確認が必要）。","region":"EU","check":"search","src":["https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/","https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/","https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"]}
+],
+"practices": [
+{"t":"入力してよい情報の線引きを決める","how":"個人情報・顧客情報・未公開の財務・ソースコードなどを、個人向けの無料版に入れない基準を文書にし、管理された法人向けの環境を用意する（Samsung 2023 の教訓）。","src":["https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak","https://openai.com/enterprise-privacy/"]},
+{"t":"契約種別ごとに学習・保持の扱いを確かめる","how":"同じ製品でも個人向けと法人向けで、学習への利用の既定と保持期間が違う（Claude の個人向けは学習が既定でオン、Workspace の Gemini は顧客データを学習に使わない）。導入前に公式ページで確認し、日付を残す。","src":["https://www.anthropic.com/news/updates-to-our-consumer-terms","https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en"]},
+{"t":"私的データ・外部の入力・外への出口を同じエージェントに揃えない","how":"GitHub MCP や EchoLeak、Slack AI の例は、この3つが揃うと情報が出る。読み取り専用にする、外部への送信を止める、外部の文面を読ませない、のどれかを外す。","src":["https://invariantlabs.ai/blog/mcp-github-vulnerability","https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/"]},
+{"t":"エージェントの権限を最小にし、本番の書き込みを渡さない","how":"開発と本番を分け、削除・送金・公開などの不可逆な操作は人の承認を挟む。Replit の事例のように、AI の自己申告ではなく復元できる状態を確保する。","src":["https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"]},
+{"t":"サンドボックスとネットワーク遮断を既定にする","how":"コード実行エージェントは、書き込みを作業フォルダに限り、ネットワークを切り、必要な宛先だけを許可する（Codex の既定の設計が例）。自動承認のフラグは隔離環境でだけ使う。","src":["https://developers.openai.com/codex/agent-approvals-security","https://socket.dev/blog/nx-packages-compromised"]},
+{"t":"MCP サーバー・スキル・拡張は出所を確かめて入れる","how":"公式か信頼できる提供元に限り、版を固定し、更新情報（CVE）を追う。OpenClaw のスキルや mcp-remote の例のように、入れるだけで実行されうる。","src":["https://github.com/advisories/GHSA-6xpm-ggf7-wc3p","https://en.wikipedia.org/wiki/OpenClaw"]},
+{"t":"機微なフォルダ・アカウントを AI のエージェントに接続しない","how":"Cowork のようなファイル操作のエージェントには、作業用のコピーだけを渡す。ブラウザのエージェントには業務の本番アカウントでログインした状態を使わせない。","src":["https://www.theregister.com/2026/01/15/anthropics_claude_bug_cowork/","https://brave.com/blog/comet-prompt-injection/"]},
+{"t":"ローカル・自社運用の AI 基盤を公開しない","how":"Ollama や n8n は、閉域またはリバースプロキシと認証の後ろに置き、早めに更新する。公開していた期間があれば、鍵と秘密を入れ替える。","src":["https://www.securityweek.com/critical-bug-could-expose-300000-ollama-deployments-to-information-theft/","https://www.rapid7.com/blog/post/etr-ni8mare-n8scape-flaws-multiple-critical-vulnerabilities-affecting-n8n/"]},
+{"t":"連携アプリの OAuth 権限を棚卸しする","how":"AI 連携が持つ権限を最小にし、使わないものは失効させる。Salesloft Drift の例のように、連携先の侵害が自社データの窃取につながる。","src":["https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift"]},
+{"t":"AI の出力の確認責任を決め、記録を残す","how":"顧客への回答など外に出る内容は、正確性の確認者を決める。Air Canada の裁定のように、AI の誤りは会社の責任になりうる。利用の記録（監査ログ）は管理者が取れる製品を選ぶ。","src":["https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/","https://claude.com/resources/articles/claude-enterprise-security-updates"]},
+{"t":"規格・指針で運用の骨組みを作る","how":"NIST AI RMF と AI 600-1、ISO/IEC 42001、日本の AI 事業者ガイドライン、OWASP の LLM・Agentic の一覧を、自社のリスク台帳とチェックリストの土台にする。","src":["https://www.nist.gov/itl/ai-risk-management-framework","https://www.iso.org/standard/42001","https://www.meti.go.jp/press/2024/04/20240419004/20240419004.html","https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-for-2026/"]},
+{"t":"ベンダーの認証は、証明書と範囲で確かめる","how":"SOC 2・ISO 27001・ISO 42001 は、製品ごとに対象範囲が違う（GitHub Copilot では変更履歴と Trust Center が食い違う）。信頼ポータルで報告書と範囲を取り寄せる。","src":["https://github.blog/changelog/2024-06-03-github-copilot-compliance-soc-2-type-1-report-and-iso-iec-270012013-certification-scope/","https://resources.github.com/copilot-trust-center"]}
+],
+"unverified": [
+"Claude の法人向け（Team・Enterprise・API）で学習に使わない旨の明記は、privacy.claude.com と trust.anthropic.com が取得できず確かめていない。tool_sec の anthropic-claude は個人向けの規約と認証・管理機能のみを書いた。",
+"Perplexity の企業向けプランの学習不使用・保持・SOC 2・SSO は、検索では取れなかったため空。",
+"OpenAI の ISO/IEC 42001 の取得は、公式ページで確かめられていない（SOC 2 Type 2 は enterprise-privacy ページで確認）。Microsoft 365 Copilot の ISO 42001 も公式文書では確かめられていない。",
+"Skydive の保持・学習・権限・プロンプトインジェクションの評価は、二次情報のみ（発表直後）。公式のヘルプと system card で要確認。",
+"EchoLeak の公表日、mcp-remote の公表日は報道に正確な日がなく、月までで書いた（d が YYYY-MM）。",
+"OpenClaw の公開インスタンス数（3万〜13.5万）、悪意あるスキル数（341〜1,184超）は情報源で食い違う。Wikipedia と二次記事が根拠で、一次の報告書（Koi・Snyk・Cisco）は本文を開いていない。",
+"Hermes Agent の CVE 番号（CVE-2026-9368、CVE-2026-130164 など）と版の範囲は、集約サイトで食い違い、NVD を確かめていない。",
+"n8n のクラウド版の保持・学習・SSO・監査ログ（docs.n8n.io に接続できず未確認）。Ni8mare の影響を受ける版は情報源で食い違う（1.65.0〜1.121.0 未満など）。",
+"Gemini の個人向け保持が2026-11-17 の報道どおり約2か月に延びたかは、Google の公式ページで未確認。",
+"Meta Muse の EU での学習が実際に行われているかは報道が割れており、公式の方針本文は未確認。",
+"ブレッチリー宣言（2023-11-01）は検索で一次の確認が取れなかったため rules に入れていない。日本の第2次 AI 基本計画（2026-07-14）、EU オムニバスの官報の確認も未了。",
+"本調査の大半は検索結果の要約に基づく（check が search）。page で本文を開いたのは、OpenAI の enterprise-privacy、Google の Workspace プライバシーハブ、Wikipedia の OpenClaw のみ。thehackernews.com・trust.anthropic.com・privacy.claude.com・docs.n8n.io はセッションの許可先になく取得できなかった。"
+]
+}

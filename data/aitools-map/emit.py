@@ -1,4 +1,4 @@
-"""data/aitools-map の調査結果から TechHub「AIツール・エージェント」3タブのデータ部品を作る。
+"""data/aitools-map の調査結果から TechHub「AIツール・エージェント」4タブのデータ部品を作る。
 
 usage:
   python3 data/aitools-map/emit.py            検査して nova-app/src/parts/20-techhub/216-AITOOLS_DATA.jsx を書く
@@ -6,12 +6,16 @@ usage:
   python3 data/aitools-map/emit.py --src DIR  別の置き場の JSON を読む（壊した入力で止まるかの確認用。--check と併用）
 
 入力（事実。中身はここで書き換えない・足さない）
-  families.json  LLM 4系統の版（versions[]：name, date, check, changed, can_now, edge[{text,by,src}], limits, price, src, conflict）
+  families.json  LLM の系統（8系統）の版（versions[]：name, date, check, changed, can_now, edge[{text,by,src}], limits, price, src, conflict）
   agents.json / media.json / ecosystem.json / adjacent.json  tools[]（name, vendor, genre, date, latest, what, can, edge, limits, src, check, conflict, 一部 stars・how・learn）
   各ファイルの unverified[]（確かめきれなかった点）
 入力（配置。事実は書かない）
   layout.json    色・短い表示名・層やジャンルへの割り当て・独立評価の棒（値は families.json の edge の文と突き合わせる）
 入力（任意。無くてもよい）
+  security.json  セキュリティ・ガバナンス（tool_sec{<tool id|family id>: {data, admin, cert, risks[], check, src}}・
+                 incidents[{d, t, what, who, lesson, check, src}]・rules[{d, t, what, region, check, src}]・practices[{t, how, src}]・unverified[]）。
+                 全件に src、check は page|search（practices は任意）、日付は YYYY-MM-DD か YYYY-MM（月まで）。tool_sec の知らない id は警告。
+                 表の印は layout.json の sec_marks（ok|none|check を data・admin・cert の順）。
   usecases.json  使い方の例 {"<tool id>" | "<family id>" | "<family id>/<版名>": [{t, how, who, platform, url, date, check}]}
                  note・YouTube・Instagram などから集めたもの。知らない id は警告だけ出して飛ばす。形が壊れた項目は止める。
                  tool と family で同じ id（例 meta-muse：エージェントの Muse と LLM の Muse）は、そのままだと LLM の系統に付け、
@@ -19,7 +23,7 @@ usage:
 時系列（events）
   各 tool の date・latest の文から YYYY-MM-DD（と YYYY-MM）を機械的に取り出し、{d, label, kind} にする（新しい順）。
   label はその日付を含む文の切れ目（。・、）までの原文。「…時点」「取得」を含む切れ目の日付（確認日）は使わない。
-  各 version は公開日 date を1件の event にする。tool・version に history[{d, label}] があれば足す
+  各 version は公開日 date を1件の event にする（date は YYYY-MM-DD。月までしか確かめられていない版は YYYY-MM のまま。図では月初に置き「月のみ」と出す）。tool・version に history[{d, label}] があれば足す
   （毎週の更新で履歴を足していくときは、data 側の history に新しい順で書き足す）。
 出力
   nova-app/src/parts/20-techhub/216-AITOOLS_DATA.jsx（const AITOOLS = {...}; 手で直さない。画面は 218-AITOOLS.jsx）
@@ -32,7 +36,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUT_REL = "nova-app/src/parts/20-techhub/216-AITOOLS_DATA.jsx"
 OUT = os.path.join(ROOT, OUT_REL)
 TOOL_FILES = ["agents", "media", "ecosystem", "adjacent"]
-COLS = {"teal", "gold", "fore", "wineInk", "wine", "muted", "dim", "text"}
+COLS = {"teal", "gold", "fore", "wineInk", "wine", "muted", "dim", "text", "sky", "lav", "rose"}  # sky・lav・rose は 218-AITOOLS.jsx の AIT_PAL（系統を8色で分けるため）
 
 args = sys.argv[1:]
 CHECK_ONLY = "--check" in args
@@ -54,6 +58,10 @@ def load(name):
         err(name, f"JSON として読めない（{e}）"); return {}
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_VD = re.compile(r"^\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$")
+class _VDate:  # 版・出来事の日付（月までのものも認める。日を勝手に埋めない）。月は 01〜12、日は 01〜31
+    def match(self, s): return _VD.match(s) if isinstance(s, str) else None
+VDATE = _VDate()
 def is_url(s): return isinstance(s, str) and re.match(r"^https?://\S+$", s) is not None
 def str_list(where, v, key, need=False):
     if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v):
@@ -76,13 +84,13 @@ def check_edge(where, v):
 def check_check(where, v):
     if v not in ("page", "search"): err(where, f"check は page か search（今は {v!r}）")
 
-HDATE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
+HDATE = re.compile(r"^(\d{4}-\d{2}(?:-\d{2})?)(?:〜\d{2}(?:-\d{2})?)?$")  # 「2026-03〜04」のような幅は始まりに置く
 def check_history(where, h):
     if h is None: return
     if not isinstance(h, list): err(where, "history はリスト"); return
     for i, e in enumerate(h):
         if not (isinstance(e, dict) and isinstance(e.get("d"), str) and HDATE.match(e["d"]) and isinstance(e.get("label"), str) and e["label"].strip()):
-            err(f"{where} history[{i}]", "history の項目は {d: YYYY-MM-DD, label}")
+            err(f"{where} history[{i}]", "history の項目は {d: YYYY-MM-DD|YYYY-MM|YYYY-MM〜MM, label}")
 
 # 日付の取り出し：YYYY-MM-DD と YYYY-MM（「ultra@2026-12-01.0」のような名前の一部は除く）
 DATE_IN = re.compile(r"(?<![@\d.])(\d{4})-(\d{2})(?:-(\d{2}))?(?![\d.])")
@@ -118,8 +126,14 @@ def events_of(t):
     for d in [d for d in ev if len(d) == 7]:
         if any(len(x) == 10 and x.startswith(d) and ev[x]["label"] == ev[d]["label"] for x in ev): del ev[d]
     for h in t.get("history") or []:
-        ev.setdefault(h["d"], {"d": h["d"], "label": h["label"], "kind": "hist"})
+        e = hist_ev(h)
+        ev.setdefault(e["d"], e)
     return sorted(ev.values(), key=lambda e: dkey(e["d"]), reverse=True)
+def hist_ev(h):
+    d = HDATE.match(h["d"]).group(1)
+    e = {"d": d, "label": h["label"], "kind": "hist"}
+    if d != h["d"]: e["dd"] = h["d"]  # 表示用の元の書き方（幅つき）
+    return e
 
 def first_sentence(s):
     s = (s or "").strip()
@@ -143,7 +157,8 @@ for f in families:
     for v in vs:
         vw = f"{w}/{v.get('name')}"
         if not (isinstance(v.get("name"), str) and v["name"].strip()): err(vw, "name が空")
-        if not (isinstance(v.get("date"), str) and DATE.match(v["date"])): err(vw, f"date は YYYY-MM-DD（今は {v.get('date')!r}）")
+        if not (isinstance(v.get("date"), str) and VDATE.match(v["date"])): err(vw, f"date は YYYY-MM-DD か YYYY-MM（今は {v.get('date')!r}）")
+        if "one" in v and not (isinstance(v["one"], str) and v["one"].strip()): err(vw, "one（1行の要約）は空でない文字列")
         check_check(vw, v.get("check"))
         for k in ("changed", "can_now", "limits"): str_list(vw, v.get(k), k)
         check_edge(vw, v.get("edge"))
@@ -235,7 +250,7 @@ if not (DATE.match(tl.get("from", "")) and DATE.match(tl.get("to", ""))): err("l
 else:
     for f in families:
         for v in f.get("versions", []):
-            if isinstance(v.get("date"), str) and DATE.match(v["date"]) and not (tl["from"] <= v["date"] <= tl["to"]):
+            if isinstance(v.get("date"), str) and VDATE.match(v["date"]) and not (tl["from"] <= dkey(v["date"]) <= tl["to"]):
                 err("layout/timeline", f"{v.get('name')} の日付 {v['date']} が横軸の外")
 
 # 独立評価の棒：値と名前が、その版の independent の edge の文に「<名前> は <値>」として書かれていること
@@ -250,6 +265,71 @@ for b in aa.get("bars", []):
     hit = next((e for e in v.get("edge", []) if e.get("by") == "independent" and needle in e.get("text", "") and aa.get("name", "") in e.get("text", "")), None)
     if not hit: err(w, f"「{needle}」が {v['name']} の独立評価の edge（{aa.get('name')}）に見つからない"); continue
     bars.append({"label": b["label"], "value": b["value"], "fam": b["family"], "ver": b["version"], "src": hit["src"]})
+
+# ---------- セキュリティ・ガバナンス（任意） ----------
+sec_path = os.path.join(SRC, "security.json")
+sec = None
+if os.path.exists(sec_path):
+    try:
+        sec = json.load(open(sec_path, encoding="utf-8"))
+    except Exception as e:
+        err("security", f"JSON として読めない（{e}）"); sec = None
+    if sec is not None and not isinstance(sec, dict): err("security", "オブジェクトでない"); sec = None
+if sec is not None:
+    def s_str(w, o, k):
+        if not (isinstance(o.get(k), str) and o[k].strip()): err(w, f"{k} が空")
+    def s_date(w, o):
+        if not (isinstance(o.get("d"), str) and VDATE.match(o["d"])): err(w, f"d は YYYY-MM-DD か YYYY-MM（今は {o.get('d')!r}）")
+    ts = sec.get("tool_sec")
+    if not isinstance(ts, dict) or not ts: err("security", "tool_sec が空か {id: {...}} でない"); ts = {}
+    for tid, o in ts.items():
+        w = f"security/tool_sec/{tid}"
+        if not isinstance(o, dict): err(w, "値は {data, admin, cert, risks, check, src}"); continue
+        for k in ("data", "admin", "cert"): s_str(w, o, k)
+        if not isinstance(o.get("risks"), list) or not all(isinstance(x, str) and x.strip() for x in o["risks"]): err(w, "risks は文字列のリスト")
+        check_check(w, o.get("check")); check_src(w, o.get("src"))
+        if tid not in tools and tid not in fam_by_id: warns.append(f"security: tool_sec の知らない id「{tid}」（tools にも families にもない。名前は id のまま出します）")
+    for key, need in (("incidents", ("t", "what", "who", "lesson")), ("rules", ("t", "what", "region"))):
+        lst = sec.get(key)
+        if not isinstance(lst, list) or not lst: err("security", f"{key} が空かリストでない"); lst = []
+        for i, o in enumerate(lst):
+            w = f"security/{key}[{i}]"
+            if not isinstance(o, dict): err(w, "項目はオブジェクト"); continue
+            for k in need: s_str(w, o, k)
+            s_date(w, o); check_check(w, o.get("check")); check_src(w, o.get("src"))
+            if isinstance(o.get("d"), str) and VDATE.match(o["d"]) and dkey(o["d"]) > layout.get("asof", "9999"): err(w, f"d {o['d']} が確認日より後")
+    lst = sec.get("practices")
+    if not isinstance(lst, list) or not lst: err("security", "practices が空かリストでない"); lst = []
+    for i, o in enumerate(lst):
+        w = f"security/practices[{i}]"
+        if not isinstance(o, dict): err(w, "項目はオブジェクト"); continue
+        for k in ("t", "how"): s_str(w, o, k)
+        check_src(w, o.get("src"))
+        if "check" in o: check_check(w, o.get("check"))
+    unv["security"] = sec.get("unverified", [])
+    if not isinstance(unv["security"], list) or not all(isinstance(x, str) and x.strip() for x in unv["security"]): err("security", "unverified は空でない文字列のリスト")
+    marks = layout.get("sec_marks", {})
+    for tid in ts:
+        m = marks.get(tid)
+        if not (isinstance(m, list) and len(m) == 3 and all(x in ("ok", "none", "check") for x in m)):
+            err("layout/sec_marks", f"{tid} の印がない・形が違う（[data, admin, cert] を ok|none|check で）")
+    for tid in marks:
+        if tid not in ts: err("layout/sec_marks", f"{tid} は security.json の tool_sec にない")
+
+# 起点の印・期間の切り替え・関連タイルから系統への飛び先
+origin = layout.get("origin")
+if origin is not None:
+    if not (isinstance(origin, dict) and DATE.match(origin.get("d", "")) and isinstance(origin.get("label"), list)): err("layout/origin", "{d: YYYY-MM-DD, family, label: [ja, en]}")
+    elif not any(v.get("date") == origin["d"] for v in fam_by_id.get(origin.get("family"), {}).get("versions", [])):
+        err("layout/origin", f"{origin.get('family')} に {origin['d']} の版がない（起点の印は版の公開日と合わせる）")
+periods = layout.get("periods", [])
+for p_ in periods:
+    if not (isinstance(p_.get("id"), str) and isinstance(p_.get("name"), list) and (DATE.match(p_.get("from", "")) or isinstance(p_.get("months"), int))):
+        err("layout/periods", f"{p_.get('id')} は {{id, name:[ja,en], from: YYYY-MM-DD | months: 数}}")
+fam_links = layout.get("family_links", {})
+for tid, fid in fam_links.items():
+    if tid not in tools: err("layout/family_links", f"tools にない id：{tid}")
+    if fid not in fam_by_id: err("layout/family_links", f"families にない系統：{fid}")
 
 def need_ids(where, ids):
     for i in ids:
@@ -295,7 +375,7 @@ for i in order:
 unv_groups = []
 for g in layout.get("unverified_groups", []):
     if g["file"] not in unv: err("layout/unverified_groups", f"{g['file']} がない"); continue
-    unv_groups.append({"name": g["name"], "items": unv[g["file"]]})
+    unv_groups.append({"file": g["file"], "name": g["name"], "items": unv[g["file"]]})
 if sorted(g["file"] for g in layout.get("unverified_groups", [])) != sorted(unv):
     err("layout/unverified_groups", "unverified を持つファイルと、見出しの並びが合わない")
 
@@ -348,11 +428,12 @@ for i in order:
 out_fams = []
 for f in families:
     m = lf[f["id"]]
-    vs = sorted(f["versions"], key=lambda v: v["date"])
+    vs = sorted(f["versions"], key=lambda v: dkey(v["date"]))
     def ver_out(v):
         o = {**v, "short": m["short"][v["name"]]}
         ev = {v["date"]: {"d": v["date"], "label": v["name"], "kind": "release"}}
-        for h in v.get("history") or []: ev.setdefault(h["d"], {"d": h["d"], "label": h["label"], "kind": "hist"})
+        for h in v.get("history") or []:
+            e = hist_ev(h); ev.setdefault(e["d"], e)
         o["events"] = sorted(ev.values(), key=lambda e: dkey(e["d"]), reverse=True)
         uc = uc_for(f"{f['id']}/{v['name']}")
         if uc: o["uc"] = uc
@@ -375,6 +456,17 @@ data = {
     "related": related,
     "flow": flow,
     "unv": unv_groups,
+    "origin": origin,
+    "periods": periods,
+    "famLinks": fam_links,
+    "sec": None if sec is None else {
+        "tool": {tid: {**{k: o[k] for k in ("data", "admin", "cert", "risks", "check", "src")}, "marks": layout["sec_marks"][tid],
+                       "name": (tools.get(tid) or fam_by_id.get(tid) or {}).get("name", tid),
+                       "kind": "tool" if tid in tools else ("family" if tid in fam_by_id else "")} for tid, o in sec["tool_sec"].items()},
+        "incidents": sorted(sec["incidents"], key=lambda o: dkey(o["d"]), reverse=True),
+        "rules": sorted(sec["rules"], key=lambda o: dkey(o["d"]), reverse=True),
+        "practices": sec["practices"],
+    },
 }
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 bad = re.findall(r"[Ѐ-ԯ]", blob)
@@ -384,7 +476,8 @@ n_ver = sum(len(f["versions"]) for f in out_fams)
 n_ev = sum(len(t["events"]) for t in out_tools.values())
 n_uc = sum(len(t.get("uc", [])) for t in out_tools.values()) + sum(len(f.get("uc", [])) + sum(len(v.get("uc", [])) for v in f["versions"]) for f in out_fams)
 summary = (f"families {len(out_fams)}（版 {n_ver}）・tools {len(out_tools)}（日付の event {n_ev}）・独立評価の棒 {len(bars)}・"
-           f"unverified {sum(len(g['items']) for g in unv_groups)}・使い方の例 {n_uc}" + ("" if os.path.exists(uc_path) else "（usecases.json なし）"))
+           f"unverified {sum(len(g['items']) for g in unv_groups)}・使い方の例 {n_uc}" + ("" if os.path.exists(uc_path) else "（usecases.json なし）")
+           + ("・security なし" if sec is None else f"・セキュリティ（統制 {len(sec['tool_sec'])}・事故 {len(sec['incidents'])}・規制 {len(sec['rules'])}・実務 {len(sec['practices'])}）"))
 if CHECK_ONLY:
     print("[aitools-map] 検査 OK：" + summary); sys.exit(0)
 text = "\n".join([

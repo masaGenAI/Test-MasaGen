@@ -2710,10 +2710,37 @@ function FsLibRows({ rows, render, en }) {
     </>
   );
 }
+// フォロー中のアカウント（sub が「フォロー中：<媒体>」）を媒体別に絞り込む
+const FS_FOLLOW = "フォロー中：";
+const FS_FW_ORDER = ["YouTube", "note", "Instagram", "メルマガ", "X"];
+const fsFollowOf = (s) => { const v = FS_PICK(s.sub, false); return v.startsWith(FS_FOLLOW) ? v.slice(FS_FOLLOW.length) : null; };
+function FsFollowChips({ en, fw, setFw }) {
+  const all = FORESIGHT_SOURCES.filter(fsFollowOf);
+  if (!all.length) return null;
+  const media = [...new Set(all.map(fsFollowOf))].sort((a, b) => (FS_FW_ORDER.indexOf(a) + 99) % 99 - (FS_FW_ORDER.indexOf(b) + 99) % 99);
+  const lab = (m) => { const s = all.find((x) => fsFollowOf(x) === m); return FS_PICK(s.sub, en).replace(/^.*[：:]\s*/, ""); };
+  const chip = (v, text, n) => {
+    const on = fw === v;
+    return (
+      <button key={v || "none"} type="button" aria-pressed={on} data-fw={v} onClick={() => setFw(on ? "" : v)}
+        style={{ fontSize: 12, fontWeight: 700, padding: "4px 11px", borderRadius: 999, cursor: "pointer", fontFamily: "inherit", border: `1px solid ${on ? C.fore : C.line}`, background: on ? C.fore : C.surface2, color: on ? C.bg : C.muted }}>
+        {text} <span style={{ opacity: 0.75, fontWeight: 600 }}>{n}</span>
+      </button>
+    );
+  };
+  return (
+    <div role="group" aria-label={en ? "Accounts I follow" : "フォロー中のアカウント"} style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center", marginBottom: 10 }}>
+      <span style={{ fontSize: 11, fontWeight: 800, color: C.fore, marginRight: 2 }}>{en ? "Following" : "フォロー中"}</span>
+      {chip("all", en ? "All" : "すべて", all.length)}
+      {media.map((m) => chip(m, lab(m), all.filter((x) => fsFollowOf(x) === m).length))}
+    </div>
+  );
+}
 function FsLibrary({ en }) {
-  const [q, setQ] = useState(""); const [ly, setLy] = useState(""); const [sub, setSub] = useState(""); const [rg, setRg] = useState(""); const [st, setSt] = useState("");
+  const [q, setQ] = useState(""); const [ly, setLy] = useState(""); const [sub, setSub] = useState(""); const [rg, setRg] = useState(""); const [st, setSt] = useState(""); const [fw, setFw] = useState("");
   const subs = useMemo(() => [...new Set(FORESIGHT_SOURCES.filter((s) => !ly || s.layer === ly).map((s) => s.layer + "|" + FS_PICK(s.sub, false)))], [ly]);
   const rows = FORESIGHT_SOURCES.filter((s) => (!ly || s.layer === ly) && (!sub || s.layer + "|" + FS_PICK(s.sub, false) === sub) && (!st || s.status === st)
+    && (!fw || (fw === "all" ? !!fsFollowOf(s) : fsFollowOf(s) === fw))
     && (!rg || (rg === "jp") === s.jp) && (!q || [FS_PICK(s.name, false), FS_PICK(s.name, true), s.org, FS_PICK(s.desc, false), FS_PICK(s.desc, true)].join(" ").toLowerCase().includes(q.toLowerCase())));
   const libRow = (s) => { const [l, col] = FS_STATUS[s.status] || FS_STATUS.unverified; return (
           <div key={s.id} className="fs-row" style={{ borderTop: `1px solid ${C.line}` }}>
@@ -2744,9 +2771,10 @@ function FsLibrary({ en }) {
           {Object.entries(FS_STATUS).map(([k, [l]]) => <option key={k} value={k}>{l[en ? 1 : 0]}</option>)}
         </select>
       </div>
+      <FsFollowChips en={en} fw={fw} setFw={setFw} />
       <FsLegend en={en} />
-      <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 8 }}>{rows.length} {en ? "sources" : "件"}</div>
-      {!q && !ly && !sub && !rg && !st ? FORESIGHT.layers.map((l) => {
+      <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 8 }} data-fs="count">{rows.length} {en ? "sources" : "件"}</div>
+      {!q && !ly && !sub && !rg && !st && !fw ? FORESIGHT.layers.map((l) => {
         // 絞り込み・検索をしていないときは、レイヤーごとに折りたたむ
         const its = rows.filter((s) => s.layer === l.id);
         if (!its.length) return null;

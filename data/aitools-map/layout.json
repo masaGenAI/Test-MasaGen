@@ -2,7 +2,7 @@
   "_note": "図の配置だけを決める台帳（事実は書かない）。事実は families.json・agents.json・media.json・ecosystem.json・adjacent.json にあり、emit.py がここと混ぜて画面の部品を作る。",
   "asof": "2026-12-16",
   "timeline": {
-    "from": "2026-09-01",
+    "from": "2022-11-01",
     "to": "2026-12-16"
   },
   "families": {
@@ -13,7 +13,21 @@
         "GPT-6.2 Astra / GPT-6.2 Sol": "6.2 Astra/Sol",
         "GPT-6.1 Terra": "6.1 Terra",
         "GPT-6.1 Sol": "6.1 Sol",
-        "GPT-6 Astra": "6 Astra"
+        "GPT-6 Astra": "6 Astra",
+        "GPT-5.6（Sol / Terra / Luna）": "GPT-5.6",
+        "GPT-5.5": "GPT-5.5",
+        "GPT-5.4（Thinking / Pro）": "GPT-5.4",
+        "GPT-5.2": "GPT-5.2",
+        "GPT-5.1": "GPT-5.1",
+        "GPT-5": "GPT-5",
+        "o3 / o4-mini": "o3",
+        "GPT-4.1": "GPT-4.1",
+        "GPT-4.5（研究プレビュー）": "GPT-4.5",
+        "o1（o1-preview）": "o1",
+        "GPT-4o": "GPT-4o",
+        "GPT-4 Turbo": "GPT-4 Turbo",
+        "GPT-4": "GPT-4",
+        "ChatGPT（GPT-3.5 系）": "ChatGPT"
       }
     },
     "anthropic-claude": {
@@ -22,7 +36,22 @@
         "Claude Fable 5.2 / Claude Mythos 5.2": "Fable 5.2",
         "Claude Haiku 5.5": "Haiku 5.5",
         "Claude Sonnet 5.5": "Sonnet 5.5",
-        "Claude Opus 5.5": "Opus 5.5"
+        "Claude Opus 5.5": "Opus 5.5",
+        "Claude Fable 5.1 / Claude Mythos 5.1": "Fable 5.1",
+        "Claude Opus 5": "Opus 5",
+        "Claude Sonnet 5": "Sonnet 5",
+        "Claude Fable 5 / Claude Mythos 5": "Fable 5",
+        "Claude Opus 4.8": "Opus 4.8",
+        "Claude Opus 4.7": "Opus 4.7",
+        "Claude Opus 4.6": "Opus 4.6",
+        "Claude Opus 4.5": "Opus 4.5",
+        "Claude Sonnet 4.5": "Sonnet 4.5",
+        "Claude 4（Opus 4 / Sonnet 4）": "Claude 4",
+        "Claude 3.7 Sonnet": "3.7 Sonnet",
+        "Claude 3.5 Sonnet": "3.5 Sonnet",
+        "Claude 3（Haiku / Sonnet / Opus）": "Claude 3",
+        "Claude 2": "Claude 2",
+        "Claude（1）／ Claude Instant": "Claude 1"
       }
     },
     "google-gemini": {
@@ -32,7 +61,20 @@
         "Gemini 4 Neon": "4 Neon",
         "Gemini 4 Hydrogen": "4 Hydrogen",
         "Gemini 4 Carbon": "4 Carbon",
-        "Gemini 4 Argon": "4 Argon"
+        "Gemini 4 Argon": "4 Argon",
+        "Gemini 3.8 Flash（と 3.8 Flash Cyber）": "3.8 Flash",
+        "Gemini 3.6 Flash（3.5 Flash-Lite と同時）": "3.6 Flash",
+        "Gemini 3.5 Flash": "3.5 Flash",
+        "Gemini 3.1 Pro": "3.1 Pro",
+        "Gemini 3 Flash": "3 Flash",
+        "Gemini 3 Pro": "3 Pro",
+        "Gemini 2.5 Pro（Experimental）": "2.5 Pro",
+        "Gemini 2.0 Flash（Experimental）": "2.0 Flash",
+        "Gemini 1.5 Pro": "1.5 Pro",
+        "Gemini Ultra 1.0 ／ Bard から Gemini へ改名": "Bard→Gemini",
+        "Gemini 1.0（Ultra / Pro / Nano）": "Gemini 1.0",
+        "PaLM 2": "PaLM 2",
+        "Bard（LaMDA）": "Bard"
       }
     },
     "meta-muse": {
@@ -42,7 +84,79 @@
         "Muse Ember（1.0）": "Ember 1.0",
         "Muse Spark Open": "Spark Open",
         "Muse Wonder / Muse Wonder Full": "Wonder",
-        "Muse Spark 1.3": "Spark 1.3"
+        "Muse Spark 1.3": "Spark 1.3",
+        "Muse Spark 1.2 と Muse Code（ベータ）": "Muse Spark 1.2",
+        "Muse Spark 1.1": "Muse Spark 1.1",
+        "Muse Spark": "Muse Spark",
+        "Llama 4（Scout / Maverick）": "Llama 4",
+        "Llama 3.2": "Llama 3.2",
+        "Llama 3.1（405B）": "Llama 3.1",
+        "Llama 3": "Llama 3",
+        "Llama 2": "Llama 2",
+        "LLaMA（Llama 1）": "LLaMA"
+      }
+    },
+    "xai-grok": {
+      "col": "text",
+      "short": {
+        "Grok 4.7": "4.7",
+        "Grok 4.6": "4.6",
+        "Grok 4.5": "4.5",
+        "Grok 4.1 / Grok 4.1 Fast": "4.1",
+        "Grok 4 Fast": "4 Fast",
+        "Grok 4 / Grok 4 Heavy": "Grok 4",
+        "Grok 3": "Grok 3",
+        "Grok-2": "Grok-2",
+        "Grok-1.5": "1.5",
+        "Grok-1": "Grok-1"
+      }
+    },
+    "deepseek": {
+      "col": "sky",
+      "short": {
+        "DeepSeek V4.1 Flash 1214版": "V4.1 1214",
+        "DeepSeek V4.1 Flash 1017版": "V4.1 1017",
+        "DeepSeek V4.1（V4.1-Flash）": "V4.1",
+        "DeepSeek V4 正式版（V4-Flash／V4-Pro）": "V4",
+        "DeepSeek V4（プレビュー）": "V4 prev.",
+        "DeepSeek V3.2（V3.2-Speciale）": "V3.2",
+        "DeepSeek V3.2-Exp": "V3.2-Exp",
+        "DeepSeek V3.1": "V3.1",
+        "DeepSeek-R1-0528": "R1-0528",
+        "DeepSeek-R1": "R1",
+        "DeepSeek-V3": "V3"
+      }
+    },
+    "alibaba-qwen": {
+      "col": "lav",
+      "short": {
+        "Qwen4-35B-A3B（Qwen4 のオープン版）": "Qwen4 open",
+        "Qwen4-Max": "Qwen4-Max",
+        "Qwen3.8-Flash／Flash-Next": "3.8-Flash",
+        "Qwen3.8（Max／2.4T／27B）": "Qwen3.8",
+        "Qwen3.7-Max／Plus": "3.7-Max",
+        "Qwen3.6": "3.6",
+        "Qwen3.5": "3.5",
+        "Qwen3": "Qwen3",
+        "Qwen2.5-Max": "2.5-Max",
+        "Qwen2.5": "2.5",
+        "Qwen2": "Qwen2"
+      }
+    },
+    "mistral": {
+      "col": "rose",
+      "short": {
+        "Mistral Large 4（オープンウェイト公開）": "Large 4 open",
+        "Mistral Large 4（プレビュー）": "Large 4",
+        "Mistral Medium 3.5": "Med 3.5",
+        "Mistral Small 4": "Small 4",
+        "Mistral Large 3（Mistral 3）": "Large 3",
+        "Magistral（Small／Medium）": "Magistral",
+        "Mistral Medium 3": "Med 3",
+        "Mistral Large 2": "Large 2",
+        "Mistral Large（24.02）": "Large",
+        "Mixtral 8x7B": "Mixtral",
+        "Mistral 7B": "7B"
       }
     }
   },
@@ -167,6 +281,17 @@
       ]
     },
     {
+      "id": "browser",
+      "name": [
+        "ブラウザ",
+        "Browser"
+      ],
+      "col": "gold",
+      "genres": [
+        "AIエージェント（ブラウザ）"
+      ]
+    },
+    {
       "id": "code",
       "name": [
         "コーディング",
@@ -175,6 +300,17 @@
       "col": "gold",
       "genres": [
         "AIエージェント（コーディング）"
+      ]
+    },
+    {
+      "id": "app",
+      "name": [
+        "アプリ作成",
+        "App builders"
+      ],
+      "col": "teal",
+      "genres": [
+        "AIエージェント（アプリ作成）"
       ]
     },
     {
@@ -470,8 +606,8 @@
     {
       "file": "families",
       "name": [
-        "LLM（4系統）",
-        "LLMs (4 families)"
+        "LLM（8系統）",
+        "LLMs (8 families)"
       ]
     },
     {
@@ -501,6 +637,135 @@
         "関連",
         "Related"
       ]
+    },
+    {
+      "file": "security",
+      "name": [
+        "セキュリティ・ガバナンス",
+        "Security & governance"
+      ]
     }
-  ]
+  ],
+  "origin": {
+    "d": "2022-11-30",
+    "family": "openai-gpt",
+    "label": [
+      "ChatGPT 公開",
+      "ChatGPT launch"
+    ]
+  },
+  "periods": [
+    {
+      "id": "all",
+      "name": [
+        "全期間",
+        "All"
+      ],
+      "from": "2022-11-01"
+    },
+    {
+      "id": "2025",
+      "name": [
+        "2025年〜",
+        "2025–"
+      ],
+      "from": "2025-01-01"
+    },
+    {
+      "id": "12m",
+      "name": [
+        "直近12か月",
+        "Last 12 months"
+      ],
+      "months": 12
+    }
+  ],
+  "family_links": {
+    "xai-grok-4-7": "xai-grok",
+    "deepseek-v4-1-flash": "deepseek",
+    "alibaba-qwen4": "alibaba-qwen",
+    "mistral-large-4": "mistral"
+  },
+  "sec_marks": {
+    "openai-gpt": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "anthropic-claude": [
+      "check",
+      "ok",
+      "ok"
+    ],
+    "google-gemini": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "meta-muse": [
+      "ok",
+      "check",
+      "check"
+    ],
+    "openai-skydive": [
+      "check",
+      "check",
+      "check"
+    ],
+    "openai-codex": [
+      "ok",
+      "ok",
+      "check"
+    ],
+    "github-copilot-fusion": [
+      "ok",
+      "ok",
+      "check"
+    ],
+    "anthropic-claude-cowork": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "google-gemini-agent": [
+      "ok",
+      "ok",
+      "check"
+    ],
+    "openclaw": [
+      "ok",
+      "check",
+      "none"
+    ],
+    "nous-hermes-agent": [
+      "ok",
+      "ok",
+      "none"
+    ],
+    "perplexity-comet-teammates": [
+      "check",
+      "check",
+      "check"
+    ],
+    "deepseek-v4-1-flash": [
+      "ok",
+      "check",
+      "check"
+    ],
+    "n8n-v3": [
+      "ok",
+      "check",
+      "check"
+    ],
+    "ollama": [
+      "ok",
+      "none",
+      "none"
+    ],
+    "microsoft-autopilot": [
+      "ok",
+      "ok",
+      "ok"
+    ]
+  }
 }

@@ -7258,5 +7258,1556 @@
   "jp": true,
   "status": "ok",
   "checked": "2026-12-16"
+ },
+ {
+  "id": "f001",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "アバタロー",
+   "Avataro"
+  ],
+  "org": "アバタロー",
+  "url": "https://www.youtube.com/@Aba_Book_Tuber",
+  "desc": [
+   "古典・名著を1本1冊で解説する書籍解説チャンネル。",
+   "A channel explaining one classic or major book per video."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f002",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "アリストテレス大学【思考力を高める】",
+   "Aristotle University (Thinking Skills)"
+  ],
+  "org": "アリストテレス大学",
+  "url": "https://www.youtube.com/@aristoteles_thinking",
+  "desc": [
+   "論理・確率・バイアスなど思考法をわかりやすく解説するチャンネル。",
+   "A channel explaining thinking methods such as logic, probability and cognitive bias."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f003",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "考えすぎる葦",
+   "Overthinking Reed (Kangaesugiru Ashi)"
+  ],
+  "org": "考えすぎる葦",
+  "url": "https://www.youtube.com/@kangaesugiruashi",
+  "desc": [
+   "日常の「なぜ」を教育経済学・社会心理学などの学問で解剖するチャンネル。",
+   "A channel dissecting everyday \"why\" questions with academic fields such as behavioral economics and social psychology."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f004",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "データで語る棒人間",
+   "Data de Kataru Bouningen"
+  ],
+  "org": "データで語る棒人間",
+  "url": "https://www.youtube.com/@DataStickFigure",
+  "desc": [
+   "社会課題を統計とグラフで可視化して語るチャンネル。",
+   "A channel that visualizes social issues with statistics and charts."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f005",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "学識サロン",
+   "Gakushiki Salon"
+  ],
+  "org": "学識サロン",
+  "url": "https://www.youtube.com/@gakushikisaron",
+  "desc": [
+   "ビジネス書の解説と仕事・お金の知識を届けるチャンネル。",
+   "A channel offering business book explanations and knowledge about work and money."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f006",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "Gariben TV",
+   "Gariben TV"
+  ],
+  "org": "Gariben TV",
+  "url": "https://www.youtube.com/@GaribenTV",
+  "desc": [
+   "世界の演説・ニュース・講演を日英字幕つきで聴く英語学習チャンネル。",
+   "An English-learning channel presenting world speeches, news and lectures with Japanese and English subtitles."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f007",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "ハック大学",
+   "Hack University"
+  ],
+  "org": "ハック大学",
+  "url": "https://www.youtube.com/@hack-univ",
+  "desc": [
+   "仕事術・思考法・生活効率化・AI活用を扱うチャンネル。",
+   "A channel on work skills, thinking methods, life efficiency and practical AI use."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f008",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "名言の桃太郎",
+   "Meigen no Momotaro"
+  ],
+  "org": "名言の桃太郎",
+  "url": "https://www.youtube.com/@momotarou19_information",
+  "desc": [
+   "著名人の名言を切り抜きで紹介するチャンネル。",
+   "A channel introducing famous quotes from well-known figures through clips."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f009",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "Motocrab 世界構造考察",
+   "Motocrab: World Structure Study"
+  ],
+  "org": "Motocrab | 世界構造考察",
+  "url": "https://www.youtube.com/@motocrab-love",
+  "desc": [
+   "認知・組織・社会の構造を心理学・社会学・哲学から読み解くチャンネル。",
+   "A channel reading the structure of cognition, organizations and society through psychology, sociology and philosophy."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f010",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "Paranoia_パラノイア【有益】",
+   "Paranoia"
+  ],
+  "org": "Paranoia_パラノイア",
+  "url": "https://www.youtube.com/@paranoia369",
+  "desc": [
+   "習慣と環境設計の実践を語るチャンネル。",
+   "A channel on practicing habits and environment design."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f011",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "サラタメさん",
+   "Salatame-san"
+  ],
+  "org": "サラタメさん",
+  "url": "https://www.youtube.com/@salatame",
+  "desc": [
+   "ビジネス書・マネー本を解説するチャンネル。",
+   "A channel explaining business and money books."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f012",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "サムの本解説ch",
+   "Sam's Book Commentary"
+  ],
+  "org": "サムの本解説ch",
+  "url": "https://www.youtube.com/@sam-book",
+  "desc": [
+   "書籍を1本1冊で解説するチャンネル。",
+   "A channel explaining one book per video."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f013",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "世界史裏探訪",
+   "Sekaishi Ura-tanbo"
+  ],
+  "org": "世界史裏探訪",
+  "url": "https://www.youtube.com/@sekaishi_ura",
+  "desc": [
+   "教科書の外側から世界史を読み解くチャンネル。",
+   "A channel reading world history from outside the textbook."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f014",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "THINK.【願望・理想を、創造する。】",
+   "THINK."
+  ],
+  "org": "THINK.",
+  "url": "https://www.youtube.com/@THINK.mp4",
+  "desc": [
+   "引き寄せ・心理学・AI時代の思考法を語る自己啓発チャンネル。",
+   "A self-development channel on manifestation, psychology and thinking in the AI era."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f015",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "本要約チャンネル【毎日18時更新】",
+   "Hon Yoyaku Channel"
+  ],
+  "org": "本要約チャンネル",
+  "url": "https://www.youtube.com/@youyaku",
+  "desc": [
+   "ビジネス書を毎日要約して届けるチャンネル。",
+   "A channel delivering daily summaries of business books."
+  ],
+  "freq": [
+   "毎日",
+   "Daily"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f016",
+  "layer": "C",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "泥臭コンサルの非常識なDX学【Mudness Partners】",
+   "Mudness Partners: Unconventional DX Study"
+  ],
+  "org": "泥臭コンサルの非常識なDX学",
+  "url": "https://www.youtube.com/@%E6%B3%A5%E8%87%AD%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%AE%E9%9D%9E%E5%B8%B8%E8%AD%98%E3%81%AADX%E5%AD%A6",
+  "desc": [
+   "現場の業務改善・BPR・DXとAIツール活用を泥臭いコンサルの視点で語るチャンネル。",
+   "A channel on business process reengineering, DX and AI tool use from a hands-on consultant perspective."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f017",
+  "layer": "C",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "はやたす【データ分析・データサイエンス】",
+   "Hayatasu (Data Analysis & Data Science)"
+  ],
+  "org": "はやたす",
+  "url": "https://www.youtube.com/@hayatasuuu",
+  "desc": [
+   "データ分析・AI資格・キャリア形成を扱うチャンネル。",
+   "A channel on data analysis, AI certifications and career building."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f018",
+  "layer": "D",
+  "sub": [
+   "フォロー中：YouTube",
+   "Following: YouTube"
+  ],
+  "name": [
+   "スタビジ【誰でもAIデータサイエンス】byウマたん",
+   "Stabiji: AI Data Science for Everyone"
+  ],
+  "org": "スタビジ（ウマたん）",
+  "url": "https://www.youtube.com/@aiby8596",
+  "desc": [
+   "統計学・データ分析・機械学習・AIの実務を解説するチャンネル。",
+   "A channel explaining statistics, data analysis, machine learning and practical AI."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f019",
+  "layer": "C",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "IA Insight Lab｜AI×内部監査",
+   "IA Insight Lab: AI x Internal Audit"
+  ],
+  "org": "IA Insight Lab（HIRO）",
+  "url": "https://note.com/hirotsuchida",
+  "desc": [
+   "生成AIと内部監査・AIガバナンスを論じるnoteアカウント。",
+   "A note account discussing generative AI, internal audit and AI governance."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料(一部有料)",
+   "Free (some paid)"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f020",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "Chang｜AI Solution Architect",
+   "Chang | AI Solution Architect"
+  ],
+  "org": "Chang",
+  "url": "https://note.com/wayne_chang",
+  "desc": [
+   "生成AI・LLM・エージェントの技術と事業を論文解説で追うnoteアカウント。",
+   "A note account tracking generative AI, LLM and agent technology and business through paper explainers."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f021",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "Generative Future｜梶谷健人",
+   "Generative Future (Kento Kajitani)"
+  ],
+  "org": "梶谷健人",
+  "url": "https://note.com/kajiken0630",
+  "desc": [
+   "生成AIの技術動向・事業戦略・働き方を発信するnoteアカウント。",
+   "A note account on generative AI technology trends, business strategy and ways of working."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料(一部有料)",
+   "Free (some paid)"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f022",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "中堅コンサル 友の会",
+   "Mid-level Consultants Club"
+  ],
+  "org": "中堅コンサル 友の会",
+  "url": "https://note.com/mid_level_ct",
+  "desc": [
+   "コンサルの仕事術・評価・キャリアを扱うnoteアカウント（メンバーシップあり）。",
+   "A note account on consulting work skills, evaluation and careers (with a membership)."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料(一部有料)",
+   "Free (some paid)"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f023",
+  "layer": "C",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "Pursuit inc.",
+   "Pursuit inc."
+  ],
+  "org": "Pursuit inc.",
+  "url": "https://note.com/pursuit_inc",
+  "desc": [
+   "企業のAI導入・データ主権・実装の勘所を発信するnoteアカウント。",
+   "A note account on enterprise AI adoption, data sovereignty and implementation know-how."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f024",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "シアニン｜言語化思考",
+   "Shianin: Verbalization Thinking"
+  ],
+  "org": "シアニン",
+  "url": "https://note.com/shia2n",
+  "desc": [
+   "X運用・言語化・習慣化・個人の事業づくりを扱うnoteアカウント。",
+   "A note account on running X, verbalization, habit building and solo business creation."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f025",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "しらき＠パワポ図解",
+   "Shiraki: PowerPoint Diagrams"
+  ],
+  "org": "しらき",
+  "url": "https://note.com/kumiko_shiraki",
+  "desc": [
+   "資料デザイン・図解・AIでの資料づくりを発信するnoteアカウント。",
+   "A note account on slide design, diagrams and AI-assisted document creation."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f026",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "kazu@生成AI×教育 / 谷 一徳",
+   "kazu: Generative AI x Education (Kazunori Tani)"
+  ],
+  "org": "谷 一徳",
+  "url": "https://note.com/kazu_t",
+  "desc": [
+   "AIモデルの性能・価格・第三者評価を読み解くnoteアカウント。",
+   "A note account interpreting AI model performance, pricing and third-party evaluations."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f027",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "剛｜生成AI×アプリ開発",
+   "Tsuyoshi: Generative AI x App Development"
+  ],
+  "org": "剛",
+  "url": "https://note.com/fugusaka",
+  "desc": [
+   "AIコーディングやClaude Codeなど生成AIによるアプリ開発の実践を発信するnoteアカウント。",
+   "A note account on practical app development with generative AI, such as AI coding and Claude Code."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f028",
+  "layer": "C",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "野口祐子 | Yuko Noguchi",
+   "Yuko Noguchi"
+  ],
+  "org": "野口祐子",
+  "url": "https://note.com/yuko_noguchi",
+  "desc": [
+   "生成AIのセキュリティ・機密性・法務上の論点を扱うnoteアカウント。",
+   "A note account on generative AI security, confidentiality and legal issues."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f029",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "だいあろごす。",
+   "Dialogos"
+  ],
+  "org": "だいあろごす。",
+  "url": "https://note.com/dialogs_develop",
+  "desc": [
+   "AIの仕組みやモデル動向を学び方の視点で解説するnoteアカウント。",
+   "A note account explaining how AI works and model trends from a learning perspective."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f030",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "DenshinX",
+   "DenshinX"
+  ],
+  "org": "DenshinX",
+  "url": "https://note.com/denshinx",
+  "desc": [
+   "ローカルRAGやPLATEAUなどAIと地域・教育の取り組みを綴るnoteアカウント。",
+   "A note account on AI initiatives in local communities and education, such as local RAG and PLATEAU."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f031",
+  "layer": "C",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "CYBER-SECURE IT（黒瀬）",
+   "CYBER-SECURE IT (Kurose)"
+  ],
+  "org": "黒瀬",
+  "url": "https://note.com/kenkurose",
+  "desc": [
+   "AIMS（ISO 42001）とISMSなどAIガバナンス・セキュリティ、マルチエージェント自作を扱うnoteアカウント。",
+   "A note account on AI governance and security such as AIMS (ISO 42001) and ISMS, plus building multi-agent systems."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f032",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "うちた",
+   "Uchita"
+  ],
+  "org": "うちた",
+  "url": "https://note.com/uchita_success",
+  "desc": [
+   "AI資料作成・業務自動化の実践をプロンプトや手順で示すnoteアカウント。",
+   "A note account showing practical AI document creation and workflow automation through prompts and procedures."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f033",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "Takaya Shinozuka",
+   "Takaya Shinozuka"
+  ],
+  "org": "Takaya Shinozuka",
+  "url": "https://note.com/shinojapan",
+  "desc": [
+   "新モデルの公式ドキュメントから使い方を調べて整理するnoteアカウント。",
+   "A note account researching and organizing how to use new models from official documentation."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f034",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "たく│パワポ職人",
+   "Taku: PowerPoint Craftsman"
+  ],
+  "org": "たく",
+  "url": "https://note.com/taku_powerpoint",
+  "desc": [
+   "資料作成のスライドテンプレートを発信するnoteアカウント。",
+   "A note account sharing slide templates for document creation."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f035",
+  "layer": "A",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "AI生活研究所",
+   "AI Life Lab"
+  ],
+  "org": "AI生活研究所",
+  "url": "https://note.com/ai_stroll",
+  "desc": [
+   "グラフエンジニアリングなどAIエージェント周辺の技術メモを綴るnoteアカウント。",
+   "A note account with technical notes on AI-agent-related topics such as graph engineering."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f036",
+  "layer": "D",
+  "sub": [
+   "フォロー中：note",
+   "Following: note"
+  ],
+  "name": [
+   "木村義弘 #Vividir",
+   "Yoshihiro Kimura #Vividir"
+  ],
+  "org": "木村義弘",
+  "url": "https://note.com/yoshikbiz",
+  "desc": [
+   "AIとの付き合い方や組織・働き方を考察するnoteアカウント。",
+   "A note account reflecting on how to work with AI, organizations and ways of working."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f037",
+  "layer": "D",
+  "sub": [
+   "フォロー中：Instagram",
+   "Following: Instagram"
+  ],
+  "name": [
+   "insider.jp｜一流だけが知るルール",
+   "insider.jp: Rules Only the Best Know"
+  ],
+  "org": "insider.jp",
+  "url": "https://www.instagram.com/insider.jp/",
+  "desc": [
+   "海外の経営者・表現者の発言を、職場で使える一行のルールにまとめるリールを発信するアカウント。",
+   "An account posting reels that distill remarks by overseas executives and creators into one-line rules usable at work."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f038",
+  "layer": "B",
+  "sub": [
+   "フォロー中：Instagram",
+   "Following: Instagram"
+  ],
+  "name": [
+   "Gartner公式（@gartner_inc）",
+   "Gartner Official (@gartner_inc)"
+  ],
+  "org": "Gartner",
+  "url": "https://www.instagram.com/gartner_inc/",
+  "desc": [
+   "Gartner公式のInstagramで、AI戦略・投資対効果などのAI論点を図解つきで発信する。",
+   "Gartner's official Instagram account, posting visual summaries of AI topics such as AI strategy and ROI."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f039",
+  "layer": "A",
+  "sub": [
+   "フォロー中：メルマガ",
+   "Following: Newsletters"
+  ],
+  "name": [
+   "TLDR AI",
+   "TLDR AI"
+  ],
+  "org": "TLDR",
+  "url": "https://tldr.tech/ai",
+  "desc": [
+   "AIのニュース・研究・ツールを短くまとめた無料の英語ニュースレター。",
+   "A free English newsletter summarizing AI news, research and tools in short form."
+  ],
+  "freq": [
+   "平日毎日",
+   "Every weekday"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f040",
+  "layer": "D",
+  "sub": [
+   "フォロー中：メルマガ",
+   "Following: Newsletters"
+  ],
+  "name": [
+   "Semafor Flagship",
+   "Semafor Flagship"
+  ],
+  "org": "Semafor",
+  "url": "https://www.semafor.com/",
+  "desc": [
+   "Semaforの世界ニュースを毎日まとめる朝刊ニュースレター。",
+   "Semafor's daily global morning news newsletter."
+  ],
+  "freq": [
+   "毎日",
+   "Daily"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f041",
+  "layer": "B",
+  "sub": [
+   "フォロー中：メルマガ",
+   "Following: Newsletters"
+  ],
+  "name": [
+   "DIGITAL STORM weekly",
+   "DIGITAL STORM weekly"
+  ],
+  "org": "Dr. Joerg Storm",
+  "url": "https://drstorm.substack.com/",
+  "desc": [
+   "経営層向けにAIの動向・ツール・戦略を週次で届ける英語ニュースレター。",
+   "A weekly English newsletter on AI developments, tools and strategy for business leaders."
+  ],
+  "freq": [
+   "週次",
+   "Weekly"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料(一部有料)",
+   "Free (some paid)"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f042",
+  "layer": "A",
+  "sub": [
+   "フォロー中：メルマガ",
+   "Following: Newsletters"
+  ],
+  "name": [
+   "we all are robots",
+   "we all are robots"
+  ],
+  "org": "Lukas Ziegler",
+  "url": "https://ziegler.substack.com/",
+  "desc": [
+   "ロボティクスとAIの技術革新を投資機会の視点で追う英語ニュースレター。",
+   "An English newsletter following robotics and AI innovation from an investment-opportunity angle."
+  ],
+  "freq": [
+   "不定期",
+   "Irregular"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料(一部有料)",
+   "Free (some paid)"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f043",
+  "layer": "A",
+  "sub": [
+   "フォロー中：メルマガ",
+   "Following: Newsletters"
+  ],
+  "name": [
+   "FutureTools",
+   "FutureTools"
+  ],
+  "org": "Matt Wolfe",
+  "url": "https://futuretools.beehiiv.com/",
+  "desc": [
+   "AIの新ニュースとツールを週2回届ける無料の英語ニュースレター。",
+   "A free English newsletter delivering AI news and tools twice a week."
+  ],
+  "freq": [
+   "週2回（水・金）",
+   "Twice weekly (Wed & Fri)"
+  ],
+  "region": [
+   "世界",
+   "Global"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": false,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f044",
+  "layer": "D",
+  "sub": [
+   "フォロー中：X",
+   "Following: X"
+  ],
+  "name": [
+   "うちた",
+   "Uchita"
+  ],
+  "org": "X",
+  "url": "https://x.com/uchita_success",
+  "desc": [
+   "AI資料作成・業務自動化の実践知（AIスライド生成・変換など）を発信するXアカウント。いいね上位30件の要約を TechHub の実務論点マップに収録",
+   "An X account sharing hands-on know-how on AI-made slides and business automation; summaries of its top 30 posts are in TechHub's Practice Issue Map."
+  ],
+  "freq": [
+   "随時",
+   "Ongoing"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f045",
+  "layer": "D",
+  "sub": [
+   "フォロー中：X",
+   "Following: X"
+  ],
+  "name": [
+   "望月安迪",
+   "Andy Mochizuki"
+  ],
+  "org": "X",
+  "url": "https://x.com/andymochizuki",
+  "desc": [
+   "コンサル的な仕事術・思考法・読書案内を発信するXアカウント。上位30件の要約を TechHub の実務論点マップに収録",
+   "An X account on consulting-style work habits, thinking methods and reading lists; summaries of its top 30 posts are in TechHub's Practice Issue Map."
+  ],
+  "freq": [
+   "随時",
+   "Ongoing"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f046",
+  "layer": "D",
+  "sub": [
+   "フォロー中：X",
+   "Following: X"
+  ],
+  "name": [
+   "コンサルマン＠FlowX",
+   "Consulman @FlowX"
+  ],
+  "org": "X",
+  "url": "https://x.com/mr_grayhair",
+  "desc": [
+   "大手ファームのAX（AI変革）の枠組みとコンサル業界の動向を発信するXアカウント。いいね上位30件の要約を TechHub の実務論点マップに収録",
+   "An X account on large firms' AI transformation (AX) frameworks and consulting-industry trends; summaries of its top 30 posts are in TechHub's Practice Issue Map."
+  ],
+  "freq": [
+   "随時",
+   "Ongoing"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
+ },
+ {
+  "id": "f047",
+  "layer": "D",
+  "sub": [
+   "フォロー中：X",
+   "Following: X"
+  ],
+  "name": [
+   "かずなり",
+   "Kazunari"
+  ],
+  "org": "X",
+  "url": "https://x.com/MacopeninSUTABA",
+  "desc": [
+   "AIエージェント・AI駆動開発などの公開資料を紹介するXアカウント。紹介された公開資料204件を TechHub の実務論点マップに分類して収録",
+   "An X account introducing public materials on AI agents, AI-driven development and more; the 204 materials it shared are classified in TechHub's Practice Issue Map."
+  ],
+  "freq": [
+   "随時",
+   "Ongoing"
+  ],
+  "region": [
+   "日本",
+   "Japan"
+  ],
+  "fee": [
+   "無料",
+   "Free"
+  ],
+  "jp": true,
+  "status": "pending",
+  "checked": ""
  }
 ]

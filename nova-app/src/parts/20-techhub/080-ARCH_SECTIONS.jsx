@@ -504,7 +504,8 @@ const TABS = [
   { id: "aidd", k: "tab_aidd" },
   { id: "aitools", k: "tab_aitools" },
   { id: "aiagents", k: "tab_aiagents" },
-  { id: "airelated", k: "tab_airelated" }
+  { id: "airelated", k: "tab_airelated" },
+  { id: "aisecurity", k: "tab_aisecurity" }
 ];
 // ============ AIアーキテクト道場（役割/スキル/設計/学習/ユースケース/演習/思考/業界別） ============
 const ARCH_SECTIONS = [

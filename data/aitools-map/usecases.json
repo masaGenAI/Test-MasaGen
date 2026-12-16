@@ -26,6 +26,26 @@
    "url": "https://www.sei-san-sei.com/blog/blog-0525.html",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ChatGPT 初心者向け新機能5選【2026年9月】",
+   "how": "DevDay発表の新機能から初心者向けに5つを選んで解説する動画。",
+   "who": "生成AI実践チャンネル by AIツールギャラリー",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fby9vRcpTHY",
+   "date": "",
+   "check": "search",
+   "yt_title": "ChatGPT、何が変わった？初心者向け新機能5選【2026年9月】"
+  },
+  {
+   "t": "ChatGPT Workの使い方（Web版）",
+   "how": "調査・分析・文書作成・スライド作成など複数工程の仕事をまとめて任せる使い方を、始め方から基本操作まで解説。",
+   "who": "生成AI活用チャンネル by u.m.a.u.m.a",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=iXk8KlhUb9g",
+   "date": "",
+   "check": "search",
+   "yt_title": "【2026年版】ChatGPT Workの使い方｜Web版の始め方・基本操作を初心者向けに解説"
   }
  ],
  "anthropic-claude": [
@@ -55,6 +75,26 @@
    "url": "https://zenn.dev/nttdushijima/articles/c6f32d0369d87b",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "最新版Claude活用術5選",
+   "how": "仕事の無駄時間を減らす活用法を5つ紹介する動画。",
+   "who": "【ワヤな会社の人々】 ”無理ゲー”を乗り越える日常。",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=cmnhS_O7MOA",
+   "date": "",
+   "check": "search",
+   "yt_title": "【この仕事も丸投げ！？】最新版Claude活用術5選｜仕事の無駄時間が消滅します！"
+  },
+  {
+   "t": "Claude Skillsの使い方完全ガイド（2026年版）",
+   "how": "SKILL.mdの書き方から登録・共有・品質比較までを解説。定型作業を手順書化して再現性を上げる。",
+   "who": "MarketingX(マーケティング・エックス) / クロスリスティング",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=36lAPVffgGc",
+   "date": "",
+   "check": "search",
+   "yt_title": "【2026年最新版】Claude Skillsの使い方完全ガイド｜SKILL.mdの書き方から登録・共有・品質比較まで解説"
   }
  ],
  "google-gemini": [
@@ -84,6 +124,26 @@
    "url": "https://penguinai777.hatenablog.com/entry/2026/10/05/160909",
    "date": "2026-10-05",
    "check": "search"
+  },
+  {
+   "t": "GeminiとNotebookLMの活用術10選（2026年）",
+   "how": "Gemini本体とNotebookLMを組み合わせた業務での使い方を10例で紹介。",
+   "who": "AIの使い方ノート",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=oZOsxBAiTYA",
+   "date": "",
+   "check": "search",
+   "yt_title": "Google GeminiとNotebookLMが劇的進化！知っておきたい活用術10選（2026年）"
+  },
+  {
+   "t": "Gemini 10月の新機能「スキル」「カスタマイズ」「地図」",
+   "how": "よく使う指示をスキルとして保存し、答え方の好みを一度設定し、地図で範囲を決めて質問する小技3つ。",
+   "who": "AIといっしょch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mPcKdv9clmY",
+   "date": "",
+   "check": "search",
+   "yt_title": "Gemini 使い方|10月の新機能「スキル」「カスタマイズ」「地図」で時短する小技3つ【AI小技】"
   }
  ],
  "meta-muse": [
@@ -113,6 +173,26 @@
    "url": "https://aka-link.net/meta-muse-wonder-ai-agent-sme/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Meta無料パーソナルAIエージェント「Muse」の使い方・活用事例",
+   "how": "Gmail・カレンダー連携でメール返信や予定調整、動画・画像生成まで任せる使い方。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9FLNYHMFeGc",
+   "date": "",
+   "check": "search",
+   "yt_title": "Metaの無料パーソナルAIエージェント「Muse」の特徴・使い方・活用事例！～Gmail・カレンダー連携から動画・画像生成まで丸投げできる～"
+  },
+  {
+   "t": "Muse Spark実践解説：10体のエージェントで並列処理",
+   "how": "AI漫画の分析・修正を10体のエージェントに並列で任せる実演。",
+   "who": "AI共創イノベーション",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=e8b-UeMVJLA",
+   "date": "",
+   "check": "search",
+   "yt_title": "【超知能】Meta AI『Muse Spark』実践解説！10体のAIエージェントを爆走させて圧巻の並列処理をお見せします！（AI漫画を分析・修正）"
   }
  ],
  "openai-skydive": [
@@ -142,6 +222,26 @@
    "url": "https://qiita.com/emi_ndk/items/32857a326719e0a48ac7",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ChatGPTにSkydive登場：話しかけるだけでPC操作",
+   "how": "ChatGPTのmacOSデスクトップアプリで、音声でPC操作を任せる使い方の紹介。",
+   "who": "OpenAI Japan",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=D4jgc1KQFDw",
+   "date": "",
+   "check": "search",
+   "yt_title": "ChatGPT に Skydive が登場！話しかけるだけで、パソコンを操作 🗣️"
+  },
+  {
+   "t": "ChatGPT Skydive Tutorial: voice-controlled Mac agent",
+   "how": "音声操作のMacエージェントの設定手順を英語で解説。",
+   "who": "In Theory Only",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ExKK9pqHyes",
+   "date": "",
+   "check": "search",
+   "yt_title": "ChatGPT Skydive Tutorial: How to Set Up OpenAI's Voice-Controlled Mac Agent"
   }
  ],
  "google-gemini-agent": [
@@ -171,6 +271,26 @@
    "url": "https://ai-garage.jp/news/gemini-agent-japan-how-to-use/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Gemini Sparkを実演解説：作業自動化・スキル作成・スケジュール実行",
+   "how": "スキルを作り、定期実行を予約して作業を自動化する手順を実演。",
+   "who": "KEITO【AI&WEB ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Rl3Ozmn23pU",
+   "date": "",
+   "check": "search",
+   "yt_title": "GoogleのAIエージェント『Gemini Spark』を実演解説！【作業自動化・スキル作成・スケジュール実行など】"
+  },
+  {
+   "t": "Gemini Sparkの活用法5選",
+   "how": "実際に使って効果を感じた活用法を5つ紹介。",
+   "who": "社長のAI実践チャンネル -眼から鱗 長島-",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=gj9Oz4sjxPY",
+   "date": "",
+   "check": "search",
+   "yt_title": "【実体験】Gemini Sparkを実際に活用して「効果を実感できた」活用法５選"
   }
  ],
  "anthropic-claude-cowork": [
@@ -200,6 +320,26 @@
    "url": "https://note.com/ai_stroll/n/n4e8d9dd22515",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Claude Coworkの神活用6選",
+   "how": "ファイル整理・スライド作成・Excel分析・請求書と入金明細の突き合わせなどを任せる例。",
+   "who": "MarketingX(マーケティング・エックス) / クロスリスティング",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Hw8Ngk2qWXY",
+   "date": "",
+   "check": "search",
+   "yt_title": "【非エンジニアでも余裕】Claude Coworkの神活用6選！あなたの代わりに仕事するAIの使い方"
+  },
+  {
+   "t": "20分で完全解説 Claude Cowork：ChatやCodeとの違いと最初の必須設定",
+   "how": "最初に行う設定と、ChatやCodeとの使い分けを解説。",
+   "who": "Leo Tohyama",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=aWziFEsa61Y",
+   "date": "",
+   "check": "search",
+   "yt_title": "【20分で完全解説】今日からはじめる Claude Cowork。Chat や Code との違いと最初の必須設定"
   }
  ],
  "openai-codex": [
@@ -229,6 +369,26 @@
    "url": "https://nextscale.co.jp/blog/codex-how-to-use/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ChatGPT Codex AI活用総まとめ：資料作成・PC操作・Web制作など",
+   "how": "開発以外の資料作成やWeb制作などの実例をまとめた動画。",
+   "who": "KEITO【AI&WEB ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=NImFdpHOSPA",
+   "date": "",
+   "check": "search",
+   "yt_title": "ChatGPT Codex AI活用【総まとめ】これで一気にわかる！資料作成・PC操作・Web制作など"
+  },
+  {
+   "t": "【OpenAI公式】Codexを使いこなす方法：プロンプト4要素とコンテキストエンジニアリング",
+   "how": "目標・文脈・制約・完了条件の4要素で指示を組み立て、推論レベルの使い分けやAGENTS.mdを整える。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=-hXD0TqULpk",
+   "date": "",
+   "check": "search",
+   "yt_title": "【OpenAI公式】Codexを使いこなす方法！プロンプト4要素やコンテキストエンジニアリングの基礎を解説"
   }
  ],
  "github-copilot-fusion": [
@@ -258,6 +418,26 @@
    "url": "https://zenn.dev/microsoft/articles/261104-copilot-fuison",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "GitHub Copilot Agent実践：VS Code Insidersで導入から操作まで",
+   "how": "エージェントモードの導入手順と操作を実況で解説。",
+   "who": "あきらパパのAI活用学習部屋",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=8BrYyEptK9Y",
+   "date": "",
+   "check": "search",
+   "yt_title": "【AIエージェント乱世｜GitHub Copilot Agent実践】初心者でも安心！VS Code Insidersで導入から操作方法まで実況解説"
+  },
+  {
+   "t": "Put GitHub Copilot cloud agent to work",
+   "how": "クラウドエージェントで調査・計画・コード変更を進める流れを紹介。",
+   "who": "GitHub",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=pn5x1CamKVY",
+   "date": "",
+   "check": "search",
+   "yt_title": "Put GitHub Copilot cloud agent to work - Research, plan and code"
   }
  ],
  "microsoft-autopilot": [
@@ -287,6 +467,26 @@
    "url": "https://jp.ext.hp.com/techdevice/ai/microsoft-365-ai-agent-2/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Copilotエージェントの使い方：Researcherで出典つきレポート、Analystで売上Excel分析",
+   "how": "ResearcherとAnalystの2つのエージェントの使い分けを実演。",
+   "who": "パンダのまるっとAI",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=AKgMluFHNfU",
+   "date": "",
+   "check": "search",
+   "yt_title": "Copilotエージェントの使い方｜リサーチツール（Researcher）で出典つきレポート・アナリスト（Analyst）で売上Excelを分析"
+  },
+  {
+   "t": "Claude Cowork Is Now in Copilot (Full Setup Tutorial)",
+   "how": "Microsoft 365 CopilotにClaude Coworkを追加し、最初のタスクを動かすまでの手順。",
+   "who": "Anders Jensen",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=KSncZG26qd4",
+   "date": "",
+   "check": "search",
+   "yt_title": "BREAKING: Claude Cowork Is Now in Copilot (Full Setup Tutorial)"
   }
  ],
  "openclaw": [
@@ -325,6 +525,26 @@
    "url": "https://zenn.dev/deflag_nakamae/articles/2026-03-19-ai-secretary-automation",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "OpenClawって何？厳選10事例で完全解説",
+   "how": "活用事例10件を解説。",
+   "who": "AGIラボ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=KGtNpUP7ng0",
+   "date": "",
+   "check": "search",
+   "yt_title": "OpenClawって何？厳選10事例で完全解説"
+  },
+  {
+   "t": "OpenClaw：外出中にスマホから指示→帰ったらファイル完成",
+   "how": "外出先からスマホで指示し、自宅のMacに作業させる使い方。",
+   "who": "ナオトのAI戦略室",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=fRUpxoHVFvg",
+   "date": "",
+   "check": "search",
+   "yt_title": "【OpenClaw】外出中にスマホから指示→帰ったらファイル完成。想像以上だった"
   }
  ],
  "nous-hermes-agent": [
@@ -354,6 +574,26 @@
    "url": "https://zettai.co.jp/blog/hermes-agent-guide",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Hermes Agent完全ガイド：概要・インストール・初期設定",
+   "how": "無料で使えるエージェントの導入から初期設定までを解説。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=dJlg_U44BAc",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Hermes Agent完全ガイド】ワンクリック＋無料で使えるAIエージェント秘書！概要・インストール方法・初期設定まで全部解説！"
+  },
+  {
+   "t": "Hermes Agent公式デスクトップアプリ：インストール・日本語化・初期設定",
+   "how": "公式デスクトップアプリの導入と使い方。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7LJeY8t7Bhg",
+   "date": "",
+   "check": "search",
+   "yt_title": "【無料のAIエージェント】Hermes Agent公式デスクトップアプリ登場！インストール・日本語化・初期設定・使い方まで全部解説！"
   }
  ],
  "stanford-openjarvis": [
@@ -383,6 +623,26 @@
    "url": "https://www.claudecodeclub.ai/free-resources/openjarvis-stanford",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "OpenJarvis v1.0: Build Your Own Local AI Assistant",
+   "how": "ローカルで動く個人用AIアシスタントを組む手順（英語）。",
+   "who": "Locally Hosted",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=PcAq1aN-IKk",
+   "date": "",
+   "check": "search",
+   "yt_title": "OpenJarvis v1.0: Build Your Own Local AI Assistant | Locally Hosted"
+  },
+  {
+   "t": "OpenJarvis: A Framework for Local-First Personal AI Agents",
+   "how": "ローカルファーストの個人用エージェントの枠組みを紹介（英語）。",
+   "who": "Research Paper Review",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=GceA8GJEvG4",
+   "date": "",
+   "check": "search",
+   "yt_title": "OpenJarvis: A Framework for Local-First Personal AI Agents"
   }
  ],
  "google-jarvis-mariner-gemini-agent": [
@@ -403,6 +663,26 @@
    "url": "https://ai-market.jp/services/project-mariner/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ブラウザを自動操作するAIエージェントChrome拡張3選",
+   "how": "Claude in Chrome・Gemini in Chrome・Genspark in Chromeを比べる。",
+   "who": "SHIFT AI ニュース",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=lxaKcUrJWJg",
+   "date": "",
+   "check": "search",
+   "yt_title": "【ブラウザを自動操作】注目のAIエージェントChrome拡張機能3選【Claude in Chrome・Gemini in Chrome・Genspark in Chrome】"
+  },
+  {
+   "t": "Gemini in Chrome 最新機能と使い方",
+   "how": "Chrome内のGeminiでページ要約や自動操作を行う使い方。",
+   "who": "MarketingX(マーケティング・エックス) / クロスリスティング",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=VEof4RAFLs4",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Gemini in Chrome】ブラウザがAI化！？最新機能と使い方を徹底解説"
   }
  ],
  "diy-jarvis-obsidian-claude-code": [
@@ -441,6 +721,26 @@
    "url": "https://x.com/cyrilXBT/article/2047246104421388461",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "無料メモツールと混ぜるだけ：あなた専用「第二の脳」全レシピ（Obsidian／Claude Code／Claudian）",
+   "how": "Claudianプラグインで設定を省いてClaude Codeと連携する手順。",
+   "who": "NewsPicks /ニューズピックス",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=TK4EQlskYXI",
+   "date": "",
+   "check": "search",
+   "yt_title": "【一番簡単】無料メモツールと混ぜるだけ。あなた専用「第二の脳」全レシピ（Obsidian／Claude Code／Claudian／プラグイン）"
+  },
+  {
+   "t": "codex＆ClaudeCodeでマーベルのJARVISをAIアシスタントとして作った方法",
+   "how": "CodexとClaude CodeでJARVIS風アシスタントを作る手順。",
+   "who": "雇われない人生の始め方-光成",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Rc7rA05Afp4",
+   "date": "",
+   "check": "search",
+   "yt_title": "codex＆ClaudeCodeでマーベルのJARVISをAIアシスタントとして作った方法"
   }
  ],
  "karpathy-llm-wiki": [
@@ -470,6 +770,26 @@
    "url": "https://mehmetgoekce.substack.com/p/i-built-karpathys-llm-wiki-with-claude",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "I Built Andrej Karpathy's LLM Wiki in 10 Minutes (Obsidian + Claude Code)",
+   "how": "ObsidianとClaude Codeで10分で再現する手順（英語）。",
+   "who": "Amy's Space",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=GiilDaA8tGk",
+   "date": "",
+   "check": "search",
+   "yt_title": "I Built Andrej Karpathy’s LLM Wiki in 10 Minutes (Obsidian + Claude Code)"
+  },
+  {
+   "t": "I Built Karpathy's LLM Wiki in Obsidian",
+   "how": "Obsidian上でLLM Wikiを作る手順（英語）。",
+   "who": "Cody Bontecou",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bgXEDymiZCc",
+   "date": "",
+   "check": "search",
+   "yt_title": "I Built Karpathy’s LLM Wiki in Obsidian"
   }
  ],
  "nashsu-llm-wiki": [
@@ -568,6 +888,26 @@
    "url": "https://note.com/ictlink/n/nca23a655c47f",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "2026完全版 NotebookLMの使い方：資料の動画化・自動リサーチ",
+   "how": "動画生成・自動リサーチなど2026年版の機能を通しで解説。",
+   "who": "あやや の ITスキルアップ塾",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=PuaAxyBzCNA",
+   "date": "",
+   "check": "search",
+   "yt_title": "【2026完全版】Google NotebookLMの使い方！資料の動画化・自動リサーチまでこれ1本で徹底攻略"
+  },
+  {
+   "t": "ノートブックLM最強の活用術5選",
+   "how": "仕事で使える活用法を5つ紹介。",
+   "who": "中村康介のミニマム経営チャンネル",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=L9gC7IHd12o",
+   "date": "",
+   "check": "search",
+   "yt_title": "仕事が変わる！ノートブックLM最強の活用術5選【保存版】"
   }
  ],
  "perplexity-deep-research": [
@@ -588,6 +928,26 @@
    "url": "https://note.com/tank_ai/n/nef173e5919bf",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Perplexity Deep Researchを徹底リサーチ",
+   "how": "無料枠での使い方と調査の進め方を解説。",
+   "who": "AIアイデアファクトリー【AIツール解説ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=UiVF0g_JyCY",
+   "date": "",
+   "check": "search",
+   "yt_title": "【無料で使える】Perplexity Deep Researchを徹底リサーチ"
+  },
+  {
+   "t": "Deep Research in Perplexity Computer",
+   "how": "Perplexity Computer内のスキルとして組み込まれたDeep Researchの使い方（英語）。",
+   "who": "Perplexity",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=2qRSDUuZ2xY",
+   "date": "",
+   "check": "search",
+   "yt_title": "Deep Research in Perplexity Computer"
   }
  ],
  "openai-gpt-image-2-6": [
@@ -617,6 +977,16 @@
    "url": "https://digirise.ai/chaen-ai-lab/chatgpt-image-2/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "GPT-image-2の使い方・性能・プロンプト付き活用事例7選",
+   "how": "GPT-image-2の使い方とプロンプト付きの活用例を紹介。",
+   "who": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=439rRv5xSQM",
+   "date": "",
+   "check": "search",
+   "yt_title": "【神AIツール】 OpenAIから世界最高峰の画像AIモデル「GPT-image-2」が登場。駆け出しデザイナーが淘汰されるレベル。Gemini超え。《使い方、性能、プロンプト付き活用事例７選紹介》"
   }
  ],
  "google-nano-banana-3": [
@@ -646,6 +1016,26 @@
    "url": "https://digirise.ai/chaen-ai-lab/nano-banana-pro-example/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Nano Banana 3の基本機能と活用テクニック3選",
+   "how": "基本機能と3つの活用テクニックを紹介。スキルの配布つき。",
+   "who": "まじん",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=n-MgK_sqdco",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Nano Banana 3】Geminiの新しい画像生成モデルが登場！基本機能と活用テクニック3選【スキル配布】"
+  },
+  {
+   "t": "Nano Banana Pro完全攻略：ビジネス・研究・創作で使える25テクニック",
+   "how": "25のテクニックを3ジャンルに分けて解説（Pro版の動画）。",
+   "who": "れん学長のAIツール実験室",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=qcZHhSmp7SY",
+   "date": "",
+   "check": "search",
+   "yt_title": "【完全攻略】Nano Banana Pro完全攻略ガイド！ビジネス・研究・創作で使える25テクニック（保存版）"
   }
  ],
  "google-gemini-omni": [
@@ -666,6 +1056,26 @@
    "url": "https://digirise.ai/chaen-ai-lab/gemini-omni-flash/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Gemini Omniの使い方徹底解説",
+   "how": "初心者向けに動画生成の始め方を解説。",
+   "who": "Mappy Photo",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7IF0AdKrBh0",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Google動画生成AI】Gemini Omni（オムニ）の使い方徹底解説【初心者必見】"
+  },
+  {
+   "t": "Gemini Omni(Flash)とは：使い方・作れる動画・得意不得意",
+   "how": "作れる動画と得意不得意分野まで解説。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=It6G2yIhY50",
+   "date": "",
+   "check": "search",
+   "yt_title": "【動画版ナノバナナ登場】Googleの最新動画生成AI「Gemini Omni(Flash)」とは？ 使い方・作れる動画・得意不得意分野まで完全解説！"
   }
  ],
  "kuaishou-kling-4": [
@@ -695,6 +1105,16 @@
    "url": "https://note.com/hiro_seki/n/ndb23afb1bb29",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Kling 4.0 使い方完全解説：30秒生成・キーフレーム・日本語セリフ・4K",
+   "how": "30秒生成、キーフレーム、日本語セリフ、4K出力を画面で解説。",
+   "who": "onofumi【AIクリエイティブラボ】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7S32kz9SEH8",
+   "date": "",
+   "check": "search",
+   "yt_title": "Kling 4.0 使い方 完全解説｜30秒生成・キーフレーム・日本語セリフ・4Kまで全機能を画面で解説"
   }
  ],
  "pixverse-v7": [
@@ -724,6 +1144,26 @@
    "url": "https://digital-hacks.jp/blog/video-editing/24572/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "PixVerse AI Tutorial for Beginners (2026)",
+   "how": "最初の動画を2分程度で作る手順（英語）。V7専用ではない。",
+   "who": "tropical-ai",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=SGShfyqRaXQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "PixVerse AI Tutorial: Create Pro Quality AI Videos for FREE"
+  },
+  {
+   "t": "PixVerse V5の概要と使い方",
+   "how": "V5の動画。V7より前の版の話。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=vbqRAHeS59k",
+   "date": "",
+   "check": "search",
+   "yt_title": "無料でも使える多機能・高品質動画生成AIツール(モデル)「PixVerse V5」の概要と使い方を徹底解説！"
   }
  ],
  "elevenlabs-v4-scribe-v3": [
@@ -744,6 +1184,16 @@
    "url": "https://miralab.co.jp/media/elevenlabs-scribe-v2/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ElevenLabsの使い方：最強の音声生成AIを完全解説",
+   "how": "アカウント登録から音声生成までを解説。文字起こし(Scribe)の動画ではない。",
+   "who": "【動画編集 初心者向けチャンネル】-Filmoraフィモーラでもっと楽しく編集しよう-",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=gFrU8zaB-3E",
+   "date": "",
+   "check": "search",
+   "yt_title": "ElevenLabsの使い方｜最強の音声生成AIを完全解説（画像・動画生成も紹介）"
   }
  ],
  "alibaba-qwen-audio-3-1-tts": [
@@ -764,6 +1214,16 @@
    "url": "https://note.com/npaka/n/nda90baec71aa",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "最新Qwen3 TTS：ローカルで動く高品質音声生成AI（ComfyUI）",
+   "how": "ComfyUIでボイスクローンや感情表現を試す手順。Qwen3 TTSの動画で、3.1版かは未確認。",
+   "who": "AI is in wonderland",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=8JcoxIsMeuw",
+   "date": "",
+   "check": "search",
+   "yt_title": "【ComfyUI】最新Qwen3 TTS！ローカルで動く高品質音声生成AIの使い方【ボイスクローン/感情表現】"
   }
  ],
  "openai-gpt-live": [
@@ -793,6 +1253,26 @@
    "url": "https://note.com/menext/n/nd69c0b5484ff",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ChatGPTの進化した音声会話GPT-Liveでできること・使い方",
+   "how": "GPT-Liveでできることと使い方を解説。",
+   "who": "佐藤辰則 / スマホ・AI教室",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Kncb_ferteI",
+   "date": "",
+   "check": "search",
+   "yt_title": "【2026年最新】ChatGPTの進化した音声会話GPT-Liveできること&使い方！【チャットGPT会話 / チャットGPT Live】"
+  },
+  {
+   "t": "AI×営業トレーニング：ChatGPT音声モードで即戦力ロープレ",
+   "how": "音声モードで営業ロールプレイを練習する使い方。",
+   "who": "社長のAI実践チャンネル -眼から鱗 長島-",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=lldYDscwtaM",
+   "date": "",
+   "check": "search",
+   "yt_title": "AI×営業トレーニング！ChatGPT音声モードで即戦力ロープレ"
   }
  ],
  "suno-v6": [
@@ -813,6 +1293,26 @@
    "url": "https://no-lang.com/learn/suno-ai-music-guide",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Suno v6 プロンプトの書き方：歌わせ方を実際に検証",
+   "how": "v6でのプロンプトの書き方と歌わせ方を作業実演で検証。",
+   "who": "とらネコみぃTigerCatMii",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=UXyx21guM7k",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Suno AI 使い方】Suno v6 プロンプトの書き方｜歌わせ方を実際に検証 2026 最新｜AI作曲 作業実演 J-POP"
+  },
+  {
+   "t": "Suno AI V6の使い方：歌詞・構成タグ・プロンプト",
+   "how": "初心者向けに歌詞と構成タグ、プロンプトを解説。",
+   "who": "【動画編集 初心者向けチャンネル】-Filmoraフィモーラでもっと楽しく編集しよう-",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=moK8UzesEQA",
+   "date": "",
+   "check": "search",
+   "yt_title": "Suno AI V6の使い方｜初心者向けにAI作曲・歌詞・構成タグ・プロンプトを解説|suno ai 使い方"
   }
  ],
  "google-lyria-3-5": [
@@ -833,6 +1333,26 @@
    "url": "https://note.com/soundwitches/n/n91493a835511",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "音楽生成AI「Lyria 3」完全ガイド：Geminiで日本語ボーカル曲",
+   "how": "Gemini上で日本語ボーカル曲を作る手順（Lyria 3の動画）。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=dDyh-OwUj7o",
+   "date": "",
+   "check": "search",
+   "yt_title": "【音楽生成AI「Lyria 3」完全ガイド】Google Gemini×Lyria 3で高品質な“日本語ボーカル曲”が無料で作れる！"
+  },
+  {
+   "t": "Geminiの新機能 Lyria3.5",
+   "how": "Lyria 3.5の新機能を試す動画。",
+   "who": "ゆるねこのAIスクール【Gemini】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Cmu45cUIcts",
+   "date": "",
+   "check": "search",
+   "yt_title": "衝撃の神アプデ！進化したGeminiの新機能を使ってみたら鳥肌が止まらない…【音楽生成 Lyria3.5 】"
   }
  ],
  "obsidian-skills": [
@@ -862,6 +1382,26 @@
    "url": "https://zenn.dev/devtatsu/articles/claude-skills-obsidian",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Claude Obsidian Second Brain: Set Up Obsidian Skills for Free",
+   "how": "Obsidian SkillsをClaude Codeに入れて第二の脳を作る手順（英語）。",
+   "who": "The AI Toolbox",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=dp8TeVx04pc",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude Obsidian Second Brain: Set Up Obsidian Skills for Free"
+  },
+  {
+   "t": "Claude Code controla Obsidian desde fuera del vault",
+   "how": "vaultの外のフォルダからClaude CodeでObsidianを操作する方法（スペイン語）。",
+   "who": "Óscar Martín",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1i9in3PsHP0",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude Code controla Obsidian desde fuera del vault — Skills del propio creador de Obsidian"
   }
  ],
  "tobi-qmd": [
@@ -902,6 +1442,26 @@
    "url": "https://touchai.jp/blog/context7-how-to-use",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Codex CLIにContext7を導入：最新ドキュメントを自動取得",
+   "how": "config.tomlでの設定方法を解説。",
+   "who": "Vibe Coding Studio",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1TJydjQM6eo",
+   "date": "",
+   "check": "search",
+   "yt_title": "【MCP入門】Codex CLIにContext7を導入！最新ドキュメントを自動取得する設定方法を完全解説"
+  },
+  {
+   "t": "Stop AI From Writing Outdated Code! (Context7 MCP Setup Guide)",
+   "how": "古いコードを書かせないためのセットアップ手順（英語）。",
+   "who": "QA and Dev Tips",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Y8YIAXsGPFY",
+   "date": "",
+   "check": "search",
+   "yt_title": "Stop AI From Writing Outdated Code! (Context7 MCP Setup Guide)"
   }
  ],
  "playwright-mcp": [
@@ -922,6 +1482,26 @@
    "url": "https://qiita.com/kamome_susume/items/6ff4e7a8200b4a63dc91",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Playwright入門：Claude Code × MCPでブラウザテストを完全自動化",
+   "how": "E2Eテストの実践手順。",
+   "who": "Vibe Coding Studio",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=TDECUH62yYQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "【E2E自動化】Playwright × Claude CodeでUI テストを完全自動化！MCPで始めるAI駆動テスト"
+  },
+  {
+   "t": "話題のPlaywright MCPをMicrosoftが公開したので使ってみた",
+   "how": "browser-useとの比較を含む実演。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=xK-NWAbQBds",
+   "date": "",
+   "check": "search",
+   "yt_title": "【browser-useの代わり？】話題のplaywright MCPをMicrosoftが公開したので使ってみました！"
   }
  ],
  "claude-mem": [
@@ -951,6 +1531,26 @@
    "url": "https://note.com/zephel01/n/n6fcca4902248",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Claude-memを使えば自動で記憶が永続化！",
+   "how": "Claude Codeの記憶を保つプラグインの解説。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=qLEP8kCskXA",
+   "date": "",
+   "check": "search",
+   "yt_title": "【ガチ便利】Claude-memを使えば、自動で記憶が永続化！おすすめのpluginを解説します"
+  },
+  {
+   "t": "claude-mem Tutorial: Persistent Memory for Claude Code",
+   "how": "導入・想起・プライバシーを解説（英語）。",
+   "who": "Tech On Cue",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=JNpZQrQJgs0",
+   "date": "",
+   "check": "search",
+   "yt_title": "claude-mem Tutorial: Persistent Memory for Claude Code (Install, Recall, Privacy)"
   }
  ],
  "vercel-skills-cli": [
@@ -991,6 +1591,26 @@
    "url": "https://maahsachi.com/2026/09/26/voice-input-claudecode/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Claude Codeが音声会話に対応：声だけでアプリ開発＆修正",
+   "how": "音声で指示してアプリを直す使い方。",
+   "who": "AI NEWS【速報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=mtrrP48nvQQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Claude Code】ついに「音声会話」に対応！声だけでアプリ開発＆修正が進むコーディング新時代へ"
+  },
+  {
+   "t": "Claude Code /voice: Talk to Your Terminal",
+   "how": "/voiceでスペースキーを押しながら話す手順（英語）。",
+   "who": "Prism Labs",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=eIyg7BTq2cs",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude Code /voice: Talk to Your Terminal"
   }
  ],
  "wispr-flow": [
@@ -1011,6 +1631,26 @@
    "url": "https://note.com/hodapress/n/n7b9b87be10a6",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Wispr Flow AI音声入力革命",
+   "how": "音声入力の基本と使いどころの紹介。",
+   "who": "KENのモダンWeb開発ラボ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=0Gfgzb5ioko",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Wispr Flow】AI音声入力革命 | 実践・Wispr Flow！"
+  },
+  {
+   "t": "Wispr Flow Tutorial: Voice Into Text in 9 Minutes",
+   "how": "キーを押したまま話して文字にする基本操作（英語）。",
+   "who": "Be Productive",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Q6eYm3L8St8",
+   "date": "",
+   "check": "search",
+   "yt_title": "Wispr Flow Tutorial - Learn How to Turn Your Voice Into Text"
   }
  ],
  "parallel-worktrees-claude-squad": [
@@ -1031,6 +1671,26 @@
    "url": "https://dotai.jp/times/articles/464",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Claude Codeの爆速開発：並列AIエージェントのセットアップと使い方",
+   "how": "並列エージェントの設定と運用を解説。",
+   "who": "AI大学",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=FXov-G9jTe4",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude Codeの爆速開発｜並列AIエージェントのセットアップと使い方"
+  },
+  {
+   "t": "The Simplest Way to Run Parallel AI Agents Claude code",
+   "how": "worktreeで並列実行する手順（英語）。",
+   "who": "Rasmus Widing",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=4AArCH1fgQQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "The Simplest Way to Run Parallel AI Agents Claude code"
   }
  ],
  "deepseek-v4-1-flash": [
@@ -1051,6 +1711,26 @@
    "url": "https://www.verdent.ai/guides/deepseek-v4-in-claude-code",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "DeepSeek V4.1 Flashを使ってみた",
+   "how": "性能とスピードの進化を実際に試した動画。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bgS85ZXOlK8",
+   "date": "",
+   "check": "search",
+   "yt_title": "【速さがスゴい】『DeepSeek V4.1 Flash』がこっそり出たので使ってみた！順当な性能の進化とスピードの飛躍を感じました"
+  },
+  {
+   "t": "DeepSeek V4.1 Flashの使い方：1017版の料金・ベンチマーク・3Dゲーム",
+   "how": "1017版の料金とベンチマークを確認する。",
+   "who": "ITとAIのルーティンラボ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=HtccoMfBp2c",
+   "date": "",
+   "check": "search",
+   "yt_title": "DeepSeek V4.1 Flashの使い方｜1017版の料金・ベンチマークと3Dゲームの実力"
   }
  ],
  "alibaba-qwen4": [
@@ -1080,6 +1760,26 @@
    "url": "https://note.com/doerstokyo_kb/n/nfaa26aa04b68",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Alibaba「Qwen4-35B-A3B」公開",
+   "how": "約3B稼働で量子化すればGPU1枚という紹介。",
+   "who": "AIすきかも",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=h_-rIooloZs",
+   "date": "",
+   "check": "search",
+   "yt_title": "Alibaba「Qwen4-35B-A3B」公開！動くのは約3BでQwen3.8-27B超え（Qwen発表） 量子化すればGPU1枚、商用もOK"
+  },
+  {
+   "t": "Qwen4-35B-A3Bをローカル(RTX 5090・Ollama)で動かし、コードの直しを任せた",
+   "how": "ローカルでコード修正を任せる検証。",
+   "who": "さつきのOSS研究室",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9irsp45nGOo",
+   "date": "",
+   "check": "search",
+   "yt_title": "Qwen4-35B-A3Bをローカル (RTX 5090・Ollama) で動かし、コードの直しを任せた｜長い手順6問すべて合格・前の世代5問で差は言えず｜ローカルLLM エージェント"
   }
  ],
  "mistral-large-4": [
@@ -1100,6 +1800,16 @@
    "url": "https://note.com/aru_ai_illust/n/n6252ce048b8b",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Mistral AI（Le chat）の使い方",
+   "how": "Le Chatの基本的な使い方。Mistral Large 4専用の動画ではなく、古い版の可能性がある。",
+   "who": "アポロ🇨🇦 Official Channel",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Ys-rFiZIZiM",
+   "date": "",
+   "check": "search",
+   "yt_title": "Mistral AI（ミストラルAI・Le chat）の使い方"
   }
  ],
  "moonshot-kimi-k3-1-pro": [
@@ -1120,6 +1830,16 @@
    "url": "https://manabinoyakata.com/2026/07/18/kimi-k3-setup-usage-guide/",
    "date": "2026-07-18",
    "check": "search"
+  },
+  {
+   "t": "Kimi K2 Thinking完全ガイド：アプリ・サイト・レポート作成",
+   "how": "K2 Thinkingの動画。K3.1 Proの動画ではない（旧版）。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=is5FZE5pboI",
+   "date": "",
+   "check": "search",
+   "yt_title": "【GPT-5クラス】オープンソースの最高性能AIモデル「Kimi K2 Thinking」完全ガイド！ ～アプリやwebサイト、高品質レポートも作れる～"
   }
  ],
  "xai-grok-4-7": [
@@ -1149,6 +1869,26 @@
    "url": "https://genai-ai.co.jp/ai-kanri/blog/cc-grok4-guide-2/",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Grok Botが神ツールだった：AIチームの作り方",
+   "how": "複数のBotにメール返信案やリサーチを任せる。",
+   "who": "KEITO【AI&WEB ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1DmznuvBVFU",
+   "date": "",
+   "check": "search",
+   "yt_title": "【これ使うべき】Grok Botが神ツールだった！AIチームの作り方やAI活用法"
+  },
+  {
+   "t": "Grok Task：毎朝X上の最新AI情報をDeep Search→要約→通知",
+   "how": "定期実行で情報収集を自動化。",
+   "who": "あきらパパのAI活用学習部屋",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ZsfMHtzpaHQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Grok Task｜XのAIを定期実行🤖】Grokの定期実行できる機能が便利だったのでシェア📝毎朝X上の最新AI情報をDeep Search→要約→通知の最強ワークフローがめちゃくちゃありがたい👀"
   }
  ],
  "perplexity-comet-teammates": [
@@ -1169,6 +1909,26 @@
    "url": "https://vegcale.com/2026/08/25/perplexity-comet-guide/",
    "date": "2026-08-25",
    "check": "search"
+  },
+  {
+   "t": "AIブラウザCometを使ってみた：音声会話ブラウジング活用事例5選",
+   "how": "音声でブラウジングする使い方。Teammates機能の動画ではない。",
+   "who": "KEITO【AI&WEB ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=6KxuKsGxQuY",
+   "date": "",
+   "check": "search",
+   "yt_title": "最新AIブラウザ『Comet』を使ってみた！音声会話ブラウジングが凄い【活用事例５選】【Perplexity】"
+  },
+  {
+   "t": "PerplexityのAIブラウザCometの概要・使い方・活用事例",
+   "how": "Chromeを置き換える使い方の紹介。",
+   "who": "AI大学【AI&ChatGPT最新情報】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=rO2_7kEc65E",
+   "date": "",
+   "check": "search",
+   "yt_title": "【Google ChromeをAIブラウザに変える】PerplexityのAIブラウザ「Comet」の概要・使い方・活用事例！"
   }
  ],
  "granola": [
@@ -1198,6 +1958,26 @@
    "url": "https://aipicks.jp/mag/granola-complete-guide-2026",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Granola AI Tutorial for Beginners (Full Guide 2026)",
+   "how": "ボットなしで議事録を取る基本（英語）。",
+   "who": "Ifeoluwapo Taiwo",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=WBgd1P2h-fY",
+   "date": "",
+   "check": "search",
+   "yt_title": "Granola AI Tutorial for Beginners (Full Guide 2026) "
+  },
+  {
+   "t": "Granola AI Meeting Notes Tutorial for Beginners (2026)",
+   "how": "メモの補完、アクション項目、メール下書き（英語）。",
+   "who": "How to Easy",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=aH1aez2VYik",
+   "date": "",
+   "check": "search",
+   "yt_title": "Granola AI Meeting Notes Tutorial for Beginners (2026)"
   }
  ],
  "meta-ai-glasses-muse-charm": [
@@ -1227,6 +2007,26 @@
    "url": "https://note.com/aikotukotudayori/n/n7903a6872e1d",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "AIグラスのレイバンメタ：基本機能を実際のメガネで解説",
+   "how": "音声での撮影・通話・音楽など基本機能。",
+   "who": "ニコンメガネチャンネル",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=VeSp6BfFGiQ",
+   "date": "",
+   "check": "search",
+   "yt_title": "AIグラスのレイバンメタ。基本機能を実際のメガネで徹底解説"
+  },
+  {
+   "t": "ディスプレイ搭載スマートグラス「Meta Ray-Ban Display」",
+   "how": "ディスプレイ付きモデルの紹介。",
+   "who": "bouncy / バウンシー",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Gyu0WgYDhaM",
+   "date": "",
+   "check": "search",
+   "yt_title": "かけたらコナン君気分？ ディスプレイ搭載スマートグラス「Meta Ray-Ban Display」"
   }
  ],
  "n8n-v3": [
@@ -1256,6 +2056,26 @@
    "url": "https://note.com/kei_tmt/n/n363fabcd8bd7",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "ワークフロー系AI n8nの使い方：ノーコードでAIエージェント",
+   "how": "ノーコードでエージェントを作る基本。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=RXla7ue29Pk",
+   "date": "",
+   "check": "search",
+   "yt_title": "【超手軽にAIエージェント】ワークフロー系AIのn8nの使い方を徹底解説！視覚的にノーコードで開発できます"
+  },
+  {
+   "t": "n8n入門：AIエージェントを15分で作る（Gemini/Gmail/カレンダー連携）",
+   "how": "Gemini・Gmail・カレンダーをつなぐ例。",
+   "who": "楽したい【AI × ITで効率化ch】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=wsIaDkMrbFI",
+   "date": "",
+   "check": "search",
+   "yt_title": "【n8n入門】初心者でも簡単に自動化！AIエージェントを15分で作る方法！あらゆるサービスを繋げて自動化できる神ツール（活用事例：Gemini/Gmail/Googleカレンダー連携）"
   }
  ],
  "dify": [
@@ -1285,6 +2105,26 @@
    "url": "https://www.atsumell.com/blog/dify-workflow-business-design",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Dify入門：既存資料を活かしたAIチャットボット作成術",
+   "how": "社内資料を取り込んで質問に答えるチャットボットを4ステップで作る。",
+   "who": "「7割程青」業務効率化の羅針盤",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=tK1YSeTzG64",
+   "date": "",
+   "check": "search",
+   "yt_title": "Dify入門 ノーコードで実現 既存資料を活かしたAIチャットボット作成術"
+  },
+  {
+   "t": "初めてのDify講座 #1 基礎から実践まで",
+   "how": "基礎から実践までの講座アーカイブ（2025年開催）。",
+   "who": "ジェネラティブエージェンツ / Generative Agents",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1wKHQ9mXd7w",
+   "date": "",
+   "check": "search",
+   "yt_title": "【アーカイブ】初めてのDify講座 #1「Dify」の基礎から実践まで"
   }
  ],
  "ollama": [
@@ -1314,6 +2154,26 @@
    "url": "https://note.com/zephel01/n/nadbdb2194e4b",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "Ollamaで「ローカルLLM」導入ガイド",
+   "how": "インストールと実演。",
+   "who": "研究者ゲンキ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=HmrQLpd2MpA",
+   "date": "",
+   "check": "search",
+   "yt_title": "Ollamaで「ローカルLLM」導入ガイド（実演解説付き）【研究生活ハック】"
+  },
+  {
+   "t": "無料のローカル生成AIをOllamaで始める方法",
+   "how": "始め方の解説。",
+   "who": "クロノITチャンネル",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=G1MDYlbY-Ak",
+   "date": "",
+   "check": "search",
+   "yt_title": "無料のローカル生成AIをOllamaで始める方法"
   }
  ],
  "lm-studio": [
@@ -1343,6 +2203,128 @@
    "url": "https://note.com/aoya_uta/n/n709045c2fe1b",
    "date": "",
    "check": "search"
+  },
+  {
+   "t": "LM Studioで「ローカルLLM」導入",
+   "how": "インストールと簡単な使い方。",
+   "who": "研究者ゲンキ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5doCdQHRXuk",
+   "date": "",
+   "check": "search",
+   "yt_title": "LM Studioで「ローカルLLM」導入（インストールと簡単な使い方）【研究生活ハック】"
+  },
+  {
+   "t": "LM StudioのローカルLLMをAPIで呼び出す手順",
+   "how": "ローカルサーバー機能でAPIとして使う。",
+   "who": "研究者ゲンキ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=AACDNsulUWc",
+   "date": "",
+   "check": "search",
+   "yt_title": "LM StudioのローカルLLMをAPIで呼び出す手順解説【研究生活ハック】"
+  }
+ ],
+ "obra-superpowers": [
+  {
+   "t": "Superpowersで開発効率と品質が爆上がり：本質的な7つの流れ",
+   "how": "ブレインストーミングから計画、テスト駆動開発までの流れを解説。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=41StY4LnjIg",
+   "date": "",
+   "check": "search",
+   "yt_title": "【世界が大絶賛】Claude Code等で使える『Superpowers』で開発効率&品質が爆上がり！本質的な7つの流れを解説"
+  },
+  {
+   "t": "「Superpowers」でAIエージェントを躾ける方法",
+   "how": "Superpowersでエージェントの作業手順を縛る使い方。",
+   "who": "クロノITチャンネル",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=GVpJ3M0NmSY",
+   "date": "",
+   "check": "search",
+   "yt_title": "「Superpowers」でAIエージェントを躾ける方法"
+  }
+ ],
+ "anthropics-skills": [
+  {
+   "t": "自分のSkillsを自由に作れるようになろう：基礎〜応用",
+   "how": "Skillsを手を動かして作る解説。",
+   "who": "アキユキ / Web制作チャンネル",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=BGIIN3ZiqZo",
+   "date": "",
+   "check": "search",
+   "yt_title": "自分のSkillsを自由に作れるようになろう【Claude Code Skills の基礎〜応用まで】"
+  },
+  {
+   "t": "Claude Code「Skills」でスライド作成を自動化する4ステップ",
+   "how": "ブランドカラーなどのデザインルールをスキル化してスライド作成を自動化。",
+   "who": "SHIFT AI ニュース",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=j5PTBHCTWCo",
+   "date": "",
+   "check": "search",
+   "yt_title": "【1発出し】Claude Code「Skills」でスライド作成を自動化する4ステップ"
+  }
+ ],
+ "awesome-cursorrules": [
+  {
+   "t": "Cursorの拡張ツールとRulesの掲載サイトを紹介",
+   "how": "Rulesの掲載サイトの使い方。",
+   "who": "まさおAIじっくり解説ch",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=rHFSHCY_kEs",
+   "date": "",
+   "check": "search",
+   "yt_title": "【本当は教えたく無い】ガチ便利Cursorの拡張ツールとRulesの掲載サイトを紹介します！"
+  }
+ ],
+ "awesome-mcp-servers": [
+  {
+   "t": "Claude Code × MCP入門：無料で試せるおすすめサーバーと設定方法",
+   "how": "おすすめの無料MCPサーバーと設定方法。",
+   "who": "中村祐太のFindUアカデミー【AI&WEB開発】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5Pv86ibz4ek",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude Code × MCP 入門徹底解説！ブラウザも自動で動く！無料で試せるおすすめサーバーと設定方法"
+  },
+  {
+   "t": "Claude CodeにMCPサーバーを設定する方法を徹底解説",
+   "how": "公式ドキュメントに沿った接続手順、OAuth認証、チーム共有。",
+   "who": "中村祐太のFindUアカデミー【AI&WEB開発】",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=PU7NenE_bh0",
+   "date": "",
+   "check": "search",
+   "yt_title": "Claude CodeにMCPサーバーを設定する方法を徹底解説！"
+  }
+ ],
+ "arena-leaderboard": [
+  {
+   "t": "Behind LMArena's leaderboard: understanding AI model performance",
+   "how": "人間の投票に基づく順位の仕組みの解説（英語）。",
+   "who": "Arena  ",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=GrEr8P66FfE",
+   "date": "",
+   "check": "search",
+   "yt_title": "Behind LMArena's leaderboard: understanding AI model performance"
+  }
+ ],
+ "artificial-analysis": [
+  {
+   "t": "看懂 Artificial Analysis 排行榜，模型原來這樣選",
+   "how": "第三者評価の見方（中国語）。",
+   "who": "泛科學院",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=rurFPRaojdE",
+   "date": "",
+   "check": "search",
+   "yt_title": "為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？"
   }
  ]
 }

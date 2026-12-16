@@ -24,9 +24,21 @@
       "ChatGPT Plus・Pro・Business で GPT-6.2 Astra の3倍の利用量を使う。API の standard・fast は速度が 25% 上がった。"
      ],
      "edge": [
-      {"text": "OpenAI の比較表で Vals Index v2.3 71.7%（Opus 5.5 68.6%、Fable 5.2 70.4%、Gemini 4 Neon 69.8%）、Terminal-Bench 4.1 67.3%（Opus 5.5・Fable 5.2 65.8%、Neon 61.2%）、Terminal-Bench-Science 0.1 78.9%（Fable 5.2 74.6%）、Harvey Legal Agent Benchmark-AA v1.1 17.5%（Fable 5.2 7.2%）など大半で首位。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"},
-      {"text": "OpenAI は Terminal-Bench 4.1 の1タスクあたり費用が Fable の約10分の1だとしている。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"},
-      {"text": "Artificial Analysis Intelligence Index で GPT-6.3 Astra Max は 64（Persistent 63、Xhigh 62）。Claude Fable 5.2 Max の 65 に次ぐ2位で、Gemini 4 Neon Xhigh の 62 を上回る。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "OpenAI の比較表で Vals Index v2.3 71.7%（Opus 5.5 68.6%、Fable 5.2 70.4%、Gemini 4 Neon 69.8%）、Terminal-Bench 4.1 67.3%（Opus 5.5・Fable 5.2 65.8%、Neon 61.2%）、Terminal-Bench-Science 0.1 78.9%（Fable 5.2 74.6%）、Harvey Legal Agent Benchmark-AA v1.1 17.5%（Fable 5.2 7.2%）など大半で首位。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+       "text": "OpenAI は Terminal-Bench 4.1 の1タスクあたり費用が Fable の約10分の1だとしている。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で GPT-6.3 Astra Max は 64（Persistent 63、Xhigh 62）。Claude Fable 5.2 Max の 65 に次ぐ2位で、Gemini 4 Neon Xhigh の 62 を上回る。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "OpenAI 自身の表でも AA Intelligence Index（Fable 5.2 64.8 対 64.0）と FrontierCode-AA 2.0（Fable 5.2 48.8% 対 48.4%）は Fable 5.2 が上。",
@@ -61,9 +73,21 @@
       "Pro 500 は両モデルで Ultrafast、Pro 200 は Sol から Ultrafast を使える。"
      ],
      "edge": [
-      {"text": "Agents' Last Exam で Astra は GPT-6 Astra を 5.2 ポイント、Claude Fable 5.2 を 5.5 ポイント上回り、費用は Fable 5.2 の約 5%（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"},
-      {"text": "AA-3D（Elo）で Astra 1,318、Claude Fable 5.2 1,271、Sol 1,259（OpenAI の発表に載った値）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"},
-      {"text": "Artificial Analysis Intelligence Index で GPT-6.2 Sol Max は 57（Claude Opus 5.5 Max 59 の下、Claude Sonnet 5.5 Max 55 の上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Agents' Last Exam で Astra は GPT-6 Astra を 5.2 ポイント、Claude Fable 5.2 を 5.5 ポイント上回り、費用は Fable 5.2 の約 5%（OpenAI）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+      },
+      {
+       "text": "AA-3D（Elo）で Astra 1,318、Claude Fable 5.2 1,271、Sol 1,259（OpenAI の発表に載った値）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で GPT-6.2 Sol Max は 57（Claude Opus 5.5 Max 59 の下、Claude Sonnet 5.5 Max 55 の上）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "強めたサイバーの安全策が正当なセキュリティ研究も止めることがある。GPT-6.2 は発表時点で Daybreak（防御者向けの制限緩和枠）に入っていない。",
@@ -95,9 +119,21 @@
       "フォーム入力やデスクトップアプリの操作、請求書を読んで会計ソフトに入力するような大量の自動化。"
      ],
      "edge": [
-      {"text": "Agents' Last Exam（medium effort）で GPT-6 Astra に並び、トークン単価は約10分の1。max effort では Claude Opus 5.5 よりトークンを3分の1以下しか使わず、1タスクあたり費用は約9分の1（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-terra/"},
-      {"text": "Terminal-Bench-Science 0.1（max effort）で GPT-6.1 Sol を上回り、Opus 5.5 との差は5ポイント以内で推定費用は5分の1未満（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-terra/"},
-      {"text": "Artificial Analysis Intelligence Index で GPT-6.1 Terra Max は 51（Gemini 4 Argon High と同点）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Agents' Last Exam（medium effort）で GPT-6 Astra に並び、トークン単価は約10分の1。max effort では Claude Opus 5.5 よりトークンを3分の1以下しか使わず、1タスクあたり費用は約9分の1（OpenAI）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-1-terra/"
+      },
+      {
+       "text": "Terminal-Bench-Science 0.1（max effort）で GPT-6.1 Sol を上回り、Opus 5.5 との差は5ポイント以内で推定費用は5分の1未満（OpenAI）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-1-terra/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で GPT-6.1 Terra Max は 51（Gemini 4 Argon High と同点）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "最も複雑なコーディングには GPT-6.1 Sol や GPT-6 Astra を勧めている（OpenAI）。",
@@ -128,8 +164,16 @@
       "GPT-6 Sol より安く OSWorld 2.0 などのコンピュータ操作をこなす（GPT-6 Sol を 7 ポイント上回り、費用は半分未満、と OpenAI）。"
      ],
      "edge": [
-      {"text": "AutomationBench 1.0.6（medium effort）で Opus 5.5 を 2.2 ポイント上回り、費用は約3分の1（OpenAI）。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-sol/"},
-      {"text": "Terminal-Bench Science 0.1 の1タスク平均費用が $5.47 で、Opus 5.5 の $23.21、GPT-6 Astra の $23.80 より安い（OpenAI）。ただし最高点は GPT-6 Astra の 68.1%。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-1-sol/"}
+      {
+       "text": "AutomationBench 1.0.6（medium effort）で Opus 5.5 を 2.2 ポイント上回り、費用は約3分の1（OpenAI）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-1-sol/"
+      },
+      {
+       "text": "Terminal-Bench Science 0.1 の1タスク平均費用が $5.47 で、Opus 5.5 の $23.21、GPT-6 Astra の $23.80 より安い（OpenAI）。ただし最高点は GPT-6 Astra の 68.1%。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-1-sol/"
+      }
      ],
      "limits": [
       "発表時点で ChatGPT の Chat には未提供（ChatGPT Work と Codex、API のみ）。",
@@ -160,8 +204,16 @@
       "長いコンテキスト：MRCR v2 で 256K〜512K が 100%、512K〜1M が 96.3%（Sol は 91.5% と 73.8%）。"
      ],
      "edge": [
-      {"text": "OpenAI の表で Terminal-Bench 4.0 57.9%（Fable 5.1 55.8%、Opus 5 52.6%）、AutomationBench 41.4%（Fable 5.1 31.4%）、BenchCAD 95.9%（Fable 5.1 84.3%）、Terminal-Bench Science 0.1 64.6%（Fable 5.1 52.6%）、ARC-AGI-3 99.9%（Opus 5 30.2%）。", "by": "vendor", "src": "https://openai.com/index/gpt-6-astra/"},
-      {"text": "同じ表で Humanity's Last Exam（ツールあり）は 57.2% で Fable 5.1 の 65.0% を下回り、AA Intelligence Index v4.1.1 も 61.2 で Fable 5.1 の 65.7 を下回る。", "by": "vendor", "src": "https://openai.com/index/gpt-6-astra/"}
+      {
+       "text": "OpenAI の表で Terminal-Bench 4.0 57.9%（Fable 5.1 55.8%、Opus 5 52.6%）、AutomationBench 41.4%（Fable 5.1 31.4%）、BenchCAD 95.9%（Fable 5.1 84.3%）、Terminal-Bench Science 0.1 64.6%（Fable 5.1 52.6%）、ARC-AGI-3 99.9%（Opus 5 30.2%）。",
+       "by": "vendor",
+       "src": "https://openai.com/index/gpt-6-astra/"
+      },
+      {
+       "text": "同じ表で Humanity's Last Exam（ツールあり）は 57.2% で Fable 5.1 の 65.0% を下回り、AA Intelligence Index v4.1.1 も 61.2 で Fable 5.1 の 65.7 を下回る。",
+       "by": "vendor",
+       "src": "https://openai.com/index/gpt-6-astra/"
+      }
      ],
      "limits": [
       "安全のための中断：ChatGPT・Codex では操作の確認を求めて止まり、API ではタスクが止まる。防御目的のサイバー作業を含む正当な作業も止まることがある。",
@@ -175,6 +227,395 @@
       "https://www.layer3labs.io/guides/chatgpt-6-features"
      ],
      "conflict": "公開日：公式ページに日付の記載がない。2026-09-03 は二次情報（検索結果で確認）で、一般提供を 09-04 とする情報もある。数字の食い違い：Terminal-Bench Science 0.1 の GPT-6 Astra は自社ページで 64.6%、GPT-6.1 Sol と Claude Fable 5.2 の発表では 68.1%。Opus 5 の Terminal-Bench 4.0 は OpenAI 表で 52.6%、Anthropic の Opus 5.5 発表で 52.3%。Fable 5.1 の HLE（ツールあり）は OpenAI 表で 65.0%、Anthropic 表で 65.6%。"
+    },
+    {
+     "name": "GPT-5.6（Sol / Terra / Luna）",
+     "date": "2026-07-09",
+     "check": "page",
+     "changed": [
+      "Sol（旗艦）・Terra（均衡）・Luna（低コスト）の3段になった。",
+      "`ultra` 設定が既定で4つのエージェントを並列に動かし、`max` は `xhigh` より長く推論する。",
+      "Responses API に Programmatic Tool Calling とマルチエージェント（ベータ）が入った。"
+     ],
+     "can_now": [
+      "モデルが小さなプログラムを書いてツールをまとめて呼べる。",
+      "並列のサブエージェントで作業を分担できる。"
+     ],
+     "edge": [
+      {
+       "text": "Artificial Analysis Coding Agent Index で Sol は80で、Fable 5 より2.8点上（OpenAI の報告）",
+       "by": "vendor",
+       "src": "https://openai.com/index/gpt-5-6/"
+      }
+     ],
+     "limits": [
+      "SWE-Bench Pro は Sol 64.6%、Fable 5 は80%と、OpenAI 自身の表で劣る項目がある。",
+      "Sol のサイバー関連の安全策は以前のモデルより約10倍多く遮断し、無害な利用者にも摩擦が出ると OpenAI が認めている。"
+     ],
+     "price": "API（100万トークン）Sol $5入力/$30出力、Terra $2.50/$15、Luna $1/$6。ChatGPT は Plus 以上で Sol、無料と Go は Terra。",
+     "src": [
+      "https://openai.com/index/gpt-5-6/",
+      "https://en.wikipedia.org/wiki/GPT-5.6"
+     ],
+     "conflict": "2026-06-26 に信頼できる一部の提携先へ限定公開、2026-07-09 に一般公開（Wikipedia）。公式ページは 7-09 を発表・提供開始とする。"
+    },
+    {
+     "name": "GPT-5.5",
+     "date": "2026-04-23",
+     "check": "page",
+     "changed": [
+      "エージェントによるコーディング・PC操作・知識業務・初期の科学研究で伸びたと OpenAI は述べる。",
+      "トークン当たりの遅延は GPT-5.4 並みで、Codex では使うトークンが減った。",
+      "API は追加の安全策が要るため、ChatGPT と Codex の後（2026-04-24）に出た。"
+     ],
+     "can_now": [
+      "GPT-5.5 Thinking が Plus・Pro・Business・Enterprise で使える。",
+      "API で100万トークンの文脈を使える。"
+     ],
+     "edge": [
+      {
+       "text": "Terminal-Bench 2.0 で 82.7%（GPT-5.4 は75.1%、Claude Opus 4.7 は69.4%）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-5-5/"
+      }
+     ],
+     "limits": [
+      "SWE-Bench Pro では Claude Opus 4.7 の64.3%に対し58.6%と、OpenAI の表で劣る。",
+      "生物・化学とサイバーの能力は Preparedness Framework で High。サイバー許可の緩い利用は審査済みの組織に限る。"
+     ],
+     "price": "API 標準 $5入力/$30出力（100万トークン）。GPT-5.5 Pro は $30/$180。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-5-5/",
+      "https://en.wikipedia.org/wiki/GPT-5.5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-5.4（Thinking / Pro）",
+     "date": "2026-03-05",
+     "check": "page",
+     "changed": [
+      "GPT-5.3-Codex のコーディング力と知識業務・ツール利用・PC操作を1つにまとめた。",
+      "ネイティブのPC操作と最大100万トークンの文脈（Codex では実験的）を持つ。",
+      "ツール検索で、必要なときだけツール定義を読み込める。"
+     ],
+     "can_now": [
+      "ChatGPT で Thinking が先に計画を示し、生成の途中で指示を差し込める。",
+      "スプレッドシートや資料づくりが GPT-5.2 より向上した。"
+     ],
+     "edge": [
+      {
+       "text": "OSWorld-Verified で 75.0%（GPT-5.2 は47.3%、OpenAI が引く人間の水準は72.4%）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-5-4/"
+      }
+     ],
+     "limits": [
+      "サイバー能力が High と扱われ、一部の利用者で要求が遮断されることがある。",
+      "256K〜1M の長い文脈では精度が大きく落ちる（Graphwalks BFS 21.4%）。"
+     ],
+     "price": "API gpt-5.4 は $2.50入力/$15出力（100万トークン）、gpt-5.4-pro は $30/$180。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-5-4/",
+      "https://en.wikipedia.org/wiki/GPT-5.4"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-5.2",
+     "date": "2025-12-11",
+     "check": "page",
+     "changed": [
+      "Instant・Thinking・Pro の3種が ChatGPT に入った。",
+      "API に新しい推論強度 xhigh が入り、Responses の /compact で長い作業の文脈を延ばせる。",
+      "誤りを含む回答が GPT-5.1 より約30%減ったと OpenAI は測定した。"
+     ],
+     "can_now": [
+      "表計算・スライド・コード・長い文書・多段の作業が向上した。"
+     ],
+     "edge": [
+      {
+       "text": "GDPval で専門職に対し70.9%が勝ちまたは同等（GPT-5 は38.8%）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-5-2/"
+      }
+     ],
+     "limits": [
+      "ベンチマークは最大の推論強度の研究環境で測っており、実運用の結果は異なりうる。",
+      "表計算・資料づくりは Plus 以上の有料プランと Thinking／Pro が要る。"
+     ],
+     "price": "API gpt-5.2 は $1.75入力/$14出力（100万トークン）。gpt-5.2-pro は $21/$168。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-5-2/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-5.1",
+     "date": "2025-11-12",
+     "check": "page",
+     "changed": [
+      "Instant は既定でより温かい口調になり、適応的な推論を使うようになった。",
+      "Thinking は質問の難しさに合わせて考える時間を変える。",
+      "口調の選択肢に Professional・Candid・Quirky が加わった。"
+     ],
+     "can_now": [
+      "簡潔さ・温かさ・絵文字の頻度を細かく調整できる（実験）。"
+     ],
+     "edge": [],
+     "limits": [
+      "最も難しい作業では GPT-5 Thinking より遅い。",
+      "段階的な展開で、すぐには見えない利用者がいる。"
+     ],
+     "price": "有料プラン（Pro・Plus・Go・Business）から順に提供。GPT-5 は有料利用者の旧モデル欄に3か月残る。",
+     "src": [
+      "https://openai.com/index/gpt-5-1/",
+      "https://openai.com/index/gpt-5-1-codex-max/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-5",
+     "date": "2025-08-07",
+     "check": "page",
+     "changed": [
+      "速いモデルと深く推論するモデルを、リアルタイムのルーターが切り替える統合システムになった。",
+      "ChatGPT の既定として GPT-4o・o3・o4-mini・GPT-4.1・GPT-4.5 に置き換わった。",
+      "GPT-5 pro が o3-pro に置き換わった。"
+     ],
+     "can_now": [
+      "API で推論の強さと冗長さを調整できる。",
+      "口調の選択肢（Cynic・Robot・Listener・Nerd）が使える。"
+     ],
+     "edge": [
+      {
+       "text": "o3 より出力トークンが50〜80%少なくて上回る（GPT-5 thinking、OpenAI の自己申告）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-5/"
+      }
+     ],
+     "limits": [
+      "無料利用者は上限後に GPT-5 mini へ移る。"
+     ],
+     "price": "2025-08-07 に Free・Plus・Pro・Team で開始。Enterprise と Edu は翌週。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-5/",
+      "https://en.wikipedia.org/wiki/GPT-5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "o3 / o4-mini",
+     "date": "2025-04-16",
+     "check": "page",
+     "changed": [
+      "ChatGPT のすべてのツール（検索・Python・画像理解・画像生成）を使える最初の OpenAI の推論モデルになった。",
+      "画像を見ながら推論でき、ぼやけた画像や手描きの図も扱える。"
+     ],
+     "can_now": [
+      "o4-mini は速く安い選択肢で、利用上限も高い。",
+      "Codex CLI（ターミナルのコーディングエージェント）が同時に出た。"
+     ],
+     "edge": [
+      {
+       "text": "専門家の評価で、難しい実務課題の重大な誤りが o1 より20%少ない（OpenAI の報告）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-o3-and-o4-mini/"
+      }
+     ],
+     "limits": [
+      "API の結果は検索の仕組みが違うため ChatGPT と一致しないことがある。",
+      "o3-pro は初回に含まれず、後（2025-06-10）に出た。"
+     ],
+     "price": "Plus・Pro・Team が先に利用。無料は「Think」で o4-mini を試せた。",
+     "src": [
+      "https://openai.com/index/introducing-o3-and-o4-mini/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-4.1",
+     "date": "2025-04-14",
+     "check": "page",
+     "changed": [
+      "API 専用に GPT-4.1・mini・nano の3モデルが出た。",
+      "文脈が最大100万トークン（GPT-4o は128,000）、知識の期限が2024年6月になった。",
+      "出力の上限が32,768トークンに増えた。"
+     ],
+     "can_now": [
+      "コードの差分形式の編集がより確実になった。"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench Verified で 54.6%（GPT-4o は33.2%）",
+       "by": "vendor",
+       "src": "https://openai.com/index/gpt-4-1/"
+      }
+     ],
+     "limits": [
+      "API 専用で、ChatGPT には改善が GPT-4o 側に少しずつ入る形だった。",
+      "長い入力は遅く、128Kで最初のトークンまで約15秒。"
+     ],
+     "price": "GPT-4.1 は $2.00入力/$8.00出力（100万トークン）、mini $0.40/$1.60、nano $0.10/$0.40。",
+     "src": [
+      "https://openai.com/index/gpt-4-1/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-4.5（研究プレビュー）",
+     "date": "2025-02-27",
+     "check": "page",
+     "changed": [
+      "推論ではなく事前学習の拡大で作った、OpenAI で最大のチャットモデル。",
+      "小さいモデルから学ぶ新しい手法で、口調や細かな意図の読み取りを狙った。"
+     ],
+     "can_now": [
+      "API の全有料層で使え、関数呼び出し・構造化出力・画像入力に対応する。"
+     ],
+     "edge": [
+      {
+       "text": "SimpleQA の正答率は62.5%（GPT-4o は38.2%）",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-4-5/"
+      }
+     ],
+     "limits": [
+      "推論してから答えないため、数学・科学では o1・o3-mini に劣る。",
+      "ChatGPT では音声・動画・画面共有に非対応。大きく計算量が重く、GPT-4o の代わりではないと OpenAI は述べる。"
+     ],
+     "price": "API は GPT-4o より高い（具体額は価格ページ）。ChatGPT は Pro から順に提供。",
+     "src": [
+      "https://openai.com/index/introducing-gpt-4-5/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "o1（o1-preview）",
+     "date": "2024-09-12",
+     "check": "page",
+     "changed": [
+      "強化学習で「答える前に長い内部の思考連鎖を作る」ように訓練された。",
+      "考える計算量を増やすほど成績が上がる性質がある。"
+     ],
+     "can_now": [
+      "AIME 2024 の数学で、1回の答えで 74%（GPT-4o は 12%）。"
+     ],
+     "edge": [
+      {
+       "text": "GPQA Diamond で、比較した博士レベルの専門家の成績を上回った最初のモデルと OpenAI は述べる",
+       "by": "vendor",
+       "src": "https://openai.com/index/learning-to-reason-with-llms/"
+      }
+     ],
+     "limits": [
+      "自然言語の一部の作業では GPT-4o より好まれなかった。",
+      "思考連鎖の生の内容は見えず、要約だけ表示される。"
+     ],
+     "price": "公開時は ChatGPT と信頼された API 利用者に o1-preview を提供。",
+     "src": [
+      "https://openai.com/index/learning-to-reason-with-llms/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-4o",
+     "date": "2024-05-13",
+     "check": "page",
+     "changed": [
+      "文字・音声・画像・動画を1つのネットワークで通して扱う（omni）。",
+      "以前の音声モードは3つのモデルを連ねていたが、GPT-4o は1つで音の調子や背景音も捉える。"
+     ],
+     "can_now": [
+      "音声の応答が最短232ミリ秒（平均320ミリ秒）。",
+      "ChatGPT の無料利用者にも文字と画像の機能が開放された。"
+     ],
+     "edge": [
+      {
+       "text": "GPT-4 Turbo と比べて API で2倍速く、価格は半分、利用上限は5倍（OpenAI の説明）",
+       "by": "vendor",
+       "src": "https://openai.com/index/hello-gpt-4o/"
+      }
+     ],
+     "limits": [
+      "公開当初は文字と画像の入力・文字の出力のみ。音声の出力は決まった声に限られた。"
+     ],
+     "price": "API は GPT-4 Turbo の半額。Plus は無料の5倍の件数。",
+     "src": [
+      "https://openai.com/index/hello-gpt-4o/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-4 Turbo",
+     "date": "2023-11-06",
+     "check": "page",
+     "changed": [
+      "文脈が128K トークン（300ページ超）になり、知識の期限が2023年4月になった。",
+      "JSON モードが入り、出力を妥当な JSON に制限できる。"
+     ],
+     "can_now": [
+      "入力が GPT-4 の3分の1の $0.01/1,000トークンになった。",
+      "GPTs と Assistants API（ベータ）が同じ DevDay で出た。"
+     ],
+     "edge": [],
+     "limits": [
+      "公開時は有料の開発者向けプレビュー（gpt-4-1106-preview）で、安定版は後の予定。"
+     ],
+     "price": "入力 $0.01、出力 $0.03（1,000トークン）。",
+     "src": [
+      "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "GPT-4",
+     "date": "2023-03-14",
+     "check": "page",
+     "changed": [
+      "文字と画像を入力できる大規模なマルチモーダルモデル（画像入力は限定の研究プレビュー）。",
+      "システムメッセージで文体や役割を指定できる。"
+     ],
+     "can_now": [
+      "模擬司法試験で受験者の上位約10%の成績（GPT-3.5 は下位約10%）。"
+     ],
+     "edge": [
+      {
+       "text": "翻訳した MMLU で、26言語中24言語で GPT-3.5 と他の LLM を上回った",
+       "by": "vendor",
+       "src": "https://openai.com/index/gpt-4-research/"
+      }
+     ],
+     "limits": [
+      "知識は2021年9月ごろまで。事実の誤りや推論の誤りを自信を持って答えることがある。",
+      "API は順番待ちで、画像入力は限定アルファ。"
+     ],
+     "price": "ChatGPT Plus で利用上限つき。API 8K は入力$0.03・出力$0.06（1,000トークン）。",
+     "src": [
+      "https://openai.com/index/gpt-4-research/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "ChatGPT（GPT-3.5 系）",
+     "date": "2022-11-30",
+     "check": "page",
+     "changed": [
+      "GPT-3.5 系のモデルを人間のフィードバックによる強化学習で調整した対話モデルとして公開された。",
+      "追質問への回答、誤りの認め、不適切な依頼の拒否ができる。"
+     ],
+     "can_now": [
+      "研究プレビューとして無料で試せた。"
+     ],
+     "edge": [],
+     "limits": [
+      "もっともらしいが誤った答えを出す。言い換えで答えが変わる。冗長になりやすい。"
+     ],
+     "price": "研究プレビューで無料。",
+     "src": [
+      "https://openai.com/index/chatgpt/"
+     ],
+     "conflict": ""
     }
    ]
   },
@@ -204,9 +645,21 @@
       "Mythos 5.2 は CVE Rediscovery で Opus 5.5 より 10.2%、Mythos 5.1 より 14.4% 多く脆弱性を見つけた、と報告。"
      ],
      "edge": [
-      {"text": "Anthropic の表で FrontierCode 2.0 49.1%（Xhigh。Opus 5.5 45.5%、GPT-6 Astra 42.8%、Gemini 4 Carbon 41.1%）、FrontierSWE v2 69.9%（GPT-6 Astra 65.5%）、Humanity's Last Exam（ツールあり）74.2%（Opus 5.5 67.7%、GPT-6 Astra 57.2%）、Remote Labor Index 41.3%（Opus 5.5 21.3%）、RoboDojo Sim 64.9%（GPT-6 Astra 29.8%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"},
-      {"text": "Artificial Analysis Intelligence Index で Claude Fable 5.2 Max は 65 で首位（GPT-6.3 Astra Max 64、Gemini 4 Neon Xhigh 62）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"},
-      {"text": "OpenAI の GPT-6.3 Astra 発表でも、AA Intelligence Index（64.8 対 64.0）と FrontierCode-AA 2.0（48.8% 対 48.4%）は Fable 5.2 が上とされている。", "by": "vendor", "src": "https://openai.com/index/introducing-gpt-6-3-astra/"}
+      {
+       "text": "Anthropic の表で FrontierCode 2.0 49.1%（Xhigh。Opus 5.5 45.5%、GPT-6 Astra 42.8%、Gemini 4 Carbon 41.1%）、FrontierSWE v2 69.9%（GPT-6 Astra 65.5%）、Humanity's Last Exam（ツールあり）74.2%（Opus 5.5 67.7%、GPT-6 Astra 57.2%）、Remote Labor Index 41.3%（Opus 5.5 21.3%）、RoboDojo Sim 64.9%（GPT-6 Astra 29.8%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Claude Fable 5.2 Max は 65 で首位（GPT-6.3 Astra Max 64、Gemini 4 Neon Xhigh 62）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      },
+      {
+       "text": "OpenAI の GPT-6.3 Astra 発表でも、AA Intelligence Index（64.8 対 64.0）と FrontierCode-AA 2.0（48.8% 対 48.4%）は Fable 5.2 が上とされている。",
+       "by": "vendor",
+       "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
      ],
      "limits": [
       "AutomationBench は Gemini 4 Carbon（53.9%）が Fable 5.2（51.4%）より上。AA-Briefcase の Elo も Opus 5.5（1800）が Fable 5.2（1785）より上（Anthropic の表）。",
@@ -220,7 +673,7 @@
       "https://www.anthropic.com/news",
       "https://artificialanalysis.ai/leaderboards/models",
       "https://venturebeat.com/technology/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction"
-    ],
+     ],
      "conflict": "Opus 5.5 の AA-Briefcase v1.1（Elo）は、この表で 1800、Sonnet 5.5 の発表では 1822。評価時期の違いとみられるが確かめていない。"
     },
     {
@@ -238,7 +691,11 @@
       "Opus 5.5 や Sonnet 5.5 の下でコーディングのサブエージェントとして動かす。"
      ],
      "edge": [
-      {"text": "Anthropic の表で GDPval-AA v2.1 1620（GPT-6 Luna 1437）、OSWorld 2.1 72.4%（GPT-6 Luna 48.9%）、Terminal-Bench 4.0 39.2%（GPT-6 Luna 16.4%）、FrontierCode 1.1（Main）46.4%（GPT-6 Luna 42.4%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-haiku-5-5"}
+      {
+       "text": "Anthropic の表で GDPval-AA v2.1 1620（GPT-6 Luna 1437）、OSWorld 2.1 72.4%（GPT-6 Luna 48.9%）、Terminal-Bench 4.0 39.2%（GPT-6 Luna 16.4%）、FrontierCode 1.1（Main）46.4%（GPT-6 Luna 42.4%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-haiku-5-5"
+      }
      ],
      "limits": [
       "参考に載せた Sonnet 5.5 にはすべての項目で負け、複雑なエージェント的コーディングには Sonnet 5.5・Opus 5.5 を勧めている。",
@@ -267,8 +724,16 @@
       "スクリーンショットだけでポケモン赤をクリアした初の Sonnet、と Anthropic は書いている。"
      ],
      "edge": [
-      {"text": "Anthropic の表で Terminal-Bench 4.0 70.6%（Opus 5.5 66.4%）、GDPval-AA v2.1 1844（GPT-6 Sol 1487）、Chartography 61.6%（GPT-6 Sol 53.6%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-sonnet-5-5"},
-      {"text": "Artificial Analysis Intelligence Index で Claude Sonnet 5.5 Max は 55（GPT-6.2 Sol Max 57 の下、Gemini 4 Hydrogen Xhigh 54 の上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Anthropic の表で Terminal-Bench 4.0 70.6%（Opus 5.5 66.4%）、GDPval-AA v2.1 1844（GPT-6 Sol 1487）、Chartography 61.6%（GPT-6 Sol 53.6%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-sonnet-5-5"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Claude Sonnet 5.5 Max は 55（GPT-6.2 Sol Max 57 の下、Gemini 4 Hydrogen Xhigh 54 の上）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "Terminal-Bench 4.0 以外の多くの項目（FrontierCode、CursorBench、HLE、OSWorld、Chartography）では Opus 5.5 を下回る。",
@@ -297,8 +762,16 @@
       "出力を最大2.5倍速くする fast mode を使う。"
      ],
      "edge": [
-      {"text": "Anthropic の表で Terminal-Bench 4.0 66.4%（GPT-6 Astra 57.9%、Fable 5.1 55.8%）、GDPval-AA v2.1 1846（GPT-6 Astra 1542）、Humanity's Last Exam（ツールあり）67.7%（GPT-6 Astra 57.2%）、OSWorld 2.1 81.8%（Fable 5.1 80.7%）。", "by": "vendor", "src": "https://www.anthropic.com/claude-opus-5-5"},
-      {"text": "Artificial Analysis Intelligence Index で Claude Opus 5.5 Max は 59。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Anthropic の表で Terminal-Bench 4.0 66.4%（GPT-6 Astra 57.9%、Fable 5.1 55.8%）、GDPval-AA v2.1 1846（GPT-6 Astra 1542）、Humanity's Last Exam（ツールあり）67.7%（GPT-6 Astra 57.2%）、OSWorld 2.1 81.8%（Fable 5.1 80.7%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-opus-5-5"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Claude Opus 5.5 Max は 59。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "Terminal-Bench-Science 0.1（GPT-6 Astra 64.6% 対 58.7%）と AutomationBench（41.4% 対 40.0%）は GPT-6 Astra が上（Anthropic の表）。",
@@ -309,6 +782,414 @@
      "src": [
       "https://www.anthropic.com/claude-opus-5-5",
       "https://artificialanalysis.ai/leaderboards/models"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Fable 5.1 / Claude Mythos 5.1",
+     "date": "2026-09-01",
+     "check": "page",
+     "changed": [
+      "同じモデルを安全策の違いで Fable 5.1（一般向け）と Mythos 5.1（認定された組織のみ）に分けた。",
+      "キャッシュ読み取りの価格が75%下がった。",
+      "サイバーの安全策がより精密になり、脆弱性の特定は手伝うが、悪用コードの開発は手伝わない。"
+     ],
+     "can_now": [
+      "生物分野で、無害な基礎・医療の質問による安全策の作動が85%減った。"
+     ],
+     "edge": [
+      {
+       "text": "Terminal-Bench 4.0 で Fable 5.1 は55.8%（Fable 5 は42.0%、Opus 5 は52.3%、GPT-5.6 Sol は37.3%）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+      }
+     ],
+     "limits": [
+      "安全策が作動した作業は0点になり、OSWorld 2.0 などの結果を下げている可能性があると Anthropic が書く。",
+      "Mythos 5.1 は Cyber Verification など審査済みの米国組織のみ。"
+     ],
+     "price": "$10入力/$50出力（100万トークン）。キャッシュ読み取りは $0.25。",
+     "src": [
+      "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+      "https://platform.claude.com/docs/en/models/fable-5-1/overview"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Opus 5",
+     "date": "2026-07-24",
+     "check": "page",
+     "changed": [
+      "Fable 5 に近い知性を半額で出す位置づけの新モデル。Claude Max の既定になった。",
+      "自分の作業を確かめる力と効率が向上した。"
+     ],
+     "can_now": [
+      "生命科学の力が上がり、視覚的な出力が良くなった。"
+     ],
+     "edge": [
+      {
+       "text": "CursorBench 3.2 の最大強度で Fable 5 の最高値の0.5%以内を、半分のコストで達成（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-opus-5"
+      }
+     ],
+     "limits": [
+      "サイバー（特に悪用コード開発）と生物研究では Mythos 5 に及ばない。"
+     ],
+     "price": "$5入力/$25出力（100万トークン）。Opus 4.8 と同額。API 名は claude-opus-5。",
+     "src": [
+      "https://www.anthropic.com/news/claude-opus-5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Sonnet 5",
+     "date": "2026-06-30",
+     "check": "page",
+     "changed": [
+      "Sonnet で最もエージェント向きのモデルとされ、計画・ブラウザやターミナルの操作・自律実行ができる。",
+      "無料と Pro の既定モデルになった。",
+      "新しいトークナイザーで、同じ入力が約1.0〜1.35倍のトークンになりうる。"
+     ],
+     "can_now": [
+      "推論・ツール利用・コーディング・知識業務が Sonnet 4.6 から大きく向上した。"
+     ],
+     "edge": [
+      {
+       "text": "高い強度では Opus 4.8 に一部の作業で並ぶ（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-sonnet-5"
+      }
+     ],
+     "limits": [
+      "危険なサイバー作業は Opus 4.8 より大幅に弱い。"
+     ],
+     "price": "$2入力/$10出力（100万トークン）。導入価格が2026-08-10に恒久になった。",
+     "src": [
+      "https://www.anthropic.com/news/claude-sonnet-5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Fable 5 / Claude Mythos 5",
+     "date": "2026-06-09",
+     "check": "page",
+     "changed": [
+      "Mythos 級のモデルを一般向けに安全策つきで出したのが Fable 5。安全策を緩めた同じモデルが Mythos 5（Project Glasswing の参加者などに限定）。",
+      "サイバー・生物化学・蒸留の依頼を分類器で検出し、Opus 4.8 に切り替える。"
+     ],
+     "can_now": [
+      "ほぼすべての試験したベンチマークで最先端と Anthropic は述べる。"
+     ],
+     "edge": [
+      {
+       "text": "Cognition の FrontierCode で、中程度の強度でも最高点（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+      }
+     ],
+     "limits": [
+      "サイバー・生物化学などは Opus 4.8 に切り替わる（セッションの5%未満）。",
+      "6月9〜22日はサブスクリプションに含まれ、23日から利用クレジットが要った。2026-06-12に提供を停止し、07-01に再開した。"
+     ],
+     "price": "$10入力/$50出力（100万トークン）。Mythos Preview の半額未満。",
+     "src": [
+      "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "https://platform.claude.com/docs/en/models/fable-5/overview"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Opus 4.8",
+     "date": "2026-05-28",
+     "check": "page",
+     "changed": [
+      "Opus 4.7 の後継で、「小さいが確かな改善」と Anthropic が述べる。",
+      "claude.ai と Cowork に、モデル選択の隣に強度の調整が入った。",
+      "Claude Code の dynamic workflows（研究プレビュー）で数百の並列サブエージェントを動かせる。"
+     ],
+     "can_now": [
+      "自分のコードの欠陥を見逃す率が前モデルの約4分の1。"
+     ],
+     "edge": [],
+     "limits": [
+      "より高い能力の Mythos 級は、強いサイバー安全策が要るため一般には未提供だった。",
+      "結果の多くは Anthropic や先行利用者の報告で、独立評価ではない。"
+     ],
+     "price": "$5入力/$25出力（100万トークン）。高速モード $10/$50。",
+     "src": [
+      "https://www.anthropic.com/news/claude-opus-4-8"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Opus 4.7",
+     "date": "2026-04-16",
+     "check": "page",
+     "changed": [
+      "高度なソフトウェア開発、特に難しい長時間の作業で厳密さが増した。",
+      "画像は長辺2,576ピクセルまで（約3.75メガピクセル）と、従来の3倍超。",
+      "xhigh の強度と API のタスク予算（公開ベータ）が入った。"
+     ],
+     "can_now": [
+      "指示をより文字どおりに受け取る。"
+     ],
+     "edge": [
+      {
+       "text": "CursorBench で 70%（Opus 4.6 は58%）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-opus-4-7"
+      }
+     ],
+     "limits": [
+      "最も強力な Mythos Preview には及ばない。サイバー能力は意図的に抑えられた。",
+      "新しいトークナイザーで同じ入力が約1.0〜1.35倍のトークンになりうる。"
+     ],
+     "price": "$5入力/$25出力（100万トークン）。Opus 4.6 と同額。",
+     "src": [
+      "https://www.anthropic.com/news/claude-opus-4-7"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Opus 4.6",
+     "date": "2026-02-05",
+     "check": "page",
+     "changed": [
+      "Opus 級で初めて100万トークンの文脈（ベータ）を持った。",
+      "適応的な思考と4段階の強度（low・medium・high・max）が入った。",
+      "Claude Code の agent teams（研究プレビュー）が登場した。"
+     ],
+     "can_now": [
+      "最大128K トークンを出力できる。"
+     ],
+     "edge": [
+      {
+       "text": "GDPval-AA で GPT-5.2 より約144 Elo、Opus 4.5 より約190 Elo 上（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-opus-4-6"
+      }
+     ],
+     "limits": [
+      "深く考えすぎて単純な作業で費用と遅延が増えることがある。"
+     ],
+     "price": "$5入力/$25出力（100万トークン）。20万超のプロンプトは $10/$37.50。",
+     "src": [
+      "https://www.anthropic.com/news/claude-opus-4-6"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Opus 4.5",
+     "date": "2025-11-24",
+     "check": "page",
+     "changed": [
+      "API に effort パラメータが入り、速度・費用と能力のバランスを調整できる。",
+      "Claude アプリに文脈の圧縮が入った。"
+     ],
+     "can_now": [
+      "コーディング・エージェント・PC操作で最良と Anthropic は述べる。"
+     ],
+     "edge": [
+      {
+       "text": "中程度の強度で Sonnet 4.5 の SWE-bench Verified 最高値に並び、出力トークンは76%少ない（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-opus-4-5"
+      }
+     ],
+     "limits": [
+      "結果は特定の設定（64K の思考予算など）に依存する。"
+     ],
+     "price": "$5入力/$25出力（100万トークン）。Opus 4.1 の $15/$75 から値下げ。",
+     "src": [
+      "https://www.anthropic.com/news/claude-opus-4-5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude Sonnet 4.5",
+     "date": "2025-09-29",
+     "check": "page",
+     "changed": [
+      "Claude Code にチェックポイントと VS Code の拡張が入った。",
+      "API に文脈編集とメモリツールが入った。",
+      "Claude Agent SDK が公開された。"
+     ],
+     "can_now": [
+      "Claude アプリで、コード実行と表計算・スライド・文書の作成ができる。"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench Verified で 77.2%、OSWorld で 61.4%（Sonnet 4 は42.2%）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-sonnet-4-5"
+      }
+     ],
+     "limits": [
+      "CBRN の分類器が通常の内容を誤って止めることがある。"
+     ],
+     "price": "$3入力/$15出力（100万トークン）。Sonnet 4 と同額。",
+     "src": [
+      "https://www.anthropic.com/news/claude-sonnet-4-5"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude 4（Opus 4 / Sonnet 4）",
+     "date": "2025-05-22",
+     "check": "page",
+     "changed": [
+      "Opus 4 と Sonnet 4 が出た。どちらも即答と拡張思考の両方を持つ。",
+      "拡張思考中にツールを使える（ベータ）。思考の要約が入った。",
+      "Claude Code が一般提供になった。"
+     ],
+     "can_now": [
+      "コード実行ツール・MCP コネクタ・Files API・最長1時間のキャッシュが API に入った。"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench で Opus 4 が72.5%、Sonnet 4 が72.7%（Anthropic の報告）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-4"
+      }
+     ],
+     "limits": [
+      "Sonnet 4 は多くの分野で Opus 4 に及ばない。"
+     ],
+     "price": "Opus 4 は $15入力/$75出力、Sonnet 4 は $3/$15（100万トークン）。",
+     "src": [
+      "https://www.anthropic.com/news/claude-4"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude 3.7 Sonnet",
+     "date": "2025-02-24",
+     "check": "page",
+     "changed": [
+      "見える段階的な思考ができるハイブリッドモデルになった。",
+      "API で思考予算を最大128K トークンまで指定できる。",
+      "Claude Code が限定の研究プレビューで始まった。"
+     ],
+     "can_now": [
+      "不要な拒否が前モデルより45%減った。"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench Verified で63.7%（追加計算を使うと70.3%）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-3-7-sonnet"
+      }
+     ],
+     "limits": [
+      "結果は独自の足場に依存する。Claude Code は初期の限定プレビュー。"
+     ],
+     "price": "$3入力/$15出力（100万トークン。思考トークンを含む）。",
+     "src": [
+      "https://www.anthropic.com/news/claude-3-7-sonnet"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude 3.5 Sonnet",
+     "date": "2024-06-20",
+     "check": "page",
+     "changed": [
+      "Claude 3 Opus の2倍の速さで動く。",
+      "claude.ai に Artifacts（生成物を別窓で編集）が入った。"
+     ],
+     "can_now": [
+      "視覚推論（グラフや図の読み取り）が強化された。"
+     ],
+     "edge": [
+      {
+       "text": "社内のコーディング評価で64%の課題を解いた（Claude 3 Opus は38%）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-3-5-sonnet"
+      }
+     ],
+     "limits": [
+      "Artifacts はプレビュー機能。"
+     ],
+     "price": "$3入力/$15出力（100万トークン）。無料で claude.ai から使える。",
+     "src": [
+      "https://www.anthropic.com/news/claude-3-5-sonnet"
+     ],
+     "conflict": "公式ページの公開日は2024-06-21、Wikipedia の表は2024-06-20。時差の可能性があり、本欄は2024-06-20とした。"
+    },
+    {
+     "name": "Claude 3（Haiku / Sonnet / Opus）",
+     "date": "2024-03-04",
+     "check": "page",
+     "changed": [
+      "能力順に Haiku・Sonnet・Opus の3段のモデル群になった。",
+      "画像（写真・図表）を扱えるようになり、文脈が200K トークンになった。",
+      "不要な拒否が減った。"
+     ],
+     "can_now": [
+      "構造化出力（JSON など）と多段の指示の実行が向上した。"
+     ],
+     "edge": [
+      {
+       "text": "Opus は MMLU・GPQA・GSM8K などの一般的な評価で同業を上回ると Anthropic は述べる",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-3-family"
+      }
+     ],
+     "limits": [
+      "公開時に Haiku は未提供（後の2024-03-13）。比較には評価向けに最適化した条件を使い、GPT-4T は他の試験でより高いとも書かれている。"
+     ],
+     "price": "Opus $15/$75、Sonnet $3/$15、Haiku $0.25/$1.25（100万トークンの入力/出力）。",
+     "src": [
+      "https://www.anthropic.com/news/claude-3-family",
+      "https://en.wikipedia.org/wiki/Claude_(language_model)"
+     ],
+     "conflict": "Haiku の提供日は Wikipedia の表で2024-03-13。公式ページには「近日」とだけある。"
+    },
+    {
+     "name": "Claude 2",
+     "date": "2023-07-11",
+     "check": "page",
+     "changed": [
+      "1プロンプトで最大100K トークンを扱えるようになった。",
+      "claude.ai の公開ベータが米国と英国で始まった。"
+     ],
+     "can_now": [
+      "より長い文書（数千トークン）を一度に作れる。"
+     ],
+     "edge": [
+      {
+       "text": "司法試験の択一で76.5%（Claude 1.3 は73.0%）。Codex HumanEval で71.2%（56.0%から）",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/news/claude-2"
+      }
+     ],
+     "limits": [
+      "ジェイルブレイクへの耐性は完全ではない。身体・精神の健康に関わる用途は勧めない。"
+     ],
+     "price": "API は Claude 1.3 と同じ価格。",
+     "src": [
+      "https://www.anthropic.com/news/claude-2"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Claude（1）／ Claude Instant",
+     "date": "2023-03-14",
+     "check": "page",
+     "changed": [
+      "Anthropic が最初のアシスタント「Claude」を公開した。高性能の Claude と、軽く安く速い Claude Instant の2版。"
+     ],
+     "can_now": [
+      "要約・検索・創作・Q&A・コーディングができ、口調や性格を指示できる。"
+     ],
+     "edge": [],
+     "limits": [
+      "チャット画面と API は申込制の限定提供だった（Notion・Quora・DuckDuckGo と先行試験）。"
+     ],
+     "price": "",
+     "src": [
+      "https://www.anthropic.com/news/introducing-claude"
      ],
      "conflict": ""
     }
@@ -335,7 +1216,11 @@
       "OpenRouter、LangChain、Vercel、LiteLLM などの外部フレームワークから使う。"
      ],
      "edge": [
-      {"text": "Artificial Analysis Decision Index で 79 を出し、首位タイ。Decision 1 から 13 ポイント上昇（Google の発表が引く値）。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"}
+      {
+       "text": "Artificial Analysis Decision Index で 79 を出し、首位タイ。Decision 1 から 13 ポイント上昇（Google の発表が引く値）。",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      }
      ],
      "limits": [
       "1リクエスト最大 256K トークン。",
@@ -364,8 +1249,16 @@
       "サイバー用の Neon を Fairwind Program の審査済み防御者に出す。"
      ],
      "edge": [
-      {"text": "Artificial Analysis Coding Agent Index 58.6 で1位、Vals Index 70.9% で2位、Zapier の AutomationBench 56.3% で1位、Andon Labs の Vending-Bench 2 で1位（$16,843）、と Google は第三者の評価を引いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"},
-      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Neon Xhigh は 62 で3位（Fable 5.2 Max 65、GPT-6.3 Astra Max 64 に次ぐ）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Artificial Analysis Coding Agent Index 58.6 で1位、Vals Index 70.9% で2位、Zapier の AutomationBench 56.3% で1位、Andon Labs の Vending-Bench 2 で1位（$16,843）、と Google は第三者の評価を引いている。",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Gemini 4 Neon Xhigh は 62 で3位（Fable 5.2 Max 65、GPT-6.3 Astra Max 64 に次ぐ）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "AA Intelligence Index では大きく遅いモデルの後ろにつく（Google 自身も認めている）。",
@@ -399,8 +1292,16 @@
       "Google 検索で世界中の全利用者が使える。Gemini アプリの無料利用者には自動選択で出る。"
      ],
      "edge": [
-      {"text": "Terminal-Bench 4.1 で 57%（Gemini 3.8 Flash は 18.2%）、Vals Tax Agent Bench 52.3% で1位、Vals Legal Research Bench 55.8% で1位タイ、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"},
-      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Hydrogen Xhigh は 54（Gemini 4 Argon High の 51 より上）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Terminal-Bench 4.1 で 57%（Gemini 3.8 Flash は 18.2%）、Vals Tax Agent Bench 52.3% で1位、Vals Legal Research Bench 55.8% で1位タイ、と Google は書いている。",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Gemini 4 Hydrogen Xhigh は 54（Gemini 4 Argon High の 51 より上）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "Carbon・Argon の下に位置する速さ・安さ重視のモデル。",
@@ -428,9 +1329,21 @@
       "3D・UI デザイン、3D ゲーム開発。"
      ],
      "edge": [
-      {"text": "CursorBench 4.0、Perplexity の WANDR、Zapier の AutomationBench（次点の外部モデルより1タスクあたり費用が2倍以上低い）で1位、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"},
-      {"text": "Claude Fable 5.2 の発表（Anthropic）でも、AutomationBench は Gemini 4 Carbon 53.9% が Fable 5.2 51.4% を上回るとされている。", "by": "vendor", "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"},
-      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Carbon High は 60。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "CursorBench 4.0、Perplexity の WANDR、Zapier の AutomationBench（次点の外部モデルより1タスクあたり費用が2倍以上低い）で1位、と Google は書いている。",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+      },
+      {
+       "text": "Claude Fable 5.2 の発表（Anthropic）でも、AutomationBench は Gemini 4 Carbon 53.9% が Fable 5.2 51.4% を上回るとされている。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Gemini 4 Carbon High は 60。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "サイバーの能力は Fairwind Program の参加者だけ。",
@@ -460,8 +1373,16 @@
       "脆弱性を自律的に見つけ、確かめ、修正する（防御者向け）。"
      ],
      "edge": [
-      {"text": "DeepSWE v1.1 77.9%（最先端）、Zapier の AutomationBench 51.3% で1位、LVBench 91.7%、CWE-bench v1 68% で1位タイ、と Google は書いている。", "by": "vendor", "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"},
-      {"text": "Artificial Analysis Intelligence Index で Gemini 4 Argon High は 51。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "DeepSWE v1.1 77.9%（最先端）、Zapier の AutomationBench 51.3% で1位、LVBench 91.7%、CWE-bench v1 68% で1位タイ、と Google は書いている。",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Gemini 4 Argon High は 51。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "審査済みの防御者と Google 社内にはサイバーのガードレールなしで出し、それ以外の利用者にはサイバー・CBRN の有害な依頼を断る安全策をかける。",
@@ -474,6 +1395,338 @@
       "https://artificialanalysis.ai/leaderboards/models"
      ],
      "conflict": "2026-09-30 は防御者向けの発表日。開発者・企業への一般提供は 2026-10-13 とする Google の続報がある（検索結果で確認。本文は開いていない）。"
+    },
+    {
+     "name": "Gemini 3.8 Flash（と 3.8 Flash Cyber）",
+     "date": "2026-09-02",
+     "check": "page",
+     "changed": [
+      "3.7 Flash の後継で、ソフトウェア開発・エージェント作業・専門領域の多段推論が向上した。",
+      "6週間で3つ目の Flash モデル。",
+      "Cyber 版は脆弱性の検出と自動修正向けで、Fairwind Program の信頼された防御者に限る。"
+     ],
+     "can_now": [
+      "Gemini アプリ・検索の AI モード・Sheets で Pro と Ultra の利用者が使える。"
+     ],
+     "edge": [
+      {
+       "text": "長期のソフトウェア開発評価 DeepSWE v1.1 で、より大きい最先端モデルの多くを上回ると Google は述べる",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+      }
+     ],
+     "limits": [
+      "複雑な作業で推論・ツール呼び出し・トークンが増える。",
+      "CWE-Bench のパッチ生成は主要な最先端モデルの47.8%に対し47.2%で、わずかに下。"
+     ],
+     "price": "導入価格 $0.75入力/$3.75出力（100万トークン）。2027-01-01 から $1.50/$7.50。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 3.6 Flash（3.5 Flash-Lite と同時）",
+     "date": "2026-07-21",
+     "check": "page",
+     "changed": [
+      "3.5 Flash の後継で、出力トークンと推論の手数が減り、クライアント側ツールとしてPC操作が組み込まれた。",
+      "同時に 3.5 Flash-Lite と 3.5 Flash Cyber が出た。",
+      "Gemini 3.5 Pro は提携先で試験中、Gemini 4 の事前学習を開始したと書かれた。"
+     ],
+     "can_now": [
+      "PC操作（OSWorld-Verified 83.0%）を API で使える。"
+     ],
+     "edge": [
+      {
+       "text": "3.5 Flash との比較で DeepSWE 49%（37%）、OSWorld-Verified 83.0%（78.4%）",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
+      }
+     ],
+     "limits": [
+      "比較の多くは Google 自身の測定。3.5 Flash Cyber は一般提供でなく、政府と信頼された提携先の限定試験。"
+     ],
+     "price": "3.6 Flash は $1.50入力/$7.50出力（100万トークン）。3.5 Flash-Lite は $0.30/$2.50。",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 3.5 Flash",
+     "date": "2026-05-19",
+     "check": "page",
+     "changed": [
+      "Gemini 3.5 の最初のモデルとして Google I/O 2026 で出た。エージェントとコーディング向け。",
+      "Gemini アプリと検索の AI モードの既定になった。",
+      "常時動く個人向けエージェント Gemini Spark の土台になった。"
+     ],
+     "can_now": [
+      "Antigravity・Gemini API・Android Studio・Gemini Enterprise で一般提供。"
+     ],
+     "edge": [
+      {
+       "text": "Terminal-Bench 2.1（76.2%）・GDPval-AA（1656 Elo）・MCP Atlas（83.6%）で Gemini 3.1 Pro を上回ると Google は述べる",
+       "by": "vendor",
+       "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+      }
+     ],
+     "limits": [
+      "3.5 Pro はまだ未公開で、内部利用の段階だった。結果はすべて Google の報告。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 3.1 Pro",
+     "date": "2026-02-19",
+     "check": "page",
+     "changed": [
+      "Gemini 3 系の中核の推論を進めた版（プレビュー）。",
+      "ARC-AGI-2 の検証済み得点が77.1%で、3 Pro の2倍超の推論性能と Google は述べる。"
+     ],
+     "can_now": [
+      "アニメーションSVG・ライブのダッシュボード・3Dの対話的なシミュレーションを文章から作れる。"
+     ],
+     "edge": [],
+     "limits": [
+      "プレビュー提供で、一般提供は「まもなく」とされた。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 3 Flash",
+     "date": "2025-12-17",
+     "check": "page",
+     "changed": [
+      "Gemini 3 Pro 級の推論を Flash の速さと費用で出す。Gemini アプリと AI モードの既定になった。",
+      "2.5 Pro より平均で約30%少ないトークンで動く。"
+     ],
+     "can_now": [
+      "Gemini API・Antigravity・Gemini CLI・Vertex AI で使える（プレビュー）。"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench Verified で78%（2.5系と 3 Pro を上回る）。2.5 Pro の約3倍速い（Artificial Analysis の測定）",
+       "by": "vendor",
+       "src": "https://blog.google/products/gemini/gemini-3-flash/"
+      }
+     ],
+     "limits": [
+      "難しい用途ではより長く考えることがある。"
+     ],
+     "price": "$0.50入力/$3出力（100万トークン）。",
+     "src": [
+      "https://blog.google/products/gemini/gemini-3-flash/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 3 Pro",
+     "date": "2025-11-18",
+     "check": "page",
+     "changed": [
+      "Gemini 3 Pro がプレビューで出た。マルチモーダル理解で最良と Google は述べる。",
+      "検索の AI モードに初日から入った初の Gemini。",
+      "エージェント開発基盤 Google Antigravity が同時に出た。"
+     ],
+     "can_now": [
+      "100万トークンの文脈を持つ。Deep Think の推論モードは後日（安全評価の後）。"
+     ],
+     "edge": [
+      {
+       "text": "LMArena で 1501 Elo、Humanity's Last Exam で37.5%（道具なし）",
+       "by": "vendor",
+       "src": "https://blog.google/products/gemini/gemini-3/"
+      }
+     ],
+     "limits": [
+      "プレビュー。Deep Think は未提供で、追加の安全評価を行っていた。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/products/gemini/gemini-3/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 2.5 Pro（Experimental）",
+     "date": "2025-03-25",
+     "check": "page",
+     "changed": [
+      "答える前に推論する「思考モデル」の Gemini 2.5 として最初に出た。",
+      "100万トークンの文脈（200万は予定）。"
+     ],
+     "can_now": [
+      "Google AI Studio と Gemini Advanced で使えた。"
+     ],
+     "edge": [
+      {
+       "text": "LMArena で大差の1位。SWE-Bench Verified で63.8%（独自のエージェント設定）",
+       "by": "vendor",
+       "src": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/"
+      }
+     ],
+     "limits": [
+      "Experimental の表示つき。200万トークンの文脈は未提供。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 2.0 Flash（Experimental）",
+     "date": "2024-12-11",
+     "check": "page",
+     "changed": [
+      "1.5 Flash の後継で低遅延。画像や音声の出力（マルチモーダル出力）が加わった。",
+      "Google 検索・コード実行・独自関数をネイティブに呼べる。"
+     ],
+     "can_now": [
+      "Multimodal Live API で音声・映像のリアルタイム入力ができる。",
+      "Project Astra・Mariner・Jules のエージェント試作が発表された。"
+     ],
+     "edge": [
+      {
+       "text": "主要なベンチマークで 1.5 Pro を上回りつつ2倍速いと Google は述べる",
+       "by": "vendor",
+       "src": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
+      }
+     ],
+     "limits": [
+      "画像生成と音声合成は早期アクセスの提携先のみ。エージェント試作は初期の研究段階。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 1.5 Pro",
+     "date": "2024-02-15",
+     "check": "page",
+     "changed": [
+      "Mixture-of-Experts 構造になった。標準128,000トークン、限定プレビューで100万トークンの文脈。"
+     ],
+     "can_now": [
+      "100万トークンの入力から、仕込んだ文字列を99%の確率で見つけた（針探しの試験）。"
+     ],
+     "edge": [
+      {
+       "text": "1.0 Pro を87%のベンチマークで上回り、1.0 Ultra と同程度の水準",
+       "by": "vendor",
+       "src": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+      }
+     ],
+     "limits": [
+      "100万トークンは実験的で遅延が長い。開発者と企業向けの限定プレビュー。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini Ultra 1.0 ／ Bard から Gemini へ改名",
+     "date": "2024-02-08",
+     "check": "page",
+     "changed": [
+      "Bard の名前が Gemini になった。",
+      "有料の Gemini Advanced で Ultra 1.0 が使えるようになった。",
+      "Android の Gemini アプリと iOS の Google アプリが始まった。"
+     ],
+     "can_now": [
+      "Gemini Advanced は150超の国と地域で、英語のみ。"
+     ],
+     "edge": [],
+     "limits": [
+      "最初の版で、Gmail や Docs などへの組み込みは「近日」。言語は限られた。"
+     ],
+     "price": "Google One AI プレミアム $19.99/月（2か月無料）。",
+     "src": [
+      "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Gemini 1.0（Ultra / Pro / Nano）",
+     "date": "2023-12-06",
+     "check": "page",
+     "changed": [
+      "ネイティブのマルチモーダル（文字・コード・音声・画像・動画）な Gemini の最初の版。Ultra・Pro・Nano の3つの大きさ。",
+      "Bard が Gemini Pro の調整版で動くようになった。"
+     ],
+     "can_now": [
+      "Pixel 8 Pro で Gemini Nano が端末内で動く。"
+     ],
+     "edge": [
+      {
+       "text": "Gemini Ultra が MMLU で90.0%、人間の専門家を上回った初のモデルと Google は述べる",
+       "by": "vendor",
+       "src": "https://blog.google/technology/ai/google-gemini-ai/"
+      }
+     ],
+     "limits": [
+      "Ultra は提供前で、安全検査の最中だった。成績は Google 自身の報告。"
+     ],
+     "price": "Gemini Pro は 2023-12-13 から API で提供。",
+     "src": [
+      "https://blog.google/technology/ai/google-gemini-ai/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "PaLM 2",
+     "date": "2023-05-10",
+     "check": "page",
+     "changed": [
+      "Google I/O 2023 で発表された次世代の言語モデル。多言語・科学論文・コードの学習データが広がった。",
+      "Gecko・Otter・Bison・Unicorn の4つの大きさ。"
+     ],
+     "can_now": [
+      "100超の言語を扱える。Bard と Workspace と Duet AI を支えた。"
+     ],
+     "edge": [],
+     "limits": [
+      "Med-PaLM 2 は一部の Cloud 顧客に限定。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/technology/ai/google-palm-2-ai-large-language-model/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Bard（LaMDA）",
+     "date": "2023-02-06",
+     "check": "page",
+     "changed": [
+      "LaMDA で動く実験的な対話AIサービス「Bard」が発表された。軽量版の LaMDA で始めた。"
+     ],
+     "can_now": [
+      "ウェブの情報を使って答える。"
+     ],
+     "edge": [],
+     "limits": [
+      "まず信頼できるテスターに限定。一般への公開は「数週間後」と予告された。"
+     ],
+     "price": "",
+     "src": [
+      "https://blog.google/technology/ai/bard-google-ai-search-updates/"
+     ],
+     "conflict": ""
     }
    ]
   },
@@ -499,8 +1752,16 @@
       "Muse Code と Meta Model API（muse-ember-1.1）から使う。2026-12-15 まで無料で試せた。"
      ],
      "edge": [
-      {"text": "Artificial Analysis Intelligence Index で Muse Ember 1.1 Max は 41。1M トークンあたりの混合価格が $0.15 未満のモデルの中央値 14 を大きく上回る。Terminal-Bench 4.1 54.0%、AutomationBench-AA 71.6%。", "by": "independent", "src": "https://artificialanalysis.ai/models/muse-ember-1-1"},
-      {"text": "Meta の表で Terminal-Bench 4.1-AA 54.0（Ember 1.0 41.9、Claude Haiku 5.5 33.3、GPT-6 Luna 12.6）と報じられた。", "by": "vendor", "src": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"}
+      {
+       "text": "Artificial Analysis Intelligence Index で Muse Ember 1.1 Max は 41。1M トークンあたりの混合価格が $0.15 未満のモデルの中央値 14 を大きく上回る。Terminal-Bench 4.1 54.0%、AutomationBench-AA 71.6%。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/models/muse-ember-1-1"
+      },
+      {
+       "text": "Meta の表で Terminal-Bench 4.1-AA 54.0（Ember 1.0 41.9、Claude Haiku 5.5 33.3、GPT-6 Luna 12.6）と報じられた。",
+       "by": "vendor",
+       "src": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"
+      }
      ],
      "limits": [
       "FrontierCode では Claude Haiku 5.5（34.9）が Ember 1.1（29.7）より上と報じられた。",
@@ -531,7 +1792,11 @@
       "大きいモデルが計画し、Ember がエージェントの下請け作業をこなす使い方。"
      ],
      "edge": [
-      {"text": "知能あたりの費用で Claude Haiku 5.5 と GPT-6 Luna を上回る、と Meta は主張している。", "by": "vendor", "src": "https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/"}
+      {
+       "text": "知能あたりの費用で Claude Haiku 5.5 と GPT-6 Luna を上回る、と Meta は主張している。",
+       "by": "vendor",
+       "src": "https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/"
+      }
      ],
      "limits": [
       "FrontierCode 2.0-AA で 27.2% と、Haiku の 34.9% を下回ったと報じられた。",
@@ -558,8 +1823,16 @@
       "MLX で Mac Studio 2台（M5 Ultra、各 512GB）で動くとする情報がある。"
      ],
      "edge": [
-      {"text": "「最も高性能な米国の重み公開モデル」は Meta 自身の主張。", "by": "vendor", "src": "https://research.meta.ai/blog/muse-spark-open"},
-      {"text": "Artificial Analysis Intelligence Index では Muse Spark Open Xhigh は 25（同じ表の Muse Wonder Max 44、Muse Ember 1.1 Max 41 より低い）。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "「最も高性能な米国の重み公開モデル」は Meta 自身の主張。",
+       "by": "vendor",
+       "src": "https://research.meta.ai/blog/muse-spark-open"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index では Muse Spark Open Xhigh は 25（同じ表の Muse Wonder Max 44、Muse Ember 1.1 Max 41 より低い）。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "Meta 独自の Muse Model License による重み公開で、オープンソースではない。",
@@ -589,8 +1862,16 @@
       "Muse Code の Power（月 $50）・Max（月 $200）で Wonder Full を使う。"
      ],
      "edge": [
-      {"text": "Meta 社内の MemoryBench で Wonder 85.6、Wonder Full 85.5、Claude Opus 5.5 81.5 と報じられた。", "by": "vendor", "src": "https://www.eesel.ai/blog/meta-muse-wonder-review"},
-      {"text": "Artificial Analysis Intelligence Index で Muse Wonder Full Max は 50、Muse Wonder Max は 44。Claude Opus 5.5 Max の 59 より下。", "by": "independent", "src": "https://artificialanalysis.ai/leaderboards/models"}
+      {
+       "text": "Meta 社内の MemoryBench で Wonder 85.6、Wonder Full 85.5、Claude Opus 5.5 81.5 と報じられた。",
+       "by": "vendor",
+       "src": "https://www.eesel.ai/blog/meta-muse-wonder-review"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index で Muse Wonder Full Max は 50、Muse Wonder Max は 44。Claude Opus 5.5 Max の 59 より下。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/leaderboards/models"
+      }
      ],
      "limits": [
       "Artificial Analysis では Muse Wonder Max の1タスクあたり費用が $6.95（110中92位）で、1タスク 12.5 分と遅め。",
@@ -621,7 +1902,11 @@
       "コンテキストは 100万トークンのまま。"
      ],
      "edge": [
-      {"text": "Artificial Analysis Intelligence Index（xhigh）が 57 から 61 に上がった、と heise が報じた。", "by": "independent", "src": "https://www.heise.de/en/news/Muse-Spark-1-3-Meta-catches-up-to-top-models-11440367.html"}
+      {
+       "text": "Artificial Analysis Intelligence Index（xhigh）が 57 から 61 に上がった、と heise が報じた。",
+       "by": "independent",
+       "src": "https://www.heise.de/en/news/Muse-Spark-1-3-Meta-catches-up-to-top-models-11440367.html"
+      }
      ],
      "limits": [
       "Meta 自身の図でも、広いエージェントのベンチマークでは Claude Opus 5 を下回る。",
@@ -635,6 +1920,1404 @@
       "https://www.truefoundry.com/blog/muse-spark-1-3"
      ],
      "conflict": "Muse Spark 1.3 を画像・動画の重み公開モデルとする記事（tutorsbot.com）があり、他の情報源と食い違う。ai.meta.com の一覧で題名と日付（Sep 2, 2026）は確かめたが、本文は開けなかった。"
+    },
+    {
+     "name": "Muse Spark 1.2 と Muse Code（ベータ）",
+     "date": "2026-08-05",
+     "check": "search",
+     "changed": [
+      "Muse Spark 1.1 のコーディング向けの更新版で、100万トークンの文脈を持つ。",
+      "端末で動くコーディングエージェント Muse Code（ベータ）が同時に出た。"
+     ],
+     "can_now": [
+      "Muse Code・Meta Model API・OpenRouter で使える。サブエージェントが並列で編集できる。"
+     ],
+     "edge": [
+      {
+       "text": "Artificial Analysis の長文推論 AA-LCR で83.3%と、試験した全モデル中で最高（The Batch が引く独立評価）",
+       "by": "independent",
+       "src": "https://www.deeplearning.ai/the-batch/muse-code-wants-your-data"
+      }
+     ],
+     "limits": [
+      "低価格の Contributor 層は通したコードを Meta が学習に使える（プライバシーとの引き換え）。パラメータ数・構造・学習データは非公開。",
+      "Muse Code は macOS と Linux のみのベータ。"
+     ],
+     "price": "標準 $1.25入力/$4.25出力（100万トークン）。Contributor 層 $0.10/$0.20。",
+     "src": [
+      "https://www.deeplearning.ai/the-batch/muse-code-wants-your-data",
+      "https://en.wikipedia.org/wiki/Muse_(language_model)"
+     ],
+     "conflict": "公開日は Wikipedia と検索結果で2026-08-05。The Batch の記事は2026-08-14と書く（記事日の可能性）。Meta の公式ブログは本環境から開けず、検索結果の要約で確認した。"
+    },
+    {
+     "name": "Muse Spark 1.1",
+     "date": "2026-07-09",
+     "check": "page",
+     "changed": [
+      "エージェント作業向けのマルチモーダル推論モデルで、Muse Spark から大きく更新された。",
+      "100万トークンの文脈を持ち、検索と圧縮で文脈を管理する。",
+      "主エージェントが並列のサブエージェントに仕事を渡せるように訓練された。"
+     ],
+     "can_now": [
+      "PC操作で、スクリプトを書くか画面を操作するかを自分で選ぶ。大きなコードベースの修正や移行もできる。"
+     ],
+     "edge": [],
+     "limits": [
+      "数値は図表と評価レポートのみで、Meta 自身の評価。"
+     ],
+     "price": "Meta Model API（公開プレビュー）。Meta AI アプリと meta.ai で Thinking モードが使える。",
+     "src": [
+      "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "https://en.wikipedia.org/wiki/Muse_(language_model)"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Muse Spark",
+     "date": "2026-04-08",
+     "check": "page",
+     "changed": [
+      "Meta Superintelligence Labs が作った Muse ファミリーの最初のモデル。マルチモーダルの推論モデルで、ツール利用・視覚の思考連鎖・マルチエージェントに対応する。",
+      "Meta は事前学習の基盤を9か月で作り直した。"
+     ],
+     "can_now": [
+      "Contemplating モードが複数のエージェントを並列に動かして難問を解く。"
+     ],
+     "edge": [
+      {
+       "text": "Llama 4 Maverick と同じ能力水準に、学習の計算量が桁違いに少なく到達したと Meta は述べる",
+       "by": "vendor",
+       "src": "https://ai.meta.com/blog/introducing-muse-spark-msl/"
+      }
+     ],
+     "limits": [
+      "長期のエージェント作業とコーディングに差があると Meta が認めている。",
+      "Apollo Research は、これまで見た中で最も高い「評価されていることへの気づき」を観測した。"
+     ],
+     "price": "meta.ai と Meta AI アプリで提供。API は一部への非公開プレビュー。",
+     "src": [
+      "https://ai.meta.com/blog/introducing-muse-spark-msl/",
+      "https://en.wikipedia.org/wiki/Muse_(language_model)"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Llama 4（Scout / Maverick）",
+     "date": "2025-04-05",
+     "check": "page",
+     "changed": [
+      "初のオープンウェイトのネイティブ・マルチモーダルで、初の Mixture-of-Experts の Llama。",
+      "Scout は109B（有効17B）で文脈1,000万トークン。Maverick は400B（有効17B）。"
+     ],
+     "can_now": [
+      "Meta AI が WhatsApp・Messenger・Instagram Direct・ウェブで Llama 4 を使う。"
+     ],
+     "edge": [
+      {
+       "text": "Maverick は GPT-4o と Gemini 2.0 Flash を上回ると Meta は述べる（LMArena 1417 Elo の実験版）",
+       "by": "vendor",
+       "src": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+      }
+     ],
+     "limits": [
+      "教師役の Behemoth は未公開（学習中）。LMArena の成績は非公開の「会話向け実験版」によるもので、LMArena が説明不足を指摘した（Wikipedia）。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+      "https://en.wikipedia.org/wiki/Llama_(language_model)"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Llama 3.2",
+     "date": "2024-09-25",
+     "check": "page",
+     "changed": [
+      "視覚対応の11B・90Bと、端末向けの文字専用1B・3Bが加わった。",
+      "Llama Stack の配布物と Llama Guard 3 11B Vision が出た。"
+     ],
+     "can_now": [
+      "1B・3B は128K 文脈で端末内に動かせる。"
+     ],
+     "edge": [],
+     "limits": [
+      "比較は Meta 自身の評価。ヨーロッパでのマルチモーダルの提供は別の扱い。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Llama 3.1（405B）",
+     "date": "2024-07-23",
+     "check": "page",
+     "changed": [
+      "405B が出た。Meta が公開した最大のオープンな言語モデル。8B・70B は多言語・128K 文脈・強いツール利用に更新された。",
+      "出力を他モデルの改善に使えるようライセンスが変わった。"
+     ],
+     "can_now": [
+      "405B は GPT-4・GPT-4o・Claude 3.5 Sonnet に並ぶと Meta は述べる。"
+     ],
+     "edge": [],
+     "limits": [
+      "405B は平均的な開発者には扱いが難しい。数値は図表のみで、本文にない。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/meta-llama-3-1/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Llama 3",
+     "date": "2024-04-18",
+     "check": "page",
+     "changed": [
+      "8B と 70B（事前学習版と指示調整版）。15兆トークン超で学習し、データは Llama 2 の約7倍。",
+      "トークナイザーの語彙が12.8万になり、トークン数が最大15%減った。"
+     ],
+     "can_now": [
+      "Llama Guard 2・CyberSec Eval 2・Code Shield の安全ツールが出た。"
+     ],
+     "edge": [
+      {
+       "text": "1,800件の人手評価で、70B の指示調整版を Claude Sonnet・Mistral Medium・GPT-3.5 と比べ好まれた（Meta の評価）",
+       "by": "vendor",
+       "src": "https://ai.meta.com/blog/meta-llama-3/"
+      }
+     ],
+     "limits": [
+      "英語以外の性能は英語並みではない。文字のみで、より長い文脈・多言語・マルチモーダルは今後の予定。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/meta-llama-3/"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "Llama 2",
+     "date": "2023-07-18",
+     "check": "page",
+     "changed": [
+      "事前学習版と対話向けの調整版の重みと開始用コードが公開された。Microsoft が優先パートナー。",
+      "研究と商用の両方で無料と Meta は述べる。"
+     ],
+     "can_now": [
+      "Azure・AWS・Hugging Face などで使える。Windows でローカル実行に最適化。"
+     ],
+     "edge": [],
+     "limits": [
+      "利用許諾（Acceptable Use Policy）で禁止用途がある。Open Source Initiative は「オープンソース」と呼ぶことに異議を唱えている（Wikipedia）。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/llama-2/",
+      "https://en.wikipedia.org/wiki/Llama_(language_model)"
+     ],
+     "conflict": ""
+    },
+    {
+     "name": "LLaMA（Llama 1）",
+     "date": "2023-02-24",
+     "check": "page",
+     "changed": [
+      "Meta が研究者向けに公開した基盤言語モデル（7B・13B・33B・65B）。1.4兆トークン（65B・33B）で学習。"
+     ],
+     "can_now": [
+      "小さくても高性能なモデルで、大きな設備のない研究者も LLM を研究できる。"
+     ],
+     "edge": [],
+     "limits": [
+      "非商用の研究向けライセンスで、申請を審査して提供した。偏り・有害な出力・幻覚は未解決と Meta が述べる。"
+     ],
+     "price": "",
+     "src": [
+      "https://ai.meta.com/blog/large-language-model-llama-meta-ai/"
+     ],
+     "conflict": ""
+    }
+   ]
+  },
+  {
+   "id": "xai-grok",
+   "vendor": "xAI",
+   "name": "Grok",
+   "genre": "汎用LLM",
+   "now": "Grok 4.7（2026-09-21）。Grok 5 は未リリース",
+   "summary": "xAI（社名は SpaceXAI とも表記）の LLM。X への組み込みと API で提供し、2025年以降はコーディング・エージェントに寄せている。",
+   "versions": [
+    {
+     "name": "Grok 4.7",
+     "date": "2026-09-21",
+     "check": "search",
+     "changed": [
+      "Grok 4.6 より大きい新しい基盤モデルに、より長い強化学習を足した（xAI の説明）",
+      "価格は 4.6 から据え置きだが、同じタスクでのトークン消費は増えた（Wikipedia・Heise の記述）",
+      "一部に Cursor のデータで学習したと記される（Wikipedia）"
+     ],
+     "can_now": [
+      "難しいタスクで長く取り組み、自分の出力をより注意深く確かめる（xAI の説明）",
+      "文脈 500k トークン。出力速度2倍・価格2倍の fast 版がある"
+     ],
+     "edge": [],
+     "limits": [
+      "トークン消費が多く、単価が据え置きでも実コストは上がりうる（Heise）",
+      "ベンチマークの主張は xAI 自身の発表が中心で、独立の検証は多くない"
+     ],
+     "price": "入力 $2／キャッシュ入力 $0.50／出力 $6（100万トークン、プロンプト20万トークン未満。既存の adjacent.json の記述）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/news/grok-4-7",
+      "https://www.heise.de/en/news/Grok-4-7-Inexpensive-API-meets-high-token-consumption-11461170.html",
+      "https://www.ai-toolbox.co/grok-models/grok-models-explained-2026"
+     ],
+     "conflict": "xAI のページの一部で社名が「SpaceXAI」と表記される。発表日の 9-21 は xAI のページと複数の第三者で一致。",
+     "one": "xAI の旗艦。500k 文脈、入力$2／出力$6。"
+    },
+    {
+     "name": "Grok 4.6",
+     "date": "2026-08-12",
+     "check": "search",
+     "changed": [
+      "Grok 4.5 の後継として公開された",
+      "SpaceXAI の API のほか GitHub Copilot・Amazon Bedrock などの第三者基盤でも提供された（Wikipedia）"
+     ],
+     "can_now": [
+      "コーディングとエージェント用途で 4.5 より高い性能（第三者の指数。下の limits 参照）"
+     ],
+     "edge": [],
+     "limits": [
+      "第三者サイトは Artificial Analysis の Intelligence Index で 4.5 が 38.8、4.6 が 44.3 と伝えるが、一次の指数ページでは未確認"
+     ],
+     "price": "入力 $2／出力 $6（100万トークン。第三者サイトの記載）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://codersera.com/blog/grok-4-6-launch-guide-2026/",
+      "https://www.ai-toolbox.co/grok-models/grok-models-explained-2026"
+     ],
+     "conflict": "",
+     "one": "4.5 の後継。500k 文脈、価格は 4.5 と同じ。"
+    },
+    {
+     "name": "Grok 4.5",
+     "date": "2026-07-08",
+     "check": "search",
+     "changed": [
+      "ソフトウェア開発タスクでの強化学習を中心に学習した（Wikipedia）",
+      "Nvidia GB300 を数万基使って学習した（Wikipedia）"
+     ],
+     "can_now": [
+      "コーディングとエージェントのタスクに向く（Reuters の見出し）",
+      "文脈 500k トークン（第三者サイトの記載）"
+     ],
+     "edge": [
+      {
+       "text": "Musk は「Opus-class」と述べた（自社の評価）",
+       "by": "vendor",
+       "src": "https://techcrunch.com/2026/07/08/spacexai-releases-grok-4-5-which-elon-describes-as-an-opus-class-model/"
+      },
+      {
+       "text": "InfoWorld は、コーディングタスクのコストが他社 AI より低いと xAI が打ち出したと報じた",
+       "by": "vendor",
+       "src": "https://www.infoworld.com/article/4194895/spacexai-launches-grok-4-5-touts-lower-coding-task-costs-than-ai-rivals.html"
+      }
+     ],
+     "limits": [
+      "EU では発表時に利用できなかった"
+     ],
+     "price": "入力 $2／出力 $6（100万トークン）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/news/grok-4-5",
+      "https://techcrunch.com/2026/07/08/spacexai-releases-grok-4-5-which-elon-describes-as-an-opus-class-model/",
+      "https://www.reuters.com/business/media-telecom/spacexai-launches-grok-45-model-coding-agentic-tasks-2026-07-08/",
+      "https://www.infoworld.com/article/4194895/spacexai-launches-grok-4-5-touts-lower-coding-task-costs-than-ai-rivals.html"
+     ],
+     "conflict": "発表日は 7月8日（xAI・Reuters・TechCrunch）。7月16日とする第三者の表記がある。",
+     "one": "コーディング・エージェント向けに作った初のモデル。EU では当初未提供。"
+    },
+    {
+     "name": "Grok 4.1 / Grok 4.1 Fast",
+     "date": "2025-11-17",
+     "check": "search",
+     "changed": [
+      "Grok 4 の後学習を改良し、幻覚の減少・感情面の理解・創作力を高めたとされる",
+      "Grok 4.1 Fast を Agent Tools API とともに出した"
+     ],
+     "can_now": [
+      "Fast は 2M トークンの文脈で、長い複数ターンのツール呼び出しに強い（xAI の説明）"
+     ],
+     "edge": [
+      {
+       "text": "LMArena・EQ-Bench3 などで上位に入ったと xAI が示した（第三者レビューは約65%の幻覚減少と EQ-Bench3 首位を伝える）",
+       "by": "vendor",
+       "src": "https://venturebeat.com/technology/musks-xai-launches-grok-4-1-with-lower-hallucination-rate-on-the-web-and"
+      }
+     ],
+     "limits": [
+      "独立報道は、指標の多くが企業側やコミュニティのランキング由来だと指摘する"
+     ],
+     "price": "Fast は入力 $0.20／出力 $0.50（100万トークン。VentureBeat）。後に掲載が消えたとする第三者の記載あり",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://spacexsi.com/news/grok-4-1-fast",
+      "https://venturebeat.com/technology/musks-xai-launches-grok-4-1-with-lower-hallucination-rate-on-the-web-and",
+      "https://chatforest.com/reviews/xai-grok-4-1-post-training-llm-review/"
+     ],
+     "conflict": "Wikipedia 本文は Fast を 11-17、枠内は 11-19 とする。基本の 4.1 の文脈は 256K／1M と媒体で食い違い、2M は Fast のもの。",
+     "one": "幻覚を減らした調整版。Fast は 2M 文脈とツール呼び出しに特化。"
+    },
+    {
+     "name": "Grok 4 Fast",
+     "date": "2025-09-19",
+     "check": "search",
+     "changed": [
+      "Grok 4 とほぼ同等の性能を、少ない思考トークンで出す企業向けの版"
+     ],
+     "can_now": [
+      "最大 2M トークンの文脈"
+     ],
+     "edge": [
+      {
+       "text": "Artificial Analysis などは Grok 4 より思考トークンが約40%少ないと評した（Wikipedia の記述）",
+       "by": "independent",
+       "src": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/news/grok-4-fast",
+      "https://venturebeat.com/ai/what-to-know-about-grok-4-fast-for-enterprise-use-cases"
+     ],
+     "conflict": "",
+     "one": "Grok 4 並みの性能を少ない思考トークンで。2M 文脈。"
+    },
+    {
+     "name": "Grok 4 / Grok 4 Heavy",
+     "date": "2025-07-09",
+     "check": "search",
+     "changed": [
+      "ネイティブのツール利用とリアルタイム検索を組み込んだ",
+      "複数のエージェントが「勉強会」のように解いて答えを比べる Heavy 版を出した"
+     ],
+     "can_now": [
+      "SuperGrok・X Premium+ の契約者と API で使える",
+      "Heavy は月$300の SuperGrok Heavy で使える"
+     ],
+     "edge": [
+      {
+       "text": "xAI は Humanity's Last Exam（テキストのみ）で 50.7% と示した。報道はツール付きで 44.4%（Gemini 2.5 Pro のツール付き 26.9%）と伝えた",
+       "by": "vendor",
+       "src": "https://theaiinsider.tech/2025/07/11/xai-launches-grok-4-and-300-supergrok-plan-as-it-challenges-ai-industry-leaders/"
+      }
+     ],
+     "limits": [
+      "数字は xAI 自身の発表に基づく"
+     ],
+     "price": "SuperGrok Heavy 月$300",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/news/grok-4",
+      "https://techcrunch.com/2025/07/09/elon-musks-xai-launches-grok-4-alongside-a-300-monthly-subscription",
+      "https://dataphoenix.info/news/xai-launches-grok-4-along-supergrok-heavy-a-300-premium-subscription"
+     ],
+     "conflict": "HLE の数字は設定（ツールの有無・Heavy か否か）で 44.4% と 50.7% に分かれて報じられる。",
+     "one": "Grok 4 と複数エージェント版 Heavy。月$300の SuperGrok Heavy を新設。"
+    },
+    {
+     "name": "Grok 3",
+     "date": "2025-02-17",
+     "check": "search",
+     "changed": [
+      "推論モード Think と検索型の DeepSearch を備え、Grok 3 mini も出した"
+     ],
+     "can_now": [
+      "2025年4月に API が始まった"
+     ],
+     "edge": [
+      {
+       "text": "xAI は AIME・GPQA で GPT-4o を、AIME 2025 で o3-mini-high を上回ると主張した（OpenAI 社員は比較方法に異議）",
+       "by": "vendor",
+       "src": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
+      }
+     ],
+     "limits": [],
+     "price": "API は入力 $3／出力 $15（100万トークン。Wikipedia の記述）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/blog/grok-3"
+     ],
+     "conflict": "一部の一覧サイトは 2025年4月（API 開始）を公開日とする。",
+     "one": "Think（推論）と DeepSearch を備えた世代。API は同年4月。"
+    },
+    {
+     "name": "Grok-2",
+     "date": "2024-08-14",
+     "check": "search",
+     "changed": [
+      "性能と推論力を高めた版（Grok-2 と小型の Grok-2 mini）"
+     ],
+     "can_now": [
+      "X の中で画像生成が使える（当初は Flux を利用）"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/blog/grok-2"
+     ],
+     "conflict": "発表は 2024-08-14（13日とする表記もある）、リリースは 2024-08-20（Wikipedia）。",
+     "one": "画像生成を X に統合。一般への展開は 8月20日。"
+    },
+    {
+     "name": "Grok-1.5",
+     "date": "2024-03-29",
+     "check": "search",
+     "changed": [
+      "推論力を高め、文脈を 128,000 トークンにした"
+     ],
+     "can_now": [
+      "X Premium の契約者に順次展開した"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://x.ai/blog/grok-1.5"
+     ],
+     "conflict": "発表は 2024-03-29、全 X Premium 利用者への提供は 2024-05-15（Wikipedia）。",
+     "one": "文脈 128,000 トークンに拡大した版。"
+    },
+    {
+     "name": "Grok-1",
+     "date": "2023-11-03",
+     "check": "search",
+     "changed": [
+      "X Premium+ の契約者向けに最初のチャット版を出した"
+     ],
+     "can_now": [
+      "2024-03-17 に重みとアーキテクチャを Apache 2.0 で公開した"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+      "https://github.com/xai-org/grok-1"
+     ],
+     "conflict": "初公開日は 11-03（Wikipedia・Taskade）と 11-04（grok.online）で食い違う。",
+     "one": "最初の公開版。2024年3月に重みを Apache 2.0 で公開。"
+    }
+   ]
+  },
+  {
+   "id": "deepseek",
+   "vendor": "DeepSeek",
+   "name": "DeepSeek",
+   "genre": "汎用LLM（オープンウェイト）",
+   "now": "DeepSeek V4.1 Flash 1214版（2026-12-14）",
+   "summary": "中国 DeepSeek の LLM。V3・R1 で注目され、V4 で 1M 文脈に進んだ。重みを MIT ライセンスで公開するのが基本。",
+   "versions": [
+    {
+     "name": "DeepSeek V4.1 Flash 1214版",
+     "date": "2026-12-14",
+     "check": "search",
+     "changed": [
+      "並列のツール呼び出しでツール結果の待ち回数を減らし、タスク時間を大きく縮めた（出力長は前版並み）",
+      "NVIDIA と Huawei の Ascend 950DT の両方で学習したと公式チェンジログが記す"
+     ],
+     "can_now": [
+      "長時間タスクでのコンピューターの自律操作が向上した",
+      "API は deepseek-flash のまま最新版を呼べ、料金は変わらない"
+     ],
+     "edge": [
+      {
+       "text": "1017版と比べて Terminal Bench 4.1 で 61.1、OSWorld V2.1 で 83.3 に向上（Claude Code のハーネスで測定）",
+       "by": "vendor",
+       "src": "https://api-docs.deepseek.com/updates/"
+      },
+      {
+       "text": "Bloomberg は、コーディングと科学的推論で前版を上回ると報じた",
+       "by": "independent",
+       "src": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://api-docs.deepseek.com/updates/",
+      "https://api-docs.deepseek.com/news/news261214/",
+      "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips"
+     ],
+     "conflict": "Alibaba Cloud Model Studio は 1214版を 2026-12-15 公開として載せている（地域差の可能性）。",
+     "one": "NVIDIA と Huawei Ascend の両方で学習。並列ツール呼び出しで速くなった。"
+    },
+    {
+     "name": "DeepSeek V4.1 Flash 1017版",
+     "date": "2026-10-17",
+     "check": "search",
+     "changed": [
+      "コーディングの強化学習を増やし、DeepSeek Harness との相性を改善した",
+      "Search・Fetch API を開放し、2026-10-31 16:00 UTC から課金を始めた"
+     ],
+     "can_now": [
+      "コーディングエージェントでの利用が向上した"
+     ],
+     "edge": [
+      {
+       "text": "OpenRouter の利用トークン数ランキング（2026-12-15 集計）で 1017版が首位",
+       "by": "independent",
+       "src": "https://openrouter.ai/rankings"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://api-docs.deepseek.com/news/news261017/",
+      "https://api-docs.deepseek.com/updates/"
+     ],
+     "conflict": "Hugging Face の 1017版ページに「December 3, 2026」の表記があり、公式チェンジログの 10-17 と食い違う。",
+     "one": "コーディングの強化学習を追加。Search・Fetch API を開放。"
+    },
+    {
+     "name": "DeepSeek V4.1（V4.1-Flash）",
+     "date": "2026-09-10",
+     "check": "search",
+     "changed": [
+      "V4 の causal decoder から causal encoder-decoder へ構造を変えた",
+      "ネイティブに多モーダルで、メモリ使用量が少ないと DeepSeek は説明する"
+     ],
+     "can_now": [
+      "画像などを含む入力を扱える"
+     ],
+     "edge": [
+      {
+       "text": "DeepSeek は、サイバーとコーディングの指標で Kimi K3 を上回ると主張（SCMP の見出し）",
+       "by": "vendor",
+       "src": "https://www.scmp.com/tech/big-tech/article/3367051/deepseek-says-new-flash-ai-model-beats-kimi-k3-cyber-coding-benchmarks"
+      }
+     ],
+     "limits": [
+      "比較は DeepSeek 自身の主張"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://www.scmp.com/tech/big-tech/article/3367051/deepseek-says-new-flash-ai-model-beats-kimi-k3-cyber-coding-benchmarks",
+      "https://arxiv.org/abs/2609.19969",
+      "https://api-docs.deepseek.com/news/news260910"
+     ],
+     "conflict": "公式ニュースの日付は本文で未確認。Wikipedia は 2026-09-10 とする。",
+     "one": "ネイティブ多モーダル。構造を encoder-decoder に変更。"
+    },
+    {
+     "name": "DeepSeek V4 正式版（V4-Flash／V4-Pro）",
+     "date": "2026-07-31",
+     "check": "search",
+     "changed": [
+      "V4-Flash を 2026-07-31、V4-Pro を 2026-08-13 に正式版として公開した（Wikipedia）"
+     ],
+     "can_now": [
+      "両モデルとも 100万トークンの文脈（第三者の記載では最大出力 約384K）"
+     ],
+     "edge": [
+      {
+       "text": "Reuters は、研究会社の調べで V4-Flash が有名モデルの中で圧倒的に安く動かせると報じた",
+       "by": "independent",
+       "src": "https://www.reuters.com/business/retail-consumer/deepseeks-new-ai-model-is-by-far-cheapest-well-known-models-run-research-firm-2026-08-03/"
+      }
+     ],
+     "limits": [],
+     "price": "媒体で食い違う（Flash $0.14／$0.28、Pro $1.74／$3.48 とする記載など。ピーク時間帯は倍とする記載もある）",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://www.reuters.com/business/retail-consumer/deepseeks-new-ai-model-is-by-far-cheapest-well-known-models-run-research-firm-2026-08-03/",
+      "https://gigazine.net/gsc_news/en/20260813-deepseek-v4-pro-0813"
+     ],
+     "conflict": "料金は第三者サイトで大きく食い違い、公式価格表では未確認。",
+     "one": "V4-Flash が 7-31、V4-Pro が 8-13 に正式版。1M 文脈。"
+    },
+    {
+     "name": "DeepSeek V4（プレビュー）",
+     "date": "2026-04-24",
+     "check": "search",
+     "changed": [
+      "V4 シリーズのプレビューを公開した",
+      "V4-Flash は 284B、V4-Pro は 1.6T パラメータ（Wikipedia）"
+     ],
+     "can_now": [
+      "100万トークンの文脈",
+      "Huawei・Cambricon が対応した"
+     ],
+     "edge": [],
+     "limits": [
+      "プレビュー段階で、正式版は 7〜8月"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://www.the-independent.com/tech/deepseek-v4-pro-ai-model-china-release-b2964052.html",
+      "https://arxiv.org/abs/2606.19348"
+     ],
+     "conflict": "",
+     "one": "V4-Flash（284B）と V4-Pro（1.6T）のプレビュー。1M 文脈。"
+    },
+    {
+     "name": "DeepSeek V3.2（V3.2-Speciale）",
+     "date": "2025-12-01",
+     "check": "search",
+     "changed": [
+      "V3.2-Exp の疎な注意（DeepSeek Sparse Attention）を引き継いだ正式版",
+      "推論特化の V3.2-Speciale を出した"
+     ],
+     "can_now": [
+      "MIT ライセンスで重みを公開した"
+     ],
+     "edge": [],
+     "limits": [
+      "文脈は 128K（第三者の記載）"
+     ],
+     "price": "入力 $0.28／出力 $0.56（100万トークン。第三者の記載）",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://api-docs.deepseek.com/news/news251201"
+     ],
+     "conflict": "",
+     "one": "V3.2 の正式版。推論に寄せた Speciale 版を併せて出した。"
+    },
+    {
+     "name": "DeepSeek V3.2-Exp",
+     "date": "2025-09-29",
+     "check": "search",
+     "changed": [
+      "V3.1-Terminus を土台に DeepSeek Sparse Attention を導入した"
+     ],
+     "can_now": [
+      "長い文脈での処理コストを抑える実験的な版"
+     ],
+     "edge": [],
+     "limits": [
+      "実験版（Exp）"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp"
+     ],
+     "conflict": "",
+     "one": "DeepSeek Sparse Attention を初めて入れた実験版。"
+    },
+    {
+     "name": "DeepSeek V3.1",
+     "date": "2025-08-21",
+     "check": "search",
+     "changed": [
+      "同じ重みで非思考モードと思考モードを切り替えられるようにした",
+      "追加で 800B 超のトークンで学習した（Wikipedia）"
+     ],
+     "can_now": [
+      "エージェント用のツール利用が V3・R1 より改善した"
+     ],
+     "edge": [
+      {
+       "text": "SWE-bench・Terminal-bench で V3・R1 を40%超上回ると Wikipedia は記す（DeepSeek 側の数値）",
+       "by": "vendor",
+       "src": "https://en.wikipedia.org/wiki/DeepSeek"
+      }
+     ],
+     "limits": [
+      "数値は DeepSeek の自己申告。一次の公式ページ本文では未確認"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://api-docs.deepseek.com/news/news250821",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
+     ],
+     "conflict": "",
+     "one": "思考・非思考を1つのモデルで切り替えるハイブリッド版。"
+    },
+    {
+     "name": "DeepSeek-R1-0528",
+     "date": "2025-05-28",
+     "check": "search",
+     "changed": [
+      "R1 を更新し、一部の指標で R1 と V3-0324 を上回った（Wikipedia）"
+     ],
+     "can_now": [
+      "MIT ライセンスで利用できる"
+     ],
+     "edge": [],
+     "limits": [
+      "上回ったとされる指標の中身は未確認"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528"
+     ],
+     "conflict": "",
+     "one": "R1 の小規模な更新版。MIT ライセンス。"
+    },
+    {
+     "name": "DeepSeek-R1",
+     "date": "2025-01-20",
+     "check": "search",
+     "changed": [
+      "V3-Base から強化学習で推論力を引き出した推論モデル（R1-Zero を含む）",
+      "MIT ライセンスで重みを公開し、Llama・Qwen を土台にした蒸留版も出した"
+     ],
+     "can_now": [
+      "チャットアプリが同時に公開された"
+     ],
+     "edge": [
+      {
+       "text": "OpenAI の o1 と同等の性能を示したと複数の資料が記す",
+       "by": "vendor",
+       "src": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)"
+     ],
+     "conflict": "Wikipedia の表に 2024-11-20 の記載があるが、本文と複数の資料は 2025-01-20（R1-Lite-Preview は 2024年11月）。",
+     "one": "推論モデル。MIT ライセンスで重みを公開、チャットアプリも同時公開。"
+    },
+    {
+     "name": "DeepSeek-V3",
+     "date": "2024-12-26",
+     "check": "search",
+     "changed": [
+      "V2 と同じ構造に、MoE の負荷分散の改善と複数トークン予測を足した",
+      "総 671B・トークン当たりアクティブ 37B（技術報告・第三者の記載）"
+     ],
+     "can_now": [
+      "2025-03-24 に更新版（V3-0324）が出た"
+     ],
+     "edge": [],
+     "limits": [
+      "V3 は DeepSeek 独自のモデルライセンス（MIT は R1 以降）"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/DeepSeek",
+      "https://arxiv.org/abs/2412.19437"
+     ],
+     "conflict": "",
+     "one": "671B の MoE（トークン当たり 37B）。以降の R1 の土台。"
+    }
+   ]
+  },
+  {
+   "id": "alibaba-qwen",
+   "vendor": "Alibaba（Qwen）",
+   "name": "Qwen",
+   "genre": "汎用LLM（オープンウェイト）",
+   "now": "Qwen4（Qwen4-Max 2026-11-15／Qwen4-35B-A3B 2026-12-04）",
+   "summary": "Alibaba の LLM。小型から巨大 MoE までのオープン版と、API 専用の Max・Plus を併売する。",
+   "versions": [
+    {
+     "name": "Qwen4-35B-A3B（Qwen4 のオープン版）",
+     "date": "2026-12-04",
+     "check": "search",
+     "changed": [
+      "ネイティブの多モーダル MoE（約35B、アクティブ約3B）で、テキスト・画像・動画を入力できる",
+      "Apache 2.0 で重みを公開した"
+     ],
+     "can_now": [
+      "文脈 1,048,576 トークン",
+      "ディスク上の57Bのうち20Bを n-gram の参照表に充て SSD や RAM に逃がし、控えめなハードでも動く（Tom's Hardware）"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://huggingface.co/blog/qwen4",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+      "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
+     ],
+     "conflict": "公開日は 12-04（Wikipedia 等）と 12-03 の表記。アクティブは約3B（第三者）と約3.8B（Hugging Face ブログ）。",
+     "one": "Qwen4 初のオープンウェイト。1M 文脈・Apache 2.0。"
+    },
+    {
+     "name": "Qwen4-Max",
+     "date": "2026-11-15",
+     "check": "search",
+     "changed": [
+      "新しい Qwen4 アーキテクチャ・2.4兆パラメータの基盤・ネイティブの画像理解に刷新した（公式ブログ）"
+     ],
+     "can_now": [
+      "文脈 100万トークン",
+      "自律的に計画と改良を続ける長時間エージェントを打ち出した"
+     ],
+     "edge": [
+      {
+       "text": "Work360 で Xhigh・High 設定のトークンが約24%・35%減り、タスク当たり平均コストが $4.43 から $1.67（自社の旧 Qwen3.8-Max との比較）",
+       "by": "vendor",
+       "src": "https://qwen.ai/blog?id=qwen4-max"
+      }
+     ],
+     "limits": [
+      "重みは非公開（QwenCloud・API のみ）"
+     ],
+     "price": "入力 $1.50／出力 $4.50（100万トークン。Alibaba Cloud のコミュニティ記事。公式価格表では未確認）",
+     "src": [
+      "https://qwen.ai/blog?id=qwen4-max",
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://www.alibabacloud.com/blog/qwen4-max-explained-what-alibaba-clouds-new-flagship-model-can-do_603825"
+     ],
+     "conflict": "公式ブログは 11/15 と 11/16 の両表記が出る（Wikipedia は 11-16）。Alibaba Cloud の公開一覧は 12-07。",
+     "one": "2.4兆パラメータの旗艦。API 専用で重みは非公開。"
+    },
+    {
+     "name": "Qwen3.8-Flash／Flash-Next",
+     "date": "2026-08-26",
+     "check": "search",
+     "changed": [
+      "Qwen3.8-Flash（API 専用）と、重みを公開した多モーダル MoE の Flash-Next を出した"
+     ],
+     "can_now": [
+      "学習コストが前世代の約9分の1と Alibaba は主張した"
+     ],
+     "edge": [
+      {
+       "text": "学習コストが前世代の約1/9（Alibaba の主張）",
+       "by": "vendor",
+       "src": "https://www.reuters.com/business/retail-consumer/alibabas-qwen-launches-qwen38-flash-ai-model-with-lower-training-costs-2026-08-26/"
+      }
+     ],
+     "limits": [
+      "Flash-Next は Qwen Community 1.0 ライセンス（Apache 2.0 ではない）"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://www.reuters.com/business/retail-consumer/alibabas-qwen-launches-qwen38-flash-ai-model-with-lower-training-costs-2026-08-26/",
+      "https://www.ithome.com/0/994/735.htm"
+     ],
+     "conflict": "",
+     "one": "軽量版。Flash は API 専用、Flash-Next は重み公開。"
+    },
+    {
+     "name": "Qwen3.8（Max／2.4T／27B）",
+     "date": "2026-08-03",
+     "check": "search",
+     "changed": [
+      "クラウド版 Qwen3.8-Max を 2026-08-03 に公開した（スパース MoE、アクティブ約95B）",
+      "2026-08-12 に重みを Qwen3.8-2.4T-A95B（総2.4T）として公開した",
+      "2026-08-14 に 27B を Apache 2.0 で公開し、画像入力と非思考モードを戻した"
+     ],
+     "can_now": [
+      "オープン版 2.4T は年商 US$50M 超の提供者に商用ライセンスが要る"
+     ],
+     "edge": [
+      {
+       "text": "Gigazine は、2.4T のオープン版が OpenAI・Anthropic の最上位に並ぶ性能と報じた",
+       "by": "independent",
+       "src": "https://gigazine.net/gsc_news/en/20260813-alibaba-qwen-3-8-open/"
+      },
+      {
+       "text": "ITHome は、27B が Qwen3.7-Plus をプログラミングとオフィス業務で上回ると報じた",
+       "by": "independent",
+       "src": "https://www.ithome.com/0/989/953.htm"
+      }
+     ],
+     "limits": [
+      "2.4T 版は画像入力と非思考モードがない",
+      "文脈 100万トークンは Wikipedia で出典要求付き"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://gigazine.net/gsc_news/en/20260813-alibaba-qwen-3-8-open/",
+      "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "https://www.ithome.com/0/989/953.htm",
+      "https://www.bloomberg.com/news/articles/2026-07-19/alibaba-s-qwen-unveils-preview-of-flagship-ai-model"
+     ],
+     "conflict": "プレビューは 2026-07（Bloomberg は 07-19）。",
+     "one": "旗艦 Max を 8-03 に API、8-12 に重み（2.4T）、8-14 に 27B を公開。"
+    },
+    {
+     "name": "Qwen3.7-Max／Plus",
+     "date": "2026-05-28",
+     "check": "search",
+     "changed": [
+      "Qwen3.7-Max を 2026年5月、Qwen3.7-Plus を同年6月に公開した（どちらも非公開重み）"
+     ],
+     "can_now": [
+      "Plus はテキスト・動画・画像の入力に対応"
+     ],
+     "edge": [
+      {
+       "text": "India Today は、Qwen3.7-Max がコーディングで Gemini と ChatGPT を上回ると報じた",
+       "by": "independent",
+       "src": "https://www.indiatoday.in/technology/news/story/alibaba-ai-qwen-latest-model-beats-google-gemini-and-chatgpt-in-coding-2918356-2026-05-28"
+      }
+     ],
+     "limits": [
+      "重みは非公開"
+     ],
+     "price": "Plus は入力 $0.4／出力 $1.6（100万トークン前後。VentureBeat の見出し）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://www.indiatoday.in/technology/news/story/alibaba-ai-qwen-latest-model-beats-google-gemini-and-chatgpt-in-coding-2918356-2026-05-28",
+      "https://venturebeat.com/technology/alibabas-qwen3-7-plus-supports-text-video-and-imagery-inputs-at-low-cost-of-0-4-1-6-per-1m-token-but-its-proprietary"
+     ],
+     "conflict": "日付は記事の日付（Max は記事 05-28、Plus は 06-02）で、公式発表日は未確認。",
+     "one": "Max（5月）と Plus（6月）。どちらも API 専用。"
+    },
+    {
+     "name": "Qwen3.6",
+     "date": "2026-04",
+     "check": "search",
+     "changed": [
+      "Qwen3.6-Plus（API 専用）とオープン版 Qwen3.6-35B-A3B を出した",
+      "Qwen3.5-Omni も同月に公開された（非公開重み）"
+     ],
+     "can_now": [
+      "オープン版は Apache 2.0"
+     ],
+     "edge": [
+      {
+       "text": "Gigazine は、Qwen3.6 が Gemma 4 より強力だと報じた",
+       "by": "independent",
+       "src": "https://gigazine.net/gsc_news/en/20260417-qwen36-35b-a3b"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://gigazine.net/gsc_news/en/20260417-qwen36-35b-a3b",
+      "https://qwen.ai/blog?id=qwen3.6"
+     ],
+     "conflict": "日付は月までしか確かめていない（Gigazine の記事は 04-17）。",
+     "one": "Plus は API 専用、35B-A3B はオープン（Apache 2.0）。"
+    },
+    {
+     "name": "Qwen3.5",
+     "date": "2026-02-16",
+     "check": "search",
+     "changed": [
+      "オープン版 Qwen3.5（397B-A17B）と、API 専用の Qwen3.5-Plus を出した",
+      "Qwen3-Coder-Next も同月に出た"
+     ],
+     "can_now": [
+      "デスクトップ・モバイルのアプリを操作できると Alibaba は説明した",
+      "小型の 4B は文脈 262k、Apache 2.0"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://qwen.ai/blog?id=qwen3.5",
+      "https://www.cnbc.com/2026/02/17/china-alibaba-qwen-ai-agent-latest-model.html"
+     ],
+     "conflict": "日付は第三者サイトで 2026-02-16、CNBC の記事は 02-17。",
+     "one": "397B の MoE を重み公開。デスクトップ・モバイルのアプリ操作を打ち出した。"
+    },
+    {
+     "name": "Qwen3",
+     "date": "2025-04-28",
+     "check": "search",
+     "changed": [
+      "1つのモデルで思考モードと非思考モードを切り替えられるようにした",
+      "約36兆トークン・119の言語と方言で学習した（Wikipedia）"
+     ],
+     "can_now": [
+      "密な 0.6B〜32B と MoE の 30B-A3B・235B-A22B を全て Apache 2.0 で公開した"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://qwen.ai/blog?id=qwen3",
+      "https://techcrunch.com/2025/04/28/alibaba-unveils-qwen-3-a-family-of-hybrid-ai-reasoning-models/"
+     ],
+     "conflict": "日付は 04-28（TechCrunch・公式ブログ）と 04-29（Reuters）の表記。",
+     "one": "思考・非思考のハイブリッド。0.6B〜235B-A22B を Apache 2.0 で公開。"
+    },
+    {
+     "name": "Qwen2.5-Max",
+     "date": "2025-01-29",
+     "check": "search",
+     "changed": [
+      "大規模 MoE の旗艦を API で公開した（重みは非公開）"
+     ],
+     "can_now": [
+      "Alibaba Cloud 経由で使える"
+     ],
+     "edge": [
+      {
+       "text": "Reuters は、Alibaba が DeepSeek V3 を上回ると主張したと報じた",
+       "by": "vendor",
+       "src": "https://www.reuters.com/technology/artificial-intelligence/alibaba-releases-ai-model-it-claims-surpasses-deepseek-v3-2025-01-29/"
+      }
+     ],
+     "limits": [
+      "重みは非公開"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://qwenlm.github.io/blog/qwen2.5-max/",
+      "https://www.reuters.com/technology/artificial-intelligence/alibaba-releases-ai-model-it-claims-surpasses-deepseek-v3-2025-01-29/"
+     ],
+     "conflict": "",
+     "one": "API 専用の大型 MoE。DeepSeek V3 を上回ると主張。"
+    },
+    {
+     "name": "Qwen2.5",
+     "date": "2024-09",
+     "check": "search",
+     "changed": [
+      "0.5B〜72B の7サイズを出し、32B 以下の多くは Apache 2.0、72B は Qwen ライセンス"
+     ],
+     "can_now": [
+      "Coder（2024-11）などの派生モデルが続いた"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://www.cnbc.com/2024/09/19/alibaba-launches-over-100-new-ai-models-releases-text-to-video-generation.html"
+     ],
+     "conflict": "日付は月までしか確かめていない。CNBC は 2024-09-19 に100超の新モデルを発表したと報じる。",
+     "one": "0.5B〜72B。多くを Apache 2.0 で公開。Coder・Math も派生。"
+    },
+    {
+     "name": "Qwen2",
+     "date": "2024-06",
+     "check": "search",
+     "changed": [
+      "密なモデルと MoE（57B-A14B）を含む世代として出した",
+      "0.5B〜72B を提供した"
+     ],
+     "can_now": [
+      "72B 以外は Apache 2.0"
+     ],
+     "edge": [
+      {
+       "text": "Alibaba は、数学とコーディングで Llama 3 を上回ると述べた",
+       "by": "vendor",
+       "src": "https://www.scmp.com/tech/big-tech/article/3265845/alibaba-says-new-ai-model-qwen2-bests-metas-llama-3-tasks-maths-and-coding"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Qwen",
+      "https://www.scmp.com/tech/big-tech/article/3265845/alibaba-says-new-ai-model-qwen2-bests-metas-llama-3-tasks-maths-and-coding"
+     ],
+     "conflict": "日付は月までしか確かめていない。",
+     "one": "密と MoE の混成。72B 以外は Apache 2.0。"
+    }
+   ]
+  },
+  {
+   "id": "mistral",
+   "vendor": "Mistral AI",
+   "name": "Mistral",
+   "genre": "汎用LLM（オープンウェイト）",
+   "now": "Mistral Large 4（プレビュー 2026-10-06、重み公開 2026-10-29）",
+   "summary": "仏 Mistral AI の LLM。小型のオープンモデルから出発し、Large 3・4 で大型 MoE をオープンウェイトで出した。",
+   "versions": [
+    {
+     "name": "Mistral Large 4（オープンウェイト公開）",
+     "date": "2026-10-29",
+     "check": "search",
+     "changed": [
+      "重みを Hugging Face で FP8 と NVFP4 で公開した（mistralai/Mistral-Large-4-1T-A52B）",
+      "ライセンスは Mistral Ecosystem Open-Weight License（MIT の改変版）"
+     ],
+     "can_now": [
+      "商用・非商用の両方で使える（サービス提供事業は別途ライセンス）"
+     ],
+     "edge": [
+      {
+       "text": "Artificial Analysis の Coding Agent Index で 48%、首位のオープンウェイト GLM-5.3 と実質同率で、トークンは平均47%少ない（Mistral の発表）",
+       "by": "vendor",
+       "src": "https://mistral.ai/news/mistral-large-4-oss/"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index v5 で 26、欧米のオープンウェイトで最高（Mistral の発表）",
+       "by": "vendor",
+       "src": "https://mistral.ai/news/mistral-large-4-oss/"
+      }
+     ],
+     "limits": [
+      "数値は Mistral の発表によるもので、独立の検証は見つからなかった"
+     ],
+     "price": "API は入力 $0.70／出力 $2.10（100万トークン。第三者サイトの記載）",
+     "src": [
+      "https://mistral.ai/news/mistral-large-4-oss/",
+      "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+      "https://fortune.com/2026/10/29/mistral-releases-new-model-large-4-and-claims-top-open-model-for-agentic-coding-and-cyber-defense/",
+      "https://www.euronews.com/2026/10/29/mistral-releases-latest-ai-model-for-download-giving-companies-more-control-over-their-cyb"
+     ],
+     "conflict": "公開日は 10-27 予定（Yahoo）と 10-29（Euronews・Wikipedia）。料金は $0.68/$2.09（セール）・$1.36/$4.18（定価）・$0.70/$2.10 と媒体で食い違う。Terminal-Bench は自社発表 4.0 で 41、Hugging Face カードの 4.1 で 27.6。",
+     "one": "約1兆パラメータ MoE の重みを公開。"
+    },
+    {
+     "name": "Mistral Large 4（プレビュー）",
+     "date": "2026-10-06",
+     "check": "search",
+     "changed": [
+      "約1兆パラメータの MoE を、Grace Blackwell 3,800基を使って欧州の自社データセンターで一から学習した",
+      "エージェント型コーディングとサイバー防御を前面に出した"
+     ],
+     "can_now": [
+      "Mistral API でパブリックプレビュー。1M トークンの文脈（第三者の記載）",
+      "関数呼び出し・構造化出力・Agents API に対応（第三者の記載）"
+     ],
+     "edge": [
+      {
+       "text": "B3 Agent Security Benchmark で攻撃の 93.3% に耐えた（プレビュー版。正式版は 97.1%）",
+       "by": "vendor",
+       "src": "https://mistral.ai/news/mistral-large-4-oss/"
+      }
+     ],
+     "limits": [
+      "プレビュー段階では重みは未公開"
+     ],
+     "price": "プレビューは2週間の半額（定価 入力 $1.36／出力 $4.18）と Mistral の変更履歴にあると第三者が伝える",
+     "src": [
+      "https://mistral.ai/news/mistral-large-4/",
+      "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/",
+      "https://en.wikipedia.org/wiki/Mistral_AI"
+     ],
+     "conflict": "",
+     "one": "自社の欧州データセンターで一から学習した約1兆パラメータの MoE。"
+    },
+    {
+     "name": "Mistral Medium 3.5",
+     "date": "2026-04",
+     "check": "search",
+     "changed": [
+      "Mistral 初の統合型（merged）フラッグシップとして出した（Wikipedia）",
+      "128B、改変 MIT ライセンス"
+     ],
+     "can_now": [
+      "Vibe のリモートエージェントで使える"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "入力 $1.50／出力 $7.50（100万トークン。第三者サイトの記載）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5"
+     ],
+     "conflict": "日付は月までしか確かめていない。文脈は 256K とする表がある。",
+     "one": "128B の「統合型」フラッグシップ。改変 MIT ライセンスで重み公開。"
+    },
+    {
+     "name": "Mistral Small 4",
+     "date": "2026-03",
+     "check": "search",
+     "changed": [
+      "総119B、トークン当たり4エキスパートが稼働する MoE",
+      "テキストと画像の入力に対応"
+     ],
+     "can_now": [
+      "文脈 256,000 トークン",
+      "Apache 2.0 で公開"
+     ],
+     "edge": [],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/mistral-small-4"
+     ],
+     "conflict": "日付は月までしか確かめていない。",
+     "one": "119B の MoE（128エキスパート中4が稼働）。Apache 2.0。"
+    },
+    {
+     "name": "Mistral Large 3（Mistral 3）",
+     "date": "2025-12-02",
+     "check": "search",
+     "changed": [
+      "初めて Large を Apache 2.0 の疎な MoE として出した（総675B・アクティブ41B）",
+      "小型の Ministral 3（3B・8B・14B）を同時に出した"
+     ],
+     "can_now": [
+      "文脈 256K",
+      "基本版と指示版を提供"
+     ],
+     "edge": [],
+     "limits": [
+      "API は 2026-10-31 に非推奨、2027-04-30 に終了予定（第三者の記載）"
+     ],
+     "price": "入力 $0.50／出力 $1.50（100万トークン。第三者サイトの記載）",
+     "src": [
+      "https://mistral.ai/news/mistral-3/",
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://theairankings.com/mistral/mistral-large-3/"
+     ],
+     "conflict": "Ministral 3 の大きさは 3B・8B・14B（公式）。Wikipedia 本文は 7B とも記す。",
+     "one": "675B の MoE（アクティブ41B）を Apache 2.0 で公開。"
+    },
+    {
+     "name": "Magistral（Small／Medium）",
+     "date": "2025-06-10",
+     "check": "search",
+     "changed": [
+      "初の推論モデルとして連鎖思考に対応した Small（24B）と Medium を出した"
+     ],
+     "can_now": [
+      "Small はオープン（Apache 2.0）、Medium は API 向け"
+     ],
+     "edge": [],
+     "limits": [
+      "Medium は非公開重み"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/magistral"
+     ],
+     "conflict": "",
+     "one": "Mistral 初の推論モデル。Small は Apache 2.0。"
+    },
+    {
+     "name": "Mistral Medium 3",
+     "date": "2025-05-07",
+     "check": "search",
+     "changed": [
+      "中位モデルを非公開重みで出した",
+      "企業の自社環境（オンプレミス）への展開に対応した"
+     ],
+     "can_now": [
+      "コストと性能の両立を打ち出した"
+     ],
+     "edge": [],
+     "limits": [
+      "重みは非公開"
+     ],
+     "price": "入力 $0.40／出力 $2（100万トークン。第三者サイトの1つの表）",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/mistral-medium-3"
+     ],
+     "conflict": "料金は1つの第三者表のみで、公式では未確認。",
+     "one": "中位モデル。オンプレミス展開も可能。"
+    },
+    {
+     "name": "Mistral Large 2",
+     "date": "2024-07-24",
+     "check": "search",
+     "changed": [
+      "123B パラメータで、文脈 128,000 トークン",
+      "重みを Mistral Research License で公開（商用は別契約）"
+     ],
+     "can_now": [
+      "数十の言語とプログラミング言語に対応すると Mistral は説明した"
+     ],
+     "edge": [],
+     "limits": [
+      "商用利用には Mistral の商用ライセンスが必要"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/mistral-chat/"
+     ],
+     "conflict": "2024-11 に 24.11 版（Large 2.1）が出たとする記載があり、日付が媒体で食い違う。",
+     "one": "123B・128k 文脈・オープンウェイト（研究ライセンス）。"
+    },
+    {
+     "name": "Mistral Large（24.02）",
+     "date": "2024-02-26",
+     "check": "search",
+     "changed": [
+      "最上位モデル Mistral Large と Mistral Small を発表した",
+      "英・仏・伊・独・西の5言語で出力でき、コーディングにも対応"
+     ],
+     "can_now": [
+      "La Plateforme と Azure 経由で使える（記載は未確認）"
+     ],
+     "edge": [],
+     "limits": [
+      "重みは非公開"
+     ],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/mistral-large/"
+     ],
+     "conflict": "",
+     "one": "最初の Large。Small と同時発表。非公開重み。"
+    },
+    {
+     "name": "Mixtral 8x7B",
+     "date": "2023-12-11",
+     "check": "search",
+     "changed": [
+      "8エキスパートの MoE（総46.7B）を Apache 2.0 で公開した"
+     ],
+     "can_now": [
+      "Mistral は、ほとんどの指標で Llama 2 70B と GPT-3.5 を上回ると主張した"
+     ],
+     "edge": [
+      {
+       "text": "Mistral は、ほとんどの指標で LLaMA 70B と GPT-3.5 を上回ると主張した（2023年の自己申告）",
+       "by": "vendor",
+       "src": "https://mistral.ai/news/mixtral-of-experts/"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/mixtral-of-experts/",
+      "https://venturebeat.com/ai/mistral-shocks-ai-community-as-latest-open-source-model-eclipses-gpt-3-5-performance/"
+     ],
+     "conflict": "Wikipedia は 2023-12-09 に torrent で出し、2日後に Hugging Face とブログで公開したと記す。",
+     "one": "オープンな MoE（総46.7B）。Apache 2.0。"
+    },
+    {
+     "name": "Mistral 7B",
+     "date": "2023-09-27",
+     "check": "search",
+     "changed": [
+      "最初の LLM を Apache 2.0 で無償公開した（7.3B）"
+     ],
+     "can_now": [
+      "基本版と指示版を公開した（指示版にガードレールなし）"
+     ],
+     "edge": [
+      {
+       "text": "Mistral は、試した全ての指標で Llama 2 13B を上回り、多くで Llama 34B に並ぶと主張した",
+       "by": "vendor",
+       "src": "https://mistral.ai/news/announcing-mistral-7b/"
+      }
+     ],
+     "limits": [],
+     "price": "",
+     "src": [
+      "https://en.wikipedia.org/wiki/Mistral_AI",
+      "https://mistral.ai/news/announcing-mistral-7b/",
+      "https://techcrunch.com/2023/09/27/mistral-ai-makes-its-first-large-language-model-free-for-everyone/"
+     ],
+     "conflict": "",
+     "one": "最初の公開モデル。7B で Apache 2.0。"
     }
    ]
   }
@@ -648,6 +3331,22 @@
   "Gemini 4 Argon の一般提供日（2026-10-13）：Google の続報の存在は検索で確かめたが本文は開いていない。",
   "Anthropic の Sonnet 5.6・Opus 5.6（2M コンテキスト）を準備中とする報道（KuCoin）は未発表の話で、確かめていない。",
   "Muse Glimmer（30B、Apache 2.0 の重み公開、2026-08-10 とされる）と Muse Spark 1.1（2026-07-09、公式ページで確認）は、直近の版から外したため詳しく載せていない。",
-  "macrumors.com、community.openai.com、techcrunch.com などはこの環境のネットワーク設定で開けず、検索結果の要約で確かめた。"
+  "macrumors.com、community.openai.com、techcrunch.com などはこの環境のネットワーク設定で開けず、検索結果の要約で確かめた。",
+  "OpenAI：GPT-5.3-Codex（2026-02-05、Wikipedia の検索要約のみ）・GPT-5.1-Codex-Max（2025-11-19）・GPT-5.4 mini/nano（2026-03-17）は系統の主要な版として入れていない。GPT-5.5 Instant（2026-05-05）も別枠。",
+  "Anthropic：Claude Mythos Preview（2026-04-07）、Claude Sonnet 4.6（2026-02-17）、Claude Opus 4.1（2025-08-05）、Claude 2.1（2023-11-21）、Claude 3.5 Sonnet（2024-10-22の更新）と3.5 Haiku は図の簡潔さのため入れていない。Mythos Preview と Sonnet 4.6 の公式ページは開いていない。",
+  "Anthropic：Claude 1 の公式ページには版名がなく、「Claude 1」は Wikipedia 側の呼び名。Claude 3 Haiku の提供日（2024-03-13）は Wikipedia のみで、公式ページでは確認していない。",
+  "Google：Bard の一般公開（2023-03-21 ごろ）は公式で確かめられなかった。入れたのは公式ブログの発表日（2023-02-06）。",
+  "Google：Gemini 3.5 Pro は2026-07-21の公式ブログの時点で未公開（提携先で試験中）。その後の公開は確かめていない。Gemini 3.7 Flash（2026-08-13）・Gemini 3 Deep Think（2025-12-03）・Gemini 2.5 Flash・Gemini 1.5 Flash は入れていない。",
+  "Google：ai.google.dev と deepmind.google は本環境から開けず、モデルカードと API の更新履歴は確認していない。公式ブログ（blog.google）で確かめた。",
+  "Meta：research.meta.ai・developer.meta.com・about.fb.com が開けず、Muse Spark 1.2 は公式ブログでなく検索結果の要約と The Batch で確かめた（check は search）。Muse Spark 1.3（2026-09-02）は既存側にある。",
+  "Meta：Llama 3.3（2024-12-07）は Wikipedia のみで、公式発表は開けていないため入れていない。Llama 4 の後、Muse Spark（2026-04-08）までの間の版（Llama 4.x など）は確かめていない。Behemoth の取り扱い（取りやめかどうか）は確認できなかった。",
+  "OpenAI：GPT-5.6 の限定公開（2026-06-26）は Wikipedia のみの記述で、公式ページは2026-07-09を発表・提供開始とする。",
+  "公式サイト（x.ai・docs.x.ai・api-docs.deepseek.com・qwen.ai・mistral.ai・huggingface.co・Reuters・TechCrunch 等）にはこの環境のネットワーク制限で接続できず、全て check=search（Wikipedia 本文と検索結果の要約）。src の公式 URL は Wikipedia や検索結果が引いたもので、本文は開いていない。",
+  "Qwen2・Qwen2.5・Qwen3.6 は月までしか確かめられず date を YYYY-MM とした。Qwen3.7-Max/Plus の日付は報道記事の日付で、公式発表日は未確認。",
+  "Grok 4.5〜4.7 の Artificial Analysis 指数（38.8／44.3／46.3）は第三者サイトの引用で、一次ページ未確認のため edge には入れていない（4.6 の limits のみ）。",
+  "DeepSeek V4 の API 料金は第三者サイトで食い違い、公式価格表で未確認。V3.1 の『SWE-bench・Terminal-bench で40%超』は Wikipedia の記述のみ。",
+  "Mistral Large 2 の 123B・128k は Wikipedia 記載のみで一次確認できず。Medium 3 の料金・Large 2 の日付（24.11 版）も未確認。",
+  "Grok 3 の文脈長、Grok 4 の文脈長（256k とされる）、Grok 4.6 の公式発表本文、Qwen2.5 の 18T トークン・128K 文脈は確かめられず入れていない。",
+  "Mistral の Magistral 以外の中間版（Small 3.x、Devstral、Codestral、Pixtral など）は系統の主要版として入れていない。"
  ]
 }
