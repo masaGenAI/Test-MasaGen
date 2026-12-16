@@ -1426,6 +1426,17 @@ function McqView() {
       }
       return;
     }
+    if (jump && jump.tab === "dojo" && jump.dojoView === "mcq" && jump.quizSrc) {
+      // AI駆動開発 資料ライブラリから: その資料（複数可）を出典とする問題だけで開始
+      const want = new Set([].concat(jump.quizSrc));
+      const idx = MCQS.map((m, i) => i).filter((i) => MCQS[i] && MCQS[i].src && want.has(MCQS[i].src));
+      if (idx.length > 0) {
+        setCat(ALL); setDiff(0); setTermFilter(jump.quizLabel || "AI駆動開発 資料");
+        setOrder(applyOrder(idx));
+        setPos(0); setAnswers({}); setShowResult(false);
+      }
+      return;
+    }
     if (jump && jump.tab === "dojo" && jump.dojoView === "mcq" && jump.quizQuery) {
       const needle = jump.quizQuery.toLowerCase();
       const idx = MCQS.map((m, i) => i).filter((i) => {
@@ -1883,6 +1894,9 @@ function McqView() {
           <span style={{ color: shuffled[picked].i === m.a ? C.teal : C.wine, fontWeight: 700 }}>
             {shuffled[picked].i === m.a ? t(lang, "qz_correct") : t(lang, "qz_wrong")}
           </span>{dispExp}
+          {m.src && AIDD_LIB.items.some((d) => d.id === m.src) ? (() => { const d = AIDD_LIB.items.find((x) => x.id === m.src); return (
+            <div style={{ marginTop: 6 }}><a href={d.url} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11.5, color: C.gold }}>{lang === "en" ? "Source: " : "出典："}{(lang === "en" && d.titleEn) || d.title} ↗</a></div>
+          ); })() : null}
         </div>
       )}
       {picked !== null && (() => {
