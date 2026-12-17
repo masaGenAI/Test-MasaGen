@@ -24,7 +24,7 @@ import swdata  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGES = {"home", "market", "media", "accounts", "planx", "plans", "neta", "m1", "video", "pipeline", "tools", "connect", "muse", "gate", "quality", "sources", "rules",
-         "vision", "lines", "roadmap", "budget", "platform"}
+         "vision", "lines", "roadmap", "budget", "platform", "origins"}
 HUBS = {"megatech", "consulting", "sidework", "finance", "certification"}
 LINES = ["Media", "Publishing", "Digital Products", "AI Productivity", "Localization", "Research"]
 

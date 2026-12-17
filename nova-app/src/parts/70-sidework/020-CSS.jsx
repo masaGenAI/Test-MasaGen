@@ -689,6 +689,13 @@
 .sw-pt-th .q{font-size:14.5px;line-height:1.5}
 .sw-pt-th .tg{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;align-items:center}
 @media (max-width:900px){.sw-pt-step{grid-template-columns:26px minmax(0,1fr)}.sw-pt-step .bars{grid-column:2}.sw-pt-wk{grid-template-columns:70px minmax(0,1fr)}.sw-pt-wk>:last-child{grid-column:1/-1}.sw-pt-th label{grid-template-columns:18px minmax(0,1fr)}.sw-pt-th .tg{grid-column:2;justify-content:flex-start}}
+.sw-org-rows{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sw-org-rows>div{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr) minmax(0,1fr);gap:12px;padding:9px 14px;border-top:1px solid var(--line2);font-size:14.5px;line-height:1.75}
+.sw-org-rows.en>div{grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr)}
+.sw-org-rows>div:first-child{border-top:0}
+.sw-org-rows>.hd{background:#F5F7FB;font-size:12px;font-weight:800;color:var(--sub);line-height:1.4}
+.sw-org-ref{display:inline-block;font-size:11px;font-weight:800;color:var(--blue-d);background:var(--blue-soft);border-radius:5px;padding:0 5px;margin-left:6px;vertical-align:1px}
+@media (max-width:900px){.sw-org-rows>div,.sw-org-rows.en>div{grid-template-columns:1fr;gap:3px}.sw-org-rows>.hd{display:none}}
 `;
 
   // ---------- アイコン（線画） ----------
@@ -719,7 +726,7 @@
     { n: "TC", label: "事業構想", short: "構想", en: "The Chronicles", shortEn: "Vision", items: [["vision", "全体構想", "target", "Vision"], ["lines", "事業ライン", "flow", "Business lines"], ["roadmap", "ロードマップ", "market", "Roadmap"], ["budget", "ツール・費用", "tool", "Tools & budget"], ["platform", "共通AI基盤", "plug", "Shared AI platform"]] },
     { n: "01", label: "調べる", short: "調べる", en: "Research", shortEn: "Research", items: [["market", "市場", "market", "Markets"], ["media", "媒体", "media", "Platforms"], ["accounts", "参考アカウント", "users", "Reference accounts"]] },
     { n: "02", label: "企画する", short: "企画", en: "Plan", shortEn: "Plan", items: [["planx", "発信プラン", "target", "Publishing plan"], ["plans", "企画帳", "plan", "Episode plans"], ["neta", "ネタ帳", "bulb", "Idea bank"]] },
-    { n: "03", label: "作る", short: "作る", en: "Make", shortEn: "Make", items: [["m1", "第1か月の台本", "plan", "Month 1 scripts"], ["video", "AI動画の手順", "video", "AI video steps"], ["pipeline", "自動化", "flow", "Automation"], ["muse", "Museで回す", "flow", "Run it with Muse"], ["tools", "ツール比較", "tool", "Tool comparison"], ["connect", "MCP・連携", "plug", "MCP & integrations"]] },
+    { n: "03", label: "作る", short: "作る", en: "Make", shortEn: "Make", items: [["origins", "The Origins の台本", "plan", "The Origins scripts"], ["m1", "第1か月の台本", "plan", "Month 1 scripts"], ["video", "AI動画の手順", "video", "AI video steps"], ["pipeline", "自動化", "flow", "Automation"], ["muse", "Museで回す", "flow", "Run it with Muse"], ["tools", "ツール比較", "tool", "Tool comparison"], ["connect", "MCP・連携", "plug", "MCP & integrations"]] },
     { n: "04", label: "確かめる", short: "確かめる", en: "Check", shortEn: "Check", items: [["gate", "事実確認の関門", "shield", "Fact-check gate"], ["quality", "品質レポート", "check", "Quality report"], ["sources", "情報源", "book", "Sources"], ["rules", "規制・リスク", "scale", "Rules & risks"]] },
   ];
   const groupOf = (pg) => NAV.find((g) => g.items.some(([k]) => k === pg)) || NAV[0];
@@ -785,6 +792,8 @@
   // 事実の確認状況（調査時点の verified ＋ この端末で付けたチェック）
   const FACTS = [];
   ["wine", "history"].forEach((kind) => ((SW_DATA[kind] || {}).episodes || []).forEach((e) => (e.facts || []).forEach((f, j) => FACTS.push({ kind, key: `${kind}/${e.id}/${j}`, v: f.verified }))));
+  // The Origins の台本で新しく集めた事実（企画帳の事実を使う題材は上で数えている）
+  ((SW_DATA.origins || {}).themes || []).forEach((t) => (t.facts || []).forEach((f, j) => FACTS.push({ kind: "origins", key: `origins/${t.id}/${j}`, v: f.verified })));
 
   // 世界の市場：同じ市場の複数推計は1本の棒に「幅」として表す
   const GM = SW_DATA.global_markets || [];
@@ -2185,6 +2194,7 @@
   }
 
   // ----- 発信プラン（The Origins 版）。原稿は data/sidework/plan_tc.json、道具は data/sidework/plan_tc.py。旧プラン（PlanOld）は下に畳んで残す -----
+  const ORG_IDS = new Set(((SW_DATA.origins || {}).themes || []).map((t) => t.id));
   function PlanPage({ openEp, go }) {
     const [sig, setAll] = useFoldSig();
     const [s, put] = useTc();
@@ -2218,7 +2228,7 @@
           <div className="sw-card"><div className="sw-sm">{tx("1〜2月に作るテーマ", "Themes in Jan–Feb")}</div><div className="sw-big">{need}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx(`テーマ・${need * ppt}投稿`, `themes · ${need * ppt} posts`)}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("1テーマの制作時間", "Time per theme")}</div><div className="sw-big">{mt[months[0]].min}<small style={{ fontSize: 14, margin: "0 6px" }}>→</small>{mt[months[1]].min}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("分", "min")}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("展開ゲート", "Expansion gate")}</div><div className="sw-big">{N.gate_themes}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("テーマ", "themes")}</small></div><div className="sw-sm">{tx(`週${N.after_per_week}本を続けると ${md(gateWeek.date)} の週に累計${gateWeek.cum}（仮）`, `At ${N.after_per_week}/week: reached the week of ${md(gateWeek.date)} (${gateWeek.cum} total, assumed)`)}</div></div>
-          <div className="sw-card"><div className="sw-sm">{tx("選んだ題材", "Themes picked")}</div><div className="sw-big" style={{ color: nPick >= need ? "var(--ok)" : "var(--warn)" }}>{nPick}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {need}</small></div><div className="sw-sm">{tx(`候補 ${N.themes.length}件から`, `from ${N.themes.length} candidates`)}</div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("選んだ題材", "Themes picked")}</div><div className="sw-big" style={{ color: nPick >= need ? "var(--ok)" : "var(--warn)" }}>{nPick}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {need}</small></div><div className="sw-sm">{tx(`候補 ${N.themes.length}件から・台本の下書き ${ORG_IDS.size}件`, `from ${N.themes.length} candidates · ${ORG_IDS.size} scripts drafted`)}</div></div>
         </div>
         <div className="sw-g sw-g2">
           <div className="sw-note info" style={{ margin: 0 }}><b>{tx("計画書に書いてあること", "From the plan")}</b>{N.fixed.map((x) => <div key={x}>・{x}</div>)}<div style={{ marginTop: 6 }}><button type="button" className="sw-mu-go" onClick={() => go("roadmap")}>{tx("ロードマップ", "Roadmap")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("lines")}>{tx("媒体・制作ツール", "Channels & tools")} →</button></div></div>
@@ -2298,6 +2308,7 @@
                     <span className="sw-chip">{CAT[t.cat]}</span>
                     {sugg[t.id] ? <span className="sw-pill" style={{ color: "var(--blue-d)", background: "var(--blue-soft)" }}>{tx(`${Number(sugg[t.id].slice(5, 7))}月の案`, `${MONTH_EN[Number(sugg[t.id].slice(5, 7)) - 1]} pick`)}</span> : null}
                     {t.alc ? <span className="sw-pill" style={{ color: "var(--wine)", background: "var(--wine-soft)" }} title={tx("各媒体の酒類の決まりを確かめてから出す", "Check each platform's alcohol rules first")}>{tx("酒", "Alcohol")}</span> : null}
+                    {ORG_IDS.has(t.id) ? <button type="button" className="sw-pill" style={{ color: "#fff", background: "var(--blue)", border: 0, cursor: "pointer", fontFamily: "inherit" }} onClick={(e) => { e.preventDefault(); go("origins"); }}>{tx("台本あり →", "Script →")}</button> : null}
                     {t.pre ? <span className="sw-pill" style={{ color: "var(--ok)", background: "var(--ok-soft)" }}>{tx("下調べ済み", "Pre-researched")}</span> : null}
                     {(t.pre || []).map((id) => <EpLink key={id} id={id} onOpen={openEp} />)}
                   </span>
@@ -2321,6 +2332,91 @@
           ) : null}
         </FoldSig.Provider>
         <p className="sw-sm" style={{ marginTop: 10 }}>{N.note}</p>
+      </div>
+    );
+  }
+
+  // ---------- 03 作る：The Origins の台本（最初のテーマの下調べと、30〜60秒の日英台本の下書き） ----------
+  // 原稿は data/sidework/origins.json、道具は data/sidework/origins.py。事実の形は企画帳と同じ（verified・v.verdict）。
+  // 企画帳に企画がある題材（ep）は、企画帳の事実をそのまま使う（原文で確かめた印も企画帳と同じキー）。
+  const ORG = SW_DATA.origins || null;
+  const orgFacts = (t) => t.ep ? ((EPS.find((e) => e.id === t.ep) || {}).facts || []).map((f, j) => ({ ...f, key: `${(EPS.find((e) => e.id === t.ep) || {}).kind}/${t.ep}/${j}` })) : (t.facts || []).map((f, j) => ({ ...f, key: `origins/${t.id}/${j}` }));
+  const orgText = (rows) => rows.map((r) => r.line).join("\n");
+  function OriginsPage({ checked, toggle, openEp, go }) {
+    const [sig, setAll] = useFoldSig();
+    const N = SW_DATA.plan_tc || null;
+    const [mon, setMon] = useState("all");
+    if (!ORG || !N) return <div><Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("台本のデータがありません。", "No script data.")} /></div>;
+    const CAT = Object.fromEntries(N.cats);
+    const TH = Object.fromEntries(N.themes.map((t) => [t.id, t]));
+    const order = []; Object.entries(N.starter).forEach(([m, ids]) => ids.forEach((id, i) => order.push([id, m, i + 1])));
+    const byId = Object.fromEntries(ORG.themes.map((t) => [t.id, t]));
+    const rows = order.filter(([id, m]) => byId[id] && (mon === "all" || m === mon)).map(([id, m, i]) => ({ t: byId[id], m, i }));
+    const extra = ORG.themes.filter((t) => !order.some(([id]) => id === t.id));
+    const allF = ORG.themes.flatMap((t) => orgFacts(t));
+    const okN = allF.filter((f) => f.verified || checked[f.key]).length;
+    const mLabel = (m) => tx(`${Number(m.slice(5, 7))}月`, MONTH_EN[Number(m.slice(5, 7)) - 1]);
+    const refs = (fs) => (fs || []).length ? <span className="sw-org-ref">{fs.map((x) => x + 1).join("・")}</span> : null;
+    const card = ({ t, m, i }) => {
+      const facts = orgFacts(t);
+      const ok = facts.filter((f) => f.verified || checked[f.key]).length;
+      const chars = t.script_ja.reduce((a, r) => a + r.line.length, 0);
+      const words = t.script_en.reduce((a, r) => a + r.line.split(/\s+/).filter(Boolean).length, 0);
+      const weak = new Set(); facts.forEach((f, j) => { if (!(f.verified || checked[f.key])) weak.add(j); });
+      const p = TH[t.id] || {};
+      return (
+        <Fold key={t.id} id={"org:" + t.id} title={t.title_ja} meta={tx(`${m ? mLabel(m) + "の案" + i + "・" : ""}事実 ${ok} / ${facts.length} 原文で確認・${chars}字`, `${m ? mLabel(m) + " #" + i + " · " : ""}facts ${ok} / ${facts.length} checked · ${words} words`)} def={false}>
+          <div className="sw-chips" style={{ marginBottom: 8 }}>
+            {p.cat ? <span className="sw-chip">{CAT[p.cat]}</span> : null}
+            {p.alc ? <span className="sw-pill" style={{ color: "var(--wine)", background: "var(--wine-soft)" }}>{tx("酒", "Alcohol")}</span> : null}
+            {t.ep ? <span className="sw-pill" style={{ color: "var(--ok)", background: "var(--ok-soft)" }}>{tx("企画帳の事実を使用", "Uses episode facts")}</span> : null}
+            {t.ep ? <EpLink id={t.ep} onOpen={openEp} /> : null}
+          </div>
+          <div className="sw-bighook" style={{ fontSize: 16 }}><span className="sw-sm" style={{ display: "block", fontWeight: 800 }}>{tx("答えを一言で", "The answer in a line")}</span>{t.answer}</div>
+          <div className="sw-sub-h">{tx("事実と出典", "Facts & sources")}<span className="sw-sm" style={{ fontWeight: 600, marginLeft: 8 }}>{tx(`原文で確認 ${ok} / ${facts.length}`, `Checked ${ok} / ${facts.length}`)}</span></div>
+          <div className="sw-bar" style={{ marginBottom: 4 }}><i style={{ width: `${facts.length ? ok / facts.length * 100 : 0}%` }} /></div>
+          {facts.map((f, j) => (
+            <label key={j} className="sw-fact" style={f.verified ? { cursor: "default" } : null}>
+              <input type="checkbox" checked={!!(f.verified || checked[f.key])} disabled={!!f.verified} onChange={() => toggle(f.key)} aria-label={tx("原文で確認した", "Checked in the original")} />
+              <span><b className="sw-fnum">{j + 1}</b><TierTag t={f.tier} />{f.t}
+                <span className="sw-sm" style={{ display: "block" }}>{f.src} <Ext url={f.url}>{tx("開く", "Open")}</Ext><Badge v={!!(f.verified || checked[f.key])} /><VTag v={f.v} />{f.t_old ? <span className="sw-up warn" title={tx(`直す前：${f.t_old}`, `Before: ${f.t_old}`)}>{tx("照合で文面を修正", "Wording fixed in check")}</span> : null}{f.src_old ? <span className="sw-up" title={tx(`付け替える前：${f.src_old}`, `Before: ${f.src_old}`)}>{tx("出典を付け替え", "Source replaced")}</span> : null}</span>
+                {f.v && (f.v.quote || []).length ? (Array.isArray(f.v.quote) ? f.v.quote : [f.v.quote]).map((q, k) => <span key={k} className="sw-vq" style={{ display: "block" }}>{q}</span>) : null}
+              </span>
+            </label>
+          ))}
+          {(t.disputed || []).length ? <div className="sw-note warn" style={{ marginTop: 10 }}><b>{tx("諸説・伝説として扱う点", "Treat as disputed or legend")}</b>{t.disputed.map((x, k) => <div key={k}>・{x}</div>)}</div> : null}
+          <div className="sw-sub-h" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}><span>{tx(`台本（日本語）　${chars}字・約${Math.round(chars / 5)}秒`, `Script (Japanese) — ${chars} chars · ≈${Math.round(chars / 5)} s`)}</span><M1Copy text={orgText(t.script_ja)} /></div>
+          <div className="sw-org-rows">
+            <div className="hd"><span>{tx("ナレーション", "Narration")}</span><span>{tx("テロップ", "On-screen text")}</span><span>{tx("画", "Visual")}</span></div>
+            {t.script_ja.map((r, k) => <div key={k}><span>{r.line}{refs(r.facts)}{(r.facts || []).some((x) => weak.has(x)) ? <span className="sw-up warn" title={tx("この行の根拠に、原文でまだ確かめていない事実がある", "A fact behind this line is not yet checked in the original")}>{tx("要原文確認", "Check original")}</span> : null}</span><span style={{ fontWeight: 700 }}>{r.telop}</span><span className="sw-sm">{r.visual}</span></div>)}
+          </div>
+          <div className="sw-sub-h" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}><span>{tx(`台本（英語）　${words}語`, `Script (English) — ${words} words`)}　<span style={{ fontWeight: 600 }}>{t.title_en}</span></span><M1Copy text={orgText(t.script_en)} /></div>
+          <div className="sw-org-rows en">
+            <div className="hd"><span>Narration</span><span>On-screen text</span></div>
+            {t.script_en.map((r, k) => <div key={k}><span>{r.line}{refs(r.facts)}</span><span style={{ fontWeight: 700 }}>{r.telop}</span></div>)}
+          </div>
+          {t.caution ? <div className="sw-note info" style={{ marginTop: 10 }}><b>{tx("公開前の注意　", "Before publishing: ")}</b>{t.caution}</div> : null}
+          {(t.unverified || []).length ? <div className="sw-sm" style={{ marginTop: 8 }}><b style={{ color: "var(--ink2)" }}>{tx("確かめきれなかった点", "Not confirmed")}</b>{t.unverified.map((x, k) => <div key={k}>・{x}</div>)}</div> : null}
+          {t.audit ? <div className="sw-sm" style={{ marginTop: 6 }}><b style={{ color: "var(--ink2)" }}>{tx("台本の監査　", "Script audit: ")}</b>{t.audit}</div> : null}
+        </Fold>
+      );
+    };
+    return (
+      <div>
+        <Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("発信プランの最初のテーマについて、出典を集めて事実を照合し、30〜60秒の日本語・英語の台本を下書きしたものです。原文で確かめていない事実が残る行には「要原文確認」と出ます。公開の前に、事実確認の関門を通してください。", "Sourced facts and 30–60 second Japanese and English script drafts for the first themes in the publishing plan. Lines resting on facts not yet checked in the original are flagged. Pass the fact-check gate before publishing.")} right={<span className="sw-sm">{tx(`${ORG.as_of} 時点`, `As of ${ORG.as_of}`)}</span>} />
+        <TcJaOnly />
+        <div className="sw-g sw-g4">
+          <div className="sw-card"><div className="sw-sm">{tx("下書きがある題材", "Themes drafted")}</div><div className="sw-big">{ORG.themes.length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {order.length}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("事実", "Facts")}</div><div className="sw-big">{allF.length}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("件", "")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("原文で確認した事実", "Checked in the original")}</div><div className="sw-big" style={{ color: "var(--ok)" }}>{okN}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {allF.length}</small></div><div className="sw-bar" style={{ marginTop: 8 }}><i style={{ width: `${allF.length ? okN / allF.length * 100 : 0}%` }} /></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("台本", "Scripts")}</div><div className="sw-big">{ORG.themes.length * 2}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("本（日・英）", "(JA + EN)")}</small></div></div>
+        </div>
+        <div className="sw-note warn sw-sec">{ORG.note}　<button type="button" className="sw-mu-go" onClick={() => go("gate")}>{tx("事実確認の関門", "Fact-check gate")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プラン", "Publishing plan")} →</button></div>
+        <div className="sw-epd-bar"><Seg value={mon} onChange={setMon} options={[["all", tx("すべて", "All")]].concat(Object.keys(N.starter).map((m) => [m, tx(`${mLabel(m)}の案`, mLabel(m))]))} /><FoldAll onSet={setAll} /></div>
+        <FoldSig.Provider value={sig}>
+          {rows.map(card)}
+          {mon === "all" && extra.length ? extra.map((t) => card({ t, m: "", i: 0 })) : null}
+        </FoldSig.Provider>
       </div>
     );
   }
@@ -3420,7 +3516,7 @@
     const [pg, setPg] = useState("home");
     const [focus, setFocus] = useState(null);
     // 開いている画面を URL に残す（#sidework/<画面>）
-    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "budget", "connect", "gate", "home", "lines", "m1", "market", "media", "muse", "neta", "pipeline", "plans", "planx", "platform", "quality", "roadmap", "rules", "sources", "tools", "video", "vision"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
+    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "budget", "connect", "gate", "home", "lines", "m1", "market", "origins", "media", "muse", "neta", "pipeline", "plans", "planx", "platform", "quality", "roadmap", "rules", "sources", "tools", "video", "vision"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
     const [checked, setChecked] = useState(() => load(CHECK_KEY));
     const toggle = (k) => { const c = { ...checked }; if (c[k]) delete c[k]; else c[k] = 1; setChecked(c); save(CHECK_KEY, c); };
     const done = FACTS.filter((f) => f.v || checked[f.key]).length;
@@ -3476,6 +3572,7 @@
           {pg === "neta" && <Neta />}
           {pg === "planx" && <PlanPage go={go} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
           {pg === "m1" && <M1Page openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
+          {pg === "origins" && <OriginsPage checked={checked} toggle={toggle} go={go} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
           {pg === "video" && <Video />}
           {pg === "pipeline" && <Pipeline />}
           {pg === "tools" && <Tools />}

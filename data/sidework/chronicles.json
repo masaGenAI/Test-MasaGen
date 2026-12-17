@@ -1032,6 +1032,12 @@
    "d": "週ごとの本数、1テーマから4投稿を作る工程、題材の候補100件"
   },
   {
+   "plan": "Media › The Origins の台本",
+   "go": "origins",
+   "t": "The Origins の台本",
+   "d": "最初の22テーマの出典つきの事実と、30〜60秒の日英台本の下書き"
+  },
+  {
    "plan": "Media › The Origins",
    "go": "plans",
    "t": "企画帳・ネタ帳",

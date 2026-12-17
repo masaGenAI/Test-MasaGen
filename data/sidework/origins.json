@@ -1,0 +1,4997 @@
+{
+ "as_of": "2026-12-18",
+ "note": "下書きです。事実は、調べ役が出典を集め、別の担当が出典を開き直して照合しました。「原文で一致」と出ていない事実は、まだ本文で確かめられていません。台本は、照合した事実の範囲に収まるよう監査してあります。公開の前に、残りの事実を原文で確かめ、事実確認の関門を通してください。",
+ "themes": [
+  {
+   "id": "o001",
+   "q": "寿司はどこで生まれ、いつ握りの形になったのか",
+   "title_ja": "寿司の「握り」はいつ生まれた？",
+   "title_en": "When did sushi become the nigiri we know?",
+   "answer": "原型は東南アジアの魚の保存食。握りは江戸で19世紀初めに広まった（考案者は諸説）。",
+   "facts": [
+    {
+     "t": "寿司の原型であるなれ寿司は、淡水魚を保存するため東南アジアで生まれたとされる。",
+     "src": "Wikipedia 'Sushi'",
+     "url": "https://en.wikipedia.org/wiki/Sushi",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "originated in Southeast Asia, where it was made to preserve freshwater fish"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Sushi",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "なれ寿司に似た食品への最初の言及は、4世紀とされる中国の辞書にある。",
+     "src": "Wikipedia 'Sushi'",
+     "url": "https://en.wikipedia.org/wiki/Sushi",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a Chinese dictionary thought to be from the fourth century"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Sushi",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "江戸では、箱に飯を押し込む押し寿司の作り方が、19世紀初めから手で握る握り寿司に置き換わった。",
+     "src": "nippon.com 'When Sushi Became a New Fast Food in Edo'",
+     "url": "https://www.nippon.com/en/japan-topics/g00962/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "replaced in Edo by nigirizushi"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/g00962/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "花屋与兵衛は、屋台のあと1824年に両国で本格的な店を開いたとされる。",
+     "src": "nippon.com 'When Sushi Became a New Fast Food in Edo'",
+     "url": "https://www.nippon.com/en/japan-topics/g00962/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "he opened a full-fledged shop in 1824 in Ryōgoku"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/g00962/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "握り寿司の起源として、花屋与兵衛が考案または完成させたという話が広く語られる。",
+     "src": "Wikipedia 'Sushi'",
+     "url": "https://en.wikipedia.org/wiki/Sushi",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "One common story of the origin of nigirizushi is of the chef Hanaya Yohei"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Sushi",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "当時の握りのシャリは、今の握りの約3倍の大きさだった。",
+     "src": "Wikipedia 'Sushi'",
+     "url": "https://en.wikipedia.org/wiki/Sushi",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The sushi rice of this period was about three times the size of today's nigirizushi"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Sushi",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "握り以前の江戸の寿司は、四角い箱に酢飯を押し込み、具とふたをのせて押す形だった。",
+     "src": "nippon.com 'When Sushi Became a New Fast Food in Edo'",
+     "url": "https://www.nippon.com/en/japan-topics/g00962/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "pushing vinegared rice into a rectangular box"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/g00962/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "江戸の握り寿司には卵焼き、白魚、こはだ、あなごなどがあった（『守貞謾稿』の絵）。",
+     "src": "nippon.com 'When Sushi Became a New Fast Food in Edo'",
+     "url": "https://www.nippon.com/en/japan-topics/g00962/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "pictures of Edo nigirizushi include tamagoyaki (rolled omelet), shirauo (icefish)"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/g00962/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "握りの考案者を花屋与兵衛とするのは Wikipedia 'Sushi' が「one common story」と書く話で、店の場所も同記事は両国、Wikipedia 'Hanaya Yohei' は本所と書き食い違う。",
+    "『守貞謾稿』を引く nippon.com は握りを江戸で広まった形とし、Wikipedia 'Sushi' は広まった時期を1820年代か1830年代と幅を持たせる。"
+   ],
+   "script_ja": [
+    {
+     "line": "寿司の「握り」は、いつ生まれたのでしょう？",
+     "facts": [],
+     "telop": "握りの誕生は？",
+     "visual": "アニメ調の寿司カウンターと手元、上に大きな「？」"
+    },
+    {
+     "line": "寿司の原型は、東南アジアで淡水魚を保存するために生まれた、なれ寿司だと考えられています。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "原型は保存食",
+     "visual": "地図上で東南アジアから日本へ矢印が伸びる"
+    },
+    {
+     "line": "その後の江戸では、箱に詰めて押す寿司が、19世紀の初めに手で握る形へと置き換わりました。",
+     "facts": [
+      6,
+      2
+     ],
+     "telop": "江戸で握りへ",
+     "visual": "木の押し箱から、手で握る場面へ切り替わるアニメ"
+    },
+    {
+     "line": "考案者は、両国に店を開いた花屋与兵衛だという話が広く語られます。ただし、はっきりしたことは諸説あります。",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "考案者は諸説",
+     "visual": "年表に「1824」の文字と両国の町並み"
+    },
+    {
+     "line": "当時のシャリは、今の約3倍の大きさでした。",
+     "facts": [
+      5
+     ],
+     "telop": "シャリは今の3倍",
+     "visual": "大きな握りと今の握りを並べて比べる手元"
+    },
+    {
+     "line": "ネタは卵焼きや白魚、こはだ、あなごなどが描かれています。",
+     "facts": [
+      7
+     ],
+     "telop": "江戸のネタ",
+     "visual": "江戸の絵巻風に並ぶ握りの皿"
+    },
+    {
+     "line": "今の寿司は、保存食から江戸の握りまでの、長い旅の先にあります。",
+     "facts": [],
+     "telop": "長い旅の先",
+     "visual": "年表がゆっくり今へ伸びる"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Sushi's ancestor, narezushi, was a way to keep freshwater fish from spoiling, thought to have begun in Southeast Asia.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Sushi began as preserved fish"
+    },
+    {
+     "line": "Hand-pressed nigiri is much newer. In early nineteenth-century Edo, now Tokyo, it replaced the older style of pressing sushi in a box.",
+     "facts": [
+      6,
+      2
+     ],
+     "telop": "Edo: from box to hand"
+    },
+    {
+     "line": "A chef named Hanaya Yohei is often credited, and he opened a shop in 1824. But that is a popular story, and accounts differ.",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "The inventor? Accounts differ"
+    },
+    {
+     "line": "The rice ball was about three times bigger than today's. Toppings included egg omelet, icefish and conger eel.",
+     "facts": [
+      5,
+      7
+     ],
+     "telop": "Rice was 3x bigger"
+    },
+    {
+     "line": "So nigiri is a later chapter in a very long story.",
+     "facts": [],
+     "telop": "A long story"
+    }
+   ],
+   "caution": "考案者を花屋与兵衛と断定せず「語られる」にとどめる。生魚の食文化を単純化しない（発酵の保存食から始まる点を先に置く）。",
+   "unverified": [
+    "花屋与兵衛より前に握りを出した職人がいたかは、検索結果の要約にあるだけで本文では確かめていない。",
+    "1820年代か1830年代かの幅を、一次史料では確かめていない。",
+    "日本語の事典（日本大百科全書など）は kotobank.jp が確認ページ（ボット確認）を返し開けなかった。"
+   ],
+   "audit": "JA2行目：『ご飯に漬けて発酵』を削り、事実0の範囲（淡水魚の保存・東南アジア）に。EN1行目も同様に直した。"
+  },
+  {
+   "id": "o002",
+   "q": "カレーライスはどうやって日本の家庭料理になったのか",
+   "title_ja": "カレーはなぜ日本の家庭料理に？",
+   "title_en": "How did curry rice become a Japanese home dish?",
+   "answer": "1872年の料理書に載り、国産カレー粉と固形ルウで家庭に広まった。",
+   "facts": [
+    {
+     "t": "カレーは1872年（明治5年）に日本の料理書に初めて載ったとされる。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Curry first appeared in Japanese cookbooks in 1872"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1872年にカレーライスのレシピが日本の料理書に載り、1877年に東京の店がメニューに出した。",
+     "src": "NPR 'From India To North Korea, Via Japan'",
+     "url": "https://www.npr.org/sections/thesalt/2016/04/08/473376519/from-india-to-north-korea-via-japan-currys-global-journey",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the first karē raisu recipe was published in a Japanese cookbook"
+      ],
+      "url": "https://www.npr.org/sections/thesalt/2016/04/08/473376519/from-india-to-north-korea-via-japan-currys-global-journey",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "カレーはイギリス海軍がカレー粉とともに伝えた可能性が最も高いとされる。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "most likely having been introduced by the British Royal Navy with the spice mix called curry powder"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "明治のあいだ、民間ではカレーは洋食店で食べる金持ちの料理と見られていた。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "curry was still perceived in the private sector as a luxury cuisine for the wealthy"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1905年に国産のカレー粉が登場し、一般の人にも手が届く料理になった。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In 1905, the dish became affordable for the general population with the introduction of domestically produced curry powder"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "インスタントカレールウは、粉末が1945年、固形（ブロック）が1950年に初めて売られた。固形ルウの登場で、カレーは家庭で手軽に作れる料理として日本中に広まったと書かれている。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "t_old": "インスタントカレールウは、粉末が1945年、固形が1950年に初めて売られたと書かれている。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Instant curry roux was first sold in powder form in 1945",
+       "in block form in 1950",
+       "a dish that could be easily prepared at home"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "本文の次の文（Bell Shokuhin の固形ルウで家庭料理として広まった）まで含めて確認。台本の『家で作る料理に』を支えるため t_fixed に取り込んだ。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1963年にハウス食品が『バーモントカレー』を出し、甘口が子どもの好物にもつながった。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "House Foods introduced \"Vermont Curry\""
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1877年には、東京の洋食店 精養軒のメニューにカレーが載っていた。",
+     "src": "Wikipedia 'Japanese curry'",
+     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "By 1877, curry appeared on the menu of Seiyoken"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "海軍が広めた説に対し、Wikipedia 'Japanese curry' は軍の研究者の高森直史氏が、海軍で一般的になったのは1920年代で、軍から民間ではなく民間から軍へ入ったと述べると紹介している。",
+    "導入の経路はイギリス海軍のほか、陸軍士官学校の食堂の献立（1873年）にもカレーライスがあったと同記事が書く。"
+   ],
+   "script_ja": [
+    {
+     "line": "カレーライスは、どうやって日本の家庭の定番になったのでしょう？",
+     "facts": [],
+     "telop": "カレーは家庭の定番に",
+     "visual": "湯気の立つカレー皿と食卓のアニメ"
+    },
+    {
+     "line": "日本の料理書に初めて載ったのは、1872年。明治のはじめです。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "1872年の料理書",
+     "visual": "古い料理書のページと年表「1872」"
+    },
+    {
+     "line": "イギリス海軍がカレー粉とともに伝えた可能性が最も高いとされます。ただし、はっきりとは決まっておらず、諸説あります。",
+     "facts": [
+      2
+     ],
+     "telop": "伝来は諸説",
+     "visual": "船と地図、インドから日本への矢印"
+    },
+    {
+     "line": "当時は洋食店で食べる、お金持ちの料理でした。",
+     "facts": [
+      3
+     ],
+     "telop": "最初は高級料理",
+     "visual": "レトロな洋食店の窓越しの様子"
+    },
+    {
+     "line": "変わったのは1905年。国産のカレー粉が登場して、手が届く料理になります。",
+     "facts": [
+      4
+     ],
+     "telop": "1905 国産カレー粉",
+     "visual": "缶入りカレー粉と年表"
+    },
+    {
+     "line": "固形のルウが登場したのは1950年。カレーは家で手軽に作れる料理になっていきました。",
+     "facts": [
+      5
+     ],
+     "telop": "ルウで家庭へ",
+     "visual": "鍋にルウを溶かす手元"
+    },
+    {
+     "line": "1963年に出た甘口のバーモントカレーは、子どもの好物にもつながりました。",
+     "facts": [
+      6
+     ],
+     "telop": "甘口で子どもにも",
+     "visual": "食卓に並ぶ甘口のカレーと小さな子の手"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Curry rice feels like a Japanese staple. Yet it was most likely brought in by the British Royal Navy.",
+     "facts": [
+      2
+     ],
+     "telop": "Curry rice, from abroad"
+    },
+    {
+     "line": "The first recipes appear in Japanese cookbooks in 1872. It was likely brought by the British Royal Navy, though the route is debated.",
+     "facts": [
+      0,
+      1,
+      2
+     ],
+     "telop": "First recipes: 1872"
+    },
+    {
+     "line": "At first it was a luxury eaten in Western-style restaurants.",
+     "facts": [
+      3
+     ],
+     "telop": "At first: a luxury"
+    },
+    {
+     "line": "Domestic curry powder arrived in 1905. Block-shaped instant roux followed around 1950, so anyone could cook it at home.",
+     "facts": [
+      4,
+      5
+     ],
+     "telop": "1905 to instant roux"
+    },
+    {
+     "line": "In 1963 a mild, sweet roux made it a children's favorite.",
+     "facts": [
+      6
+     ],
+     "telop": "Mild roux, kid-friendly"
+    }
+   ],
+   "caution": "海軍説を断定しない（陸軍の記録や民間先行説がある）。主な根拠が Wikipedia（tier C）なので、公開前に公的資料か事典で補強したい。",
+   "unverified": [
+    "1872年の『西洋料理指南』『西洋料理通』の本文は未確認（検索結果の要約のみ）。",
+    "ルウの発売年（1945年・1950年）は Wikipedia のみで、独立した出典で確かめていない。",
+    "日本語の事典と農水省などの資料は開けなかった。"
+   ],
+   "audit": "JA3行目：『陸軍の食堂にあった記録』は事実リストの外なので削り、『可能性が最も高い』『はっきり決まっていない』にした。JA6行目：『決め手』を削り、事実5（t_fixed）の範囲に。EN1行目：『India by way of Britain』『miso soup』を削り、事実2の範囲に。"
+  },
+  {
+   "id": "o003",
+   "q": "ラーメンはいつ、どこから日本に来たのか",
+   "title_ja": "ラーメンはいつ日本に来た？",
+   "title_en": "When and where did ramen come to Japan?",
+   "answer": "中国の麺料理が19世紀後半に横浜などで広がり、1910年に浅草の来々軒が専門店の草分けになった。",
+   "facts": [
+    {
+     "t": "ラーメンは、中国の小麦麺のスープを日本向けに変えた料理である。",
+     "src": "Wikipedia 'Ramen'",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Ramen is a Japanese adaptation of Chinese wheat noodle soups"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Ramen",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ラーメンの祖先にあたる料理は、1880年代から日本の中国人社会にあった。",
+     "src": "Wikipedia 'Ramen'",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "dishes ancestral to ramen already existed in Japan within the Chinese community since the 1880s"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Ramen",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "日本人はこうした中国式の麺料理を、まとめて南京そばと呼んだ。",
+     "src": "Wikipedia 'Ramen'",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "collectively referred to as Nankin soba"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Ramen",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "最初の専門店は、1910年に東京の浅草で開いた来々軒だとされる。",
+     "src": "Wikipedia 'Ramen'",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "which opened in 1910 in Asakusa"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Ramen",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "来々軒は、日本で最も古いラーメン店とされる。",
+     "src": "nippon.com 'Ramen's Rise from Street Food to Global Phenomenon'",
+     "url": "https://www.nippon.com/en/japan-topics/c13801/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "considered to be Japan’s oldest Ramen shop"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/c13801/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "水戸光圀の麺の逸話があっても、中華麺が日本人に受け入れられ始めたのは明治に入ってからとされる。",
+     "src": "nippon.com 'The Rise of Ramen'",
+     "url": "https://www.nippon.com/en/views/b01707/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "it was not until the Meiji era (1868–1912) that they finally started to win over Japanese diners"
+      ],
+      "url": "https://www.nippon.com/en/views/b01707/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "光圀が食べた麺は、れんこんのでんぷんと小麦粉を混ぜたもので、かん水の中華麺とは違う。",
+     "src": "Wikipedia 'Ramen'",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a combination of starch made from lotus root and wheat flour"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Ramen",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "最も受け入れられた説は、福建・広東から来た移民の小麦麺料理から生まれたというもの。",
+     "src": "nippon.com 'Ramen's Rise from Street Food to Global Phenomenon'",
+     "url": "https://www.nippon.com/en/japan-topics/c13801/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "born from wheat-noodle dishes brought by immigrants to Japan from China’s Fujian and Guangdong provinces"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/c13801/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "水戸光圀（徳川光圀）が初めて食べたという話は、nippon.com と Wikipedia 'Ramen' が紹介するが、麺は今の中華麺と別物とされ、起源とは言い切れない。",
+    "History.com は、今のラーメンの形は1926年に札幌の中国料理店で王文彩が作ったとするが、Wikipedia 'Ramen' は来々軒（1910年）を最初の専門店とし、説が分かれる。",
+    "起源の年代は、nippon.com が20世紀初め、Wikipedia 'Ramen' が1880年代の前身と書き、幅がある。"
+   ],
+   "script_ja": [
+    {
+     "line": "ラーメンは、いつ、どこから日本に来たのでしょう？",
+     "facts": [],
+     "telop": "ラーメンはどこから？",
+     "visual": "丼から立つ湯気と大きな「？」"
+    },
+    {
+     "line": "もとは、中国の小麦の麺料理を日本向けに変えたものです。",
+     "facts": [
+      0
+     ],
+     "telop": "もとは中国の麺",
+     "visual": "中国から日本へ伸びる矢印の地図"
+    },
+    {
+     "line": "1880年代には、日本にいた中国の人たちの間に、前身の料理がありました。日本人は、それを南京そばと呼びました。",
+     "facts": [
+      1,
+      2
+     ],
+     "telop": "南京そば",
+     "visual": "横浜の港町風の街並みと提灯"
+    },
+    {
+     "line": "1910年、東京の浅草に開いた来々軒が、最初の専門店とされます。",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "1910年 来々軒",
+     "visual": "年表に「1910」と浅草の街並み"
+    },
+    {
+     "line": "水戸光圀が最初に食べたという話もありますが、れんこんのでんぷんを混ぜた別の麺でした。",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "光圀説は別物",
+     "visual": "時代劇風の屋敷と蓮根のイラスト"
+    },
+    {
+     "line": "起源は一つではなく、説が分かれています。",
+     "facts": [
+      7
+     ],
+     "telop": "起源は諸説",
+     "visual": "いくつもの矢印が一つの丼に集まる図"
+    },
+    {
+     "line": "日本のラーメンは、中国の麺を日本で育てた料理なんです。",
+     "facts": [
+      0,
+      7
+     ],
+     "telop": "中国の麺を日本で",
+     "visual": "丼の中で国旗を使わない地図が重なる"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Ramen is Japanese, but the idea came from Chinese wheat-noodle soups.",
+     "facts": [
+      0
+     ],
+     "telop": "Ramen: a Chinese root"
+    },
+    {
+     "line": "By the 1880s, ancestors of ramen existed among Chinese communities in Japan, and Japanese called them Nankin soba, or Nanjing noodles.",
+     "facts": [
+      1,
+      2
+     ],
+     "telop": "Called Nankin soba"
+    },
+    {
+     "line": "A shop called Rairaiken opened in Asakusa, Tokyo, in 1910. It is often called Japan's first specialized ramen shop.",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "Rairaiken, 1910"
+    },
+    {
+     "line": "A popular tale says the feudal lord Mitsukuni ate it first. But those noodles were a different kind, made with lotus root starch.",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "The Mitsukuni story"
+    },
+    {
+     "line": "The origin story is debated. What's clear is that ramen is Chinese noodles reshaped in Japan.",
+     "facts": [
+      0,
+      7
+     ],
+     "telop": "Chinese noodles, Japanized"
+    }
+   ],
+   "caution": "水戸光圀の逸話と来々軒説を並べ、断定を避ける。中華料理や中国の人々を単純化しない。名称「ラーメン」の由来は本調査では確かめていない。",
+   "unverified": [
+    "「ラーメン」という呼び名の起源（札幌・竹家食堂説など）は検索要約のみで確かめていない。",
+    "1884年函館新聞の「南京そば」広告は検索結果の要約のみ。",
+    "History.com の1926年説の根拠は、そのページ内で確かめていない。",
+    "日本語の事典は開けなかった。"
+   ],
+   "audit": "事実番号の補正のみ（JA5・EN4行目に事実5、JA7・EN5行目に事実0を追加、JA6行目は事実7）。文は直しなし。"
+  },
+  {
+   "id": "o004",
+   "q": "天ぷらはどこから来た料理なのか",
+   "title_ja": "天ぷらはどこから来た料理？",
+   "title_en": "Where does tempura come from?",
+   "answer": "16世紀末に長崎でポルトガル人宣教師から伝わった揚げ物が原型とされる（名前の由来は諸説）。",
+   "facts": [
+    {
+     "t": "衣をつけて揚げる技は、16世紀末ごろ長崎でポルトガルの宣教師から学んだとされる。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "acquired in Nagasaki from Portuguese missionaries"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ポルトガルの「ペイシーニョス・ダ・オルタ」（インゲン豆に衣をつけて揚げる料理）が日本の天ぷらの祖先とされる。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "t_old": "ポルトガルの「ペイシーニョス・ダ・オルタ」が日本の天ぷらの祖先とされる。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Portuguese ancestor of Japanese tempura",
+       "called peixinhos da horta , \"garden fishes\", which consists of green beans dipped in a batter and fried"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "元の quote は画像キャプション。インゲン豆の記述は同記事の語源の節にある。台本の『野菜の揚げ物』を支えるため t_fixed に取り込んだ。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "初期の衣は小麦粉・砂糖・酒を含む厚いもので、ラードで揚げ、たれなしで食べた。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "thick batter containing flour, sugar and sake, and then fried in lard"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "のちの東京湾岸では、衣は小麦粉・卵・水だけで、味をつけないものになった。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "tempura used only flour, eggs, and water as ingredients"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "江戸では夜になると、寿司や天ぷらの屋台が多く出ていた（『守貞謾稿』）。",
+     "src": "nippon.com 'When Sushi Became a New Fast Food in Edo'",
+     "url": "https://www.nippon.com/en/japan-topics/g00962/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "when night fell, stalls selling sushi and tempura were often thick on the ground"
+      ],
+      "url": "https://www.nippon.com/en/japan-topics/g00962/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "名前をラテン語の tempora（斎日）に由来するとする説がある。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The word \"tempura\" originates from the Latin word tempora"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "名前をポルトガル語の tempero（調味料）に由来するとする説もある。",
+     "src": "Wikipedia 'Tempura'",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Portuguese noun tempero, meaning a condiment or seasoning of any kind"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Tempura",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "名前の由来はラテン語 tempora 説とポルトガル語 tempero 説があり、Wikipedia 'Tempura' は両方を載せ、決着していない。",
+    "検索結果の辞書の要約では、ポルトガル伝来を裏づける同時代の文書は見つかっていないとの記述があり（本文は未確認）、伝来の経路自体も確定とは言えない。",
+    "天ぷらの語源には、ほかに寺院を意味する語の説もあると検索結果にあるが、本文は未確認。"
+   ],
+   "script_ja": [
+    {
+     "line": "天ぷらは、どこから来た料理でしょう？",
+     "facts": [],
+     "telop": "天ぷらの出身は？",
+     "visual": "揚げたての天ぷらと大きな「？」"
+    },
+    {
+     "line": "16世紀の終わりごろ、長崎でポルトガルの宣教師から、衣をつけて揚げる技を学んだとされます。",
+     "facts": [
+      0
+     ],
+     "telop": "長崎でポルトガルから",
+     "visual": "長崎の港町と帆船のアニメ"
+    },
+    {
+     "line": "原型は、ポルトガルの野菜の揚げ物、ペイシーニョス・ダ・オルタだとされます。",
+     "facts": [
+      1
+     ],
+     "telop": "原型はポルトガル料理",
+     "visual": "ポルトガル風のインゲン揚げの皿"
+    },
+    {
+     "line": "当時の衣は、小麦粉に砂糖と酒を混ぜた厚いもの。ラードで揚げ、たれなしで食べました。",
+     "facts": [
+      2
+     ],
+     "telop": "最初は厚い衣",
+     "visual": "厚い衣の揚げ物と鍋の手元"
+    },
+    {
+     "line": "のちに東京湾のあたりでは、小麦粉と卵と水だけの軽い衣になりました。",
+     "facts": [
+      3
+     ],
+     "telop": "軽い衣に",
+     "visual": "卵と小麦粉と水の道具の図"
+    },
+    {
+     "line": "夜の江戸では、寿司と並んで天ぷらの屋台が出ていたと伝わります。",
+     "facts": [
+      4
+     ],
+     "telop": "江戸の夜は屋台",
+     "visual": "夜の江戸の屋台のイラスト"
+    },
+    {
+     "line": "名前の由来は、ラテン語説とポルトガル語説があり、まだ決まっていません。",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "名前の由来は諸説",
+     "visual": "二つの吹き出しに単語が並ぶ図"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Tempura feels very Japanese. But its roots may lie in Portugal.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Tempura: from Portugal?"
+    },
+    {
+     "line": "Late in the sixteenth century, the batter-frying technique was learned in Nagasaki from Portuguese missionaries. The ancestor dish is thought to be fried green beans.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Learned in Nagasaki"
+    },
+    {
+     "line": "The early batter was thick, with flour, sugar and sake, and fried in lard. Later, around Tokyo Bay, it became a light mix of flour, egg and water.",
+     "facts": [
+      2,
+      3
+     ],
+     "telop": "Thick, then light"
+    },
+    {
+     "line": "In the evenings, tempura stalls stood alongside sushi stalls.",
+     "facts": [
+      4
+     ],
+     "telop": "Night stalls in Edo"
+    },
+    {
+     "line": "Even the name is debated: it may come from Latin tempora, fasting days, or from Portuguese tempero, seasoning.",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "Even the name is debated"
+    }
+   ],
+   "caution": "「日本料理ではない」と単純化しない。日本で作り変えられた点を中心に置く。",
+   "unverified": [
+    "ポルトガル伝来の同時代文書の有無は、検索結果の要約のみで本文は未確認。",
+    "江戸で天ぷらが広まった時期の年代は出典間で食い違うため、台本に入れていない。",
+    "日本語事典（kotobank）は開けなかった。",
+    "英語台本の『fried green beans』は Wikipedia 本文（peixinhos da horta の説明）に基づくが、この料理が天ぷらの祖先という点自体は同記事の記述のみ。"
+   ],
+   "audit": "JA5行目・EN3行目：『江戸で』を事実3の『東京湾岸』に合わせた。EN1行目：『roots lie in Portugal』の断定を『may lie』にし、事実0・1を紐づけた。"
+  },
+  {
+   "id": "o018",
+   "q": "チョコレートはいつ飲み物から固形になったのか",
+   "title_ja": "チョコはいつ固形になった？",
+   "title_en": "When did chocolate go from a drink to a bar?",
+   "answer": "1828年の圧搾機で加工が変わり、1847年に英フライ社が食べる板チョコを作ったとされる（最初かは異論あり）",
+   "facts": [
+    {
+     "t": "古代メソアメリカでは、焙煎したカカオを砕いてペースト状にし、水や香辛料と混ぜて泡立つ飲み物にした。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "ground roasted cacao beans into a paste that they mixed with water, vanilla, chili peppers"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "チョコレートは1500年代に、おそらくスペインの修道士や征服者によってヨーロッパに入った。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "t_old": "チョコレートは1500年代にスペインの修道士や征服者を通じてヨーロッパに入った。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Chocolate arrived in Europe during the 1500s, likely brought by both Spanish friars and conquistadors"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。本文は「likely（おそらく）」",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "スペインは苦い飲み物に、さとうきびの砂糖とシナモンで甘みを足した。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Spanish sweetened the bitter drink with cane sugar and cinnamon"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1828年のカカオ圧搾機の発明まで、チョコレートは貴族の飲み物だった。圧搾機は焙煎豆からカカオバターを絞り、粉にできる乾いた塊を残した。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Chocolate remained an aristocratic nectar until the 1828 invention of the cocoa press"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "発明者は、ファン・ホーテン父子のどちらかとする記述が分かれる。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Attributed in varying accounts to either Dutch chemist Coenraad Johannes van Houten or his father"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1847年、イギリスのJ.S.フライ社が、カカオバター・ココア粉・砂糖から食べる板チョコを作った。",
+     "src": "The Sweet History of Chocolate（History.com）",
+     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In 1847, British chocolate company J.S. Fry & Sons created the first edible chocolate bar from cocoa butter, cocoa powder and sugar"
+      ],
+      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+      "note": "本文は「first」と書く。台本は異論ありと添える",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "フライ社の1847年の板チョコは「最初」と広く言われるが、イギリスやフランスにも似たチョコレート製品があったとされる。",
+     "src": "J. S. Fry & Sons（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+     "tier": "C",
+     "verified": true,
+     "t_old": "フライ社の1847年の板チョコは「最初」と広く言われるが、イギリスやフランスに似た製品が先にあったともされる。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "widely claimed to be the first of its kind, despite the existence of similar chocolate products in both Britain and France"
+      ],
+      "url": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。本文は「似た製品が英仏にもあった」と書くが、「先にあった」とは書かない",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "その製品は「食べるための美味しいチョコレート」を意味するフランス語の名で売られた。",
+     "src": "J. S. Fry & Sons（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "It was named Chocolat Délicieux à Manger."
+      ],
+      "url": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "1847年のフライ社を「世界初の板チョコ」とする説は、J. S. Fry & Sons（Wikipedia）によれば英仏に似た製品が先にあったとの指摘があり、断定できない。",
+    "Exploratorium の記事は、フライ社の食べるチョコの製造を1849年とするなど、年が資料で食い違う（検索結果の要約のみで確認）。",
+    "圧搾機の発明者は、息子のコーエンラート・ファン・ホーテンか父カスパルスかで記述が分かれる（History.com）。"
+   ],
+   "script_ja": [
+    {
+     "line": "チョコレートは、いつ飲み物から固形になったのでしょう。",
+     "facts": [],
+     "telop": "飲み物から固形へ",
+     "visual": "カップと板チョコが並ぶ"
+    },
+    {
+     "line": "もともとは、古代メソアメリカで、カカオを砕いて水と混ぜた泡立つ飲み物でした。",
+     "facts": [
+      0
+     ],
+     "telop": "最初は泡立つ飲み物",
+     "visual": "石の道具でカカオをすりつぶす手元"
+    },
+    {
+     "line": "1500年代にヨーロッパへ渡り、砂糖で甘くされて貴族の飲み物になります。",
+     "facts": [
+      1,
+      2,
+      3
+     ],
+     "telop": "砂糖で甘くなった",
+     "visual": "帆船と小さなカップ"
+    },
+    {
+     "line": "転機は1828年。カカオバターを絞る圧搾機の発明です。",
+     "facts": [
+      3
+     ],
+     "telop": "1828年 圧搾機",
+     "visual": "てこ式の圧搾機の断面図"
+    },
+    {
+     "line": "そして1847年、イギリスのフライ社が、食べるための板チョコを作りました。",
+     "facts": [
+      5
+     ],
+     "telop": "1847年 食べる板チョコ",
+     "visual": "年表の1847年が光り、型に流す手元"
+    },
+    {
+     "line": "ただし、似た製品は英仏にもあったともいわれ、「世界初」は断定できません。",
+     "facts": [
+      6
+     ],
+     "telop": "「世界初」には異論も",
+     "visual": "年表に「？」の吹き出し"
+    },
+    {
+     "line": "板チョコの材料には、圧搾で取り出すカカオバターが使われました。",
+     "facts": [
+      3,
+      5
+     ],
+     "telop": "材料はカカオバター",
+     "visual": "割れた板チョコのアップ"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "When did chocolate stop being a drink?",
+     "facts": [],
+     "telop": "Drink to bar"
+    },
+    {
+     "line": "For ancient Mesoamericans, it was a frothy drink made from ground cacao, mixed with water and spices.",
+     "facts": [
+      0
+     ],
+     "telop": "Frothy cacao drink"
+    },
+    {
+     "line": "It reached Europe in the 1500s, where the Spanish sweetened it with sugar and cinnamon.",
+     "facts": [
+      1,
+      2
+     ],
+     "telop": "Sweetened in Europe"
+    },
+    {
+     "line": "The turning point was the cocoa press of 1828, which squeezed out the cocoa butter.",
+     "facts": [
+      3
+     ],
+     "telop": "1828: the cocoa press"
+    },
+    {
+     "line": "In 1847, the British company J.S. Fry and Sons made an eating chocolate bar.",
+     "facts": [
+      5,
+      7
+     ],
+     "telop": "1847: Fry's bar"
+    },
+    {
+     "line": "It's often called the first, but similar chocolate products reportedly existed in Britain and France, so it's cautious to call it the very first.",
+     "facts": [
+      6
+     ],
+     "telop": "The first? Debated"
+    }
+   ],
+   "caution": "「世界初の板チョコ」は断定せず「広く言われる」「異論あり」と言う。ファン・ホーテンの人物は父子で記述が分かれるため、名前を出さないか両論を併記する。",
+   "unverified": [
+    "圧搾機の年を1826年・1828年とする資料があり、1828年はHistory.comのみで確認。独立した2つ目の出典は未取得",
+    "カドバリーの1849年の板チョコなど他社の動きは、検索結果の要約のみで本文未確認のため台本に使わなかった",
+    "固形チョコの前史（液状と固形の中間の製品）の詳細は未確認"
+   ],
+   "audit": "JA「英仏に先に」→「英仏にも」（本文は先後を書かない）。JA3行目にfact3を足し貴族の飲み物の根拠を付与。JA最終行の「変えたのはカカオバターの使い方」を断定しすぎとして、fact5の材料に合わせて書き直し。EN: 『historians stay cautious』→本文に無いので『it's cautious』に、similar chocolate productsに直す。"
+  },
+  {
+   "id": "o022",
+   "q": "インスタントラーメンはどうやって生まれたのか",
+   "title_ja": "インスタントラーメンはどう生まれた？",
+   "title_en": "How was instant ramen invented?",
+   "answer": "1958年に安藤百福が、油で揚げて乾かす方法で作った「チキンラーメン」が始まり。",
+   "facts": [
+    {
+     "t": "インスタントラーメンは1958年8月25日に、安藤百福の日清食品がチキンラーメンとして初めて売り出した。",
+     "src": "Wikipedia 'Instant noodle'",
+     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "first marketed on 25 August 1958 by Ando's company, Nissin"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "安藤は、闇市のラーメン屋台に長い行列ができるのを見たと、History.com は日清の説明として伝える。",
+     "src": "History.com 'Momofuku Ando creates the first mass-market instant ramen'",
+     "url": "https://www.history.com/this-day-in-history/august-25/first-instant-ramen-invented-momofuku-ando-1958",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Ando noticed long lines forming at the black-market ramen stalls"
+      ],
+      "url": "https://www.history.com/this-day-in-history/august-25/first-instant-ramen-invented-momofuku-ando-1958",
+      "note": "本文は「According the Nissin」と日清の説明として書く。台本は行列の話までに限った。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "揚げる発想は、妻の正子が作る天ぷらから得たと、nippon.com は書く。",
+     "src": "nippon.com 'Andō Momofuku'",
+     "url": "https://www.nippon.com/en/views/b07206/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Andō got the idea from his wife Masako’s tempura"
+      ],
+      "url": "https://www.nippon.com/en/views/b07206/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "熱い油が衣の水分を抜く様子から、揚げて乾かせば麺を長く保存できると気づいた。",
+     "src": "History.com 'Momofuku Ando creates the first mass-market instant ramen'",
+     "url": "https://www.history.com/this-day-in-history/august-25/first-instant-ramen-invented-momofuku-ando-1958",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the hot frying oil was drawing the moisture out of the flour coating"
+      ],
+      "url": "https://www.history.com/this-day-in-history/august-25/first-instant-ramen-invented-momofuku-ando-1958",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "チキンラーメンは1食35円だった。",
+     "src": "Wikipedia 'Instant noodle'",
+     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Each noodle block was pre-seasoned and sold for ¥35"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "当時、食料品店は生麺をその6分の1の値段で売っていた。",
+     "src": "Wikipedia 'Instant noodle'",
+     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Japanese grocery stores typically sold fresh noodles for one-sixth of their price"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "麺を波形に曲げる機械は、1953年に村田義男が発明していた。",
+     "src": "Wikipedia 'Instant noodle'",
+     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the process of mechanically curving noodles into a wavy shape had already been invented by Yoshio Murata in 1953"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "台湾の屏東の人が1956年に特許を出したという、別の起源の主張もある。",
+     "src": "Wikipedia 'Instant noodle'",
+     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "A separate claim of origin for instant noodles comes from Pingtung County in Taiwan"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "台湾・屏東の張國文が1956年に特許を出し、1961年に安藤へ譲ったとする主張が Wikipedia 'Instant noodle' にあるが、本調査では独立した出典で確かめていない。",
+    "揚げる着想は、nippon.com が妻の天ぷらとし、同記事は中国の伊麺が起源という説を否定的に書く。伊麺（Wikipedia 'Instant noodle'）が祖先とする見方もあり、見方が分かれる。"
+   ],
+   "script_ja": [
+    {
+     "line": "インスタントラーメンは、どうやって生まれたのでしょう？",
+     "facts": [],
+     "telop": "どうやって生まれた？",
+     "visual": "湯気の立つ即席麺の丼と大きな「？」"
+    },
+    {
+     "line": "1958年8月25日、日清食品が、チキンラーメンを初めて売り出しました。",
+     "facts": [
+      0
+     ],
+     "telop": "1958年 チキンラーメン",
+     "visual": "年表「1958」と袋麺の手元"
+    },
+    {
+     "line": "創業者の安藤百福は、闇市のラーメン屋台にできた長い行列に気づいたと、日清の説明として伝えられます。",
+     "facts": [
+      1
+     ],
+     "telop": "屋台の行列から",
+     "visual": "闇市風の屋台と行列のアニメ"
+    },
+    {
+     "line": "ヒントは、奥さんの天ぷら。油が衣の水分を抜く様子から、麺を揚げて乾かす方法を思いつきました。",
+     "facts": [
+      2,
+      3
+     ],
+     "telop": "ヒントは天ぷら",
+     "visual": "揚げ鍋の泡と麺の手元"
+    },
+    {
+     "line": "お値段は1食35円。当時の生麺の約6倍でした。",
+     "facts": [
+      4,
+      5
+     ],
+     "telop": "生麺の約6倍",
+     "visual": "小さな袋麺と値札のイラスト"
+    },
+    {
+     "line": "麺を波形にする機械は、5年前の1953年にすでにありました。",
+     "facts": [
+      6
+     ],
+     "telop": "波形の麺の技",
+     "visual": "波形の麺が整列する機械の図"
+    },
+    {
+     "line": "一つのひらめきと、積み重なった技の産物でした。",
+     "facts": [],
+     "telop": "ひらめきと技術",
+     "visual": "電球と麺の束"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Instant ramen as we know it first went on sale on August 25, 1958.",
+     "facts": [
+      0
+     ],
+     "telop": "Instant ramen: 1958"
+    },
+    {
+     "line": "The inventor, Momofuku Ando, reportedly noticed long lines at black-market ramen stalls.",
+     "facts": [
+      1
+     ],
+     "telop": "Lines at ramen stalls"
+    },
+    {
+     "line": "His clue was tempura. Frying drives water out of the batter, so he fried the noodles to dry and preserve them.",
+     "facts": [
+      2,
+      3
+     ],
+     "telop": "The clue: tempura"
+    },
+    {
+     "line": "It cost 35 yen, while fresh noodles typically sold for about one-sixth of that.",
+     "facts": [
+      4,
+      5
+     ],
+     "telop": "About 6x fresh noodles"
+    },
+    {
+     "line": "Even so, the idea built on earlier technology, like machines that curl noodles into waves.",
+     "facts": [
+      6
+     ],
+     "telop": "Built on earlier tech"
+    }
+   ],
+   "caution": "安藤個人を英雄化しすぎない（技術の積み重ねと台湾の起源の主張がある点を残す）。日清の説明に基づく逸話は「伝えられる」と言う。",
+   "unverified": [
+    "日清食品の公式の沿革は開けるホストの外で、確認できていない（History.com が日清の説明を引く）。",
+    "調理時間（2分か3分か）は出典で食い違い、台本に入れていない。",
+    "台湾側の特許の主張は独立した出典で確かめていない。",
+    "日本語の事典は開けなかった。"
+   ],
+   "audit": "JA2行目：『世界で初めて』を削除（本文は『初めて売り出した』まで）。JA3・EN2行目：『家で作れる麺を思い立った』を削除。JA5・EN4行目：『高級品』『1袋』を削り、1食35円と生麺の約6倍（6分の1）の事実に限った。EN1行目：『Japanese invention』の断定を削除（台湾の主張があるため）。"
+  },
+  {
+   "id": "o023",
+   "q": "コーヒーはどこで見つかり、どう世界に広がったのか",
+   "title_ja": "コーヒーはどこで見つかった？",
+   "title_en": "Where was coffee first found, and how did it spread?",
+   "answer": "野生種の原産はエチオピア。飲み物としての記録はイエメンが最古で、モカ港経由で世界へ広がった",
+   "facts": [
+    {
+     "t": "コーヒーノキの野生種の原産地はエチオピアで、飲み物としての起源はイエメンにある。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Wild coffee plants originated in Ethiopia, while the beverage itself has its roots in Yemen"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "コーヒーを飲んだ最も信頼できる記録はイエメンのスーフィー（イスラム神秘主義）の共同体のものである。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The earliest credible accounts of coffee drinking come from Yemen, where Sufi communities first cultivated the plant"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "本文の脚注（Hattox引用部）にある文",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "500年以上前、スーフィー（イスラム神秘主義）の修道者たちは、真夜中の祈りで眠気を払うためにコーヒーを使った。",
+     "src": "6 Ways Coffee Helped Transform the World（History.com）",
+     "url": "https://www.history.com/articles/coffee-history-facts",
+     "tier": "B",
+     "verified": true,
+     "t_old": "15世紀ごろ、スーフィーの修道者たちは夜の祈りで眠気を払うためにコーヒーを使った。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Arab Sufi monks used the beverage for a similar purpose that people drink it today",
+       "To reach divine consciousness in midnight prayers"
+      ],
+      "url": "https://www.history.com/articles/coffee-history-facts",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。本文は「More than five centuries ago」で、15世紀とは書かない（Wikipediaには15th centuryとあるが別出典）",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "コーヒーは15世紀末までにメッカやカイロへ広がった。",
+     "src": "Tracing Coffee's Travels From the East to the West（Smithsonian Magazine）",
+     "url": "https://www.smithsonianmag.com/smart-news/jerusalem-exhibit-traces-coffees-travels-180978286/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "reaching Mecca and Cairo by the end of the 15th century"
+      ],
+      "url": "https://www.smithsonianmag.com/smart-news/jerusalem-exhibit-traces-coffees-travels-180978286/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "17世紀末まで、イエメンのモカ港が世界のコーヒー輸出のほぼ唯一の窓口だった。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Up to the end of the 17th century, the Yemeni port of Mocha was the world’s sole gateway for coffee"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ヨーロッパには16世紀後半、地中海の交易路を通じてイタリアなどに入った。ヴェネツィアの商人が富裕層に紹介したのが大陸ヨーロッパへの導入とされる。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "coffee arrived in the second half of the 16th century through the commercial routes of the Mediterranean Sea",
+       "Venetian merchants introduced it to the wealthy in Venice"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "西ヨーロッパでは17世紀後半までにコーヒーハウスが各地にでき、オランダ・イギリス・ドイツで目立った。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Coffee houses were established in Western Europe by the late 17th century, especially in Holland, England, and Germany"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ヤギ飼いカルディの伝説では、ヤギが赤い実を食べて元気になったのを見て、実を試したとされる。ただしカルディという名は20世紀の後付けらしい。",
+     "src": "History of coffee（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the name Kaldi appears to be a later invention in the twentieth century",
+       "nibbled on the bright red berries"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "ヤギ飼いカルディの話は、History of coffee（Wikipedia）によれば最古の記述では名のない牧人で、カルディの名は20世紀に付いたらしい伝説である。",
+    "13世紀のスーフィー神秘家が鳥を見て実に気づいたという別の伝説もあり、いずれも史実としては確かめられていない（History of coffee, Wikipedia）。",
+    "ヨーロッパへの伝来は、16世紀後半（ヴェネツィア経由）とする記述と、17世紀とする記述（History.com）があり、年は資料で揺れる。"
+   ],
+   "script_ja": [
+    {
+     "line": "コーヒーは、いったいどこで見つかったのでしょう。",
+     "facts": [],
+     "telop": "コーヒーの故郷は？",
+     "visual": "世界地図の上にコーヒーの実のアイコンが浮かぶ"
+    },
+    {
+     "line": "野生のコーヒーノキの原産地は、エチオピアです。",
+     "facts": [
+      0
+     ],
+     "telop": "原産地はエチオピア",
+     "visual": "アフリカ東部が地図で光る"
+    },
+    {
+     "line": "でも、飲み物として確かな記録が残るのは、イエメンです。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "記録が古いのはイエメン",
+     "visual": "アラビア半島の南端にズームする"
+    },
+    {
+     "line": "500年以上前、修道者が夜の祈りの眠気ざましに飲んだといわれます。",
+     "facts": [
+      2
+     ],
+     "telop": "夜の祈りの眠気ざまし",
+     "visual": "ランプの下で湯気の立つ小さなカップ"
+    },
+    {
+     "line": "世界への出口は、モカ港。17世紀末まで、ほぼここだけでした。",
+     "facts": [
+      4
+     ],
+     "telop": "出口はモカ港",
+     "visual": "港から船が出ていくアニメ調の絵"
+    },
+    {
+     "line": "ヤギ飼いカルディの話は伝説で、名前は20世紀に付いたらしいといわれます。",
+     "facts": [
+      7
+     ],
+     "telop": "カルディは伝説",
+     "visual": "ヤギと赤い実のシルエットに「？」"
+    },
+    {
+     "line": "ヨーロッパへは、地中海の交易路を通じて入ったとされます。",
+     "facts": [
+      5
+     ],
+     "telop": "地中海を渡って欧州へ",
+     "visual": "地中海を渡る帆船の航路図"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Where did coffee come from?",
+     "facts": [],
+     "telop": "Where did coffee begin?"
+    },
+    {
+     "line": "Wild coffee plants originated in Ethiopia.",
+     "facts": [
+      0
+     ],
+     "telop": "Wild coffee: Ethiopia"
+    },
+    {
+     "line": "But the oldest reliable records of people drinking it come from Yemen.",
+     "facts": [
+      1
+     ],
+     "telop": "Earliest records: Yemen"
+    },
+    {
+     "line": "More than five centuries ago, Sufi monks used it to stay awake during night prayers.",
+     "facts": [
+      2
+     ],
+     "telop": "Sufi night prayers"
+    },
+    {
+     "line": "Until the end of the 1600s, the Yemeni port of Mocha was the world's sole gateway for coffee.",
+     "facts": [
+      4
+     ],
+     "telop": "The port of Mocha"
+    },
+    {
+     "line": "The story of Kaldi and his goats is a legend, and the name Kaldi seems to be a later invention.",
+     "facts": [
+      7
+     ],
+     "telop": "Kaldi: a legend"
+    },
+    {
+     "line": "Coffee reached Italy through Mediterranean trade routes in the second half of the 1500s.",
+     "facts": [
+      5
+     ],
+     "telop": "Into Italy"
+    }
+   ],
+   "caution": "カルディ伝説などは諸説として分け、史実のように断定しない。ヨーロッパ伝来の年は資料で揺れるため「16世紀後半〜17世紀」と幅を持たせる。",
+   "unverified": [
+    "日本大百科全書「コーヒー」の本文（kotobank）は本文が開けず、検索結果の要約のみ。『イエメンが種子の輸出を制限して独占を図った』点は未確認",
+    "スマソニアン記事にあるオスマン帝国のイエメン占領年（1436年）は通説と合わず、使わなかった",
+    "南米・東南アジアへの栽培の広がり（オランダ・フランス等）は出典を開けておらず、台本から外した"
+   ],
+   "audit": "JA3行目→「500年以上前」に直し（fact2は15世紀と書かない）。JA「有名」削除、カルディ行を「といわれます」に。JA欧州行は年を外し「とされます」に。EN: 「Arabian Peninsula」「the name stuck」「for centuries」「Europe's cafes」を削除（事実に無い）、Mocha・Kaldi・Italy行を事実の範囲に。"
+  },
+  {
+   "id": "o030",
+   "q": "シャンパンの泡はだれが「発明」したのか（ドン・ペリニヨンの伝説）",
+   "title_ja": "「星を飲んでいる」は本当に言ったのか",
+   "title_en": "Did Dom Pérignon really say 'I am drinking stars'?",
+   "answer": "発明者とも名言の主とも言い切れない。名言は19世紀後半の広告が最初とされる",
+   "ep": "w04",
+   "disputed": [
+    "「星を飲んでいる」の発言は、VinePair によれば19世紀後半の印刷広告が最初とされ、本人の言葉と言い切れない。",
+    "ペリニヨンを「シャンパーニュの発明者」とする話は、19世紀の修道院の貯蔵係ドン・グルサールが作ったとされ、日付は資料で一致しない（VinePair、France Today）。"
+   ],
+   "script_ja": [
+    {
+     "line": "「私は星を飲んでいる」。この名言、本当に17世紀の修道士の言葉でしょうか。",
+     "facts": [],
+     "telop": "星を飲む？",
+     "visual": "夜空と泡のイメージ（アニメ調の背景）"
+    },
+    {
+     "line": "ドン・ペリニヨンは1668年にオーヴィレール修道院へ移り、1715年に亡くなるまで貯蔵係を務めたとされます。",
+     "facts": [
+      0
+     ],
+     "telop": "1668〜1715年",
+     "visual": "年表と修道院の石造りの貯蔵庫"
+    },
+    {
+     "line": "当時、ボトルの中の泡は醸造家の悩みの種で、ペリニヨンは泡を避けようとしていたとされます。",
+     "facts": [
+      3,
+      5
+     ],
+     "telop": "泡は悩みの種",
+     "visual": "棚に並ぶ古い瓶の手元"
+    },
+    {
+     "line": "この名言が確認できる最初は、19世紀後半の印刷広告とされます。",
+     "facts": [
+      1
+     ],
+     "telop": "最初は広告？",
+     "visual": "古い広告のチラシ（文字のみ）"
+    },
+    {
+     "line": "「発明者」という話も、19世紀の修道院の貯蔵係が作ったと伝えられます。",
+     "facts": [
+      2
+     ],
+     "telop": "発明者は後の話",
+     "visual": "年表の19世紀に印"
+    },
+    {
+     "line": "ブランドとしてのドン・ペリニヨンは、1936年にモエ・エ・シャンドンが発売したとされます。",
+     "facts": [
+      4,
+      6
+     ],
+     "telop": "ブランドは1936年",
+     "visual": "年表の1936年に印"
+    },
+    {
+     "line": "有名な言葉ほど、あとから語られた物語かもしれません。",
+     "facts": [],
+     "telop": "物語かも",
+     "visual": "夜空に浮かぶ泡のモチーフ"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "\"I am drinking stars.\" The line is famous, but did a 17th-century monk really say it?",
+     "facts": [],
+     "telop": "Did he say it?"
+    },
+    {
+     "line": "Dom Pérignon is said to have moved to Hautvillers abbey in 1668 and served as its cellar master until he died in 1715.",
+     "facts": [
+      0
+     ],
+     "telop": "1668 to 1715"
+    },
+    {
+     "line": "Back then, bubbles in the bottle were a headache for winemakers, and he is said to have tried to avoid them.",
+     "facts": [
+      3,
+      5
+     ],
+     "telop": "Bubbles were a problem"
+    },
+    {
+     "line": "The earliest trace of the quote is said to be a printed ad from the late 1800s.",
+     "facts": [
+      1
+     ],
+     "telop": "First seen in an ad"
+    },
+    {
+     "line": "The tale that he invented champagne is also said to come from a 19th-century abbey cellar master.",
+     "facts": [
+      2
+     ],
+     "telop": "The 'inventor' story is later"
+    },
+    {
+     "line": "The brand Dom Pérignon was launched by Moët & Chandon in 1936, according to the sources.",
+     "facts": [
+      4,
+      6
+     ],
+     "telop": "Brand: 1936"
+    },
+    {
+     "line": "Famous words may be stories told later.",
+     "facts": [],
+     "telop": "A later story?"
+    }
+   ],
+   "caution": "名言と発明者説は伝説として扱い、断定しない。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
+   "unverified": [
+    "全事実が原文での照合前（verified が false）。台本は「とされる」「と伝えられる」で書いた。",
+    "発言の年（1693年・1697年など）は資料で不一致のため台本に出していない。"
+   ],
+   "audit": "英語2行目を、1668年の移籍も含め「is said to」で断定を避ける形に直した（事実0は未照合のため）。日本語は直しなし。"
+  },
+  {
+   "id": "o031",
+   "q": "ボジョレー・ヌーヴォーの解禁日はなぜ11月の第3木曜日なのか",
+   "title_ja": "解禁日はなぜ11月第3木曜日なのか",
+   "title_en": "Why is Beaujolais Nouveau released on the third Thursday of November?",
+   "answer": "1985年の政令で定められた。変更の理由は説が分かれる",
+   "ep": "w14",
+   "disputed": [
+    "解禁日改定の理由には、15日が土日だと運送業者が休むためという説と、出荷競争で未完成のワインが出回ったためという説があり、サントリーのFAQは開けず未確認。",
+    "Inter Beaujolais は、政令の目的を流通と販売を簡単にするためと説明し、運送の都合や出荷競争には触れていない。"
+   ],
+   "script_ja": [
+    {
+     "line": "ボジョレー・ヌーヴォーの解禁日は、なぜ11月の第3木曜日なのでしょう。",
+     "facts": [],
+     "telop": "なぜ第3木曜日？",
+     "visual": "カレンダーの11月（アニメ調）"
+    },
+    {
+     "line": "解禁日はもともと11月15日で、1985年から第3木曜日に改められました。",
+     "facts": [
+      0
+     ],
+     "telop": "11月15日から変更",
+     "visual": "カレンダーの日付が動く図"
+    },
+    {
+     "line": "生産者団体は、1985年のフランスの政令で定められたと記しています。",
+     "facts": [
+      4
+     ],
+     "telop": "1985年の政令",
+     "visual": "政令の書類（文字なし）"
+    },
+    {
+     "line": "同団体は、政令の目的を流通と販売を簡単にするためと説明しているとされます。",
+     "facts": [
+      5
+     ],
+     "telop": "目的は流通を簡単に",
+     "visual": "流通の流れを示す矢印の図"
+    },
+    {
+     "line": "改定の理由には、15日が土日だと運送業者が休むため、という説もあります。",
+     "facts": [
+      1
+     ],
+     "telop": "説1：運送の都合",
+     "visual": "週末のカレンダーと配送トラックの絵"
+    },
+    {
+     "line": "各社が出荷を競い、未完成のワインが出回ったため、という説もあります。資料によって説明が分かれています。",
+     "facts": [
+      1
+     ],
+     "telop": "説2：出荷競争",
+     "visual": "荷箱が並ぶ倉庫の絵"
+    },
+    {
+     "line": "日付ひとつにも、流通の事情が絡んでいたようです。",
+     "facts": [
+      1,
+      5
+     ],
+     "telop": "日付の裏の事情",
+     "visual": "カレンダーに印"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Why is Beaujolais Nouveau released on the third Thursday of November?",
+     "facts": [],
+     "telop": "Why Thursday?"
+    },
+    {
+     "line": "The date used to be November 15. From 1985 it was changed to the third Thursday.",
+     "facts": [
+      0
+     ],
+     "telop": "Nov 15 to 3rd Thursday"
+    },
+    {
+     "line": "The Beaujolais growers' body says a 1985 French decree set the date.",
+     "facts": [
+      4
+     ],
+     "telop": "1985 decree"
+    },
+    {
+     "line": "It describes the aim as making distribution and sales easier, as the page puts it.",
+     "facts": [
+      5
+     ],
+     "telop": "Aim: easier distribution"
+    },
+    {
+     "line": "One explanation is that on weekends, truckers were off. Another is that rivals raced to ship unfinished wine.",
+     "facts": [
+      1
+     ],
+     "telop": "Two explanations"
+    },
+    {
+     "line": "Sources differ, so we list both rather than pick one.",
+     "facts": [
+      1,
+      5
+     ],
+     "telop": "Sources differ"
+    }
+   ],
+   "caution": "改定の理由は資料で食い違うため断定しない。『高品質』『安いワイン』のどちらも言わない。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
+   "unverified": [
+    "サントリーFAQ（改定理由の2説）は開けなかったため、2説は原文で未照合。",
+    "政令の番号・日付と公的文書での照合は未了。",
+    "ブームの時期・輸入量のピーク（原文なし）は台本で使っていない。"
+   ],
+   "audit": "日本語4行目の主語を「同団体は」にして事実5の範囲に合わせた。6行目は「決め手はまだ…」の不自然な言い回しを、資料で食い違うと明示する文に直した。7行目（まとめ）は事実1・5に頼るため facts を付け、英語の最終行にも同じ番号を付けた。事実1は開けない出典のため2説は「という説」のまま。"
+  },
+  {
+   "id": "o032",
+   "q": "ボルドーの格付けはどうやって決まったのか",
+   "title_ja": "ボルドーの格付けは値段で決まった？",
+   "title_en": "How was the Bordeaux classification decided?",
+   "answer": "1855年のパリ万博に合わせ、仲買人が当時の価格にもとづいて作った格付けとされる",
+   "ep": "w07",
+   "disputed": [
+    "ナポレオン3世の求めによる、とは「よく説明される」話であり、経緯の細部は Wine Spectator の記述に頼っている。",
+    "カントメルルの追加の理由は、Decanter の注記（1856年に追加）と別のコラム（元の一覧に書き足し）で説明が分かれる。"
+   ],
+   "script_ja": [
+    {
+     "line": "ボルドーの有名な格付けは、何をもとに作られたのでしょう。",
+     "facts": [],
+     "telop": "何がもとに？",
+     "visual": "ワイン瓶と値札のシルエット"
+    },
+    {
+     "line": "1855年のパリ万博に合わせ、ナポレオン3世の求めによると、よく説明されます。",
+     "facts": [
+      0
+     ],
+     "telop": "1855年 パリ万博",
+     "visual": "年表の1855年に印"
+    },
+    {
+     "line": "1855年当初の第1級は4つ。ラフィット、ラトゥール、マルゴー、オー・ブリオンです。",
+     "facts": [
+      1
+     ],
+     "telop": "第1級は当初4つ",
+     "visual": "4つの枠が並ぶ図"
+    },
+    {
+     "line": "1973年にムートン・ロートシルトが昇格して、今は5つです。",
+     "facts": [
+      1
+     ],
+     "telop": "1973年 5つに",
+     "visual": "5つ目の枠が加わる図"
+    },
+    {
+     "line": "赤は当初58シャトーで、今は61シャトーと Wine Spectator は書きます。",
+     "facts": [
+      2
+     ],
+     "telop": "58から61へ",
+     "visual": "数字が増える図"
+    },
+    {
+     "line": "カントメルルは1856年に追加と注記する資料がありますが、追加の理由は資料で説明が分かれます。",
+     "facts": [
+      3
+     ],
+     "telop": "追加の理由は諸説",
+     "visual": "年表の1856年に印"
+    },
+    {
+     "line": "答えは価格。Decanter は、この格付けは価格にもとづき、その価格は品質と需要を映していたと説明します。",
+     "facts": [
+      0
+     ],
+     "telop": "価格がもと",
+     "visual": "古い台帳の手元（文字なし）"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "What was Bordeaux's famous classification based on?",
+     "facts": [],
+     "telop": "Based on what?"
+    },
+    {
+     "line": "It was made for the 1855 Paris Exposition, and is often explained as a request from Napoleon III.",
+     "facts": [
+      0
+     ],
+     "telop": "1855 Paris Expo"
+    },
+    {
+     "line": "The first-growth list originally had four: Lafite, Latour, Margaux and Haut-Brion.",
+     "facts": [
+      1
+     ],
+     "telop": "Four first growths"
+    },
+    {
+     "line": "In 1973, Mouton Rothschild was promoted, so there are five today.",
+     "facts": [
+      1
+     ],
+     "telop": "1973: five"
+    },
+    {
+     "line": "Wine Spectator says the red list started with 58 chateaux and now counts 61.",
+     "facts": [
+      2
+     ],
+     "telop": "58 to 61"
+    },
+    {
+     "line": "Cantemerle is noted as added in 1856, but sources differ on why.",
+     "facts": [
+      3
+     ],
+     "telop": "Why Cantemerle?"
+    },
+    {
+     "line": "The answer is price. Decanter says the ranking was based on price, which reflected each wine's quality and demand.",
+     "facts": [
+      0
+     ],
+     "telop": "Based on price"
+    }
+   ],
+   "caution": "1855年の等級が今の品質を表すとは言わない。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
+   "unverified": [
+    "全事実が原文での照合前または一部一致。",
+    "CIVB公式の1855ページは確認できず、二次資料のみ。",
+    "『当時の取引価格が基準』は Decanter の説明で、一次資料は未確認。"
+   ],
+   "audit": "事実0は「価格にもとづき、その価格が品質と需要を映していた」であり、「品質審査ではなく」「価格の記録」は範囲外のため、1行目を問いかけにし、7行目を Decanter の説明として事実0の範囲で書き直した（日英とも）。他の行は事実どおりで直しなし。"
+  },
+  {
+   "id": "o033",
+   "q": "日本のワイン造りはどう始まったのか",
+   "title_ja": "日本のワイン造りはどう始まったのか",
+   "title_en": "How did Japanese winemaking begin?",
+   "answer": "1877年、山梨の民間会社が2人をフランスへ送ったことが出発点とされる",
+   "ep": "w09",
+   "disputed": [
+    "「日本初」は定義（民間会社か、醸造そのものか）で変わるため、「日本初の民間ワイン会社とされる」と書く。",
+    "会社の解散は1886年、宮崎光太郎による再開は1888年とされるが、いずれも「とされる」の記述。"
+   ],
+   "script_ja": [
+    {
+     "line": "日本のワイン造りは、どう始まったのでしょう。",
+     "facts": [],
+     "telop": "始まりは？",
+     "visual": "山梨のぶどう畑の遠景（アニメ調）"
+    },
+    {
+     "line": "1877年、明治10年。大日本山梨葡萄酒会社が生まれました。日本初の民間ワイン会社とされます。",
+     "facts": [
+      0
+     ],
+     "telop": "1877年 会社誕生",
+     "visual": "年表の1877年に印"
+    },
+    {
+     "line": "会社は高野正誠さんと土屋龍憲さんを選び、同年10月に横浜港からフランス船で送ったとされます。",
+     "facts": [
+      1
+     ],
+     "telop": "2人をフランスへ",
+     "visual": "港と帆船の遠景"
+    },
+    {
+     "line": "目的は、1年でブドウ栽培と醸造の技術を学ぶことだったとされます。",
+     "facts": [
+      1
+     ],
+     "telop": "学ぶのは1年",
+     "visual": "ぶどうと樽の手元"
+    },
+    {
+     "line": "ところが帰国後、フランス流のワインは当時の日本人に受け入れられにくく、会社は1886年に解散したとされます。",
+     "facts": [
+      2
+     ],
+     "telop": "1886年 解散",
+     "visual": "年表の1886年に印"
+    },
+    {
+     "line": "それでも元株主の宮崎光太郎さんが設備を引き継ぎ、1888年に甲斐産ワイナリーを始めたとされます。",
+     "facts": [
+      3
+     ],
+     "telop": "1888年 再出発",
+     "visual": "年表の1888年に印"
+    },
+    {
+     "line": "解散した会社の設備が、次の事業につながったとされます。",
+     "facts": [
+      3
+     ],
+     "telop": "設備が次へ",
+     "visual": "醸造設備の手元"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "How did winemaking in Japan begin?",
+     "facts": [],
+     "telop": "How did it begin?"
+    },
+    {
+     "line": "In 1877, the Meiji era, a company in Yamanashi was founded. It is considered Japan's first private winery company.",
+     "facts": [
+      0
+     ],
+     "telop": "1877: a company is born"
+    },
+    {
+     "line": "It picked two men, Takano and Tsuchiya, and sent them to France by ship from Yokohama that October.",
+     "facts": [
+      1
+     ],
+     "telop": "Two men sent to France"
+    },
+    {
+     "line": "The goal is said to have been to learn grape growing and winemaking in one year.",
+     "facts": [
+      1
+     ],
+     "telop": "One year to learn"
+    },
+    {
+     "line": "But back home, French-style wine was hard for people in Japan to accept, and the company is said to have dissolved in 1886.",
+     "facts": [
+      2
+     ],
+     "telop": "1886: dissolved"
+    },
+    {
+     "line": "A former shareholder took over the equipment and began a winery in 1888, according to the sources.",
+     "facts": [
+      3
+     ],
+     "telop": "1888: a new start"
+    },
+    {
+     "line": "The dissolved company's equipment is said to have led to the next business.",
+     "facts": [
+      3
+     ],
+     "telop": "Equipment lived on"
+    }
+   ],
+   "caution": "「日本初」は定義で変わるため「日本初の民間ワイン会社とされる」と書く。人名表記（龍憲／竜憲）は資料で揺れる。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
+   "unverified": [
+    "全事実が原文での照合前（verified が false）。",
+    "出港日・船名・渡仏人数の資料間の差は確かめていない。"
+   ],
+   "audit": "未照合の事実1・3に頼る行（目的、設備の引き継ぎ）を「とされる」に直した。「失敗で終わった」は事実にない評価なので「解散した」に直した。英語は同様に直し、「hard to sell」は事実（受け入れられにくい）を超えるため「hard for people in Japan to accept」に直した。"
+  },
+  {
+   "id": "o039",
+   "q": "時計はいつから「1日24時間」を刻むようになったのか",
+   "title_ja": "時計はいつから1日24時間を刻むようになった？",
+   "title_en": "Why does a day have 24 hours?",
+   "answer": "古代エジプトの昼夜12分割が土台。等間隔の時間は約2400年前のバビロニア、24時間はヒッパルコスとされる（諸説）",
+   "facts": [
+    {
+     "t": "古代エジプトでは、ナイルの増水やシリウスの出現、夜空の12の星座の影響で、夜を12の等しい区間に分けた。",
+     "src": "Wikipedia「Hour」",
+     "url": "https://en.wikipedia.org/wiki/Hour",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Egyptians divided the night into 12 equal intervals"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "エジプトの時間は季節によって長さが変わる季節時間で、夏は冬より短かった。",
+     "src": "Wikipedia「Hour」",
+     "url": "https://en.wikipedia.org/wiki/Hour",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "These were seasonal hours, shorter in the summer than in the winter."
+      ],
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "季節によらず等しい長さの時間（等時間）で1日を測ることは、約2400年前のバビロニアで天文観測を比べるために初めて使われた。",
+     "src": "Wikipedia「Equinoctial hours」",
+     "url": "https://en.wikipedia.org/wiki/Equinoctial_hours",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "first used about 2,400 years ago in Babylonia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Equinoctial_hours",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "一方、バビロニア人は実際には1日を12（kaspu、二重時間）または60に分けていた。24等分は古代の著者の誤解に由来するという。",
+     "src": "Wikipedia「Hour」",
+     "url": "https://en.wikipedia.org/wiki/Hour",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "they divided the day into 12 parts (called kaspu or \"double hours\") or into 60 equal parts"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "note": "本文は『古代の著者の誤解』を等時間の呼び名の由来として述べる文脈。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "昼夜を合わせた1日（nychthemeron）を24時間に分けたのは、おそらくニカイアのヒッパルコスが最初である。",
+     "src": "Wikipedia「Hour」",
+     "url": "https://en.wikipedia.org/wiki/Hour",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "probably first divided into 24 hours by Hipparchus of Nicaea"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "紀元前1世紀のアテネの風の塔は、日時計と機械式の指示器で24時間の1日を示した。",
+     "src": "Wikipedia「Hour」",
+     "url": "https://en.wikipedia.org/wiki/Hour",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "tracked a 24-hour day using both sundials and mechanical hour indicators"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "現在の1時間は等時間であり、季節による伸び縮みを取り除いたものである。",
+     "src": "Wikipedia「Equinoctial hours」",
+     "url": "https://en.wikipedia.org/wiki/Equinoctial_hours",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Our present hour is an equinoctial hour"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Equinoctial_hours",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "24等分を最初に行った人と場所は、バビロニア説・エジプト説・ヒッパルコス説でWikipedia「Hour」「Equinoctial hours」の記述が分かれ、定まっていない。",
+    "Wikipedia「Hour」は、バビロニア人が1日を24等分したというのは古代の著者の誤解だと述べる一方、「Equinoctial hours」は等時間の使用をバビロニアとしており、二つの記述が食い違う。"
+   ],
+   "script_ja": [
+    {
+     "line": "時計の文字盤は、なぜ12と24なんでしょう。",
+     "facts": [],
+     "telop": "なぜ1日24時間？",
+     "visual": "古い時計の文字盤の手元アップ"
+    },
+    {
+     "line": "土台は古代エジプト。夜空に現れる12の星座にならい、夜を12に分けたとされます。",
+     "facts": [
+      0
+     ],
+     "telop": "夜を12に分けた",
+     "visual": "星空と12の目印を描いた壁画風の図"
+    },
+    {
+     "line": "ただしこの時間は、夏は短く冬は長い、季節で伸び縮みするものでした。",
+     "facts": [
+      1
+     ],
+     "telop": "夏は短く冬は長い",
+     "visual": "日時計の影が季節で変わるアニメ"
+    },
+    {
+     "line": "いつも同じ長さの1時間は、約2400年前のバビロニアで、星の観測を比べるために使われました。",
+     "facts": [
+      2
+     ],
+     "telop": "約2400年前",
+     "visual": "粘土板と星空の年表"
+    },
+    {
+     "line": "昼夜を合わせて24に分けたのは、ギリシャのヒッパルコスという説があります。",
+     "facts": [
+      4
+     ],
+     "telop": "ギリシャ説",
+     "visual": "星座早見盤を回す手元"
+    },
+    {
+     "line": "ただ、バビロニア人は1日を12に分けていたとも言われ、はっきりしません。",
+     "facts": [
+      3
+     ],
+     "telop": "諸説あり",
+     "visual": "年表に疑問符が浮かぶ"
+    },
+    {
+     "line": "今の1時間は、季節による伸び縮みを取り除いた、いつも同じ長さの時間なんです。",
+     "facts": [
+      6
+     ],
+     "telop": "等しい長さの1時間",
+     "visual": "夜空から腕時計へつながる図"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Why does a clock face run on twelves, and a day on twenty-four?",
+     "facts": [],
+     "telop": "Why 24 hours?"
+    },
+    {
+     "line": "The roots reach back to ancient Egypt, where people split the night into twelve parts, influenced by twelve constellations crossing the night sky.",
+     "facts": [
+      0
+     ],
+     "telop": "Night split in 12"
+    },
+    {
+     "line": "But those hours stretched and shrank with the seasons, shorter in summer, longer in winter.",
+     "facts": [
+      1
+     ],
+     "telop": "Hours that stretched"
+    },
+    {
+     "line": "Equal-length hours reportedly appeared in Babylon about 2,400 years ago, so astronomers could compare observations across seasons.",
+     "facts": [
+      2
+     ],
+     "telop": "About 2,400 years ago"
+    },
+    {
+     "line": "Greek astronomer Hipparchus is probably the first to divide a full day and night into twenty-four.",
+     "facts": [
+      4
+     ],
+     "telop": "Hipparchus"
+    },
+    {
+     "line": "Yet some sources say the Babylonians themselves used twelve parts, so historians still disagree.",
+     "facts": [
+      3
+     ],
+     "telop": "Sources differ"
+    },
+    {
+     "line": "Today's hour is an equal-length hour, with the seasonal stretching removed.",
+     "facts": [
+      6
+     ],
+     "telop": "Equal-length hours"
+    }
+   ],
+   "caution": "等時間の起源についてはWikipedia内でも記述が割れているため、台本では「とされる」「説がある」で通す。一次資料での確認は未了。",
+   "unverified": [
+    "24等分をバビロニア人が行ったか、エジプトの12分割からヒッパルコスが等時間化したかの確定（学術出典未確認）",
+    "国立天文台の暦Wikiは検索要約でしか確認しておらず、ヘロドトスの記述の扱いも本文未確認",
+    "時計（機械式）がいつから24時間表示かという点は未調査"
+   ],
+   "audit": "JA最終行『古代の星空の名残』は事実6（現在の1時間は季節変動を除いた等時間）の範囲外のため、本文どおりの内容に修正。EN第2行の『星が順に昇る』を本文の『12の星座が夜空に現れる』に合わせ、EN最終行も同様に修正。"
+  },
+  {
+   "id": "o041",
+   "q": "カレンダーの1週間はなぜ7日なのか",
+   "title_ja": "1週間はなぜ7日なのか？",
+   "title_en": "Why does a week have seven days?",
+   "answer": "古代メソポタミアの7への意味づけ、ユダヤの安息日、ローマの惑星の週が重なり、321年に定着した（起源は諸説）",
+   "facts": [
+    {
+     "t": "ローマの惑星の週は、各曜日に古典的な惑星と神の名をつけたもので、その起源は議論がある。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a cycle of disputed origins"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ローマの惑星の週は、日曜を中心とするキリスト教の7日週と結びつき、それはユダヤの土曜を中心とする7日週に由来した。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Jewish seven-day week centred on Saturday"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "惑星の週もユダヤの週もバビロニア暦の7日周期に着想を得た可能性があるが、その証拠は弱い。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "although the evidence for that is weak"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "紀元321年、コンスタンティヌス帝がローマ帝国で7日の週を定め、日曜を公休日とした。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In AD 321, Emperor Constantine the Great decreed a seven-day week"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "7日周期に占星術上の意味があったことを示す最古の証拠は、紀元前2300年ごろのアッカドのサルゴン王の布告である。当時、肉眼で見える主な天体は太陽・月・5惑星の7つだった。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The earliest evidence of an astrological significance of a seven-day period is a decree of king Sargon of Akkad around 2300 BC"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ユダヤ教の安息日は、神が6日で世界を造り7日目に休んだことにちなむ。",
+     "src": "Wikipedia「Week」",
+     "url": "https://en.wikipedia.org/wiki/Week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "God's creation of the world in six days and resting on the seventh"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ローマの8日周期と7日週は、コンスタンティヌス帝が7日週を公式にするまで並存した。",
+     "src": "Wikipedia「Names of the days of the week」",
+     "url": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Eight-day and seven-day weeks existed side-by-side"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "7日週の起源がバビロニアかユダヤかは、Wikipedia「Week」が「証拠は弱い」とするとおり定まっていない。",
+    "惑星の週の起源は、Wikipedia「Week」で「議論がある」とされている。",
+    "月の満ち欠けとの関係は、今回開いた出典で確かめられなかったため扱わない。"
+   ],
+   "script_ja": [
+    {
+     "line": "1週間は、なぜ7日なんでしょう。",
+     "facts": [],
+     "telop": "なぜ7日？",
+     "visual": "カレンダーの1週間の列のアップ"
+    },
+    {
+     "line": "答えは一つではありません。ローマの惑星の週は起源に議論があり、ユダヤの7日週ともつながっています。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "起源は諸説",
+     "visual": "古い暦が重なる図"
+    },
+    {
+     "line": "紀元前2300年ごろの王の布告に、7日の周期への意味づけが見えます。当時見える天体も、太陽と月と5惑星の7つでした。",
+     "facts": [
+      4
+     ],
+     "telop": "紀元前2300年と7つの天体",
+     "visual": "粘土板の巻物と夜空に並ぶ7つの光の図"
+    },
+    {
+     "line": "ユダヤの暦では、神が6日で世界を造り7日目に休んだとされ、安息日が週の核になりました。",
+     "facts": [
+      1,
+      5
+     ],
+     "telop": "安息日",
+     "visual": "7つの枠のうち7日目が光る図"
+    },
+    {
+     "line": "そして紀元321年、ローマ皇帝コンスタンティヌスが7日の週を定めたのです。",
+     "facts": [
+      3
+     ],
+     "telop": "321年",
+     "visual": "ローマ風の年表"
+    },
+    {
+     "line": "バビロニア起源説もありますが、証拠は弱いとされます。",
+     "facts": [
+      2
+     ],
+     "telop": "証拠は弱い",
+     "visual": "地図に疑問符が浮かぶ"
+    },
+    {
+     "line": "今の7日の週は、いくつもの文化が重なって形づくられたと考えられています。",
+     "facts": [
+      1,
+      3
+     ],
+     "telop": "文化の重なり",
+     "visual": "カレンダーに文様が重なる図"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Why does a week have seven days, not six or ten?",
+     "facts": [],
+     "telop": "Why seven days?"
+    },
+    {
+     "line": "There is no single answer. The Roman planetary week has disputed origins and links to the Jewish week.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Disputed roots"
+    },
+    {
+     "line": "Around 2300 BC, a decree by King Sargon of Akkad already treated a seven-day cycle as meaningful.",
+     "facts": [
+      4
+     ],
+     "telop": "About 2300 BC"
+    },
+    {
+     "line": "Seven was also the number of key celestial bodies visible to the naked eye: the Sun, the Moon and five planets.",
+     "facts": [
+      4
+     ],
+     "telop": "Seven sky bodies"
+    },
+    {
+     "line": "In the Jewish tradition, God rests on the seventh day, which became the Sabbath, the anchor of the week.",
+     "facts": [
+      1,
+      5
+     ],
+     "telop": "The Sabbath"
+    },
+    {
+     "line": "In AD 321, Roman Emperor Constantine made the seven-day week official in the empire.",
+     "facts": [
+      3
+     ],
+     "telop": "AD 321"
+    },
+    {
+     "line": "Some say Babylon inspired it, but the evidence is weak. Our week seems a blend of cultures.",
+     "facts": [
+      2
+     ],
+     "telop": "Evidence is weak"
+    }
+   ],
+   "caution": "宗教に関わる記述（安息日）は伝承として中立に述べる。Wikipediaのみの確認で、学術出典での裏取りは未了。",
+   "unverified": [
+    "7日週の起源に関する学術的な出典（Wikipedia以外）を本文で開けていない",
+    "月の満ち欠け（約29.5日の4分割）説の出典は未確認",
+    "日本の曜日の導入時期は未調査"
+   ],
+   "audit": "JA第2行を事実0・1の範囲（惑星の週の起源は議論あり／ユダヤの週とつながる）に絞り、facts番号を[0,1]に。JA最終行は断定を避け『考えられています』に。EN第2・4・7行を同様に本文の範囲へ。"
+  },
+  {
+   "id": "o042",
+   "q": "紙はどこで生まれ、どう伝わったのか",
+   "title_ja": "紙はどこで生まれ、どう伝わった？",
+   "title_en": "Where was paper born, and how did it spread?",
+   "answer": "中国で生まれ、105年の蔡倫が改良して広げたとされる。西へは中央アジア、バグダッドを経て13世紀に欧州へ",
+   "facts": [
+    {
+     "t": "製紙法は東アジアで、遅くとも西暦105年に漢の宦官・蔡倫によって確立された。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "at least as early as 105 CE by the Han court eunuch Cai Lun"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "紀元前2世紀の紙のような材料の考古学的証拠が中国に存在する。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "archaeological evidence exists of 2nd century BCE paper-like material in China"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "蔡倫の最も有名な改良は105年で、樹皮・麻くず・古布・漁網を使って製紙法を大きく改良した。",
+     "src": "Wikipedia「Cai Lun」",
+     "url": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "tree bark, hemp waste, old rags, and fishnets"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Cai_Lun",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "蔡倫が伝統的に紙の発明者とされるが、紙の前身は紀元前3世紀からあり、彼の貢献は発明ではなく革新だった。",
+     "src": "Wikipedia「Cai Lun」",
+     "url": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "earlier forms of paper have existed since the 3rd century BCE",
+       "so his contributions were an innovation, rather than an invention"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Cai_Lun",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "通説は751年のタラス河畔の戦いでイスラム世界に製紙が伝わったとするが、同ページはこれに異を唱える。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Popular history points to the Battle of Talas in 751 CE"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "同ページは直後に However で反証を挙げる。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "722年以前のパンジケントで紙の文書76点が見つかり、313年のソグド語の紙文書も敦煌で見つかっている。イスラム教徒が紙に出会ったとき、紙は既に数世紀前から地域にあった。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "an archive of 76 paper writings in Sogdian, Arabic, and Chinese has been found in Panjikent",
+       "it had already been in the region for centuries"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "バグダッドでは8世紀末までに紙が作られていた。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Paper was being made in Baghdad by the late 8th century."
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "13世紀に紙の知識と利用は中東から中世ヨーロッパに広まり、水力の製紙場が最初に造られた。",
+     "src": "Wikipedia「Paper」",
+     "url": "https://en.wikipedia.org/wiki/Paper",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In the 13th century, knowledge of and use of paper spread from the Middle East to medieval Europe"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Paper",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "タラス河畔の戦い（751年）で唐の紙職人が捕らえられて製紙が伝わったという話は通説だが、Wikipedia「Paper」はパンジケントや敦煌の紙文書を挙げて、それ以前から紙は地域にあったと指摘する。",
+    "蔡倫を紙の発明者とする説は、Wikipedia「Cai Lun」が「発明ではなく革新」とするとおり、改良者とみるのが妥当である。"
+   ],
+   "script_ja": [
+    {
+     "line": "紙は、どこで生まれたんでしょう。",
+     "facts": [],
+     "telop": "紙の始まりは？",
+     "visual": "白い紙の手元アップ"
+    },
+    {
+     "line": "通説では、漢の宦官、蔡倫が西暦105年ごろ、製紙法を確立したとされます。",
+     "facts": [
+      0
+     ],
+     "telop": "105年 蔡倫",
+     "visual": "地図の中国に印がつく図"
+    },
+    {
+     "line": "ただ、紀元前2世紀の紙のような物も中国で見つかり、蔡倫は改良した人とみられ、樹皮や麻くず、古布、漁網を使ったといいます。",
+     "facts": [
+      1,
+      3,
+      2
+     ],
+     "telop": "発明より改良",
+     "visual": "古い年表に印が並ぶ図"
+    },
+    {
+     "line": "西へは、751年のタラスの戦いで伝わったという話が有名です。",
+     "facts": [
+      4
+     ],
+     "telop": "751年の通説",
+     "visual": "古い地図に矢印が伸びる図"
+    },
+    {
+     "line": "でも、イスラム教徒が紙に出会う前から、その地域に紙があったことが、文書の発見で分かっています。",
+     "facts": [
+      5
+     ],
+     "telop": "通説より前から",
+     "visual": "発掘された紙片の手元アップ"
+    },
+    {
+     "line": "8世紀末にはバグダッドで紙が作られ、13世紀にヨーロッパへ広まりました。",
+     "facts": [
+      6,
+      7
+     ],
+     "telop": "8世紀末 バグダッド",
+     "visual": "地図の矢印がヨーロッパへ"
+    },
+    {
+     "line": "紙は、少しずつ手から手へ旅をしてきたんです。",
+     "facts": [],
+     "telop": "手から手へ",
+     "visual": "紙を手渡す動きのアニメ"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Where was paper born, and how did it reach us?",
+     "facts": [],
+     "telop": "Where was paper born?"
+    },
+    {
+     "line": "Paper took shape in East Asia. Tradition credits Cai Lun, a Han court eunuch, around 105 CE.",
+     "facts": [
+      0
+     ],
+     "telop": "Cai Lun, 105 CE"
+    },
+    {
+     "line": "But paper-like material from the 2nd century BCE has been found there, so Cai Lun is seen as an improver.",
+     "facts": [
+      1,
+      3
+     ],
+     "telop": "An improver"
+    },
+    {
+     "line": "He used tree bark, hemp waste, old rags and fishnets.",
+     "facts": [
+      2
+     ],
+     "telop": "Bark, rags, nets"
+    },
+    {
+     "line": "A popular story says paper reached the Islamic world after the Battle of Talas in 751.",
+     "facts": [
+      4
+     ],
+     "telop": "The Talas story"
+    },
+    {
+     "line": "Yet paper documents found at Panjikent and Dunhuang show paper was in the region much earlier.",
+     "facts": [
+      5
+     ],
+     "telop": "Paper came earlier"
+    },
+    {
+     "line": "By the late 8th century Baghdad made paper, and by the 13th century it spread to Europe.",
+     "facts": [
+      6,
+      7
+     ],
+     "telop": "Baghdad, then Europe"
+    }
+   ],
+   "caution": "蔡倫を発明者と断定せず、通説と実際を分けて述べる。出典はWikipediaが中心で、事典・学術出典での追確認は未了。",
+   "unverified": [
+    "中国から朝鮮・日本への伝播（7世紀とする検索要約があるのみ）",
+    "スペイン（シャティバ）を経た欧州への経路は本文で未確認",
+    "1986年甘粛省の前漢初期の紙片（放馬灘）は検索要約のみで、本文未確認",
+    "Oxford Cabinetなど他出典は検索要約のみ"
+   ],
+   "audit": "JA第2行の『後漢』は本文に無く『漢』に直し『しくみを整えた』を『製紙法を確立』に。JA第5行『中央アジアに』を本文の『その地域に』に。EN第2行『Paper came from China』を『East Asia』に、EN第6行を文書の出土地（パンジケントと敦煌）に合わせて修正。"
+  },
+  {
+   "id": "o045",
+   "q": "眼鏡はいつ、どこで生まれたのか",
+   "title_ja": "眼鏡はいつ、どこで生まれたのか？",
+   "title_en": "When and where were eyeglasses invented?",
+   "answer": "13世紀末のイタリア（ピサかフィレンツェ付近）で作られたと推定される。発明者は不明",
+   "facts": [
+    {
+     "t": "最初の眼鏡は、イタリア中部、おそらくピサかフィレンツェで、1290年ごろまでに作られたと推定されている。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "t_old": "最初の眼鏡は、およそ1290年ごろ、イタリア中部のおそらくピサかフィレンツェで作られたと推定されている。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "most likely in Pisa or Florence, by about 1290"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。本文は『1290年ごろまでに』（by about 1290）。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1306年2月23日の説教で、修道士ジョルダーノ・ダ・ピサは、眼鏡を作る技術が見つかってまだ20年たっていないと語った。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "It is not yet twenty years since there was found the art of making glasses",
+       "sermon delivered on 23 February 1306"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ピサの修道士アレッサンドロ・デッラ・スピーナは眼鏡を作って皆に分けた。年代記は、最初に作った人は共有したがらなかったと記す。",
+     "src": "Wikipedia「Glasses」（ピサの聖カタリナ修道院の年代記）",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "who was unwilling to share them"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1301年までに、ヴェネツィアには眼鏡の販売を定めたギルドの規則があった。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "By 1301, there were guild regulations in Venice governing the sale of glasses"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ヴェネツィアは、ムラーノの良質なガラスを使い、眼鏡の重要な製造地にすぐなった。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Venice quickly became an important center of manufacture, especially due to using the high-quality glass made at Murano"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "フィレンツェのサルヴィーノ・デッリ・アルマーティが13世紀に眼鏡を発明したという17世紀のレディの説は、誤りとして退けられている。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "has been exposed as erroneous",
+       "Salvino degli Armati of Florence invented glasses in the 13th century"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "中国での眼鏡の最古の言及は15世紀で、それらの資料は眼鏡が輸入されたものだと述べる。",
+     "src": "Wikipedia「Glasses」",
+     "url": "https://en.wikipedia.org/wiki/Glasses",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The earliest mentions of glasses in China occur in the 15th century"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Glasses",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "発明者はアレッサンドロ・デッラ・スピーナとされることがあるが、年代記は最初の製作者は別人としている。",
+    "サルヴィーノ・デッリ・アルマーティ説は、Wikipedia「Glasses」が誤りとして退けている。",
+    "マルコ・ポーロが中国で眼鏡を見たという話は、Wikipedia「Glasses」によれば彼の記録に根拠がない。"
+   ],
+   "script_ja": [
+    {
+     "line": "眼鏡は、いつ、どこで生まれたんでしょう。",
+     "facts": [],
+     "telop": "眼鏡の始まりは？",
+     "visual": "古い眼鏡のアップ"
+    },
+    {
+     "line": "1290年ごろまでに、イタリア中部、おそらくピサかフィレンツェで作られたと推定されています。",
+     "facts": [
+      0
+     ],
+     "telop": "1290年ごろ イタリア",
+     "visual": "イタリアの地図に印がつく図"
+    },
+    {
+     "line": "1306年、修道士ジョルダーノ・ダ・ピサは説教で「この技術が見つかって、まだ20年たっていない」と語りました。",
+     "facts": [
+      1
+     ],
+     "telop": "1306年の説教",
+     "visual": "説教壇の手元と巻物の図"
+    },
+    {
+     "line": "年代記によると、最初に作った人は共有したがらず、修道士のアレッサンドロが作って皆に分けました。",
+     "facts": [
+      2
+     ],
+     "telop": "広めた修道士",
+     "visual": "手から手へ眼鏡が渡る図"
+    },
+    {
+     "line": "1301年には、ヴェネツィアに眼鏡の販売を定めたギルドの規則がありました。ムラーノの良質なガラスで、産地になりました。",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "ヴェネツィアで産地に",
+     "visual": "ガラス工房と島の地図"
+    },
+    {
+     "line": "フィレンツェのサルヴィーノ発明説は、誤りとされています。",
+     "facts": [
+      5
+     ],
+     "telop": "サルヴィーノ説は誤り",
+     "visual": "年表の名前に斜線が入る図"
+    },
+    {
+     "line": "発明者がはっきりしないまま広まった、不思議な道具なんです。",
+     "facts": [
+      2,
+      5
+     ],
+     "telop": "名前が残らない発明",
+     "visual": "眼鏡のシルエットのアップ"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "When and where were eyeglasses invented?",
+     "facts": [],
+     "telop": "Who invented glasses?"
+    },
+    {
+     "line": "Estimated to be central Italy, probably Pisa or Florence, by about 1290.",
+     "facts": [
+      0
+     ],
+     "telop": "Italy, by about 1290"
+    },
+    {
+     "line": "In a sermon in 1306, a Pisan friar said the art of making glasses had been found less than twenty years earlier.",
+     "facts": [
+      1
+     ],
+     "telop": "A sermon in 1306"
+    },
+    {
+     "line": "A chronicle says the first maker was unwilling to share, so another friar made glasses and shared them with everyone.",
+     "facts": [
+      2
+     ],
+     "telop": "A friar shared them"
+    },
+    {
+     "line": "By 1301, Venice already had guild rules for selling glasses, using fine glass from Murano.",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "Venice and Murano"
+    },
+    {
+     "line": "The tale of Salvino of Florence has been rejected as wrong.",
+     "facts": [
+      5
+     ],
+     "telop": "A debunked tale"
+    },
+    {
+     "line": "Chinese records of glasses appear only in the 15th century, and describe them as imported.",
+     "facts": [
+      6
+     ],
+     "telop": "China: 15th century"
+    },
+    {
+     "line": "The first maker is unnamed in the chronicle, and glasses spread anyway.",
+     "facts": [
+      2,
+      5
+     ],
+     "telop": "Inventor unclear"
+    }
+   ],
+   "caution": "発明者名は断定しない。Wikipedia中心で、博物館・事典の出典での追確認は未了。",
+   "unverified": [
+    "Oxford Cabinetの「約1290年・ピサ」は検索要約のみ（本文未確認）",
+    "日本への伝来時期は未調査",
+    "眼鏡が当初どんな人に使われたかは未確認",
+    "1352年のトンマーゾ・ダ・モデナの肖像画は取り上げていない"
+   ],
+   "audit": "JA第2行を『by about 1290』に合わせ『1290年ごろまで』『おそらく』『推定』に。JA第3行は『ピサの修道士』を『ジョルダーノ・ダ・ピサ』に。JA第4行『秘密にしていて』を本文の『共有したがらず』に。JA第5行の『ガラスの島』は本文に無いため削除。EN第2・4・8行も同様に修正（『kept the secret』『craft secret』は本文に無い）。"
+  },
+  {
+   "id": "o058",
+   "q": "QRコードはどこで、何のために生まれたのか",
+   "title_ja": "QRコードは何のために生まれた？",
+   "title_en": "Where and why was the QR code invented?",
+   "answer": "1994年、日本のデンソーが自動車部品の生産管理のために開発した",
+   "facts": [
+    {
+     "t": "QRコードは1994年、日本のデンソーウェーブの原昌宏によって、自動車部品の管理用に発明された二次元バーコードである。",
+     "src": "Wikipedia「QR code」",
+     "url": "https://en.wikipedia.org/wiki/QR_code",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "invented in 1994 by Masahiro Hara of the Japanese company Denso Wave for labelling automobile parts"
+      ],
+      "url": "https://en.wikipedia.org/wiki/QR_code",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "QRコードは、かんばん方式で知られる自動車部品の生産管理を狙いに、デンソーが1994年に開発した。",
+     "src": "ニュースイッチ（日刊工業新聞社）2019年10月19日",
+     "url": "https://newswitch.jp/p/19696",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "自動車部品の生産管理を狙いにデンソーが1994年に開発した"
+      ],
+      "url": "https://newswitch.jp/p/19696",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "従来のバーコードは20ケタ程度だったが、QRコードは開発当初で最大7000ケタを実現し、約200倍の情報を盛り込めた。",
+     "src": "ニュースイッチ（日刊工業新聞社）",
+     "url": "https://newswitch.jp/p/19696",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "最大7000ケタ（開発当初）を実現",
+       "約200倍の情報を盛り込めるようになった"
+      ],
+      "url": "https://newswitch.jp/p/19696",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "製造工場で紙のラベルは油汚れや摩耗にさらされ、通常の一次元バーコードが読めなくなることが多かった。",
+     "src": "Wikipedia「QR code」",
+     "url": "https://en.wikipedia.org/wiki/QR_code",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "paper labels were frequently exposed to oil stains and physical wear"
+      ],
+      "url": "https://en.wikipedia.org/wiki/QR_code",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "最初の市松模様の設計は、碁盤で打たれる白黒の石に影響を受けた。",
+     "src": "Wikipedia「QR code」",
+     "url": "https://en.wikipedia.org/wiki/QR_code",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "influenced by the black and white stones played on a Go board"
+      ],
+      "url": "https://en.wikipedia.org/wiki/QR_code",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "誰でも自由にQRコードを作成・印刷できるよう特許を無償公開した一方、読み取り技術の特許は公開しなかった。",
+     "src": "ニュースイッチ（日刊工業新聞社）",
+     "url": "https://newswitch.jp/p/19696",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "誰でも自由にQRコードを作成、印刷できるよう特許を無償公開"
+      ],
+      "url": "https://newswitch.jp/p/19696",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "標準化は、1997年に国際自動認識工業会（AIM）、1999年にJIS、2000年にISOの順で進んだ。",
+     "src": "ニュースイッチ（日刊工業新聞社）",
+     "url": "https://newswitch.jp/p/19696",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "2000年にISO（国際標準規格）に制定される",
+       "97年にこれを実現"
+      ],
+      "url": "https://newswitch.jp/p/19696",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "デンソーウェーブはQRコードに関する多数の特許を持つが、その行使を限定的にとどめている。",
+     "src": "Wikipedia「QR code」",
+     "url": "https://en.wikipedia.org/wiki/QR_code",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "has chosen to exercise them in a limited fashion"
+      ],
+      "url": "https://en.wikipedia.org/wiki/QR_code",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "開発者について、ニュースイッチは「開発者のひとり」として柴田彰を挙げ、Wikipediaは原昌宏が率いるチームとする。個人の功績の強調は出典で異なる。",
+    "検索要約では開発の動機（トヨタのかんばん・複数バーコードの読み取り負担）の記述が資料により強調点が異なるとされる。"
+   ],
+   "script_ja": [
+    {
+     "line": "スマホでかざすQRコード。何のために生まれたんでしょう。",
+     "facts": [],
+     "telop": "何のために？",
+     "visual": "スマホでQRコードを読む手元"
+    },
+    {
+     "line": "1994年、日本のデンソーが、かんばん方式で知られる自動車部品の生産管理のために開発しました。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "1994年 日本",
+     "visual": "工場と年表の図"
+    },
+    {
+     "line": "従来のバーコードは20ケタ程度。QRコードは開発当初で最大7000ケタ、約200倍の情報を持てました。",
+     "facts": [
+      2
+     ],
+     "telop": "情報量は約200倍",
+     "visual": "ケタ数を比べる棒グラフの図"
+    },
+    {
+     "line": "工場では、油汚れやすれでラベルが読めなくなる悩みもありました。",
+     "facts": [
+      3
+     ],
+     "telop": "汚れても読みたい",
+     "visual": "汚れたラベルのアップ"
+    },
+    {
+     "line": "あの四角の模様は、碁盤の白黒の石から発想を得たといいます。",
+     "facts": [
+      4
+     ],
+     "telop": "碁盤がヒント",
+     "visual": "碁盤の石が模様になる図"
+    },
+    {
+     "line": "しかも、作成と印刷のための特許は無償公開。2000年にはISO規格になりました。",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "作成・印刷の特許は無償公開",
+     "visual": "ISOの年表と鍵のない扉の図"
+    },
+    {
+     "line": "暮らしを変えた技術は、工場の悩みから生まれたんです。",
+     "facts": [],
+     "telop": "工場の悩みから",
+     "visual": "街の看板にQRが並ぶ図"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Where and why was the QR code born?",
+     "facts": [],
+     "telop": "Why the QR code?"
+    },
+    {
+     "line": "It was invented in 1994 by Denso, a Japanese auto parts company.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Japan, 1994"
+    },
+    {
+     "line": "The goal was tracking car parts in production, within the famous kanban system.",
+     "facts": [
+      1
+     ],
+     "telop": "Tracking car parts"
+    },
+    {
+     "line": "Older barcodes held about twenty digits. At launch, the QR code held up to seven thousand, around two hundred times more.",
+     "facts": [
+      2
+     ],
+     "telop": "200 times more data"
+    },
+    {
+     "line": "Factory labels were often smeared with oil and worn, so codes had to stay readable.",
+     "facts": [
+      3
+     ],
+     "telop": "Built for dirty labels"
+    },
+    {
+     "line": "Its black-and-white pattern was inspired by stones on a Go board.",
+     "facts": [
+      4
+     ],
+     "telop": "Inspired by Go"
+    },
+    {
+     "line": "Denso made the patent for creating and printing QR codes free for anyone, and it became an ISO standard in 2000.",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "Free to create and print"
+    },
+    {
+     "line": "A tool for factories now lives on your phone.",
+     "facts": [],
+     "telop": "From factory to phone"
+    }
+   ],
+   "caution": "特許は作成・印刷についての無償公開で、読み取り技術は別。ISO規格に沿うコードの範囲という限定は検索要約のみで、台本では断定しない。QRコードはデンソーウェーブの登録商標で、ロゴの描写は避ける。",
+   "unverified": [
+    "デンソーウェーブ公式の沿革ページ・特許庁の解説は開けず（特許庁URLは404）",
+    "開発開始が1992年とする点は検索要約のみ",
+    "IEEEマイルストーン認定は検索要約のみ",
+    "無償で使えるのはISO/IEC 18004の範囲内という限定は検索要約のみ"
+   ],
+   "audit": "JA第6行『特許は無償公開』は『作成と印刷のための特許』に限定（読み取り技術は非公開）。JA第3行・EN第4行に『開発当初』を補う。EN第7行も限定を反映。"
+  },
+  {
+   "id": "o059",
+   "q": "お金（硬貨と紙幣）はどこで生まれたのか",
+   "title_ja": "お金（硬貨と紙幣）はどこで生まれた？",
+   "title_en": "Where did coins and banknotes come from?",
+   "answer": "硬貨は紀元前600年ごろのリディア（トルコ）が有力、紙幣は宋代の四川の交子が最初とされる。",
+   "facts": [
+    {
+     "t": "最古級の硬貨は、紀元前7世紀後半の小アジア（アナトリア）、特にリディア王国と結びつけられ、確実なのはアリュアッテス王名義のエレクトラム貨である。",
+     "src": "Wikipedia 'Coin'",
+     "url": "https://en.wikipedia.org/wiki/Coin",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The earliest coins are mostly associated with Iron Age Anatolia of the late 7th century BC",
+       "more certainly as electrum coins minted for king Alyattes of Lydia"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Coin",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "最初の硬貨は紀元前600年ごろ、現在のトルコにあたるアナトリアのリディア王国に現れた。",
+     "src": "HISTORY '5 Iron Age Tools and Innovations'",
+     "url": "https://www.history.com/news/iron-age-tools-innovations",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The first coins appeared around 600 B.C. in Lydia, a kingdom on the Anatolia peninsula"
+      ],
+      "url": "https://www.history.com/news/iron-age-tools-innovations",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "リディアの硬貨は形も大きさも不ぞろいで、額面の刻印はなく、刻まれた図柄が重さと価値を示した。",
+     "src": "National Geographic 'The Journey of Humankind: How Money Made Us Modern'",
+     "url": "https://www.nationalgeographic.com/culture/article/money-human-origins-journey-humankind",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "They were irregular in shape and size and didn’t have denominations inscribed on them",
+       "used a stamped image to indicate their weight and value"
+      ],
+      "url": "https://www.nationalgeographic.com/culture/article/money-human-origins-journey-humankind",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "初期の硬貨に使われたエレクトラムは、金と銀が自然に混ざった合金である。",
+     "src": "Wikipedia 'Coin'",
+     "url": "https://en.wikipedia.org/wiki/Coin",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "an alluvial alloy of gold and silver"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Coin",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "河南省の官荘遺跡は、紀元前640〜550年に鋤の形の青銅貨を作った、年代がはっきりした最古の鋳造所とされる。",
+     "src": "Wikipedia 'Coin'（National Geographic 記事を引用）",
+     "url": "https://en.wikipedia.org/wiki/Coin",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "produced shovel-shaped bronze coins between 640 B.C. and 550 B.C."
+      ],
+      "url": "https://en.wikipedia.org/wiki/Coin",
+      "note": "Wikipedia 'Coin' 本文に官荘（Guanzhuang）・河南省・最古の年代確定鋳造所とある。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "交子は11世紀ごろ四川の成都に現れた手形で、貨幣学者は史上初の紙幣とみなす。",
+     "src": "Wikipedia 'Jiaozi (currency)'",
+     "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "appeared around the 11th century in the Sichuan capital of Chengdu",
+       "regard it as the first paper money in history"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "交子は当初、四川の商人が重い鉄銭に代えて発行した。のち政府が引き継ぎ、1024年に標準の官製紙幣を発行した。",
+     "src": "Wikipedia 'Jiaozi (currency)'",
+     "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "issued to replace the heavy coins",
+       "In 1024, the first series of standard government notes was issued"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+      "note": "本文は『民間の商人企業が鉄銭（重い硬貨）の代わりに発行』、のち政府が国有化と記す。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ストックホルム銀行（パルムストルッフの銀行）はヨーロッパで最初に紙幣を印刷した銀行で、1661年に発行を始めた。",
+     "src": "Wikipedia 'Stockholms Banco'",
+     "url": "https://en.wikipedia.org/wiki/Stockholms_Banco",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "was the first European bank to print banknotes",
+       "in 1661 he began to make out credit notes"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Stockholms_Banco",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "最古の硬貨の年代は、Wikipedia 'Coin' によると紀元前7世紀後半（ギュゲス王の時代かもしれないが、確実なのはアリュアッテス王）とされ、HISTORY は紀元前600年ごろ、National Geographic は約2700年前とするなど、資料で幅がある。",
+    "Wikipedia 'Coin' は、アイギナ島の亀の硬貨（紀元前700年ごろ）も最古の候補に挙げており、リディアが唯一とは言い切れない。",
+    "中国の硬貨は、リディアとは別に生まれたと考えられている（The Oldest Coins in the World など）。どちらが先かは断定しない。",
+    "交子の発明の時期は不明で、民間の商人の発行が先か官製が先かの説明は資料で分かれる（Wikipedia 'Jiaozi (currency)'・Guinness World Records）。台本は『商人の手形から官製へ』という Wikipedia の説明を採った。"
+   ],
+   "script_ja": [
+    {
+     "line": "お金は、いつ、どこで生まれたのでしょう。",
+     "facts": [],
+     "telop": "お金の始まり",
+     "visual": "年表と、手のひらの古い硬貨"
+    },
+    {
+     "line": "硬貨の有力な発祥地は、いまのトルコ西部にあったリディア王国。紀元前600年ごろ、金と銀の合金で作られました。",
+     "facts": [
+      0,
+      1,
+      3
+     ],
+     "telop": "硬貨は紀元前600年ごろ",
+     "visual": "小アジアの地図に光る小さな硬貨"
+    },
+    {
+     "line": "形も大きさもバラバラで、額面の刻印もない素朴な硬貨でした。",
+     "facts": [
+      2
+     ],
+     "telop": "額面なしの硬貨",
+     "visual": "不ぞろいな硬貨が机に並ぶ"
+    },
+    {
+     "line": "同じころ中国でも、鋤の形をした青銅の貨幣が作られていました。",
+     "facts": [
+      4
+     ],
+     "telop": "中国は鋤の形",
+     "visual": "鋤形の貨幣と中国の地図"
+    },
+    {
+     "line": "紙幣は、宋の時代の四川で生まれた交子が最初とされます。重い鉄の銭に代わる、商人の手形でした。",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "紙幣は四川の交子",
+     "visual": "重い鉄銭の山と、軽い紙の札"
+    },
+    {
+     "line": "ヨーロッパ初の紙幣は、1661年のスウェーデンです。",
+     "facts": [
+      7
+     ],
+     "telop": "欧州初は1661年",
+     "visual": "スウェーデンの地図と年表"
+    },
+    {
+     "line": "硬貨はトルコ、紙幣は中国。お金の最初は、一つではありません。",
+     "facts": [
+      0,
+      5
+     ],
+     "telop": "最初は一つではない",
+     "visual": "東西に分かれた年表"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "When were money and coins first invented? Not in one place.",
+     "facts": [],
+     "telop": "Where did money begin?"
+    },
+    {
+     "line": "Coins appeared around 600 BC in Lydia, a kingdom in what is now western Turkey, made from a natural gold-silver alloy called electrum.",
+     "facts": [
+      0,
+      1,
+      3
+     ],
+     "telop": "Lydia, c. 600 BC"
+    },
+    {
+     "line": "They were irregular in shape and size, with no face value stamped on them. A stamped image signalled weight and value.",
+     "facts": [
+      2
+     ],
+     "telop": "No face value"
+    },
+    {
+     "line": "At about the same time, China was casting bronze coins shaped like spades.",
+     "facts": [
+      4
+     ],
+     "telop": "Spade-shaped coins"
+    },
+    {
+     "line": "Paper money came later. Jiaozi, notes from Song dynasty Sichuan, are regarded as the first. Merchants issued them in place of heavy iron coins, and the government took over in 1024.",
+     "facts": [
+      5,
+      6
+     ],
+     "telop": "Jiaozi: first paper money"
+    },
+    {
+     "line": "Europe's first banknotes came from a Swedish bank in 1661.",
+     "facts": [
+      7
+     ],
+     "telop": "Europe: 1661"
+    },
+    {
+     "line": "So coins came from Anatolia, and paper money from China. The first of anything in money is never just one place.",
+     "facts": [
+      0,
+      5
+     ],
+     "telop": "Two beginnings"
+    }
+   ],
+   "caution": "『最初』は定義（刻印のある硬貨か、紙幣か）で答えが変わるので、断定せず『有力』『とされる』で通す。実在の人物の肖像や現行の紙幣・硬貨の絵は使わない。",
+   "unverified": [
+    "日本語の事典（kotobank）は接続時にボット確認が出て開けなかった（回避しない）。事典での照合はできていない。",
+    "ストックホルム銀行の1661年はスウェーデン国立銀行の沿革の検索結果でも同じだが、ページは開けていない（Wikipedia と検索要約のみ）。",
+    "交子の『最初の発行者』は民間か官製かの記述が資料で割れ、独立した2つ目の学術出典で確かめていない。"
+   ],
+   "audit": "事実は全件一致。台本の行は事実の範囲内。ただし2行目のテロップ『硬貨は約2600年前』は事実にない計算値（National Geographic は約2700年前）なので『硬貨は紀元前600年ごろ』に直した。"
+  },
+  {
+   "id": "o068",
+   "q": "土曜・日曜が休みになったのはいつからか",
+   "title_ja": "土日が休みになったのはいつから？",
+   "title_en": "When did the two-day weekend begin?",
+   "answer": "世界では19世紀の英国と20世紀の米国で広がり、日本では1965年から2002年にかけて広がった。",
+   "facts": [
+    {
+     "t": "今日の『週末』の考え方は、19世紀初めのイギリス北部の工業地帯で生まれ、土曜の午後を休みにする自主的な取り決めから始まった。",
+     "src": "Wikipedia 'Weekend'",
+     "url": "https://en.wikipedia.org/wiki/Weekend",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "first arose in the industrial north of Britain in the early 19th century",
+       "a voluntary arrangement between factory owners and workers allowing Saturday afternoon off"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Weekend",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1908年、アメリカ初の週5日制を、ニューイングランドの綿工場が、ユダヤ教徒の労働者が安息日に働かずに済むよう導入した。",
+     "src": "Wikipedia 'Weekend'",
+     "url": "https://en.wikipedia.org/wiki/Weekend",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the first five-day workweek in the United States was instituted by a New England cotton mill so that Jewish workers would not have to work on the Sabbath"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Weekend",
+      "note": "Wikipedia 1点のみの記述。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1926年、フォードは自動車工場で週5日・週40時間制を正式に採用し、ほかの大企業も後に続いた。",
+     "src": "HISTORY 'The 5-Day Work Week: How We Got Here'",
+     "url": "https://www.history.com/articles/five-day-work-week-labor-movement",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Ford officially adopted a five-day, 40-hour workweek in 1926.",
+       "other large companies followed his lead"
+      ],
+      "url": "https://www.history.com/articles/five-day-work-week-labor-movement",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1947年の労働基準法は、1日8時間・週48時間を法定労働時間とし、休日は毎週少なくとも1回と定めた。",
+     "src": "厚生労働省『労働時間制度見直しの経緯』",
+     "url": "https://www.mhlw.go.jp/content/11201250/000889609.pdf",
+     "tier": "S",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "労働基準法制定時（昭和22年）",
+       "法定労働時間（１日８時間、１週48時間）",
+       "毎週少なくとも１回(又は４週に４日以上)の休日を与えなければならない"
+      ],
+      "url": "https://www.mhlw.go.jp/content/11201250/000889609.pdf",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "松下幸之助は1960年に5年後の1965年に完全週休2日制を実施すると宣言し、1965年に予定どおり実施された（松下電器）。",
+     "src": "東洋経済オンライン（松下幸之助の記事）",
+     "url": "https://toyokeizai.net/articles/-/63491?display=b",
+     "tier": "B",
+     "verified": true,
+     "src_old": "Panasonic 'Panasonic in Numbers: 5-Day Work Week'",
+     "url_old": "https://news.panasonic.com/global/de/stories/14174",
+     "t_old": "松下電器（現パナソニック）は1965年に週5日勤務を導入し、日本の大手では早い例だった。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "昭和35年（1960）、松下幸之助は5年後の昭和40年に完全週休2日制を実施すると宣言",
+       "昭和40年に予定通り、実施、開始された"
+      ],
+      "url": "https://news.panasonic.com/global/de/stories/14174",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。元の Panasonic ページは一覧外のホストで開けない。東洋経済の記事で松下電器の1965年実施は確かめたが、『大手の早い例』という表現は本文に無い。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "文部科学省の経緯表によると、1981年3月に国家公務員の週休2日制が実施された（同じ欄に「4週5休方式（まとめ取り方式）による週休2日制の実施」とある）。1988年3月に4週6休方式、1992年5月に完全週休2日制（まとめ取り方式）が、文部省通知で実施された（教員の週休2日制の欄）。",
+     "src": "文部科学省『学校週５日制の実施の経緯』",
+     "url": "https://www.mext.go.jp/component/b_menu/shingi/giji/__icsFiles/afieldfile/2017/08/30/1395015_008.pdf",
+     "tier": "S",
+     "verified": true,
+     "src_old": "日本郵政 社史資料／京都大学の学内掲示（検索結果）",
+     "url_old": "https://www.japanpost.jp/corporate/milestone/chronicle/pdf/main_3_6_01.pdf",
+     "t_old": "国家公務員は1992年5月から完全週休2日制になり、土曜は原則閉庁となった（郵政事業は1981年から試行）。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "４週５休方式（まとめ取り方式）による週休２日制の実施（文部省通知）",
+       "国家公務員の週休２日制実施",
+       "完全週休２日制（まとめ取り方式）の実施（文部省通知）"
+      ],
+      "url": "https://www.mext.go.jp/component/b_menu/shingi/giji/__icsFiles/afieldfile/2017/08/30/1395015_008.pdf",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。日本郵政の元ページは一覧外で開けない。文科省の年表（PDF）を開いて確かめた。昭和56年3月の欄に「4週5休方式（まとめ取り方式）による週休2日制の実施（文部省通知）」と「国家公務員の週休2日制実施」が並ぶ。昭和63年3月は4週6休方式、平成4年5月は完全週休2日制（まとめ取り方式）で、どちらも教員の週休2日制の欄にある。国家公務員の完全週休2日制の年は、この資料には書かれていない。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "学校週5日制は、1992年9月に月1回、1995年4月に月2回で始まり、2002年4月に完全実施された。",
+     "src": "文部科学省『土曜日の教育活動をめぐる動向について』",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo2/008/siryou/__icsFiles/afieldfile/2013/12/12/1342231_04_05.pdf",
+     "tier": "S",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "平成 ４年９月   月１回の学校週５日制実施",
+       "平成 ７年４月   月２回の学校週５日制実施",
+       "平成１４年４月   完全学校週５日制実施"
+      ],
+      "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo2/008/siryou/__icsFiles/afieldfile/2013/12/12/1342231_04_05.pdf",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1987年の労働基準法改正で週40時間制が本則に規定され（施行は1988年4月1日）、1993年の改正で週40時間制は1994年4月1日から実施とされた。",
+     "src": "厚生労働省『労働時間制度見直しの経緯』",
+     "url": "https://www.mhlw.go.jp/content/11201250/000889609.pdf",
+     "tier": "S",
+     "verified": true,
+     "t_old": "1987年の労働基準法改正で週40時間制が本則に明記され、1988年4月から段階的に短縮された。1993年の改正で、40時間制の実施は1994年4月とされた。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "法定労働時間の短縮（週40時間制を本則に規定）",
+       "週40時間制を平成６年４月１日から実施"
+      ],
+      "url": "https://www.mhlw.go.jp/content/11201250/000889609.pdf",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。『1988年4月から段階的に短縮』のうち、本文は施行（昭和63年4月1日）を述べるが『段階的』とは書いていない。",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "『最初の週5日制』（1908年の米国綿工場）は Wikipedia 'Weekend' 1点の記述で、独立した2つ目の出典では確かめていない。",
+    "松下電器の1965年は、『日本で初めて』とする伝記系の年表と、『大手の早い例』とするパナソニックの記事で表現が分かれる。台本は後者に合わせた。",
+    "『週末』という言葉の初出は1879年の雑誌（Wikipedia 'Weekend'）とされるが、この台本では使っていない。"
+   ],
+   "script_ja": [
+    {
+     "line": "土曜と日曜が休み。この当たり前は、いつからなのでしょう。",
+     "facts": [],
+     "telop": "土日休みはいつから？",
+     "visual": "カレンダーの土日が光る"
+    },
+    {
+     "line": "今の週末の考え方は、19世紀初めのイギリス北部の工場街で生まれ、土曜の午後を休みにする取り決めから始まりました。",
+     "facts": [
+      0
+     ],
+     "telop": "始まりは英国の工場街",
+     "visual": "煙突の並ぶ工場街の絵"
+    },
+    {
+     "line": "1908年、アメリカ初の週5日制を、綿工場が始めたとされます。ユダヤ教の安息日を守るためでした。",
+     "facts": [
+      1
+     ],
+     "telop": "1908年 米国の綿工場",
+     "visual": "綿工場と、閉まる門"
+    },
+    {
+     "line": "1926年、フォードが週5日・40時間を採用し、大企業が続きました。",
+     "facts": [
+      2
+     ],
+     "telop": "1926年 フォード",
+     "visual": "工場の時計と、休日のカレンダー"
+    },
+    {
+     "line": "日本の法律が1947年に決めたのは、週48時間と毎週1回以上の休み。",
+     "facts": [
+      3
+     ],
+     "telop": "1947年は週48時間",
+     "visual": "古い法律書の文字"
+    },
+    {
+     "line": "松下電器は1965年に完全週休2日を実施。国家公務員は1981年に「4週5休」方式で始まり、学校は2002年に完全週5日制に。",
+     "facts": [
+      4,
+      5,
+      6
+     ],
+     "telop": "1965年→1981年→2002年",
+     "visual": "年表を3つの印が進む"
+    },
+    {
+     "line": "日本の週休2日は、1965年から2002年にかけて段階的に広がりました。",
+     "facts": [
+      4,
+      5,
+      6
+     ],
+     "telop": "段階的に広がった",
+     "visual": "年表の全体"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "When did Saturday and Sunday become the weekend?",
+     "facts": [],
+     "telop": "Since when is the weekend two days?"
+    },
+    {
+     "line": "It started in the industrial north of Britain in the early 1800s, with Saturday afternoons off.",
+     "facts": [
+      0
+     ],
+     "telop": "Britain, early 1800s"
+    },
+    {
+     "line": "In 1908 a New England cotton mill is said to have begun the first five-day week in the US, so Jewish workers could keep their Sabbath. In 1926 Ford adopted a five-day, 40-hour week, and other big firms followed.",
+     "facts": [
+      1,
+      2
+     ],
+     "telop": "US: 1908 and 1926"
+    },
+    {
+     "line": "Japan's 1947 labor law set a 48-hour week with at least one day off a week.",
+     "facts": [
+      3
+     ],
+     "telop": "Japan, 1947"
+    },
+    {
+     "line": "Matsushita Electric, now Panasonic, began a full two-day weekend in 1965. Civil servants started in 1981 with a 'five days off in four weeks' system, and schools went fully five-day in 2002.",
+     "facts": [
+      4,
+      5,
+      6
+     ],
+     "telop": "1965, 1981, 2002"
+    },
+    {
+     "line": "So in Japan the two-day weekend spread step by step, from 1965 to 2002.",
+     "facts": [
+      4,
+      5,
+      6
+     ],
+     "telop": "Step by step"
+    }
+   ],
+   "caution": "企業の週休2日と、法律・公務員・学校の制度は別々の流れなので、混ぜずに年を分けて言う。",
+   "unverified": [
+    "松下電器1965年と国家公務員1992年5月は、検索結果の要約でのみ確認した（パナソニック・日本郵政・京都大学のページは開けない一覧外のホスト）。引用文は検索結果に出た文言。",
+    "1992年5月の具体的な日付と、人事院の公式発表は確かめていない。",
+    "企業全体の週休2日の普及率（JILPT の統計：1970年0.3%、1990年11.5%、2013年46.0% など）は検索要約のみで、台本には使っていない。",
+    "1908年の綿工場の2つ目の出典は見つからなかった。"
+   ],
+   "audit": "国家公務員『1992年・土曜は原則閉庁』は確かめられず（日本郵政の元ページは開けず、文科省の年表では1981年3月に国家公務員の週休2日制実施）、6行目を1981年に直した（EN も）。『世界の始まりは』を『今の週末の考え方は』に、1908年は単独出典なので『とされます』に、1947年の『週休2日の決まりはなかった』（本文に無い推論）を削除。松下電器は『完全週休2日を実施』に（『大手の早い例』は本文に無い）。 追記：文科省の年表（PDF）を開いて確かめ、国家公務員の1981年は「4週5休」方式だったと分かるように、日本語6行目と英語5行目を直した。"
+  },
+  {
+   "id": "o076",
+   "q": "ゼロはどこで生まれたのか",
+   "title_ja": "ゼロはどこで生まれた？",
+   "title_en": "Where did zero come from?",
+   "answer": "空位の記号は古代バビロニアなどにあり、数としてのゼロは628年のインドで論じられた（年代は諸説）。",
+   "facts": [
+    {
+     "t": "バビロニアでは紀元前300年までに、斜めの2つのくさびの記号を空位を示す記号として使ったが、数としては扱われなかった。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "By 300 BC, a punctuation symbol (two slanted wedges) was repurposed as a placeholder",
+       "these placeholder signs were not considered a numerical value"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "メソアメリカの長期暦では空位の記号が使われ、最古の例（チアパ・デ・コルソの石碑）の日付は紀元前36年である。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the earliest of which (on Stela 2 at Chiapa de Corzo, Chiapas) has a date of 36 BC"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "2017年のオックスフォード大学の炭素年代測定で、インドのバクシャーリー写本の一部が3〜4世紀と分かった。そこでは空位に点が使われている。",
+     "src": "National Geographic 'Ancient Text Reveals New Clues to the Origin of Zero'",
+     "url": "https://www.nationalgeographic.com/history/article/origin-zero-bakhshali-manuscript-video-spd",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "some pages in the manuscript date to the third or fourth century",
+       "zero is represented by a small dot"
+      ],
+      "url": "https://www.nationalgeographic.com/history/article/origin-zero-bakhshali-manuscript-video-spd",
+      "note": "2017年9月の記事。『一部の紙葉』が3〜4世紀。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "628年、インドのブラーマグプタが、ゼロを数として論じた最初の文献を書いた。",
+     "src": "Smithsonian Magazine 'Carbon Dating Reveals the History of Zero Is Older Than Previously Thought'",
+     "url": "https://www.smithsonianmag.com/smart-news/dating-ancient-indian-text-gives-new-timeline-history-zero-180964896/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Brahmagupta wrote the first-ever text describing zero as a number"
+      ],
+      "url": "https://www.smithsonianmag.com/smart-news/dating-ancient-indian-text-gives-new-timeline-history-zero-180964896/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "876年のグワーリヤルの寺院の碑文に、十進法の数字としての小さな円のゼロが確実に現れる。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a small circle, appears on a stone inscription found at the Chaturbhuj Temple, Gwalior, in India, dated AD 876"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "カンボジアのサンボー碑文（683年）の605は、十進の数字としてゼロを使った確実な最古の例とされる。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The oldest, firmly dated use of zero as a decimal figure",
+       "605 Saka era (683 CE)"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ボドレアン図書館の調べでは、バクシャーリー写本は6葉が別々の世紀のもので、写本の年代は799〜1102年とされる、と Wikipedia は書く。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "indicating that they came from different centuries, but date the manuscript to AD 799 – 1102"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ピサのレオナルド（フィボナッチ）は十進法をヨーロッパに紹介した人物とされ、1202年にそれをヨーロッパの数学に持ち込むのに力があった。",
+     "src": "Wikipedia '0'",
+     "url": "https://en.wikipedia.org/wiki/0",
+     "tier": "C",
+     "verified": true,
+     "t_old": "ピサのレオナルド（フィボナッチ）は十進法をヨーロッパに紹介した人物とされ、1202年に書物でインドの数字を伝えた。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "is credited with introducing the decimal system to Europe",
+       "instrumental in bringing the system into European mathematics in 1202"
+      ],
+      "url": "https://en.wikipedia.org/wiki/0",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。『書物で』とある箇所は、確認した本文の該当部分に書かれていない（Liber Abaci は参考文献に名があるのみ）。",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "バクシャーリー写本の年代：Oxford の炭素年代測定は3〜4世紀の紙葉を含むとするが、National Geographic は学者が8〜12世紀と考えていたと書き、Wikipedia '0' は全体を799〜1102年と記す。台本は『一部が3〜4世紀』と限定した。",
+    "『最古の位取りのゼロ』は、点（写本）・丸（碑文）・位置（メソアメリカ）で基準が違い、どれが最初かは断定しない。",
+    "メソアメリカのゼロは、旧世界の記数法に影響しなかったと考えられている（Wikipedia '0'）。インドのゼロとは別の流れである。"
+   ],
+   "script_ja": [
+    {
+     "line": "「0」はどこで生まれたのでしょう。",
+     "facts": [],
+     "telop": "ゼロの始まりは？",
+     "visual": "砂に指で円を描く手元"
+    },
+    {
+     "line": "古代バビロニアには、空いた位を示す記号がすでにありました。ただし、数として扱われてはいませんでした。",
+     "facts": [
+      0
+     ],
+     "telop": "空位の記号は古い",
+     "visual": "粘土板とくさび形の印"
+    },
+    {
+     "line": "インドの写本では、一部の紙葉が3〜4世紀のもので、空位を示す点が使われています。",
+     "facts": [
+      2
+     ],
+     "telop": "インドの点",
+     "visual": "樺の樹皮の写本と、小さな点"
+    },
+    {
+     "line": "そして628年、ブラーマグプタが、ゼロを数として説明した最初の文献を書きました。",
+     "facts": [
+      3
+     ],
+     "telop": "628年 数としてのゼロ",
+     "visual": "年表の628年に印がつく"
+    },
+    {
+     "line": "十進の数字としてのゼロの確実な最古の例は、カンボジアの683年の碑文。丸いゼロが確実に現れるのは、インドの876年の碑文です。",
+     "facts": [
+      5,
+      4
+     ],
+     "telop": "683年と876年の碑文",
+     "visual": "石碑に刻まれた数字の拓本"
+    },
+    {
+     "line": "ヨーロッパへは、フィボナッチが1202年に十進法を伝えたと言われます。",
+     "facts": [
+      7
+     ],
+     "telop": "欧州へは1202年",
+     "visual": "インドからイタリアへ伸びる矢印"
+    },
+    {
+     "line": "ゼロは一人の発明ではなく、各地で記号が生まれ、インドで数になりました。",
+     "facts": [
+      0,
+      1,
+      3
+     ],
+     "telop": "ゼロは積み重ね",
+     "visual": "各地の記号が一列に並ぶ"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Where did zero come from? Zero is two ideas: a gap marker, and a number.",
+     "facts": [],
+     "telop": "Where did zero come from?"
+    },
+    {
+     "line": "Babylonians already marked an empty place in a number with a pair of slanted wedges, but it was not treated as a number.",
+     "facts": [
+      0
+     ],
+     "telop": "Gap marker"
+    },
+    {
+     "line": "In India, the Bakhshali manuscript uses a dot for an empty place. Oxford carbon dating put some of its pages in the third or fourth century.",
+     "facts": [
+      2
+     ],
+     "telop": "A dot in India"
+    },
+    {
+     "line": "In 628, the Indian mathematician Brahmagupta wrote the first text to describe zero as a number.",
+     "facts": [
+      3
+     ],
+     "telop": "628: a number"
+    },
+    {
+     "line": "The oldest firmly dated zero as a decimal figure is on a 683 inscription in Cambodia. A clear round zero appears on an Indian inscription of 876.",
+     "facts": [
+      5,
+      4
+     ],
+     "telop": "683 and 876"
+    },
+    {
+     "line": "Fibonacci is credited with bringing the decimal system to Europe in 1202. Zero was not one person's invention. It was built up in many places.",
+     "facts": [
+      7,
+      0,
+      3
+     ],
+     "telop": "Built in many places"
+    }
+   ],
+   "caution": "『ゼロの発明者』を一人に言い切らない。バクシャーリー写本の年代は研究者の間で議論があるため、『一部が3〜4世紀とされる』と書く。",
+   "unverified": [
+    "日本語の事典（kotobank）は接続時にボット確認が出て開けなかった。",
+    "バクシャーリー写本の年代への異論（Plofker らの反論論文）は、検索で存在を確かめただけで本文は読んでいない。",
+    "Wikipedia の『799〜1102年』の記述は、他の出典（オックスフォードの発表）と食い違うため、台本では使わない。"
+   ],
+   "audit": "5行目：876年を『最古級』としつつカンボジア683年を並べると順序が矛盾するため、683年（十進の数字としての確実な最古）と876年（丸いゼロが確実に現れる）に書き分けた（EN も同様）。3行目に『一部の』を補い、4行目『計算する』を『説明した』（事実は describing）に、最終行の『積み重ね』を事実の範囲（各地で記号→インドで数）に、EN のフィボナッチは『is credited with』に直した。"
+  },
+  {
+   "id": "o081",
+   "q": "「＠」はもともと何の記号だったのか",
+   "title_ja": "「＠」はもとは何の記号だった？",
+   "title_en": "What was the @ sign before email?",
+   "answer": "商人が量と単価を書く記号で、1536年の手紙では単位『アンフォラ』を表したとされる（由来は諸説）。",
+   "facts": [
+    {
+     "t": "＠は、1536年のフィレンツェの商人フランチェスコ・ラピの手紙が最古の例と普通は言われ、ワインの単位アンフォラの意味で使われた。",
+     "src": "Mental Floss 'The First Known Uses of 6 Common Typographic Symbols'",
+     "url": "https://www.mentalfloss.com/article/504484/first-known-uses-6-common-typographic-symbols",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "usually dated to 1536 in a letter from a Florentine merchant, Francesco Lapi",
+       "used it to mean a unit of wine called “amphorae.”"
+      ],
+      "url": "https://www.mentalfloss.com/article/504484/first-known-uses-6-common-typographic-symbols",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "歴史家ジョルジョ・スタビレは、1536年5月4日にセビリアからローマへ送られたラピの商業文書の＠を、アンフォラ（重さと容量の単位）の意味と解釈した。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "sent by Florentine Francesco Lapi from Seville to Rome on May 4, 1536",
+       "interpreted to mean amphora (anfora), a unit of weight and volume"
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "カタルーニャ語・スペイン語・ポルトガル語では、25ポンドに当たる重さの単位アローバの略号として長く使われてきた。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "abbreviation of arroba, a unit of weight equivalent to 25 pounds"
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1448年のスペインの『アリサの表』には、＠に似た記号が小麦の輸送を示すのに使われている。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "A symbol resembling an @ is found in the Spanish \"Taula de Ariza\"",
+       "a wheat shipment from Castile to Aragon, in 1448"
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "＠の形をした最古の記号は、1345年のブルガリア語訳の年代記にあり、『アーメン』の頭文字である。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The earliest yet discovered symbol in this shape is found in a 1345 Bulgarian translation of a Greek chronicle"
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "本文は『amen の頭文字が＠に似た形』と書く。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "英語での名前は『10個＠1.5ポンド』のように数量と単価を示す使い方に由来するが、正確な由来は不明である。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The name of the symbol arises from its original use in showing quantities and their price per unit",
+       "The precise origin of the symbol is uncertain."
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "電子メールの宛先に＠を使い始めたのは、BBN のレイ・トムリンソンで1971年とされる。",
+     "src": "Wikipedia 'At sign'",
+     "url": "https://en.wikipedia.org/wiki/At_sign",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Ray Tomlinson of BBN Technologies is credited for having introduced this usage in 1971"
+      ],
+      "url": "https://en.wikipedia.org/wiki/At_sign",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "＠は1970年代初めにはほとんど使われなくなっており、トムリンソンがキーボードでその＠を見つけて、最初の試作メールに使った。",
+     "src": "Mental Floss 'The First Known Uses of 6 Common Typographic Symbols'",
+     "url": "https://www.mentalfloss.com/article/504484/first-known-uses-6-common-typographic-symbols",
+     "tier": "B",
+     "verified": true,
+     "t_old": "＠は1970年代初めにはほとんど使われなくなっており、トムリンソンが宛先の区切りに選んだ。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The sign had largely fallen out of use by the early 1970s",
+       "noticed the little-used @ on his computer keyboard, and used it to send a prototype email"
+      ],
+      "url": "https://www.mentalfloss.com/article/504484/first-known-uses-6-common-typographic-symbols",
+      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。『宛先の区切りに選んだ』という書き方は本文になく、本文は『キーボードにほとんど使われない＠を見つけ、試作メールに使った』。",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "最古の例：1536年のラピの手紙が通説だが、Mental Floss は1448年の文書を挙げる研究者がいると書き、Wikipedia 'At sign' は1345年のブルガリア語写本の文字を最古の形とする。どれを『同じ記号』とみなすかで答えが変わる。",
+    "1536年の＠の意味：Wikipedia 'At sign' は『アンフォラ』と解釈と書き、スペイン語圏ではアローバの略とも説明される。どちらが元かは断定しない。",
+    "正確な由来は不明である（Wikipedia 'At sign'）。"
+   ],
+   "script_ja": [
+    {
+     "line": "メールに必ず入る「＠」。もとは何の記号だったのでしょう。",
+     "facts": [],
+     "telop": "＠のもとの意味は？",
+     "visual": "キーボードの＠キーに光が当たる"
+    },
+    {
+     "line": "有力なのは商人の計量単位の記号という説。1536年、フィレンツェの商人がワインの単位「アンフォラ」の意で書いた手紙が最古の例と言われます。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "最古は1536年の手紙",
+     "visual": "古い商人の手紙と、ワインの壺"
+    },
+    {
+     "line": "スペインやポルトガルでは、重さの単位「アローバ」の記号としても使われてきました。",
+     "facts": [
+      2
+     ],
+     "telop": "アローバの記号",
+     "visual": "天秤と袋の絵"
+    },
+    {
+     "line": "もっと古い例に、1448年のスペインの記録や1345年の写本の文字も挙げられます。",
+     "facts": [
+      3,
+      4
+     ],
+     "telop": "もっと古い例も",
+     "visual": "古い写本の文字の拡大図"
+    },
+    {
+     "line": "由来は不明ですが、英語名は「10個＠1.5ポンド」のように単価を示す使い方から。",
+     "facts": [
+      5
+     ],
+     "telop": "「単価」を示す記号",
+     "visual": "値札の手書き文字"
+    },
+    {
+     "line": "70年代初めにはほぼ廃れていましたが、1971年にトムリンソンがメールの宛先へ使い始めたとされます。",
+     "facts": [
+      7,
+      6
+     ],
+     "telop": "1971年にメールへ",
+     "visual": "古い計算機と宛先の文字"
+    },
+    {
+     "line": "商いの小さな記号が、インターネットの記号になりました。",
+     "facts": [],
+     "telop": "商いからネットへ",
+     "visual": "＠が画面の中で大きくなる"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "The @ sign is in every email address. What was it before email?",
+     "facts": [],
+     "telop": "What was @ before email?"
+    },
+    {
+     "line": "Possibly a trader's shorthand for a unit of measure. In 1536 a Florentine merchant, Francesco Lapi, wrote it in a letter to mean an amphora, a unit of wine.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "1536: a merchant's letter"
+    },
+    {
+     "line": "In Spain and Portugal it also stood for the arroba, a unit of weight. There are claims of earlier forms, in a 1448 Spanish record and a 1345 Bulgarian manuscript.",
+     "facts": [
+      2,
+      3,
+      4
+     ],
+     "telop": "Older claims"
+    },
+    {
+     "line": "In English it meant 'at the price of', as in 10 widgets at 1.50 pounds each. By the early 1970s it was rarely used.",
+     "facts": [
+      5,
+      7
+     ],
+     "telop": "'At the price of'"
+    },
+    {
+     "line": "Then in 1971, Ray Tomlinson chose it for email addresses, and an old trader's mark went online.",
+     "facts": [
+      6
+     ],
+     "telop": "1971: email"
+    }
+   ],
+   "caution": "『＠の由来』は不明な点が多いので、『最古とされる例』『説がある』と留保する。日本語の台本では全角＠を使い、キーボードの商標ロゴなどは描かない。",
+   "unverified": [
+    "日本語の事典（kotobank）は接続時にボット確認が出て開けなかった。",
+    "6〜7世紀の修道士がラテン語 ad の合字として使い始めた、という説は、本文を読める出典で確かめられず、載せていない。",
+    "MoMA の収蔵ページ（トムリンソン）は検索要約のみで、本文は開けていない。"
+   ],
+   "audit": "2行目の断定『答えは』を『有力なのは…という説』に（由来は不明のため）。5行目に『正確な由来は不明』を加えた。6行目『廃れて』を『ほとんど使われなくなって』に。EN 2行目も『Possibly』で留保。"
+  },
+  {
+   "id": "o092",
+   "q": "じゃんけんはどこで生まれたのか",
+   "title_ja": "じゃんけんはどこで生まれた？",
+   "title_en": "Where did rock-paper-scissors come from?",
+   "answer": "中国の拳遊びが江戸時代に長崎などを経て日本に伝わり、日本で今の形になったとされる",
+   "facts": [
+    {
+     "t": "現在よく知られる日本の三すくみ拳「じゃんけん」は、17世紀に伝わった中国の遊びの変形とされる。",
+     "src": "Rock paper scissors（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a variation of the Chinese games introduced in the 17th century"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "中国の明代の書物には、この種の遊びが漢代にさかのぼると書かれているが、その記述は曖昧とされる。",
+     "src": "Rock paper scissors（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Ming-dynasty writer Xie Zhaozhe",
+       "the game dated back to the time of the Han dynasty"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+      "note": "本文に「ambiguous」の注記あり",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "日本最古の三すくみ拳として虫拳が知られ、ナメクジ・カエル・ヘビを使った。",
+     "src": "Rock paper scissors（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Mushi-ken, the earliest Japanese sansukumi-ken game"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+      "note": "本文の図説に（1809）とある。カエル・ナメクジ・ヘビの記述も本文にある",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "中国の「ムカデ」を表す字が「ナメクジ」の字と取り違えられたらしい。",
+     "src": "Rock paper scissors（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the Chinese characters for the venomous centipede (蜈蜙) were apparently confused with the characters for the slug"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "石・紙・はさみの現代の形は、江戸と明治の間の19世紀後半に成立した。",
+     "src": "Rock paper scissors（Wikipedia）",
+     "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+     "tier": "C",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the modern version of the game was created in the late 19th century, between the Edo and Meiji periods"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "日本大百科全書は、じゃんけんを拳の一種（石拳）とし、元禄初期に中国から長崎に伝わったものが長崎から京阪、江戸へ広まったと説明する。",
+     "src": "じゃんけん（日本大百科全書, コトバンク）",
+     "url": "https://kotobank.jp/word/%E3%81%98%E3%82%84%E3%82%93%E3%81%91%E3%82%93-3155562",
+     "tier": "A",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://kotobank.jp/word/%E3%81%98%E3%82%84%E3%82%93%E3%81%91%E3%82%93-3155562",
+      "note": "コトバンクは開けない。開ける出典で長崎・元禄・京阪江戸の記述を探したが見つからず（Wikipediaにも無い）。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "拳の日本への伝来時期は、日本大百科全書は元禄初期、精選版日本国語大辞典は寛永年間（1624〜44）とし、資料で異なる。",
+     "src": "拳（コトバンク）",
+     "url": "https://kotobank.jp/word/%E6%8B%B3-60234",
+     "tier": "A",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://kotobank.jp/word/%E6%8B%B3-60234",
+      "note": "コトバンクは開けない。代替も未発見。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "石拳（じゃんけん）は、江戸末期の随筆『巷街贅説』に記述が見られる。",
+     "src": "石拳（山川日本史小辞典, コトバンク）",
+     "url": "https://kotobank.jp/word/%E7%9F%B3%E6%8B%B3-432065",
+     "tier": "A",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://kotobank.jp/word/%E7%9F%B3%E6%8B%B3-432065",
+      "note": "コトバンクは開けない。代替も未発見。",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "伝来の年は、日本大百科全書（元禄初期）と精選版日本国語大辞典（寛永年間）で食い違う（コトバンク）。",
+    "虫拳から石拳を経て今のじゃんけんになったという流れは通説的な説明で、確定した史実としては扱えない。",
+    "漢代起源という中国側の説は、Rock paper scissors（Wikipedia）でも曖昧な記述とされ、確かめられていない。",
+    "「じゃんけんぽん」の語源は別の論点で、ここでは扱わない。"
+   ],
+   "script_ja": [
+    {
+     "line": "じゃんけんは、どこで生まれたのでしょう。",
+     "facts": [],
+     "telop": "じゃんけんの故郷は？",
+     "visual": "グー・チョキ・パーの手が三つ並ぶ"
+    },
+    {
+     "line": "答えは、中国の遊びが日本に伝わり、変化したものとされます。",
+     "facts": [
+      0,
+      5
+     ],
+     "telop": "中国の遊びが原型",
+     "visual": "中国と日本をつなぐ矢印の地図"
+    },
+    {
+     "line": "長崎から京阪、江戸へ広まったとされます。",
+     "facts": [
+      5
+     ],
+     "telop": "長崎から江戸へ",
+     "visual": "長崎から江戸へ線が伸びる地図"
+    },
+    {
+     "line": "日本最古の三すくみ拳とされるのは、ナメクジ、カエル、ヘビの「虫拳」です。",
+     "facts": [
+      2
+     ],
+     "telop": "ナメクジ・カエル・ヘビ",
+     "visual": "三匹の動物が輪になって並ぶ"
+    },
+    {
+     "line": "グー・チョキ・パーの今の形になったのは、江戸と明治の間、19世紀後半といわれます。",
+     "facts": [
+      4
+     ],
+     "telop": "今の形は19世紀後半",
+     "visual": "年表に手の形が並ぶ"
+    },
+    {
+     "line": "ただし、伝来の時期は資料で異なるとされ、はっきりしません。",
+     "facts": [
+      6
+     ],
+     "telop": "伝来の時期は諸説",
+     "visual": "年表に二つの印"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "Where did rock-paper-scissors come from?",
+     "facts": [],
+     "telop": "Where did it begin?"
+    },
+    {
+     "line": "It is generally traced to Chinese hand games introduced to Japan in the 17th century.",
+     "facts": [
+      0
+     ],
+     "telop": "From Chinese hand games"
+    },
+    {
+     "line": "It is said to have spread from Nagasaki to Kyoto, Osaka, and then Edo.",
+     "facts": [
+      5
+     ],
+     "telop": "Nagasaki to Edo"
+    },
+    {
+     "line": "The earliest Japanese version, mushi-ken, used a slug, a frog and a snake, each beating the next in a loop.",
+     "facts": [
+      2
+     ],
+     "telop": "Slug, frog, snake"
+    },
+    {
+     "line": "The rock, paper and scissors we know today took shape in the late 19th century, between the Edo and Meiji periods.",
+     "facts": [
+      4
+     ],
+     "telop": "Today's form: late 1800s"
+    },
+    {
+     "line": "Even the date it arrived is said to differ between sources.",
+     "facts": [
+      6
+     ],
+     "telop": "Arrival date: said to differ"
+    }
+   ],
+   "caution": "中国での漢代起源説は曖昧なため台本では使わない。伝来年や虫拳からの流れは「といわれる」で留保する。",
+   "unverified": [
+    "コトバンクの本文（日本大百科全書・山川日本史小辞典・精選版日本国語大辞典）が開けず、検索結果の要約のみ。quote は空欄",
+    "『巷街贅説』の成立年・原文は未確認",
+    "日本以外（欧米）への広まりの年は台本に使っていない"
+   ],
+   "audit": "開けないfact5・6に頼る行（JA2〜3・6行、EN3・6行）を「とされる」の断定回避に直した。JA2行目の『拳という遊び』『事典は説明します』を削除。JA4行目は「昔の三すくみ」→「日本最古の三すくみ拳とされる」。"
+  },
+  {
+   "id": "o099",
+   "q": "バレンタインデーにチョコレートを贈る習慣はどう始まったのか",
+   "title_ja": "バレンタインのチョコはいつ始まった？",
+   "title_en": "How did Valentine's chocolate begin in Japan?",
+   "answer": "日本の始まりは諸説。神戸のモロゾフの1936年の広告説が有力とされ、定着は1950〜60年代の百貨店・菓子会社の販促",
+   "facts": [
+    {
+     "t": "日本でバレンタインにチョコを贈る習慣の起源には諸説ある。最も広く受け入れられているのは、1936年に神戸のモロゾフが英字紙ジャパン・アドバタイザー（2月12日付）にチョコを贈ろうと呼びかける広告を出した説。",
+     "src": "Valentine's Day and White Day in Japan（nippon.com）",
+     "url": "https://www.nippon.com/en/features/jg00025/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the most commonly accepted is that it started in 1936, when the Kobe-based confectioner Morozoff placed an advertisement in the February 12 edition of the English-language newspaper Japan Advertiser"
+      ],
+      "url": "https://www.nippon.com/en/features/jg00025/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1958年2月、チョコレート店メリーが東京の百貨店で日本初のバレンタインのフェアを開いた。",
+     "src": "Valentine's Day and White Day in Japan（nippon.com）",
+     "url": "https://www.nippon.com/en/features/jg00025/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In February 1958 the Japanese chocolatier Mary’s launched Japan’s first-ever Valentine’s fair at a department store in Tokyo"
+      ],
+      "url": "https://www.nippon.com/en/features/jg00025/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1960年には森永製菓が、恋人にチョコを贈ることを勧める大きなキャンペーンを行った。",
+     "src": "Valentine's Day and White Day in Japan（nippon.com）",
+     "url": "https://www.nippon.com/en/features/jg00025/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "in 1960 the candy company Morinaga came out with its own major campaign"
+      ],
+      "url": "https://www.nippon.com/en/features/jg00025/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1960年代半ばには、各社がハート形チョコを「女性から男性へ」の贈り物として売り、習慣が固まった。",
+     "src": "Valentine's Day and White Day in Japan（nippon.com）",
+     "url": "https://www.nippon.com/en/features/jg00025/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The tradition was firmly cemented by the middle of the 1960s",
+       "heart-shaped chocolates as ideal gifts for women to give to men"
+      ],
+      "url": "https://www.nippon.com/en/features/jg00025/",
+      "note": "",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "日本大百科全書は、神戸のモロゾフが1936年と1952年ごろに習慣の導入を試みたが定着せず、1958年にメリーチョコレートカムパニーが女性から男性へ贈る習慣を広めたとする。",
+     "src": "バレンタインデー（日本大百科全書, コトバンク）",
+     "url": "https://kotobank.jp/word/%E3%81%B0%E3%82%8C%E3%82%93%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%83%BC-3164457",
+     "tier": "A",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://kotobank.jp/word/%E3%81%B0%E3%82%8C%E3%82%93%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%83%BC-3164457",
+      "note": "コトバンクは開けない（HTTP 202空応答の対象）。Wikipediaのモロゾフ項で1936年広告は確認できたが、1952年試行・定着せずの部分は確認できず。1958年メリーはnippon.comで確かめた（fact1）。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "モロゾフは自社の発表で、1932年に日本で初めてバレンタインチョコを発売したとしている。",
+     "src": "モロゾフ 2018年バレンタイン展開ブランドのご案内（PR TIMES）",
+     "url": "https://prtimes.jp/main/html/rd/p/000000070.000020853.html",
+     "tier": "S",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://prtimes.jp/main/html/rd/p/000000070.000020853.html",
+      "note": "PR TIMESは開ける一覧に無い。モロゾフの1932年発売の主張は未確認。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "1980年代以降は、恋愛と関係なく友人・同僚にも贈る「義理チョコ」「友チョコ」などに広がった。",
+     "src": "Valentine's Day and White Day in Japan（nippon.com）",
+     "url": "https://www.nippon.com/en/features/jg00025/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "giri-choko (“obligatory” chocolates given to classmates, teachers, and the like)",
+       "tomo-choko given to tomodachi, or friends"
+      ],
+      "url": "https://www.nippon.com/en/features/jg00025/",
+      "note": "1980年代以降の変化は本文にある",
+      "date": "2026-12-18"
+     }
+    }
+   ],
+   "disputed": [
+    "日本の「最初」は諸説ある：モロゾフ1936年の広告説（nippon.com）、モロゾフ自身の1932年発売の主張（同社発表）、1958年のメリー説（日本大百科全書・nippon.com）、1960年の森永の販促。",
+    "1936年の広告は在留外国人向けだったとされ、日本人に広く根づいたきっかけとは言い切れない（文春オンラインの検証記事を検索結果で確認、本文は未取得）。",
+    "日本大百科全書の別項（日本文化いろは事典）は伊勢丹の販売を起点とする別の説明をしており、項目間で食い違う（検索結果の要約のみ）。"
+   ],
+   "script_ja": [
+    {
+     "line": "日本で、バレンタインにチョコを贈る習慣は、どう始まったのでしょう。",
+     "facts": [],
+     "telop": "チョコを贈る習慣の始まり",
+     "visual": "2月14日のカレンダーとチョコの箱"
+    },
+    {
+     "line": "実は、「最初」とされる出来事が複数あり、はっきり決まっていません。",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "「最初」は諸説あり",
+     "visual": "複数の吹き出しが「私が最初」と並ぶ"
+    },
+    {
+     "line": "最も広く受け入れられている説は、1936年に神戸のモロゾフが英字新聞に出した広告です。",
+     "facts": [
+      0
+     ],
+     "telop": "1936年 モロゾフの広告説",
+     "visual": "年表と新聞紙面のイメージ（ロゴなし）"
+    },
+    {
+     "line": "1958年には、東京の百貨店でメリーがバレンタインのフェアを開きました。",
+     "facts": [
+      1
+     ],
+     "telop": "1958年 百貨店のフェア",
+     "visual": "百貨店の売り場に並ぶチョコ"
+    },
+    {
+     "line": "1960年には森永製菓も大きなキャンペーンを行い、1960年代半ばに習慣が固まったといわれます。",
+     "facts": [
+      2,
+      3
+     ],
+     "telop": "1960年代に定着",
+     "visual": "ハート形チョコが年表に並ぶ"
+    },
+    {
+     "line": "各社は、ハート形のチョコを女性から男性への贈り物として売り込みました。",
+     "facts": [
+      3
+     ],
+     "telop": "女性から男性へ",
+     "visual": "手作りチョコを渡す手元"
+    }
+   ],
+   "script_en": [
+    {
+     "line": "How did Valentine's chocolate start in Japan?",
+     "facts": [],
+     "telop": "Valentine's in Japan"
+    },
+    {
+     "line": "Several events are called the first, so the true origin is debated.",
+     "facts": [
+      0,
+      1
+     ],
+     "telop": "Who was first? Disputed"
+    },
+    {
+     "line": "The most widely accepted story points to 1936, when a Kobe confectioner ran an ad in an English-language newspaper.",
+     "facts": [
+      0
+     ],
+     "telop": "1936: a newspaper ad"
+    },
+    {
+     "line": "In 1958, a Tokyo chocolatier held what is called Japan's first Valentine's fair at a department store.",
+     "facts": [
+      1
+     ],
+     "telop": "1958: department-store fair"
+    },
+    {
+     "line": "Then, in 1960, a major candy maker launched its own campaign, and by the mid-1960s the custom had taken hold.",
+     "facts": [
+      2,
+      3
+     ],
+     "telop": "1960s: it sticks"
+    },
+    {
+     "line": "Makers marketed heart-shaped chocolates as gifts from women to men.",
+     "facts": [
+      3
+     ],
+     "telop": "Women give to men"
+    }
+   ],
+   "caution": "どの会社が最初かは断定せず、「諸説」「〜という説」で通す。会社名は事実として触れる程度にし、ロゴや商品パッケージは描かない。",
+   "unverified": [
+    "モロゾフ・メリー・森永・伊勢丹の各社の公式ページ本文は開けず、各社の公式な主張の原文は未確認",
+    "1936年の広告の現物・掲載面の確認（一次資料）は未了",
+    "日本大百科全書の本文はコトバンクが開けず、検索結果の要約から引いたため、該当文の原文照合は未了",
+    "伊勢丹・1952年・1965年説の詳細は未確認"
+   ],
+   "audit": "JA2行目：『最初を名乗る会社が複数』は開けないfact4・5に頼るため、確認できたfact0・1の範囲（最初とされる出来事が複数）に直した。JA3行目「有力な説」→「最も広く受け入れられている説」（本文の語）。EN最終行の「became the norm in Japan」を削除。EN2行目も同様。"
+  }
+ ]
+}
