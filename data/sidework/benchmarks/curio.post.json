@@ -1,0 +1,35 @@
+{
+  "handle": "curio.post",
+  "platform": "Instagram",
+  "account": {
+    "u": "curio.post",
+    "name": "Curio.post",
+    "role": "手本",
+    "score": 3,
+    "theme": "その他",
+    "reason": "海外の健康・雑学を翻訳して量産。『希望』の話が伸び、増産で反応は半減",
+    "followers": "1.6万人（2026-12-17）",
+    "type": "メディア・まとめ"
+  },
+  "health_genres": ["医学・人体", "健康習慣"],
+  "synthesis_checks": [
+    {"label": "取得した投稿の数", "claimed": 385, "metric": "n"},
+    {"label": "いいねの中央値（全体）", "claimed": 27, "metric": "median"},
+    {"label": "いいね1,000超の件数", "claimed": 37, "metric": "over1000"},
+    {"label": "医学・人体の件数", "claimed": 108, "metric": "genre:医学・人体:n"},
+    {"label": "健康習慣の件数", "claimed": 78, "metric": "genre:健康習慣:n"},
+    {"label": "脳・心理のいいね中央値", "claimed": 114, "metric": "genre:脳・心理:med"},
+    {"label": "社会・経済・事件のいいね中央値", "claimed": 8, "metric": "genre:社会・経済・事件:med"},
+    {"label": "1,000超のうち医学・人体", "claimed": 18, "metric": "genre:医学・人体:over1000"},
+    {"label": "1,000超のうち脳・心理", "claimed": 9, "metric": "genre:脳・心理:over1000"},
+    {"label": "画像1枚の投稿", "claimed": 257, "metric": "format:画像:n"},
+    {"label": "リールの投稿", "claimed": 7, "metric": "format:リール:n"},
+    {"label": "11月の投稿数", "claimed": 159, "metric": "month:2026-11:n"},
+    {"label": "11月のいいね中央値", "claimed": 38, "metric": "month:2026-11:med"},
+    {"label": "11月の1,000超", "claimed": 22, "metric": "month:2026-11:over1000"},
+    {"label": "12月の投稿数", "claimed": 225, "metric": "month:2026-12:n"},
+    {"label": "12月のいいね中央値", "claimed": 20, "metric": "month:2026-12:med"},
+    {"label": "12月の1,000超", "claimed": 15, "metric": "month:2026-12:over1000"},
+    {"label": "いいね最多の投稿", "claimed": 6821, "metric": "max"}
+  ]
+}

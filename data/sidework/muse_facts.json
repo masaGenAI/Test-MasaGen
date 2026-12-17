@@ -1,0 +1,333 @@
+{
+ "as_of": "2026-12-17",
+ "source_note": "公式（about.fb.com・muse.ai・Metaヘルプ）はこの環境のプロキシで403のため本文を読めていない。公式の記述は、note記事が引用・要約したものとして記録。",
+ "availability": {
+  "japan": "2026-10-23（日本時間）に提供開始。北米以外で最初の提供地域（米国は2026-09-08、カナダは約09-18と報道）",
+  "platforms": "iOSアプリ（iOS 18.0以降）・Androidアプリ・Web版 muse.ai。Instagram内のDMチャットではなく専用アプリ。WhatsApp/Instagramアプリ内での提供は確認できず",
+  "language": "日本語を含む39言語（App Store表示：日本語とその他38言語）",
+  "age": "18歳以上（App Store表示。Muse補足規約も18歳未満不可と検索要約）",
+  "pricing": "無料（使用制限あり・量は非公表、無料はMuse Sparkのみと報道）／Power 月20ドル・週5億Museトークン／Maximum 月100ドル・週30億トークン（繰越なし）。日本の円価格は「2,799円/月〜」とImpress Watch報道（note経由、公式円価格ではない）。紹介コードで双方10億トークン（最大20人、公式X 2026-09-16）。Meta ヘルプは提供地域を試験運用で限定と記載",
+  "not_yet_in_japan": "高度な音声モード、Muse Realtime Avatar（英語のみ）、Muse独自メールアドレスは日本での提供時期未定。メルカリ・マネーフォワードME・チケットぴあは連携を進める段階",
+  "check": "page",
+  "src": [
+   "https://note.com/samurai_worker/n/ndb7771e12386",
+   "https://note.com/socialmore/n/na9be52d26f87",
+   "https://note.com/yoki0119/n/n53afa541e953",
+   "https://note.com/npaka/n/nfe5f74b3e07c"
+  ]
+ },
+ "capabilities": [
+  {
+   "t": "バックグラウンドで続く長い作業",
+   "detail": "アプリを閉じても作業が続き、承認が必要なとき・状況が変わったときに通知が届く。利用者ごとの隔離VM「Muse Secure VM」で動作。ブラウザを開いてフォーム入力などの操作もする",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386",
+    "https://note.com/socialmore/n/na9be52d26f87"
+   ]
+  },
+  {
+   "t": "定期実行（毎日・毎週・自分で決めた間隔）",
+   "detail": "Meta公式ヘルプの記載として「毎日の状況確認や毎週のまとめなど決まった予定でタスクを実行できる」。チャットで「毎週月曜9時に〜して」と頼むと登録、結果はチャットに届く。画面上部のアシスタントアイコン「今後の予定」で一覧。止めるまで続く。ある利用者は頼んでいない毎朝7時のタスクが勝手に追加されたと報告",
+   "check": "page",
+   "src": [
+    "https://note.com/taki_sns1/n/n5cdcab456e16"
+   ]
+  },
+  {
+   "t": "並列サブエージェント・長時間作業（モデル側）",
+   "detail": "Muse Wonder系は Active Memory / Active Focus / サブエージェント（並列実行）を特徴とする（npaka、2026-10-13）。ただしこの時点でWonderはAPIとMuse Code向けで、Museエージェントへの導入は「今後」。日本のMuseアプリで並列サブエージェントが使えるかは未確認",
+   "check": "page",
+   "src": [
+    "https://note.com/npaka/n/nfe5f74b3e07c",
+    "https://note.com/yoki0119/n/n53afa541e953"
+   ]
+  },
+  {
+   "t": "記憶",
+   "detail": "本人にとって大切なことを記憶し、過去の会話をふまえて提案・行動",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "コネクタ（公式に確認できたもの）",
+   "detail": "日本の公式発表：Gmail・Googleカレンダー・Instagram など。買い物・旅行：Stripe・Shopify・Trip.com・Agoda・Klook。Facebook・Instagram・Threadsは同じアカウントセンターなら自動接続（記事の解説）。Google ドライブ（ChatGPTとの受け渡しに使う例あり）、Notion、Canva、Slack、1Passwordは記事・検索要約で言及（日本での公式確認は未）。コネクタ総数は記事により55／156／208と食い違う",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386",
+    "https://note.com/madory3150/n/n502c74495d44",
+    "https://note.com/socialmore/n/na9be52d26f87",
+    "https://library.libecity.com/articles/01M80P1NXA0MDMF943ZVF92V34"
+   ]
+  },
+  {
+   "t": "Web調査・ブラウザ操作",
+   "detail": "複数サイトを見て回り表にまとめる使い方が紹介。公式ページだけを見てURL付きで表にさせる、などの例",
+   "check": "page",
+   "src": [
+    "https://note.com/nihongo1000/n/n17e8cbddb91d",
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "画像生成",
+   "detail": "画像生成モデルは別製品「Muse Image」（テキストから生成・編集）。Museアプリ内で画像生成できると紹介する解説あり（cg-method、検索要約のみ）。2026年7月にInstagramへ導入された一部の画像機能は他人の写真を同意なく使える点が批判され数日で停止（ソーシャルモア）",
+   "check": "page",
+   "src": [
+    "https://note.com/npaka/n/nfe5f74b3e07c",
+    "https://note.com/socialmore/n/na9be52d26f87",
+    "https://note.com/nihongo1000/n/n17e8cbddb91d"
+   ]
+  },
+  {
+   "t": "ファイル・表の作成",
+   "detail": "表にまとめる、ブログ用の比較表などの使い方は複数の記事にあるが、Excel/スプレッドシート等のファイル出力の公式仕様は未確認",
+   "check": "search",
+   "src": [
+    "https://note.com/nihongo1000/n/n17e8cbddb91d"
+   ]
+  }
+ ],
+ "instagram": [
+  {
+   "t": "保存した投稿・リールの活用（日本で使える）",
+   "detail": "日本の公式発表でInstagramについて明記されているのは保存コンテンツの活用のみ（ソーシャルモア）。例：保存リールから買い物リスト",
+   "check": "page",
+   "src": [
+    "https://note.com/socialmore/n/na9be52d26f87",
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "共有メニューからMuseへ送る",
+   "detail": "見ている投稿をMuseに送って要約・質問。日本では順次表示、海外報道ベース",
+   "check": "page",
+   "src": [
+    "https://note.com/socialmore/n/na9be52d26f87"
+   ]
+  },
+  {
+   "t": "プロアカウントのインサイト分析",
+   "detail": "「Muse for Small Business」でインサイト・広告アカウントと連携できるが、米国・カナダのみ。日本向けの正式発表待ち（ソーシャルモア）。別の記事（nihongo1000）には、Instagram接続で『保存が多かった投稿の共通点を挙げさせる』使い方が紹介されているが、実機確認の記載はない",
+   "check": "page",
+   "src": [
+    "https://note.com/socialmore/n/na9be52d26f87",
+    "https://note.com/nihongo1000/n/n17e8cbddb91d"
+   ]
+  },
+  {
+   "t": "投稿・リール・カルーセルの公開／予約（未検証）",
+   "detail": "postfa.st は、Metaのコネクタ定義にInstagram投稿・リール・カルーセルの公開と予約があり、毎回承認が要る（タスクごとに許可も可）、予約済みの一覧・編集・取消はできない、と書くが筆者は未検証。日本での可否は未確認",
+   "check": "search",
+   "src": [
+    "https://postfa.st/blog/meta-muse-ai-social-media-managers"
+   ]
+  },
+  {
+   "t": "外部の予約ツールとの組み合わせ",
+   "detail": "Buffer＋Threadsで、予約が5件以下になったらMuseが補充する運用例（Brain教材の紹介、教材の宣伝記事）。Buffer接続の公式可否は未確認",
+   "check": "page",
+   "src": [
+    "https://note.com/deep_fowl8012/n/ncce4a0be66ea"
+   ]
+  },
+  {
+   "t": "Meta Business Suite・Edits との連携",
+   "detail": "MuseとBusiness Suite／Editsの連携を示す出典は見つからず。Business Suite自体の予約投稿は別機能（Muse経由ではない）",
+   "check": "search",
+   "src": []
+  }
+ ],
+ "limits": [
+  {
+   "t": "重要な操作の前に確認",
+   "detail": "メール送信・購入などの前に本人承認。操作の履歴（実行済み・予定）を確認可能。接続するアプリと範囲は選べ、いつでも解除可。パスワード・支払い方法はMuseから見えず、ログインが要る場面では止まりうる。ネット出入りは別エージェント「Sentinel」が管理",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386",
+    "https://note.com/yoki0119/n/n53afa541e953",
+    "https://note.com/socialmore/n/na9be52d26f87"
+   ]
+  },
+  {
+   "t": "学習への利用（オプトアウト）",
+   "detail": "日本語の発表：やりとりをAIモデルの学習に使わせないオプトアウトが可能。SmartScope（日本語版アプリ確認）は『データコントロール』の「AIモデルの改善にご協力ください」が初期でオン、と報告（Meta自身は初期値を明記せず）。会話・VM内データは広告システムと共有しないとMetaは説明",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386",
+    "https://note.com/socialmore/n/na9be52d26f87"
+   ]
+  },
+  {
+   "t": "共有リンクの問題",
+   "detail": "Claroc報告（2026-10-20）：共有リンクのホスト名に会話タイトルが入り6,800件超が見つかる。Metaは共有機能を一時停止と回答（Ars Technica経由）。12月時点の再開状況は未確認",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "Muse Confidential VM",
+   "detail": "本人の鍵で暗号化する環境を2026年中に導入予定としていたが、10月時点で未提供。12月時点は未確認",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "年齢",
+   "detail": "18歳以上",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "不正確さ",
+   "detail": "日本のApp Store説明文：不正確な情報や予期せぬ行動をとることがある。公式ヘルプにも同旨（taki引用）",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386",
+    "https://note.com/taki_sns1/n/n5cdcab456e16"
+   ]
+  },
+  {
+   "t": "AI生成物の表示・改変禁止",
+   "detail": "Muse補足規約（検索要約、発効2026-11-17と別報道の09-08で食い違い）：Museの出力に埋め込まれる機械可読マーク・透かし・メタデータの除去・改変は禁止。目に見えるAIラベルの要否は未確認",
+   "check": "search",
+   "src": [
+    "https://muse.ai/terms"
+   ]
+  },
+  {
+   "t": "利用上限",
+   "detail": "無料は上限あり（数字非公表）、上限到達で有料化か更新待ち。有料は週の枠で繰越なし",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  }
+ ],
+ "usecases": [
+  {
+   "t": "Museでできる副業6つ（SNSアフィリエイト・note記事・SNS運用代行・リサーチ代行・秘書・画像）",
+   "how": "Museに任せる：ネタ出し・反応分析・調べもの・比較表・投稿カレンダー案・数字の振り返り。自分：仕上げ・確認。『投稿はしないで』『見たページのURLも書いて』『数字は元ページで3つ以上確認』と線引き。成果の保証なし。難易度・収入は筆者の目安",
+   "who": "nihongo1000",
+   "platform": "note",
+   "url": "https://note.com/nihongo1000/n/n17e8cbddb91d",
+   "date": "2026-12-10",
+   "check": "page"
+  },
+  {
+   "t": "Museを寝ている間も働かせる4つの指示書",
+   "how": "定期タスクで夜に調べる・集める・まとめるを任せ、朝に決める・選ぶ・出すを自分で行う線引き。2026-10-30から使用。（無料部分で確認、指示書本体は有料部分）",
+   "who": "たき",
+   "platform": "note",
+   "url": "https://note.com/taki_sns1/n/n5cdcab456e16",
+   "date": "2026-12-01",
+   "check": "page"
+  },
+  {
+   "t": "Muse×Threads×Bufferで毎日のSNS投稿を任せる副業",
+   "how": "ジャンル調査・投稿10本の作成・Bufferへの予約、残り5件以下で補充させる。Brain教材（ワニワニくん作）の紹介でアフィリエイト広告つき。実機検証の記載なし",
+   "who": "いつきりゅう",
+   "platform": "note",
+   "url": "https://note.com/deep_fowl8012/n/ncce4a0be66ea",
+   "date": "2026-11-28",
+   "check": "page"
+  },
+  {
+   "t": "ChatGPT×MuseでSNS運用を仕組み化",
+   "how": "ChatGPTを編集長（企画・台本・分析）、Museを実務担当（接続アプリの情報整理・制作補助）、Google Driveで受け渡し。X・Instagram・Threads・YouTubeの使い分けと30日プラン。AI予約投稿と完全自動投稿は別と注意。（一部有料）",
+   "who": "まどぎわリーマン【Madory】",
+   "platform": "note",
+   "url": "https://note.com/madory3150/n/n502c74495d44",
+   "date": "2026-11-28",
+   "check": "page"
+  },
+  {
+   "t": "Meta「Muse」で何ができる？ Instagram連携の線引き",
+   "how": "日本で使えるInstagram機能と米国・カナダ限定のインサイト分析を区別。コレクション分けして保存しMuseに頼むコツ。SNS運用ツール会社の記事なので宣伝を含む",
+   "who": "ソーシャルモア",
+   "platform": "note",
+   "url": "https://note.com/socialmore/n/na9be52d26f87",
+   "date": "2026-11-24",
+   "check": "page"
+  },
+  {
+   "t": "Muse日本上陸｜使い方・料金・紹介の10億トークンを調べた",
+   "how": "公式の記載・報道・筆者の整理を分けて、料金表・共有リンク問題・学習設定を調査。調査日2026-10-24",
+   "who": "森本 洋平",
+   "platform": "note",
+   "url": "https://note.com/samurai_worker/n/ndb7771e12386",
+   "date": "2026-10-24",
+   "check": "page"
+  },
+  {
+   "t": "Museで副業・1人ビジネスは回るのか20の事例で分かった『渡していい仕事』",
+   "how": "X上の投稿。内容は未確認",
+   "who": "かい｜AI×業務効率化",
+   "platform": "X",
+   "url": "https://x.com/K_AI_Work/status/2120657825261343118",
+   "date": "不明",
+   "check": "search"
+  }
+ ],
+ "not_available": [
+  {
+   "t": "日本でのInstagramインサイト（数字）分析の公式提供",
+   "detail": "Muse for Small Businessは米国・カナダのみ",
+   "check": "page",
+   "src": [
+    "https://note.com/socialmore/n/na9be52d26f87"
+   ]
+  },
+  {
+   "t": "高度な音声モード／Realtime Avatar（英語のみ）／Muse独自メール",
+   "detail": "日本での提供時期未定",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "メルカリ・マネーフォワードME・チケットぴあ連携",
+   "detail": "連携を進める段階",
+   "check": "page",
+   "src": [
+    "https://note.com/samurai_worker/n/ndb7771e12386"
+   ]
+  },
+  {
+   "t": "Muse Wonderのエージェント版への導入",
+   "detail": "2026-10時点はAPI・Muse Code向け。12月の状況は未確認",
+   "check": "page",
+   "src": [
+    "https://note.com/npaka/n/nfe5f74b3e07c",
+    "https://note.com/yoki0119/n/n53afa541e953"
+   ]
+  },
+  {
+   "t": "予約済み投稿の一覧・編集・取消",
+   "detail": "Instagramコネクタはできないとの記載（postfa.st、未検証）",
+   "check": "search",
+   "src": [
+    "https://postfa.st/blog/meta-muse-ai-social-media-managers"
+   ]
+  }
+ ],
+ "unverified": [
+  "公式一次情報（about.fb.com/ja の日本発表、muse.ai、Metaヘルプ、muse.ai/terms）は環境の許可外で本文を読めず、note記事経由の引用のみ",
+  "Museから Instagramへ投稿・リール・予約投稿ができるか（日本での可否）。下書き保存、Edits、Business Suite連携",
+  "Instagram・Threadsのインサイト（数字）を日本で取れるか。個人アカウント含め",
+  "X・YouTube・noteのコネクタの有無。Notion・Googleドライブ・WhatsAppが日本で公式に使えるか（記事に言及はあるが公式確認なし）",
+  "動画生成（Runwayコネクタが検索要約に出るのみ）、音声生成、ファイル（Excel等）作成の公式仕様",
+  "Meta AIラベル（AIで作成）の要否、商用利用の条件",
+  "並列サブエージェントが日本のMuseアプリで使えるか",
+  "日本の円価格（2,799円/月〜は報道1件）と無料枠の量",
+  "共有リンク機能の再開状況、Confidential VMの提供状況（12月時点）",
+  "npakaのnote（2026-10-13）は『Museは日本で未提供』と書くが、提供開始前の記事で、10-23以降の複数記事と食い違うのは時期の差"
+ ]
+}

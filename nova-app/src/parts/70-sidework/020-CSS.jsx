@@ -36,7 +36,7 @@
     "リサーチ・台本": "Research & scripts", "音声": "Audio", "画像": "Images", "動画生成": "Video generation", "編集・字幕": "Editing & captions", "アバター": "Avatars", "投稿の自動化": "Posting automation", "分析": "Analytics",
     "調べる": "Research", "作る": "Make", "投稿": "Post", "管理": "Manage", "全体": "Overall",
     "台本": "Script", "編集": "Editing", "調査": "Research", "収録・編集": "Recording & editing", "切り出し": "Clipping",
-    "コネクタ（MCP）": "Connector (MCP)", "プラグイン": "Plugin",
+    "コネクタ（MCP）": "Connector (MCP)", "プラグイン": "Plugin", "外部エージェント": "External agent", "企画する": "Plan", "確かめる": "Check",
     "自動": "Auto", "半自動": "Semi-auto", "人": "Human",
     // 媒体とテーマの相性の段階
     "非常に高い": "Very high", "高い": "High", "中〜高": "Medium–high", "中": "Medium", "低〜中": "Low–medium", "低": "Low",
@@ -492,6 +492,66 @@
   .sw-mnav-i button{flex:0 0 auto;border:0;background:none;padding:2px 0 4px;font-size:12.5px;color:#93A6C6;border-bottom:2px solid transparent;cursor:pointer}
   .sw-mnav-i button.on{color:#fff;font-weight:800;border-bottom-color:var(--sky)}
 }
+/* Museで回す */
+.sw-mu-chk{display:inline-block;font-size:11.5px;font-weight:800;padding:1px 7px;border-radius:6px;white-space:nowrap;cursor:help;line-height:1.5}
+.sw-mu-who{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:800;padding:1px 9px;border-radius:99px;white-space:nowrap;line-height:1.5}
+.sw-mu-src{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12px}
+.sw-mu-legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:8px;font-size:12.5px;font-weight:800}
+.sw-mu-legend>span{display:inline-flex;gap:6px;align-items:baseline;font-weight:400}
+.sw-mu-legend .sw-sm{font-size:12px;color:inherit;opacity:.9}
+.sw-mu-li{position:relative;padding-left:14px;font-size:14px;line-height:1.6}
+.sw-mu-li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.sw-mu-plan{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;font-size:13.5px}
+.sw-mu-plan>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.sw-mu-plan .t{height:10px;background:var(--line2);border-radius:0 4px 4px 0;position:relative}
+.sw-mu-plan .t i{position:absolute;left:0;top:0;bottom:0;background:var(--blue);border-radius:0 4px 4px 0}
+.sw-mu-plan .t.unk{background:repeating-linear-gradient(90deg,#CBD5E1 0 5px,transparent 5px 9px)}
+.sw-mu-ny{padding:8px 0;border-top:1px solid var(--line2)}
+.sw-mu-ny:first-of-type{border-top:0;padding-top:0}
+.sw-mu-feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px}
+.sw-mu-feat>div,.sw-mu-cau>div{border:1px solid var(--line2);background:#F7F9FD;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.sw-mu-cau{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.sw-mu-do{display:flex;gap:6px;align-items:flex-start;font-size:13.5px;font-weight:700;color:var(--ok)}
+.sw-mu-do svg{flex-shrink:0;margin-top:4px}
+.sw-mu-mx{display:grid;grid-template-columns:112px minmax(0,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sw-mu-mx>.st{background:#F5F7FB;font-weight:800;font-size:14px;padding:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.sw-mu-mx>.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;padding:10px;border-top:1px solid var(--line)}
+.sw-mu-mx>:nth-child(-n+2){border-top:0}
+.sw-mu-dots{display:flex;gap:4px}
+.sw-mu-dots i{width:10px;height:10px;border-radius:50%}
+.sw-mu-cell{border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:9px 11px;background:var(--panel);display:flex;flex-direction:column;gap:4px;min-width:0}
+.sw-mu-foot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+.sw-mu-go{border:0;background:none;padding:0;font:inherit;font-size:12.5px;font-weight:700;color:var(--blue-d);cursor:pointer}
+.sw-mu-go:hover{text-decoration:underline}
+.sw-mu-p .sw-m1-cap{max-height:300px;overflow:auto;margin:0}
+.sw-mu-uc{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line2)}
+/* 参考アカウントのベンチマーク分析 */
+.sw-bm-g{display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;padding:4px 0;font-size:13.5px}
+.sw-bm-m{display:grid;grid-template-columns:minmax(0,96px) minmax(0,1.3fr) minmax(0,1fr) 52px;gap:12px;align-items:center;padding:6px 0;font-size:13.5px;border-top:1px solid var(--line2)}
+.sw-bm-g.h,.sw-bm-m.h{font-size:11px;color:var(--faint);font-weight:800;padding-top:0;border-top:0}
+.sw-bm-b{display:flex;align-items:center;gap:8px;min-width:0}
+.sw-bm-b .tr{flex:1 1 auto;height:12px;position:relative;min-width:24px}
+.sw-bm-b .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0}
+.sw-bm-b>span:last-child{font-variant-numeric:tabular-nums;font-weight:700;font-size:12px;color:var(--ink2);white-space:nowrap;min-width:28px}
+.sw-bm-top{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2);font-size:13.5px}
+.sw-bm-top:first-of-type{border-top:0}
+.sw-bm-ml{display:none}
+@media (max-width:700px){
+  .sw-mu-mx{grid-template-columns:1fr}
+  .sw-mu-mx>.st{flex-direction:row;align-items:center;justify-content:space-between;padding:8px 12px}
+  .sw-mu-mx>.cells{border-top:0}
+  .sw-mu-mx>:nth-child(2){border-top:0}
+  .sw-mu-uc{grid-template-columns:minmax(0,1fr) auto}
+  .sw-mu-uc>:first-child{grid-column:1/-1}
+  .sw-bm-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px}
+  .sw-bm-g>:first-child{grid-column:1/-1}
+  .sw-bm-g.h>:first-child{display:none}
+  .sw-bm-m{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px}
+  .sw-bm-m>:first-child{grid-column:1/-1}
+  .sw-bm-m>:last-child{grid-column:1/-1}
+  .sw-bm-m.h>:first-child,.sw-bm-m.h>:last-child{display:none}
+  .sw-bm-ml{display:inline}
+}
 `;
 
   // ---------- アイコン（線画） ----------
@@ -521,7 +581,7 @@
     { n: "00", label: "ダッシュボード", short: "ホーム", en: "Dashboard", shortEn: "Home", items: [["home", "ダッシュボード", "dash", "Dashboard"]] },
     { n: "01", label: "調べる", short: "調べる", en: "Research", shortEn: "Research", items: [["market", "市場", "market", "Markets"], ["media", "媒体", "media", "Platforms"], ["accounts", "参考アカウント", "users", "Reference accounts"]] },
     { n: "02", label: "企画する", short: "企画", en: "Plan", shortEn: "Plan", items: [["planx", "発信プラン", "target", "Publishing plan"], ["plans", "企画帳", "plan", "Episode plans"], ["neta", "ネタ帳", "bulb", "Idea bank"]] },
-    { n: "03", label: "作る", short: "作る", en: "Make", shortEn: "Make", items: [["m1", "第1か月の台本", "plan", "Month 1 scripts"], ["video", "AI動画の手順", "video", "AI video steps"], ["pipeline", "自動化", "flow", "Automation"], ["tools", "ツール比較", "tool", "Tool comparison"], ["connect", "MCP・連携", "plug", "MCP & integrations"]] },
+    { n: "03", label: "作る", short: "作る", en: "Make", shortEn: "Make", items: [["m1", "第1か月の台本", "plan", "Month 1 scripts"], ["video", "AI動画の手順", "video", "AI video steps"], ["pipeline", "自動化", "flow", "Automation"], ["muse", "Museで回す", "flow", "Run it with Muse"], ["tools", "ツール比較", "tool", "Tool comparison"], ["connect", "MCP・連携", "plug", "MCP & integrations"]] },
     { n: "04", label: "確かめる", short: "確かめる", en: "Check", shortEn: "Check", items: [["gate", "事実確認の関門", "shield", "Fact-check gate"], ["quality", "品質レポート", "check", "Quality report"], ["sources", "情報源", "book", "Sources"], ["rules", "規制・リスク", "scale", "Rules & risks"]] },
   ];
   const groupOf = (pg) => NAV.find((g) => g.items.some(([k]) => k === pg)) || NAV[0];
@@ -756,11 +816,13 @@
               ["Choose where to publish", "Compare usage rates and rising platforms", "media", "Platforms"],
               ["Pass the gate before publishing", "Check numbers, names and dates", "gate", "Gate"],
               ["Choose production and posting tools", "Compare budget stacks and MCP integrations", "tools", "Tools"],
+              ["Hand recurring research to Muse", "Role split by step and 4 ready-to-copy prompts", "muse", "Muse"],
             ] : [
               ["企画帳の事実を原文で確かめる", `未確認があと${FACTS.length - done}件`, "plans", "企画帳へ"],
               ["発信する媒体を決める", "利用率と伸び始めの媒体を比べる", "media", "媒体へ"],
               ["公開前に関門を通す", "数字・固有名詞・年月日を照合する", "gate", "関門へ"],
               ["制作と投稿のツールを決める", "予算別の組み合わせと MCP・連携を比べる", "tools", "ツールへ"],
+              ["定期の調べものを Muse に任せる", "工程ごとの割り振りと、コピーして使う依頼文4本", "muse", "Museへ"],
             ]).map(([t, d, k, b], i) => (
               <div key={i} className="sw-todo">
                 <span className="sw-todo-n">{i + 1}</span>
@@ -1185,16 +1247,143 @@
     "受講生数・売上総額・「No.1」を根拠なしに掲げる",
     "「終了間近」「残りわずか」で決断を急がせる",
   ];
-  function Accounts() {
+  // ---------- 01 調べる：参考アカウントのベンチマーク分析 ----------
+  // 中身は SW_DATA.benchmarks（data/sidework/benchmark.py がダイジェストの items から計算する）。
+  // 投稿の中身は投稿者の主張で、確かめていない。ここは「何が伸びるか」の型を学ぶ場所。
+  const nf = (v) => (typeof v === "number" ? v.toLocaleString() : v);
+  const pct = (a, b) => (b ? Math.round(a / b * 1000) / 10 : 0);
+  const BmBar = ({ v, max, color, label }) => (
+    <span className="sw-bm-b"><span className="tr"><i style={{ width: `${max ? Math.max(1.5, v / max * 100) : 0}%`, background: color }} /></span><span>{label != null ? label : nf(v)}</span></span>
+  );
+  const FMT_EN = { "画像": "Single image", "カルーセル": "Carousel", "リール": "Reel", "動画": "Video", "その他": "Other" };
+  function Bench({ b, go }) {
+    const S = b.stats || {};
+    const G = S.genres || [], H = S.hist || [], MO = S.months || [];
+    const [full, setFull] = useState(false);
+    const gN = Math.max(1, ...G.map((g) => g.n)), gM = Math.max(1, ...G.map((g) => g.med));
+    const hN = Math.max(1, ...H.map((h) => h.n));
+    const MOk = MO.filter((m) => m.days >= 7).length ? MO.filter((m) => m.days >= 7) : MO;
+    const mN = Math.max(1, ...MOk.map((m) => m.n)), mM = Math.max(1, ...MOk.map((m) => m.med));
+    const hl = b.health || { genres: [], n: 0 };
+    const bad = (b.checks || []).filter((c) => !c.ok);
+    const big = MO.filter((m) => m.days >= 7);
+    const pm = big.length >= 2 ? [big[big.length - 2], big[big.length - 1]] : null;
+    const rate = (m) => Math.round(m.n / m.days * 10) / 10;
+    const mon = (k) => tx(`${Number(k.slice(5))}月`, MONTH_EN[Number(k.slice(5)) - 1].slice(0, 3));
+    return (
+      <div className="sw-bm">
+        <div className="sw-card sw-sec">
+          <div style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "flex-start", flexWrap: "wrap" }}>
+            <div style={{ minWidth: 0 }}>
+              <div style={{ display: "flex", gap: 8, alignItems: "baseline", flexWrap: "wrap" }}><a className="sw-acc-u" style={{ fontSize: 18 }} href={b.url} target="_blank" rel="noopener noreferrer">@{b.handle}</a><span className="sw-tag">{b.platform}</span></div>
+              <div className="sw-sm">{b.tagline}</div>
+            </div>
+            <span className="sw-stamp">{tx(`取得 ${b.collected_at}・投稿 ${b.range[0]}〜${b.range[1]}`, `Collected ${b.collected_at} · posts ${b.range[0]} to ${b.range[1]}`)}</span>
+          </div>
+          <div className="sw-note ng" style={{ marginTop: 12, display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+            <span style={{ flex: "1 1 280px", minWidth: 0 }}><b>{tx("投稿の中身は確かめていません　", "Post contents are not verified: ")}</b>{tx(`投稿の中身（${hl.genres.join("・")}が${hl.n}件・${pct(hl.n, b.n)}%）は投稿者の主張で、事実として確かめていません。発信の題材に使うときは「事実確認の関門」を通します。ここは「何が伸びるか」の型を学ぶ場所です。`, `Post contents (${hl.n} posts, ${pct(hl.n, b.n)}%, are medicine and health) are the poster's claims and have not been fact-checked. Pass the fact-check gate before using any of it as a topic. This page is for learning what kind of post grows.`)}</span>
+            {go ? <button className="sw-btn" onClick={() => go("gate")}>{tx("事実確認の関門へ", "Fact-check gate")}</button> : null}
+          </div>
+        </div>
+        <div className="sw-g sw-g4">
+          {[
+            [nf(b.n), tx("件", ""), tx("取得した投稿", "Posts collected"), tx(`${b.range[0].slice(5).replace("-", "/")}〜${b.range[1].slice(5).replace("-", "/")}`, `${b.range[0]} to ${b.range[1]}`)],
+            [nf(S.median), "", tx("いいねの中央値", "Median likes"), tx(`最多 ${nf(S.max)}`, `Max ${nf(S.max)}`)],
+            [nf(S.over1000), tx("件", ""), tx("いいね1,000超", "Over 1,000 likes"), tx(`全体の${pct(S.over1000, b.n)}%`, `${pct(S.over1000, b.n)}% of posts`)],
+            [nf((S.formats || [])[0] ? S.formats[0].n : 0), tx("件", ""), tx(`形式：${(S.formats || [])[0] ? S.formats[0].f : ""}`, `Format: ${(S.formats || [])[0] ? FMT_EN[S.formats[0].f] || S.formats[0].f : ""}`), (S.formats || []).slice(1).map((f) => tx(`${f.f} ${f.n}`, `${FMT_EN[f.f] || f.f} ${f.n}`)).join(tx("・", " · "))],
+          ].map(([n, u, l, s], i) => (
+            <div key={i} className="sw-card sw-kpi" style={{ cursor: "default" }}>
+              <span className="sw-kpi-n">{n}<small>{u}</small></span>
+              <span className="sw-kpi-l">{l}</span>
+              <span className="sw-kpi-s">{s}</span>
+            </div>
+          ))}
+        </div>
+        <div className="sw-g sw-g-7-5">
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("ジャンル別の件数といいね中央値", "Posts and median likes by genre")}</h2></div>
+            <div className="sw-bm-g h"><span>{tx("ジャンル", "Genre")}</span><span>{tx("件数", "Posts")}</span><span>{tx("いいね中央値", "Median likes")}</span></div>
+            {G.map((g) => (
+              <div key={g.g} className="sw-bm-g">
+                <span className="sw-hb-l" title={g.g}>{g.g}</span>
+                <BmBar v={g.n} max={gN} color="#93B4F0" />
+                <BmBar v={g.med} max={gM} color={hl.genres.includes(g.g) ? "#B45309" : "var(--blue)"} />
+              </div>
+            ))}
+            <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx(`橙は健康系（${hl.genres.join("・")}）。中央値は半分の投稿がそれ以下になる値で、一部の大当たりに引っぱられにくい。`, `Orange marks the health genres. The median is the value half the posts fall below, so a few big hits don't skew it.`)}</p>
+          </div>
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("いいねの分布", "Distribution of likes")}</h2><span className="sw-sm">{tx(`1,000超は${S.over1000}件（約${Math.round(pct(S.over1000, b.n))}%）`, `${S.over1000} over 1,000 (about ${Math.round(pct(S.over1000, b.n))}%)`)}</span></div>
+            {H.map((h) => (
+              <div key={h.lab} className="sw-hb" style={{ gridTemplateColumns: "minmax(0,104px) minmax(0,1fr) 44px" }}>
+                <span className="sw-hb-l" style={{ fontVariantNumeric: "tabular-nums" }}>{h.lab}</span>
+                <span className="sw-hb-t"><i style={{ width: `${Math.max(1, h.n / hN * 100)}%`, background: h.lo >= 1000 ? "var(--blue-dd)" : "#93B4F0" }} /></span>
+                <span className="sw-hb-v" style={{ textAlign: "right" }}>{h.n}</span>
+              </div>
+            ))}
+            <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx("少数の投稿が反応を集め、大半は数十いいね以下。", "A few posts take most of the response; most get a few dozen likes or fewer.")}</p>
+          </div>
+        </div>
+        <div className="sw-g sw-g-7-5">
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("月別の投稿数といいね中央値", "Posts and median likes by month")}</h2></div>
+            <div className="sw-bm-m h"><span>{tx("月（取得日数）", "Month (days)")}</span><span>{tx("投稿数（1日あたり）", "Posts (per day)")}</span><span>{tx("いいね中央値", "Median likes")}</span><span>{tx("1,000超", ">1,000")}</span></div>
+            {MO.map((m) => (
+              <div key={m.m} className="sw-bm-m">
+                <span><b>{mon(m.m)}</b><span className="sw-sm">{tx(`（${m.days}日）`, ` (${m.days}d)`)}</span></span>
+                <BmBar v={Math.min(m.n, mN)} max={mN} color={m.days >= 7 ? "#93B4F0" : "#CBD5E1"} label={`${m.n}（${rate(m)}）`} />
+                <BmBar v={Math.min(m.med, mM)} max={mM} color={m.days >= 7 ? "var(--blue)" : "#CBD5E1"} label={nf(m.med)} />
+                <span className="sw-sm" style={{ fontVariantNumeric: "tabular-nums" }}><span className="sw-bm-ml">{tx("いいね1,000超 ", "Over 1,000: ")}</span>{tx(`${m.over1000}件`, m.over1000)}</span>
+              </div>
+            ))}
+            {MO.some((m) => m.days < 7) ? <p className="sw-sm" style={{ margin: "6px 0 0" }}>{tx("灰色は取得日数が7日未満の月（件数が少なく参考程度）。棒の長さは7日以上の月どうしで比べています。", "Grey marks months with fewer than 7 days collected (too few posts to compare). Bar lengths compare only months with 7+ days.")}</p> : null}
+            {pm && rate(pm[1]) > rate(pm[0]) && pm[1].med < pm[0].med ? <div className="sw-note info" style={{ marginTop: 10, padding: "8px 12px" }}><b>{tx("量産の逓減　", "Diminishing returns: ")}</b>{tx(`${mon(pm[0].m)} ${pm[0].n}件・中央値${pm[0].med} → ${mon(pm[1].m)} ${pm[1].n}件・中央値${pm[1].med}。1日あたりの投稿を${rate(pm[0])}件から${rate(pm[1])}件に増やしても、1件あたりの反応は下がった。`, `${mon(pm[0].m)} ${pm[0].n} posts, median ${pm[0].med} → ${mon(pm[1].m)} ${pm[1].n} posts, median ${pm[1].med}. Posting went from ${rate(pm[0])} to ${rate(pm[1])} a day, yet each post drew less.`)}</div> : null}
+          </div>
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx(`伸びた投稿 上位${(b.top || []).length}件`, `Top ${(b.top || []).length} posts`)}</h2></div>
+            {(b.top || []).map((t, i) => (
+              <div key={t.url} className="sw-bm-top">
+                <span className="sw-todo-n" style={{ width: 22, height: 22, fontSize: 11 }}>{i + 1}</span>
+                <span style={{ minWidth: 0 }}><Ext url={t.url}>{t.title}</Ext><span className="sw-sm" style={{ display: "block" }}>{t.genre}・{tx(t.format, FMT_EN[t.format] || t.format)}・{t.date}</span></span>
+                <b style={{ fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{nf(t.likes)}</b>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("横断の示唆（ダイジェストのまとめ）", "Cross-cutting takeaways (from the digest)")}</h2><button className="sw-btn" onClick={() => setFull(!full)} aria-expanded={full}>{full ? tx("短く表示", "Show less") : tx("全文を表示", "Show full text")}</button></div>
+          {(b.synthesis || []).map(([t, d]) => { const first = (String(d).match(/^[^。]*。/) || [d])[0]; return (
+            <div key={t} className="sw-rule"><b>{t}</b><div className="sw-sm" style={{ color: "var(--ink2)" }}>{full ? d : first}</div></div>
+          ); })}
+          <p className="sw-sm" style={{ margin: "8px 0 0" }}>
+            {tx(`まとめの文章はダイジェストの読み取りのままで、投稿の中身と同じく確かめていません。図と数は items から計算した値です（まとめに出てくる数と照合：${(b.checks || []).length - bad.length}/${(b.checks || []).length} 一致）。`, `The takeaway text is as written in the digest and, like the posts, unverified. Charts and figures are computed from the items (checked against figures in the takeaways: ${(b.checks || []).length - bad.length}/${(b.checks || []).length} match).`)}
+            {bad.map((c) => <span key={c.label} style={{ display: "block" }}>{tx(`食い違い：${c.label}はまとめでは ${c.claimed}、items から計算すると ${c.computed}（画面は ${c.computed}${/中央値/.test(c.label) ? "。偶数件の中央値は真ん中の2件の平均で計算" : ""}）。`, `Mismatch: ${c.label} is ${c.claimed} in the takeaways and ${c.computed} computed from items (the page shows ${c.computed}${/中央値/.test(c.label) ? "; an even count's median is the mean of the middle two" : ""}).`)}</span>)}
+          </p>
+        </div>
+      </div>
+    );
+  }
+  function Accounts({ go }) {
     const A = SW_DATA.accounts || {};
     const rows = A.list || [];
+    const BM = SW_DATA.benchmarks || [];
+    const nb = rows.filter((r) => r.via).length;
+    const [tab, setTab] = useState("list");
+    const [bi, setBi] = useState(0);
     const [role, setRole] = useState("all");
     const [theme, setTheme] = useState("all");
     const themes = Array.from(new Set(rows.map((r) => r.theme)));
     const list = rows.filter((r) => (role === "all" || r.role === role) && (theme === "all" || r.theme === theme)).sort((a, b) => b.score - a.score);
     return (
       <div>
-        <Head kick={tx("01 調べる", "01 RESEARCH")} title={tx("参考アカウント", "Reference accounts")} lede={tx(`フォロー中の${A.total || ""}件の候補を、このハブの計画との相性で5段階に採点し、3以上の${rows.length}件を載せています。プロフィールと投稿の読み取りによる推定で、実績や数字が本当かどうかは確かめていません。`, `${A.total || ""} followed accounts were scored 1–5 for fit with this hub's plan, and the ${rows.length} scoring 3 or more are listed. Scores are estimates from profiles and posts; claimed results and numbers have not been verified.`)} />
+        <Head kick={tx("01 調べる", "01 RESEARCH")} title={tx("参考アカウント", "Reference accounts")} lede={tx(`フォロー中の${A.total || ""}件の候補を、このハブの計画との相性で5段階に採点し、3以上の${rows.length - nb}件を載せています${nb ? `（ほかに、投稿を集計してベンチマークで分析した${nb}件）` : ""}。プロフィールと投稿の読み取りによる推定で、実績や数字が本当かどうかは確かめていません。`, `${A.total || ""} followed accounts were scored 1–5 for fit with this hub's plan, and the ${rows.length - nb} scoring 3 or more are listed${nb ? ` (plus ${nb} analysed from their posts as benchmarks)` : ""}. Scores are estimates from profiles and posts; claimed results and numbers have not been verified.`)} />
+        {BM.length ? <Tabs value={tab} onChange={setTab} options={[["list", tx("一覧", "List"), rows.length], ["bench", tx("ベンチマーク分析", "Benchmark analysis"), BM.length]]} /> : null}
+        {tab === "bench" && BM.length ? (
+          <>
+            {BM.length > 1 ? <div className="sw-tbar"><Seg value={String(bi)} onChange={(v) => setBi(Number(v))} options={BM.map((b, i) => [String(i), "@" + b.handle])} /></div> : null}
+            <Bench b={BM[Math.min(bi, BM.length - 1)]} go={go} />
+          </>
+        ) : <>
         <div className="sw-g sw-g4">
           {Object.entries(ROLES).map(([k, [d, c, de]]) => (
             <button key={k} onClick={() => setRole(role === k ? "all" : k)} aria-pressed={role === k} className="sw-card sw-kpi" style={{ boxShadow: role === k ? `0 0 0 2px ${c}` : undefined }}>
@@ -1219,7 +1408,8 @@
                 </div>
                 <div className="sw-sm" style={{ color: "var(--ink)" }}>{r.name}</div>
                 <div className="sw-sm">{r.reason}</div>
-                <div className="sw-sm" style={{ marginTop: "auto", display: "flex", gap: 8 }}><span className="sw-role">{lbl(r.role)}</span><span>{lbl(r.theme)}</span><span style={{ marginLeft: "auto" }}>{r.followers}</span></div>
+                {r.via ? <button type="button" className="sw-mu-go" style={{ alignSelf: "flex-start" }} onClick={() => { const k = BM.findIndex((x) => x.handle === r.u); setBi(Math.max(0, k)); setTab("bench"); }} title={r.via}>{tx("ベンチマーク分析を見る →", "See benchmark analysis →")}</button> : null}
+                <div className="sw-sm" style={{ marginTop: "auto", display: "flex", gap: 8, flexWrap: "wrap" }}><span className="sw-role">{lbl(r.role)}</span><span>{lbl(r.theme)}</span><span style={{ marginLeft: "auto" }}>{r.followers}</span></div>
               </div>
             );
           })}
@@ -1232,6 +1422,7 @@
           </div>
           {A.gaps ? <div className="sw-card"><div className="sw-ch"><h2 className="sw-ct">{tx("フォロー先に足りないもの", "What the followed accounts lack")}</h2></div><p style={{ margin: 0, fontSize: 13.5 }}>{A.gaps}</p></div> : null}
         </div>
+        </>}
       </div>
     );
   }
@@ -2155,9 +2346,11 @@
   }
   // ---------- 03 作る：MCP・コネクタ・プラグイン ----------
   const STAGE_ORDER = ["調べる", "作る", "投稿", "分析", "管理", "全体"];
-  function Connect() {
+  const KIND_TAG = { "プラグイン": { background: "#F3E8FF", color: "#6D28D9" }, "外部エージェント": { background: "var(--ok-soft)", color: "var(--ok)" } };
+  function Connect({ go }) {
     const C = SW_DATA.connect || {};
     const items = C.items || [];
+    const kinds = ["コネクタ（MCP）", "プラグイン", "外部エージェント"].filter((k) => items.some((r) => r.kind === k));
     const [stage, setStage] = useState("all");
     const [kind, setKind] = useState("all");
     const stages = STAGE_ORDER.filter((s) => items.some((r) => r.stage === s));
@@ -2166,7 +2359,7 @@
     const card = (r) => (
       <div key={r.name} className="sw-card sw-mcard">
               <div style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "baseline" }}>
-                <div style={{ minWidth: 0 }}><h3 className="sw-ct" style={{ fontSize: 15 }}>{r.name}</h3><span className="sw-tag" style={r.kind === "プラグイン" ? { background: "#F3E8FF", color: "#6D28D9" } : null}>{lbl(r.kind)}</span> <span className="sw-tag" style={{ background: "#EEF2F7", color: "#475569" }}>{lbl(r.stage)}</span></div>
+                <div style={{ minWidth: 0 }}><h3 className="sw-ct" style={{ fontSize: 15 }}>{r.name}</h3><span className="sw-tag" style={KIND_TAG[r.kind] || null}>{lbl(r.kind)}</span> <span className="sw-tag" style={{ background: "#EEF2F7", color: "#475569" }}>{lbl(r.stage)}</span></div>
                 <span style={{ flexShrink: 0, textAlign: "right" }}><FitDots v={r.fit} /><div className="sw-sm" style={{ fontSize: 11 }}>{tx("この副業との相性", "Fit with this side work")}</div></span>
               </div>
               <p style={{ margin: 0, fontSize: 13, color: "var(--ink2)" }}>{r.what}</p>
@@ -2180,6 +2373,12 @@
     return (
       <div>
         <Head kick={tx("03 作る", "03 MAKE")} title={tx("MCP・コネクタ・プラグイン", "MCP, connectors & plugins")} lede={tx(`Claude から外部サービスを動かすための連携を、この副業の工程に合わせて選びました（${C.checked || ""}に${C.source || "ディレクトリ"}で確認）。説明はディレクトリの記載にもとづき、実際に接続して動作を試したものではありません。`, `Integrations for driving outside services from Claude, picked to fit this side work's steps (checked in ${C.source || "the directory"}, ${C.checked || ""}). Descriptions follow the directory listings; none have been connected and tested.`)} />
+        {kinds.includes("外部エージェント") ? (
+          <div className="sw-note info sw-sec" style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+            <span style={{ flex: "1 1 260px", minWidth: 0 }}>{tx("「外部エージェント」は Claude の連携ではなく、別のアプリで動くAIエージェント（Muse）です。工程ごとの割り振りと依頼文は「Museで回す」にまとめています。", "\"External agent\" is not a Claude integration but an AI agent that runs in its own app (Muse). The role split by step and ready prompts are on \"Run it with Muse\".")}</span>
+            {go ? <button className="sw-btn" onClick={() => go("muse")}>{tx("Museで回す", "Run it with Muse")}</button> : null}
+          </div>
+        ) : null}
         <div className="sw-card sw-sec">
           <div className="sw-ch"><h2 className="sw-ct">{tx("工程ごとの組み合わせ", "Combinations by step")}</h2><span className="sw-sm">{tx("相性の高いもの（●●●）だけを並べています", "Only the best fits (●●●) are shown")}</span></div>
           <div className="sw-flow" style={{ "--cols": 4 }}>
@@ -2203,7 +2402,7 @@
         </div>
         <div className="sw-tbar">
           <Seg value={stage} onChange={setStage} options={[["all", tx(`すべて ${items.length}`, `All ${items.length}`)], ...stages.map((s) => [s, lbl(s)])]} />
-          <Seg value={kind} onChange={setKind} options={[["all", tx("種類すべて", "All types")], ["コネクタ（MCP）", lbl("コネクタ（MCP）")], ["プラグイン", lbl("プラグイン")]]} />
+          <Seg value={kind} onChange={setKind} options={[["all", tx("種類すべて", "All types")], ...kinds.map((k) => [k, lbl(k)])]} />
         </div>
         {stage === "all" ? (
           <>
@@ -2223,6 +2422,148 @@
             {C.not_fit.map(([n, d], i) => <div key={i} className="sw-rule"><b>{n}</b><div className="sw-sm">{d}</div></div>)}
           </div>
         ) : null}
+      </div>
+    );
+  }
+
+  // ---------- 03 作る：Museで回す ----------
+  // Meta のAIエージェント Muse に任せる作業と、人が持つ作業の割り振り。中身は SW_DATA.muse（data/sidework/muse.py が作る）。
+  // 確認度は [日本語, 英語, 文字色, 背景, 日本語の説明, 英語の説明]
+  const MU_CHECK = {
+    page: ["記事で確認", "Seen in articles", "var(--blue-d)", "var(--blue-soft)", "note の解説記事の本文で確かめた（公式の本文は未確認）", "Confirmed in the text of note explainer articles (official pages not read)"],
+    search: ["検索で確認", "Search summary only", "var(--warn)", "var(--warn-soft)", "検索結果の要約でしか確かめていない", "Seen only in search-result summaries"],
+    none: ["公式未確認", "Unconfirmed", "var(--ng)", "var(--ng-soft)", "公式の本文でも記事でも確かめられていない", "Not confirmed in official pages or in articles"],
+    rule: ["ハブの決まり", "Hub rule", "#475569", "#EEF2F7", "事実ではなく、このハブの運用の決まり", "Not a fact: an operating rule of this hub"],
+  };
+  // 割り振りは [日本語, 英語, 文字色, 背景]
+  const MU_WHO = { muse: ["Muse に任せる", "Muse does it", "var(--ok)", "var(--ok-soft)"], both: ["Muse＋人", "Muse + person", "var(--warn)", "var(--warn-soft)"], human: ["人が持つ", "Person owns it", "var(--ng)", "var(--ng-soft)"] };
+  const ChkTag = ({ c }) => { const v = MU_CHECK[c]; return v ? <span className="sw-mu-chk" style={{ color: v[2], background: v[3] }} title={tx(v[4], v[5])}>{tx(v[0], v[1])}</span> : null; };
+  const WhoTag = ({ w }) => { const v = MU_WHO[w]; return v ? <span className="sw-mu-who" style={{ color: v[2], background: v[3] }}>{tx(v[0], v[1])}</span> : null; };
+  const srcName = (u) => { const m = /note\.com\/([^/]+)/.exec(u); if (m) return "note/" + m[1]; try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return tx("出典", "Source"); } };
+  const SrcLinks = ({ src }) => src && src.length ? <span className="sw-mu-src">{src.map((u) => <Ext key={u} url={u}>{srcName(u)}</Ext>)}</span> : null;
+  const PAGE_NAME = Object.fromEntries(NAV.flatMap((g) => g.items.map(([k, l, , le]) => [k, [l, le]])));
+  function Muse({ go }) {
+    const M = SW_DATA.muse || {};
+    const [basic, plan] = M.basics || [];
+    const top = Math.max(1, ...((plan && plan.plans) || []).map((p) => p.quota || 0));
+    return (
+      <div>
+        <Head kick={tx("03 作る", "03 MAKE")} title={tx("Museで回す", "Run it with Muse")} lede={tx("Meta のAIエージェント「Muse」に、定期の調べもの・保存投稿の整理・数字の振り返りを任せ、テーマの判断・事実確認・公開は人が持つための割り振りです。", "A role split for handing recurring research, saved-post sorting and number reviews to Meta's AI agent Muse, while people keep theme decisions, fact-checking and publishing.")} right={<span className="sw-stamp">{tx(`${M.as_of || ""} 時点・公式の本文は未確認`, `As of ${M.as_of || ""} · official pages not read`)}</span>} />
+        <div className="sw-note warn sw-sec">
+          <b>{tx(`${M.as_of || ""} 時点・公式の本文は未確認　`, `As of ${M.as_of || ""}, official pages not read: `)}</b>{M.status}
+          <div className="sw-mu-legend">{tx("確認度の印", "Confidence marks")}{["page", "search", "none", "rule"].map((c) => <span key={c}><ChkTag c={c} /><span className="sw-sm">{tx(MU_CHECK[c][4], MU_CHECK[c][5])}</span></span>)}</div>
+        </div>
+
+        <div className="sw-g sw-g3">
+          {basic ? (
+            <div className="sw-card sw-mcard">
+              <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("提供", "Availability")}</h2><ChkTag c={basic.check} /></div>
+              <div className="sw-big" style={{ fontSize: 26 }}>{basic.t}</div>
+              {(basic.pts || []).map((t) => <div key={t} className="sw-mu-li">{t}</div>)}
+              <SrcLinks src={basic.src} />
+            </div>
+          ) : null}
+          {plan ? (
+            <div className="sw-card sw-mcard">
+              <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("料金と週の枠", "Plans & weekly quota")}</h2><ChkTag c={plan.check} /></div>
+              {(plan.plans || []).map((p) => (
+                <div key={p.name} className="sw-mu-plan">
+                  <b>{p.name}</b>
+                  <div><span className="sw-sm"><b style={{ color: "var(--ink)" }}>{p.price}</b>　{p.q}</span><span className={"t" + (p.quota ? "" : " unk")} title={p.q}>{p.quota ? <i style={{ width: `${p.quota / top * 100}%` }} /> : null}</span></div>
+                </div>
+              ))}
+              {(plan.pts || []).map((t) => <div key={t} className="sw-mu-li sw-sm">{t}</div>)}
+              <SrcLinks src={plan.src} />
+            </div>
+          ) : null}
+          <div className="sw-card sw-mcard">
+            <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("日本ではまだ・未確認", "Not yet in Japan / unconfirmed")}</h2></div>
+            {(M.not_yet || []).map((x) => (
+              <div key={x.t} className="sw-mu-ny">
+                <div style={{ display: "flex", gap: 6, alignItems: "baseline", flexWrap: "wrap" }}><b style={{ fontSize: 13.5 }}>{x.t}</b><ChkTag c={x.check} /></div>
+                <div className="sw-sm">{x.d}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("効く機能", "Features that help")}</h2><span className="sw-sm">{tx("このハブの作業に関わるものだけ", "Only those relevant to this hub's work")}</span></div>
+          <div className="sw-mu-feat">
+            {(M.features || []).map((f) => (
+              <div key={f.t}>
+                <div style={{ display: "flex", justifyContent: "space-between", gap: 6, alignItems: "baseline", flexWrap: "wrap" }}><b style={{ fontSize: 14 }}>{f.t}</b><ChkTag c={f.check} /></div>
+                <span className="sw-sm">{f.d}</span>
+                <SrcLinks src={f.src} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("割り振り表（段階 × 作業）", "Role split (step × task)")}</h2><span className="sw-mu-legend" style={{ margin: 0 }}>{["muse", "both", "human"].map((w) => <WhoTag key={w} w={w} />)}</span></div>
+          <div className="sw-mu-mx">
+            {(M.matrix || []).map((s) => (
+              <React.Fragment key={s.stage}>
+                <div className="st">{lbl(s.stage)}<span className="sw-mu-dots" aria-hidden="true">{s.rows.map((r, i) => <i key={i} style={{ background: MU_WHO[r.who][2] }} />)}</span></div>
+                <div className="cells">
+                  {s.rows.map((r) => (
+                    <div key={r.t} className="sw-mu-cell" style={{ "--c": MU_WHO[r.who][2] }}>
+                      <WhoTag w={r.who} />
+                      <b style={{ fontSize: 14, lineHeight: 1.45 }}>{r.t}</b>
+                      <span className="sw-sm">{r.d}</span>
+                      <span className="sw-mu-foot"><ChkTag c={r.check} />{r.go && PAGE_NAME[r.go] ? <button type="button" className="sw-mu-go" onClick={() => go(r.go)}>{tx(PAGE_NAME[r.go][0], PAGE_NAME[r.go][1])} →</button> : null}</span>
+                    </div>
+                  ))}
+                </div>
+              </React.Fragment>
+            ))}
+          </div>
+          <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx("迷ったら人が持つ側に倒します。Muse の出力は「主張」として扱い、事実確認の関門を通るまで台本にも投稿にも入れません。", "When in doubt, a person keeps it. Treat Muse's output as claims: nothing goes into a script or a post until it passes the fact-check gate.")}</p>
+        </div>
+
+        <div className="sw-ch" style={{ marginTop: 4 }}><h2 className="sw-ct">{tx("コピーして使う依頼文", "Prompts to copy")}</h2><span className="sw-sm">{tx("（　）の中を自分のものに書き換えて使います", "Replace the parts in brackets with your own")}</span></div>
+        <div className="sw-g sw-g2">
+          {(M.prompts || []).map((p, i) => (
+            <div key={p.t} className="sw-card sw-mcard sw-mu-p">
+              <div style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "flex-start" }}>
+                <div style={{ minWidth: 0 }}><span className="sw-todo-n" style={{ marginRight: 8 }}>{i + 1}</span><b style={{ fontSize: 15 }}>{p.t}</b><div className="sw-sm">{p.when}</div></div>
+                <M1Copy text={p.text} />
+              </div>
+              <pre className="sw-m1-cap">{p.text}</pre>
+              {p.note ? <div className="sw-sm" style={{ display: "flex", gap: 6, alignItems: "baseline", flexWrap: "wrap" }}><ChkTag c={p.check} /><span>{p.note}</span></div> : null}
+            </div>
+          ))}
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("使う前の注意", "Before you use it")}</h2></div>
+          <div className="sw-mu-cau">
+            {(M.cautions || []).map((c) => (
+              <div key={c.t}>
+                <div style={{ display: "flex", gap: 6, alignItems: "baseline", flexWrap: "wrap" }}><b style={{ fontSize: 14 }}>{c.t}</b><ChkTag c={c.check} /></div>
+                <span className="sw-sm">{c.d}</span>
+                <span className="sw-mu-do"><Icon n="check" s={14} />{c.do}</span>
+                <SrcLinks src={c.src} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("使い方の例", "Examples from creators")}</h2><span className="sw-sm">{tx(`${(M.usecases || []).length}件`, `${(M.usecases || []).length}`)}</span></div>
+          {M.usecase_note ? <div className="sw-note warn" style={{ padding: "8px 12px", marginBottom: 6 }}>{M.usecase_note}</div> : null}
+          {(M.usecases || []).map((u) => (
+            <div key={u.url} className="sw-mu-uc">
+              <span className="sw-sm" style={{ fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{u.date}</span>
+              <div style={{ minWidth: 0 }}>
+                <div><Ext url={u.url}>{u.t}</Ext></div>
+                <div className="sw-sm">{u.who}（{u.platform}）{u.how ? "　" + u.how : ""}</div>
+              </div>
+              <ChkTag c={u.check} />
+            </div>
+          ))}
+        </div>
       </div>
     );
   }
@@ -2392,7 +2733,7 @@
     const [pg, setPg] = useState("home");
     const [focus, setFocus] = useState(null);
     // 開いている画面を URL に残す（#sidework/<画面>）
-    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "connect", "gate", "home", "market", "media", "neta", "pipeline", "plans", "planx", "quality", "rules", "sources", "tools", "video"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
+    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "connect", "gate", "home", "market", "media", "muse", "neta", "pipeline", "plans", "planx", "quality", "rules", "sources", "tools", "video"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
     const [checked, setChecked] = useState(() => load(CHECK_KEY));
     const toggle = (k) => { const c = { ...checked }; if (c[k]) delete c[k]; else c[k] = 1; setChecked(c); save(CHECK_KEY, c); };
     const done = FACTS.filter((f) => f.v || checked[f.key]).length;
@@ -2438,7 +2779,7 @@
           {pg === "home" && <Home go={go} done={done} checked={checked} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
           {pg === "market" && <Market />}
           {pg === "media" && <Media />}
-          {pg === "accounts" && <Accounts />}
+          {pg === "accounts" && <Accounts go={go} />}
           {pg === "plans" && <Plans key={focus || "p"} checked={checked} toggle={toggle} initial={focus} />}
           {pg === "neta" && <Neta />}
           {pg === "planx" && <PlanPage go={go} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
@@ -2446,7 +2787,8 @@
           {pg === "video" && <Video />}
           {pg === "pipeline" && <Pipeline />}
           {pg === "tools" && <Tools />}
-          {pg === "connect" && <Connect />}
+          {pg === "connect" && <Connect go={go} />}
+          {pg === "muse" && <Muse go={go} />}
           {pg === "gate" && <Gate />}
           {pg === "quality" && <Quality done={done} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
           {pg === "sources" && <Sources />}
