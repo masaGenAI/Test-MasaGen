@@ -1,0 +1,126 @@
+{
+ "bs:note/aiia": [
+  {
+   "url": "https://note.com/hirotsuchida/n/na2ebdccb3f34",
+   "date": "2026-10-27",
+   "title": "革新に“大改革”は必要か？ ― IIAの若手リーダー2人が語る、小さな一歩からのキャリア"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n32cf5191872f",
+   "date": "2026-10-24",
+   "title": "脆弱性管理が十分な大手は3割 ― ガートナーの緊急提言で、いま自社を再点検する"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n59428ab3f199",
+   "date": "2026-10-23",
+   "title": "首相が「大至急」と呼びかけたPHPの脆弱性 ― 内部監査人がいま確かめること"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n6be05553e791",
+   "date": "2026-10-21",
+   "title": "スイスにおけるビジネス環境と監査上の留意点【海外子会社の内部監査】"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n40c5f44ad73d",
+   "date": "2026-10-20",
+   "title": "量子コンピュータとは何か？ゼロからわかる暗号リスクと内部監査人の3つの問い"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/ncf84e13b807c",
+   "date": "2026-10-16",
+   "title": "結論を出すのはAIではなく人 ― 初心者向けに解く、AI倫理の4つの論点と5つの手順"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n3a721e597076",
+   "date": "2026-10-15",
+   "title": "IIAのCEOが英銀のサイバー監査に加わった ― AI基盤の監査で見えた、日本との三つの差"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/nf969d7efeeea",
+   "date": "2026-10-14",
+   "title": "「最強の営業組織」の裏側 ― プルデンシャル生命の調査報告書が明かした密室の30年"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/nff75d8f9ee14",
+   "date": "2026-10-12",
+   "title": "660万件流出から2週間、国が一斉に注意喚起 ― AI時代の情報漏えいと日本企業の守り方"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n64721f38e895",
+   "date": "2026-10-11",
+   "title": "経営陣が言いたいときに報告する、では足りない ― 米国の2025年の司法判断が示す取締役会の監督"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n0b546c94023b",
+   "date": "2026-10-10",
+   "title": "あの人が明日辞めたら、その業務は回りますか ― 属人化の5つの兆候と3つの問い"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/n3e592054110e",
+   "date": "2026-10-09",
+   "title": "AIベンダーを5つの段階で監査する ― 15の問いと10の統制で読むIIA機関誌"
+  },
+  {
+   "url": "https://note.com/hirotsuchida/n/ndd328d04f0d4",
+   "date": "2026-10-08",
+   "title": "AIが判断する会社で、監査委員会の規程をどう書き換えるか ― 元Uber監査部門長の19の問い"
+  }
+ ],
+ "bs:note/chang": [
+  {
+   "url": "https://note.com/wayne_chang/n/n0d5786a288cf",
+   "date": "2026-11-04",
+   "title": "エージェント・ハーネスの構造進化と「アテンション・インターフェース」への大転換：モデル吸収時代におけるAI SaaS設計の次世代ベストプラクティス"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/n482b0dccfa6b",
+   "date": "2026-11-04",
+   "title": "AEO（Agent Engine Optimization）の最新パラダイム：検索順位ハックから「確実なタスク実行」を担保するインフラストラクチャへの進化"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/n4190fbd6fc2b",
+   "date": "2026-11-03",
+   "title": "対話型AIの終焉と「常時稼働型エージェント」「アテンション・インターフェース」への構造転換：Claude Duet、OpenAI Dots、Meta Muse、Claude Modsの徹底解剖"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/nc7a87964aa92",
+   "date": "2026-11-01",
+   "title": "狂騒と実像：AIの「恐怖」を解剖し、日本企業のガバナンスとローカル展開の最適解を探る"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/n0ac300bdd074",
+   "date": "2026-10-18",
+   "title": "大規模言語モデルにおける検証可能タスクと検証不可能タスクの性能格差に関する包括的分析：理論的限界、強化学習の課題、および意思決定パラダイムの変遷"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/nfaac0c329974",
+   "date": "2026-10-18",
+   "title": "論文：LLM APIにおける推論トレースの暗号化脆弱性とデータ漏洩に関する包括的分析"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/naa20a8c200d2",
+   "date": "2026-10-18",
+   "title": "Claude Code Modsの技術的アーキテクチャと実践的運用：9つの主要Modを通じたAI開発環境の高度な拡張と最適化"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/nec6de991ea9d",
+   "date": "2026-10-12",
+   "title": "自律型コーディングエージェントのアーキテクチャ設計と独自実装ロードマップ：Claude Codeの全体像解析"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/n344c75b4eb00",
+   "date": "2026-10-12",
+   "title": "大規模言語モデルエージェントにおける集合レベルのツール検索：HYSETと条件付きハイパーエッジ予測の包括的分析"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/n7fa062118cc4",
+   "date": "2026-10-12",
+   "title": "複雑化するAI時代のマーケティングオートメーションSaaSにおける「自社開発」対「基盤モデル委譲」の境界線"
+  },
+  {
+   "url": "https://note.com/wayne_chang/n/ndef74f09cf02",
+   "date": "2026-09-26",
+   "title": "人工知能エージェントにおける多モデル協調アーキテクチャの進化と応用：Devin FusionとSakana Fuguの比較分析"
+  }
+ ]
+}

@@ -215,5 +215,180 @@
   "added": 0,
   "carried": true,
   "note": "2026-12-01 定期実行: Claude in Chrome がこの実行で使えず、WebFetch も許可が得られず止められたため、一覧・本文を読めなかった"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/aiia",
+  "added": 26,
+  "carried": true,
+  "note": "期間2026-10-05〜12-18。無料記事のうち週刊ダイジェスト・週次ニュースまとめ（既存にも無い形）を除く39件から新しい順に26件（2026-10-28〜12-11）。残り13件（2026-10-08〜10-27）は全体70件の上限按分で持ち越し（carry.json に一覧。次回の since は最新日の翌日になるため、この13件は期間外補充として明示的に足す必要あり）。メンバー限定24件は読めないため対象外。 持ち越しの一覧は data/source-refresh/carry/2026-12-18-note.json。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/aijinzai",
+  "added": 0,
+  "carried": true,
+  "note": "台帳の url は note の検索ページ。検索結果はクライアント側で検索APIから読み込まれるが、そのAPIがボット判定（CloudFront 403）で拒否されたため一覧を取得できず。回避はしていない。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/chang",
+  "added": 22,
+  "carried": true,
+  "note": "期間2026-09-21〜12-18の無料記事33件から新しい順に22件（2026-11-08〜12-14）。残り11件（2026-09-26〜11-04）は全体70件の上限按分で持ち越し（carry.json に一覧。次回の since より前になるため期間外補充として明示的に足す必要あり）。 持ち越しの一覧は data/source-refresh/carry/2026-12-18-note.json。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/genfuture",
+  "added": 2,
+  "carried": false,
+  "note": "期間2026-09-04〜12-18の28件のうち無料公開は3件。台帳の決まり（無料記事のみ）で有料・メンバー限定25件は対象外。無料3件のうちSuperFlowのプラン変更告知（本文約500字）は要約に足る内容がなく外した。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/midcon",
+  "added": 5,
+  "carried": false,
+  "note": "期間2026-08-13〜12-18の10件。有料記事の無料公開部分で書けた5件を追加。記事一覧ページ1件、無料部分が導入だけで要約に足りない4件（12-16会員限定、11-25、10-30、08-23）は外した。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/pursuit",
+  "added": 8,
+  "carried": false,
+  "note": "期間2026-10-04〜12-18の8件すべて（連載「ガバナンス・ファーストのAI駆動開発」全7回とウェビナー告知）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/shia2n",
+  "added": 3,
+  "carried": false,
+  "note": "期間2026-05-04〜12-18の3件すべて（うち1件は有料記事の無料公開部分のみ）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:note/shiraki",
+  "added": 3,
+  "carried": false,
+  "note": "期間2026-08-15〜12-18の3件すべて。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/abataro",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/aristotle",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/ashi",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/bouningen",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/gakushiki",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/gariben",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/hackuniv",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/momotaro",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/motocrab",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/paranoia",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/salatame",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/sam",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/sekaishi",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/think",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:yt/youyaku",
+  "added": 0,
+  "carried": true,
+  "note": "YouTube の動画ページがボット判定（google.com/sorry）で止められ、一覧を取れなかった（クラウドからの取得。回避していない）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:ig/insiderjp",
+  "added": 0,
+  "carried": true,
+  "note": "Instagram はログインが要り、クラウドのセッションからは読めないため持ち越し（利用者の Chrome での実行が必要）。"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "bs:ig/strongotoko",
+  "added": 0,
+  "carried": true,
+  "note": "Instagram はログインが要り、クラウドのセッションからは読めないため持ち越し（利用者の Chrome での実行が必要）。"
  }
 ]
