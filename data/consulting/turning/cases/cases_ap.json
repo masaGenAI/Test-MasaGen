@@ -25,12 +25,17 @@
      "src": "https://en.wikipedia.org/wiki/Samsung_Electronics"
     },
     {
-     "text": "1992年に世界初の64MB DRAM、1994年に256MB、1996年に1GBを実現",
-     "src": "https://en.wikipedia.org/wiki/Samsung_Electronics"
+     "text": "1992年に世界初の64Mb DRAM、1994年に256Mb、1996年に1Gbを開発",
+     "src": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+     "v": "primary",
+     "psrc": "https://news.samsung.com/global/history-of-samsung-11-adoption-of-new-corporate-identity-and-development-of-worlds-first-256-mega-dram-semiconductor-1993-1997",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "1993年以来、世界最大のメモリチップメーカー",
-     "src": "https://en.wikipedia.org/wiki/Samsung_Electronics"
+     "src": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+     "v": "primary",
+     "psrc": "https://news.samsungsemiconductor.com/global/about-us/"
     }
    ],
    "lessons": [
@@ -49,7 +54,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Samsung_Electronics"
-   ]
+   ],
+   "conflict": "サムスン1998年報は1Gbのサンプルを1998年と記す（開発年は1996）"
   },
   {
    "id": "ap2",
@@ -74,7 +80,9 @@
    "numbers": [
     {
      "text": "2004年のJ.D.パワー初期品質は1,000台あたり102件の不具合でホンダと並び、業界2位（トヨタに次ぐ）",
-     "src": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company"
+     "src": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+     "v": "secondary",
+     "psrc": "https://money.cnn.com/2004/04/28/pf/autos/powerqualitysurvey/"
     },
     {
      "text": "2006年のJ.D.パワー初期品質で総合3位（ポルシェ、レクサスに次ぐ）",
@@ -137,7 +145,9 @@
     },
     {
      "text": "2009〜2018年、主要家電の販売台数で世界1位（ユーロモニター）",
-     "src": "https://en.wikipedia.org/wiki/Haier"
+     "src": "https://en.wikipedia.org/wiki/Haier",
+     "v": "primary",
+     "psrc": "https://www.haier.com/za/about-haier/news/20260108_284941.shtml"
     }
    ],
    "lessons": [
@@ -186,11 +196,15 @@
     },
     {
      "text": "2019年の純利益は16億元まで低下（創業者は「最も暗い時」と述べた）",
-     "src": "https://en.wikipedia.org/wiki/BYD_Company"
+     "src": "https://en.wikipedia.org/wiki/BYD_Company",
+     "v": "primary",
+     "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0421/2020042101458.pdf"
     },
     {
      "text": "2023年までに自動車事業が売上の80%超",
-     "src": "https://en.wikipedia.org/wiki/BYD_Company"
+     "src": "https://en.wikipedia.org/wiki/BYD_Company",
+     "v": "secondary",
+     "psrc": "https://longportapp.cn/news/200692855"
     },
     {
      "text": "2024年に中国外で初の合弁EV工場をウズベキスタンで開設",
@@ -237,15 +251,22 @@
    "numbers": [
     {
      "text": "2021年の純損失は4,760億元、2022年は1,059億元",
-     "src": "https://en.wikipedia.org/wiki/Evergrande_Group"
+     "src": "https://en.wikipedia.org/wiki/Evergrande_Group",
+     "v": "primary",
+     "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0717/2023071700445.pdf"
     },
     {
-     "text": "2022年末の総負債は2兆4,300億元（約3,400億ドル）",
-     "src": "https://en.wikipedia.org/wiki/Evergrande_Group"
+     "text": "2022年末の総負債は2兆4,374億元（約3,400億ドル）",
+     "src": "https://en.wikipedia.org/wiki/Evergrande_Group",
+     "v": "primary",
+     "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0830/2023083002327.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "CSRCは2019年の収入が2,140億元、2020年が3,500億元過大計上と指摘（罰金42億元）",
-     "src": "https://en.wikipedia.org/wiki/Evergrande_Group"
+     "src": "https://en.wikipedia.org/wiki/Evergrande_Group",
+     "v": "secondary",
+     "psrc": "https://www.cnbc.com/2024/03/19/china-evergrandes-flagship-unit-founder-punished-for-securities-fraud.html"
     }
    ],
    "lessons": [
@@ -263,7 +284,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Evergrande_Group"
-   ]
+   ],
+   "conflict": "同公告内で損益計算書は(105,116)/(476,095)"
   },
   {
    "id": "ap6",
@@ -276,7 +298,7 @@
    "period": "2019〜2024",
    "year": 2019,
    "title": "米国の輸出規制で端末が失速し、自前技術で再起",
-   "before": "2019年の売上は1,220億ドル。2020年第2四半期にはスマートフォン出荷でサムスンを上回り世界1位となった。",
+   "before": "2019年の売上は1,230億ドル。2020年第2四半期にはスマートフォン出荷でサムスンを上回り世界1位となった。",
    "trigger": "2019年5月に米商務省がエンティティー・リストに加え、2020年にかけて半導体などへの規制が拡大した。グーグルのモバイルサービス（GMS）が使えなくなった。",
    "moves": [
     "規制の前に主要チップなど部品を備蓄した。",
@@ -287,8 +309,11 @@
    "after": "2021年第3四半期の売上は前年同期比32%減となったが、2024年第1四半期の利益は前年の約6倍（約27億ドル）まで戻った。2024年6月にHarmonyOSは9億台超に搭載された。",
    "numbers": [
     {
-     "text": "2019年の売上は1,220億ドル",
-     "src": "https://en.wikipedia.org/wiki/Huawei"
+     "text": "2019年の売上は1,230億ドル",
+     "src": "https://en.wikipedia.org/wiki/Huawei",
+     "v": "primary",
+     "psrc": "https://www.huawei.com/en/news/2020/3/huawei-2019-annual-report",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2021年第3四半期の売上は32%減",
@@ -300,7 +325,9 @@
     },
     {
      "text": "2024年6月、HarmonyOSは9億台超の機器に搭載",
-     "src": "https://en.wikipedia.org/wiki/Huawei"
+     "src": "https://en.wikipedia.org/wiki/Huawei",
+     "v": "secondary",
+     "psrc": "https://en.people.cn/n3/2024/0621/c90000-20184201.html"
     }
    ],
    "lessons": [
@@ -343,8 +370,11 @@
    "after": "2022年3月に破産から脱し、経営陣の大半が入れ替わった。2026年上期には世界で3万5,000店となった。",
    "numbers": [
     {
-     "text": "2019年売上を約22億元（約3.1億ドル）水増し",
-     "src": "https://en.wikipedia.org/wiki/Luckin_Coffee"
+     "text": "2019年売上を約21.2億元（約3.1億ドル）水増し",
+     "src": "https://en.wikipedia.org/wiki/Luckin_Coffee",
+     "v": "primary",
+     "psrc": "https://www.sec.gov/Archives/edgar/data/1767582/000110465925015436/tm256832d1_ex99-1.htm",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2020年4月に株価が80%超下落",
@@ -400,7 +430,9 @@
    "numbers": [
     {
      "text": "フィリップスが5,800万ドルの出資と技術移転で27.6%を取得、政府の基金が48.3%を出資",
-     "src": "https://en.wikipedia.org/wiki/TSMC"
+     "src": "https://en.wikipedia.org/wiki/TSMC",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/TSMC"
     },
     {
      "text": "2018年にモリス・チャンが31年間の経営から退任",
@@ -427,7 +459,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/TSMC"
-   ]
+   ],
+   "conflict": "TSMC公式プレスはフィリップス27.6%（当時）、他の資料は設立時27.5%と書く。出資額5,800万ドルはWikipediaのみ。"
   },
   {
    "id": "ap9",
@@ -441,25 +474,31 @@
    "year": 2008,
    "title": "インドの自動車会社が英国の名門を買収し再建",
    "before": "ジャガーとランドローバーは英国の名門ブランドだが、BMW、次いでフォードと所有者が変わってきた。",
-   "trigger": "2008年にタタ・モーターズがフォードから2社を22.3億ドルで買収した（2008年6月完了）。",
+   "trigger": "2008年にタタ・モーターズがフォードから2社を23億ドルで買収した（2008年6月完了）。",
    "moves": [
     "2013年に2社を一体の持株会社構造（Jaguar Land Rover Automotive PLC）に再編した。",
     "研究開発に大きく投資し、2013年に約30億ポンドを「製品創造」に投じたと発表した。",
     "アルミ化など新たな車体システムに投資し、ソリハルで1,700人の追加雇用を発表した。"
    ],
-   "after": "2013年度の販売は37万4,636台、2016年には48万9,923台を生産して英国最大の自動車メーカーとなった。ただし2019年に中国の販売50%減などでタタは投資を39億ドル評価損とした。",
+   "after": "2013年度の販売は37万4,636台、2016年には48万9,923台を生産して英国最大の自動車メーカーとなった。ただし2019年に中国の販売50%減などでタタは投資を約31億ポンド（約39億ドル）評価損とした。",
    "numbers": [
     {
-     "text": "買収額は22.3億ドル（2008年）",
-     "src": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover"
+     "text": "買収額は23億ドル（2008年）",
+     "src": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover",
+     "v": "primary",
+     "psrc": "https://media.jaguarlandrover.com/node/4917",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2016年の生産は48万9,923台で英国最大",
      "src": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover"
     },
     {
-     "text": "2019年に投資を39億ドル評価切り下げ（2018年の中国販売50%減が主因）",
-     "src": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover"
+     "text": "2019年に投資を約31億ポンド（約39億ドル）評価切り下げ（2018年の中国販売50%減が主因）",
+     "src": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover",
+     "v": "primary",
+     "psrc": "https://www.tatamotors.com/?p=28590",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -498,15 +537,18 @@
     "全国のLTEネットワークを一気に整備した。",
     "2022年に5Gを開始し、2023年8月に全国展開を完了した。"
    ],
-   "after": "開始後1カ月で1,600万の契約者、83日で5,000万、2017年2月22日に1億を超えた。現在はインド最大の携帯通信事業者となった。",
+   "after": "開始後1カ月で1,600万の契約者、83日で5,000万、2017年2月21日に1億を超えた。現在はインド最大の携帯通信事業者となった。",
    "numbers": [
     {
      "text": "開始1カ月で1,600万契約、83日で5,000万契約",
      "src": "https://en.wikipedia.org/wiki/Reliance_Jio"
     },
     {
-     "text": "2017年2月22日に1億契約を突破",
-     "src": "https://en.wikipedia.org/wiki/Reliance_Jio"
+     "text": "2017年2月21日に1億契約を突破",
+     "src": "https://en.wikipedia.org/wiki/Reliance_Jio",
+     "v": "primary",
+     "psrc": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2017年10月に約1億3,000万契約",
@@ -558,7 +600,9 @@
    "numbers": [
     {
      "text": "2022年の評価額は220億ドルで、2024年10月にはゼロ",
-     "src": "https://en.wikipedia.org/wiki/Byju%27s"
+     "src": "https://en.wikipedia.org/wiki/Byju%27s",
+     "v": "secondary",
+     "psrc": "https://www.techcrunch.com/2024/10/17/byjus-founder-says-his-edtech-startup-once-worth-22b-is-now-worth-zero"
     },
     {
      "text": "2020年にWhiteHat Jrを3億ドルで買収",
@@ -566,7 +610,9 @@
     },
     {
      "text": "2022年8月、2021年3月期の監査済み財務の未提出（17カ月の遅れ）が指摘された",
-     "src": "https://en.wikipedia.org/wiki/Byju%27s"
+     "src": "https://en.wikipedia.org/wiki/Byju%27s",
+     "v": "secondary",
+     "psrc": "https://techcrunch.com/2022/08/25/india-asks-byjus-to-explain-delay-in-filing-audited-financial-accounts-report-says"
     }
    ],
    "lessons": [
@@ -607,8 +653,11 @@
    "after": "2016年と2018年にユーロマネーが世界最高のデジタル銀行・中小企業向け銀行に選んだ。",
    "numbers": [
     {
-     "text": "2013年のdigibank利用者は83万9,000人",
-     "src": "https://en.wikipedia.org/wiki/DBS_Bank"
+     "text": "2013年のモバイルバンキング（mBanking）利用者は83万9,000人",
+     "src": "https://en.wikipedia.org/wiki/DBS_Bank",
+     "v": "primary",
+     "psrc": "https://www.dbs.com/annualreports/2013/discussion-customers.html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "PayLah!は開始2カ月足らずで10万超、2018年に100万超",
@@ -616,7 +665,9 @@
     },
     {
      "text": "2023年3月と5月に障害が起き、MASが運用リスクの資本を1.8倍にする追加要件と、新規事業取得の6カ月禁止などを課した",
-     "src": "https://en.wikipedia.org/wiki/DBS_Bank"
+     "src": "https://en.wikipedia.org/wiki/DBS_Bank",
+     "v": "primary",
+     "psrc": "https://www.mas.gov.sg/news/media-releases/2023/mas-imposes-further-additional-capital-requirement-on-dbs-bank-for-disruption-of-banking-services"
     }
    ],
    "lessons": [
@@ -658,8 +709,11 @@
    "after": "2021年に史上最大規模のSPAC合併でナスダックに上場した。東南アジア8カ国で配車・配達・決済を提供する。",
    "numbers": [
     {
-     "text": "2018年3月のウーバーとの統合でウーバーが27.5%出資（2025年時点で13.71%）",
-     "src": "https://en.wikipedia.org/wiki/Grab_Holdings"
+     "text": "2018年3月のウーバーとの統合でウーバーが27.5%出資",
+     "src": "https://en.wikipedia.org/wiki/Grab_Holdings",
+     "v": "primary",
+     "psrc": "https://www.grab.com/my/press/business/grab-merges-with-uber-in-sea/",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "8カ国で展開",
@@ -686,7 +740,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Grab_Holdings"
-   ]
+   ],
+   "conflict": "ウーバーの13D: 2024年5月約14.1%、2026年1月約13.5%"
   },
   {
    "id": "ap14",
@@ -715,7 +770,9 @@
     },
     {
      "text": "MercadoPagoの取引は2016年に1億3,870万件（前年比73%増）",
-     "src": "https://en.wikipedia.org/wiki/MercadoLibre"
+     "src": "https://en.wikipedia.org/wiki/MercadoLibre",
+     "v": "primary",
+     "psrc": "https://investor.mercadolibre.com/news-and-events/mercadolibre-inc-reports-fourth-quarter-and-full-year-2016-financial-results"
     },
     {
      "text": "2017年にナスダック100入り",
@@ -762,7 +819,9 @@
    "numbers": [
     {
      "text": "1994年12月7日の売却で破産を回避",
-     "src": "https://en.wikipedia.org/wiki/Embraer"
+     "src": "https://en.wikipedia.org/wiki/Embraer",
+     "v": "secondary",
+     "psrc": "https://aviationweek.com/government-auction-privatizes-brazils-embraer"
     },
     {
      "text": "2024年5月時点で累計9,000機超を引き渡し",
@@ -770,7 +829,9 @@
     },
     {
      "text": "2024年5月にE-Jetの1,800機目（E190-E2）を引き渡し",
-     "src": "https://en.wikipedia.org/wiki/Embraer"
+     "src": "https://en.wikipedia.org/wiki/Embraer",
+     "v": "secondary",
+     "psrc": "https://aviationweek.com/air-transport/embraer-delivers-its-1800th-e-jet-production-aircraft-royal-jordanian"
     }
    ],
    "lessons": [
@@ -810,11 +871,14 @@
     "エアタイム販売店を代理店網として使い、銀行の支店がなくても入出金できるようにした。",
     "エアタイム購入に5%の割引を付け、利用を促した。"
    ],
-   "after": "2010年には途上国で最も成功した携帯ベースの金融サービスになった。2012年にケニアで約1,700万口座となった。",
+   "after": "2010年には途上国で最も成功した携帯ベースの金融サービスになった。2013年3月末にケニアで約1,710万人が利用した。",
    "numbers": [
     {
-     "text": "2012年の口座数は約1,700万（ケニア）",
-     "src": "https://en.wikipedia.org/wiki/M-Pesa"
+     "text": "2013年3月末のM-PESA利用者（アクティブ）は約1,710万（ケニア）",
+     "src": "https://en.wikipedia.org/wiki/M-Pesa",
+     "v": "primary",
+     "psrc": "https://www.safaricom.co.ke/annualreport2013/Pdf_documents/Strategic_reviews/Deepen_financial_inclusion.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2006年3月1日までの送金額は5,070万ケニア・シリング",
@@ -842,7 +906,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/M-Pesa"
    ],
-   "conflict": "出典で、試験運用の開始は2005年10月、本格開始は2007年とされる。年は2007年を中心とした。"
+   "conflict": "出典で、試験運用の開始は2005年10月、本格開始は2007年とされる。年は2007年を中心とした。 ／ FY2012は登録者約1,490万（前担当の候補。未確認）"
   },
   {
    "id": "ap17",
@@ -866,7 +930,9 @@
    "numbers": [
     {
      "text": "テンセント保有比率は22.996%（2025年7月17日）",
-     "src": "https://en.wikipedia.org/wiki/Prosus"
+     "src": "https://en.wikipedia.org/wiki/Prosus",
+     "v": "primary",
+     "psrc": "https://www.naspers.com/news-insights/regulatory-updates/2025/update-on-repurchase-programme-17-07-2025"
     },
     {
      "text": "利用者は89市場で15億人超",
@@ -919,7 +985,9 @@
    "numbers": [
     {
      "text": "2023年3月時点の国内線シェア60.8%",
-     "src": "https://en.wikipedia.org/wiki/Qantas"
+     "src": "https://en.wikipedia.org/wiki/Qantas",
+     "v": "secondary",
+     "psrc": "https://www.accc.gov.au/system/files/Airline%20Competition%20in%20Australia%20-%20March%202023%20report_0.pdf"
     },
     {
      "text": "2020年3月に国内線の約60%を運休、従業員の3分の2を休業",
@@ -927,7 +995,9 @@
     },
     {
      "text": "2020年に6,000人削減、19億豪ドルの資本調達を発表",
-     "src": "https://en.wikipedia.org/wiki/Qantas"
+     "src": "https://en.wikipedia.org/wiki/Qantas",
+     "v": "secondary",
+     "psrc": "https://www.cnbc.com/2020/06/25/qantas-to-cut-jobs-and-raise-equity-billion-due-to-coronavirus-outbreak.html"
     }
    ],
    "lessons": [
@@ -946,7 +1016,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Qantas"
-   ]
+   ],
+   "conflict": "60.8%（カンタスグループ）はACCC引用の報道で『4月』時点。2023年3月の数字は確認できない。ACCCは『60%超』。"
   },
   {
    "id": "ap19",
@@ -978,11 +1049,15 @@
     },
     {
      "text": "2023年3月に従業員500人（5%）を削減",
-     "src": "https://en.wikipedia.org/wiki/Atlassian"
+     "src": "https://en.wikipedia.org/wiki/Atlassian",
+     "v": "primary",
+     "psrc": "https://www.sec.gov/Archives/edgar/data/1650372/000165037223000016/team-20230306.htm"
     },
     {
      "text": "2026年3月に従業員の約10%を削減しAIと企業向け営業に転換と報じられた",
-     "src": "https://en.wikipedia.org/wiki/Atlassian"
+     "src": "https://en.wikipedia.org/wiki/Atlassian",
+     "v": "secondary",
+     "psrc": "https://www.techrepublic.com/article/news-atlassian-layoffs-ai-investment/"
     }
    ],
    "lessons": [
@@ -1022,7 +1097,7 @@
     "2019年に企業向け、教育機関向けの無償版を投入した。",
     "印刷サービスや動画編集機能を後から足した。"
    ],
-   "after": "2017年に黒字化した。2021年に企業価値が400億ドルまで上がり、2022年9月に260億ドルとなった。",
+   "after": "2017年に黒字化した。2021年に企業価値が400億ドルまで上がり、2022年8月に260億ドルとなった。",
    "numbers": [
     {
      "text": "創業初年度に75万人超の利用者",
@@ -1030,15 +1105,20 @@
     },
     {
      "text": "2017年に黒字化、有料顧客29万4,000人",
-     "src": "https://en.wikipedia.org/wiki/Canva"
+     "src": "https://en.wikipedia.org/wiki/Canva",
+     "v": "secondary",
+     "psrc": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/"
     },
     {
      "text": "2018年1月に4,000万豪ドルを調達し評価額10億豪ドル",
      "src": "https://en.wikipedia.org/wiki/Canva"
     },
     {
-     "text": "2021年のピークの評価額は400億ドル、2022年9月に260億ドル",
-     "src": "https://en.wikipedia.org/wiki/Canva"
+     "text": "2021年のピークの評価額は400億ドル、2022年8月に260億ドル",
+     "src": "https://en.wikipedia.org/wiki/Canva",
+     "v": "secondary",
+     "psrc": "https://www.bloomberg.com/news/articles/2021-09-14/canva-vaults-to-40-billion-value-as-online-collaboration-surges",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -1056,7 +1136,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Canva"
-   ]
+   ],
+   "conflict": "提出書類（2017年6月期）は売上A$2,350万・税引後損失A$330万。『黒字』は会社発表でEBITDAベースと報じられる。"
   }
  ]
 }

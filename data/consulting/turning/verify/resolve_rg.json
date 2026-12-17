@@ -1,0 +1,269 @@
+{
+ "items": [
+  {
+   "id": "rg1",
+   "num": 0,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html",
+   "quote": "負債総額は464億8537万円。申立ては2021年3月24日、東京地裁",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": ""
+  },
+  {
+   "id": "rg1",
+   "num": 1,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html",
+   "quote": "負債のうち約197億円がインバランス料金",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "77.65円/kWh は今回の検索では未確認（197億円のみ確認）",
+   "why": ""
+  },
+  {
+   "id": "rg2",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "Non-GAAP営業利益は同503億円増のマイナス1660億円、EBITDAは129億円",
+   "new_text": "",
+   "also": [],
+   "src2": "https://jetstream.blog/2026/02/12/rakuten-mobile-ebitda-profitable-achieved/",
+   "conflict": "楽天IR原本は開けず未確認。モバイルセグメント全体のEBITDAは288億円で別の数字（事例は楽天モバイル単体の値なので範囲を明記すると安全）",
+   "why": ""
+  },
+  {
+   "id": "rg3",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "biggest-ever foreign acquisition by a Japanese company",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.cnbc.com/id/16211941",
+   "conflict": "完了日2007年4月18日はWikipedia（EC審査は2007年1月17日届出）。JT公式の沿革は未確認",
+   "why": ""
+  },
+  {
+   "id": "rg4",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "operations in 80 countries",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Unicharm",
+   "conflict": "同社の統合レポート（2019年）は「約80の国と地域」と記載。首位シェア5か国の記述は一次資料で未確認",
+   "why": ""
+  },
+  {
+   "id": "rg5",
+   "num": 1,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.wardsauto.com/regulatory/indian-government-exits-maruti",
+   "quote": "sold its residual 10.27% stake to 32 financial institutions",
+   "new_text": "2003年に株式公開、2007年に政府の残り持分（10.27%）が金融機関に売却された（スズキは当時54.2%を保有）",
+   "also": [
+    {
+     "field": "moves",
+     "old": "2007年に残りをスズキが取得した",
+     "new": "2007年に残りを金融機関に売却した"
+    }
+   ],
+   "src2": "",
+   "conflict": "Wikipediaは「残りをスズキが取得」と書くが、報道（Wards Auto・Business Standard・Domain-B）は金融機関への売却。インド政府公式資料は未確認",
+   "why": ""
+  },
+  {
+   "id": "rg5",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "leading market share of 42% (September 2022)",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Maruti_Suzuki",
+   "conflict": "",
+   "why": ""
+  },
+  {
+   "id": "rg6",
+   "num": 1,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.ajinomoto.co.jp/company/jp/aboutus/history/chronicle_2013/05.html",
+   "quote": "タイ味の素社 設立：1960年4月",
+   "new_text": "タイ味の素社の設立は1960年、フィリピン（ユニオンケミカルズ社）は1958年に先行",
+   "also": [
+    {
+     "field": "moves",
+     "old": "1962年にタイで現地生産を始めた",
+     "new": "1960年にタイ味の素社を設立して現地生産に移った"
+    }
+   ],
+   "src2": "",
+   "conflict": "Wikipediaは「タイで現地生産開始は1962年」。社史系資料は1960年設立・現地生産工場設立。工場の稼働開始年そのものは未確認のため、設立年に直した",
+   "why": ""
+  },
+  {
+   "id": "rg7",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "three motorcycle plants 2.5 million; automobile plant 35,000",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Honda_Vietnam",
+   "conflict": "Honda公式発表は2018年で二輪250万台・四輪2.3万台、2016年は四輪1万台。3.5万台は最新の増強後とみられるが公式で未確認",
+   "why": ""
+  },
+  {
+   "id": "rg8",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "dismissed 60,000 workers last year and saw revenue fall 80 percent",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.taipeitimes.com/News/biz/archives/2022/01/11/2003771118",
+   "conflict": "6万人解雇は複数報道で一致。80%減は営業利益（Wikipedia・DealStreetAsia）と売上高（AFP・Business Next）で報道が割れる。創業者の原文は未確認",
+   "why": ""
+  },
+  {
+   "id": "rg9",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "蚂蚁集团及旗下机构被罚款71.23亿元",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.cnfin.com/yw-lb/detail/20230707/3892138_1.html",
+   "conflict": "報道は71.23億元（事例は71.2億元で四捨五入として整合）。人民銀行など当局の原文は開けず未確認",
+   "why": ""
+  },
+  {
+   "id": "rg10",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "In 2021, Transsion held a 48.2% share of the African smartphone market",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Transsion",
+   "conflict": "調査会社の原データは未確認。なお事例afterの『2025年の売上は91.1億ドル』は、報道では65.62億元＝約94.7億ドル（売上は前年比4.5%減）で食い違う。2025年年報で要確認",
+   "why": ""
+  },
+  {
+   "id": "rg11",
+   "num": 0,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://block.xyz/inside/square-announces-plans-to-acquire-afterpay",
+   "quote": "implied value of approximately US$29 billion (A$39 billion)",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": ""
+  },
+  {
+   "id": "rg11",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "underlying sales rose 90 per cent to A$21.1 billion; 16.2 million customers",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Afterpay",
+   "conflict": "Block発表は2021年6月30日時点で1,600万人超（整合）。Afterpay決算資料の原文は未確認",
+   "why": ""
+  },
+  {
+   "id": "rg12",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.asx.com.au/asxpdf/20200824/pdf/44lsxr5kwv1dyv.pdf",
+   "quote": "Revenue US$12,820 million; NPAT US$4,735 million",
+   "new_text": "2020年度（2020年6月期）の売上高 US$128.2億、純利益 US$47.4億（報告通貨は米ドル）",
+   "also": [],
+   "src2": "",
+   "conflict": "事例はWikipediaの豪ドル表記（A$176.2億・A$115.0億・A$65.0億）。同社FY20決算は米ドル建てで、営業利益の米ドル値は未確認のため削除",
+   "why": ""
+  },
+  {
+   "id": "rg12",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "more than 87,000 km2 in the Pilbara",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group",
+   "conflict": "",
+   "why": ""
+  },
+  {
+   "id": "rg13",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://news.bloomberglaw.com/financial-accounting/sec-pushes-tesla-to-reveal-how-regulatory-credits-boost-profits",
+   "quote": "Tesla sold $1.46 billion of credits in 2021",
+   "new_text": "2021年の売上のうち14.65億ドルが他社への規制クレジット売却",
+   "also": [
+    {
+     "field": "after",
+     "old": "3.14億ドル",
+     "new": "14.65億ドル"
+    }
+   ],
+   "src2": "",
+   "conflict": "検索で見た2021年10-Kの表は規制クレジット1,465百万ドル（2020年1,580、2019年594）。3.14億ドルに当たる年次値は見つからず。SEC本文は規則により開いていない",
+   "why": ""
+  },
+  {
+   "id": "rg14",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "Uber will get an 18 percent stake in Didi",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.npr.org/sections/parallels/2016/08/03/488477289/in-china-a-battle-uber-didnt-win",
+   "conflict": "Uber公式発表は統合の意向のみ。20億ドル損失は未確認",
+   "why": ""
+  },
+  {
+   "id": "rg14",
+   "num": 2,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.businesswire.com/news/home/20260204947622/en/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025",
+   "quote": "Revenue $52,017 million; net income attributable $10,053 million",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": ""
+  }
+ ]
+}

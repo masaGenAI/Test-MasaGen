@@ -22,11 +22,15 @@
    "numbers": [
     {
      "text": "2021年3月24日に会社更生法を申請、負債総額は約464億8,537万円（東京商工リサーチ）",
-     "src": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html"
+     "src": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html",
+     "v": "primary",
+     "psrc": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html"
     },
     {
      "text": "インバランス料金は約197億円との報道、2021年1月の平均インバランス単価は約77.65円/kWh",
-     "src": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html"
+     "src": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html",
+     "v": "primary",
+     "psrc": "https://www.tsr-net.co.jp/data/detail/1190568_1527.html"
     },
     {
      "text": "2018年6月期・2019年6月期に2期連続で100億円超の赤字",
@@ -51,7 +55,7 @@
     "https://www.kankyo-business.jp/news/027681.php",
     "https://news.bloomberglaw.com/bankruptcy-law/japan-power-producer-and-supplier-f-power-files-for-bankruptcy"
    ],
-   "conflict": "負債額は報道で食い違う。TSRは約464億円、RIEFの見出しは243億円（申請時の報道値とみられるが未確認）。"
+   "conflict": "負債額は報道で食い違う。TSRは約464億円、RIEFの見出しは243億円（申請時の報道値とみられるが未確認）。 ／ 77.65円/kWh は今回の検索では未確認（197億円のみ確認）"
   },
   {
    "id": "rg2",
@@ -79,7 +83,9 @@
     },
     {
      "text": "2025年度の非GAAP営業損失1,660億円、EBITDA 129億円（参入後初の通期黒字）",
-     "src": "https://filingreader.com/news-wire/tokyo/2026-02-12/rakuten-reaches-10-million-subscribers-despite-fiscal-year-loss"
+     "src": "https://filingreader.com/news-wire/tokyo/2026-02-12/rakuten-reaches-10-million-subscribers-despite-fiscal-year-loss",
+     "v": "secondary",
+     "psrc": "https://jetstream.blog/2026/02/12/rakuten-mobile-ebitda-profitable-achieved/"
     },
     {
      "text": "2026年第3四半期末の契約数は1,105万",
@@ -102,7 +108,8 @@
    "src": [
     "https://en.wikipedia.org/wiki/Rakuten_Mobile",
     "https://filingreader.com/news-wire/tokyo/2026-02-12/rakuten-reaches-10-million-subscribers-despite-fiscal-year-loss"
-   ]
+   ],
+   "conflict": "楽天IR原本は開けず未確認。モバイルセグメント全体のEBITDAは288億円で別の数字（事例は楽天モバイル単体の値なので範囲を明記すると安全）"
   },
   {
    "id": "rg3",
@@ -133,7 +140,9 @@
     },
     {
      "text": "2007年4月にギャラハー・グループを買収（日本史上最大の外国企業買収）",
-     "src": "https://en.wikipedia.org/wiki/Japan_Tobacco"
+     "src": "https://en.wikipedia.org/wiki/Japan_Tobacco",
+     "v": "secondary",
+     "psrc": "https://www.cnbc.com/id/16211941"
     }
    ],
    "lessons": [
@@ -151,7 +160,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Japan_Tobacco"
-   ]
+   ],
+   "conflict": "完了日2007年4月18日はWikipedia（EC審査は2007年1月17日届出）。JT公式の沿革は未確認"
   },
   {
    "id": "rg4",
@@ -183,7 +193,9 @@
     },
     {
      "text": "80か国で事業を展開",
-     "src": "https://en.wikipedia.org/wiki/Unicharm"
+     "src": "https://en.wikipedia.org/wiki/Unicharm",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Unicharm"
     }
    ],
    "lessons": [
@@ -201,7 +213,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Unicharm"
    ],
-   "conflict": "インド売上の伸びは出典中で2017年の記事を根拠にしており、最新値ではない。"
+   "conflict": "インド売上の伸びは出典中で2017年の記事を根拠にしており、最新値ではない。 ／ 同社の統合レポート（2019年）は「約80の国と地域」と記載。首位シェア5か国の記述は一次資料で未確認"
   },
   {
    "id": "rg5",
@@ -218,7 +230,7 @@
    "trigger": "1981年2月にインド政府が設立したマルチ・ウドヨグがスズキと合弁を組み、スズキは日系・主要外資の初の投資者になった。",
    "moves": [
     "1982年にグルガオンで最初の工場を開き、1983年12月に『マルチ800』（スズキ・フロンテ／アルトがベース）の現地生産を始めた。",
-    "出資は当初26%から、政府が段階的に持分を減らし、2007年に残りをスズキが取得した。"
+    "出資は当初26%から、政府が段階的に持分を減らし、2007年に残りを金融機関に売却した。"
    ],
    "after": "マルチ・スズキはインド最大の自動車メーカーで、2022年9月時点で乗用車の42%のシェアを持つ。",
    "numbers": [
@@ -227,12 +239,17 @@
      "src": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
     },
     {
-     "text": "2003年に株式公開、2007年に政府持分をスズキが全て取得",
-     "src": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
+     "text": "2003年に株式公開、2007年に政府の残り持分（10.27%）が金融機関に売却された（スズキは当時54.2%を保有）",
+     "src": "https://en.wikipedia.org/wiki/Maruti_Suzuki",
+     "v": "primary",
+     "psrc": "https://www.wardsauto.com/regulatory/indian-government-exits-maruti",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2022年9月時点でインド乗用車市場の42%",
-     "src": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
+     "src": "https://en.wikipedia.org/wiki/Maruti_Suzuki",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
     }
    ],
    "lessons": [
@@ -250,7 +267,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Maruti_Suzuki"
-   ]
+   ],
+   "conflict": "Wikipediaは「残りをスズキが取得」と書くが、報道（Wards Auto・Business Standard・Domain-B）は金融機関への売却。インド政府公式資料は未確認"
   },
   {
    "id": "rg6",
@@ -266,7 +284,7 @@
    "before": "うま味調味料『味の素』は日本から輸出されていた。",
    "trigger": "原料を大豆からさとうきびに替えることで、輸出先の国で現地生産ができるようになり、輸送費も下がった。",
    "moves": [
-    "フィリピン（1958年）の後、1962年にタイで現地生産を始めた。",
+    "フィリピン（1958年）の後、1960年にタイ味の素社を設立して現地生産に移った。",
     "続けてマレーシア・ペルー・インドネシア・ブラジルで生産した。",
     "各国の料理に合わせた調味料の商品を現地で出した（ベトナム、ナイジェリアなど）。"
    ],
@@ -277,8 +295,11 @@
      "src": "https://en.wikipedia.org/wiki/Ajinomoto"
     },
     {
-     "text": "タイでの現地生産は1962年、フィリピンは1958年に先行",
-     "src": "https://en.wikipedia.org/wiki/Ajinomoto"
+     "text": "タイ味の素社の設立は1960年、フィリピン（ユニオンケミカルズ社）は1958年に先行",
+     "src": "https://en.wikipedia.org/wiki/Ajinomoto",
+     "v": "primary",
+     "psrc": "https://www.ajinomoto.co.jp/company/jp/aboutus/history/chronicle_2013/05.html",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -296,7 +317,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Ajinomoto"
-   ]
+   ],
+   "conflict": "Wikipediaは「タイで現地生産開始は1962年」。社史系資料は1960年設立・現地生産工場設立。工場の稼働開始年そのものは未確認のため、設立年に直した"
   },
   {
    "id": "rg7",
@@ -319,7 +341,9 @@
    "numbers": [
     {
      "text": "二輪の3工場で年産能力250万台、四輪工場で年産能力3.5万台",
-     "src": "https://en.wikipedia.org/wiki/Honda_Vietnam"
+     "src": "https://en.wikipedia.org/wiki/Honda_Vietnam",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Honda_Vietnam"
     },
     {
      "text": "1996年3月設立、2006年に四輪を開始",
@@ -342,7 +366,7 @@
     "https://en.wikipedia.org/wiki/Honda_Vietnam",
     "https://en.wikipedia.org/wiki/Honda"
    ],
-   "conflict": "出資比率が食い違う。ホンダベトナムの記事は Honda 42%（別の出資者の記載もある）、Honda の記事の一覧は Honda Vietnam (70%)。70%はアジア・ホンダ・モーター分を合算した値の可能性があるが未確認。"
+   "conflict": "出資比率が食い違う。ホンダベトナムの記事は Honda 42%（別の出資者の記載もある）、Honda の記事の一覧は Honda Vietnam (70%)。70%はアジア・ホンダ・モーター分を合算した値の可能性があるが未確認。 ／ Honda公式発表は2018年で二輪250万台・四輪2.3万台、2016年は四輪1万台。3.5万台は最新の増強後とみられるが公式で未確認"
   },
   {
    "id": "rg8",
@@ -366,7 +390,9 @@
    "numbers": [
     {
      "text": "2022年1月時点で従業員6万人を解雇、営業利益は80%減（創業者の説明）",
-     "src": "https://en.wikipedia.org/wiki/New_Oriental"
+     "src": "https://en.wikipedia.org/wiki/New_Oriental",
+     "v": "secondary",
+     "psrc": "https://www.taipeitimes.com/News/biz/archives/2022/01/11/2003771118"
     },
     {
      "text": "2021年12月28日に東方甄選を抖音で開始",
@@ -393,7 +419,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/New_Oriental"
    ],
-   "conflict": "規制の時期は記事で『2021年9月から』と書かれるが、規制の通達自体は同年7月とされる。出典で未確認。"
+   "conflict": "規制の時期は記事で『2021年9月から』と書かれるが、規制の通達自体は同年7月とされる。出典で未確認。 ／ 6万人解雇は複数報道で一致。80%減は営業利益（Wikipedia・DealStreetAsia）と売上高（AFP・Business Next）で報道が割れる。創業者の原文は未確認"
   },
   {
    "id": "rg9",
@@ -422,7 +448,9 @@
     },
     {
      "text": "2023年7月7日に71.2億元（約9.85億ドル）の罰金",
-     "src": "https://en.wikipedia.org/wiki/Ant_Group"
+     "src": "https://en.wikipedia.org/wiki/Ant_Group",
+     "v": "secondary",
+     "psrc": "https://www.cnfin.com/yw-lb/detail/20230707/3892138_1.html"
     },
     {
      "text": "2021年4月に金融持株会社化を申請し、花唄・借唄を切り離した",
@@ -444,7 +472,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Ant_Group"
-   ]
+   ],
+   "conflict": "報道は71.23億元（事例は71.2億元で四捨五入として整合）。人民銀行など当局の原文は開けず未確認"
   },
   {
    "id": "rg10",
@@ -472,7 +501,9 @@
     },
     {
      "text": "2021年のアフリカのスマートフォンシェア48.2%",
-     "src": "https://en.wikipedia.org/wiki/Transsion"
+     "src": "https://en.wikipedia.org/wiki/Transsion",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Transsion"
     },
     {
      "text": "2019年9月に上海の科創板（STAR市場）に上場、2023年第2四半期に世界上位5社入り（出荷2,270万台、シェア9%）",
@@ -494,7 +525,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Transsion"
-   ]
+   ],
+   "conflict": "調査会社の原データは未確認。なお事例afterの『2025年の売上は91.1億ドル』は、報道では65.62億元＝約94.7億ドル（売上は前年比4.5%減）で食い違う。2025年年報で要確認"
   },
   {
    "id": "rg11",
@@ -518,11 +550,15 @@
    "numbers": [
     {
      "text": "2021年8月、Block が A$390億（290億米ドル）で買収と発表",
-     "src": "https://en.wikipedia.org/wiki/Afterpay"
+     "src": "https://en.wikipedia.org/wiki/Afterpay",
+     "v": "primary",
+     "psrc": "https://block.xyz/inside/square-announces-plans-to-acquire-afterpay"
     },
     {
      "text": "2021年度の基礎売上高 A$211億（90%増）、アクティブ利用者1,620万人（2020年6月は990万人）",
-     "src": "https://en.wikipedia.org/wiki/Afterpay"
+     "src": "https://en.wikipedia.org/wiki/Afterpay",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Afterpay"
     },
     {
      "text": "2018〜2019年でクレジットカード口座が1,670万から1,589万へ約5%減",
@@ -545,7 +581,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Afterpay"
-   ]
+   ],
+   "conflict": "Block発表は2021年6月30日時点で1,600万人超（整合）。Afterpay決算資料の原文は未確認"
   },
   {
    "id": "rg12",
@@ -568,12 +605,17 @@
    "after": "2026年時点で世界4位の鉄鉱石生産者。ピルバラで8.7万km2超の鉱区を持ち、州内最大の鉱区保有者（BHP・リオ・ティントより大きい）。",
    "numbers": [
     {
-     "text": "2020年の売上高 A$176.2億、営業利益 A$115.0億、純利益 A$65.0億",
-     "src": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group"
+     "text": "2020年度（2020年6月期）の売上高 US$128.2億、純利益 US$47.4億（報告通貨は米ドル）",
+     "src": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group",
+     "v": "primary",
+     "psrc": "https://www.asx.com.au/asxpdf/20200824/pdf/44lsxr5kwv1dyv.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2026年時点で世界4位の鉄鉱石生産者、ピルバラの鉱区は8.7万km2超",
-     "src": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group"
+     "src": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Fortescue_Metals_Group"
     },
     {
      "text": "2023年7月に Fortescue Energy と統合",
@@ -596,7 +638,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Fortescue_Metals_Group"
    ],
-   "conflict": "『BHP・リオ・ティントに挑んだ』という位置づけは記事の鉱区比較に基づく表現で、参入時の競争の詳細までは本文で確かめていない。"
+   "conflict": "『BHP・リオ・ティントに挑んだ』という位置づけは記事の鉱区比較に基づく表現で、参入時の競争の詳細までは本文で確かめていない。 ／ 事例はWikipediaの豪ドル表記（A$176.2億・A$115.0億・A$65.0億）。同社FY20決算は米ドル建てで、営業利益の米ドル値は未確認のため削除"
   },
   {
    "id": "rg13",
@@ -615,11 +657,14 @@
     "米国の連邦・州の規制クレジット制度で、クレジットを他社に売った。",
     "欧州・中国・米国で、購入補助の制度のある市場で販売した。"
    ],
-   "after": "2021年は売上のうち3.14億ドルが規制クレジットの売却。2021年6月四半期は、ビットコインと規制クレジットを除いて初めて利益が出た。",
+   "after": "2021年は売上のうち14.65億ドルが規制クレジットの売却。2021年6月四半期は、ビットコインと規制クレジットを除いて初めて利益が出た。",
    "numbers": [
     {
-     "text": "2021年の売上のうち3.14億ドルが他社への規制クレジット売却",
-     "src": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+     "text": "2021年の売上のうち14.65億ドルが他社への規制クレジット売却",
+     "src": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+     "v": "primary",
+     "psrc": "https://news.bloomberglaw.com/financial-accounting/sec-pushes-tesla-to-reveal-how-regulatory-credits-boost-profits",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "連邦・州の規制クレジット制度からの収益は累計114億ドル",
@@ -645,7 +690,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Tesla,_Inc."
    ],
-   "conflict": "規制クレジットの累計額（114億ドル）と『2015〜2024年に利益の3分の1』は、本文の別の箇所の記載で、対象期間が異なる。"
+   "conflict": "規制クレジットの累計額（114億ドル）と『2015〜2024年に利益の3分の1』は、本文の別の箇所の記載で、対象期間が異なる。 ／ 検索で見た2021年10-Kの表は規制クレジット1,465百万ドル（2020年1,580、2019年594）。3.14億ドルに当たる年次値は見つからず。SEC本文は規則により開いていない"
   },
   {
    "id": "rg14",
@@ -669,7 +714,9 @@
    "numbers": [
     {
      "text": "2016年8月、約20億ドルの損失の後、中国事業を DiDi に売却して DiDi の18%の株式を得た",
-     "src": "https://en.wikipedia.org/wiki/Uber"
+     "src": "https://en.wikipedia.org/wiki/Uber",
+     "v": "secondary",
+     "psrc": "https://www.npr.org/sections/parallels/2016/08/03/488477289/in-china-a-battle-uber-didnt-win"
     },
     {
      "text": "2017年9月にロンドン交通局が免許を更新しない決定（Greyball の使用が理由の一つ）",
@@ -677,7 +724,9 @@
     },
     {
      "text": "2025年の売上520.17億ドル、純利益100.53億ドル",
-     "src": "https://en.wikipedia.org/wiki/Uber"
+     "src": "https://en.wikipedia.org/wiki/Uber",
+     "v": "primary",
+     "psrc": "https://www.businesswire.com/news/home/20260204947622/en/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025"
     }
    ],
    "lessons": [
@@ -697,7 +746,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Uber"
    ],
-   "conflict": "ロンドンの決定の理由の一つとして出典は Greyball の使用を挙げるが、決定の理由の全体は本文では確かめていない。"
+   "conflict": "ロンドンの決定の理由の一つとして出典は Greyball の使用を挙げるが、決定の理由の全体は本文では確かめていない。 ／ Uber公式発表は統合の意向のみ。20億ドル損失は未確認"
   }
  ]
 }

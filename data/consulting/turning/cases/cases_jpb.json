@@ -16,21 +16,27 @@
    "moves": [
     "2012年3月、鴻海（Hon Hai）が約10%の出資と堺工場の液晶の最大5割の購入で合意した。",
     "2015年7月、メキシコのテレビ工場を海信（Hisense）に売却し、米州のテレビ市場から退いた。",
-    "2016年2月に鴻海が66%の出資を表明し、同3月に出資額を35億ドルに改めて合意した。"
+    "2016年2月に鴻海が66%の出資を表明し、同3月に出資額を約3,888億円（約35億ドル）に改めて合意した。"
    ],
    "after": "2016年から台湾の鴻海精密工業が過半を持つ会社になった。",
    "numbers": [
     {
-     "text": "2012年3月の鴻海との合意は1株550円が前提だったが、株価は8月3日に192円まで下がり、条件は再交渉されたが合意に至らなかった",
-     "src": "https://en.wikipedia.org/wiki/Sharp_Corporation"
+     "text": "2012年3月の鴻海との合意は1株550円が前提だったが、株価は8月3日から下落し続け、8月6日に176円（終値181円）まで下がり、条件は再交渉されたが合意に至らなかった",
+     "src": "https://en.wikipedia.org/wiki/Sharp_Corporation",
+     "v": "primary_page",
+     "psrc": "https://toyokeizai.net/articles/-/9735?display=b",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2015年の北米テレビ市場シェアは4.6%",
      "src": "https://en.wikipedia.org/wiki/Sharp_Corporation"
     },
     {
-     "text": "2016年2月25日に鴻海は7,000億円で66%の出資を表明し、3月30日に35億ドルで合意したと発表した",
-     "src": "https://en.wikipedia.org/wiki/Sharp_Corporation"
+     "text": "2016年2月25日に鴻海は約7,000億円で66%の出資を表明し、3月30日に出資額を約3,888億円（約35億ドル）に改めて合意したと発表した",
+     "src": "https://en.wikipedia.org/wiki/Sharp_Corporation",
+     "v": "primary",
+     "psrc": "https://www.phileweb.com/sp/news/d-av/201603/30/38504.html",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -74,12 +80,17 @@
    "after": "家電・PC・メモリを手放し、一般消費者向けの事業からほぼ退いた企業になった。",
    "numbers": [
     {
-     "text": "2015年の不正会計で、過去7年間に利益が12億ドル水増しされていた",
-     "src": "https://en.wikipedia.org/wiki/Toshiba"
+     "text": "2015年の不正会計で、2008年4月から2014年12月までに利益が1,518億円（約12億ドル）水増しされていた",
+     "src": "https://en.wikipedia.org/wiki/Toshiba",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/65020/140120150720454740.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "ウェスチングハウスの買収額54億ドル（2006年10月17日完了、東芝の持分77%）",
-     "src": "https://en.wikipedia.org/wiki/Toshiba"
+     "src": "https://en.wikipedia.org/wiki/Toshiba",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/6502/decisions/westinghouse-acquisition-2006/"
     },
     {
      "text": "2017年4月、監査法人PwCの承認なしに決算を出し「継続企業の前提に重大な疑義」と記載した",
@@ -117,7 +128,7 @@
    "year": 2011,
    "title": "電池と太陽電池に絞っても自力再建できなかった",
    "before": "白物家電・電子機器・半導体・携帯電話まで広く手がける総合電機だった。",
-   "trigger": "2004年10月の新潟県中越地震で新潟の半導体工場が被災し、2005年度（出典の表記）の純損失は2,050億円になった。",
+   "trigger": "2004年10月の新潟県中越地震で新潟の半導体工場が被災し、2005年度（出典の表記）の純損失は2,056億円になった。",
    "moves": [
     "再建計画「Sanyo Evolution Project」で投資を充電池・太陽光・車載電池・業務用空調に寄せた。",
     "2005年11月、自然放電の少ない充電池「エネループ」を発売した。",
@@ -127,12 +138,18 @@
    "after": "パナソニックの完全子会社になり、2011年3月29日に上場廃止、4月1日に子会社化された。冷蔵庫・洗濯機は2012年3月にハイアールへ売却された。",
    "numbers": [
     {
-     "text": "2005年度の純損失2,050億円",
-     "src": "https://en.wikipedia.org/wiki/Sanyo"
+     "text": "2005年度の純損失2,056億円",
+     "src": "https://en.wikipedia.org/wiki/Sanyo",
+     "v": "primary",
+     "psrc": "https://av.watch.impress.co.jp/docs/20060518/sanyo.htm",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
-     "text": "パナソニックによる残り株式の買収総額94億ドル",
-     "src": "https://en.wikipedia.org/wiki/Sanyo"
+     "text": "パナソニックによる三洋電機・パナソニック電工の完全子会社化の買収総額は最大約8,184億円",
+     "src": "https://en.wikipedia.org/wiki/Sanyo",
+     "v": "primary",
+     "psrc": "https://www.phileweb.com/news/d-av/201007/29/26486.html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2006年の資本注入3,000億円",
@@ -181,11 +198,16 @@
    "numbers": [
     {
      "text": "2003年3月期の連結純資産は決算修正後に△217,968百万円",
-     "src": "https://www.nikkei.com/article/DGKKZO27904050Z00C18A3EAC000/"
+     "src": "https://www.nikkei.com/article/DGKKZO27904050Z00C18A3EAC000/",
+     "v": "unconfirmed",
+     "vnote": "修正後の連結純資産△217,968百万円は確認できない（別資料は債務超過630億円）"
     },
     {
-     "text": "2005年12月、化粧品事業の売却先を花王と投資ファンド3社の連合に決定（報道では譲渡額は4,400億円程度）",
-     "src": "https://knak.jp/ta-sangyou/others/kanebo-saisei.htm"
+     "text": "2005年12月、化粧品事業の売却先を花王と投資ファンド3社の連合に決定（報道では譲渡額は4,100億円程度）",
+     "src": "https://knak.jp/ta-sangyou/others/kanebo-saisei.htm",
+     "v": "primary",
+     "psrc": "https://the-shashi.com/tse/4452/decisions/kanebo-acquisition-2006/",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -206,7 +228,7 @@
     "https://knak.jp/ta-sangyou/others/kanebo-saisei.htm",
     "https://www.nikkei.com/article/DGKKZO27904050Z00C18A3EAC000/"
    ],
-   "conflict": "花王への化粧品事業の譲渡完了は、資料により2006年とするもの、2007年2月とするものがある。解散日は確認できていない。譲渡額4,400億円は報道ベース。"
+   "conflict": "花王への化粧品事業の譲渡完了は、資料により2006年とするもの、2007年2月とするものがある。解散日は確認できていない。譲渡額4,400億円は報道ベース。 ／ 一次資料は見つからず、二次資料のみ"
   },
   {
    "id": "jpb05",
@@ -230,11 +252,15 @@
    "numbers": [
     {
      "text": "2000年の食中毒の患者は1万4,000人超で、日本の食中毒として最悪とされる",
-     "src": "https://en.wikipedia.org/wiki/Snow_Brand_Milk_Products"
+     "src": "https://en.wikipedia.org/wiki/Snow_Brand_Milk_Products",
+     "v": "primary",
+     "psrc": "https://www.mhlw.go.jp/topics/0012/tp1220-2.html"
     },
     {
      "text": "2003年1月に日本ミルクコミュニティとして統合",
-     "src": "https://en.wikipedia.org/wiki/Snow_Brand_Milk_Products"
+     "src": "https://en.wikipedia.org/wiki/Snow_Brand_Milk_Products",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/2262/decisions/milk-business-separation-2003/"
     }
    ],
    "lessons": [
@@ -277,11 +303,15 @@
    "numbers": [
     {
      "text": "2005年の売上高1兆4,315億円",
-     "src": "https://en.wikipedia.org/wiki/Daiei"
+     "src": "https://en.wikipedia.org/wiki/Daiei",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/8263/financials/"
     },
     {
      "text": "1980年に小売として初めて売上1兆円を突破",
-     "src": "https://en.wikipedia.org/wiki/Daiei"
+     "src": "https://en.wikipedia.org/wiki/Daiei",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/8263/chapter-2/"
     }
    ],
    "lessons": [
@@ -324,7 +354,9 @@
    "numbers": [
     {
      "text": "損失は2,000億円超",
-     "src": "https://en.wikipedia.org/wiki/Yamaichi_Securities"
+     "src": "https://en.wikipedia.org/wiki/Yamaichi_Securities",
+     "v": "secondary",
+     "psrc": "https://news.mynavi.jp/article/heiseieconomy-4/"
     },
     {
      "text": "簿外に隠した損失の内訳は1,583億円と1,065億円",
@@ -378,7 +410,9 @@
     },
     {
      "text": "第三者委員会の報告書は約400ページで2025年3月31日に公表",
-     "src": "https://news.yahoo.co.jp/articles/e735e2d296c1848efc50a10661b8c4322b6aa175"
+     "src": "https://news.yahoo.co.jp/articles/e735e2d296c1848efc50a10661b8c4322b6aa175",
+     "v": "secondary",
+     "psrc": "https://www.businessinsider.jp/article/2506-corporate-governance-third-party-committee/"
     }
    ],
    "lessons": [
@@ -423,11 +457,15 @@
    "numbers": [
     {
      "text": "2024年1月時点で、20以上の自動車メーカーが1億個超のインフレーターをリコール",
-     "src": "https://en.wikipedia.org/wiki/Takata_Corporation"
+     "src": "https://en.wikipedia.org/wiki/Takata_Corporation",
+     "v": "unconfirmed",
+     "vnote": "1億個超・20以上のメーカーを支える資料が見つからない（世界で約1億個、米国は約6,700万個〜、米国のメーカーは19社の記述）"
     },
     {
      "text": "2017年1月、米国司法省との解決金は合計10億ドル",
-     "src": "https://en.wikipedia.org/wiki/Takata_Corporation"
+     "src": "https://en.wikipedia.org/wiki/Takata_Corporation",
+     "v": "primary",
+     "psrc": "https://www.justice.gov/opa/pr/takata-corporation-agrees-plead-guilty-and-pay-1-billion-criminal-penalties-airbag-scheme"
     },
     {
      "text": "2016年の売上高7,180億円",
@@ -472,11 +510,15 @@
    "numbers": [
     {
      "text": "2015年1月の民事再生法の申請時の負債は710億円",
-     "src": "https://en.wikipedia.org/wiki/Skymark_Airlines"
+     "src": "https://en.wikipedia.org/wiki/Skymark_Airlines",
+     "v": "secondary",
+     "psrc": "https://www.tsr-net.co.jp/news/process/2015/1/index.html"
     },
     {
      "text": "再生計画の出資比率：インテグラル50.1%、ANA16.5%、開銀・三井住友銀行系ファンド33.4%",
-     "src": "https://en.wikipedia.org/wiki/Skymark_Airlines"
+     "src": "https://en.wikipedia.org/wiki/Skymark_Airlines",
+     "v": "secondary",
+     "psrc": "https://www.traicy.com/posts/2015052917804/"
     },
     {
      "text": "再生後の営業利益67億円（2016年3月期〜2017年3月期）",
@@ -523,11 +565,15 @@
    "numbers": [
     {
      "text": "2015年の株主総会で久美子氏側が約61%、勝久氏側は約36%",
-     "src": "https://copath.jp/blog/cofounder-failure-otsuka-kagu"
+     "src": "https://copath.jp/blog/cofounder-failure-otsuka-kagu",
+     "v": "secondary",
+     "psrc": "https://toyokeizai.net/articles/-/64586"
     },
     {
      "text": "2019年12月、ヤマダ電機が約44億円の増資で51.74%の筆頭株主に",
-     "src": "https://www.iforex.jpn.com/news/%E5%A4%A7%E5%A1%9A%E5%AE%B6%E5%85%B7%E3%81%8C%E3%83%A4%E3%83%9E%E3%83%80%E9%9B%BB%E6%A9%9F%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E5%8C%96%E3%81%A7%E6%A0%AA%E4%BE%A1%E3%81%AF%E6%98%8E%E6%9A%97-13616"
+     "src": "https://www.iforex.jpn.com/news/%E5%A4%A7%E5%A1%9A%E5%AE%B6%E5%85%B7%E3%81%8C%E3%83%A4%E3%83%9E%E3%83%80%E9%9B%BB%E6%A9%9F%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E5%8C%96%E3%81%A7%E6%A0%AA%E4%BE%A1%E3%81%AF%E6%98%8E%E6%9A%97-13616",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/98310/140120191212436395.pdf"
     },
     {
      "text": "売上の推移：約730億円（ピーク）→約580億円（2015年度）→約463億円（2016年度）→約278億円（2019年12月期）",
@@ -575,11 +621,15 @@
    "numbers": [
     {
      "text": "NMKV製の対象車は62万5,000台",
-     "src": "https://en.wikipedia.org/wiki/Mitsubishi_Motors"
+     "src": "https://en.wikipedia.org/wiki/Mitsubishi_Motors",
+     "v": "secondary",
+     "psrc": "https://monoist.itmedia.co.jp/mn/articles/1604/20/news144.html"
     },
     {
      "text": "日産による34%の取得は2016年10月に完了",
-     "src": "https://en.wikipedia.org/wiki/Mitsubishi_Motors"
+     "src": "https://en.wikipedia.org/wiki/Mitsubishi_Motors",
+     "v": "primary",
+     "psrc": "https://global.nissannews.com/ja-JP/releases/161020-01-j"
     }
    ],
    "lessons": [
@@ -621,11 +671,15 @@
    "numbers": [
     {
      "text": "NECカシオモバイルの出資比率はNEC 70.74%、カシオ 20.00%、日立 9.26%",
-     "src": "https://en.wikipedia.org/wiki/NEC_Mobile_Communications"
+     "src": "https://en.wikipedia.org/wiki/NEC_Mobile_Communications",
+     "v": "secondary",
+     "psrc": "https://weekly.ascii.jp/elem/000/002/617/2617128/"
     },
     {
      "text": "従業員は約900人から150人程度に縮小",
-     "src": "https://ascii.jp/elem/000/000/813/813838/"
+     "src": "https://ascii.jp/elem/000/000/813/813838/",
+     "v": "unconfirmed",
+     "vnote": "約900人（2013年4月は約890人）は近いが、150人に縮小する資料が見つからない"
     }
    ],
    "lessons": [
@@ -670,11 +724,15 @@
    "numbers": [
     {
      "text": "2006年3月期の純損失は543億円",
-     "src": "https://xtech.nikkei.com/dm/article/NEWS/20060511/116992/"
+     "src": "https://xtech.nikkei.com/dm/article/NEWS/20060511/116992/",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/4902/financials/loss/2006-03/"
     },
     {
      "text": "従業員3,700人の削減を含む撤退の発表（2006年1月19日）",
-     "src": "https://www.itmedia.co.jp/news/articles/0601/19/news047.html"
+     "src": "https://www.itmedia.co.jp/news/articles/0601/19/news047.html",
+     "v": "secondary",
+     "psrc": "https://www.itmedia.co.jp/news/article/0601/19/1060119047/"
     },
     {
      "text": "撤退損失は966億円（特別損失1,161億円のうち約8割）",
@@ -723,7 +781,9 @@
    "numbers": [
     {
      "text": "2012年11月5日に累計出荷2億食",
-     "src": "https://news.mynavi.jp/article/20121112-a090/"
+     "src": "https://news.mynavi.jp/article/20121112-a090/",
+     "v": "secondary",
+     "psrc": "https://news.livedoor.com/article/detail/7791688/"
     },
     {
      "text": "2015年10月24日に累計出荷10億食",
@@ -731,7 +791,9 @@
     },
     {
      "text": "2022年2月末に20億食、2026年1月末に25億食",
-     "src": "https://news.nissyoku.co.jp/news/yamamotok20260213103042709"
+     "src": "https://news.nissyoku.co.jp/news/yamamotok20260213103042709",
+     "v": "unconfirmed",
+     "vnote": "2022年2月末20億食・2026年1月末25億食は確認できず"
     }
    ],
    "lessons": [
@@ -775,11 +837,15 @@
    "numbers": [
     {
      "text": "ハイボールを扱う店は2008年末に1万5,000店、2009年末に6万店、2010年5月末に9万店",
-     "src": "https://j-net21.smrj.go.jp/special/populardrinks/2011030201.html"
+     "src": "https://j-net21.smrj.go.jp/special/populardrinks/2011030201.html",
+     "v": "secondary",
+     "psrc": "https://www.j-cast.com/2010/07/02070246.html"
     },
     {
      "text": "角ハイボール缶は2010年中に約270万ケース（約6,480万本）",
-     "src": "https://president.jp/articles/-/5691"
+     "src": "https://president.jp/articles/-/5691",
+     "v": "unconfirmed",
+     "vnote": "2010年に約270万ケースの数字は確認できず"
     },
     {
      "text": "角瓶の飲食店向け売上は8万ケースから80万ケースへ",
@@ -827,7 +893,9 @@
    "numbers": [
     {
      "text": "Wii の累計出荷台数は101.63百万台（出典の表記）",
-     "src": "https://en.wikipedia.org/wiki/Wii"
+     "src": "https://en.wikipedia.org/wiki/Wii",
+     "v": "primary",
+     "psrc": "https://www.nintendo.co.jp/ir/en/sale/hard_soft/index.html"
     },
     {
      "text": "発売日：北米2006年11月19日、日本2006年12月2日",
@@ -877,11 +945,15 @@
     },
     {
      "text": "フリースの販売枚数：1998年約200万枚、2000年約2,600万枚（個人・解説サイトなど複数の資料）",
-     "src": "https://president.jp/articles/-/113659"
+     "src": "https://president.jp/articles/-/113659",
+     "v": "secondary",
+     "psrc": "https://www.wwdjapan.com/articles/733849"
     },
     {
      "text": "2001年に英国へ出店したが、2003年に大半を閉鎖",
-     "src": "https://en.wikipedia.org/wiki/Uniqlo"
+     "src": "https://en.wikipedia.org/wiki/Uniqlo",
+     "v": "secondary",
+     "psrc": "https://theretailbulletin.com/general-merchandise/uniqlo-to-cut-back-uk-operation-08-03-2003"
     }
    ],
    "lessons": [
@@ -922,11 +994,14 @@
     "ヨーグルトと一緒に食べる提案をした。",
     "2016年4月に70億円を投じて清原工場に製造ラインを2つ増設し、生産能力を1.7倍にした。"
    ],
-   "after": "2012年度は前年から170%成長の63億円、2015年度は約221億円になった。",
+   "after": "2012年度は前年から170%成長の63億円、2015年度は約223億円になった。",
    "numbers": [
     {
-     "text": "2010年度に約31億円、2015年度に約221億円",
-     "src": "https://www.itmedia.co.jp/business/articles/1605/24/news032.html"
+     "text": "2010年度に約31億円、2015年度に約223億円",
+     "src": "https://www.itmedia.co.jp/business/articles/1605/24/news032.html",
+     "v": "primary",
+     "psrc": "https://www.calbee.co.jp/ir/pdf/2015/2015_3gatsuhoukoku_2.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2012年度は前年から170%成長の63億円",
@@ -934,7 +1009,9 @@
     },
     {
      "text": "日本の朝食市場は約17兆円に対し、シリアル市場は約250億円",
-     "src": "https://www.itmedia.co.jp/business/articles/1605/24/news032_2.html"
+     "src": "https://www.itmedia.co.jp/business/articles/1605/24/news032_2.html",
+     "v": "unconfirmed",
+     "vnote": "朝食市場約17兆円は確認（カルビーのコラム）できるが、シリアル市場約250億円は確認できない"
     }
    ],
    "lessons": [
@@ -977,7 +1054,9 @@
    "numbers": [
     {
      "text": "2014年7〜9月期の売上194億円（同四半期の総収入の約90%）",
-     "src": "https://en.wikipedia.org/wiki/Monster_Strike"
+     "src": "https://en.wikipedia.org/wiki/Monster_Strike",
+     "v": "unconfirmed",
+     "vnote": "2014年7〜9月期の売上194億円は確認できない（報道の推計は約220億円）"
     },
     {
      "text": "2015年3月までにダウンロードは3,000万回超",
@@ -985,7 +1064,9 @@
     },
     {
      "text": "2014年3月期、通期の営業損益予想を16億円の赤字から2億円の黒字に上方修正",
-     "src": "https://gamebiz.jp/news/127052"
+     "src": "https://gamebiz.jp/news/127052",
+     "v": "secondary",
+     "psrc": "https://gamebiz.jp/news/127052"
     }
    ],
    "lessons": [

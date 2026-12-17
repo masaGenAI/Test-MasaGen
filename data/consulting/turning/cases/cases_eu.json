@@ -22,7 +22,9 @@
    "numbers": [
     {
      "text": "2004年の純損失は1,931百万デンマーククローネ（旅行・テーマパークを含む売上高7,934百万クローネ規模）。創業家は同年10月に私財800百万クローネを会社に投じた",
-     "src": "https://en.wikipedia.org/wiki/History_of_Lego"
+     "src": "https://en.wikipedia.org/wiki/History_of_Lego",
+     "v": "secondary",
+     "psrc": "https://www.nbcnews.com/id/wbna11367083"
     },
     {
      "text": "従業員は1998年の9,100人から2007年には4,200人に減った",
@@ -52,7 +54,7 @@
     "https://en.wikipedia.org/wiki/The_Lego_Group",
     "https://www.internationalfinanceacademy.com/cases/lego-turnaround-case-study"
    ],
-   "conflict": "2004年の損失額は出典により1,931百万（Wikipedia）と1,800百万（事例研究）。連結の範囲の違いとみられるが、突き合わせられていない。製品ライン3割減・部品半減は二次の事例研究のみ。"
+   "conflict": "2004年の損失額は出典により1,931百万（Wikipedia）と1,800百万（事例研究）。連結の範囲の違いとみられるが、突き合わせられていない。製品ライン3割減・部品半減は二次の事例研究のみ。 ／ 家族の私財800百万クローネはデンマーク紙（ing.dk 2004年10月）。売上高7,934百万クローネは未確認"
   },
   {
    "id": "eu2",
@@ -80,7 +82,9 @@
     },
     {
      "text": "2008年度の売上は17%増の9億9,540万ポンド、調整後営業利益は11%増の2億620万ポンド",
-     "src": "https://www.nbcnews.com/news/amp/wbna18838773"
+     "src": "https://www.nbcnews.com/news/amp/wbna18838773",
+     "v": "primary",
+     "psrc": "https://www.burberryplc.com/content/dam/burberryplc/corporate/documents/investors/annual-report-archive/Report_burberry_2007-08_annualreport.pdf"
     }
    ],
    "lessons": [
@@ -129,7 +133,9 @@
     },
     {
      "text": "グループの営業利益は2004年の50百万ユーロから2005年の1,000百万ユーロ、2006年の1,951百万ユーロへ",
-     "src": "https://www.sec.gov/Archives/edgar/data/842317/000095012306008493/i00480e20vf.htm"
+     "src": "https://www.sec.gov/Archives/edgar/data/842317/000095012306008493/i00480e20vf.htm",
+     "v": "secondary",
+     "psrc": "https://www.just-auto.com/news/italy-fiat-group-trading-profit-soars/"
     }
    ],
    "lessons": [
@@ -172,11 +178,15 @@
    "numbers": [
     {
      "text": "発電に占める再エネ比率：2006年17%→2019年86%（同社の2019年年次報告）",
-     "src": "https://cdn.orsted.com/-/media/www/docs/corp/com/investor/financial-reports/2019/annual2019/annual-report-2019.pdf?rev=334895b2e83e4266afb7e97cfa9024f2&hash=06AF10394209E48AC0E53A80A045FBD0"
+     "src": "https://cdn.orsted.com/-/media/www/docs/corp/com/investor/financial-reports/2019/annual2019/annual-report-2019.pdf?rev=334895b2e83e4266afb7e97cfa9024f2&hash=06AF10394209E48AC0E53A80A045FBD0",
+     "v": "primary",
+     "psrc": "https://orsted.com/en/company-announcement-list/2020/01/1977248"
     },
     {
      "text": "2015年に120億デンマーククローネの赤字（デンマーク企業として過去最大）。2017年に石油・ガス事業を10.5億米ドルでINEOSへ売却",
-     "src": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)"
+     "src": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)",
+     "v": "primary",
+     "psrc": "https://www.ineos.com/news/ineos-buy-entire-oil-and-gas-business-from-dong-energy"
     }
    ],
    "lessons": [
@@ -197,7 +207,7 @@
     "https://en.wikipedia.org/wiki/%C3%98rsted_(company)",
     "https://cdn.orsted.com/-/media/www/docs/corp/com/investor/financial-reports/2019/annual2019/annual-report-2019.pdf?rev=334895b2e83e4266afb7e97cfa9024f2&hash=06AF10394209E48AC0E53A80A045FBD0"
    ],
-   "conflict": "2006年17%→2019年86%は「熱・電力の発電」の割合。他の記事は「再エネ90%」「2004年に化石が9割超」など別の指標で書いており、そのまま比べられない。"
+   "conflict": "2006年17%→2019年86%は「熱・電力の発電」の割合。他の記事は「再エネ90%」「2004年に化石が9割超」など別の指標で書いており、そのまま比べられない。 ／ 2015年の最終赤字は一次発表でDKK 12.1bn。「デンマーク企業として過去最大」はCPH Postなど報道"
   },
   {
    "id": "eu5",
@@ -221,7 +231,9 @@
    "numbers": [
     {
      "text": "2025年のグループ売上は178億ユーロ。診断・治療85.31億、コネクテッドケア50.76億、パーソナルヘルス36.73億ユーロ",
-     "src": "https://finviz.com/news/305181/philips-delivers-full-year-2025-with-growth-acceleration-strong-margin-expansion-and-solid-cash-flow-announces-2026-2028-targets-at-capital-markets-day"
+     "src": "https://finviz.com/news/305181/philips-delivers-full-year-2025-with-growth-acceleration-strong-margin-expansion-and-solid-cash-flow-announces-2026-2028-targets-at-capital-markets-day",
+     "v": "primary",
+     "psrc": "https://www.philips.com/a-w/about/news/archive/corpcomms/news/press/2026/philips-fourth-quarter-results-2025"
     }
    ],
    "lessons": [
@@ -263,7 +275,9 @@
    "numbers": [
     {
      "text": "2011年の基礎売上高113億ポンドの半分超がサービス由来",
-     "src": "https://quartr.com/insights/edge/rolls-royce-full-thrust-ahead"
+     "src": "https://quartr.com/insights/edge/rolls-royce-full-thrust-ahead",
+     "v": "primary",
+     "psrc": "https://www.rolls-royce.com/media/press-releases-archive/yr-2012/090212-2011-full-year-results.aspx"
     },
     {
      "text": "1971年にRolls-Royce Limitedは任意清算に入り、事業は政府が作った新会社が引き継いだ",
@@ -271,7 +285,9 @@
     },
     {
      "text": "2017年2月に過去最大の税引前赤字46億ポンド（ヘッジ評価損44億ポンド、贈収賄の和解金6.71億ポンドを含む）",
-     "src": "https://en.wikipedia.org/wiki/Rolls-Royce_Holdings"
+     "src": "https://en.wikipedia.org/wiki/Rolls-Royce_Holdings",
+     "v": "primary",
+     "psrc": "https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/investors/pr-14-02-2017-rr-fyr-2016.pdf"
     }
    ],
    "lessons": [
@@ -307,14 +323,17 @@
    "before": "コンテナ海運に加え、石油・ガス、掘削、タンカーなどを抱える複合企業（コングロマリット）だった。",
    "trigger": "2016年9月に、輸送・物流と、エネルギーを分ける方針を発表した。",
    "moves": [
-    "石油関連事業を個別または合わせて切り離す方針を示し、Maersk OilをTotalへ75億米ドルで売却した。",
+    "石油関連事業を個別または合わせて切り離す方針を示し、Maersk OilをTotalへ74.5億米ドル（株式49.5億＋債務引受25億）で売却した。",
     "2016年12月の資本市場説明会で、顧客がマースク1社で内陸輸送・通関・保険・金融まで手配できる「コンテナ物流のインテグレーター」を目指すと説明した。"
    ],
    "after": "エネルギー事業から離れ、コンテナ海運・物流を軸とする会社になった。",
    "numbers": [
     {
-     "text": "Maersk Oilは2016年の決算で最も利益の大きい部門だったが、売却する判断をした（Totalへ75億米ドル）",
-     "src": "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482"
+     "text": "Maersk Oilは2016年に黒字（約4億7,700万米ドル）に戻ったが、売却する判断をした（Totalへ74.5億米ドル）",
+     "src": "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482",
+     "v": "primary",
+     "psrc": "https://www.freightwaves.com/news/french-energy-giant-snaps-up-maersk-oil-for-7-45b",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "コンテナ海運は世界の海上貨物の約15%を運ぶ",
@@ -338,7 +357,7 @@
     "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482",
     "https://en.wikipedia.org/wiki/Maersk"
    ],
-   "conflict": "ドリリング部門の分離は今回の検索では確認していない。"
+   "conflict": "ドリリング部門の分離は今回の検索では確認していない。 ／ 「最も利益の大きい部門」はどの資料にも見つからず削除。2016年の黒字477百万ドルは報道（energywatch等）。売却額の一次はマースク発表（開かず）"
   },
   {
    "id": "eu8",
@@ -361,7 +380,9 @@
    "numbers": [
     {
      "text": "2012年、インテル・TSMC・サムスンが現金38.5億ユーロでASMLの株式計23%を取得し、研究開発費拠出13.8億ユーロの目標も達成",
-     "src": "https://www.sec.gov/Archives/edgar/data/0000937966/000119312512370598/d402810dex991.htm"
+     "src": "https://www.sec.gov/Archives/edgar/data/0000937966/000119312512370598/d402810dex991.htm",
+     "v": "primary",
+     "psrc": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
     },
     {
      "text": "2026年11月の時価総額は約5,150億米ドル",
@@ -407,11 +428,16 @@
    "numbers": [
     {
      "text": "売却対象の2012年の売上は5億1,240万ユーロ、EBITDAは9,480万ユーロ。売却額は9億2,000万ユーロ",
-     "src": "https://wan-ifra.org/2013/07/axel-springer-sells-its-regional-papers-to-funke-mediengruppe-in-920-million-euro-deal/"
+     "src": "https://wan-ifra.org/2013/07/axel-springer-sells-its-regional-papers-to-funke-mediengruppe-in-920-million-euro-deal/",
+     "v": "secondary",
+     "psrc": "https://wan-ifra.org/2013/07/axel-springer-sells-its-regional-papers-to-funke-mediengruppe-in-920-million-euro-deal/"
     },
     {
-     "text": "連邦カルテル庁は2013年12月に売却を認めた",
-     "src": "https://www.thefreelibrary.com/Axel+Springer+gets+regulatory+nod+for+sale+of+regional+newspapers+and...-a0380442977"
+     "text": "連邦カルテル庁は2013年12月に地方紙・女性誌の売却を認め、番組誌は2014年4月に条件付きで認めた",
+     "src": "https://www.thefreelibrary.com/Axel+Springer+gets+regulatory+nod+for+sale+of+regional+newspapers+and...-a0380442977",
+     "v": "primary",
+     "psrc": "https://bundeskartellamt.de/SharedDocs/Meldung/EN/Pressemitteilungen/2013/03_12_2013_Funke-Springer-Freigabe.html",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -454,7 +480,9 @@
    "numbers": [
     {
      "text": "1996〜2001年に売上は65億ユーロから310億ユーロへ。1999年ごろの携帯電話の世界シェアは30%で、2位の約2倍",
-     "src": "https://en.wikipedia.org/wiki/Nokia"
+     "src": "https://en.wikipedia.org/wiki/Nokia",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Nokia"
     },
     {
      "text": "スマートフォンのシェアは2011年15.2%→2013年3.0%との報告もある",
@@ -494,18 +522,23 @@
    "trigger": "2015年9月に米環境保護庁（EPA）が、同社が違法なソフトウェアを搭載したとしてClean Air Act違反を発表した。",
    "moves": [
     "CEOのマルティン・ヴィンターコルンが辞任した。",
-    "2016年4月に関連費用として162億ユーロを計上する計画を発表し、同年6月に米国の民事で最大147億米ドルの和解に合意した。",
+    "2016年4月に、2015年度に関連費用として162億ユーロを計上したと公表し、同年6月に米国の民事で最大147億米ドルの和解に合意した。",
     "2017年1月に刑事上の有罪を認め、事実関係の陳述書に署名した。"
    ],
    "after": "規制対応と信頼回復に長い期間を要し、不正に関する費用は総額で数百億ドル規模と推計される。",
    "numbers": [
     {
-     "text": "EPA発表後の数日で株価は約3分の1下落。2016年4月に162億ユーロを計上、2016年6月に最大147億米ドルで和解",
-     "src": "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"
+     "text": "EPA発表後の数日で株価は約3分の1下落。2015年度に162億ユーロを計上（2016年4月に公表）、2016年6月に最大147億米ドルで和解",
+     "src": "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal",
+     "v": "primary",
+     "psrc": "https://annualreport2016.volkswagenag.com/group-management-report/diesel-issue.html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "全世界で約1,100万台が関係し、2017年の有罪答弁で米国に43億米ドルを払った（刑事・民事の罰金）",
-     "src": "https://abcnews.com/US/volkswagen-pleads-guilty-pays-43-billion-fines-settle/story?id=44715043"
+     "src": "https://abcnews.com/US/volkswagen-pleads-guilty-pays-43-billion-fines-settle/story?id=44715043",
+     "v": "primary",
+     "psrc": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six"
     }
    ],
    "lessons": [
@@ -524,7 +557,7 @@
     "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal",
     "https://abcnews.com/US/volkswagen-pleads-guilty-pays-43-billion-fines-settle/story?id=44715043"
    ],
-   "conflict": "総額の推計は出典により300億〜380億ドル台と幅がある（弁護士事務所系・Quartz）。確定値ではない。"
+   "conflict": "総額の推計は出典により300億〜380億ドル台と幅がある（弁護士事務所系・Quartz）。確定値ではない。 ／ 「株価が約3分の1下落」はWikipediaのみ（報道は初日18〜22%減）"
   },
   {
    "id": "eu12",
@@ -547,11 +580,15 @@
    "numbers": [
     {
      "text": "2020年6月25日に破産申立て。残高19億ユーロが「見当たらない」とされた",
-     "src": "https://en.wikipedia.org/wiki/Wirecard"
+     "src": "https://en.wikipedia.org/wiki/Wirecard",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Wirecard"
     },
     {
      "text": "検察は約4年・300日の審理の後、ブラウンに禁錮13年を求刑（法定上限は15年）。起訴では銀行が30億ユーロをだまされたとされる",
-     "src": "https://www.newsminimalist.com/articles/wirecard-verdict-nears-as-prosecutors-seek-13-years-for-ex-ceo-braun-81699836"
+     "src": "https://www.newsminimalist.com/articles/wirecard-verdict-nears-as-prosecutors-seek-13-years-for-ex-ceo-braun-81699836",
+     "v": "secondary",
+     "psrc": "https://www.boersen-zeitung.de/banken-finanzen/staatsanwaelte-fordern-13-jahre-haft-fuer-ehemaligen-ceo-markus-braun"
     }
    ],
    "lessons": [
@@ -570,7 +607,7 @@
     "https://en.wikipedia.org/wiki/Wirecard",
     "https://www.newsminimalist.com/articles/wirecard-verdict-nears-as-prosecutors-seek-13-years-for-ex-ceo-braun-81699836"
    ],
-   "conflict": "刑事裁判は判決前で、被告は容疑を否認している。判決の予定日は報道で変わりうる（年内は難しいとの報道あり）。監査法人の役割は今回確認していない。"
+   "conflict": "刑事裁判は判決前で、被告は容疑を否認している。判決の予定日は報道で変わりうる（年内は難しいとの報道あり）。監査法人の役割は今回確認していない。 ／ 「約4年・300日」と銀行の被害30億ユーロは今回未確認"
   },
   {
    "id": "eu13",
@@ -593,7 +630,9 @@
    "numbers": [
     {
      "text": "倒産時に約21,000人が失職（英国9,000人）、約60万人の旅行者に影響",
-     "src": "https://en.wikipedia.org/wiki/Thomas_Cook_Group"
+     "src": "https://en.wikipedia.org/wiki/Thomas_Cook_Group",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Thomas_Cook_Group"
     },
     {
      "text": "約15万人の英国人客の帰国を政府が支援。最初の5日で7万6,000人が帰国",
@@ -643,11 +682,14 @@
    "numbers": [
     {
      "text": "UBSは約30億スイスフランでの買収に合意（2023年3月19日）。SNBは1,000億スイスフラン超の流動性、政府は最大90億スイスフランの損失保証",
-     "src": "https://www.fe.training/free-resources/ma/ubs-announces-takeover-of-credit-suisse/"
+     "src": "https://www.fe.training/free-resources/ma/ubs-announces-takeover-of-credit-suisse/",
+     "v": "secondary",
+     "psrc": "https://fortune.com/2023/03/19/ubs-to-buy-credit-suisse-for-more-than-2b-in-government-brokered-deal-aiming-to-restore-confidence/"
     },
     {
      "text": "2021年上期の投資銀行部門のアルケゴス関連損失は5,024百万スイスフラン",
-     "src": "https://en.wikipedia.org/wiki/Archegos_Capital_Management"
+     "src": "https://en.wikipedia.org/wiki/Archegos_Capital_Management",
+     "v": "secondary"
     }
    ],
    "lessons": [
@@ -667,7 +709,7 @@
     "https://en.wikipedia.org/wiki/Acquisition_of_Credit_Suisse_by_UBS",
     "https://en.wikipedia.org/wiki/Credit_Suisse"
    ],
-   "conflict": "アルケゴスの損失は報道で47億・55億米ドル、または50.24億フランなど幅がある。預金流出額は出典に数字がなく記載していない。"
+   "conflict": "アルケゴスの損失は報道で47億・55億米ドル、または50.24億フランなど幅がある。預金流出額は出典に数字がなく記載していない。 ／ 連邦財務省の公式発表では、SNBの流動性支援はCredit Suisse向け（事例の文は「UBSへ」と書く）。損失保証の協定締結は2023年6月 ／ アルケゴス関連：同社の2021年の決算発表（検索結果の要約）では、信用損失引当金の純費用は43.07億スイスフラン。事例の50.24億スイスフランとは指標が違う可能性があり、突き合わせられていない。"
   },
   {
    "id": "eu15",
@@ -690,7 +732,9 @@
    "numbers": [
     {
      "text": "2026年9月時点：月間利用者788百万人、有料306百万人、無料499百万人",
-     "src": "https://en.wikipedia.org/wiki/Spotify"
+     "src": "https://en.wikipedia.org/wiki/Spotify",
+     "v": "primary",
+     "psrc": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
     }
    ],
    "lessons": [
@@ -731,7 +775,9 @@
    "numbers": [
     {
      "text": "2011年の年間売上は30億スイスフラン超（2025年は64.81億フランとの報告もあるが低品質の出典）",
-     "src": "https://en.wikipedia.org/wiki/Nespresso"
+     "src": "https://en.wikipedia.org/wiki/Nespresso",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Nespresso"
     }
    ],
    "lessons": [
@@ -750,7 +796,7 @@
     "https://en.wikipedia.org/wiki/Nespresso",
     "https://perfectdailygrind.com/2020/08/a-brief-history-of-coffee-pods-nespresso-keurig-capsules/"
    ],
-   "conflict": "会員制クラブの開始年は出典で1988年と1989年に分かれる。ガイヤールの手の内訳は二次情報。"
+   "conflict": "会員制クラブの開始年は出典で1988年と1989年に分かれる。ガイヤールの手の内訳は二次情報。 ／ Nespresso公式サイトに35億CHF超との記載（前担当）。2025年64.81億CHFは未確認"
   },
   {
    "id": "eu17",
@@ -773,7 +819,9 @@
    "numbers": [
     {
      "text": "1983年3月1日に12モデルを発売。当初の価格は39.90〜49.90スイスフラン",
-     "src": "https://en.wikipedia.org/wiki/Swatch"
+     "src": "https://en.wikipedia.org/wiki/Swatch",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Swatch"
     },
     {
      "text": "クォーツ危機でスイスでは約6万人の雇用が失われたとの推計がある",
@@ -819,7 +867,9 @@
    "numbers": [
     {
      "text": "2023年の売上は前年比31%増の2,323億クローネ（337億米ドル）、時価総額は約5,060億米ドル",
-     "src": "https://benzinga.com/general/biotech/24/01/36862998/novo-nordisk-skyrockets-to-506b-valuation-driven-by-miracle-drugs-ozempic-wegovy"
+     "src": "https://benzinga.com/general/biotech/24/01/36862998/novo-nordisk-skyrockets-to-506b-valuation-driven-by-miracle-drugs-ozempic-wegovy",
+     "v": "secondary",
+     "psrc": "https://benzinga.com/general/biotech/24/01/36862998/novo-nordisk-skyrockets-to-506b-valuation-driven-by-miracle-drugs-ozempic-wegovy"
     },
     {
      "text": "2026年12月時点の時価総額はリリー約1.255兆米ドル、ノボ約1,807億米ドル",
@@ -843,7 +893,7 @@
     "https://www.biopharmadive.com/news/lilly-novo-earnings-2q-2026-wegovy-pill-foundayo-obesity/827027/",
     "https://en.wikipedia.org/wiki/Novo_Nordisk"
    ],
-   "conflict": "Wegovyの2021年発売は今回の検索で確認できていない。時価総額の数字は報道・プレスリリースで時点が異なる。"
+   "conflict": "Wegovyの2021年発売は今回の検索で確認できていない。時価総額の数字は報道・プレスリリースで時点が異なる。 ／ 売上は2024年2月のNovo発表(novonordisk.com)で232,261百万DKK(+31%)、約337億ドルと報道。時価総額5,060億ドルはBenzingaのみ"
   }
  ]
 }

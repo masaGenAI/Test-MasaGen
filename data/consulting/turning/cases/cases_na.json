@@ -10,9 +10,9 @@
    "type": "turnaround",
    "period": "1993〜2002",
    "year": 1993,
-   "title": "史上最大の赤字から、外部出身CEOが立て直す",
+   "title": "巨額の赤字から、外部出身CEOが立て直す",
    "before": "メインフレームとPCで世界のIT業界を主導していたが、1990年代前半にPC市場の価格競争で利益率が急落した。",
-   "trigger": "1993年に当時の米国企業史上最大となる80億ドルの赤字を計上した。",
+   "trigger": "1993年に約81億ドルの純損失を計上した。",
    "moves": [
     "RJRナビスコからルイス・ガースナーをCEOに迎えた。",
     "1995年にLotus Development Corporationを買収した。",
@@ -22,12 +22,17 @@
    "after": "1990年代以降はコンピュータサービス、ソフトウェア、スーパーコンピュータ、研究に軸足を置く会社になった。",
    "numbers": [
     {
-     "text": "1993年に80億ドルの赤字（当時、米国企業史上最大）",
-     "src": "https://en.wikipedia.org/wiki/IBM"
+     "text": "1993年に約81億ドルの純損失",
+     "src": "https://en.wikipedia.org/wiki/IBM",
+     "v": "primary",
+     "psrc": "https://www.spokesman.com/stories/1995/jan/24/ibm-earns-12-billion-in-years-final-quarter-big",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2005年にPC事業を中国のレノボへ売却",
-     "src": "https://en.wikipedia.org/wiki/IBM"
+     "src": "https://en.wikipedia.org/wiki/IBM",
+     "v": "primary",
+     "psrc": "https://news.lenovo.com/pressroom/press-releases/lenovo-completes-acquisition-ibms-personal-computing-division/"
     }
    ],
    "lessons": [
@@ -46,7 +51,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/IBM"
-   ]
+   ],
+   "conflict": "一次資料はIBMの1993年度10-K（純損失8,101百万ドル、SEC掲載のため開かず）。AP報道も81億ドル。「当時の米国企業史上最大」はどの資料でも確認できず削除"
   },
   {
    "id": "na2",
@@ -67,15 +73,20 @@
     "オンラインのApple Storeを開き、受注生産方式を取り入れた。",
     "1998年にiMacを発売した。1999年には製品群を4象限（デスクトップとノート×一般向けとプロ向け）に絞った。"
    ],
-   "after": "1997年末までに黒字化した。以後、iPod、iPhone、iPadなどで成長した。",
+   "after": "1998年度（1998年9月期）に黒字化した。以後、iPod、iPhone、iPadなどで成長した。",
    "numbers": [
     {
      "text": "NeXT買収額は4億2,700万ドル（現金・株式・ストックオプション・引き受け債務）",
-     "src": "https://en.wikipedia.org/wiki/Apple_Inc."
+     "src": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Apple_Inc."
     },
     {
-     "text": "1997年末までに3億900万ドルの利益を計上",
-     "src": "https://en.wikipedia.org/wiki/Apple_Inc."
+     "text": "1998年度（1998年9月期）に3億900万ドルの利益を計上",
+     "src": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "v": "primary",
+     "psrc": "https://money.cnn.com/1998/10/14/technology/apple/",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "iMacは発売後約5か月で約80万台を販売",
@@ -98,7 +109,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Apple_Inc."
-   ]
+   ],
+   "conflict": "Wikipediaは「1997年末までに309百万ドルの利益」と書くが、309百万ドルは1998年度通期（売上59.4億ドル）。1997年度は約10.5億ドルの赤字"
   },
   {
    "id": "na3",
@@ -126,8 +138,11 @@
      "src": "https://en.wikipedia.org/wiki/Netflix"
     },
     {
-     "text": "Qwikster発表後、1,200万人の顧客のうち80万人が解約",
-     "src": "https://en.wikipedia.org/wiki/Netflix"
+     "text": "Qwikster発表後の2011年第3四半期に、米国の会員は2,460万人から2,380万人へ約80万人減った",
+     "src": "https://en.wikipedia.org/wiki/Netflix",
+     "v": "primary",
+     "psrc": "https://money.cnn.com/2011/10/24/technology/netflix_earnings/",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2026年時点の有料会員は3億2,500万、190以上の国",
@@ -150,7 +165,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Netflix"
-   ]
+   ],
+   "conflict": "Wikipediaの「1,200万人のうち80万人」は米国会員総数（24.6百万人）と合わない。一次はNetflixの2011年Q3株主レター（未取得）"
   },
   {
    "id": "na4",
@@ -173,8 +189,11 @@
    "after": "2019年4月に時価総額が1兆ドルを超え、2021年には約2兆ドルに達した。",
    "numbers": [
     {
-     "text": "2012年7月、初の四半期赤字（純損失4億9,200万ドル。aQuantive(62億ドルで買収)の評価損）",
-     "src": "https://en.wikipedia.org/wiki/Microsoft"
+     "text": "2012年7月、初の四半期赤字（純損失4億9,200万ドル。aQuantive(2007年に約60億ドルで買収)の評価損62億ドル）",
+     "src": "https://en.wikipedia.org/wiki/Microsoft",
+     "v": "primary_page",
+     "psrc": "https://news.microsoft.com/2012/07/02/microsoft-announces-non-cash-accounting-charge/",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2014年1月時点の時価総額は3,140億ドル → 2019年4月に1兆ドル超 → 2021年に約2兆ドル",
@@ -202,7 +221,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Microsoft"
    ],
-   "conflict": "出典（Wikipedia）の記述のみで確認。「Linux Foundation加入」の位置づけの評価は含めていない。"
+   "conflict": "出典（Wikipedia）の記述のみで確認。「Linux Foundation加入」の位置づけの評価は含めていない。 ／ 純損失492百万ドルは決算発表の表で確認(page)。買収額は2007年のMicrosoft発表で「約60億ドル」、62億ドルは2012年の減損額"
   },
   {
    "id": "na5",
@@ -226,12 +245,17 @@
    "after": "2013年9月に、企業向けの画像・印刷事業の会社として破綻から脱した。",
    "numbers": [
     {
-     "text": "1996年の売上159.7億ドル → 1997年143.6億ドル。純利益12.9億ドル → 500万ドル",
-     "src": "https://en.wikipedia.org/wiki/Kodak"
+     "text": "1996年の売上159.7億ドル → 1997年145.4億ドル。純利益12.9億ドル → 500万ドル",
+     "src": "https://en.wikipedia.org/wiki/Kodak",
+     "v": "primary",
+     "psrc": "https://investor.kodak.com/node/6146/html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2012年1月19日に連邦破産法11条を申請。9億5,000万ドルの融資枠を確保",
-     "src": "https://en.wikipedia.org/wiki/Kodak"
+     "src": "https://en.wikipedia.org/wiki/Kodak",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Kodak"
     },
     {
      "text": "破産中に特許を約5億2,500万ドルで売却",
@@ -259,7 +283,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Kodak"
    ],
-   "conflict": "出典は「デジタルへの投資を拒んだため」という通説は誤解だとする（Kodakはデジタルカメラを開発・製造していた）。"
+   "conflict": "出典は「デジタルへの投資を拒んだため」という通説は誤解だとする（Kodakはデジタルカメラを開発・製造していた）。 ／ FY1997 10-K抜粋で1997年売上14,538百万ドル、1996年15,968百万ドル。URLは未開封、検索結果の要約に基づく"
   },
   {
    "id": "na6",
@@ -277,18 +301,23 @@
    "moves": [
     "1996年8月にMarvel Studiosを設立していた（玩具会社ToyBizの株式売却で資金を調達）。",
     "1998年にToyBizと統合したMarvel Enterprisesとして破産から脱した。",
-    "2004年にメリルリンチから、10キャラクターの映画化権を担保に5億2,500万ドルの融資を受けた。",
+    "2005年にメリルリンチから、10キャラクターの映画化権を担保に5億2,500万ドルの融資を受けた。",
     "映画化権を貸し出す立場から、2008年『アイアンマン』で自社製作に踏み出した。"
    ],
    "after": "2009年12月31日にディズニーが約40億ドルで買収した。",
    "numbers": [
     {
-     "text": "2004年、10キャラクターの映画化権を担保に5億2,500万ドルを調達",
-     "src": "https://en.wikipedia.org/wiki/Marvel_Studios"
+     "text": "2005年、10キャラクターの映画化権を担保に5億2,500万ドルを調達",
+     "src": "https://en.wikipedia.org/wiki/Marvel_Studios",
+     "v": "primary",
+     "psrc": "https://www.boxofficemojo.com/article/ed4017554436",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2009年12月31日、ディズニーが約40億ドルで買収完了",
-     "src": "https://en.wikipedia.org/wiki/Marvel_Entertainment"
+     "src": "https://en.wikipedia.org/wiki/Marvel_Entertainment",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Marvel_Entertainment"
     },
     {
      "text": "1996年12月27日に連邦破産法11条を申請",
@@ -337,11 +366,15 @@
    "numbers": [
     {
      "text": "2008年2月〜2009年1月に、米国で推定18,400人の雇用を削減し、世界で977店の閉鎖を開始",
-     "src": "https://en.wikipedia.org/wiki/Starbucks"
+     "src": "https://en.wikipedia.org/wiki/Starbucks",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Starbucks"
     },
     {
      "text": "2008年7月、直営600店の閉鎖を発表",
-     "src": "https://en.wikipedia.org/wiki/Starbucks"
+     "src": "https://en.wikipedia.org/wiki/Starbucks",
+     "v": "secondary",
+     "psrc": "https://www.npr.org/2008/07/02/92126521/starbucks-store-closures-to-affect-12-000-workers"
     }
    ],
    "lessons": [
@@ -361,7 +394,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Starbucks"
    ],
-   "conflict": "Wikipediaの本文では、2008年のシュルツのCEO復帰の月日、および回復後の業績数値は今回確認していない。"
+   "conflict": "Wikipediaの本文では、2008年のシュルツのCEO復帰の月日、および回復後の業績数値は今回確認していない。 ／ 10-K（SEC）は「ほぼ1,000店」と記し内訳は別。一次では18,400/977を直接確認できず"
   },
   {
    "id": "na8",
@@ -385,12 +418,17 @@
    "after": "出典（Wikipedia）では、回復の程度を示す数値は今回確認していない。",
    "numbers": [
     {
-     "text": "2014年6月期は売上が4%減。10四半期連続の減収",
-     "src": "https://en.wikipedia.org/wiki/Best_Buy"
+     "text": "2014年2月期（FY2014）の売上は3.4%減の424億ドル",
+     "src": "https://en.wikipedia.org/wiki/Best_Buy",
+     "v": "primary",
+     "psrc": "https://s204.q4cdn.com/864376893/files/doc_financials/2014/ar/BBY-Fiscal-2014-Annual-Report.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2013年4月、Carphone Warehouseの持分50%を約7億7,500万ドルで売却し欧州から撤退",
-     "src": "https://en.wikipedia.org/wiki/Best_Buy"
+     "src": "https://en.wikipedia.org/wiki/Best_Buy",
+     "v": "secondary",
+     "psrc": "https://www.engadget.com/2013/04/30/best-buy-europe-sale/"
     }
    ],
    "lessons": [
@@ -410,7 +448,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Best_Buy"
    ],
-   "conflict": "ジョリーのCEO就任は、本文中で2012年9月とも8月とも書かれている。回復の数値は未確認のため、after欄は限定的。"
+   "conflict": "ジョリーのCEO就任は、本文中で2012年9月とも8月とも書かれている。回復の数値は未確認のため、after欄は限定的。 ／ Wikipediaは「2014年6月30日期の4%減・10四半期連続減収」。同社の決算期は1月/2月末で「6月期」は存在せず、連続10四半期は確認できなかった。年次報告PDFは未開封（検索要約）"
   },
   {
    "id": "na9",
@@ -433,12 +471,17 @@
    "after": "2019年6月に直接上場し、2020年12月にセールスフォースが買収を発表した。",
    "numbers": [
     {
-     "text": "2014年10月、1億2,000万ドルを調達（評価額12億ドル）",
-     "src": "https://en.wikipedia.org/wiki/Slack_Technologies"
+     "text": "2014年10月、1億2,000万ドルを調達（評価額11.2億ドル）",
+     "src": "https://en.wikipedia.org/wiki/Slack_Technologies",
+     "v": "primary",
+     "psrc": "https://techcrunch.com/2014/10/31/slack-confirms-120m-fundraise-led-by-google-ventures-and-kpcb-at-1-12b-valuation",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2020年12月1日、セールスフォースが277億ドルで買収すると発表",
-     "src": "https://en.wikipedia.org/wiki/Slack_Technologies"
+     "src": "https://en.wikipedia.org/wiki/Slack_Technologies",
+     "v": "primary_page",
+     "psrc": "https://www.salesforce.com/news/wp-json/wp/v2/sf_press_release/42879"
     }
    ],
    "lessons": [
@@ -486,7 +529,9 @@
     },
     {
      "text": "2012年4月、Facebookが約10億ドル（現金・株式）で買収",
-     "src": "https://en.wikipedia.org/wiki/Instagram"
+     "src": "https://en.wikipedia.org/wiki/Instagram",
+     "v": "primary",
+     "psrc": "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/"
     }
    ],
    "lessons": [
@@ -528,7 +573,9 @@
    "numbers": [
     {
      "text": "2015年第1四半期：AWSの売上15.7億ドル、営業利益2.65億ドル",
-     "src": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+     "src": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+     "v": "primary",
+     "psrc": "https://ir.aboutamazon.com/news-release/news-release-details/2015/Amazoncom-Announces-First-Quarter-Sales-up-15-to-2272-Billion/default.aspx"
     },
     {
      "text": "2016年第1四半期の売上25.7億ドル。北米小売事業より利益が大きくなった",
@@ -579,8 +626,11 @@
    "after": "2023年に時価総額が1兆ドルに到達し、2025年にAI向けGPU市場で80%超のシェアを持つようになった。",
    "numbers": [
     {
-     "text": "CUDA開発者：2018年に100万人 → 2021年に200万人 → 2024年に500万人",
-     "src": "https://en.wikipedia.org/wiki/Nvidia"
+     "text": "CUDA開発者：2018年に約100万人 → 2020年に200万人 → 2024年に500万人",
+     "src": "https://en.wikipedia.org/wiki/Nvidia",
+     "v": "primary",
+     "psrc": "https://blogs.nvidia.com/blog/2-million-registered-developers-breakthroughs",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2025年に時価総額が世界で初めて4兆ドル・5兆ドルを超えた",
@@ -607,7 +657,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Nvidia"
    ],
-   "conflict": "CUDAの公開年と、AI向けに転換した「中心の年」は出典に明記がない。year=2023は時価総額1兆ドル到達年。2026年の出来事に関する記述はこの事例に使っていない。"
+   "conflict": "CUDAの公開年と、AI向けに転換した「中心の年」は出典に明記がない。year=2023は時価総額1兆ドル到達年。2026年の出来事に関する記述はこの事例に使っていない。 ／ 200万人到達は2020年（NVIDIA開発者ブログ）で2021年ではない。2018年は「ほぼ100万人」(GTC 2018)で、2019年に120万人。500万人はGTC 2024資料。登録開発者の数え方で、CUDA専用の値ではない"
   },
   {
    "id": "na13",
@@ -640,7 +690,9 @@
     },
     {
      "text": "2008年10月、Appleが四半期のスマホ販売台数で一時RIMを上回った（Apple 690万台、RIM 610万台）",
-     "src": "https://en.wikipedia.org/wiki/BlackBerry_Limited"
+     "src": "https://en.wikipedia.org/wiki/BlackBerry_Limited",
+     "v": "secondary",
+     "psrc": "https://appleinsider.com/articles/08/10/21/apple_iphone_3g_sales_surpass_rims_blackberry"
     }
    ],
    "lessons": [
@@ -659,7 +711,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/BlackBerry_Limited"
-   ]
+   ],
+   "conflict": "ジョブズの発言で、期間が違う（Apple 7〜9月期、RIM 6〜8月期）。Canalysは第3四半期の世界スマホ出荷でiPhone 3Gが2位、RIMが3位"
   },
   {
    "id": "na14",
@@ -684,11 +737,15 @@
    "numbers": [
     {
      "text": "2004年のピーク：従業員84,300人、店舗9,094",
-     "src": "https://en.wikipedia.org/wiki/Blockbuster_LLC"
+     "src": "https://en.wikipedia.org/wiki/Blockbuster_LLC",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Blockbuster_LLC"
     },
     {
      "text": "2010年9月23日に連邦破産法11条を申請",
-     "src": "https://en.wikipedia.org/wiki/Blockbuster_LLC"
+     "src": "https://en.wikipedia.org/wiki/Blockbuster_LLC",
+     "v": "secondary",
+     "psrc": "https://news.bloomberglaw.com/bankruptcy-law/blockbuster-inc-affiliates-file-chapter-11-with-pre-arranged-recapitalization-plan"
     },
     {
      "text": "Total Accessは1本あたり約2ドルの費用",
@@ -736,11 +793,15 @@
    "numbers": [
     {
      "text": "2011年に2,705店 → 2025年12月時点で米国5店",
-     "src": "https://en.wikipedia.org/wiki/Sears"
+     "src": "https://en.wikipedia.org/wiki/Sears",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Sears"
     },
     {
      "text": "2018年10月15日、1億3,400万ドルの債務の支払期日に連邦破産法11条を申請",
-     "src": "https://en.wikipedia.org/wiki/Sears"
+     "src": "https://en.wikipedia.org/wiki/Sears",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Sears"
     },
     {
      "text": "2019年2月7日に52億ドルの計画が認められ、約425店・4.5万人分の雇用を維持",
@@ -788,11 +849,15 @@
    "numbers": [
     {
      "text": "2005年に66億ドルのLBOで非上場化",
-     "src": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us"
+     "src": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us"
     },
     {
      "text": "長期債務約50億ドル。年間約4億ドルの利払いで、店の改善投資ができなかったとされる",
-     "src": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us"
+     "src": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us"
     },
     {
      "text": "2013年以降、年間利益なし",
@@ -845,11 +910,15 @@
     },
     {
      "text": "2019年8月14日にS-1提出、同年9月にIPOを取り消し",
-     "src": "https://en.wikipedia.org/wiki/WeWork"
+     "src": "https://en.wikipedia.org/wiki/WeWork",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/WeWork"
     },
     {
      "text": "2023年11月6日に連邦破産法11条を申請",
-     "src": "https://en.wikipedia.org/wiki/WeWork"
+     "src": "https://en.wikipedia.org/wiki/WeWork",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/WeWork"
     }
    ],
    "lessons": [
@@ -867,7 +936,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/WeWork"
-   ]
+   ],
+   "conflict": "S-1の正式撤回は2019年9月17日（延期発表）、取り下げは9月30日と報じられる。「取り消し」は同月で整合"
   },
   {
    "id": "na18",
@@ -896,11 +966,15 @@
     },
     {
      "text": "セーフウェイは3億5,000万ドルを投じて800店に診療所を作る計画を進めたが、2015年に契約終了",
-     "src": "https://en.wikipedia.org/wiki/Theranos"
+     "src": "https://en.wikipedia.org/wiki/Theranos",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Theranos"
     },
     {
      "text": "2022年11月、ホームズに懲役11年3か月の判決。バルワニは12年超",
-     "src": "https://en.wikipedia.org/wiki/Theranos"
+     "src": "https://en.wikipedia.org/wiki/Theranos",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Theranos"
     }
    ],
    "lessons": [
@@ -943,11 +1017,15 @@
    "numbers": [
     {
      "text": "346人が死亡（ライオン・エア189人、エチオピア航空157人）",
-     "src": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings"
+     "src": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings"
     },
     {
      "text": "運航停止は2019年3月〜2020年12月。FAAの解除は2020年11月18日",
-     "src": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings"
+     "src": "https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings",
+     "v": "primary_page",
+     "psrc": "https://www.faa.gov/sites/faa.gov/files/2022-08/737_MAX_Timeline.pdf"
     },
     {
      "text": "罰金・補償・訴訟費用で約200億ドル、間接損失は600億ドル超（1,200機の注文取消し）と推計",
@@ -999,11 +1077,15 @@
     },
     {
      "text": "2018年6月26日にダウ平均から除外。1907年から続いた最長の構成銘柄だった",
-     "src": "https://en.wikipedia.org/wiki/General_Electric"
+     "src": "https://en.wikipedia.org/wiki/General_Electric",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/General_Electric"
     },
     {
      "text": "2017年に119年ぶりの減配（1株24セント→12セント）、2018年にさらに1セントへ",
-     "src": "https://en.wikipedia.org/wiki/General_Electric"
+     "src": "https://en.wikipedia.org/wiki/General_Electric",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/General_Electric"
     }
    ],
    "lessons": [
@@ -1023,7 +1105,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/General_Electric"
    ],
-   "conflict": "GEの「不振」の原因は出典内でも複数（金融依存・パワー事業・会計など）に分かれ、ここではそのうち確認できた構造の変化に限定した。"
+   "conflict": "GEの「不振」の原因は出典内でも複数（金融依存・パワー事業・会計など）に分かれ、ここではそのうち確認できた構造の変化に限定した。 ／ Wikipediaは1896年の創設メンバーで「連続ではない」と記す。「1907年から連続」は未確認"
   },
   {
    "id": "na21",
@@ -1052,7 +1134,9 @@
     },
     {
      "text": "2010年に14.3%の四半期増益（出典の記述）",
-     "src": "https://en.wikipedia.org/wiki/Domino%27s"
+     "src": "https://en.wikipedia.org/wiki/Domino%27s",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Domino%27s_Pizza"
     }
    ],
    "lessons": [
@@ -1097,11 +1181,15 @@
    "numbers": [
     {
      "text": "2006年の赤字127億ドル（会社史上最大）→ 2008年の赤字146億ドル → 2009年の黒字27億ドル",
-     "src": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+     "src": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
     },
     {
      "text": "2009年4月までに、債務の株式交換で99億ドルの負債（総額の28%）を減らした",
-     "src": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+     "src": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
     },
     {
      "text": "2012年に社債が投機的格付けから投資適格へ戻った",

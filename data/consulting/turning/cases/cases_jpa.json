@@ -15,22 +15,27 @@
    "trigger": "デジタルカメラの普及でフィルム需要が急減し、フィルム売上は2000年の2,740億円から2010年に300億円へ落ち込んだ。",
    "moves": [
     "写真フィルムで培ったコラーゲン技術などを生かしたスキンケア「アスタリフト」を2007年に発売し、大ヒットした。",
-    "2006年に持株会社体制へ移行し、2019年に日立の画像診断事業を16.3億米ドルで取得するなどヘルスケアを買収で厚くした。",
+    "2006年に持株会社体制へ移行し、2019年に日立の画像診断事業を約1,790億円で取得するなどヘルスケアを買収で厚くした。",
     "フィルムの会社として残すのではなく、医療・化粧品・機能材料など複数事業に広げた。"
    ],
    "after": "写真フィルムは売上の1%規模になり、ヘルスケア等が柱になった。2020年代にはデジタルカメラ事業も伸びた。",
    "numbers": [
     {
      "text": "2001年3月期の売上高は1兆4403億円で、写真フィルムは約19%、カメラ等を含む写真関連事業全体では54%を占めた。",
-     "src": "https://www.excite.co.jp/news/article/Bizjournal_201407_post_5465/"
+     "src": "https://www.excite.co.jp/news/article/Bizjournal_201407_post_5465/",
+     "v": "secondary",
+     "psrc": "https://toyokeizai.net/articles/-/5570?display=b"
     },
     {
      "text": "写真フィルムの売上は2000年の2,740億円（全事業の19%）から2010年には300億円（1%）に減った。",
      "src": "https://www.excite.co.jp/news/article/Bizjournal_201407_post_5465/"
     },
     {
-     "text": "2019年12月、日立の画像診断事業を16.3億米ドルで取得した。",
-     "src": "https://en.wikipedia.org/wiki/Fujifilm"
+     "text": "2019年12月、日立の画像診断事業を約1,790億円で取得することで合意した。",
+     "src": "https://en.wikipedia.org/wiki/Fujifilm",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/49010/140120191218438462.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "デジタルカメラ出荷の国内大手内シェアは2023年の6.0%から2025年に11.8%へ上がり、約116万台を出荷した。",
@@ -80,11 +85,15 @@
    "numbers": [
     {
      "text": "2009年3月期の連結最終損益は7873億円の赤字。主因は約3,900億円の繰延税金資産の一括評価減で、長期性資産の減損損失は1,284億円。",
-     "src": "https://the-shashi.com/tse/6501/financials/loss/2009-03/"
+     "src": "https://the-shashi.com/tse/6501/financials/loss/2009-03/",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/6501/chapter-5/"
     },
     {
      "text": "上場子会社5社の完全子会社化の公開買付けに2,556億円を投じた。",
-     "src": "https://the-shashi.com/tse/6501/decisions/kawamura-reform-2009/"
+     "src": "https://the-shashi.com/tse/6501/decisions/kawamura-reform-2009/",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/6756/decisions/hitachi-tob-subsidiary-2009/"
     },
     {
      "text": "2008年から2018年に、国内上場グループ会社を22社から4社、連結子会社を約400社から202社へ減らした。",
@@ -127,25 +136,31 @@
    "year": 1999,
    "title": "提携と再生計画で、巨額赤字から1年で黒字へ",
    "before": "1999年時点で深刻な財務難にあり、ルノーとの提携に踏み切った。",
-   "trigger": "1999年度（2000年3月期）に純損失6,844億円を計上した。",
+   "trigger": "1999年度（2000年3月期）に純損失6,843億円を計上した。",
    "moves": [
-    "1999年3月27日にルノーと提携し、ルノーが36.8%を35億米ドルで取得した。",
+    "1999年3月27日にルノーと提携し、ルノーが36.8%を6,430億円（約54億米ドル）で取得した。",
     "日産リバイバルプランを発表し、国内の組立工場3か所とパワートレイン2か所を閉鎖、約21,000の職を減らす計画を示した。",
     "自動車事業の債務を1.4兆円から7,000億円未満へ減らす目標を掲げた。"
    ],
    "after": "2000年度（2001年3月期）に連結純利益3,311億円を計上し、自動車事業の実質債務は9,530億円に減った。",
    "numbers": [
     {
-     "text": "1999年度（2000年3月期）の純損失は6,844億円。再生計画に伴う工場閉鎖等の費用は2,327億円。",
-     "src": "https://global.nissannews.com/en/releases/nissan-reports-an-operating-profit-of-826-billion-yen-a-net-loss-of-6844-billion-yen-for-fiscal-year-1999-ended-march-31-2000-and-forecasts-a-net-profit-of-60-billion-yen-in-fiscal-year-2000"
+     "text": "1999年度（2000年3月期）の純損失は6,843億円。再生計画に伴う工場閉鎖等の費用は2,327億円。",
+     "src": "https://global.nissannews.com/en/releases/nissan-reports-an-operating-profit-of-826-billion-yen-a-net-loss-of-6844-billion-yen-for-fiscal-year-1999-ended-march-31-2000-and-forecasts-a-net-profit-of-60-billion-yen-in-fiscal-year-2000",
+     "v": "primary",
+     "psrc": "https://www.nissan-global.com/JP/COMPANY/PLAN/HISTORY/ASSETS/PDF/fs_re_detail1999h.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2000年度の連結純利益は3,311億円で、前年度の赤字から1.01兆円改善。自動車事業の実質債務は1兆3,490億円から9,530億円に減った。",
      "src": "https://global.nissannews.com/en/releases/010517-01"
     },
     {
-     "text": "ルノーは36.8%の株式を35億米ドルで取得（1999年3月27日調印）。",
-     "src": "https://en.wikipedia.org/wiki/Nissan_Motor_Company"
+     "text": "ルノーは36.8%の株式を6,430億円（約54億米ドル）で取得（1999年3月27日調印）。",
+     "src": "https://en.wikipedia.org/wiki/Nissan_Motor_Company",
+     "v": "primary",
+     "psrc": "https://global.nissannews.com/ja-JP/releases/______",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -167,7 +182,7 @@
     "https://uk.nissannews.com/en-GB/releases/release-11606-nissan-unveils-revival-plan",
     "https://en.wikipedia.org/wiki/Nissan_Motor_Company"
    ],
-   "conflict": "2000年度の純利益は、連結3,311億円とする一方、単体の1,874億円とする資料もある。1999年度の純損失を7,910億円とする記述もあり、ほとんどの資料は6,844億円。"
+   "conflict": "2000年度の純利益は、連結3,311億円とする一方、単体の1,874億円とする資料もある。1999年度の純損失を7,910億円とする記述もあり、ほとんどの資料は6,844億円。 ／ Wikipedia等は約35億米ドルと記載。日産の発表と同時期の報道は54億米ドル"
   },
   {
    "id": "jpa4",
@@ -190,12 +205,18 @@
    "after": "2011年3月に更生手続を終え、2012年に東京証券取引所へ再上場する計画を発表した。",
    "numbers": [
     {
-     "text": "再建計画案は、3,000億円の現金注入と7,300億円の債務免除を受け、資本を0にし、従業員約4.7万人のうち15,700人を減らすもの。",
-     "src": "https://en.wikipedia.org/wiki/Japan_Airlines"
+     "text": "再建計画案は、3,500億円の出資と約5,200億円（5,215億円）の債権放棄を受け、資本を0にし、従業員約4.7万人のうち約16,000人を減らすもの。",
+     "src": "https://en.wikipedia.org/wiki/Japan_Airlines",
+     "v": "primary",
+     "psrc": "https://www.jal.co.jp/other/info2010_1201.html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
-     "text": "企業再生支援機構は保有株（96.5%）を6,500億円で売却した。投資額は3,500億円。",
-     "src": "https://en.wikipedia.org/wiki/Japan_Airlines"
+     "text": "企業再生支援機構は保有株（96.5%）を約6,633億円で売却した。投資額は3,500億円。",
+     "src": "https://en.wikipedia.org/wiki/Japan_Airlines",
+     "v": "primary",
+     "psrc": "https://www.mlit.go.jp/common/000987882.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2012年1月6日、最大1兆円規模の新規株式公開（再上場）を発表した。",
@@ -218,7 +239,8 @@
    "check": "page",
    "src": [
     "https://en.wikipedia.org/wiki/Japan_Airlines"
-   ]
+   ],
+   "conflict": "国交省資料は人員48,714人→約32,600人 ／ 前の担当の候補は6,500億円と一致としたが、国交省資料は6,633億円"
   },
   {
    "id": "jpa5",
@@ -232,7 +254,7 @@
    "year": 2017,
    "title": "Wii Uの不振から、据え置きと携帯を一体にしたSwitchで復活",
    "before": "Wiiの後継として2012年にWii Uを出したが、売れ行きは伸びなかった。",
-   "trigger": "Wii Uの累計は1,350万台で、任天堂史上もっとも売れなかった据え置き機となった。",
+   "trigger": "Wii Uの累計は1,356万台で、任天堂史上もっとも売れなかった据え置き機となった。",
    "moves": [
     "2017年3月、テレビにつなぐ据え置きと持ち運べる携帯の両方で遊べるハイブリッド機Nintendo Switchを発売した。",
     "スマートフォン向けアプリ（2016年のMiitomoなど）にも広げた。"
@@ -240,8 +262,11 @@
    "after": "Switchは出荷1億5,600万台超（2026年6月時点）で、任天堂最大の据え置き機となり、Wiiの1億160万台を超えた。2025年発売のSwitch 2は発売後に350万台超を販売した。",
    "numbers": [
     {
-     "text": "Wii Uの累計販売は1,350万台。",
-     "src": "https://en.wikipedia.org/wiki/Nintendo"
+     "text": "Wii Uの累計販売は1,356万台。",
+     "src": "https://en.wikipedia.org/wiki/Nintendo",
+     "v": "primary",
+     "psrc": "https://www.nintendo.co.jp/ir/en/sale/hard_soft/index.html",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "Switchの出荷は1億5,600万台超（2026年6月時点）で、Wiiの1億160万台を上回る。",
@@ -249,7 +274,9 @@
     },
     {
      "text": "Switch 2は発売後、全世界で350万台超を販売した（記録的な速さ）。",
-     "src": "https://en.wikipedia.org/wiki/Nintendo"
+     "src": "https://en.wikipedia.org/wiki/Nintendo",
+     "v": "primary",
+     "psrc": "https://www.nintendo.co.jp/corporate/release/2025/250611.html"
     }
    ],
    "lessons": [
@@ -290,7 +317,9 @@
    "numbers": [
     {
      "text": "2001年8月中間期に38億円の赤字。",
-     "src": "https://jbpress.ismedia.jp/articles/-/65382"
+     "src": "https://jbpress.ismedia.jp/articles/-/65382",
+     "v": "unconfirmed",
+     "vnote": "2001年8月中間期38億円の赤字は検索で確認できず（別資料は経常損失の記載なし）"
     },
     {
      "text": "松井忠三氏は2001年1月に社長に就任。",
@@ -344,7 +373,9 @@
    "numbers": [
     {
      "text": "営業利益率は就任前の1%台から、2010年3月期6.5%、2016年3月期11.4%へ上がった。",
-     "src": "https://the-shashi.com/tse/2229/executives/ceo/matsumoto-akira/"
+     "src": "https://the-shashi.com/tse/2229/executives/ceo/matsumoto-akira/",
+     "v": "primary",
+     "psrc": "https://www.calbee.co.jp/ir/pdf/2016/calbee_annualreport2016_japanese.pdf"
     },
     {
      "text": "フルグラの売上は2011年に37億円、2016年には300億円規模に達する見込みと報じられた。",
@@ -401,7 +432,9 @@
     },
     {
      "text": "売上は2014年の51億円から、2025年9月期に213億円へ増えたと報じられた。",
-     "src": "https://gendai.media/articles/-/111820?page=2"
+     "src": "https://gendai.media/articles/-/111820?page=2",
+     "v": "secondary",
+     "psrc": "https://toyokeizai.net/articles/-/942412"
     },
     {
      "text": "地ビール事業の失敗で、約1.9〜2億円の負債を抱えたとされる。",
@@ -450,7 +483,9 @@
    "numbers": [
     {
      "text": "1号店の開業初日の売上は260万円で、既存店の開店日の約3倍の坪当たり売上。",
-     "src": "https://www.ryutsuu.biz/store/k090645.html"
+     "src": "https://www.ryutsuu.biz/store/k090645.html",
+     "v": "unconfirmed",
+     "vnote": "初日260万円・3倍の数字を裏付ける資料が見つからない"
     },
     {
      "text": "開業半年の売上は計画比2.2倍。",
@@ -458,7 +493,9 @@
     },
     {
      "text": "2019年4〜6月期の既存店売上高は前年同期比28.7%増。",
-     "src": "https://the-shashi.com/tse/7564/decisions/workman-plus-2018/"
+     "src": "https://the-shashi.com/tse/7564/decisions/workman-plus-2018/",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/75640/140120190701465549.pdf"
     }
    ],
    "lessons": [
@@ -503,7 +540,9 @@
    "numbers": [
     {
      "text": "2026年5月時点で83施設を運営している。",
-     "src": "https://en.wikipedia.org/wiki/Hoshino_Resorts"
+     "src": "https://en.wikipedia.org/wiki/Hoshino_Resorts",
+     "v": "unconfirmed",
+     "vnote": "83施設（2026年5月）は公式ページ・報道で確認できず"
     },
     {
      "text": "リゾナーレは1999年、アルツ磐梯・トマムは2001〜2004年に再生に取り組んだ。",
@@ -552,15 +591,20 @@
     "2015年に131店を閉店し、早期退職で従業員を100人減らす再建策を示した。",
     "2016年12月期に最終損益の黒字化を目指した。"
    ],
-   "after": "2016年12月期の最終損益は53億円の黒字で、3年ぶりに黒字化した。",
+   "after": "2016年12月期の最終損益は約54億円の黒字で、3年ぶりに黒字化した。",
    "numbers": [
     {
      "text": "2015年12月期の最終赤字は約347億円（Diamondの報道）。会社は当初380億円の赤字を見込んだ。",
-     "src": "https://diamond.jp/articles/-/89408"
+     "src": "https://diamond.jp/articles/-/89408",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/27020/140120160208409332.pdf"
     },
     {
-     "text": "2016年12月期の最終損益は53億円の黒字（前期は349億円の赤字）。",
-     "src": "https://www.j-cast.com/2017/02/20290970.html?p=all"
+     "text": "2016年12月期の最終損益は約54億円の黒字（前期は349億円の赤字）。",
+     "src": "https://www.j-cast.com/2017/02/20290970.html?p=all",
+     "v": "primary",
+     "psrc": "https://japantimes.co.jp/news/2017/02/09/business/corporate-business/mcdonalds-japan-bounces-back-¥5-37-billion-profit-2016",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2016年の既存店売上は1月35.0%増、2月29.4%増、3月18.3%増。ただし前年の落ち込みの反動で、3月は2年前の水準を約1割下回る。",
@@ -606,19 +650,24 @@
     "2012年、ソニーとの資本・業務提携を発表し、医療事業（ソニー・オリンパスメディカルソリューションズ）を共同で進めた。",
     "2023年、顕微鏡・科学映像事業をベインキャピタルに約31億米ドルで売却した（Evident）。"
    ],
-   "after": "医療機器に集中した。2016年にはリベート（不正な謝礼）の問題で6億4,600万米ドルの罰金を支払った。",
+   "after": "医療機器に集中した。2016年にはリベート（不正な謝礼）の問題で総額6億4,600万米ドル（刑事罰金・民事和解金など）を支払った。",
    "numbers": [
     {
      "text": "隠蔽された投資損失は1,177億円（15億米ドル）。",
-     "src": "https://en.wikipedia.org/wiki/Olympus_Corporation"
+     "src": "https://en.wikipedia.org/wiki/Olympus_Corporation",
+     "v": "secondary",
+     "psrc": "https://dc.watch.impress.co.jp/docs/news/496179.html"
     },
     {
      "text": "この事件で時価総額の4分の3以上を失い、取締役の多くが辞任した。",
      "src": "https://en.wikipedia.org/wiki/Olympus_Corporation"
     },
     {
-     "text": "2016年、長年のリベート問題に関して6億4,600万米ドルの罰金を支払った。",
-     "src": "https://en.wikipedia.org/wiki/Olympus_Corporation"
+     "text": "2016年、長年のリベート問題に関して総額6億4,600万米ドル（刑事罰金・民事和解金など）を支払った。",
+     "src": "https://en.wikipedia.org/wiki/Olympus_Corporation",
+     "v": "primary",
+     "psrc": "https://www.justice.gov/opa/pr/medical-equipment-company-will-pay-646-million-making-illegal-payments-doctors-and-hospitals",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "顕微鏡・科学映像事業を2023年にベインキャピタルへ約31億米ドルで売却した。",
@@ -663,7 +712,9 @@
    "numbers": [
     {
      "text": "集計開始日の取扱個数は11個。初月も約9,000個に満たなかった。",
-     "src": "https://studyhacker.net/yamato-takkyubin-market"
+     "src": "https://studyhacker.net/yamato-takkyubin-market",
+     "v": "secondary",
+     "psrc": "https://the-shashi.com/tse/9064/decisions/"
     },
     {
      "text": "初年度の取扱いは170万個（目標は20万個）と、複数の資料が記す。",
@@ -711,15 +762,20 @@
     "2014年2月、PC事業（VAIO）を日本産業パートナーズに売却すると発表した。スマートフォンとタブレットに集中する判断とされた。",
     "テレビ事業を分社化するなどの改革を行い、4Kテレビなど高付加価値に絞った。"
    ],
-   "after": "2018年3月期の当期純利益は4,907億円となり、1997年度以来約20年ぶりの営業最高益を更新する見込みとなった。平井氏は2018年4月に会長、2019年6月に退任した。",
+   "after": "2018年3月期の当期純利益は4,908億円となり、1997年度以来約20年ぶりの営業最高益を更新する見込みとなった。平井氏は2018年4月に会長、2019年6月に退任した。",
    "numbers": [
     {
-     "text": "当期純損益は2012年3月期の4,567億円の赤字から、2018年3月期の4,907億円の黒字へ。",
-     "src": "https://www.bcnretail.com/market/detail/20190328_112279.html"
+     "text": "当期純損益は2012年3月期の4,567億円の赤字から、2018年3月期の4,908億円の黒字へ。",
+     "src": "https://www.bcnretail.com/market/detail/20190328_112279.html",
+     "v": "primary",
+     "psrc": "https://www2.jpx.co.jp/disc/67580/140120180424418080.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2014年2月6日、VAIO事業の売却を発表。",
-     "src": "https://www.itmedia.co.jp/news/articles/1402/06/news148.html"
+     "src": "https://www.itmedia.co.jp/news/articles/1402/06/news148.html",
+     "v": "secondary",
+     "psrc": "https://www.itmedia.co.jp/news/article/1402/06/1140206148/"
     }
    ],
    "lessons": [
@@ -763,11 +819,15 @@
    "numbers": [
     {
      "text": "値上げ前、会社は値上げ当月の販売数量を前年比7%程度の減少と見ていたが、2016年4月は前年比10%増。",
-     "src": "https://www.j-cast.com/2016/05/09266278.html?p=all"
+     "src": "https://www.j-cast.com/2016/05/09266278.html?p=all",
+     "v": "secondary",
+     "psrc": "https://www.j-cast.com/2016/05/09266278.html"
     },
     {
      "text": "『ガリガリ君』は2015年に年間4億1,000万本を販売。",
-     "src": "https://www.j-cast.com/2016/05/09266278.html?p=all"
+     "src": "https://www.j-cast.com/2016/05/09266278.html?p=all",
+     "v": "secondary",
+     "psrc": "https://toyokeizai.net/articles/-/116532?display=b"
     }
    ],
    "lessons": [

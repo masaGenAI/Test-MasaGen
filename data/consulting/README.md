@@ -51,8 +51,10 @@ D8・D9 の `README.md.zip` は受け取った時点で中身が空（0件）だ
 | `cases/*.json` | 事例（`{"cases":[{id, company, company_en, country, region, industry, type, period, year, title, before, trigger, moves, after, numbers[{text, src}], lessons, questions, patterns, check, src, conflict}]}`）。調べ役ごとに1ファイル |
 | `component.jsx` | 画面（事例集・演習「自分ならどうする」・パターンで見る） |
 | `emit.py` | 型・地域・パターンが一覧の値か、出典の URL、id の重複、同じ会社・同じ年の重複、簡体字・キリル文字、「確認済み」の書き込みを検査して部品を書く |
+| `verify.py`・`verify/*.json` | 数字を別の担当が確かめ直した結果（`{id, num, verdict, how, psrc, new_text, also, …}`）を `cases/` に当てる道具と、当てた結果の記録。数字ごとに `v`（`primary_page` 一次資料の本文で照合／`primary` 一次資料を検索結果の要約で照合／`secondary` 二次資料で照合／`unconfirmed` 再確認できず）・`psrc`・`vnote` を付ける。`fix` は数字と本文の同じ数字を直す |
 
 - 事実と数字は出典に書かれている範囲だけ。`check` は `page`（出典の本文を開いて確かめた）か `search`（検索結果の要約で確かめた）。食い違いは `conflict` に両方書く。
 - 教訓・顧客への問い・パターンの説明は、事例の事実から引き出した筆者の見立て（画面にもそう書く）。
 - 手本にしたのは YouTube「へいるまん」のような企業のしくじり・逆転の紹介。動画の中身は使っていない（事例は各社の公式発表・報道・百科事典などの出典から集めた）。
+- 数字を確かめ直したら、結果の JSON を `python3 data/consulting/turning/verify.py <resolve.json>` で当ててから `emit.py`。探し直して見つからなかった数字は消さず「再確認できず」と出す。印のない数字は確かめ直していない。
 - 読んだ印は端末に保存する（`consulting_turning_read_v1`、事例の id がキー）。id を付け替えない。足すときは新しい id で足す。

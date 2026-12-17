@@ -1,0 +1,456 @@
+{
+ "items": [
+  {
+   "id": "ap1",
+   "num": 1,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://news.samsung.com/global/history-of-samsung-11-adoption-of-new-corporate-identity-and-development-of-worlds-first-256-mega-dram-semiconductor-1993-1997",
+   "quote": "1992 world's first 64Mb DRAM; Aug 1994 256Mb DRAM",
+   "new_text": "1992年に世界初の64Mb DRAM、1994年に256Mb、1996年に1Gbを開発",
+   "also": [],
+   "src2": "",
+   "conflict": "サムスン1998年報は1Gbのサンプルを1998年と記す（開発年は1996）",
+   "why": "単位はメガビット(Mb/Gb)でMB/GBは誤り。1996年の1Gb開発はサムスン公式の沿革(samsung.com/us)に載るが、1998年報はエンジニアリングサンプルを1998年とする。1996は『開発』、量産・サンプルは別。"
+  },
+  {
+   "id": "ap1",
+   "num": 2,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://news.samsungsemiconductor.com/global/about-us/",
+   "quote": "1993 largest memory market share",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "サムスン公式沿革は1992年にDRAM世界1位、1993年にメモリ全体で世界1位。"
+  },
+  {
+   "id": "ap2",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://money.cnn.com/2004/04/28/pf/autos/powerqualitysurvey/",
+   "conflict": "",
+   "why": "CNN等の報道でHyundai 102（メーカー別。ホンダも102、トヨタ(レクサス含む)101）と一致。J.D.Power原本は未確認。ブランド別ではトヨタ104、ホンダ99でHyundaiの方が上位となる点に注意。"
+  },
+  {
+   "id": "ap3",
+   "num": 3,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.haier.com/za/about-haier/news/20260108_284941.shtml",
+   "quote": "Euromonitor 2025 data, 17th consecutive year (2009-2025)",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "2009〜2025の17年連続1位（販売台数）の記載があり、2009〜2018を含む。"
+  },
+  {
+   "id": "ap4",
+   "num": 1,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0421/2020042101458.pdf",
+   "quote": "profit attributable to owners of the parent 1,614,450 thousand RMB",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "2019年の親会社株主帰属利益は16.14億元で『16億元』と整合。『創業者が最も暗い時と述べた』部分は未確認。"
+  },
+  {
+   "id": "ap4",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://longportapp.cn/news/200692855",
+   "conflict": "",
+   "why": "複数の報道で2023年の自動車関連が売上の80.27%（483.5億元/602.3億元）。年報原本の本文は開けず未確認。"
+  },
+  {
+   "id": "ap5",
+   "num": 0,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0717/2023071700445.pdf",
+   "quote": "Loss attributable to shareholders (105,914) 2022; (476,035) 2021",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "同公告内で損益計算書は(105,116)/(476,095)",
+   "why": "HKEXの業績公告の表は105,914百万元と476,035百万元。連結損益計算書では105,116と476,095と表記ずれがあるが、1,059億元・4,760億元に整合。"
+  },
+  {
+   "id": "ap5",
+   "num": 1,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0830/2023083002327.pdf",
+   "quote": "total liabilities RMB2,437.41 billion",
+   "new_text": "2022年末の総負債は2兆4,374億元（約3,400億ドル）",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "年報の総負債は2,437.41十億元。事例集の2兆4,300億元は丸めすぎ。"
+  },
+  {
+   "id": "ap5",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.cnbc.com/2024/03/19/china-evergrandes-flagship-unit-founder-punished-for-securities-fraud.html",
+   "conflict": "",
+   "why": "報道でCSRCは恒大地産集団(Hengda Real Estate、恒大集団の中国本土子会社)が2019年に2,139.9億元・2020年に3,500億元を水増しと指摘、罰金41.8億元（約42億元）。事例集は『恒大集団』と書くが処分対象は子会社。CSRC原文は開けず。"
+  },
+  {
+   "id": "ap6",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.huawei.com/en/news/2020/3/huawei-2019-annual-report",
+   "quote": "sales revenue CNY858.8 billion; US$1.00 = CNY6.9840",
+   "new_text": "2019年の売上は1,230億ドル",
+   "also": [
+    {
+     "field": "before",
+     "old": "2019年の売上は1,220億ドル",
+     "new": "2019年の売上は1,230億ドル"
+    }
+   ],
+   "src2": "",
+   "conflict": "",
+   "why": "ファーウェイ年報の売上は8,588億元、年報の換算率6.9840で約1,230億ドル。"
+  },
+  {
+   "id": "ap6",
+   "num": 3,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.people.cn/n3/2024/0621/c90000-20184201.html",
+   "conflict": "",
+   "why": "2024年6月21日のHDCで同社が9億台超と発表と複数の報道。ファーウェイ公式本文は未確認。『装置数』か『インストール数』の表現が報道で揺れる。"
+  },
+  {
+   "id": "ap7",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.sec.gov/Archives/edgar/data/1767582/000110465925015436/tm256832d1_ex99-1.htm",
+   "quote": "net revenue in 2019 was inflated by approximately RMB 2.12 billion",
+   "new_text": "2019年売上を約21.2億元（約3.1億ドル）水増し",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "ルッキンの開示では2019年売上の水増しは約21.2億元。SECは3億ドル超と発表。sec.govは開かず検索要約のみを根拠とした。トリガー文の『4月に認めた約22億元』は4月当初の発表額（約22億元）で、最終確定額と異なるため残した。"
+  },
+  {
+   "id": "ap8",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://en.wikipedia.org/wiki/TSMC",
+   "conflict": "TSMC公式プレスはフィリップス27.6%（当時）、他の資料は設立時27.5%と書く。出資額5,800万ドルはWikipediaのみ。",
+   "why": "政府の国家発展基金48.3%、フィリップス27.6%はWikipediaと整合。一次資料では未確認。"
+  },
+  {
+   "id": "ap9",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://media.jaguarlandrover.com/node/4917",
+   "quote": "net consideration of US $2.3 billion",
+   "new_text": "買収額は23億ドル（2008年）",
+   "also": [
+    {
+     "field": "trigger",
+     "old": "22.3億ドル",
+     "new": "23億ドル"
+    }
+   ],
+   "src2": "",
+   "conflict": "",
+   "why": "タタの2008年のリリースは約23億ドル（現金、2008年6月2日完了）。22.3億ドルは誤記。"
+  },
+  {
+   "id": "ap9",
+   "num": 2,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.tatamotors.com/?p=28590",
+   "quote": "Rs 27,838 crore impairment (GBP 3.1bn)",
+   "new_text": "2019年に投資を約31億ポンド（約39億ドル）評価切り下げ（2018年の中国販売50%減が主因）",
+   "also": [
+    {
+     "field": "after",
+     "old": "投資を39億ドル評価損とした",
+     "new": "投資を約31億ポンド（約39億ドル）評価損とした"
+    }
+   ],
+   "src2": "",
+   "conflict": "",
+   "why": "タタの発表は£31億（27,838億ルピー）の減損。ブルームバーグは約39億ドル。通貨を明記。『中国販売50%減』の数字自体は未確認。"
+  },
+  {
+   "id": "ap10",
+   "num": 1,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+   "quote": "Jio family 100 million strong in 170 days",
+   "new_text": "2017年2月21日に1億契約を突破",
+   "also": [
+    {
+     "field": "after",
+     "old": "2017年2月22日に1億を超えた",
+     "new": "2017年2月21日に1億を超えた"
+    }
+   ],
+   "src2": "",
+   "conflict": "",
+   "why": "公式リリースは2017年2月21日付で1億・170日。"
+  },
+  {
+   "id": "ap11",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.techcrunch.com/2024/10/17/byjus-founder-says-his-edtech-startup-once-worth-22b-is-now-worth-zero",
+   "conflict": "",
+   "why": "2024年10月17日に創業者が『ゼロ』と発言（TechCrunch等）。220億ドルは2022年のピーク評価額。『ゼロ』は創業者の発言であって公式な評価額ではない。"
+  },
+  {
+   "id": "ap11",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://techcrunch.com/2022/08/25/india-asks-byjus-to-explain-delay-in-filing-audited-financial-accounts-report-says",
+   "conflict": "",
+   "why": "2022年8月に企業省が説明を求めた。報道は17カ月（一部は約18カ月）の遅れ。監査済み財務は2022年9月に公表。"
+  },
+  {
+   "id": "ap12",
+   "num": 2,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.mas.gov.sg/news/media-releases/2023/mas-imposes-further-additional-capital-requirement-on-dbs-bank-for-disruption-of-banking-services",
+   "quote": "multiplier of 1.8 times ... from 1.5 times",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "1.8倍への引き上げはMAS公式。6カ月の停止は2023年10月のMAS国会答弁（非必須のIT変更・新規事業取得の禁止、11月1日〜4月30日）と2024年のMAS発表。MASのページ本文は開けず検索要約による。"
+  },
+  {
+   "id": "ap12",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.dbs.com/annualreports/2013/discussion-customers.html",
+   "quote": "# mBanking Users 839,000",
+   "new_text": "2013年のモバイルバンキング（mBanking）利用者は83万9,000人",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "83万9,000人はDBS 2013年報の『mBanking users』。digibankはインドで2016年開始のため別物。本文は開けず検索要約による。事例集の『2010年に携帯向けのdigibank』も別途要確認。"
+  },
+  {
+   "id": "ap13",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.grab.com/my/press/business/grab-merges-with-uber-in-sea/",
+   "quote": "Uber will take a 27.5% stake in Grab",
+   "new_text": "2018年3月のウーバーとの統合でウーバーが27.5%出資",
+   "also": [],
+   "src2": "",
+   "conflict": "ウーバーの13D: 2024年5月約14.1%、2026年1月約13.5%",
+   "why": "27.5%はグラブ公式。2025年の13.71%は確認できず（13D等は2024年5月14.1%、2026年1月13.5%）。確認できない括弧部分を削除。"
+  },
+  {
+   "id": "ap14",
+   "num": 1,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://investor.mercadolibre.com/news-and-events/mercadolibre-inc-reports-fourth-quarter-and-full-year-2016-financial-results",
+   "quote": "138.7 million Total Payment Transactions, increase of 72.6%",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "72.6%は73%に丸めて整合。"
+  },
+  {
+   "id": "ap15",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://aviationweek.com/government-auction-privatizes-brazils-embraer",
+   "conflict": "",
+   "why": "1994年12月7日の公開入札で売却は確認。『破産を回避』は解釈で、財政難だった点は報道一致。"
+  },
+  {
+   "id": "ap15",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://aviationweek.com/air-transport/embraer-delivers-its-1800th-e-jet-production-aircraft-royal-jordanian",
+   "conflict": "",
+   "why": "2024年5月2日にロイヤル・ヨルダンへE190-E2を1,800機目として納入。"
+  },
+  {
+   "id": "ap16",
+   "num": 0,
+   "verdict": "fix",
+   "how": "snippet",
+   "psrc": "https://www.safaricom.co.ke/annualreport2013/Pdf_documents/Strategic_reviews/Deepen_financial_inclusion.pdf",
+   "quote": "As of 31 March 2013 there were over 17.1 million subscribers actively using M-PESA",
+   "new_text": "2013年3月末のM-PESA利用者（アクティブ）は約1,710万（ケニア）",
+   "also": [
+    {
+     "field": "after",
+     "old": "2012年にケニアで約1,700万口座となった",
+     "new": "2013年3月末にケニアで約1,710万人が利用した"
+    }
+   ],
+   "src2": "",
+   "conflict": "FY2012は登録者約1,490万（前担当の候補。未確認）",
+   "why": "約1,700万は2013年3月末(FY2013年報)。前担当は2012年3月末の登録利用者1,491万を候補に挙げたが私の検索では確認できず。"
+  },
+  {
+   "id": "ap17",
+   "num": 0,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.naspers.com/news-insights/regulatory-updates/2025/update-on-repurchase-programme-17-07-2025",
+   "quote": "Prosus sold 371,000 Tencent shares, stake 22.996%",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "2025年7月17日の公式開示。"
+  },
+  {
+   "id": "ap18",
+   "num": 0,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.accc.gov.au/system/files/Airline%20Competition%20in%20Australia%20-%20March%202023%20report_0.pdf",
+   "conflict": "60.8%（カンタスグループ）はACCC引用の報道で『4月』時点。2023年3月の数字は確認できない。ACCCは『60%超』。",
+   "why": "60.8%という数字自体は報道にあるが月が確認できない。ACCC原本の表は開けず。"
+  },
+  {
+   "id": "ap18",
+   "num": 2,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.cnbc.com/2020/06/25/qantas-to-cut-jobs-and-raise-equity-billion-due-to-coronavirus-outbreak.html",
+   "conflict": "",
+   "why": "2020年6月25日に6,000人以上削減・19億豪ドル（14億+5億）調達を発表。"
+  },
+  {
+   "id": "ap19",
+   "num": 2,
+   "verdict": "match",
+   "how": "snippet",
+   "psrc": "https://www.sec.gov/Archives/edgar/data/1650372/000165037223000016/team-20230306.htm",
+   "quote": "about 500 full-time employees, or approximately 5%",
+   "new_text": "",
+   "also": [],
+   "src2": "",
+   "conflict": "",
+   "why": "2023年3月6日の8-K。sec.govは開かず検索要約のみ。TechCrunch・Bloombergも一致。"
+  },
+  {
+   "id": "ap19",
+   "num": 3,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://www.techrepublic.com/article/news-atlassian-layoffs-ai-investment/",
+   "conflict": "",
+   "why": "2026年3月11日に約1,600人（約10%）削減、AI投資とエンタープライズ営業に注力と報道。"
+  },
+  {
+   "id": "ap20",
+   "num": 1,
+   "verdict": "secondary",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "",
+   "also": [],
+   "src2": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/",
+   "conflict": "提出書類（2017年6月期）は売上A$2,350万・税引後損失A$330万。『黒字』は会社発表でEBITDAベースと報じられる。",
+   "why": "2017年に黒字化・有料顧客29万4,000人は報道・Wikipediaで一致。一次資料は未確認。"
+  },
+  {
+   "id": "ap20",
+   "num": 3,
+   "verdict": "fix",
+   "how": "",
+   "psrc": "",
+   "quote": "",
+   "new_text": "2021年のピークの評価額は400億ドル、2022年8月に260億ドル",
+   "also": [
+    {
+     "field": "after",
+     "old": "2022年9月に260億ドルとなった",
+     "new": "2022年8月に260億ドルとなった"
+    }
+   ],
+   "src2": "https://www.bloomberg.com/news/articles/2021-09-14/canva-vaults-to-40-billion-value-as-online-collaboration-surges",
+   "conflict": "",
+   "why": "400億ドルは2021年9月の資金調達。260億ドルは2022年8月に既存投資家（Blackbird・Square Peg・AirTree）が36%引き下げた評価（報道）。一次資料は見つからず。"
+  }
+ ]
+}

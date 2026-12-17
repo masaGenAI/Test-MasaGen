@@ -21,8 +21,11 @@
    "after": "2022年上半期に2億9,600万米ドルの利益を出し、同年10月にアブダビ政府系ファンドADQの傘下に移った。",
    "numbers": [
     {
-     "text": "2016年通期の純損失は18億7,300万米ドル、2017年は15億2,000万米ドルだった。",
-     "src": "https://en.wikipedia.org/wiki/Etihad_Airways"
+     "text": "2016年通期の純損失は18億7,300万米ドル（当初発表）、2017年は15億2,000万米ドル（中核の航空会社事業のみ。2016年は同じ基準で19億5,000万米ドルに修正された）だった。",
+     "src": "https://en.wikipedia.org/wiki/Etihad_Airways",
+     "v": "secondary",
+     "psrc": "https://gulfnews.com/business/aviation/etihad-airways-reports-152b-in-losses-for-2017-1.2236787",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2016年以降の累計損失は56億2,000万米ドルを超え、2019年の損失は8億7,000万米ドル、2020年は17億米ドルだった（同ページ）。",
@@ -49,7 +52,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Etihad_Airways"
    ],
-   "conflict": "同ページの情報ボックスには2025年の利益が544百万米ドルとも、別の参照では476百万米ドル（17億ディルハム）とも書かれており、本事例では2025年の利益は使っていない。"
+   "conflict": "同ページの情報ボックスには2025年の利益が544百万米ドルとも、別の参照では476百万米ドル（17億ディルハム）とも書かれており、本事例では2025年の利益は使っていない。 ／ 2016年は18.73億（当初）と19.5億（修正）、2017年の15.2億は基準が違う"
   },
   {
    "id": "mea2",
@@ -77,11 +80,15 @@
     },
     {
      "text": "不祥事後の債務は約100億米ドル。2021年初めには南アフリカ・ドイツ・オランダで90件超の訴訟を抱えた。",
-     "src": "https://en.wikipedia.org/wiki/Steinhoff_International"
+     "src": "https://en.wikipedia.org/wiki/Steinhoff_International",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Steinhoff_International"
     },
     {
      "text": "南アフリカの金融当局（FSCA）は、投資家の損失が2,500億ランド超と述べた（2024年9月）。",
-     "src": "https://en.wikipedia.org/wiki/Steinhoff_International"
+     "src": "https://en.wikipedia.org/wiki/Steinhoff_International",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Steinhoff_International"
     }
    ],
    "lessons": [
@@ -101,7 +108,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Steinhoff_International"
    ],
-   "conflict": "同ページに粉飾への関与を巡る個人の責任の記述があるが、本事例では公式の調査要約と当局の公表の範囲にとどめた。"
+   "conflict": "同ページに粉飾への関与を巡る個人の責任の記述があるが、本事例では公式の調査要約と当局の公表の範囲にとどめた。 ／ 「FSCAが述べた（2024年9月）」という帰属は確認できず。OCCRPが250億ランド超と報じる。別の報道は2,000億ランド超"
   },
   {
    "id": "mea3",
@@ -125,7 +132,9 @@
    "numbers": [
     {
      "text": "2018年1〜3月期までの9か月で1億8,800万米ドルの損失、負債は11億米ドル。",
-     "src": "https://en.wikipedia.org/wiki/Abraaj_Group"
+     "src": "https://en.wikipedia.org/wiki/Abraaj_Group",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Abraaj_Group"
     },
     {
      "text": "DFSAの制裁金3億1,460万米ドルは、同社の清算で回収できない可能性があると当局自身が認めた。",
@@ -133,7 +142,9 @@
     },
     {
      "text": "2022年1月にDFSAは元CEOに4億9,790万ディルハム（約1億3,560万米ドル）の制裁金を科した。",
-     "src": "https://en.wikipedia.org/wiki/Abraaj_Group"
+     "src": "https://en.wikipedia.org/wiki/Abraaj_Group",
+     "v": "primary",
+     "psrc": "https://dfsa.ae/news/financial-markets-tribunal-upheld-dfsas-actions-against-abraajs-founder-mr-arif-naqvi-including-usd-135-million-fine"
     }
    ],
    "lessons": [
@@ -180,7 +191,9 @@
     },
     {
      "text": "2025年度の利益は1億5,500万ランド、売上は88億ランドで前年から35.9%増。",
-     "src": "https://en.wikipedia.org/wiki/South_African_Airways"
+     "src": "https://en.wikipedia.org/wiki/South_African_Airways",
+     "v": "secondary",
+     "psrc": "https://businesstech.co.za/news/government/850149/saa-declares-r155-million-profit/"
     },
     {
      "text": "2020年5月時点で従業員4,708人が無給休暇に入った。",
@@ -204,7 +217,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/South_African_Airways"
    ],
-   "conflict": "運航再開日と政府の持分の記述に、同ページ内で段落により時期が前後する箇所がある（2021年6月の出資者選定と、のちの契約打ち切り）。"
+   "conflict": "運航再開日と政府の持分の記述に、同ページ内で段落により時期が前後する箇所がある（2021年6月の出資者選定と、のちの契約打ち切り）。 ／ 売上はプレスリリース88.38億ランド（前年比35.89%増）、年次報告書は92.66億ランド。会計検査院は意見不表明"
   },
   {
    "id": "mea5",
@@ -228,11 +241,15 @@
    "numbers": [
     {
      "text": "2015年7月、アラガンのジェネリック事業を405億米ドル（現金337.5億米ドル＋株式67.5億米ドル）で買う契約を結んだ。",
-     "src": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries"
+     "src": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries"
     },
     {
      "text": "2017年8月に配当を75%削減。同年12月に従業員の25%（1万4,000人超）の削減を発表した。",
-     "src": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries"
+     "src": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Teva_Pharmaceutical_Industries"
     },
     {
      "text": "2024年末の純債務は約145億米ドル、2025年は133億米ドル（会社の決算資料。検索の要約による）。",
@@ -281,12 +298,17 @@
    "after": "中東の整理を進め、フィンテック（モバイルマネー）の切り出しを検討する方向に事業を移した。",
    "numbers": [
     {
-     "text": "制裁金は52億米ドルから32億米ドルに減額され、最終的に3,300億ナイラ（17億米ドルとも報じられた）を3年で払う形になった。",
-     "src": "https://en.wikipedia.org/wiki/MTN_%245.2_billion_fine"
+     "text": "制裁金は52億米ドルから34億米ドルに減額され、最終的に3,300億ナイラ（17億米ドルとも報じられた）を3年で払う形になった。",
+     "src": "https://en.wikipedia.org/wiki/MTN_%245.2_billion_fine",
+     "v": "secondary",
+     "psrc": "https://qz.com/africa/564561/nigeria-has-reduced-its-record-mtn-fine-to-3-4-billion",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "中東の資産は2020年上半期のグループ利益の4%未満だった。",
-     "src": "https://en.wikipedia.org/wiki/MTN_Group"
+     "src": "https://en.wikipedia.org/wiki/MTN_Group",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/MTN_Group"
     },
     {
      "text": "2021年3月、CEOはモバイルマネー部門の価値を50〜60億米ドル以上と見積もった。",
@@ -311,7 +333,7 @@
     "https://en.wikipedia.org/wiki/MTN_%245.2_billion_fine",
     "https://en.wikipedia.org/wiki/MTN_Group"
    ],
-   "conflict": "最終的な制裁金の額が出典で食い違う。同ページ内に「3,000億ナイラ（1億米ドル未満）」と「3,300億ナイラ（17億米ドル）」の両方の記述がある。"
+   "conflict": "最終的な制裁金の額が出典で食い違う。同ページ内に「3,000億ナイラ（1億米ドル未満）」と「3,300億ナイラ（17億米ドル）」の両方の記述がある。 ／ 3,300億ナイラは約16.7億ドルの報道。「3年で」は未確認"
   },
   {
    "id": "mea7",
@@ -339,7 +361,9 @@
     },
     {
      "text": "製油所は当初約90億米ドルの費用で2016年に稼働予定だったが、2023年5月に落成、2024年1月に稼働した。",
-     "src": "https://en.wikipedia.org/wiki/Dangote_Refinery"
+     "src": "https://en.wikipedia.org/wiki/Dangote_Refinery",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Dangote_Refinery"
     },
     {
      "text": "2022年7月、完成のために1,870億ナイラ（約4億4,200万米ドル）を借り入れた。",
@@ -388,7 +412,9 @@
    "numbers": [
     {
      "text": "2006年3月にP&Oを39億ポンドで買収した。米下院は2006年3月16日に買収を阻む法案を賛成348・反対71で可決した。",
-     "src": "https://en.wikipedia.org/wiki/DP_World"
+     "src": "https://en.wikipedia.org/wiki/DP_World",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/DP_World"
     },
     {
      "text": "2007年11月の上場は株式20%、調達額49.6億米ドルで、中東最大のIPOとなった。",
@@ -396,7 +422,9 @@
     },
     {
      "text": "世界の取扱量は約7,000万個、約70,000隻の船が利用し、世界の約10%を占める。",
-     "src": "https://en.wikipedia.org/wiki/DP_World"
+     "src": "https://en.wikipedia.org/wiki/DP_World",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/DP_World"
     }
    ],
    "lessons": [
@@ -440,11 +468,16 @@
    "numbers": [
     {
      "text": "2015年の売上は2億3,400万米ドル（前年比265%増）。2016年に評価額が10億米ドルを超えた。",
-     "src": "https://en.wikipedia.org/wiki/Jumia"
+     "src": "https://en.wikipedia.org/wiki/Jumia",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Jumia"
     },
     {
-     "text": "2019年4月の上場で純額1億9,600万米ドルを調達。公開価格14.50ドルが約50ドルまで上昇した後、年末に5ドル未満となった。",
-     "src": "https://en.wikipedia.org/wiki/Jumia"
+     "text": "2019年4月の上場で1億9,600万ドルを調達（1,350万ADS×14.50ドル）。公開価格14.50ドルが約50ドルまで上昇した後、年末に5ドル未満となった。",
+     "src": "https://en.wikipedia.org/wiki/Jumia",
+     "v": "secondary",
+     "psrc": "https://www.renaissancecapital.com/IPO-Center/News/62633/Jumia-prices-IPO-at-$14.50-within-the-range",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2012年創業時にロケット・インターネットとMTN、ミリコムが支援し、2020年にロケット・インターネットとMTNは持分を売却した。",
@@ -468,7 +501,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Jumia"
    ],
-   "conflict": "2019年の空売り調査会社による「証券詐欺」との主張は、同ページに記載があるが、引受幹事の反論報告も併記されており、本事例では扱っていない。"
+   "conflict": "2019年の空売り調査会社による「証券詐欺」との主張は、同ページに記載があるが、引受幹事の反論報告も併記されており、本事例では扱っていない。 ／ 2015年の売上2.34億ドル（265%増）はWikipediaの記述。WEFは2015年の最初の9か月の数字とし、GSMA・Fortuneは通年の純売上1.5億ドルとする"
   },
   {
    "id": "mea10",
@@ -496,11 +529,15 @@
     },
     {
      "text": "2017年のインテルによる買収額は153億米ドル。当時、イスラエルのテック企業として過去最大の買収だった。",
-     "src": "https://en.wikipedia.org/wiki/Mobileye"
+     "src": "https://en.wikipedia.org/wiki/Mobileye",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Mobileye"
     },
     {
      "text": "2022年10月の再上場で41百万株・8億6,100万米ドルを調達、評価額は約170億米ドルでインテルの買収額を上回った。",
-     "src": "https://en.wikipedia.org/wiki/Mobileye"
+     "src": "https://en.wikipedia.org/wiki/Mobileye",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Mobileye"
     }
    ],
    "lessons": [
@@ -519,7 +556,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Mobileye"
    ],
-   "conflict": "同ページの「27社超」は現時点の記述で、採用台数・車種の最新値は取っていない。"
+   "conflict": "同ページの「27社超」は現時点の記述で、採用台数・車種の最新値は取っていない。 ／ Bloombergは評価額を約167億ドルと報道（約170億と近い）"
   },
   {
    "id": "mea11",
@@ -544,7 +581,9 @@
    "numbers": [
     {
      "text": "買収額は31億米ドル（現金14億米ドル、転換社債17億米ドル）。中東でイスラエル以外初のユニコーンと位置づけられる。",
-     "src": "https://en.wikipedia.org/wiki/Careem"
+     "src": "https://en.wikipedia.org/wiki/Careem",
+     "v": "primary",
+     "psrc": "https://www.uber.com/newsroom/uber-careem/"
     },
     {
      "text": "2023年12月、e&がスーパーアプリ事業の過半を4億米ドルで取得。配車事業はウーバーが引き続き所有。",
@@ -552,7 +591,9 @@
     },
     {
      "text": "2020年5月に536人（従業員の31%）を削減。2023年2月にカタールから、2025年7月にパキスタンの配車から撤退。",
-     "src": "https://en.wikipedia.org/wiki/Careem"
+     "src": "https://en.wikipedia.org/wiki/Careem",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Careem"
     }
    ],
    "lessons": [
@@ -592,7 +633,7 @@
     "2020年にサビハ・ギョクチェン空港の国際線を子会社アナドルジェットに移す方針を示した。",
     "2022年に貨物の拠点を新イスタンブール空港に移した。"
    ],
-   "after": "2017年は売上が約35%増え、黒字に戻った。2023年にアナドルジェットの分社化を決めた。",
+   "after": "2017年は売上が約35%（リラ建て）増え、黒字に戻った。2023年にアナドルジェットの分社化を決めた。",
    "numbers": [
     {
      "text": "2016年上半期の損失は19億トルコリラ（6億4,440万米ドル）。第2四半期の赤字は1億9,800万ユーロ。",
@@ -600,11 +641,16 @@
     },
     {
      "text": "アフリカの就航都市は2011年の14から2017年に52へ。",
-     "src": "https://en.wikipedia.org/wiki/Turkish_Airlines"
+     "src": "https://en.wikipedia.org/wiki/Turkish_Airlines",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Turkish_Airlines"
     },
     {
-     "text": "2017年の売上は前年から約35%増え、黒字に復帰した。",
-     "src": "https://en.wikipedia.org/wiki/Turkish_Airlines"
+     "text": "2017年の売上は前年から約35%（リラ建て）増え、黒字に復帰した。",
+     "src": "https://en.wikipedia.org/wiki/Turkish_Airlines",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Turkish_Airlines",
+     "vnote": "照合して数字・書き方を直した"
     }
    ],
    "lessons": [
@@ -624,7 +670,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Turkish_Airlines"
    ],
-   "conflict": "2017年の黒字化の金額は同ページに数値がなく、売上の増加率（約35%）のみ使っている。"
+   "conflict": "2017年の黒字化の金額は同ページに数値がなく、売上の増加率（約35%）のみ使っている。 ／ 会社の米ドル建て資料では売上10,958対9,792（百万ドル、約11.9%増）。約35%はリラ建て（報道）"
   }
  ]
 }

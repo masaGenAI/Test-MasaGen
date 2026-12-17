@@ -10,6 +10,13 @@ const TN_PAT = Object.fromEntries(TURNING.patterns.map((p) => [p.id, p]));
 const TN_JP = (c) => c.region === "日本";
 // パターンの画面から事例の画面へ「このパターンで絞る／この事例を開く」を渡す（タブを替えると部品が作り直されるので、ここに置く）
 let tnFocus = null;
+// 数字ごとの照合の結果（data/consulting/turning/verify.py が付ける）：[表示, 色, 説明]
+const TN_V = {
+  primary_page: ["一次資料の本文で照合", C.green, "会社・当局の資料の本文を開いて、同じ数字を確かめた"],
+  primary: ["一次資料で照合（要約）", C.teal, "会社・当局の資料に同じ数字があることを、検索結果の要約で確かめた（本文は開けていない）"],
+  secondary: ["二次資料で照合", C.blue, "一次資料は見つからず、報道・百科事典で確かめた"],
+  unconfirmed: ["再確認できず", C.amber, "探し直しても支える資料が見つからなかった。使う前に出典を開いて確かめる"],
+};
 const tnDecade = (y) => `${Math.floor(y / 10) * 10}年代`;
 const tnHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } };
 
@@ -51,7 +58,14 @@ function TnCaseBody({ c, onPattern, hideAfter }) {
         <div style={{ margin: "8px 0" }}>
           {prH("数字で見る")}
           <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
-            {c.numbers.map((n, i) => <li key={i} style={{ fontSize: 12.8, lineHeight: 1.7, padding: "3px 0", borderTop: i ? `1px dashed ${C.line}` : "none" }}>{n.text} <a href={n.src} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11, color: C.blue }}>［{tnHost(n.src)}］</a></li>)}
+            {c.numbers.map((n, i) => { const v = TN_V[n.v]; return (
+              <li key={i} style={{ fontSize: 12.8, lineHeight: 1.7, padding: "3px 0", borderTop: i ? `1px dashed ${C.line}` : "none" }}>
+                {n.text} <a href={n.src} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11, color: C.blue }}>［{tnHost(n.src)}］</a>
+                {v ? <span title={v[2]} style={{ fontSize: 10.5, fontWeight: 800, color: v[1], border: `1px solid ${v[1]}`, borderRadius: 6, padding: "0 5px", marginLeft: 6, whiteSpace: "nowrap" }}>{v[0]}</span> : null}
+                {n.psrc && n.psrc !== n.src ? <a href={n.psrc} target="_blank" rel="noopener noreferrer" style={{ fontSize: 11, color: C.blue, marginLeft: 5 }}>［{tnHost(n.psrc)}］</a> : null}
+                {n.vnote ? <span style={{ display: "block", fontSize: 11.5, color: C.sub }}>{n.vnote}</span> : null}
+              </li>
+            ); })}
           </ul>
         </div>
       ) : null}
@@ -159,7 +173,7 @@ function TurningTab({ lang, go }) {
           {list.map((c) => <TnCard key={c.id} c={c} open={!!open[c.id]} onToggle={() => setOpen((o) => ({ ...o, [c.id]: !o[c.id] }))} read={!!read[c.id]} onRead={() => toggleRead(c.id)} onPattern={onPattern} />)}
           {!list.length ? <div style={{ fontSize: 13, color: C.sub, padding: 20, textAlign: "center" }}>条件に合う事例がありません。</div> : null}
           <div style={{ fontSize: 11.5, color: C.sub, lineHeight: 1.7, marginTop: 14 }}>
-            事実・数字は出典に書かれている範囲だけを載せた（「本文で確認」は出典の本文を開いて確かめたもの、「検索結果で確認」は検索結果の要約で確かめたもの）。教訓と問いは、事例の事実から引き出した筆者の見立て。数字は時点つきで読み、使う前に出典を開き直すこと。
+            事実・数字は出典に書かれている範囲だけを載せた（「本文で確認」は出典の本文を開いて確かめたもの、「検索結果で確認」は検索結果の要約で確かめたもの）。主な数字は別の担当が確かめ直し、数字の横に印を付けた（一次資料の本文で照合／一次資料で照合（要約）／二次資料で照合／再確認できず）。印のない数字は確かめ直していない。教訓と問いは、事例の事実から引き出した筆者の見立て。数字は時点つきで読み、使う前に出典を開き直すこと。
           </div>
         </div>
       )}

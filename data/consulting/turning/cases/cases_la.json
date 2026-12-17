@@ -22,8 +22,11 @@
    "after": "現在の子会社として記載されるエイボンは中南米のみで、買収で広げた範囲を数年で縮めている。",
    "numbers": [
     {
-     "text": "エイボン買収完了後の2020年の売上高は369億レアル、純利益は3億9,950万レアル（前年から減少と表示）。グループは73か国に展開",
-     "src": "https://en.wikipedia.org/wiki/Natura"
+     "text": "エイボン買収完了後の2020年の売上高は369億レアル。グループは73か国に展開",
+     "src": "https://en.wikipedia.org/wiki/Natura",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Natura_%26Co",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2018年時点のコンサルタント（販売員）は世界で660万人超",
@@ -56,7 +59,7 @@
     "https://en.wikipedia.org/wiki/Natura",
     "https://en.wikipedia.org/wiki/Avon_Products"
    ],
-   "conflict": "Wikipediaの2017年の数字（総売上99億レアル）と2020年の数字（369億レアル）は、エイボンの連結後で基準が異なるため単純に比べられない。買収の対価・売却後の経営への影響は、本文では確かめていない。"
+   "conflict": "Wikipediaの2017年の数字（総売上99億レアル）と2020年の数字（369億レアル）は、エイボンの連結後で基準が異なるため単純に比べられない。買収の対価・売却後の経営への影響は、本文では確かめていない。 ／ Wikipediaの純利益3億9,950万レアルは、年次報告書では調整後EBITDAの横に出る数字との指摘。検索の要約では連結純損失が約6.64億レアル。一次資料（SEC提出の20-F）は使えないため純利益は未確認として文から外した"
   },
   {
    "id": "la2",
@@ -84,11 +87,15 @@
     },
     {
      "text": "2014年から2016年2月までに、連邦検察が179人に対し37件の刑事告発をした",
-     "src": "https://en.wikipedia.org/wiki/Petrobras"
+     "src": "https://en.wikipedia.org/wiki/Petrobras",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Operation_Car_Wash"
     },
     {
      "text": "ペトロブラスが支払った罰金は、ブラジル政府へ6億8,260万ドル、米司法省へ8,530万ドル、米証券取引委員会へ8,530万ドル",
-     "src": "https://en.wikipedia.org/wiki/Operation_Car_Wash"
+     "src": "https://en.wikipedia.org/wiki/Operation_Car_Wash",
+     "v": "primary",
+     "psrc": "https://www.justice.gov/opa/pr/petr-leo-brasileiro-sa-petrobras-agrees-pay-more-850-million-fcpa-violations"
     },
     {
      "text": "2018年1月に米集団訴訟で29.5億ドル、同年9月に8億5,320万ドルで和解",
@@ -136,11 +143,15 @@
    "numbers": [
     {
      "text": "2019年1月28日、株価が24%下落し、時価総額が713億レアル（190億ドル）減った。ブラジル株式市場の1日の損失として過去最大",
-     "src": "https://en.wikipedia.org/wiki/Brumadinho_dam_disaster"
+     "src": "https://en.wikipedia.org/wiki/Brumadinho_dam_disaster",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Brumadinho_dam_disaster"
     },
     {
      "text": "ブルマジーニョの決壊による死者は270人",
-     "src": "https://en.wikipedia.org/wiki/Vale_(mining_company)"
+     "src": "https://en.wikipedia.org/wiki/Vale_(mining_company)",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Brumadinho_dam_disaster"
     },
     {
      "text": "2021年に被害者へ70億ドルを支払うことで合意（この数字は事案の一部にあたる可能性があり、全体の賠償額ではない）",
@@ -193,7 +204,9 @@
    "numbers": [
     {
      "text": "2023年1月に発表された会計上の不整合は200億レアル（38.8億ドル）",
-     "src": "https://en.wikipedia.org/wiki/Lojas_Americanas"
+     "src": "https://en.wikipedia.org/wiki/Lojas_Americanas",
+     "v": "secondary",
+     "psrc": "https://www.cnnbrasil.com.br/economia/macroeconomia/fato-relevante-americanas-11-jan-23/"
     },
     {
      "text": "2025年3月に、元CEOを含む元経営幹部が詐欺で起訴された。他に12人も起訴対象",
@@ -234,13 +247,16 @@
     "2017年にデジタル口座「NuConta」とポイント制度を始めた。",
     "2019年にメキシコ、2020年にコロンビアへ出た（初の海外展開は2019年5月のメキシコ）。",
     "2020年に投資ブローカーのイージーインベストを買収した。",
-    "2021年12月に上場し、評価額は450億ドルになった。"
+    "2021年12月に上場し、評価額は約415億ドルになった。"
    ],
    "after": "2025年の売上は160億ドル、ブラジル・メキシコ・コロンビアで1億4,300万人の顧客（2026年9月時点）を持つ中南米最大のフィンテック銀行になった。",
    "numbers": [
     {
-     "text": "2021年12月の上場時の評価額は450億ドル",
-     "src": "https://en.wikipedia.org/wiki/Nubank"
+     "text": "2021年12月の上場時の評価額は約415億ドル",
+     "src": "https://en.wikipedia.org/wiki/Nubank",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Nubank",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2018年にユニコーン（評価額10億ドル）。同年10月にテンセントが1.8億ドルで少数株主に",
@@ -268,7 +284,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Nubank"
    ],
-   "conflict": "「顧客数1億4,300万人（2026年9月）」は本文の記述のまま。出典の更新時点と今日（2026年12月）の差は確かめていない。大手銀行側の対応は本文には出てこない。"
+   "conflict": "「顧客数1億4,300万人（2026年9月）」は本文の記述のまま。出典の更新時点と今日（2026年12月）の差は確かめていない。大手銀行側の対応は本文には出てこない。 ／ 450億ドルは価格レンジ上限時の見込みと思われる。公開価格9ドルで約415億ドル（会社の発表は約410億、希薄化後で約440億）"
   },
   {
    "id": "la6",
@@ -293,11 +309,15 @@
    "numbers": [
     {
      "text": "店舗数は21,706（情報ボックス）、従業員14万人超",
-     "src": "https://en.wikipedia.org/wiki/OXXO"
+     "src": "https://en.wikipedia.org/wiki/OXXO",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/OXXO"
     },
     {
      "text": "2024年8月にDelek USの249店を3.85億ドルで取得すると発表、同年10月に完了",
-     "src": "https://en.wikipedia.org/wiki/OXXO"
+     "src": "https://en.wikipedia.org/wiki/OXXO",
+     "v": "primary",
+     "psrc": "https://www.businesswire.com/news/home/20241001046143/en"
     },
     {
      "text": "2014年の米国進出の計画は「10年で最大900店」だったが、実際は2店で、うち1店は閉店",
@@ -337,7 +357,7 @@
    "before": "1992年のスペイン2社の買収以降、各国で買収を重ねて世界3位（1996年）、さらにサウスダウン買収で北米最大のセメント会社になった。",
    "trigger": "2007年に豪州のリンカー社を142億ドルで買収することを決めた直後、米司法省が反トラスト訴訟を起こし、40超の工場の売却を迫られた。2008年にはベネズエラ政府が国内のセメント産業を国有化し、メキシコペソの下落とデリバティブの問題も重なった。",
    "moves": [
-    "2009年6月に豪州の事業をホルシムへ売却した（22億豪ドル、17.5億ドル）。",
+    "2009年6月に豪州の事業をホルシムへ売却した（20.2億豪ドル、約17億ドル）。",
     "売却の収入で、リンカー買収もあって膨らんだ約140億ドルの負債の返済・借り換えを進めた。",
     "2016年にリンカーのパイプ事業をクイックリートへ売却した。"
    ],
@@ -348,8 +368,11 @@
      "src": "https://en.wikipedia.org/wiki/Cemex"
     },
     {
-     "text": "2009年6月にオーストラリアの事業をホルシムへ22億豪ドル（17.5億ドル）で売却し、約140億ドルの負債の借り換えを助けた",
-     "src": "https://en.wikipedia.org/wiki/Cemex"
+     "text": "2009年6月にオーストラリアの事業をホルシムへ20.2億豪ドル（約17億ドル）で売却し、約140億ドルの負債の借り換えを助けた",
+     "src": "https://en.wikipedia.org/wiki/Cemex",
+     "v": "secondary",
+     "psrc": "https://www.irishtimes.com/news/holcim-to-buy-cemex-australia-for-a-2-02bn-1.841946",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2011年12月にベネズエラ事業の補償として6億ドルを受け、1.54億ドルの債務が消えた",
@@ -377,7 +400,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Cemex"
    ],
-   "conflict": "本文には「2018年2月に、2016年通期の最高益7.5億ドルを報告」とあり、年の表記が合わない。負債「約140億ドル」は本文の数字のまま。ペソ下落・デリバティブの損失額は本文にない。"
+   "conflict": "本文には「2018年2月に、2016年通期の最高益7.5億ドルを報告」とあり、年の表記が合わない。負債「約140億ドル」は本文の数字のまま。ペソ下落・デリバティブの損失額は本文にない。 ／ ドル換算は報道で約16.1億〜17億ドルと幅がある"
   },
   {
    "id": "la8",
@@ -401,12 +424,17 @@
    "after": "2024年の売上は130.34億ドル、営業利益16.60億ドル、純利益9.77億ドル。保有機材は368機で、166の就航地を持つ。",
    "numbers": [
     {
-     "text": "2024年の売上130.34億ドル、営業利益16.60億ドル、純利益9.77億ドル",
-     "src": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group"
+     "text": "2024年の売上130.34億ドル、調整後営業利益16.60億ドル、純利益9.77億ドル",
+     "src": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group",
+     "v": "primary",
+     "psrc": "https://s205.q4cdn.com/986550758/files/doc_news/Pdfs/LATAM-Airlines-Group-4Q2024-Resultados-ENG.pdf",
+     "vnote": "照合して数字・書き方を直した"
     },
     {
      "text": "2020年6月9日にニューヨーク証券取引所から上場廃止、同月12日にOTCのピンクシートへ",
-     "src": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group"
+     "src": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group"
     },
     {
      "text": "再生手続きは2022年に終了、2024年7月24日にNYSEへ再上場",
@@ -455,7 +483,9 @@
    "numbers": [
     {
      "text": "2019年末の累積債務は73億ドル",
-     "src": "https://en.wikipedia.org/wiki/Avianca"
+     "src": "https://en.wikipedia.org/wiki/Avianca",
+     "v": "secondary",
+     "psrc": "https://www.aljazeera.com/ajimpact/coronavirus-clips-wings-world-oldest-airline-200511025552746.html"
     },
     {
      "text": "運航停止の期間に、売上の80%が止まった",
@@ -463,7 +493,9 @@
     },
     {
      "text": "2020年5月10日に持株会社と関連23社が連邦破産法第11条を申請、2021年12月1日に手続きを終えた",
-     "src": "https://en.wikipedia.org/wiki/Avianca"
+     "src": "https://en.wikipedia.org/wiki/Avianca",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Avianca_Holdings"
     }
    ],
    "lessons": [
@@ -482,7 +514,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Avianca"
    ],
-   "conflict": "再生手続き後の債務削減額や新しい株主構成は本文では確かめていない。バイバとの合併の却下は「承認されなかった」という記述にとどまり、その後の経緯は読んでいない。"
+   "conflict": "再生手続き後の債務削減額や新しい株主構成は本文では確かめていない。バイバとの合併の却下は「承認されなかった」という記述にとどまり、その後の経緯は読んでいない。 ／ 報道により担保付き債務約53億ドル・負債最大100億ドルなど指標が異なる"
   },
   {
    "id": "la10",
@@ -507,7 +539,9 @@
    "numbers": [
     {
      "text": "2017年の売上は146億ドル、純利益は8.289億ドル、従業員113,378人",
-     "src": "https://en.wikipedia.org/wiki/Falabella_(company)"
+     "src": "https://en.wikipedia.org/wiki/Falabella_(company)",
+     "v": "secondary",
+     "psrc": "https://www.modaes.com/empresas/falabella-cara-y-cruz-en-2017-gana-un-16-menos-pero-supera-los-15000-millones-de-dolares-en-ventas"
     },
     {
      "text": "店舗は491店、モール42。内訳は百貨店111・ホームセンター251・スーパー129",
@@ -535,7 +569,7 @@
    "src": [
     "https://en.wikipedia.org/wiki/Falabella_(company)"
    ],
-   "conflict": "本文は出典の不足が指摘されたページ（2019年10月付）で、年表は会社の公開資料ベース。売上は2017年の数字で、最新の業績は確かめていない。転換の中心の年は2003年（ソディマックとの合併）としたが、1980〜1998年の積み上げの全体を指す事例である。"
+   "conflict": "本文は出典の不足が指摘されたページ（2019年10月付）で、年表は会社の公開資料ベース。売上は2017年の数字で、最新の業績は確かめていない。転換の中心の年は2003年（ソディマックとの合併）としたが、1980〜1998年の積み上げの全体を指す事例である。 ／ 純利益8.29億ドルは一致。売上146億ドルは報道が「15,000百万ドル超」とも書き、為替で幅が出る。従業員数・店舗数は未確認"
   },
   {
    "id": "la11",
@@ -560,7 +594,9 @@
    "numbers": [
     {
      "text": "2019年4月のソフトバンクの投資は10億ドル、評価額35億ドル",
-     "src": "https://en.wikipedia.org/wiki/Rappi"
+     "src": "https://en.wikipedia.org/wiki/Rappi",
+     "v": "secondary",
+     "psrc": "https://en.wikipedia.org/wiki/Rappi"
     },
     {
      "text": "2021年の評価額は52億ドル（シリーズG、5億ドル調達）",
@@ -621,7 +657,9 @@
     },
     {
      "text": "政府は最終的にレプソルへ50億ドルの補償を払うとした",
-     "src": "https://en.wikipedia.org/wiki/YPF"
+     "src": "https://en.wikipedia.org/wiki/YPF",
+     "v": "primary",
+     "psrc": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/sala-de-prensa/documentos-sala-de-prensa/HR_agreement_YPF25022014_tcm14-28134.pdf"
     }
    ],
    "lessons": [

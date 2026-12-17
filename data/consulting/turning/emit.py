@@ -5,6 +5,7 @@ usage:
 - 入力：patterns.json（型5・地域・共通パターン16の説明。書き下ろし）、cases/*.json（{"cases":[...]}。出典で確かめた事例）、component.jsx（画面）
 - 出力：nova-app/src/parts/30-consulting/028-TURNING.jsx（ConsultingHubModule の中に入る。手で直さない）
 - 事例の形・値（型・地域・パターンが一覧の値か、出典の URL、id の重複、同じ会社の同じ年の重複、簡体字・キリル文字）が合わないときは止める。
+- 数字ごとの照合の結果（v・psrc・vnote）は verify.py が付ける（一次資料で照合なら psrc が要る）。
 - 読んだ印は事例の id で保存する（consulting_turning_read_v1）。id を付け替えない。
 """
 import glob, json, os, re, shutil, sys
@@ -62,6 +63,11 @@ def check_case(c, where):
     need(isinstance(src, list) and src and all(url(u) for u in src), f"{w}: src（URL を1つ以上）")
     for n in c.get("numbers") or []:
         need(isinstance(n, dict) and s_(n.get("text")) and url(n.get("src")), f"{w}: numbers の text・src")
+        if isinstance(n, dict):
+            need(n.get("v") in (None, "primary_page", "primary", "secondary", "unconfirmed"), f"{w}: numbers の v「{n.get('v')}」")
+            need(n.get("psrc") is None or url(n.get("psrc")), f"{w}: numbers の psrc が URL でない")
+            need(n.get("v") not in ("primary_page", "primary") or url(n.get("psrc")), f"{w}: 一次資料で照合（v）なのに psrc が無い")
+            need(n.get("vnote") is None or s_(n.get("vnote")), f"{w}: numbers の vnote")
     need(c.get("conflict") is None or isinstance(c.get("conflict"), str), f"{w}: conflict は文字列")
     txt = json.dumps(c, ensure_ascii=False)
     oc = odd_chars(txt)
@@ -140,6 +146,8 @@ out = ["// @@nova-part 30-consulting/028-TURNING.jsx",
        comp.rstrip("\n"), ""]
 open(OUT, "w", encoding="utf-8").write("\n".join(out))
 from collections import Counter
+_nv = Counter(n.get("v") or "none" for c in cases for n in c.get("numbers", []))
+print("数字の照合：", dict(_nv))
 print("wrote", os.path.relpath(OUT, ROOT), os.path.getsize(OUT), "bytes · 事例", len(cases),
       "· 日本", sum(c["region"] == "日本" for c in cases), "· 型", dict(Counter(c["type"] for c in cases)),
       "· 本文で確認", sum(c["check"] == "page" for c in cases))
