@@ -56,13 +56,14 @@ function TabAidd() {
       <div key={x.id} className="aidd-row" style={{ borderTop: `1px solid ${C.line}` }}>
         <div style={{ fontSize: 11.5, color: C.muted }}>{x.date === "不明" ? (en ? "n.d." : "不明") : x.date}<div style={{ fontSize: 10, color: C.dim, marginTop: 2 }}>{x.id}</div></div>
         <div>
-          <a href={x.url} target="_blank" rel="noopener noreferrer" style={{ color: C.text, textDecoration: "none", fontWeight: 700, borderBottom: `1px solid ${C.line}` }}>{aiddPick(x, "title", en)} ↗</a>
+          <a href={x.url} target="_blank" rel="noopener noreferrer" title={x.dead ? (en ? `Link not found (HTTP 404, checked ${x.dead})` : `リンク切れ（404、${x.dead} 確認）`) : undefined} style={{ color: x.dead ? C.muted : C.text, textDecoration: x.dead ? "line-through" : "none", fontWeight: 700, borderBottom: `1px solid ${C.line}` }}>{aiddPick(x, "title", en)} ↗</a>
           <div style={{ fontSize: 11, color: C.dim, marginTop: 3 }}>{aiddPick(x, "pub", en)}{x.cc ? " · " + aiddPick(x, "cc", en) : ""}</div>
           <div>
             <AiddBadge col={C.gold}>{aiddL(M.themes[x.th], en)}</AiddBadge>
             <AiddBadge>{aiddL(M.forms[x.fm], en)}</AiddBadge>
             <AiddBadge>{aiddL(M.pubTypes[x.pt], en)}</AiddBadge>
             {x.drive ? <AiddBadge col={C.teal}>{en ? "Saved to Drive" : "Drive保存済"}</AiddBadge> : null}
+            {x.dead ? <AiddBadge col={C.wine}>{en ? `Broken link (404, checked ${x.dead})` : `リンク切れ（404・${x.dead} 確認）`}</AiddBadge> : null}
           </div>
         </div>
         <div>
