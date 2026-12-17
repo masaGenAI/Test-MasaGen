@@ -10,20 +10,24 @@
    "answer": "原型は東南アジアの魚の保存食。握りは江戸で19世紀初めに広まった（考案者は諸説）。",
    "facts": [
     {
-     "t": "寿司の原型であるなれ寿司は、淡水魚を保存するため東南アジアで生まれたとされる。",
-     "src": "Wikipedia 'Sushi'",
-     "url": "https://en.wikipedia.org/wiki/Sushi",
-     "tier": "C",
+     "t": "寿司の原型であるなれ寿司は、魚の保存食として東南アジアに起源をもつとされる。",
+     "src": "赤野裕文「寿司の変遷と酢の力」日本食生活学会誌 31(4)（抄録）",
+     "url": "https://www.jstage.jst.go.jp/article/jisdh/31/4/31_201/_article/-char/ja",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "originated in Southeast Asia, where it was made to preserve freshwater fish"
+       "Sushi has developed greatly in Japan from its origins in Southeast Asia.",
+       "fermented sushi went from being simply preserved fish to a dish"
       ],
-      "url": "https://en.wikipedia.org/wiki/Sushi",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/jisdh/31/4/31_201/_article/-char/ja",
+      "note": "学会誌の抄録は東南アジア起源と魚の保存食までを述べ、淡水魚・なれ寿司の語は本文にないため、淡水魚を外した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Sushi'",
+     "url_old": "https://en.wikipedia.org/wiki/Sushi",
+     "t_old": "寿司の原型であるなれ寿司は、淡水魚を保存するため東南アジアで生まれたとされる。"
     },
     {
      "t": "なれ寿司に似た食品への最初の言及は、4世紀とされる中国の辞書にある。",
@@ -150,7 +154,7 @@
      "visual": "アニメ調の寿司カウンターと手元、上に大きな「？」"
     },
     {
-     "line": "寿司の原型は、東南アジアで淡水魚を保存するために生まれた、なれ寿司だと考えられています。",
+     "line": "寿司の原型は、東南アジアにルーツがある、魚の保存食のなれ寿司だと考えられています。",
      "facts": [
       0,
       1
@@ -201,7 +205,7 @@
    ],
    "script_en": [
     {
-     "line": "Sushi's ancestor, narezushi, was a way to keep freshwater fish from spoiling, thought to have begun in Southeast Asia.",
+     "line": "Sushi's ancestor, narezushi, was a way to keep fish from spoiling, thought to have begun in Southeast Asia.",
      "facts": [
       0,
       1
@@ -244,7 +248,7 @@
     "1820年代か1830年代かの幅を、一次史料では確かめていない。",
     "日本語の事典（日本大百科全書など）は kotobank.jp が確認ページ（ボット確認）を返し開けなかった。"
    ],
-   "audit": "JA2行目：『ご飯に漬けて発酵』を削り、事実0の範囲（淡水魚の保存・東南アジア）に。EN1行目も同様に直した。"
+   "audit": "JA2行目：『ご飯に漬けて発酵』を削り、事実0の範囲（淡水魚の保存・東南アジア）に。EN1行目も同様に直した。 ／ 出典の確かめ直し：fact 0 を学会誌の抄録の範囲に合わせ、『淡水魚』を外した（日本語2行目・英語1行目）。"
   },
   {
    "id": "o002",
@@ -254,36 +258,43 @@
    "answer": "1872年の料理書に載り、国産カレー粉と固形ルウで家庭に広まった。",
    "facts": [
     {
-     "t": "カレーは1872年（明治5年）に日本の料理書に初めて載ったとされる。",
-     "src": "Wikipedia 'Japanese curry'",
-     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
-     "tier": "C",
+     "t": "1872年（明治5年）に、料理書『西洋料理指南』『西洋料理通』にカレーのレシピが紹介された。",
+     "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+     "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Curry first appeared in Japanese cookbooks in 1872"
+       "1872年には料理書「西洋料理指",
+       "西洋料理としてカレーレシピが紹介される"
       ],
-      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "note": "論文は1872年の2書にレシピが載ったと書くが『初めて』とは書かない。著者はエスビー食品の所属（業界の立場の記述である点に注意）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Japanese curry'",
+     "url_old": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "t_old": "カレーは1872年（明治5年）に日本の料理書に初めて載ったとされる。"
     },
     {
      "t": "1872年にカレーライスのレシピが日本の料理書に載り、1877年に東京の店がメニューに出した。",
-     "src": "NPR 'From India To North Korea, Via Japan'",
-     "url": "https://www.npr.org/sections/thesalt/2016/04/08/473376519/from-india-to-north-korea-via-japan-currys-global-journey",
-     "tier": "B",
+     "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+     "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "the first karē raisu recipe was published in a Japanese cookbook"
+       "西洋料理としてカレーレシピが紹介される",
+       "1877年東京風月堂にライスカレーが登場"
       ],
-      "url": "https://www.npr.org/sections/thesalt/2016/04/08/473376519/from-india-to-north-korea-via-japan-currys-global-journey",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "note": "1872年のレシピは論文も支える。1877年の店は論文では東京風月堂。著者はエスビー食品の所属（業界の立場の記述である点に注意）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "NPR 'From India To North Korea, Via Japan'",
+     "url_old": "https://www.npr.org/sections/thesalt/2016/04/08/473376519/from-india-to-north-korea-via-japan-currys-global-journey"
     },
     {
      "t": "カレーはイギリス海軍がカレー粉とともに伝えた可能性が最も高いとされる。",
@@ -302,23 +313,26 @@
      }
     },
     {
-     "t": "明治のあいだ、民間ではカレーは洋食店で食べる金持ちの料理と見られていた。",
-     "src": "Wikipedia 'Japanese curry'",
-     "url": "https://en.wikipedia.org/wiki/Japanese_curry",
-     "tier": "C",
+     "t": "明治のはじめのカレーは、もりそば1杯が1銭ほどの時代に1皿8銭で出された高級な西洋料理だった。",
+     "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+     "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "curry was still perceived in the private sector as a luxury cuisine for the wealthy"
+       "れた高級西洋料理であった"
       ],
-      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "note": "論文は『洋食店』『金持ち』ではなく、1877年に1皿8銭（もりそば約1銭）の高級西洋料理と書く。著者はエスビー食品の所属（業界の立場の記述である点に注意）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Japanese curry'",
+     "url_old": "https://en.wikipedia.org/wiki/Japanese_curry",
+     "t_old": "明治のあいだ、民間ではカレーは洋食店で食べる金持ちの料理と見られていた。"
     },
     {
-     "t": "1905年に国産のカレー粉が登場し、一般の人にも手が届く料理になった。",
+     "t": "国産カレー粉の誕生は、1905年とする説と、エスビー食品の創業者が1923年に初めて製造したとする論文の記述とがある。国産カレー粉の誕生でカレーは憧れの洋食から家庭料理に近づいた。",
      "src": "Wikipedia 'Japanese curry'",
      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
      "tier": "C",
@@ -331,10 +345,21 @@
       "url": "https://en.wikipedia.org/wiki/Japanese_curry",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "tier": "S",
+      "quote": [
+       "1923年に日本で初めての国産カレー粉製造",
+       "国産カレー粉の誕生により，カレーは憧れの洋食から家"
+      ],
+      "note": "論文は1923年を日本初の国産カレー粉とし、1905年（別資料の大和屋説）と食い違う。1905年説は公的・学術の本文で確かめられていない。著者はエスビー食品の所属（業界の立場の記述である点に注意）。"
+     },
+     "t_old": "1905年に国産のカレー粉が登場し、一般の人にも手が届く料理になった。"
     },
     {
-     "t": "インスタントカレールウは、粉末が1945年、固形（ブロック）が1950年に初めて売られた。固形ルウの登場で、カレーは家庭で手軽に作れる料理として日本中に広まったと書かれている。",
+     "t": "即席のカレールウが売り出された時期は、Wikipedia は粉末が1945年・固形が1950年、日本調理科学会誌の論文は国内初の即席カレー（固形やフレーク状のルウ）が1950年代半ばとする。論文は、即席カレーがカレーライスを家庭に浸透させる大きな役割を担ったと書く。",
      "src": "Wikipedia 'Japanese curry'",
      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
      "tier": "C",
@@ -350,6 +375,15 @@
       "url": "https://en.wikipedia.org/wiki/Japanese_curry",
       "note": "本文の次の文（Bell Shokuhin の固形ルウで家庭料理として広まった）まで含めて確認。台本の『家で作る料理に』を支えるため t_fixed に取り込んだ。",
       "date": "2026-12-18"
+     },
+     "also": {
+      "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "tier": "S",
+      "quote": [
+       "1950年代半ばになると，国内初の即席カレー"
+      ],
+      "note": "事実の文は粉末1945年・固形1950年とするが、論文は国内初の即席カレーを1950年代半ばとし、1950年にはカレー粉が発売されたと書く。著者はエスビー食品の所属（業界の立場の記述である点に注意）。"
      }
     },
     {
@@ -369,7 +403,7 @@
      }
     },
     {
-     "t": "1877年には、東京の洋食店 精養軒のメニューにカレーが載っていた。",
+     "t": "1877年にカレーをメニューに載せた東京の店は、Wikipedia は精養軒、日本調理科学会誌の論文は東京風月堂（ライスカレー）とする。",
      "src": "Wikipedia 'Japanese curry'",
      "url": "https://en.wikipedia.org/wiki/Japanese_curry",
      "tier": "C",
@@ -382,12 +416,25 @@
       "url": "https://en.wikipedia.org/wiki/Japanese_curry",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)",
+      "url": "https://www.jstage.jst.go.jp/article/cookeryscience/56/6/56_293/_pdf/-char/ja",
+      "tier": "S",
+      "quote": [
+       "1877年東京風月堂にライスカレーが登場"
+      ],
+      "note": "事実の文は精養軒だが、論文は1877年の店を東京風月堂とする。"
+     },
+     "t_old": "1877年には、東京の洋食店 精養軒のメニューにカレーが載っていた。"
     }
    ],
    "disputed": [
     "海軍が広めた説に対し、Wikipedia 'Japanese curry' は軍の研究者の高森直史氏が、海軍で一般的になったのは1920年代で、軍から民間ではなく民間から軍へ入ったと述べると紹介している。",
-    "導入の経路はイギリス海軍のほか、陸軍士官学校の食堂の献立（1873年）にもカレーライスがあったと同記事が書く。"
+    "導入の経路はイギリス海軍のほか、陸軍士官学校の食堂の献立（1873年）にもカレーライスがあったと同記事が書く。",
+    "事実5は出典で説明が分かれる：論文は1923年を日本初の国産カレー粉とし、1905年（別資料の大和屋説）と食い違う。1905年説は公的・学術の本文で確かめられていない。著者はエスビー食品の所属（業界の立場の記述である点に注意）。（遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)）",
+    "事実6は出典で説明が分かれる：事実の文は粉末1945年・固形1950年とするが、論文は国内初の即席カレーを1950年代半ばとし、1950年にはカレー粉が発売されたと書く。著者はエスビー食品の所属（業界の立場の記述である点に注意）。（遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)）",
+    "事実8は出典で説明が分かれる：事実の文は精養軒だが、論文は1877年の店を東京風月堂とする。（遠藤由美「国産カレー粉誕生からの100年と広がる活用方法」日本調理科学会誌 56(6)）"
    ],
    "script_ja": [
     {
@@ -397,7 +444,7 @@
      "visual": "湯気の立つカレー皿と食卓のアニメ"
     },
     {
-     "line": "日本の料理書に初めて載ったのは、1872年。明治のはじめです。",
+     "line": "日本の料理書にカレーのレシピが載ったのは、1872年。明治のはじめです。",
      "facts": [
       0,
       1
@@ -414,7 +461,7 @@
      "visual": "船と地図、インドから日本への矢印"
     },
     {
-     "line": "当時は洋食店で食べる、お金持ちの料理でした。",
+     "line": "当時は、もりそば1杯1銭ほどの時代に、1皿8銭の高級な西洋料理でした。",
      "facts": [
       3
      ],
@@ -422,7 +469,7 @@
      "visual": "レトロな洋食店の窓越しの様子"
     },
     {
-     "line": "変わったのは1905年。国産のカレー粉が登場して、手が届く料理になります。",
+     "line": "国産のカレー粉が登場し、カレーは憧れの洋食から家庭料理に近づきます。1905年説と1923年説があります。",
      "facts": [
       4
      ],
@@ -430,7 +477,7 @@
      "visual": "缶入りカレー粉と年表"
     },
     {
-     "line": "固形のルウが登場したのは1950年。カレーは家で手軽に作れる料理になっていきました。",
+     "line": "即席のカレールウが登場したのは、1950年代。カレーは家で手軽に作れる料理になっていきました。",
      "facts": [
       5
      ],
@@ -455,7 +502,7 @@
      "telop": "Curry rice, from abroad"
     },
     {
-     "line": "The first recipes appear in Japanese cookbooks in 1872. It was likely brought by the British Royal Navy, though the route is debated.",
+     "line": "Curry recipes appear in Japanese cookbooks in 1872. It was likely brought by the British Royal Navy, though the route is debated.",
      "facts": [
       0,
       1,
@@ -464,14 +511,14 @@
      "telop": "First recipes: 1872"
     },
     {
-     "line": "At first it was a luxury eaten in Western-style restaurants.",
+     "line": "At first it was an expensive Western dish: eight sen a plate, when a bowl of soba cost about one.",
      "facts": [
       3
      ],
      "telop": "At first: a luxury"
     },
     {
-     "line": "Domestic curry powder arrived in 1905. Block-shaped instant roux followed around 1950, so anyone could cook it at home.",
+     "line": "Domestic curry powder arrived in the early twentieth century, dated 1905 or 1923. Instant roux followed in the 1950s, so anyone could cook it at home.",
      "facts": [
       4,
       5
@@ -492,7 +539,7 @@
     "ルウの発売年（1945年・1950年）は Wikipedia のみで、独立した出典で確かめていない。",
     "日本語の事典と農水省などの資料は開けなかった。"
    ],
-   "audit": "JA3行目：『陸軍の食堂にあった記録』は事実リストの外なので削り、『可能性が最も高い』『はっきり決まっていない』にした。JA6行目：『決め手』を削り、事実5（t_fixed）の範囲に。EN1行目：『India by way of Britain』『miso soup』を削り、事実2の範囲に。"
+   "audit": "JA3行目：『陸軍の食堂にあった記録』は事実リストの外なので削り、『可能性が最も高い』『はっきり決まっていない』にした。JA6行目：『決め手』を削り、事実5（t_fixed）の範囲に。EN1行目：『India by way of Britain』『miso soup』を削り、事実2の範囲に。 ／ 出典の確かめ直し：fact 0（初めて→載った）、3（洋食店・金持ち→1皿8銭の高級西洋料理）、4（1905年→1905年説と1923年説）、5（固形1950年→即席ルウ1950年代半ば）を直し、日本語2・4・5・6行目と英語2〜4行目を合わせた。"
   },
   {
    "id": "o003",
@@ -518,52 +565,63 @@
      }
     },
     {
-     "t": "ラーメンの祖先にあたる料理は、1880年代から日本の中国人社会にあった。",
-     "src": "Wikipedia 'Ramen'",
-     "url": "https://en.wikipedia.org/wiki/Ramen",
-     "tier": "C",
+     "t": "ラーメンの祖先にあたる「柳麺・拉麺」は、明治に入り、1871年の日清修好条約のあと中国人居留地で定着した。",
+     "src": "『国際情報研究』15(1)（日本国際情報学会誌）「変化するラーメン像」2018",
+     "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "dishes ancestral to ramen already existed in Japan within the Chinese community since the 1880s"
+       "一つとして料理が持ち込まれ「柳麺・拉麺」",
+       "居留地において定着した"
       ],
-      "url": "https://en.wikipedia.org/wiki/Ramen",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+      "note": "論文は『1880年代』とは書かず、1871年以降の居留地での定着と、1889年以降の南京そばの屋台を述べる。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Ramen'",
+     "url_old": "https://en.wikipedia.org/wiki/Ramen",
+     "t_old": "ラーメンの祖先にあたる料理は、1880年代から日本の中国人社会にあった。"
     },
     {
      "t": "日本人はこうした中国式の麺料理を、まとめて南京そばと呼んだ。",
-     "src": "Wikipedia 'Ramen'",
-     "url": "https://en.wikipedia.org/wiki/Ramen",
-     "tier": "C",
+     "src": "『国際情報研究』15(1)（日本国際情報学会誌）「変化するラーメン像」2018",
+     "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "collectively referred to as Nankin soba"
+       "作るこの麺を明朝の首都・南京にちなんで",
+       "当初の南京そばに具材のトッピング"
       ],
-      "url": "https://en.wikipedia.org/wiki/Ramen",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+      "note": "日本人が中国人料理人の麺を南京そばと名付けたことを論文が支える。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Ramen'",
+     "url_old": "https://en.wikipedia.org/wiki/Ramen"
     },
     {
-     "t": "最初の専門店は、1910年に東京の浅草で開いた来々軒だとされる。",
-     "src": "Wikipedia 'Ramen'",
-     "url": "https://en.wikipedia.org/wiki/Ramen",
-     "tier": "C",
+     "t": "1910年、浅草に来々軒が開店した。醤油だれとシナチク入りの「支那そば」を出し、これを機に一般大衆に広く知られた。",
+     "src": "『国際情報研究』15(1)（日本国際情報学会誌）「変化するラーメン像」2018",
+     "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "which opened in 1910 in Asakusa"
+       "1910年、横浜税関の職員であった尾崎貫一によっ",
+       "て浅草に来々軒が開店した"
       ],
-      "url": "https://en.wikipedia.org/wiki/Ramen",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/gscs/15/1/15_12/_pdf",
+      "note": "論文は開店と普及までを述べ『最初の専門店』とは書かない。台本の『最初の専門店』は fact 4（nippon.com）が支える。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Ramen'",
+     "url_old": "https://en.wikipedia.org/wiki/Ramen",
+     "t_old": "最初の専門店は、1910年に東京の浅草で開いた来々軒だとされる。"
     },
     {
      "t": "来々軒は、日本で最も古いラーメン店とされる。",
@@ -651,7 +709,7 @@
      "visual": "中国から日本へ伸びる矢印の地図"
     },
     {
-     "line": "1880年代には、日本にいた中国の人たちの間に、前身の料理がありました。日本人は、それを南京そばと呼びました。",
+     "line": "明治に入ると、日本にいた中国の人たちの居留地に、前身の料理が根づきました。日本人は、それを南京そばと呼びました。",
      "facts": [
       1,
       2
@@ -704,7 +762,7 @@
      "telop": "Ramen: a Chinese root"
     },
     {
-     "line": "By the 1880s, ancestors of ramen existed among Chinese communities in Japan, and Japanese called them Nankin soba, or Nanjing noodles.",
+     "line": "In the Meiji era, ancestors of ramen took root in Chinese settlements in Japan, and Japanese called them Nankin soba, or Nanjing noodles.",
      "facts": [
       1,
       2
@@ -743,7 +801,7 @@
     "History.com の1926年説の根拠は、そのページ内で確かめていない。",
     "日本語の事典は開けなかった。"
    ],
-   "audit": "事実番号の補正のみ（JA5・EN4行目に事実5、JA7・EN5行目に事実0を追加、JA6行目は事実7）。文は直しなし。"
+   "audit": "事実番号の補正のみ（JA5・EN4行目に事実5、JA7・EN5行目に事実0を追加、JA6行目は事実7）。文は直しなし。 ／ 出典の確かめ直し：fact 1 を論文の範囲（1880年代→明治・居留地）に直し、日本語3行目と英語2行目を合わせた。"
   },
   {
    "id": "o004",
@@ -1036,36 +1094,43 @@
      }
     },
     {
-     "t": "1828年のカカオ圧搾機の発明まで、チョコレートは貴族の飲み物だった。圧搾機は焙煎豆からカカオバターを絞り、粉にできる乾いた塊を残した。",
-     "src": "The Sweet History of Chocolate（History.com）",
-     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
-     "tier": "B",
+     "t": "1828年、オランダの化学者ファン・ホーテンの機械がカカオの脂肪分を53%から28%に減らし、残った塊は粉にできた。絞り出されたカカオバターは、のちに菓子用チョコレートに使われた。",
+     "src": "Chocolate Preparation and Serving Vessels in Early North America（Smithsonian National Museum of American History, Lange）",
+     "url": "https://americanhistory.si.edu/sites/default/files/Lange_Chocolate%20Preparation.pdf",
+     "tier": "A",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Chocolate remained an aristocratic nectar until the 1828 invention of the cocoa press"
+       "His machine reduced the cocoa fat content from 53 percent to 28 percent fat",
+       "Eventually this commodity found great use in confectionery chocolate"
       ],
-      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
-      "note": "",
+      "url": "https://americanhistory.si.edu/sites/default/files/Lange_Chocolate%20Preparation.pdf",
+      "note": "スミソニアン(A)は圧搾後の塊を粉にできるとする。『それまで貴族の飲み物だった』は本文に無いため外した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "The Sweet History of Chocolate（History.com）",
+     "url_old": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "t_old": "1828年のカカオ圧搾機の発明まで、チョコレートは貴族の飲み物だった。圧搾機は焙煎豆からカカオバターを絞り、粉にできる乾いた塊を残した。"
     },
     {
-     "t": "発明者は、ファン・ホーテン父子のどちらかとする記述が分かれる。",
-     "src": "The Sweet History of Chocolate（History.com）",
-     "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
-     "tier": "B",
+     "t": "1828年の機械は、スミソニアンの資料ではオランダの化学者コーエンラート・ファン・ホーテンの特許とされる。History.comは、父カスパルスとする記述もあると書く。",
+     "src": "Chocolate Preparation and Serving Vessels in Early North America（Smithsonian National Museum of American History, Lange）",
+     "url": "https://americanhistory.si.edu/sites/default/files/Lange_Chocolate%20Preparation.pdf",
+     "tier": "A",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Attributed in varying accounts to either Dutch chemist Coenraad Johannes van Houten or his father"
+       "van Houten patented the process to manufacture a new kind of powdered chocolate with a low fat content"
       ],
-      "url": "https://www.history.com/articles/the-sweet-history-of-chocolate",
-      "note": "",
+      "url": "https://americanhistory.si.edu/sites/default/files/Lange_Chocolate%20Preparation.pdf",
+      "note": "スミソニアン(A)は息子コーエンラートの特許と書き、History.com(B)は父子で分かれると書く。出典間の揺れとして残した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "The Sweet History of Chocolate（History.com）",
+     "url_old": "https://www.history.com/articles/the-sweet-history-of-chocolate",
+     "t_old": "発明者は、ファン・ホーテン父子のどちらかとする記述が分かれる。"
     },
     {
      "t": "1847年、イギリスのJ.S.フライ社が、カカオバター・ココア粉・砂糖から食べる板チョコを作った。",
@@ -1138,21 +1203,21 @@
      "visual": "石の道具でカカオをすりつぶす手元"
     },
     {
-     "line": "1500年代にヨーロッパへ渡り、砂糖で甘くされて貴族の飲み物になります。",
+     "line": "1500年代にヨーロッパへ渡り、スペインで砂糖とシナモンで甘くされました。",
      "facts": [
       1,
-      2,
-      3
+      2
      ],
      "telop": "砂糖で甘くなった",
      "visual": "帆船と小さなカップ"
     },
     {
-     "line": "転機は1828年。カカオバターを絞る圧搾機の発明です。",
+     "line": "転機は1828年。オランダの化学者ファン・ホーテンが、カカオの脂肪を絞る機械で特許を取りました。",
      "facts": [
-      3
+      3,
+      4
      ],
-     "telop": "1828年 圧搾機",
+     "telop": "1828年 脂肪を絞る機械",
      "visual": "てこ式の圧搾機の断面図"
     },
     {
@@ -1172,7 +1237,7 @@
      "visual": "年表に「？」の吹き出し"
     },
     {
-     "line": "板チョコの材料には、圧搾で取り出すカカオバターが使われました。",
+     "line": "板チョコの材料には、絞り出されたカカオバターが使われました。",
      "facts": [
       3,
       5
@@ -1203,17 +1268,17 @@
      "telop": "Sweetened in Europe"
     },
     {
-     "line": "The turning point was the cocoa press of 1828, which squeezed out the cocoa butter.",
+     "line": "The turning point came in 1828, when Coenraad van Houten's machine cut the fat in cocoa from 53 to 28 percent and left a cake that could be ground to powder.",
      "facts": [
-      3
+      3,
+      4
      ],
-     "telop": "1828: the cocoa press"
+     "telop": "1828: the cocoa machine"
     },
     {
      "line": "In 1847, the British company J.S. Fry and Sons made an eating chocolate bar.",
      "facts": [
-      5,
-      7
+      5
      ],
      "telop": "1847: Fry's bar"
     },
@@ -1231,7 +1296,7 @@
     "カドバリーの1849年の板チョコなど他社の動きは、検索結果の要約のみで本文未確認のため台本に使わなかった",
     "固形チョコの前史（液状と固形の中間の製品）の詳細は未確認"
    ],
-   "audit": "JA「英仏に先に」→「英仏にも」（本文は先後を書かない）。JA3行目にfact3を足し貴族の飲み物の根拠を付与。JA最終行の「変えたのはカカオバターの使い方」を断定しすぎとして、fact5の材料に合わせて書き直し。EN: 『historians stay cautious』→本文に無いので『it's cautious』に、similar chocolate productsに直す。"
+   "audit": "JA「英仏に先に」→「英仏にも」（本文は先後を書かない）。JA3行目にfact3を足し貴族の飲み物の根拠を付与。JA最終行の「変えたのはカカオバターの使い方」を断定しすぎとして、fact5の材料に合わせて書き直し。EN: 『historians stay cautious』→本文に無いので『it's cautious』に、similar chocolate productsに直す。 ／ 出典の確かめ直し：n3の『貴族の飲み物』を外し、行3から事実3を外して行3・4を直した。行4は1828年・ファン・ホーテン・脂肪を絞る機械に（英語も同様）。"
   },
   {
    "id": "o022",
@@ -1241,20 +1306,24 @@
    "answer": "1958年に安藤百福が、油で揚げて乾かす方法で作った「チキンラーメン」が始まり。",
    "facts": [
     {
-     "t": "インスタントラーメンは1958年8月25日に、安藤百福の日清食品がチキンラーメンとして初めて売り出した。",
-     "src": "Wikipedia 'Instant noodle'",
-     "url": "https://en.wikipedia.org/wiki/Instant_noodle",
-     "tier": "C",
+     "t": "世界初のインスタントラーメン「チキンラーメン」は、1958年に日清食品の創業者・安藤百福が開発に成功した。",
+     "src": "nippon.com「世界に広がるインスタントラーメン」（日清食品）",
+     "url": "https://www.nippon.com/ja/features/c00512/",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "first marketed on 25 August 1958 by Ando's company, Nissin"
+       "1958年に現在の日清食品（大阪府）の創業者・安藤百福が開発に成功した",
+       "世界初のインスタントラーメン「チキンラーメン」"
       ],
-      "url": "https://en.wikipedia.org/wiki/Instant_noodle",
-      "note": "",
+      "url": "https://www.nippon.com/ja/features/c00512/",
+      "note": "8月25日の発売日はこの本文にないため外した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Instant noodle'",
+     "url_old": "https://en.wikipedia.org/wiki/Instant_noodle",
+     "t_old": "インスタントラーメンは1958年8月25日に、安藤百福の日清食品がチキンラーメンとして初めて売り出した。"
     },
     {
      "t": "安藤は、闇市のラーメン屋台に長い行列ができるのを見たと、History.com は日清の説明として伝える。",
@@ -1381,7 +1450,7 @@
      "visual": "湯気の立つ即席麺の丼と大きな「？」"
     },
     {
-     "line": "1958年8月25日、日清食品が、チキンラーメンを初めて売り出しました。",
+     "line": "1958年、日清食品の創業者・安藤百福が、世界初とされるインスタントラーメン、チキンラーメンを開発しました。",
      "facts": [
       0
      ],
@@ -1431,7 +1500,7 @@
    ],
    "script_en": [
     {
-     "line": "Instant ramen as we know it first went on sale on August 25, 1958.",
+     "line": "Instant ramen as we know it was first developed in 1958 by Momofuku Ando, as Chicken Ramen.",
      "facts": [
       0
      ],
@@ -1475,7 +1544,7 @@
     "台湾側の特許の主張は独立した出典で確かめていない。",
     "日本語の事典は開けなかった。"
    ],
-   "audit": "JA2行目：『世界で初めて』を削除（本文は『初めて売り出した』まで）。JA3・EN2行目：『家で作れる麺を思い立った』を削除。JA5・EN4行目：『高級品』『1袋』を削り、1食35円と生麺の約6倍（6分の1）の事実に限った。EN1行目：『Japanese invention』の断定を削除（台湾の主張があるため）。"
+   "audit": "JA2行目：『世界で初めて』を削除（本文は『初めて売り出した』まで）。JA3・EN2行目：『家で作れる麺を思い立った』を削除。JA5・EN4行目：『高級品』『1袋』を削り、1食35円と生麺の約6倍（6分の1）の事実に限った。EN1行目：『Japanese invention』の断定を削除（台湾の主張があるため）。 ／ 出典の確かめ直し：fact 0 の8月25日を外し、日本語2行目と英語1行目を『1958年に開発』に直した。"
   },
   {
    "id": "o023",
@@ -1485,20 +1554,23 @@
    "answer": "野生種の原産はエチオピア。飲み物としての記録はイエメンが最古で、モカ港経由で世界へ広がった",
    "facts": [
     {
-     "t": "コーヒーノキの野生種の原産地はエチオピアで、飲み物としての起源はイエメンにある。",
-     "src": "History of coffee（Wikipedia）",
-     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-     "tier": "C",
+     "t": "コーヒーが生まれた原産地は、エチオピアと南スーダンとされる。",
+     "src": "Coffee's East African roots are celebrated at Black-owned coffee shops（NPR）",
+     "url": "https://www.npr.org/2022/03/08/1084499781/coffee-origins-east-africa",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Wild coffee plants originated in Ethiopia, while the beverage itself has its roots in Yemen"
+       "where the most diverse varieties of coffee thrive, is Ethiopia and South Sudan"
       ],
-      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-      "note": "",
+      "url": "https://www.npr.org/2022/03/08/1084499781/coffee-origins-east-africa",
+      "note": "NPR(B)は原産地をエチオピアと南スーダンとし、「野生種」「飲み物の起源がイエメン」の部分は述べない。飲み物の起源（イエメン）はn1が受け持つ。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "History of coffee（Wikipedia）",
+     "url_old": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "t_old": "コーヒーノキの野生種の原産地はエチオピアで、飲み物としての起源はイエメンにある。"
     },
     {
      "t": "コーヒーを飲んだ最も信頼できる記録はイエメンのスーフィー（イスラム神秘主義）の共同体のものである。",
@@ -1551,23 +1623,26 @@
      }
     },
     {
-     "t": "17世紀末まで、イエメンのモカ港が世界のコーヒー輸出のほぼ唯一の窓口だった。",
-     "src": "History of coffee（Wikipedia）",
-     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-     "tier": "C",
+     "t": "イエメンのモカ港は、長くアラビアの主要なコーヒー輸出の中心地として知られた。",
+     "src": "Your Mocha is Named After the Birthplace of the Coffee Trade（Smithsonian Magazine）",
+     "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Up to the end of the 17th century, the Yemeni port of Mocha was the world’s sole gateway for coffee"
+       "was long famous as Arabia’s chief coffee-exporting centre"
       ],
-      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-      "note": "",
+      "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+      "note": "Smithsonianが引くブリタニカの記述。『17世紀末まで世界のほぼ唯一の窓口』は開いた本文に無いため、支えられる範囲に狭めた。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "History of coffee（Wikipedia）",
+     "url_old": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "t_old": "17世紀末まで、イエメンのモカ港が世界のコーヒー輸出のほぼ唯一の窓口だった。"
     },
     {
-     "t": "ヨーロッパには16世紀後半、地中海の交易路を通じてイタリアなどに入った。ヴェネツィアの商人が富裕層に紹介したのが大陸ヨーロッパへの導入とされる。",
+     "t": "ヨーロッパには16世紀後半、地中海の交易路を通じてイタリアなどに入った。ヴェネツィアの商人が富裕層に紹介したのが大陸ヨーロッパへの導入とされる（Wikipedia）。一方 History.com は、コーヒーがヨーロッパへ届いたのは17世紀と書く。",
      "src": "History of coffee（Wikipedia）",
      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
      "tier": "C",
@@ -1581,46 +1656,62 @@
       "url": "https://en.wikipedia.org/wiki/History_of_coffee",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "6 Ways Coffee Helped Transform the World（History.com）",
+      "url": "https://www.history.com/articles/coffee-history-facts",
+      "tier": "B",
+      "quote": [
+       "the coffee trade reached Europe in the 17th century"
+      ],
+      "note": "History.com(B)は17世紀にヨーロッパへ届いたとし、Wikipediaの『16世紀後半にヴェネツィア経由でイタリアへ』とは年が違う。disputedの揺れと同じ。高格の出典に合わせた。"
+     },
+     "t_old": "ヨーロッパには16世紀後半、地中海の交易路を通じてイタリアなどに入った。ヴェネツィアの商人が富裕層に紹介したのが大陸ヨーロッパへの導入とされる。"
     },
     {
-     "t": "西ヨーロッパでは17世紀後半までにコーヒーハウスが各地にでき、オランダ・イギリス・ドイツで目立った。",
-     "src": "History of coffee（Wikipedia）",
-     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-     "tier": "C",
+     "t": "17世紀後半には、ヨーロッパでコーヒーが広まり、コーヒーハウスが人々の語らいの場になった。",
+     "src": "Your Mocha is Named After the Birthplace of the Coffee Trade（Smithsonian Magazine）",
+     "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Coffee houses were established in Western Europe by the late 17th century, especially in Holland, England, and Germany"
+       "by the latter half of the 1600s, Europeans had caught the coffee bug"
       ],
-      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-      "note": "",
+      "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+      "note": "オランダ・イギリス・ドイツという国名はSmithsonianに無いため落とした。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "History of coffee（Wikipedia）",
+     "url_old": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "t_old": "西ヨーロッパでは17世紀後半までにコーヒーハウスが各地にでき、オランダ・イギリス・ドイツで目立った。"
     },
     {
-     "t": "ヤギ飼いカルディの伝説では、ヤギが赤い実を食べて元気になったのを見て、実を試したとされる。ただしカルディという名は20世紀の後付けらしい。",
-     "src": "History of coffee（Wikipedia）",
-     "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-     "tier": "C",
+     "t": "ヤギ飼いカルディの伝説では、ヤギが赤い実を食べて元気になったのを見て、カルディが実を試したとされる。語り方には多くの異説がある。",
+     "src": "Take a trip to the crucible of coffee in Ethiopia（National Geographic）",
+     "url": "https://www.nationalgeographic.com/travel/article/take-a-trip-to-the-crucible-of-coffee-in-ethiopia-kaffa",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "the name Kaldi appears to be a later invention in the twentieth century",
-       "nibbled on the bright red berries"
+       "many variations of the goat herder story exist"
       ],
-      "url": "https://en.wikipedia.org/wiki/History_of_coffee",
-      "note": "",
+      "url": "https://www.nationalgeographic.com/travel/article/take-a-trip-to-the-crucible-of-coffee-in-ethiopia-kaffa",
+      "note": "『カルディの名は20世紀の後付け』はWikipediaのみで、開ける高格の出典では確かめられなかったため事実から外した（未確認）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "History of coffee（Wikipedia）",
+     "url_old": "https://en.wikipedia.org/wiki/History_of_coffee",
+     "t_old": "ヤギ飼いカルディの伝説では、ヤギが赤い実を食べて元気になったのを見て、実を試したとされる。ただしカルディという名は20世紀の後付けらしい。"
     }
    ],
    "disputed": [
     "ヤギ飼いカルディの話は、History of coffee（Wikipedia）によれば最古の記述では名のない牧人で、カルディの名は20世紀に付いたらしい伝説である。",
     "13世紀のスーフィー神秘家が鳥を見て実に気づいたという別の伝説もあり、いずれも史実としては確かめられていない（History of coffee, Wikipedia）。",
-    "ヨーロッパへの伝来は、16世紀後半（ヴェネツィア経由）とする記述と、17世紀とする記述（History.com）があり、年は資料で揺れる。"
+    "ヨーロッパへの伝来は、16世紀後半（ヴェネツィア経由）とする記述と、17世紀とする記述（History.com）があり、年は資料で揺れる。",
+    "事実6は出典で説明が分かれる：History.com(B)は17世紀にヨーロッパへ届いたとし、Wikipediaの『16世紀後半にヴェネツィア経由でイタリアへ』とは年が違う。disputedの揺れと同じ。高格の出典に合わせた。（6 Ways Coffee Helped Transform the World（History.com））"
    ],
    "script_ja": [
     {
@@ -1630,17 +1721,16 @@
      "visual": "世界地図の上にコーヒーの実のアイコンが浮かぶ"
     },
     {
-     "line": "野生のコーヒーノキの原産地は、エチオピアです。",
+     "line": "コーヒーの原産地は、エチオピアと南スーダンとされます。",
      "facts": [
       0
      ],
-     "telop": "原産地はエチオピア",
+     "telop": "原産地はエチオピアなど",
      "visual": "アフリカ東部が地図で光る"
     },
     {
      "line": "でも、飲み物として確かな記録が残るのは、イエメンです。",
      "facts": [
-      0,
       1
      ],
      "telop": "記録が古いのはイエメン",
@@ -1655,7 +1745,7 @@
      "visual": "ランプの下で湯気の立つ小さなカップ"
     },
     {
-     "line": "世界への出口は、モカ港。17世紀末まで、ほぼここだけでした。",
+     "line": "イエメンのモカ港は、長くアラビアの主要な輸出の中心でした。",
      "facts": [
       4
      ],
@@ -1663,7 +1753,7 @@
      "visual": "港から船が出ていくアニメ調の絵"
     },
     {
-     "line": "ヤギ飼いカルディの話は伝説で、名前は20世紀に付いたらしいといわれます。",
+     "line": "ヤギ飼いカルディの話は伝説で、語り方にも多くの異説があります。",
      "facts": [
       7
      ],
@@ -1671,11 +1761,11 @@
      "visual": "ヤギと赤い実のシルエットに「？」"
     },
     {
-     "line": "ヨーロッパへは、地中海の交易路を通じて入ったとされます。",
+     "line": "ヨーロッパに届いた時期は、16世紀後半とも17世紀ともいわれます。",
      "facts": [
       5
      ],
-     "telop": "地中海を渡って欧州へ",
+     "telop": "欧州へは16〜17世紀",
      "visual": "地中海を渡る帆船の航路図"
     }
    ],
@@ -1686,11 +1776,11 @@
      "telop": "Where did coffee begin?"
     },
     {
-     "line": "Wild coffee plants originated in Ethiopia.",
+     "line": "Research traces where coffee originated to Ethiopia and South Sudan.",
      "facts": [
       0
      ],
-     "telop": "Wild coffee: Ethiopia"
+     "telop": "Origin: Ethiopia"
     },
     {
      "line": "But the oldest reliable records of people drinking it come from Yemen.",
@@ -1700,32 +1790,32 @@
      "telop": "Earliest records: Yemen"
     },
     {
-     "line": "More than five centuries ago, Sufi monks used it to stay awake during night prayers.",
+     "line": "More than five centuries ago, Sufi monks used it to stay awake during their night prayers.",
      "facts": [
       2
      ],
      "telop": "Sufi night prayers"
     },
     {
-     "line": "Until the end of the 1600s, the Yemeni port of Mocha was the world's sole gateway for coffee.",
+     "line": "The Yemeni port of Mocha was long known as Arabia's chief coffee-exporting centre.",
      "facts": [
       4
      ],
      "telop": "The port of Mocha"
     },
     {
-     "line": "The story of Kaldi and his goats is a legend, and the name Kaldi seems to be a later invention.",
+     "line": "The story of Kaldi and his goats is a legend, and it is told in many different versions.",
      "facts": [
       7
      ],
      "telop": "Kaldi: a legend"
     },
     {
-     "line": "Coffee reached Italy through Mediterranean trade routes in the second half of the 1500s.",
+     "line": "Sources differ on when it reached Europe: the late 1500s by one account, the seventeenth century by another.",
      "facts": [
       5
      ],
-     "telop": "Into Italy"
+     "telop": "Into Europe"
     }
    ],
    "caution": "カルディ伝説などは諸説として分け、史実のように断定しない。ヨーロッパ伝来の年は資料で揺れるため「16世紀後半〜17世紀」と幅を持たせる。",
@@ -1734,7 +1824,7 @@
     "スマソニアン記事にあるオスマン帝国のイエメン占領年（1436年）は通説と合わず、使わなかった",
     "南米・東南アジアへの栽培の広がり（オランダ・フランス等）は出典を開けておらず、台本から外した"
    ],
-   "audit": "JA3行目→「500年以上前」に直し（fact2は15世紀と書かない）。JA「有名」削除、カルディ行を「といわれます」に。JA欧州行は年を外し「とされます」に。EN: 「Arabian Peninsula」「the name stuck」「for centuries」「Europe's cafes」を削除（事実に無い）、Mocha・Kaldi・Italy行を事実の範囲に。"
+   "audit": "JA3行目→「500年以上前」に直し（fact2は15世紀と書かない）。JA「有名」削除、カルディ行を「といわれます」に。JA欧州行は年を外し「とされます」に。EN: 「Arabian Peninsula」「the name stuck」「for centuries」「Europe's cafes」を削除（事実に無い）、Mocha・Kaldi・Italy行を事実の範囲に。 ／ 出典の確かめ直し：n0（エチオピア＋南スーダン）・n4（モカ港は長く主要な輸出中心）・n5（ヨーロッパへは17世紀、History.comに合わせた）・n7（20世紀後付けの名を外し、異説が多いに）に合わせて行2・5・6・7を直した。『17世紀末までほぼ唯一』『16世紀後半にイタリア』『カルディの名は20世紀』は台本から外した。 追記：ヨーロッパに届いた時期は出典で分かれる（事実6）ので、台本の最終行を両方の時期を言う形にした。"
   },
   {
    "id": "o030",
@@ -1742,7 +1832,6 @@
    "title_ja": "「星を飲んでいる」は本当に言ったのか",
    "title_en": "Did Dom Pérignon really say 'I am drinking stars'?",
    "answer": "発明者とも名言の主とも言い切れない。名言は19世紀後半の広告が最初とされる",
-   "ep": "w04",
    "disputed": [
     "「星を飲んでいる」の発言は、VinePair によれば19世紀後半の印刷広告が最初とされ、本人の言葉と言い切れない。",
     "ペリニヨンを「シャンパーニュの発明者」とする話は、19世紀の修道院の貯蔵係ドン・グルサールが作ったとされ、日付は資料で一致しない（VinePair、France Today）。"
@@ -1763,7 +1852,7 @@
      "visual": "年表と修道院の石造りの貯蔵庫"
     },
     {
-     "line": "当時、ボトルの中の泡は醸造家の悩みの種で、ペリニヨンは泡を避けようとしていたとされます。",
+     "line": "当時は瓶が二次発酵で破裂して貯蔵分を失うのが問題で、ペリニヨンはそれを防ぐ方法を探す役目だったと Decanter は書きます。",
      "facts": [
       3,
       5
@@ -1780,11 +1869,11 @@
      "visual": "古い広告のチラシ（文字のみ）"
     },
     {
-     "line": "「発明者」という話も、19世紀の修道院の貯蔵係が作ったと伝えられます。",
+     "line": "「最初にコルクを使った」などの逸話は、前任の貯蔵係の語りが出どころらしいとされます。",
      "facts": [
       2
      ],
-     "telop": "発明者は後の話",
+     "telop": "逸話の出どころ",
      "visual": "年表の19世紀に印"
     },
     {
@@ -1817,7 +1906,7 @@
      "telop": "1668 to 1715"
     },
     {
-     "line": "Back then, bubbles in the bottle were a headache for winemakers, and he is said to have tried to avoid them.",
+     "line": "Back then, bottles burst from a second fermentation inside, and Decanter says his job was to find a way to prevent it.",
      "facts": [
       3,
       5
@@ -1832,11 +1921,11 @@
      "telop": "First seen in an ad"
     },
     {
-     "line": "The tale that he invented champagne is also said to come from a 19th-century abbey cellar master.",
+     "line": "Tales like his being first to use corks are thought to come from the account of Dom Groussard, his predecessor.",
      "facts": [
       2
      ],
-     "telop": "The 'inventor' story is later"
+     "telop": "Where the tales came from"
     },
     {
      "line": "The brand Dom Pérignon was launched by Moët & Chandon in 1936, according to the sources.",
@@ -1855,9 +1944,140 @@
    "caution": "名言と発明者説は伝説として扱い、断定しない。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
    "unverified": [
     "全事実が原文での照合前（verified が false）。台本は「とされる」「と伝えられる」で書いた。",
-    "発言の年（1693年・1697年など）は資料で不一致のため台本に出していない。"
+    "発言の年（1693年・1697年など）は資料で不一致のため台本に出していない。",
+    "企画帳の元の企画（w04）の事実は書き換えていない。ここには、開ける出典で確かめ直した文を載せている。"
    ],
-   "audit": "英語2行目を、1668年の移籍も含め「is said to」で断定を避ける形に直した（事実0は未照合のため）。日本語は直しなし。"
+   "audit": "英語2行目を、1668年の移籍も含め「is said to」で断定を避ける形に直した（事実0は未照合のため）。日本語は直しなし。 ／ 出典の確かめ直し：二次発酵の行を Decanter の記述（泡を避けた→二次発酵を防ぐ方法を探した）に合わせ、19世紀の貯蔵係が発明者説を作ったとする行を、前任のグルサールの語りが逸話の出どころとされるという行に差し替え。",
+   "ep_ref": "w04",
+   "facts": [
+    {
+     "t": "ドン・ペリニヨンは1668年にオーヴィレール修道院へ移り、以後亡くなる1715年まで修道院の貯蔵係（セラリエ）を務めた。",
+     "src": "Wikipedia『Dom Pérignon (monk)』",
+     "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+     "tier": "C",
+     "verified": true,
+     "src_old": "モエ ヘネシー ディアジオ（MHDKK）『THE STORY OF DOM PÉRIGNON』",
+     "url_old": "https://www.mhdkk.com/en/brands/dom-perignon/history",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In 1668 he was transferred to the Abbaye Saint-Pierre d'Hautvillers"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+      "note": "MHDKK は一覧外で開けず。Decanter でも1668年は確かめられず、一覧内で本文が支えたのは Wikipedia（貯蔵係を生涯務めた旨と1715年没もあり）。格は C のまま。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "『星を飲んでいる』の言葉が確認できる最初は19世紀後半の印刷広告とされる。",
+     "src": "Wikipedia『Dom Pérignon (monk)』",
+     "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+     "tier": "C",
+     "verified": true,
+     "src_old": "VinePair『Wine 101: Dom Pérignon myths』／Today I Found Out",
+     "url_old": "https://vinepair.com/articles/wine-101-dom-perignon-myths/",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the first appearance of that quote appears to have been in a print advertisement in the late 19th century"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+      "note": "VinePair は一覧外。Decanter・Wine Spectator・Jancis Robinson の本文では出どころの記述を確認できなかった（Decanter は『星を味わう』を神話化と言及するのみ）。Wikipedia で本文確認。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ペリニヨンの前任の貯蔵係ドン・グルサールの語りが、『最初にコルクを使った』『ブドウ1粒で畑を言い当てた』などの逸話の出どころらしいとされる。『発明者』の話の出どころは、開けた資料では確かめられない。",
+     "src": "Wikipedia『History of champagne』／『Dom Pérignon (monk)』",
+     "url": "https://en.wikipedia.org/wiki/History_of_champagne",
+     "tier": "C",
+     "verified": true,
+     "src_old": "VinePair／Wellington Times",
+     "url_old": "https://francetoday.com/food-drink/wine_and_spirits/dom_perignon_a_look_at_a_legend/",
+     "t_old": "19世紀の修道院の貯蔵係ドン・グルサールが、ペリニヨンを『シャンパーニュの発明者』とする話を作ったとされる（1821年とする資料もあるが日付は資料で一致しない）。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Described by his predecessor, Dom Groussard"
+      ],
+      "url": "https://en.wikipedia.org/wiki/History_of_champagne",
+      "note": "元の出典（開けない）は「19世紀の貯蔵係が発明者説を作った」としていたが、開いた出典はグルサールを前任の貯蔵係と書く。開いた出典で言える範囲に文を直した。事実の文はグルサールを『19世紀の貯蔵係』『発明者説を作った』とするが、Wikipedia はグルサールをペリニヨンの前任とし、出どころとされる逸話はコルク・産地当ての話と書く。1821年説も開けた資料に無い。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ペリニヨンが修道院で任されたのは、瓶の中の二次発酵を防ぐ方法を探すことだった。英国の科学者クリストファー・メレットが、すでに発酵したワインに糖を加えて二次発酵を起こす方法を最初に記録した。",
+     "src": "Decanter『Producer profile: Dom Pérignon Champagne』",
+     "url": "https://www.decanter.com/premium/dom-perignon-champagne-272329/",
+     "tier": "B",
+     "verified": true,
+     "src_old": "VinePair／France Today",
+     "url_old": "https://vinepair.com/articles/wine-101-dom-perignon-myths/",
+     "t_old": "発泡性ワインの二次発酵は当時は醸造家の悩みで、ペリニヨンは泡を避けようとしていたとされる。英国の科学者クリストファー・メレットが糖を加えて二次発酵を起こす実験をしていた。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "to find a way to prevent a second fermentation in the bottle",
+       "adding sugar to an already fermented wine to cause a second fermentation"
+      ],
+      "url": "https://www.decanter.com/premium/dom-perignon-champagne-272329/",
+      "note": "『泡を避けようとした』は Decanter の『二次発酵を防ぐ方法を探した』に合わせた。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ブランドのドン・ペリニヨンはモエ・エ・シャンドンの最上級キュヴェで、最初のヴィンテージは1921年、発売は1936年とされる。",
+     "src": "Decanter『Wine Legend: Dom Pérignon 1961』",
+     "url": "https://www.decanter.com/learn/wine-legend-dom-perignon-1961-374265/",
+     "tier": "B",
+     "verified": true,
+     "src_old": "検索結果（champagne-patrimoinemondial.org ほか）",
+     "url_old": "https://champagne-patrimoinemondial.org/en/decouvrir/birthplace-champagne",
+     "t_old": "ブランドのドン・ペリニヨンはモエ・エ・シャンドンの高級キュヴェで、最初のヴィンテージは1921年、発売は1936年とされる（ロベール＝ジャン・ド・ヴォギュエ氏の発案とされる）。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The first vintage of Dom Pérignon as a prestige cuvée was the 1921, launched in 1936 by Moët et Chandon"
+      ],
+      "url": "https://www.decanter.com/learn/wine-legend-dom-perignon-1961-374265/",
+      "note": "ド・ヴォギュエ氏の発案の部分は champagne-patrimoinemondial.org が一覧外で開けず、一覧内の本文で確かめられなかったので外した。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "ドン・ペリニヨンが修道院で任されたのは、ボトルの中で起きる二次発酵による破裂で貯蔵分を失うのを防ぐ方法を探すことで、『発泡ワインを発明した』という伝説とは正反対の仕事だったと、Decanter は書く。",
+     "src": "Decanter『Producer profile: Dom Pérignon Champagne』",
+     "url": "https://www.decanter.com/premium/dom-perignon-champagne-272329/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "so much stock was being lost from exploding bottles"
+      ],
+      "url": "https://www.decanter.com/premium/dom-perignon-champagne-272329/",
+      "note": "本文を開いて確認（Decanter は『神話と正反対の仕事』と書く）。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "Decanter によれば、『ドン・ペリニヨン』という名はもとシャンパーニュのメルシエ社の使われていない商標で、メルシエ家とシャンドン家の婚姻（1927年）を機にモエ・エ・シャンドンに贈られ、モエが1936年に最上級キュヴェとして発売した。初回は1,200本だったと Decanter は書く。",
+     "src": "Decanter『Wine Legend: Dom Pérignon 1961』",
+     "url": "https://www.decanter.com/learn/wine-legend-dom-perignon-1961-374265/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "the name began as an unused trademark of Champagne Mercier",
+       "only 1,200 bottles were produced"
+      ],
+      "url": "https://www.decanter.com/learn/wine-legend-dom-perignon-1961-374265/",
+      "note": "本文を開いて確認。",
+      "date": "2026-12-18"
+     }
+    }
+   ]
   },
   {
    "id": "o031",
@@ -1865,7 +2085,6 @@
    "title_ja": "解禁日はなぜ11月第3木曜日なのか",
    "title_en": "Why is Beaujolais Nouveau released on the third Thursday of November?",
    "answer": "1985年の政令で定められた。変更の理由は説が分かれる",
-   "ep": "w14",
    "disputed": [
     "解禁日改定の理由には、15日が土日だと運送業者が休むためという説と、出荷競争で未完成のワインが出回ったためという説があり、サントリーのFAQは開けず未確認。",
     "Inter Beaujolais は、政令の目的を流通と販売を簡単にするためと説明し、運送の都合や出荷競争には触れていない。"
@@ -1878,11 +2097,11 @@
      "visual": "カレンダーの11月（アニメ調）"
     },
     {
-     "line": "解禁日はもともと11月15日で、1985年から第3木曜日に改められました。",
+     "line": "解禁日は1951年に11月15日になり、1985年に第3木曜日に改められました。",
      "facts": [
       0
      ],
-     "telop": "11月15日から変更",
+     "telop": "11月15日→第3木曜日",
      "visual": "カレンダーの日付が動く図"
     },
     {
@@ -1934,11 +2153,11 @@
      "telop": "Why Thursday?"
     },
     {
-     "line": "The date used to be November 15. From 1985 it was changed to the third Thursday.",
+     "line": "The date became November 15 in 1951. In 1985 it was changed to the third Thursday.",
      "facts": [
       0
      ],
-     "telop": "Nov 15 to 3rd Thursday"
+     "telop": "1951: Nov 15; 1985: 3rd Thursday"
     },
     {
      "line": "The Beaujolais growers' body says a 1985 French decree set the date.",
@@ -1974,9 +2193,112 @@
    "unverified": [
     "サントリーFAQ（改定理由の2説）は開けなかったため、2説は原文で未照合。",
     "政令の番号・日付と公的文書での照合は未了。",
-    "ブームの時期・輸入量のピーク（原文なし）は台本で使っていない。"
+    "ブームの時期・輸入量のピーク（原文なし）は台本で使っていない。",
+    "企画帳の元の企画（w14）の事実は書き換えていない。ここには、開ける出典で確かめ直した文を載せている。"
    ],
-   "audit": "日本語4行目の主語を「同団体は」にして事実5の範囲に合わせた。6行目は「決め手はまだ…」の不自然な言い回しを、資料で食い違うと明示する文に直した。7行目（まとめ）は事実1・5に頼るため facts を付け、英語の最終行にも同じ番号を付けた。事実1は開けない出典のため2説は「という説」のまま。"
+   "audit": "日本語4行目の主語を「同団体は」にして事実5の範囲に合わせた。6行目は「決め手はまだ…」の不自然な言い回しを、資料で食い違うと明示する文に直した。7行目（まとめ）は事実1・5に頼るため facts を付け、英語の最終行にも同じ番号を付けた。事実1は開けない出典のため2説は「という説」のまま。 ／ 出典の確かめ直し：『もともと11月15日』を Decanter に合わせ『1951年に11月15日（それ以前は12月15日以降）』に修正。",
+   "ep_ref": "w14",
+   "facts": [
+    {
+     "t": "解禁日は1951年に11月15日となり、1985年に11月の第3木曜日が公式の解禁日と定められた。",
+     "src": "Decanter『International Beaujolais Nouveau Day』（サントリー お客様FAQは開けず未確認）",
+     "url": "https://www.decanter.com/learn/international-beaujolais-nouveau-day-468715/",
+     "tier": "A",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "by 1951 the regulations changed, and the official release date became 15 November",
+       "deemed the third Thursday of November as the official release date"
+      ],
+      "url": "https://www.decanter.com/learn/international-beaujolais-nouveau-day-468715/",
+      "note": "同じ出典を読み直して、文を本文に合わせて直した。サントリーFAQ（www.suntory.co.jp）は403で開けない。Decanter は、1937年のAOC創設時は12月15日以降だったと書くので『もともと11月15日』は直した。",
+      "date": "2026-12-18"
+     },
+     "t_old": "解禁日はもともと11月15日だったが、1985年から11月の第3木曜日に改められた。"
+    },
+    {
+     "t": "改定理由の説明は2通り：15日が土日だと運送業者が休むため、という説と、各社が早く出荷しようと競って未完成のワインが出回ったため、という説。",
+     "src": "検索結果（サントリー FAQ／業界資料）",
+     "url": "https://www.suntory.co.jp/customer/faq/005792.html",
+     "tier": "A",
+     "verified": false,
+     "v": {
+      "verdict": "開けない",
+      "quote": [],
+      "url": "https://www.suntory.co.jp/customer/faq/005792.html",
+      "note": "出典ページが開けず未確認。サントリーFAQ（www.suntory.co.jp）は403で、Web Archive 経由も接続できない。運送業者の休みの説・出荷競争の説は、開けたページ（Inter Beaujolais の2ページ、newswitch、Decanter『International Beaujolais Nouveau Day』、英語版Wikipedia）のどれにも書かれていない。台本は2つを『説』として紹介しているが、出典を開いて確かめていないことを3分版の確認できていない点の段で明示する。参考（未確認）：検索結果の断片では、出荷競争（早出し競争）は『解禁日を設けた理由』として書かれているようにも見え、1985年の改定の理由として書かれているかは確かめられていない。",
+      "date": "2026-10-30"
+     }
+    },
+    {
+     "t": "newswitch の記事（日刊工業新聞、2018年11月14日）は、かつてのブームに比べて関心が薄れた感もあると書き、同サイトの編集長は、ボージョレ・ヌーヴォーの輸入数量のピークは2000年代前半で100万ケースを越えていたようだとコメントしている。日本での最初の大ブームをバブル期の1988年とする証言、1990年代終わりの赤ワインブームで輸入が急増したとする記事（DIME）は、開けた資料では未確認。",
+     "src": "newswitch（日刊工業新聞 2018-11-14）",
+     "url": "https://newswitch.jp/p/15241",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "かつてのブームに比べて関心が薄れた感もある",
+       "輸入数量のピークは２０００年代前半で１００万ケースを越えていたようです"
+      ],
+      "url": "https://newswitch.jp/p/15241",
+      "note": "本文を開き、事実の文どおりと確認。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "2018年の日本の輸入量は約40.5万ケース（12本換算）と見込まれ、前年比約13%減と報じられた（報道の見込み値）。",
+     "src": "newswitch（検索要約）",
+     "url": "https://newswitch.jp/p/15241",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "１８年の輸入数量は約４０万５０００ケース（１ケースは７５０ミリリットル×１２本換算）と見込まれ、前年比約１３％減となる。"
+      ],
+      "url": "https://newswitch.jp/p/15241",
+      "note": "照合役の判定どおり。約40万5000ケース、750ml×12本換算、前年比約13%減、見込み値であることは本文のとおり。",
+      "date": "2026-10-30"
+     }
+    },
+    {
+     "t": "ボージョレの生産者団体 Inter Beaujolais の公式サイト（『The Vineyard's Milestones』）は、1985年のフランスの政令で、11月の第3木曜日がヌーヴォーの解禁日と定められたと記す（ページ本文で確認。政令の番号と日付、公的な文書での照合は未了）。",
+     "src": "Inter Beaujolais（公式サイト）『The Vineyard's Milestones』（ページ本文で確認）",
+     "url": "https://www.beaujolais.com/en/discover/know-how/the-vineyards-milestones/",
+     "tier": "A",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "To simplify the distribution and sale of the 500,000 hectolitres of Beaujolais Nouveau produced each year, a decree set the third Thursday of November as their release date."
+      ],
+      "url": "https://www.beaujolais.com/en/discover/know-how/the-vineyards-milestones/",
+      "note": "1985年に政令（a decree）で11月の第3木曜日を解禁日（release date）と定めた、という内容はページ本文（検索要約ではない）で確かめた。事実の文の『検索結果の要約での確認』は古くなったので直す。政令の番号と日付は本文になく、公的な文書は取得できていない。『生産者団体』は団体の性格の説明で、ページ本文には書かれていない（ページは Inter Beaujolais の公式サイト）。Decanter は1985年に定めたのを INAO と書き、書き方が分かれる。",
+      "date": "2026-10-30"
+     }
+    },
+    {
+     "t": "Inter Beaujolais の公式サイト（『The Vineyard's Milestones』）は、1985年の政令で11月の第3木曜日が解禁日と定められた目的を、毎年約50万ヘクトリットルのヌーヴォーの流通と販売を簡単にするためと説明する。",
+     "src": "Inter Beaujolais（公式）『The Vineyard's Milestones』",
+     "url": "https://www.beaujolais.com/en/discover/know-how/the-vineyards-milestones/",
+     "tier": "A",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "a decree set the third Thursday of November as their release date",
+       "To simplify the distribution and sale of the 500,000 hectolitres"
+      ],
+      "url": "https://www.beaujolais.com/en/discover/know-how/the-vineyards-milestones/",
+      "note": "このホストは一覧外だが本文は開けた（200）。一覧内のホストでは同じ目的の記述が見つからなかった。運送・出荷競争の説と『別の説明』かどうかは、サントリーFAQが開けず未確認。",
+      "date": "2026-12-18"
+     },
+     "t_old": "同団体のサイト（『The Vineyard's Milestones』）は、この政令の目的を、ヌーヴォーの流通と販売を簡単にするためと説明する（ページ本文で確認）。同ページは、15日が週末に当たる運送の都合や出荷競争には触れていない。"
+    }
+   ]
   },
   {
    "id": "o032",
@@ -1984,7 +2306,6 @@
    "title_ja": "ボルドーの格付けは値段で決まった？",
    "title_en": "How was the Bordeaux classification decided?",
    "answer": "1855年のパリ万博に合わせ、仲買人が当時の価格にもとづいて作った格付けとされる",
-   "ep": "w07",
    "disputed": [
     "ナポレオン3世の求めによる、とは「よく説明される」話であり、経緯の細部は Wine Spectator の記述に頼っている。",
     "カントメルルの追加の理由は、Decanter の注記（1856年に追加）と別のコラム（元の一覧に書き足し）で説明が分かれる。"
@@ -1997,7 +2318,7 @@
      "visual": "ワイン瓶と値札のシルエット"
     },
     {
-     "line": "1855年のパリ万博に合わせ、ナポレオン3世の求めによると、よく説明されます。",
+     "line": "1855年のパリ万博に合わせ、ナポレオン3世の求めで作られたと説明されます。",
      "facts": [
       0
      ],
@@ -2021,19 +2342,19 @@
      "visual": "5つ目の枠が加わる図"
     },
     {
-     "line": "赤は当初58シャトーで、今は61シャトーと Wine Spectator は書きます。",
+     "line": "赤の格付けに入ったのは、グラーヴのオー・ブリオンを含む61シャトーだと Decanter は書きます。",
      "facts": [
       2
      ],
-     "telop": "58から61へ",
+     "telop": "61シャトー",
      "visual": "数字が増える図"
     },
     {
-     "line": "カントメルルは1856年に追加と注記する資料がありますが、追加の理由は資料で説明が分かれます。",
+     "line": "カントメルルは、Decanter の一覧で1856年に追加と注記されています。",
      "facts": [
       3
      ],
-     "telop": "追加の理由は諸説",
+     "telop": "1856年に追加",
      "visual": "年表の1856年に印"
     },
     {
@@ -2052,7 +2373,7 @@
      "telop": "Based on what?"
     },
     {
-     "line": "It was made for the 1855 Paris Exposition, and is often explained as a request from Napoleon III.",
+     "line": "It was made for the 1855 Paris Exposition, at the request of Napoleon III, as it is explained.",
      "facts": [
       0
      ],
@@ -2073,18 +2394,18 @@
      "telop": "1973: five"
     },
     {
-     "line": "Wine Spectator says the red list started with 58 chateaux and now counts 61.",
+     "line": "Decanter says the red list covers 61 chateaux, including Haut-Brion from Graves.",
      "facts": [
       2
      ],
-     "telop": "58 to 61"
+     "telop": "61 chateaux"
     },
     {
-     "line": "Cantemerle is noted as added in 1856, but sources differ on why.",
+     "line": "Decanter's list notes Cantemerle as added in 1856.",
      "facts": [
       3
      ],
-     "telop": "Why Cantemerle?"
+     "telop": "Cantemerle: 1856"
     },
     {
      "line": "The answer is price. Decanter says the ranking was based on price, which reflected each wine's quality and demand.",
@@ -2098,9 +2419,86 @@
    "unverified": [
     "全事実が原文での照合前または一部一致。",
     "CIVB公式の1855ページは確認できず、二次資料のみ。",
-    "『当時の取引価格が基準』は Decanter の説明で、一次資料は未確認。"
+    "『当時の取引価格が基準』は Decanter の説明で、一次資料は未確認。",
+    "企画帳の元の企画（w07）の事実は書き換えていない。ここには、開ける出典で確かめ直した文を載せている。"
    ],
-   "audit": "事実0は「価格にもとづき、その価格が品質と需要を映していた」であり、「品質審査ではなく」「価格の記録」は範囲外のため、1行目を問いかけにし、7行目を Decanter の説明として事実0の範囲で書き直した（日英とも）。他の行は事実どおりで直しなし。"
+   "audit": "事実0は「価格にもとづき、その価格が品質と需要を映していた」であり、「品質審査ではなく」「価格の記録」は範囲外のため、1行目を問いかけにし、7行目を Decanter の説明として事実0の範囲で書き直した（日英とも）。他の行は事実どおりで直しなし。 ／ 出典の確かめ直し：WS 由来の58→61と、カントメルル追加の理由が割れるとの行を、Decanter の本文の範囲（61シャトー、1856年に追加の注記）に直した。ナポレオン3世の行は表現を整えた。",
+   "ep_ref": "w07",
+   "facts": [
+    {
+     "t": "1855年のパリ万国博覧会に合わせ、ナポレオン3世の求めで作られたとされる格付け。Decanter は、この格付けはメドック（とグラーヴのオー・ブリオン）のシャトーを価格にもとづいて格付けしたもので、その価格は各ワインの品質と需要を映していたと説明する。",
+     "src": "Decanter『The official 1855 Bordeaux classification』",
+     "url": "https://www.decanter.com/learn/the-official-bordeaux-wine-classification-of-1855-41072/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "based on price, reflecting each wine’s quality and demand"
+      ],
+      "url": "https://www.decanter.com/learn/the-official-bordeaux-wine-classification-of-1855-41072/",
+      "note": "Wine Spectator（www.winespectator.com）は403で開けず、商工会議所・仲買人組合の部分は確かめられなかったので外した。ナポレオン3世の求めは Decanter『Bordeaux copyrights 1855 under European law』(https://www.decanter.com/wine-news/bordeaux-copyrights-1855-under-european-law-289624/) の 'at the request of Napoleon III' で確認。",
+      "date": "2026-12-18"
+     },
+     "src_old": "Wine Spectator『The 1855 Bordeaux Classification』／Decanter『The official 1855 Bordeaux classification』",
+     "url_old": "https://www.winespectator.com/articles/the-1855-bordeaux-classification-3491",
+     "t_old": "1855年のパリ万国博覧会に合わせて作られた格付けで、ナポレオン3世の求めによると説明されることが多い（Wine Spectator は、皇帝が万博にフランス中のワインを並べようとボルドーの商工会議所に出展を求め、商工会議所がワイン仲買人の組合に一覧作りを頼んだと書く）。Decanter は、この格付けは価格にもとづき、その価格は各ワインの品質と需要を映していたと説明する。"
+    },
+    {
+     "t": "1855年当初の第1級は4つ：ラフィット、ラトゥール、マルゴー、オー・ブリオン。オー・ブリオンだけがメドック外（グラーヴ）。1973年にムートン・ロートシルトが第2級から昇格し、現在の第1級は5つ。",
+     "src": "Wine Spectator『The 1855 Bordeaux Classification』／Decanter『The 1855 classification』",
+     "url": "https://www.winespectator.com/articles/the-1855-bordeaux-classification-3491",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Curiously, all of the courtiers' selections came from the Médoc, with the single exception of Haut-Brion",
+       "The only formal revision came in 1973 when, after half a century of unceasing effort, Baron Philippe de Rothschild succeeded in having Mouton elevated to first-growth status."
+      ],
+      "url": "https://www.winespectator.com/articles/the-1855-bordeaux-classification-3491",
+      "note": "照合役の判定どおり。第1級の4つと所在（オー・ブリオンは 'Pessac, Graves'）、1973年のムートン昇格は WS 本文と一覧にある。現在5つは、4つ＋唯一の昇格で、Decanter の一覧（text/9e62f99e3a.txt）も第1級を5つ並べる。出典名の『Wikipedia『First Growth』』は外し、確かめたページに付け替える。",
+      "date": "2026-10-30"
+     }
+    },
+    {
+     "t": "1855年の格付けは、メドックの上位61シャトー（グラーヴのオー・ブリオンを含む）を5つの等級に分けた。ソーテルヌの甘口には別の格付けがあり、26の所有地が入ってシャトー・ディケムが筆頭。",
+     "src": "Decanter『How many chateaux were included in Bordeaux's 1855 classification?』",
+     "url": "https://www.decanter.com/learn/advice/how-many-chateaux-were-included-in-bordeaux-s-1855-classification-51719/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "The only chateau that was included in the classification but was not in the Medoc was Ch. Haut-Brion in Graves",
+       "There were 26 properties included with Ch d’Yquem sitting in top spot."
+      ],
+      "url": "https://www.decanter.com/learn/advice/how-many-chateaux-were-included-in-bordeaux-s-1855-classification-51719/",
+      "note": "Wine Spectator は403で開けず、『当初58→現在61』『正式な改定は1973年だけ』『特別第1級』は確かめられなかったので外し、Decanter の『61シャトー』に合わせた。",
+      "date": "2026-12-18"
+     },
+     "src_old": "Wine Spectator『The 1855 Bordeaux Classification』",
+     "url_old": "https://www.winespectator.com/articles/the-1855-bordeaux-classification-3491",
+     "t_old": "全体は5等級。Wine Spectator は、1855年に仲買人が出した赤の一覧を58シャトーとし、元の所有地の分割によって現在は61シャトーになったと書く。同誌は、正式な改定は1973年のムートン・ロートシルトの第1級への昇格だけとする。白の甘口（ソーテルヌ・バルサック）は別の一覧で、シャトー・ディケムが『特別第1級』（Grand Premier Cru）。"
+    },
+    {
+     "t": "Decanter の格付け一覧は、シャトー・カントメルル（第5級）に『1856年に追加』と注記する。追加の理由は Decanter の一覧・解説ページには書かれていない。",
+     "src": "Decanter『The 1855 classification』",
+     "url": "https://www.decanter.com/wine-news/the-1855-classification-77200/",
+     "tier": "B",
+     "verified": true,
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Château Cantemerle, Haut-Médoc (added in 1856)"
+      ],
+      "url": "https://www.decanter.com/wine-news/the-1855-classification-77200/",
+      "note": "同注記は『The official 1855 Bordeaux classification』にも同じ。理由は一覧内の開けた資料では未確認。",
+      "date": "2026-12-18"
+     },
+     "t_old": "Decanter の格付け一覧は、シャトー・カントメルル（第5級）に『1856年に追加』と注記する。追加の理由（最初の一覧から漏れていたためか）は開けた資料では確かめられず、Decanter の別のコラムは、カントメルルは1855年の元の一覧に最後に書き足されたものだったと書くなど、説明は資料で分かれる。"
+    }
+   ]
   },
   {
    "id": "o033",
@@ -2108,7 +2506,6 @@
    "title_ja": "日本のワイン造りはどう始まったのか",
    "title_en": "How did Japanese winemaking begin?",
    "answer": "1877年、山梨の民間会社が2人をフランスへ送ったことが出発点とされる",
-   "ep": "w09",
    "disputed": [
     "「日本初」は定義（民間会社か、醸造そのものか）で変わるため、「日本初の民間ワイン会社とされる」と書く。",
     "会社の解散は1886年、宮崎光太郎による再開は1888年とされるが、いずれも「とされる」の記述。"
@@ -2121,7 +2518,7 @@
      "visual": "山梨のぶどう畑の遠景（アニメ調）"
     },
     {
-     "line": "1877年、明治10年。大日本山梨葡萄酒会社が生まれました。日本初の民間ワイン会社とされます。",
+     "line": "1877年、明治10年。大日本山梨葡萄酒会社が生まれました。日本初の近代的なワイナリーとされます。",
      "facts": [
       0
      ],
@@ -2129,7 +2526,7 @@
      "visual": "年表の1877年に印"
     },
     {
-     "line": "会社は高野正誠さんと土屋龍憲さんを選び、同年10月に横浜港からフランス船で送ったとされます。",
+     "line": "会社は高野正誠さんと土屋龍憲さんの2人をフランスへ送りました。",
      "facts": [
       1
      ],
@@ -2137,11 +2534,11 @@
      "visual": "港と帆船の遠景"
     },
     {
-     "line": "目的は、1年でブドウ栽培と醸造の技術を学ぶことだったとされます。",
+     "line": "目的は、ブドウ栽培と醸造を学ばせることだったとされます。",
      "facts": [
       1
      ],
-     "telop": "学ぶのは1年",
+     "telop": "学ぶのは栽培と醸造",
      "visual": "ぶどうと樽の手元"
     },
     {
@@ -2176,25 +2573,25 @@
      "telop": "How did it begin?"
     },
     {
-     "line": "In 1877, the Meiji era, a company in Yamanashi was founded. It is considered Japan's first private winery company.",
+     "line": "In 1877, the Meiji era, a company in Yamanashi was founded. Decanter calls it Japan's first modern winery.",
      "facts": [
       0
      ],
      "telop": "1877: a company is born"
     },
     {
-     "line": "It picked two men, Takano and Tsuchiya, and sent them to France by ship from Yokohama that October.",
+     "line": "It sent two men, Takano and Tsuchiya, to France.",
      "facts": [
       1
      ],
      "telop": "Two men sent to France"
     },
     {
-     "line": "The goal is said to have been to learn grape growing and winemaking in one year.",
+     "line": "The aim is said to have been to learn grape growing and winemaking.",
      "facts": [
       1
      ],
-     "telop": "One year to learn"
+     "telop": "Learn growing and making"
     },
     {
      "line": "But back home, French-style wine was hard for people in Japan to accept, and the company is said to have dissolved in 1886.",
@@ -2221,9 +2618,66 @@
    "caution": "「日本初」は定義で変わるため「日本初の民間ワイン会社とされる」と書く。人名表記（龍憲／竜憲）は資料で揺れる。飲酒を勧める表現にしない。20歳未満を想起させる表現・画にしない。各媒体の酒類広告の決まりを公開前に確かめる。",
    "unverified": [
     "全事実が原文での照合前（verified が false）。",
-    "出港日・船名・渡仏人数の資料間の差は確かめていない。"
+    "出港日・船名・渡仏人数の資料間の差は確かめていない。",
+    "企画帳の元の企画（w09）の事実は書き換えていない。ここには、開ける出典で確かめ直した文を載せている。"
    ],
-   "audit": "未照合の事実1・3に頼る行（目的、設備の引き継ぎ）を「とされる」に直した。「失敗で終わった」は事実にない評価なので「解散した」に直した。英語は同様に直し、「hard to sell」は事実（受け入れられにくい）を超えるため「hard for people in Japan to accept」に直した。"
+   "audit": "未照合の事実1・3に頼る行（目的、設備の引き継ぎ）を「とされる」に直した。「失敗で終わった」は事実にない評価なので「解散した」に直した。英語は同様に直し、「hard to sell」は事実（受け入れられにくい）を超えるため「hard for people in Japan to accept」に直した。 ／ 出典の確かめ直し：『日本初の民間』を『近代的』に、10月・横浜港・1年の部分を削除（一覧内の資料で未確認）。",
+   "ep_ref": "w09",
+   "facts": [
+    {
+     "t": "大日本山梨葡萄酒会社は1877年（明治10年）に勝沼で設立された日本初の近代的なワイナリーで、シャトー・メルシャンはその系譜を引くと Decanter は書く。",
+     "src": "Decanter『Yamanashi regional profile』",
+     "url": "https://www.decanter.com/wine/japan/yamanashi-regional-profile-six-star-wines-to-try/",
+     "tier": "B",
+     "verified": true,
+     "src_old": "甲州市移住支援ポータル『甲州らいふ』（甲州市）",
+     "url_old": "https://www.city.koshu.yamanashi.jp/iju/54things/articles/no-126.html",
+     "t_old": "大日本山梨葡萄酒会社は明治10年（1877年）に誕生した日本初の民間ワイン会社とされ、シャトー・メルシャンの源流。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "In 1877, Japan’s first modern winery",
+       "Mercian traces its heritage to Japan’s first modern winery, founded in 1877."
+      ],
+      "url": "https://www.decanter.com/wine/japan/yamanashi-regional-profile-six-star-wines-to-try/",
+      "note": "『民間』は Decanter の本文にないので『近代的』に合わせた。県・市の公式ページは一覧外で開けない。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "会社は高野正誠・土屋龍憲の2人をフランスへ送り、ブドウ栽培と醸造を学ばせた。",
+     "src": "Decanter『Yamanashi regional profile』",
+     "url": "https://www.decanter.com/wine/japan/yamanashi-regional-profile-six-star-wines-to-try/",
+     "tier": "B",
+     "verified": true,
+     "src_old": "山梨県『ふれあい』Vol.47",
+     "url_old": "https://www.pref.yamanashi.jp/documents/69975/fureai_vol47_16-17.pdf",
+     "t_old": "会社は高野正誠・土屋龍憲の2人を選び、同年10月に横浜港を出港したフランス船でフランスへ送った。目的は1年でブドウ栽培と醸造技術を学ぶこと。",
+     "v": {
+      "verdict": "一致",
+      "quote": [
+       "Two young men, Masanari Takano and Ryuken Tsuchiya, were sent to France to study viticulture and oenology."
+      ],
+      "url": "https://www.decanter.com/wine/japan/yamanashi-regional-profile-six-star-wines-to-try/",
+      "note": "同年10月・横浜港・フランス船・1年という部分は一覧内の資料で確かめられなかったので外した。",
+      "date": "2026-12-18"
+     }
+    },
+    {
+     "t": "帰国後、フランス流のワインは当時の日本人に受け入れられにくく、会社は1886年に解散したとされる。",
+     "src": "国土交通省 多言語解説データベース",
+     "url": "https://www.mlit.go.jp/tagengo-db/common/001557420.pdf",
+     "tier": "S",
+     "verified": false
+    },
+    {
+     "t": "元株主の宮崎光太郎氏が設備を引き継いで1888年に甲斐産ワイナリーを始めたとされる。",
+     "src": "国土交通省 多言語解説データベース",
+     "url": "https://www.mlit.go.jp/tagengo-db/common/001557420.pdf",
+     "tier": "S",
+     "verified": false
+    }
+   ]
   },
   {
    "id": "o039",
@@ -2297,7 +2751,7 @@
      }
     },
     {
-     "t": "昼夜を合わせた1日（nychthemeron）を24時間に分けたのは、おそらくニカイアのヒッパルコスが最初である。",
+     "t": "ヒッパルコスが昼夜24時間の分割を最初に行ったのはおそらく、とWikipediaは述べる。一方HISTORYは、古代エジプト人が1日24時間という考えを生み出したと述べる。",
      "src": "Wikipedia「Hour」",
      "url": "https://en.wikipedia.org/wiki/Hour",
      "tier": "C",
@@ -2310,7 +2764,17 @@
       "url": "https://en.wikipedia.org/wiki/Hour",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "HISTORY「How People Kept Time Before Clocks」",
+      "url": "https://www.history.com/articles/ancient-timekeeping",
+      "tier": "B",
+      "quote": [
+       "not long after the Egyptians came up with the concept of the 24-hour day"
+      ],
+      "note": "格Bの記事は24時間の1日の考案をエジプト人とし、Wikipediaのヒッパルコス説と食い違う（記事は傍証的な一文で、ヒッパルコスには触れない）。"
+     },
+     "t_old": "昼夜を合わせた1日（nychthemeron）を24時間に分けたのは、おそらくニカイアのヒッパルコスが最初である。"
     },
     {
      "t": "紀元前1世紀のアテネの風の塔は、日時計と機械式の指示器で24時間の1日を示した。",
@@ -2347,7 +2811,8 @@
    ],
    "disputed": [
     "24等分を最初に行った人と場所は、バビロニア説・エジプト説・ヒッパルコス説でWikipedia「Hour」「Equinoctial hours」の記述が分かれ、定まっていない。",
-    "Wikipedia「Hour」は、バビロニア人が1日を24等分したというのは古代の著者の誤解だと述べる一方、「Equinoctial hours」は等時間の使用をバビロニアとしており、二つの記述が食い違う。"
+    "Wikipedia「Hour」は、バビロニア人が1日を24等分したというのは古代の著者の誤解だと述べる一方、「Equinoctial hours」は等時間の使用をバビロニアとしており、二つの記述が食い違う。",
+    "事実5は出典で説明が分かれる：格Bの記事は24時間の1日の考案をエジプト人とし、Wikipediaのヒッパルコス説と食い違う（記事は傍証的な一文で、ヒッパルコスには触れない）。（HISTORY「How People Kept Time Before Clocks」）"
    ],
    "script_ja": [
     {
@@ -2381,7 +2846,7 @@
      "visual": "粘土板と星空の年表"
     },
     {
-     "line": "昼夜を合わせて24に分けたのは、ギリシャのヒッパルコスという説があります。",
+     "line": "昼夜を合わせて24に分けたのは、ギリシャのヒッパルコスという説があり、エジプト起源とする記事もあります。",
      "facts": [
       4
      ],
@@ -2433,7 +2898,7 @@
      "telop": "About 2,400 years ago"
     },
     {
-     "line": "Greek astronomer Hipparchus is probably the first to divide a full day and night into twenty-four.",
+     "line": "Greek astronomer Hipparchus is probably the first to divide a full day and night into twenty-four, though one source credits the Egyptians with the idea.",
      "facts": [
       4
      ],
@@ -2460,7 +2925,7 @@
     "国立天文台の暦Wikiは検索要約でしか確認しておらず、ヘロドトスの記述の扱いも本文未確認",
     "時計（機械式）がいつから24時間表示かという点は未調査"
    ],
-   "audit": "JA最終行『古代の星空の名残』は事実6（現在の1時間は季節変動を除いた等時間）の範囲外のため、本文どおりの内容に修正。EN第2行の『星が順に昇る』を本文の『12の星座が夜空に現れる』に合わせ、EN最終行も同様に修正。"
+   "audit": "JA最終行『古代の星空の名残』は事実6（現在の1時間は季節変動を除いた等時間）の範囲外のため、本文どおりの内容に修正。EN第2行の『星が順に昇る』を本文の『12の星座が夜空に現れる』に合わせ、EN最終行も同様に修正。 ／ 出典の確かめ直し：行4（fact4）をヒッパルコス説とエジプト起源説の併記に直した。"
   },
   {
    "id": "o041",
@@ -2502,7 +2967,7 @@
      }
     },
     {
-     "t": "惑星の週もユダヤの週もバビロニア暦の7日周期に着想を得た可能性があるが、その証拠は弱い。",
+     "t": "Wikipediaは、惑星の週もユダヤの週もバビロニア暦の7日周期に着想を得た可能性はあるが証拠は弱いとする。一方HISTORYは、バビロニア人が紀元前2300年ごろに7日の暦を最初に作り、それをローマ人が採り入れたと述べる。",
      "src": "Wikipedia「Week」",
      "url": "https://en.wikipedia.org/wiki/Week",
      "tier": "C",
@@ -2515,7 +2980,17 @@
       "url": "https://en.wikipedia.org/wiki/Week",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "HISTORY「Why 4 Days of the Week Are Named After Norse Gods」",
+      "url": "https://www.history.com/articles/norse-god-weekday-names",
+      "tier": "B",
+      "quote": [
+       "first developed a seven-day calendar around 2300 B.C."
+      ],
+      "note": "Wikipediaは「証拠は弱い」、HISTORYはバビロニア起源を断定的に記す。評価が分かれる。"
+     },
+     "t_old": "惑星の週もユダヤの週もバビロニア暦の7日周期に着想を得た可能性があるが、その証拠は弱い。"
     },
     {
      "t": "紀元321年、コンスタンティヌス帝がローマ帝国で7日の週を定め、日曜を公休日とした。",
@@ -2585,7 +3060,8 @@
    "disputed": [
     "7日週の起源がバビロニアかユダヤかは、Wikipedia「Week」が「証拠は弱い」とするとおり定まっていない。",
     "惑星の週の起源は、Wikipedia「Week」で「議論がある」とされている。",
-    "月の満ち欠けとの関係は、今回開いた出典で確かめられなかったため扱わない。"
+    "月の満ち欠けとの関係は、今回開いた出典で確かめられなかったため扱わない。",
+    "事実3は出典で説明が分かれる：Wikipediaは「証拠は弱い」、HISTORYはバビロニア起源を断定的に記す。評価が分かれる。（HISTORY「Why 4 Days of the Week Are Named After Norse Gods」）"
    ],
    "script_ja": [
     {
@@ -2629,7 +3105,7 @@
      "visual": "ローマ風の年表"
     },
     {
-     "line": "バビロニア起源説もありますが、証拠は弱いとされます。",
+     "line": "バビロニア起源説もあり、資料によって評価が分かれます。",
      "facts": [
       2
      ],
@@ -2690,7 +3166,7 @@
      "telop": "AD 321"
     },
     {
-     "line": "Some say Babylon inspired it, but the evidence is weak. Our week seems a blend of cultures.",
+     "line": "Some sources credit Babylon, though others call the evidence weak. Our week seems a blend of cultures.",
      "facts": [
       2
      ],
@@ -2703,7 +3179,7 @@
     "月の満ち欠け（約29.5日の4分割）説の出典は未確認",
     "日本の曜日の導入時期は未調査"
    ],
-   "audit": "JA第2行を事実0・1の範囲（惑星の週の起源は議論あり／ユダヤの週とつながる）に絞り、facts番号を[0,1]に。JA最終行は断定を避け『考えられています』に。EN第2・4・7行を同様に本文の範囲へ。"
+   "audit": "JA第2行を事実0・1の範囲（惑星の週の起源は議論あり／ユダヤの週とつながる）に絞り、facts番号を[0,1]に。JA最終行は断定を避け『考えられています』に。EN第2・4・7行を同様に本文の範囲へ。 ／ 出典の確かめ直し：行5（fact2）の「証拠は弱い」を、評価が分かれる旨に直した。"
   },
   {
    "id": "o042",
@@ -2713,69 +3189,80 @@
    "answer": "中国で生まれ、105年の蔡倫が改良して広げたとされる。西へは中央アジア、バグダッドを経て13世紀に欧州へ",
    "facts": [
     {
-     "t": "製紙法は東アジアで、遅くとも西暦105年に漢の宦官・蔡倫によって確立された。",
-     "src": "Wikipedia「Paper」",
-     "url": "https://en.wikipedia.org/wiki/Paper",
-     "tier": "C",
+     "t": "漢の宦官・蔡倫が西暦105年に、質の高い筆記用の紙を初めて作った人物とされる。",
+     "src": "HISTORY「10 Inventions From China's Han Dynasty That Changed the World」",
+     "url": "https://www.history.com/articles/han-dynasty-inventions",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "at least as early as 105 CE by the Han court eunuch Cai Lun"
+       "Cai Lun, a eunuch in the Han court in A.D. 105, is credited as the inventor of the first really high-quality writing paper"
       ],
-      "url": "https://en.wikipedia.org/wiki/Paper",
-      "note": "",
+      "url": "https://www.history.com/articles/han-dynasty-inventions",
+      "note": "「遅くとも」「確立」は記事にない。記事は蔡倫を高品質な筆記用紙の発明者とする。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「Paper」",
+     "url_old": "https://en.wikipedia.org/wiki/Paper",
+     "t_old": "製紙法は東アジアで、遅くとも西暦105年に漢の宦官・蔡倫によって確立された。"
     },
     {
-     "t": "紀元前2世紀の紙のような材料の考古学的証拠が中国に存在する。",
-     "src": "Wikipedia「Paper」",
-     "url": "https://en.wikipedia.org/wiki/Paper",
-     "tier": "C",
+     "t": "中国の墓から見つかった現存最古の紙片は、紀元前140〜87年ごろのものである（麻繊維でできた粗い紙）。",
+     "src": "HISTORY「10 Inventions From China's Han Dynasty That Changed the World」",
+     "url": "https://www.history.com/articles/han-dynasty-inventions",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "archaeological evidence exists of 2nd century BCE paper-like material in China"
+       "dates back to sometime between 140 and 87 B.C."
       ],
-      "url": "https://en.wikipedia.org/wiki/Paper",
-      "note": "",
+      "url": "https://www.history.com/articles/han-dynasty-inventions",
+      "note": "「紀元前2世紀」を「紀元前140〜87年」に直した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「Paper」",
+     "url_old": "https://en.wikipedia.org/wiki/Paper",
+     "t_old": "紀元前2世紀の紙のような材料の考古学的証拠が中国に存在する。"
     },
     {
-     "t": "蔡倫の最も有名な改良は105年で、樹皮・麻くず・古布・漁網を使って製紙法を大きく改良した。",
-     "src": "Wikipedia「Cai Lun」",
-     "url": "https://en.wikipedia.org/wiki/Cai_Lun",
-     "tier": "C",
+     "t": "蔡倫は樹皮・麻・布くず・漁網くずを砕いて混ぜ合わせ、質の高い紙を作ったとされる。",
+     "src": "HISTORY「10 Inventions From China's Han Dynasty That Changed the World」",
+     "url": "https://www.history.com/articles/han-dynasty-inventions",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "tree bark, hemp waste, old rags, and fishnets"
+       "fashioned by crushing and combining tree bark, hemp, linen rags, and scraps from fishing nets"
       ],
-      "url": "https://en.wikipedia.org/wiki/Cai_Lun",
-      "note": "",
+      "url": "https://www.history.com/articles/han-dynasty-inventions",
+      "note": "「大きく改良」は記事にない。原料は一致（麻くず→麻・亜麻布）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「Cai Lun」",
+     "url_old": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "t_old": "蔡倫の最も有名な改良は105年で、樹皮・麻くず・古布・漁網を使って製紙法を大きく改良した。"
     },
     {
-     "t": "蔡倫が伝統的に紙の発明者とされるが、紙の前身は紀元前3世紀からあり、彼の貢献は発明ではなく革新だった。",
-     "src": "Wikipedia「Cai Lun」",
-     "url": "https://en.wikipedia.org/wiki/Cai_Lun",
-     "tier": "C",
+     "t": "最古の紙片は蔡倫より前（紀元前140〜87年ごろ）のもので、蔡倫は質の高い筆記用紙を初めて作った人物とされる。",
+     "src": "HISTORY「10 Inventions From China's Han Dynasty That Changed the World」",
+     "url": "https://www.history.com/articles/han-dynasty-inventions",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "earlier forms of paper have existed since the 3rd century BCE",
-       "so his contributions were an innovation, rather than an invention"
+       "is credited as the inventor of the first really high-quality writing paper"
       ],
-      "url": "https://en.wikipedia.org/wiki/Cai_Lun",
-      "note": "",
+      "url": "https://www.history.com/articles/han-dynasty-inventions",
+      "note": "「紀元前3世紀から」は確認できず、支えられる範囲に絞った。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「Cai Lun」",
+     "url_old": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "t_old": "蔡倫が伝統的に紙の発明者とされるが、紙の前身は紀元前3世紀からあり、彼の貢献は発明ではなく革新だった。"
     },
     {
      "t": "通説は751年のタラス河畔の戦いでイスラム世界に製紙が伝わったとするが、同ページはこれに異を唱える。",
@@ -2811,23 +3298,26 @@
      }
     },
     {
-     "t": "バグダッドでは8世紀末までに紙が作られていた。",
-     "src": "Wikipedia「Paper」",
-     "url": "https://en.wikipedia.org/wiki/Paper",
-     "tier": "C",
+     "t": "カリフのハールーン・アッラシードがバグダッドに製紙所を造り、そこからエジプト・北アフリカ・スペインへ製紙が伝わった。",
+     "src": "HISTORY「Silk Road: 8 Goods Traded」",
+     "url": "https://www.history.com/articles/silk-road-trade-goods",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Paper was being made in Baghdad by the late 8th century."
+       "The Caliph Harun al-Rashid built a paper mill in Baghdad"
       ],
-      "url": "https://en.wikipedia.org/wiki/Paper",
-      "note": "",
+      "url": "https://www.history.com/articles/silk-road-trade-goods",
+      "note": "「8世紀末までに」の年代は記事にない。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「Paper」",
+     "url_old": "https://en.wikipedia.org/wiki/Paper",
+     "t_old": "バグダッドでは8世紀末までに紙が作られていた。"
     },
     {
-     "t": "13世紀に紙の知識と利用は中東から中世ヨーロッパに広まり、水力の製紙場が最初に造られた。",
+     "t": "紙がヨーロッパへ届いた時期は、HISTORYは12〜13世紀（スペイン経由）、Wikipediaは13世紀（中東から中世ヨーロッパへ広まり、水力の製紙場が造られた）とする。",
      "src": "Wikipedia「Paper」",
      "url": "https://en.wikipedia.org/wiki/Paper",
      "tier": "C",
@@ -2840,12 +3330,23 @@
       "url": "https://en.wikipedia.org/wiki/Paper",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "HISTORY「Silk Road: 8 Goods Traded」",
+      "url": "https://www.history.com/articles/silk-road-trade-goods",
+      "tier": "B",
+      "quote": [
+       "where paper finally reached Europe in the 12th and 13th centuries"
+      ],
+      "note": "Wikipediaは13世紀、HISTORYは12〜13世紀。水力製紙場の記述は確認できず。"
+     },
+     "t_old": "13世紀に紙の知識と利用は中東から中世ヨーロッパに広まり、水力の製紙場が最初に造られた。"
     }
    ],
    "disputed": [
     "タラス河畔の戦い（751年）で唐の紙職人が捕らえられて製紙が伝わったという話は通説だが、Wikipedia「Paper」はパンジケントや敦煌の紙文書を挙げて、それ以前から紙は地域にあったと指摘する。",
-    "蔡倫を紙の発明者とする説は、Wikipedia「Cai Lun」が「発明ではなく革新」とするとおり、改良者とみるのが妥当である。"
+    "蔡倫を紙の発明者とする説は、Wikipedia「Cai Lun」が「発明ではなく革新」とするとおり、改良者とみるのが妥当である。",
+    "事実8は出典で説明が分かれる：Wikipediaは13世紀、HISTORYは12〜13世紀。水力製紙場の記述は確認できず。（HISTORY「Silk Road: 8 Goods Traded」）"
    ],
    "script_ja": [
     {
@@ -2855,7 +3356,7 @@
      "visual": "白い紙の手元アップ"
     },
     {
-     "line": "通説では、漢の宦官、蔡倫が西暦105年ごろ、製紙法を確立したとされます。",
+     "line": "通説では、漢の宦官、蔡倫が西暦105年に、質の高い紙を作ったとされます。",
      "facts": [
       0
      ],
@@ -2863,7 +3364,7 @@
      "visual": "地図の中国に印がつく図"
     },
     {
-     "line": "ただ、紀元前2世紀の紙のような物も中国で見つかり、蔡倫は改良した人とみられ、樹皮や麻くず、古布、漁網を使ったといいます。",
+     "line": "ただ、紀元前140〜87年ごろの紙片が中国の墓で見つかり、蔡倫は樹皮や麻、古布、漁網を砕いて質の高い紙にしたといいます。",
      "facts": [
       1,
       3,
@@ -2889,7 +3390,7 @@
      "visual": "発掘された紙片の手元アップ"
     },
     {
-     "line": "8世紀末にはバグダッドで紙が作られ、13世紀にヨーロッパへ広まりました。",
+     "line": "バグダッドではカリフが製紙所を造り、紙は12〜13世紀にヨーロッパへ届きました。",
      "facts": [
       6,
       7
@@ -2911,14 +3412,14 @@
      "telop": "Where was paper born?"
     },
     {
-     "line": "Paper took shape in East Asia. Tradition credits Cai Lun, a Han court eunuch, around 105 CE.",
+     "line": "Paper took shape in East Asia. Tradition credits Cai Lun, a Han court eunuch, with high-quality paper in 105 CE.",
      "facts": [
       0
      ],
      "telop": "Cai Lun, 105 CE"
     },
     {
-     "line": "But paper-like material from the 2nd century BCE has been found there, so Cai Lun is seen as an improver.",
+     "line": "But a crude paper scrap from between 140 and 87 BCE has been found in China, long before Cai Lun.",
      "facts": [
       1,
       3
@@ -2947,7 +3448,7 @@
      "telop": "Paper came earlier"
     },
     {
-     "line": "By the late 8th century Baghdad made paper, and by the 13th century it spread to Europe.",
+     "line": "A Caliph built a paper mill in Baghdad, and paper reached Europe in the 12th and 13th centuries.",
      "facts": [
       6,
       7
@@ -2962,7 +3463,7 @@
     "1986年甘粛省の前漢初期の紙片（放馬灘）は検索要約のみで、本文未確認",
     "Oxford Cabinetなど他出典は検索要約のみ"
    ],
-   "audit": "JA第2行の『後漢』は本文に無く『漢』に直し『しくみを整えた』を『製紙法を確立』に。JA第5行『中央アジアに』を本文の『その地域に』に。EN第2行『Paper came from China』を『East Asia』に、EN第6行を文書の出土地（パンジケントと敦煌）に合わせて修正。"
+   "audit": "JA第2行の『後漢』は本文に無く『漢』に直し『しくみを整えた』を『製紙法を確立』に。JA第5行『中央アジアに』を本文の『その地域に』に。EN第2行『Paper came from China』を『East Asia』に、EN第6行を文書の出土地（パンジケントと敦煌）に合わせて修正。 ／ 出典の確かめ直し：行1・2（fact0-3）を紀元前140〜87年の紙片と高品質紙の作り手に、行5（fact6,7）を8世紀末の年代なし・12〜13世紀に直した。EN行5（fact5）は変更なし。"
   },
   {
    "id": "o045",
@@ -2972,7 +3473,7 @@
    "answer": "13世紀末のイタリア（ピサかフィレンツェ付近）で作られたと推定される。発明者は不明",
    "facts": [
     {
-     "t": "最初の眼鏡は、イタリア中部、おそらくピサかフィレンツェで、1290年ごろまでに作られたと推定されている。",
+     "t": "最初の眼鏡は13世紀末に北イタリアで発明された（ガラス生産の中心地だった）。Wikipediaはイタリア中部、おそらくピサかフィレンツェと推定する。",
      "src": "Wikipedia「Glasses」",
      "url": "https://en.wikipedia.org/wiki/Glasses",
      "tier": "C",
@@ -2986,6 +3487,15 @@
       "url": "https://en.wikipedia.org/wiki/Glasses",
       "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。本文は『1290年ごろまでに』（by about 1290）。",
       "date": "2026-12-18"
+     },
+     "also": {
+      "src": "NPR「What Did Nearsighted Humans Do Before Glasses?」",
+      "url": "https://www.npr.org/sections/health-shots/2016/07/07/484835077/what-did-nearsighted-humans-do-before-glasses",
+      "tier": "B",
+      "quote": [
+       "the earliest known eyeglasses were invented in northern Italy"
+      ],
+      "note": "NPRは北イタリア、Wikipediaは中部（ピサ・フィレンツェ）。1290年という年の記述はNPRにない。"
      }
     },
     {
@@ -3090,7 +3600,8 @@
    "disputed": [
     "発明者はアレッサンドロ・デッラ・スピーナとされることがあるが、年代記は最初の製作者は別人としている。",
     "サルヴィーノ・デッリ・アルマーティ説は、Wikipedia「Glasses」が誤りとして退けている。",
-    "マルコ・ポーロが中国で眼鏡を見たという話は、Wikipedia「Glasses」によれば彼の記録に根拠がない。"
+    "マルコ・ポーロが中国で眼鏡を見たという話は、Wikipedia「Glasses」によれば彼の記録に根拠がない。",
+    "事実1は出典で説明が分かれる：NPRは北イタリア、Wikipediaは中部（ピサ・フィレンツェ）。1290年という年の記述はNPRにない。（NPR「What Did Nearsighted Humans Do Before Glasses?」）"
    ],
    "script_ja": [
     {
@@ -3100,7 +3611,7 @@
      "visual": "古い眼鏡のアップ"
     },
     {
-     "line": "1290年ごろまでに、イタリア中部、おそらくピサかフィレンツェで作られたと推定されています。",
+     "line": "13世紀末のイタリアで作られたとされます。場所は北部とも、中部のピサやフィレンツェともいわれます。",
      "facts": [
       0
      ],
@@ -3157,7 +3668,7 @@
      "telop": "Who invented glasses?"
     },
     {
-     "line": "Estimated to be central Italy, probably Pisa or Florence, by about 1290.",
+     "line": "Likely made in Italy in the late 13th century, in the north by one account, near Pisa or Florence by another.",
      "facts": [
       0
      ],
@@ -3215,7 +3726,7 @@
     "眼鏡が当初どんな人に使われたかは未確認",
     "1352年のトンマーゾ・ダ・モデナの肖像画は取り上げていない"
    ],
-   "audit": "JA第2行を『by about 1290』に合わせ『1290年ごろまで』『おそらく』『推定』に。JA第3行は『ピサの修道士』を『ジョルダーノ・ダ・ピサ』に。JA第4行『秘密にしていて』を本文の『共有したがらず』に。JA第5行の『ガラスの島』は本文に無いため削除。EN第2・4・8行も同様に修正（『kept the secret』『craft secret』は本文に無い）。"
+   "audit": "JA第2行を『by about 1290』に合わせ『1290年ごろまで』『おそらく』『推定』に。JA第3行は『ピサの修道士』を『ジョルダーノ・ダ・ピサ』に。JA第4行『秘密にしていて』を本文の『共有したがらず』に。JA第5行の『ガラスの島』は本文に無いため削除。EN第2・4・8行も同様に修正（『kept the secret』『craft secret』は本文に無い）。 ／ 出典の確かめ直し：行1（fact0）を13世紀末・場所は北部説と中部説の併記に直した。"
   },
   {
    "id": "o058",
@@ -3225,20 +3736,24 @@
    "answer": "1994年、日本のデンソーが自動車部品の生産管理のために開発した",
    "facts": [
     {
-     "t": "QRコードは1994年、日本のデンソーウェーブの原昌宏によって、自動車部品の管理用に発明された二次元バーコードである。",
-     "src": "Wikipedia「QR code」",
-     "url": "https://en.wikipedia.org/wiki/QR_code",
-     "tier": "C",
+     "t": "QRコードは1994年にデンソーが開発し、当初の用途は自動車部品の生産管理だった。開発者にデンソーウェーブの原昌宏氏がいる。",
+     "src": "日経クロステック「25歳のQRコード…」",
+     "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/02733/",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "invented in 1994 by Masahiro Hara of the Japanese company Denso Wave for labelling automobile parts"
+       "デンソーがQRコードを開発したのは1994年。当初の用途は自動車部品の生産管理だった。",
+       "QRコードの開発者である同社の原昌宏AUTO-ID事業部主席技師らが登壇した"
       ],
-      "url": "https://en.wikipedia.org/wiki/QR_code",
-      "note": "",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/02733/",
+      "note": "「二次元バーコード」「発明」の語は日経記事にない（ニュースイッチは「初の二次元バーコード」と述べる）。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「QR code」",
+     "url_old": "https://en.wikipedia.org/wiki/QR_code",
+     "t_old": "QRコードは1994年、日本のデンソーウェーブの原昌宏によって、自動車部品の管理用に発明された二次元バーコードである。"
     },
     {
      "t": "QRコードは、かんばん方式で知られる自動車部品の生産管理を狙いに、デンソーが1994年に開発した。",
@@ -3339,20 +3854,23 @@
      }
     },
     {
-     "t": "デンソーウェーブはQRコードに関する多数の特許を持つが、その行使を限定的にとどめている。",
-     "src": "Wikipedia「QR code」",
-     "url": "https://en.wikipedia.org/wiki/QR_code",
-     "tier": "C",
+     "t": "規格化されたQRコードについて、デンソーウェーブは保有する特許の権利行使を行わないと宣言している。",
+     "src": "ニュースイッチ（日刊工業新聞社）2019年10月19日",
+     "url": "https://newswitch.jp/p/19696",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "has chosen to exercise them in a limited fashion"
+       "規格化されたQRコードについて、デンソーウェーブは保有する特許の権利行使を行わないことを宣言している"
       ],
-      "url": "https://en.wikipedia.org/wiki/QR_code",
-      "note": "",
+      "url": "https://newswitch.jp/p/19696",
+      "note": "「限定的にとどめている」を、記事の「権利行使を行わない」宣言に直した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia「QR code」",
+     "url_old": "https://en.wikipedia.org/wiki/QR_code",
+     "t_old": "デンソーウェーブはQRコードに関する多数の特許を持つが、その行使を限定的にとどめている。"
     }
    ],
    "disputed": [
@@ -3555,19 +4073,22 @@
     },
     {
      "t": "河南省の官荘遺跡は、紀元前640〜550年に鋤の形の青銅貨を作った、年代がはっきりした最古の鋳造所とされる。",
-     "src": "Wikipedia 'Coin'（National Geographic 記事を引用）",
-     "url": "https://en.wikipedia.org/wiki/Coin",
-     "tier": "C",
+     "src": "Smithsonian Magazine 'World's Oldest Known Coin Mint Found in China'",
+     "url": "https://www.smithsonianmag.com/smart-news/worlds-oldest-known-coin-mint-found-china-180978394/",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "produced shovel-shaped bronze coins between 640 B.C. and 550 B.C."
+       "the world’s oldest known coin manufacturing site",
+       "the workshop began minting operations between 640 and 550 B.C.E."
       ],
-      "url": "https://en.wikipedia.org/wiki/Coin",
-      "note": "Wikipedia 'Coin' 本文に官荘（Guanzhuang）・河南省・最古の年代確定鋳造所とある。",
+      "url": "https://www.smithsonianmag.com/smart-news/worlds-oldest-known-coin-mint-found-china-180978394/",
+      "note": "Smithsonian Magazine と National Geographic の本文の両方で確認。ただし NG は、中国の鋳造所が「リディアの硬貨より古い」と断定はできないという専門家の見方も載せる。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'Coin'（National Geographic 記事を引用）",
+     "url_old": "https://en.wikipedia.org/wiki/Coin"
     },
     {
      "t": "交子は11世紀ごろ四川の成都に現れた手形で、貨幣学者は史上初の紙幣とみなす。",
@@ -4030,24 +4551,27 @@
    "answer": "空位の記号は古代バビロニアなどにあり、数としてのゼロは628年のインドで論じられた（年代は諸説）。",
    "facts": [
     {
-     "t": "バビロニアでは紀元前300年までに、斜めの2つのくさびの記号を空位を示す記号として使ったが、数としては扱われなかった。",
-     "src": "Wikipedia '0'",
-     "url": "https://en.wikipedia.org/wiki/0",
-     "tier": "C",
+     "t": "バビロニアでは紀元前3世紀ごろ、2つの小さなくさびの記号を、位取りで空いた位を示すために使った（数として扱われるようになったのはインドで）。",
+     "src": "HISTORY 'Who Invented the Zero?'",
+     "url": "https://www.history.com/articles/who-invented-the-zero",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "By 300 BC, a punctuation symbol (two slanted wedges) was repurposed as a placeholder",
-       "these placeholder signs were not considered a numerical value"
+       "the first recorded use of a zero-like symbol dates to sometime around the third century B.C. in ancient Babylon",
+       "two small wedges"
       ],
-      "url": "https://en.wikipedia.org/wiki/0",
-      "note": "",
+      "url": "https://www.history.com/articles/who-invented-the-zero",
+      "note": "年は「紀元前300年までに」から「紀元前3世紀ごろ」へ。数として扱われたのがインドという点は Smithsonian Magazine（Carbon Dating…）が支える。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia '0'",
+     "url_old": "https://en.wikipedia.org/wiki/0",
+     "t_old": "バビロニアでは紀元前300年までに、斜めの2つのくさびの記号を空位を示す記号として使ったが、数としては扱われなかった。"
     },
     {
-     "t": "メソアメリカの長期暦では空位の記号が使われ、最古の例（チアパ・デ・コルソの石碑）の日付は紀元前36年である。",
+     "t": "メソアメリカの長期暦では空位の記号が使われ、最古の例（チアパ・デ・コルソの石碑）の日付は紀元前36年である。一方 HISTORY は、マヤが暦で空位を示す記号を使い始めたのは紀元後350年ごろと書く（何を最古の例とみるかの基準が違う可能性がある）。",
      "src": "Wikipedia '0'",
      "url": "https://en.wikipedia.org/wiki/0",
      "tier": "C",
@@ -4060,7 +4584,17 @@
       "url": "https://en.wikipedia.org/wiki/0",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "HISTORY 'Who Invented the Zero?'",
+      "url": "https://www.history.com/articles/who-invented-the-zero",
+      "tier": "B",
+      "quote": [
+       "when the Mayans began using a zero marker in their calendars"
+      ],
+      "note": "Wikipedia は最古の例をチアパ・デ・コルソの石碑・紀元前36年とするが、HISTORY は紀元後350年ごろと書く。基準（記号の種類・暦の日付）が違う可能性があり、台本は年を出していないので変更不要。"
+     },
+     "t_old": "メソアメリカの長期暦では空位の記号が使われ、最古の例（チアパ・デ・コルソの石碑）の日付は紀元前36年である。"
     },
     {
      "t": "2017年のオックスフォード大学の炭素年代測定で、インドのバクシャーリー写本の一部が3〜4世紀と分かった。そこでは空位に点が使われている。",
@@ -4097,19 +4631,22 @@
     },
     {
      "t": "876年のグワーリヤルの寺院の碑文に、十進法の数字としての小さな円のゼロが確実に現れる。",
-     "src": "Wikipedia '0'",
-     "url": "https://en.wikipedia.org/wiki/0",
-     "tier": "C",
+     "src": "林隆夫『ゼロの発見』科学史研究27(166), 1988（J-STAGE）",
+     "url": "https://www.jstage.jst.go.jp/article/jhsj/27/166/27_84/_pdf/-char/ja",
+     "tier": "S",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "a small circle, appears on a stone inscription found at the Chaturbhuj Temple, Gwalior, in India, dated AD 876"
+       "Bhojadeva の Gwalior 碑文の1つ（a. D. 876）",
+       "と270とが小円をゼロ記号として位取りで表現されてい"
       ],
-      "url": "https://en.wikipedia.org/wiki/0",
-      "note": "",
+      "url": "https://www.jstage.jst.go.jp/article/jhsj/27/166/27_84/_pdf/-char/ja",
+      "note": "876年・小円のゼロ・位取り（数50と270）を本文で確認。同じ論文は、インドのゼロ記号が点か小円かは史料上はっきりしないとも書く。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia '0'",
+     "url_old": "https://en.wikipedia.org/wiki/0"
     },
     {
      "t": "カンボジアのサンボー碑文（683年）の605は、十進の数字としてゼロを使った確実な最古の例とされる。",
@@ -4129,7 +4666,7 @@
      }
     },
     {
-     "t": "ボドレアン図書館の調べでは、バクシャーリー写本は6葉が別々の世紀のもので、写本の年代は799〜1102年とされる、と Wikipedia は書く。",
+     "t": "ボドレアン図書館の調べでは、バクシャーリー写本は6葉が別々の世紀のもので、写本の年代は799〜1102年とされる、と Wikipedia は書く。一方 National Geographic は、オックスフォード大学の調べで、写本には3世紀から10世紀にわたる3つの時代の樺皮が含まれると分かった、と書く。",
      "src": "Wikipedia '0'",
      "url": "https://en.wikipedia.org/wiki/0",
      "tier": "C",
@@ -4142,31 +4679,44 @@
       "url": "https://en.wikipedia.org/wiki/0",
       "note": "",
       "date": "2026-12-18"
-     }
+     },
+     "also": {
+      "src": "National Geographic 'Ancient Text Reveals New Clues to the Origin of Zero'",
+      "url": "https://www.nationalgeographic.com/history/article/origin-zero-bakhshali-manuscript-video-spd",
+      "tier": "B",
+      "quote": [
+       "parts of the manuscript contain birch bark from three different time periods, ranging from the third century to the 10th century"
+      ],
+      "note": "Wikipedia 経由の「799〜1102年」は NG の「3〜10世紀」と合わない。台本はこの事実を使っていない。"
+     },
+     "t_old": "ボドレアン図書館の調べでは、バクシャーリー写本は6葉が別々の世紀のもので、写本の年代は799〜1102年とされる、と Wikipedia は書く。"
     },
     {
-     "t": "ピサのレオナルド（フィボナッチ）は十進法をヨーロッパに紹介した人物とされ、1202年にそれをヨーロッパの数学に持ち込むのに力があった。",
-     "src": "Wikipedia '0'",
-     "url": "https://en.wikipedia.org/wiki/0",
-     "tier": "C",
+     "t": "ピサのレオナルド（フィボナッチ）は1202年に『算盤の書（リベル・アバチ）』を著し、0から9のアラビア数字の実用的な使い方をヨーロッパに紹介した。",
+     "src": "NPR 'Fibonacci: The Man Behind The Math'",
+     "url": "https://www.npr.org/2011/07/16/137845241/fibonaccis-numbers-the-man-behind-the-math",
+     "tier": "B",
      "verified": true,
      "t_old": "ピサのレオナルド（フィボナッチ）は十進法をヨーロッパに紹介した人物とされ、1202年に書物でインドの数字を伝えた。",
      "v": {
       "verdict": "一致",
       "quote": [
-       "is credited with introducing the decimal system to Europe",
-       "instrumental in bringing the system into European mathematics in 1202"
+       "introduced practical uses for the Arabic numerals 0 through 9 to Western Europe"
       ],
-      "url": "https://en.wikipedia.org/wiki/0",
-      "note": "元の文は本文と一部だけ一致していたので、本文で確かめられる範囲に文を直した。『書物で』とある箇所は、確認した本文の該当部分に書かれていない（Liber Abaci は参考文献に名があるのみ）。",
+      "url": "https://www.npr.org/2011/07/16/137845241/fibonaccis-numbers-the-man-behind-the-math",
+      "note": "NPR は「十進法」ではなく「アラビア数字0〜9の実用」と書く。台本の「十進法を伝えた」は許容範囲。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia '0'",
+     "url_old": "https://en.wikipedia.org/wiki/0"
     }
    ],
    "disputed": [
     "バクシャーリー写本の年代：Oxford の炭素年代測定は3〜4世紀の紙葉を含むとするが、National Geographic は学者が8〜12世紀と考えていたと書き、Wikipedia '0' は全体を799〜1102年と記す。台本は『一部が3〜4世紀』と限定した。",
     "『最古の位取りのゼロ』は、点（写本）・丸（碑文）・位置（メソアメリカ）で基準が違い、どれが最初かは断定しない。",
-    "メソアメリカのゼロは、旧世界の記数法に影響しなかったと考えられている（Wikipedia '0'）。インドのゼロとは別の流れである。"
+    "メソアメリカのゼロは、旧世界の記数法に影響しなかったと考えられている（Wikipedia '0'）。インドのゼロとは別の流れである。",
+    "事実2は出典で説明が分かれる：Wikipedia は最古の例をチアパ・デ・コルソの石碑・紀元前36年とするが、HISTORY は紀元後350年ごろと書く。基準（記号の種類・暦の日付）が違う可能性があり、台本は年を出していないので変更不要。（HISTORY 'Who Invented the Zero?'）",
+    "事実7は出典で説明が分かれる：Wikipedia 経由の「799〜1102年」は NG の「3〜10世紀」と合わない。台本はこの事実を使っていない。（National Geographic 'Ancient Text Reveals New Clues to the Origin of Zero'）"
    ],
    "script_ja": [
     {
@@ -4389,19 +4939,22 @@
     },
     {
      "t": "電子メールの宛先に＠を使い始めたのは、BBN のレイ・トムリンソンで1971年とされる。",
-     "src": "Wikipedia 'At sign'",
-     "url": "https://en.wikipedia.org/wiki/At_sign",
-     "tier": "C",
+     "src": "NPR 'In Memoriam: Ray Tomlinson, Who Put The @ Sign In Your Email'",
+     "url": "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email",
+     "tier": "B",
      "verified": true,
      "v": {
       "verdict": "一致",
       "quote": [
-       "Ray Tomlinson of BBN Technologies is credited for having introduced this usage in 1971"
+       "Back in 1971, Tomlinson was a young engineer at the Boston firm of Bolt, Beranek and Newman",
+       "he needed a way to separate the names of senders and recipients from the names of their machines"
       ],
-      "url": "https://en.wikipedia.org/wiki/At_sign",
-      "note": "",
+      "url": "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email",
+      "note": "1971年・BBN・宛先と機械名を区切るために＠を選んだことを本文で確認。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "Wikipedia 'At sign'",
+     "url_old": "https://en.wikipedia.org/wiki/At_sign"
     },
     {
      "t": "＠は1970年代初めにはほとんど使われなくなっており、トムリンソンがキーボードでその＠を見つけて、最初の試作メールに使った。",
@@ -4620,18 +5173,23 @@
      }
     },
     {
-     "t": "日本大百科全書は、じゃんけんを拳の一種（石拳）とし、元禄初期に中国から長崎に伝わったものが長崎から京阪、江戸へ広まったと説明する。",
-     "src": "じゃんけん（日本大百科全書, コトバンク）",
-     "url": "https://kotobank.jp/word/%E3%81%98%E3%82%84%E3%82%93%E3%81%91%E3%82%93-3155562",
-     "tier": "A",
-     "verified": false,
+     "t": "じゃんけんの名のもとになった「拳」のいくつかの形は、江戸時代初期に中国から長崎に入ってきたのではないかと、『英文日本大百科事典』（1983）は説明している（J-STAGEの研究ノートによる引用）。",
+     "src": "遊びに見られる身体運動と掛け声との関連性について（実践英語音声学 4, 2023, 横山安紀子）",
+     "url": "https://www.jstage.jst.go.jp/article/jpepsj/4/0/4_5/_pdf/-char/ja",
+     "tier": "S",
+     "verified": true,
      "v": {
-      "verdict": "開けない",
-      "quote": [],
-      "url": "https://kotobank.jp/word/%E3%81%98%E3%82%84%E3%82%93%E3%81%91%E3%82%93-3155562",
-      "note": "コトバンクは開けない。開ける出典で長崎・元禄・京阪江戸の記述を探したが見つからず（Wikipediaにも無い）。",
+      "verdict": "一致",
+      "quote": [
+       "いくつかの形は江戸時代初期に中国から長崎に入ってきたのではないか"
+      ],
+      "url": "https://www.jstage.jst.go.jp/article/jpepsj/4/0/4_5/_pdf/-char/ja",
+      "note": "コトバンクは開けない。J-STAGEの研究ノートは別の事典の説明を引いており、元禄初期とは書かず『江戸時代初期』。長崎から京阪・江戸へ広まった点は開ける出典で確認できず、外した。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "じゃんけん（日本大百科全書, コトバンク）",
+     "url_old": "https://kotobank.jp/word/%E3%81%98%E3%82%84%E3%82%93%E3%81%91%E3%82%93-3155562",
+     "t_old": "日本大百科全書は、じゃんけんを拳の一種（石拳）とし、元禄初期に中国から長崎に伝わったものが長崎から京阪、江戸へ広まったと説明する。"
     },
     {
      "t": "拳の日本への伝来時期は、日本大百科全書は元禄初期、精選版日本国語大辞典は寛永年間（1624〜44）とし、資料で異なる。",
@@ -4685,12 +5243,12 @@
      "visual": "中国と日本をつなぐ矢印の地図"
     },
     {
-     "line": "長崎から京阪、江戸へ広まったとされます。",
+     "line": "「拳」のいくつかの形は、江戸時代初期に中国から長崎に入ったのではないかと説明されます。",
      "facts": [
       5
      ],
-     "telop": "長崎から江戸へ",
-     "visual": "長崎から江戸へ線が伸びる地図"
+     "telop": "中国から長崎へ",
+     "visual": "長崎に矢印が届く地図"
     },
     {
      "line": "日本最古の三すくみ拳とされるのは、ナメクジ、カエル、ヘビの「虫拳」です。",
@@ -4731,11 +5289,11 @@
      "telop": "From Chinese hand games"
     },
     {
-     "line": "It is said to have spread from Nagasaki to Kyoto, Osaka, and then Edo.",
+     "line": "One account says some forms of the fist game, called ken, came from China into Nagasaki in the early Edo period.",
      "facts": [
       5
      ],
-     "telop": "Nagasaki to Edo"
+     "telop": "China to Nagasaki"
     },
     {
      "line": "The earliest Japanese version, mushi-ken, used a slug, a frog and a snake, each beating the next in a loop.",
@@ -4765,7 +5323,7 @@
     "『巷街贅説』の成立年・原文は未確認",
     "日本以外（欧米）への広まりの年は台本に使っていない"
    ],
-   "audit": "開けないfact5・6に頼る行（JA2〜3・6行、EN3・6行）を「とされる」の断定回避に直した。JA2行目の『拳という遊び』『事典は説明します』を削除。JA4行目は「昔の三すくみ」→「日本最古の三すくみ拳とされる」。"
+   "audit": "開けないfact5・6に頼る行（JA2〜3・6行、EN3・6行）を「とされる」の断定回避に直した。JA2行目の『拳という遊び』『事典は説明します』を削除。JA4行目は「昔の三すくみ」→「日本最古の三すくみ拳とされる」。 ／ 出典の確かめ直し：n5の『長崎から京阪・江戸へ広まった』を外し、行3を『江戸時代初期に中国から長崎へ』に差し替え（英語行3も同様）。"
   },
   {
    "id": "o099",
@@ -4840,32 +5398,43 @@
      }
     },
     {
-     "t": "日本大百科全書は、神戸のモロゾフが1936年と1952年ごろに習慣の導入を試みたが定着せず、1958年にメリーチョコレートカムパニーが女性から男性へ贈る習慣を広めたとする。",
-     "src": "バレンタインデー（日本大百科全書, コトバンク）",
-     "url": "https://kotobank.jp/word/%E3%81%B0%E3%82%8C%E3%82%93%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%83%BC-3164457",
-     "tier": "A",
-     "verified": false,
+     "t": "東洋経済オンラインは、女性が男性にチョコを贈る日本式のバレンタインは第2次世界大戦後に徐々に広まったとされ、それに先駆けて1930年代にモロゾフが日本でバレンタインを紹介したと書く。",
+     "src": "モロゾフ家が日本にバレンタイン広めたいきさつ（東洋経済オンライン）",
+     "url": "https://toyokeizai.net/articles/-/853865?page=2",
+     "tier": "B",
+     "verified": true,
      "v": {
-      "verdict": "開けない",
-      "quote": [],
-      "url": "https://kotobank.jp/word/%E3%81%B0%E3%82%8C%E3%82%93%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%83%BC-3164457",
-      "note": "コトバンクは開けない（HTTP 202空応答の対象）。Wikipediaのモロゾフ項で1936年広告は確認できたが、1952年試行・定着せずの部分は確認できず。1958年メリーはnippon.comで確かめた（fact1）。",
+      "verdict": "一致",
+      "quote": [
+       "第2次世界大戦後に徐々に広まっていったとされている"
+      ],
+      "url": "https://toyokeizai.net/articles/-/853865?page=2",
+      "note": "日本大百科全書（コトバンク）は機械取得不可で開けない。『1952年ごろの試み』『1958年のメリーが広めた』の記述は確かめられず、東洋経済で言える範囲に置き換えた。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "バレンタインデー（日本大百科全書, コトバンク）",
+     "url_old": "https://kotobank.jp/word/%E3%81%B0%E3%82%8C%E3%82%93%E3%81%9F%E3%81%84%E3%82%93%E3%81%A7%E3%83%BC-3164457",
+     "t_old": "日本大百科全書は、神戸のモロゾフが1936年と1952年ごろに習慣の導入を試みたが定着せず、1958年にメリーチョコレートカムパニーが女性から男性へ贈る習慣を広めたとする。"
     },
     {
-     "t": "モロゾフは自社の発表で、1932年に日本で初めてバレンタインチョコを発売したとしている。",
-     "src": "モロゾフ 2018年バレンタイン展開ブランドのご案内（PR TIMES）",
-     "url": "https://prtimes.jp/main/html/rd/p/000000070.000020853.html",
-     "tier": "S",
-     "verified": false,
+     "t": "東洋経済オンライン（歴史学者の寄稿）は、モロゾフが創業翌年の1932年に、バレンタインの習慣を日本で初めて紹介したと書く。",
+     "src": "モロゾフ家が日本にバレンタイン広めたいきさつ（東洋経済オンライン）",
+     "url": "https://toyokeizai.net/articles/-/853865?page=2",
+     "tier": "B",
+     "verified": true,
      "v": {
-      "verdict": "開けない",
-      "quote": [],
-      "url": "https://prtimes.jp/main/html/rd/p/000000070.000020853.html",
-      "note": "PR TIMESは開ける一覧に無い。モロゾフの1932年発売の主張は未確認。",
+      "verdict": "一致",
+      "quote": [
+       "翌年の1932年には、2月14日のバレンタインデー",
+       "いわゆるバレンタインの習慣を日本で初めて紹介した"
+      ],
+      "url": "https://toyokeizai.net/articles/-/853865?page=2",
+      "note": "PR TIMES（モロゾフ自社発表）は開けない。同社カタログに基づく第三者の記述に置き換えた。自社発表そのものは未確認。1936年広告説（nippon.com）と年がずれる点は台本どおり『諸説』扱い。",
       "date": "2026-12-18"
-     }
+     },
+     "src_old": "モロゾフ 2018年バレンタイン展開ブランドのご案内（PR TIMES）",
+     "url_old": "https://prtimes.jp/main/html/rd/p/000000070.000020853.html",
+     "t_old": "モロゾフは自社の発表で、1932年に日本で初めてバレンタインチョコを発売したとしている。"
     },
     {
      "t": "1980年代以降は、恋愛と関係なく友人・同僚にも贈る「義理チョコ」「友チョコ」などに広がった。",

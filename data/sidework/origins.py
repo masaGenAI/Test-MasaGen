@@ -2,17 +2,24 @@
 
 usage:
     python3 data/sidework/origins.py --merge <res.json> [--ver <ver.json>]   # 調べ役の結果（と照合役の結果）を origins.json に足す・置き換える
+    python3 data/sidework/origins.py --upgrade <up.json>                     # 出典を確かめ直した結果を origins.json に当てる（格上げ・食い違いの直し・台本の直し）
     python3 data/sidework/origins.py [--dry-run]                             # origins.json を検査して SW_DATA.origins に入れる
 
 - origins.json：{"as_of", "note", "themes":[{id, q, title_ja, title_en, answer, facts[], disputed[], script_ja[], script_en[], caution, unverified[], audit}]}
     - facts は企画帳と同じ形：{t, src, url, tier(S/A/B/C), verified(bool), v:{verdict, quote[], url, note, date}}
       verdict は 一致／一部一致／不一致／原文なし／開けない（照合役が出典を開き直した結果）。verified は verdict が「一致」のときだけ true
-    - 企画帳に出典つきの企画がある題材は "ep":"w14" を持ち、facts を持たない（画面は企画帳の事実を使う。台本の番号は企画の事実の番号）
+    - 企画帳の企画をもとにした題材は "ep_ref":"w14" を持つ（画面に元の企画へのリンクを出すだけ。事実は自分で持つ）。
+      "ep":"w14" を持ち facts を持たない形（画面が企画帳の事実をそのまま使う）も受け付けるが、2026-12-18 の確かめ直しで4題材とも ep_ref に切り替えた
 - --merge の決まり：
     - 照合役の結果が無い事実は verified=false・v なし（「要原文確認」と出る）
     - t_fixed があれば事実の文を直し、元の文を t_old に残す。一部一致は、本文で確かめられる範囲に直した文になるので「一致」として扱い、メモにそう書く。
       alt があれば出典を付け替え、元の出典を src_old・url_old に残す
     - 台本は照合役が返した監査後の全文を採る（無ければ調べ役のもの）
+- --upgrade の決まり：
+    - 格上げ（upgrade）は、いまより格の高い出典か、まだ原文で確かめられていない事実に、抜き書きつきの出典があるときだけ当てる。元の出典は src_old・url_old に残す
+    - 食い違い（conflict）は、どちらが正しいかを決めない。元の出典を残したまま、もう1つの出典を also に足し、
+      両方の説明を並べた文に直し（元の文は t_old）、題材の「諸説」にも足す
+    - 台本は、確かめ直した担当が返した全文があれば置き換える。ep のある題材の事実（企画帳のもの）には当てない
 - 検査（1つでも外れたら何も書かない）：
     - id は発信プラン（SW_DATA.plan_tc）の題材にあり、q が同じ。重複なし
     - ep がある題材：企画帳にその企画があり、台本の事実の番号が企画の事実の範囲内
@@ -94,6 +101,86 @@ def merge(res_path, ver_path, today):
     print(f"origins.json：{len(res)}題材を足した（合計 {len(doc['themes'])}）")
 
 
+RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
+
+
+def apply_alt(f, x, today):
+    """事実 f に、確かめ直しの結果 x（action・alt・t_fixed・note）を当てる。当てたら "upgrade"/"conflict"、当てなければ None を返す"""
+    act, alt = x.get("action"), x.get("alt") or {}
+    if act not in ("upgrade", "conflict") or not URL.match(alt.get("url") or "") or alt.get("tier") not in RANK:
+        return None
+    q = alt.get("quote") or []
+    if isinstance(q, str):
+        q = [q]
+    q = [s for s in q if s]
+    if not q:
+        return None
+    fixed = (x.get("t_fixed") or "").strip()
+    note = (x.get("note") or "").replace("確認済み", "確かめた")
+    if act == "conflict":
+        # 別の出典が違うことを述べている。どちらが正しいかは決めず、元の出典を残したまま、
+        # もう1つの出典（also）を足し、両方の説明を並べた文（t_fixed）にする。題材の「諸説」にも足す（upgrade() 側）
+        if not fixed:
+            return None
+        f["also"] = {"src": alt.get("src") or "", "url": alt["url"], "tier": alt["tier"], "quote": q, "note": note}
+        if fixed != f.get("t"):
+            f.setdefault("t_old", f.get("t"))
+            f["t"] = fixed
+        return act
+    # 格上げは、いまより格が高い出典か、まだ原文で確かめられていない事実だけ。
+    # 同じ出典を読み直して文を正確にしただけのとき（同じ URL・t_fixed あり）は、格は変えずに文と抜き書きを直す
+    if f.get("verified") and RANK[alt["tier"]] >= RANK.get(f.get("tier"), 9):
+        if alt["url"] == f.get("url") and fixed and fixed != f.get("t"):
+            f.setdefault("t_old", f.get("t"))
+            f["t"] = fixed
+            f["v"] = {"verdict": "一致", "quote": q, "url": alt["url"], "note": "同じ出典を読み直して、文を本文に合わせて直した。" + note, "date": today}
+            return act
+        return None
+    if alt["url"] != f.get("url"):
+        f.setdefault("src_old", f.get("src"))
+        f.setdefault("url_old", f.get("url"))
+    f["src"], f["url"], f["tier"] = alt.get("src") or f.get("src"), alt["url"], alt["tier"]
+    if fixed and fixed != f.get("t"):
+        f.setdefault("t_old", f.get("t"))
+        f["t"] = fixed
+    f["v"] = {"verdict": "一致", "quote": q, "url": alt["url"], "note": note, "date": today}
+    f["verified"] = True
+    return act
+
+
+def upgrade(path, today):
+    doc = load_file()
+    by = {t["id"]: t for t in doc["themes"]}
+    stat = {"upgrade": 0, "conflict": 0, "keep": 0, "script": 0}
+    for u in json.load(open(path, encoding="utf-8")).get("themes", []):
+        t = by.get(u.get("id"))
+        if not t:
+            print(f"飛ばした：{u.get('id')} は origins.json に無い")
+            continue
+        if not t.get("ep"):  # ep のある題材は企画帳の事実を使うので、ここでは事実を直さない
+            for x in u.get("facts", []):
+                n = x.get("n")
+                if not isinstance(n, int) or not 0 <= n < len(t["facts"]):
+                    continue
+                r = apply_alt(t["facts"][n], x, today)
+                stat[r or "keep"] += 1
+                if r == "conflict":
+                    line = f"事実{n + 1}は出典で説明が分かれる：{(x.get('note') or '').strip()}（{(x.get('alt') or {}).get('src', '')}）"
+                    if line not in t.setdefault("disputed", []):
+                        t["disputed"].append(line)
+        if u.get("script_ja"):
+            t["script_ja"] = u["script_ja"]
+            stat["script"] += 1
+        if u.get("script_en"):
+            t["script_en"] = u["script_en"]
+        if (u.get("audit") or "").strip():
+            t["audit"] = ((t.get("audit") or "") + " ／ 出典の確かめ直し：" + u["audit"].strip()).strip(" ／")
+    doc["as_of"] = today
+    with open(FILE, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    print(f"origins.json：格上げ {stat['upgrade']}・出典の食い違いを並べた {stat['conflict']}・据え置き {stat['keep']}・台本を直した題材 {stat['script']}")
+
+
 def check(doc, data):
     errs = []
 
@@ -130,6 +217,8 @@ def check(doc, data):
                 if v is not None:
                     need(v.get("verdict") in VERDICTS, f"{w} 事実{j + 1}: verdict「{v.get('verdict')}」")
                 need(not f.get("verified") or (v and v.get("verdict") == "一致" and v.get("quote")), f"{w} 事実{j + 1}: verified=true は verdict「一致」で quote が要る")
+                al = f.get("also")
+                need(al is None or (URL.match(al.get("url") or "") is not None and al.get("tier") in RANK and al.get("quote")), f"{w} 事実{j + 1}: also（もう1つの出典）の url・tier・quote")
             banned = {j for j, f in enumerate(facts) if (f.get("v") or {}).get("verdict") in ("不一致", "原文なし")}
         ja, en = t.get("script_ja") or [], t.get("script_en") or []
         need(5 <= len(ja) <= 7, f"{w}: 日本語の台本は5〜7行（今 {len(ja)}）")
@@ -153,6 +242,8 @@ def check(doc, data):
         for f in bare.get("facts", []):
             if isinstance(f.get("v"), dict):
                 f["v"]["quote"] = []
+            if isinstance(f.get("also"), dict):
+                f["also"]["quote"] = []
         oc = odd_chars(json.dumps(bare, ensure_ascii=False))
         need(not oc, f"{w}: 簡体字・キリル文字 {''.join(sorted(set(oc)))}")
         need("確認済み" not in txt, f"{w}: 「確認済み」と書かない")
@@ -163,6 +254,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--merge")
+    ap.add_argument("--upgrade")
     ap.add_argument("--ver")
     ap.add_argument("--date", default="2026-12-18")
     ap.add_argument("--file")
@@ -172,6 +264,9 @@ def main():
         FILE = a.file
     if a.merge:
         merge(a.merge, a.ver, a.date)
+        return
+    if a.upgrade:
+        upgrade(a.upgrade, a.date)
         return
     doc = load_file()
     sw = swdata.load()

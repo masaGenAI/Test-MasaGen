@@ -2342,10 +2342,21 @@
   const ORG = SW_DATA.origins || null;
   const orgFacts = (t) => t.ep ? ((EPS.find((e) => e.id === t.ep) || {}).facts || []).map((f, j) => ({ ...f, key: `${(EPS.find((e) => e.id === t.ep) || {}).kind}/${t.ep}/${j}` })) : (t.facts || []).map((f, j) => ({ ...f, key: `origins/${t.id}/${j}` }));
   const orgText = (rows) => rows.map((r) => r.line).join("\n");
+  // 題材ごとの公開前チェック（印は sw:tc:v1 の pre:<題材> に覚える）。alc は酒の題材だけに出す
+  const ORG_PRE = [
+    { k: "disp", ja: "諸説・伝説として扱う点を、台本で断定していない", en: "Disputed points and legends are not stated as fact" },
+    { k: "src", ja: "格 C（Wikipedia など）だけが根拠の事実を、事典か公式の資料でも確かめた", en: "Facts resting only on tier C sources were also checked in an encyclopedia or official source" },
+    { k: "en", ja: "英語版の固有名詞・年・単位を、日本語版と照らした", en: "Names, years and units in the English version match the Japanese" },
+    { k: "vis", ja: "画に、実在の人物の肖像・会社のロゴ・商標・既存の作品を使っていない", en: "Visuals use no real likenesses, logos, trademarks or existing works" },
+    { k: "ai", ja: "各媒体の決まりに沿って、AI生成の表示を付けた", en: "AI-generated content is labelled as each platform requires" },
+    { k: "alc", alc: true, ja: "酒の題材：各媒体の酒類の決まりを公式で確かめ、飲酒を勧める表現・20歳未満を想起させる表現がない", en: "Alcohol topic: platform alcohol rules checked; nothing encourages drinking or evokes minors" },
+  ];
+  const ORG_ALC = (SW_DATA.media || []).filter((x) => /^(YouTube|Instagram)/.test(x.name) && x.alcohol);
   function OriginsPage({ checked, toggle, openEp, go }) {
     const [sig, setAll] = useFoldSig();
     const N = SW_DATA.plan_tc || null;
     const [mon, setMon] = useState("all");
+    const [tc, putTc] = useTc();
     if (!ORG || !N) return <div><Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("台本のデータがありません。", "No script data.")} /></div>;
     const CAT = Object.fromEntries(N.cats);
     const TH = Object.fromEntries(N.themes.map((t) => [t.id, t]));
@@ -2364,13 +2375,18 @@
       const words = t.script_en.reduce((a, r) => a + r.line.split(/\s+/).filter(Boolean).length, 0);
       const weak = new Set(); facts.forEach((f, j) => { if (!(f.verified || checked[f.key])) weak.add(j); });
       const p = TH[t.id] || {};
+      const pre = tc["pre:" + t.id] || {};
+      const items = ORG_PRE.filter((x) => !x.alc || p.alc);
+      const nPre = items.filter((x) => pre[x.k]).length;
+      const ready = ok === facts.length && nPre === items.length;
       return (
-        <Fold key={t.id} id={"org:" + t.id} title={t.title_ja} meta={tx(`${m ? mLabel(m) + "の案" + i + "・" : ""}事実 ${ok} / ${facts.length} 原文で確認・${chars}字`, `${m ? mLabel(m) + " #" + i + " · " : ""}facts ${ok} / ${facts.length} checked · ${words} words`)} def={false}>
+        <Fold key={t.id} id={"org:" + t.id} title={t.title_ja} meta={tx(`${m ? mLabel(m) + "の案" + i + "・" : ""}事実 ${ok} / ${facts.length} 原文で確認・公開前チェック ${nPre} / ${items.length}${ready ? "・公開できる状態" : ""}`, `${m ? mLabel(m) + " #" + i + " · " : ""}facts ${ok} / ${facts.length} · pre-publish ${nPre} / ${items.length}${ready ? " · ready" : ""}`)} def={false}>
           <div className="sw-chips" style={{ marginBottom: 8 }}>
             {p.cat ? <span className="sw-chip">{CAT[p.cat]}</span> : null}
             {p.alc ? <span className="sw-pill" style={{ color: "var(--wine)", background: "var(--wine-soft)" }}>{tx("酒", "Alcohol")}</span> : null}
             {t.ep ? <span className="sw-pill" style={{ color: "var(--ok)", background: "var(--ok-soft)" }}>{tx("企画帳の事実を使用", "Uses episode facts")}</span> : null}
             {t.ep ? <EpLink id={t.ep} onOpen={openEp} /> : null}
+            {t.ep_ref ? <span className="sw-sm" style={{ display: "inline-flex", alignItems: "center", gap: 4 }}>{tx("元の企画（企画帳）", "Source episode")}<EpLink id={t.ep_ref} onOpen={openEp} /></span> : null}
           </div>
           <div className="sw-bighook" style={{ fontSize: 16 }}><span className="sw-sm" style={{ display: "block", fontWeight: 800 }}>{tx("答えを一言で", "The answer in a line")}</span>{t.answer}</div>
           <div className="sw-sub-h">{tx("事実と出典", "Facts & sources")}<span className="sw-sm" style={{ fontWeight: 600, marginLeft: 8 }}>{tx(`原文で確認 ${ok} / ${facts.length}`, `Checked ${ok} / ${facts.length}`)}</span></div>
@@ -2381,6 +2397,7 @@
               <span><b className="sw-fnum">{j + 1}</b><TierTag t={f.tier} />{f.t}
                 <span className="sw-sm" style={{ display: "block" }}>{f.src} <Ext url={f.url}>{tx("開く", "Open")}</Ext><Badge v={!!(f.verified || checked[f.key])} /><VTag v={f.v} />{f.t_old ? <span className="sw-up warn" title={tx(`直す前：${f.t_old}`, `Before: ${f.t_old}`)}>{tx("照合で文面を修正", "Wording fixed in check")}</span> : null}{f.src_old ? <span className="sw-up" title={tx(`付け替える前：${f.src_old}`, `Before: ${f.src_old}`)}>{tx("出典を付け替え", "Source replaced")}</span> : null}</span>
                 {f.v && (f.v.quote || []).length ? (Array.isArray(f.v.quote) ? f.v.quote : [f.v.quote]).map((q, k) => <span key={k} className="sw-vq" style={{ display: "block" }}>{q}</span>) : null}
+                {f.also ? <span className="sw-sm" style={{ display: "block", marginTop: 4 }}><span className="sw-up warn" style={{ marginLeft: 0, marginRight: 6 }} title={f.also.note || ""}>{tx("別の出典と説明が分かれる", "Another source differs")}</span><TierTag t={f.also.tier} />{f.also.src} <Ext url={f.also.url}>{tx("開く", "Open")}</Ext>{(f.also.quote || []).map((q, k) => <span key={k} className="sw-vq" style={{ display: "block" }}>{q}</span>)}</span> : null}
               </span>
             </label>
           ))}
@@ -2396,6 +2413,18 @@
             {t.script_en.map((r, k) => <div key={k}><span>{r.line}{refs(r.facts)}</span><span style={{ fontWeight: 700 }}>{r.telop}</span></div>)}
           </div>
           {t.caution ? <div className="sw-note info" style={{ marginTop: 10 }}><b>{tx("公開前の注意　", "Before publishing: ")}</b>{t.caution}</div> : null}
+          {p.alc ? (
+            <div className="sw-note warn" style={{ marginTop: 10 }}>
+              <b>{tx("酒の題材：媒体と表示の決まり", "Alcohol topic: platform and labelling rules")}</b>
+              {ORG_ALC.map((x) => <div key={x.name} style={{ marginTop: 4 }}><b>{x.name}</b>　{x.alcohol} <Ext url={x.alcohol_url}>{tx("公式を開く", "Official page")}</Ext></div>)}
+              {((SW_DATA.wine || {}).rules || []).slice(0, 2).map((r) => <div key={r.name} style={{ marginTop: 4 }}><b>{r.name}</b> <Ext url={r.url}>{tx("開く", "Open")}</Ext></div>)}
+              <div style={{ marginTop: 4 }}>{tx("飲酒を勧める表現にしない・20歳未満を想起させない。決まりは変わるので、出す前に公式で確かめる。", "Do not encourage drinking or evoke minors. Rules change: check the official pages before posting.")}　<button type="button" className="sw-mu-go" onClick={() => go("rules")}>{tx("規制・リスク", "Rules & risks")} →</button></div>
+            </div>
+          ) : null}
+          <div className="sw-sub-h" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}><span>{tx(`公開前チェック　${nPre} / ${items.length}`, `Pre-publish check — ${nPre} / ${items.length}`)}</span><span className="sw-pill" style={{ color: ready ? "var(--ok)" : "var(--warn)", background: ready ? "var(--ok-soft)" : "var(--warn-soft)" }}>{ready ? tx("公開できる状態", "Ready to publish") : ok < facts.length ? tx(`公開前（未確認の事実 ${facts.length - ok}件）`, `Not ready (${facts.length - ok} facts unchecked)`) : tx("公開前（チェックが残っている）", "Not ready (checks remaining)")}</span></div>
+          <label className="sw-tc-ck row" style={{ cursor: "default" }}><input type="checkbox" checked={ok === facts.length} disabled readOnly /><span>{tx(`事実をすべて原文で確かめた（${ok} / ${facts.length}。上の「事実と出典」で印を付ける）`, `All facts checked in the original (${ok} / ${facts.length}; tick them above)`)}</span></label>
+          {items.map((x) => <label key={x.k} className="sw-tc-ck row"><input type="checkbox" checked={!!pre[x.k]} onChange={(e) => putTc("pre:" + t.id, x.k, e.target.checked)} /><span>{tx(x.ja, x.en)}</span></label>)}
+          <p className="sw-sm" style={{ margin: "4px 0 0" }}>{tx("印はこの端末だけに保存されます。動画ごとの手順の確認は「事実確認の関門」で行います。", "Ticks are saved on this device only. Run the per-video procedure in the fact-check gate.")}　<button type="button" className="sw-mu-go" onClick={() => go("gate")}>{tx("事実確認の関門", "Fact-check gate")} →</button></p>
           {(t.unverified || []).length ? <div className="sw-sm" style={{ marginTop: 8 }}><b style={{ color: "var(--ink2)" }}>{tx("確かめきれなかった点", "Not confirmed")}</b>{t.unverified.map((x, k) => <div key={k}>・{x}</div>)}</div> : null}
           {t.audit ? <div className="sw-sm" style={{ marginTop: 6 }}><b style={{ color: "var(--ink2)" }}>{tx("台本の監査　", "Script audit: ")}</b>{t.audit}</div> : null}
         </Fold>
@@ -2409,7 +2438,7 @@
           <div className="sw-card"><div className="sw-sm">{tx("下書きがある題材", "Themes drafted")}</div><div className="sw-big">{ORG.themes.length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {order.length}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("事実", "Facts")}</div><div className="sw-big">{allF.length}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("件", "")}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("原文で確認した事実", "Checked in the original")}</div><div className="sw-big" style={{ color: "var(--ok)" }}>{okN}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {allF.length}</small></div><div className="sw-bar" style={{ marginTop: 8 }}><i style={{ width: `${allF.length ? okN / allF.length * 100 : 0}%` }} /></div></div>
-          <div className="sw-card"><div className="sw-sm">{tx("台本", "Scripts")}</div><div className="sw-big">{ORG.themes.length * 2}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("本（日・英）", "(JA + EN)")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("公開できる状態の題材", "Themes ready to publish")}</div><div className="sw-big">{ORG.themes.filter((t) => { const fs = orgFacts(t); const pr = tc["pre:" + t.id] || {}; const its = ORG_PRE.filter((x) => !x.alc || (TH[t.id] || {}).alc); return fs.every((f) => f.verified || checked[f.key]) && its.every((x) => pr[x.k]); }).length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {ORG.themes.length}</small></div><div className="sw-sm">{tx(`台本 ${ORG.themes.length * 2}本（日・英）`, `${ORG.themes.length * 2} scripts (JA + EN)`)}</div></div>
         </div>
         <div className="sw-note warn sw-sec">{ORG.note}　<button type="button" className="sw-mu-go" onClick={() => go("gate")}>{tx("事実確認の関門", "Fact-check gate")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プラン", "Publishing plan")} →</button></div>
         <div className="sw-epd-bar"><Seg value={mon} onChange={setMon} options={[["all", tx("すべて", "All")]].concat(Object.keys(N.starter).map((m) => [m, tx(`${mLabel(m)}の案`, mLabel(m))]))} /><FoldAll onSet={setAll} /></div>
