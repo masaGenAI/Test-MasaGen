@@ -6,149 +6,792 @@
  "lead": "The Chronicles をマスターブランドとし、メディア事業と AI・デジタルビジネス事業の2本柱で展開する。共通のAI基盤を使い、本業と両立できる制作・販売の体制を作る。",
  "source_note": "この区分は、2026年12月18日付の計画書「The Chronicles｜事業構想・媒体・ツール・ロードマップ」をそのまま画面にしたもの。計画書はこれまでの会話をまとめたもので、新しい市場調査や公式料金の確認はしていない。価格・予算・KPI・開始時期・売上配分は仮説。",
  "first_task": "The Origins の日英試作動画を1テーマ完成させ、制作時間・費用・品質・出典を記録する。",
- "first_task_log": ["制作時間", "費用", "品質", "出典"],
+ "first_task_log": [
+  "制作時間",
+  "費用",
+  "品質",
+  "出典"
+ ],
  "pillars": [
-  {"id": "media", "no": "I", "name": "Media", "ja": "メディア事業", "desc": "アニメ調の映像を基本に、起源・転換点・反実仮想の3シリーズを日英で出す。", "children": ["The Origins", "Tipping Points", "The Other Timeline"]},
-  {"id": "business", "no": "II", "name": "Business", "ja": "AI・デジタルビジネス事業", "desc": "専門メディア、テンプレート商品、業務システム、専門翻訳、調査商品の5つ。", "children": ["Publishing（The Global Brief）", "Digital Products", "AI Productivity", "Localization", "Research"]},
-  {"id": "platform", "no": "", "name": "The Chronicles AI Platform", "ja": "共通内部基盤", "desc": "情報収集・分類・出典管理と共通ナレッジDB。6つの事業がここから作る。", "children": []}
+  {
+   "id": "media",
+   "no": "I",
+   "name": "Media",
+   "ja": "メディア事業",
+   "desc": "アニメ調の映像を基本に、起源・転換点・反実仮想の3シリーズを日英で出す。",
+   "children": [
+    "The Origins",
+    "Tipping Points",
+    "The Other Timeline"
+   ]
+  },
+  {
+   "id": "business",
+   "no": "II",
+   "name": "Business",
+   "ja": "AI・デジタルビジネス事業",
+   "desc": "専門メディア、テンプレート商品、業務システム、専門翻訳、調査商品の5つ。",
+   "children": [
+    "Publishing（The Global Brief）",
+    "Digital Products",
+    "AI Productivity",
+    "Localization",
+    "Research"
+   ]
+  },
+  {
+   "id": "platform",
+   "no": "",
+   "name": "The Chronicles AI Platform",
+   "ja": "共通内部基盤",
+   "desc": "情報収集・分類・出典管理と共通ナレッジDB。6つの事業がここから作る。",
+   "children": []
+  }
  ],
  "series": [
-  {"id": "origins", "name": "The Origins", "concept": "食・文化・物事の起源", "themes": ["寿司", "カレー", "ワイン", "コーヒー", "時計"], "tagline": "How it all began.", "status": "先行（ここから始める）", "hub": {"go": "plans", "kind": "wine", "note": "企画帳のワインの企画とネタ帳は、起源の題材の候補として使える（対応づけはこのハブでの見立て）"}},
-  {"id": "tipping", "name": "Tipping Points", "concept": "歴史が動いた瞬間", "themes": ["文明", "政治", "経済", "科学技術の転換点"], "tagline": "The moments that changed everything.", "status": "2027年9月に試作・展開判断", "hub": {"go": "plans", "kind": "history", "note": "企画帳の歴史の企画（決断の瞬間・出来事の瞬間）は、転換点の題材の候補として使える（対応づけはこのハブでの見立て）"}},
-  {"id": "other", "name": "The Other Timeline", "concept": "もしも世界が違う道を歩んでいたら", "themes": ["恐竜が絶滅しなかったら", "月がなかったら"], "tagline": "What if things had gone differently?", "status": "2027年12月に展開判断", "hub": null}
+  {
+   "id": "origins",
+   "name": "The Origins",
+   "concept": "食・文化・物事の起源",
+   "themes": [
+    "寿司",
+    "カレー",
+    "ワイン",
+    "コーヒー",
+    "時計"
+   ],
+   "tagline": "How it all began.",
+   "status": "先行（ここから始める）",
+   "hub": {
+    "go": "plans",
+    "kind": "wine",
+    "note": "企画帳のワインの企画とネタ帳は、起源の題材の候補として使える（対応づけはこのハブでの見立て）"
+   }
+  },
+  {
+   "id": "tipping",
+   "name": "Tipping Points",
+   "concept": "歴史が動いた瞬間",
+   "themes": [
+    "文明",
+    "政治",
+    "経済",
+    "科学技術の転換点"
+   ],
+   "tagline": "The moments that changed everything.",
+   "status": "2027年9月に試作・展開判断",
+   "hub": {
+    "go": "plans",
+    "kind": "history",
+    "note": "企画帳の歴史の企画（決断の瞬間・出来事の瞬間）は、転換点の題材の候補として使える（対応づけはこのハブでの見立て）"
+   }
+  },
+  {
+   "id": "other",
+   "name": "The Other Timeline",
+   "concept": "もしも世界が違う道を歩んでいたら",
+   "themes": [
+    "恐竜が絶滅しなかったら",
+    "月がなかったら"
+   ],
+   "tagline": "What if things had gone differently?",
+   "status": "2027年12月に展開判断",
+   "hub": null
+  }
  ],
  "series_note": "アニメ調の映像を基本とする。The Origins から始め、制作基盤と視聴実績を確かめてから残り2シリーズを展開する。反実仮想は、史実・科学的根拠と仮説をはっきり区別する。",
  "media_channels": [
-  {"name": "YouTube Shorts", "use": "30〜60秒の短編動画", "prio": "最優先"},
-  {"name": "Instagram Reels", "use": "短編動画の横展開", "prio": "最優先"},
-  {"name": "YouTube長編", "use": "5〜10分の解説", "prio": "高・後続"},
-  {"name": "TikTok", "use": "短編動画の再活用", "prio": "中"},
-  {"name": "Facebook Reels", "use": "既存動画の再活用", "prio": "低"},
-  {"name": "公式Webサイト", "use": "動画・記事・出典の蓄積", "prio": "将来"}
+  {
+   "name": "YouTube Shorts",
+   "use": "30〜60秒の短編動画",
+   "prio": "最優先"
+  },
+  {
+   "name": "Instagram Reels",
+   "use": "短編動画の横展開",
+   "prio": "最優先"
+  },
+  {
+   "name": "YouTube長編",
+   "use": "5〜10分の解説",
+   "prio": "高・後続"
+  },
+  {
+   "name": "TikTok",
+   "use": "短編動画の再活用",
+   "prio": "中"
+  },
+  {
+   "name": "Facebook Reels",
+   "use": "既存動画の再活用",
+   "prio": "低"
+  },
+  {
+   "name": "公式Webサイト",
+   "use": "動画・記事・出典の蓄積",
+   "prio": "将来"
+  }
  ],
  "media_note": "日本語と英語は別アカウントにする。最初は The Origins の4アカウント（2言語×2媒体）を運用する。共通のリサーチと映像素材から、言語別の台本・音声・字幕を作る。各媒体の仕様に合わせて投稿を調整する。",
  "media_revenue": "収益源は、YouTube などの収益化制度、スポンサー、コンテンツ販売。Instagram の再生数だけで安定した収益が得られるとは想定しない。",
  "media_tools": [
-  {"step": "企画", "tools": ["ChatGPT"], "use": "テーマ、構成、フック"},
-  {"step": "リサーチ", "tools": ["Gemini Deep Research"], "use": "歴史・文化・出典調査"},
-  {"step": "ファクトチェック", "tools": ["ChatGPT", "Gemini", "人による確認"], "use": "一次資料照合"},
-  {"step": "台本", "tools": ["Claude"], "use": "ストーリー、ナレーション"},
-  {"step": "翻訳", "tools": ["Claude", "ChatGPT"], "use": "日英ローカライズ"},
-  {"step": "画像生成", "tools": ["ChatGPT Images"], "use": "アニメ調画像、キャラクター"},
-  {"step": "動画生成", "tools": ["Veo", "Kling AI"], "use": "画像から動画への変換。まず既存契約で検証"},
-  {"step": "音声生成", "tools": ["ElevenLabs"], "use": "日英ナレーション"},
-  {"step": "編集", "tools": ["Claude Code", "Remotion"], "use": "テンプレートによる動画生成"},
-  {"step": "動画処理", "tools": ["FFmpeg"], "use": "結合、変換、字幕、音声処理"},
-  {"step": "最終編集", "tools": ["DaVinci Resolve"], "use": "色調、音声、品質調整"},
-  {"step": "投稿・分析", "tools": ["YouTube Studio", "Meta Business Suite"], "use": "予約投稿、視聴分析"},
-  {"step": "自動化", "tools": ["Claude Code", "Python"], "use": "制作工程の自動化"}
+  {
+   "step": "企画",
+   "tools": [
+    "ChatGPT"
+   ],
+   "use": "テーマ、構成、フック"
+  },
+  {
+   "step": "リサーチ",
+   "tools": [
+    "Gemini Deep Research"
+   ],
+   "use": "歴史・文化・出典調査"
+  },
+  {
+   "step": "ファクトチェック",
+   "tools": [
+    "ChatGPT",
+    "Gemini",
+    "人による確認"
+   ],
+   "use": "一次資料照合"
+  },
+  {
+   "step": "台本",
+   "tools": [
+    "Claude"
+   ],
+   "use": "ストーリー、ナレーション"
+  },
+  {
+   "step": "翻訳",
+   "tools": [
+    "Claude",
+    "ChatGPT"
+   ],
+   "use": "日英ローカライズ"
+  },
+  {
+   "step": "画像生成",
+   "tools": [
+    "ChatGPT Images"
+   ],
+   "use": "アニメ調画像、キャラクター"
+  },
+  {
+   "step": "動画生成",
+   "tools": [
+    "Veo",
+    "Kling AI"
+   ],
+   "use": "画像から動画への変換。まず既存契約で検証"
+  },
+  {
+   "step": "音声生成",
+   "tools": [
+    "ElevenLabs"
+   ],
+   "use": "日英ナレーション"
+  },
+  {
+   "step": "編集",
+   "tools": [
+    "Claude Code",
+    "Remotion"
+   ],
+   "use": "テンプレートによる動画生成"
+  },
+  {
+   "step": "動画処理",
+   "tools": [
+    "FFmpeg"
+   ],
+   "use": "結合、変換、字幕、音声処理"
+  },
+  {
+   "step": "最終編集",
+   "tools": [
+    "DaVinci Resolve"
+   ],
+   "use": "色調、音声、品質調整"
+  },
+  {
+   "step": "投稿・分析",
+   "tools": [
+    "YouTube Studio",
+    "Meta Business Suite"
+   ],
+   "use": "予約投稿、視聴分析"
+  },
+  {
+   "step": "自動化",
+   "tools": [
+    "Claude Code",
+    "Python"
+   ],
+   "use": "制作工程の自動化"
+  }
  ],
- "media_flow": ["企画", "出典収集", "台本", "画像・動画", "日英音声・字幕", "Remotion/FFmpeg", "人による品質確認", "投稿", "分析・改善"],
+ "media_flow": [
+  "企画",
+  "出典収集",
+  "台本",
+  "画像・動画",
+  "日英音声・字幕",
+  "Remotion/FFmpeg",
+  "人による品質確認",
+  "投稿",
+  "分析・改善"
+ ],
  "lines": [
-  {"id": "publishing", "name": "Publishing", "sub": "The Global Brief", "start": "2027年3月",
+  {
+   "id": "publishing",
+   "name": "Publishing",
+   "sub": "The Global Brief",
+   "start": "2027年3月",
    "what": "ビジネスパーソン向けの専門メディア。単なるニュース翻訳ではなく、産業構造、企業戦略、財務的影響、実務への示唆を提供する。",
-   "items": [["AI Intelligence", "AI産業・技術・市場・企業戦略・決算分析"], ["AI Playbook", "AIツール比較、業務効率化、エージェント活用"], ["Business Intelligence", "企業戦略、ビジネスモデル、決算、M&A、ファイナンス"], ["Global Trends", "海外市場、新規事業、スタートアップ、産業動向"]],
-   "channels": [["最優先", "note（日本語記事・有料記事）、X（ニュース・集客）"], ["高", "LinkedIn（法人・ビジネス層）、Substack（英語ニュースレター）"], ["将来", "公式Webサイト（記事、企業DB、検索流入）"]],
-   "tools": ["Gemini Deep Research", "ChatGPT", "Claude", "Claude Code", "Python（RSS・IR収集）", "NotebookLM", "SQLite", "GitHub"],
+   "items": [
+    [
+     "AI Intelligence",
+     "AI産業・技術・市場・企業戦略・決算分析"
+    ],
+    [
+     "AI Playbook",
+     "AIツール比較、業務効率化、エージェント活用"
+    ],
+    [
+     "Business Intelligence",
+     "企業戦略、ビジネスモデル、決算、M&A、ファイナンス"
+    ],
+    [
+     "Global Trends",
+     "海外市場、新規事業、スタートアップ、産業動向"
+    ]
+   ],
+   "channels": [
+    [
+     "最優先",
+     "note（日本語記事・有料記事）、X（ニュース・集客）"
+    ],
+    [
+     "高",
+     "LinkedIn（法人・ビジネス層）、Substack（英語ニュースレター）"
+    ],
+    [
+     "将来",
+     "公式Webサイト（記事、企業DB、検索流入）"
+    ]
+   ],
+   "tools": [
+    "Gemini Deep Research",
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Python（RSS・IR収集）",
+    "NotebookLM",
+    "SQLite",
+    "GitHub"
+   ],
    "revenue": "有料記事、メンバーシップ、スポンサー、AI製品への送客。無料記事は信頼形成・集客を主目的とする。",
-   "quality": [], "price": "", "note": "",
-   "nova": [{"hash": "megatech/aistack", "t": "TechHub › AIスタック", "d": "AI Intelligence のレイヤー分類の下調べに"}, {"hash": "megatech/aitools", "t": "TechHub › AIツール・エージェント", "d": "AI Playbook のツール比較の種に"}, {"hash": "consulting/turning", "t": "Consulting Hub › 事業転換の事例集", "d": "Business Intelligence の企業戦略の記事の種に"}]},
-  {"id": "products", "name": "Digital Products", "sub": "", "start": "2027年4月",
+   "quality": [],
+   "price": "",
+   "note": "",
+   "nova": [
+    {
+     "hash": "megatech/aistack",
+     "t": "TechHub › AIスタック",
+     "d": "AI Intelligence のレイヤー分類の下調べに"
+    },
+    {
+     "hash": "megatech/aitools",
+     "t": "TechHub › AIツール・エージェント",
+     "d": "AI Playbook のツール比較の種に"
+    },
+    {
+     "hash": "consulting/turning",
+     "t": "Consulting Hub › 事業転換の事例集",
+     "d": "Business Intelligence の企業戦略の記事の種に"
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "name": "Digital Products",
+   "sub": "",
+   "start": "2027年4月",
    "what": "調査・分析・業務設計の成果物をテンプレートにして売る。",
-   "items": [["AI導入ロードマップPPT", ""], ["AI ROI Excel", ""], ["PoC評価Excel", ""], ["PMO/WBSテンプレート", ""], ["DCFモデル", ""], ["KPIテンプレート", ""]],
-   "channels": [["最優先", "BOOTH（国内）、Gumroad（海外）"], ["補助", "note、X、LinkedIn"], ["後続", "Etsy、自社EC"]],
-   "tools": ["Claude Code", "ChatGPT", "Excel", "PowerPoint", "openpyxl", "PptxGenJS", "Python", "GitHub"],
+   "items": [
+    [
+     "AI導入ロードマップPPT",
+     ""
+    ],
+    [
+     "AI ROI Excel",
+     ""
+    ],
+    [
+     "PoC評価Excel",
+     ""
+    ],
+    [
+     "PMO/WBSテンプレート",
+     ""
+    ],
+    [
+     "DCFモデル",
+     ""
+    ],
+    [
+     "KPIテンプレート",
+     ""
+    ]
+   ],
+   "channels": [
+    [
+     "最優先",
+     "BOOTH（国内）、Gumroad（海外）"
+    ],
+    [
+     "補助",
+     "note、X、LinkedIn"
+    ],
+    [
+     "後続",
+     "Etsy、自社EC"
+    ]
+   ],
+   "tools": [
+    "Claude Code",
+    "ChatGPT",
+    "Excel",
+    "PowerPoint",
+    "openpyxl",
+    "PptxGenJS",
+    "Python",
+    "GitHub"
+   ],
    "revenue": "買い切り商品、バンドル、更新版。",
-   "quality": ["編集可能なファイル", "数式検証", "サンプルデータ", "利用説明書"], "price": "", "note": "",
-   "nova": [{"hash": "consulting/tools", "t": "Consulting Hub › Excel・PowerPoint の基本", "d": "テンプレートの作りの基準に"}]},
-  {"id": "productivity", "name": "AI Productivity", "sub": "", "start": "2027年6月（有償検証）",
+   "quality": [
+    "編集可能なファイル",
+    "数式検証",
+    "サンプルデータ",
+    "利用説明書"
+   ],
+   "price": "",
+   "note": "",
+   "nova": [
+    {
+     "hash": "consulting/tools",
+     "t": "Consulting Hub › Excel・PowerPoint の基本",
+     "d": "テンプレートの作りの基準に"
+    }
+   ]
+  },
+  {
+   "id": "productivity",
+   "name": "AI Productivity",
+   "sub": "",
+   "start": "2027年6月（有償検証）",
    "what": "ビジネスパーソンが実際に対価を支払う業務システムを開発する。汎用チャットやプロンプト集ではなく、専門業務フロー、品質管理、出典、編集可能な成果物を組み込む。",
    "items": [],
-   "channels": [["最優先", "自社Webアプリ、LinkedIn"], ["併用", "note、X、Gumroad（買い切り型）、Product Hunt（海外ローンチ）、YouTube（操作デモ）"]],
+   "channels": [
+    [
+     "最優先",
+     "自社Webアプリ、LinkedIn"
+    ],
+    [
+     "併用",
+     "note、X、Gumroad（買い切り型）、Product Hunt（海外ローンチ）、YouTube（操作デモ）"
+    ]
+   ],
    "tools": [],
    "revenue": "買い切りと月額（下の価格仮説）。",
-   "quality": [], "price": "価格は支払意欲・原価を未検証の仮説。買い切り型でAPIを使う場合は、利用者負担や利用上限を明確にする。",
+   "quality": [],
+   "price": "価格は支払意欲・原価を未検証の仮説。買い切り型でAPIを使う場合は、利用者負担や利用上限を明確にする。",
    "note": "開発方針：The Global Brief の情報収集基盤を先に自社で使い、AI Market Intelligence として有償検証する。3〜5名のベータ利用者からフィードバックを得て、先行製品の販売実績を確かめてから次の製品へ進む。法人利用では、機密管理、認証、アクセス制御、ログ、データ保持、保守、API原価を検証する。",
-   "nova": []},
-  {"id": "localization", "name": "Localization", "sub": "", "start": "2027年7月",
+   "nova": []
+  },
+  {
+   "id": "localization",
+   "name": "Localization",
+   "sub": "",
+   "start": "2027年7月",
    "what": "AI・IT・金融・ビジネスの専門翻訳、海外企業の日本市場向けローカライズ。",
    "items": [],
-   "channels": [["最優先", "Upwork"], ["併用", "LinkedIn、Fiverr、ProZ、ココナラ、CrowdWorks"]],
-   "tools": ["Claude", "ChatGPT", "DeepL", "Gemini", "Claude Code", "Python", "Word", "PowerPoint"],
+   "channels": [
+    [
+     "最優先",
+     "Upwork"
+    ],
+    [
+     "併用",
+     "LinkedIn、Fiverr、ProZ、ココナラ、CrowdWorks"
+    ]
+   ],
+   "tools": [
+    "Claude",
+    "ChatGPT",
+    "DeepL",
+    "Gemini",
+    "Claude Code",
+    "Python",
+    "Word",
+    "PowerPoint"
+   ],
    "revenue": "案件ごとの受託。",
-   "quality": ["顧客のAI利用許諾", "機密情報管理", "用語集・翻訳メモリ", "人による最終確認"],
-   "price": "価格仮説：専門翻訳2〜5万円、営業資料5〜10万円、調査・Webローカライズ5〜15万円。", "note": "",
-   "nova": []},
-  {"id": "research", "name": "Research", "sub": "", "start": "2027年5月",
+   "quality": [
+    "顧客のAI利用許諾",
+    "機密情報管理",
+    "用語集・翻訳メモリ",
+    "人による最終確認"
+   ],
+   "price": "価格仮説：専門翻訳2〜5万円、営業資料5〜10万円、調査・Webローカライズ5〜15万円。",
+   "note": "",
+   "nova": []
+  },
+  {
+   "id": "research",
+   "name": "Research",
+   "sub": "",
+   "start": "2027年5月",
    "what": "共通DBから市場マップ・レポートを作って売る。",
-   "items": [["AI産業7レイヤー市場マップ", ""], ["国内AI企業100社DB", ""], ["金融機関の生成AI導入事例", ""], ["AI企業決算比較", ""], ["AIエージェント市場レポート", ""]],
-   "channels": [["最優先", "note"], ["併用", "Gumroad、BOOTH、LinkedIn、Substack"], ["将来", "自社Webサイト"]],
-   "tools": ["Gemini Deep Research", "ChatGPT Deep Research", "NotebookLM", "Claude", "Claude Code", "Python", "pandas", "SQLite/PostgreSQL", "openpyxl", "PptxGenJS"],
+   "items": [
+    [
+     "AI産業7レイヤー市場マップ",
+     ""
+    ],
+    [
+     "国内AI企業100社DB",
+     ""
+    ],
+    [
+     "金融機関の生成AI導入事例",
+     ""
+    ],
+    [
+     "AI企業決算比較",
+     ""
+    ],
+    [
+     "AIエージェント市場レポート",
+     ""
+    ]
+   ],
+   "channels": [
+    [
+     "最優先",
+     "note"
+    ],
+    [
+     "併用",
+     "Gumroad、BOOTH、LinkedIn、Substack"
+    ],
+    [
+     "将来",
+     "自社Webサイト"
+    ]
+   ],
+   "tools": [
+    "Gemini Deep Research",
+    "ChatGPT Deep Research",
+    "NotebookLM",
+    "Claude",
+    "Claude Code",
+    "Python",
+    "pandas",
+    "SQLite/PostgreSQL",
+    "openpyxl",
+    "PptxGenJS"
+   ],
    "revenue": "レポート・データ販売、定期更新、個別調査。",
-   "quality": ["出典", "取得日", "調査範囲", "定義", "推計方法", "更新履歴"], "price": "", "note": "",
-   "nova": [{"hash": "sidework/market", "t": "Side Work Hub › 市場", "d": "出典つきの市場データの作り方の手本に"}, {"hash": "megatech/aistack", "t": "TechHub › AIスタック", "d": "7レイヤー市場マップの下調べに"}]}
+   "quality": [
+    "出典",
+    "取得日",
+    "調査範囲",
+    "定義",
+    "推計方法",
+    "更新履歴"
+   ],
+   "price": "",
+   "note": "",
+   "nova": [
+    {
+     "hash": "sidework/market",
+     "t": "Side Work Hub › 市場",
+     "d": "出典つきの市場データの作り方の手本に"
+    },
+    {
+     "hash": "megatech/aistack",
+     "t": "TechHub › AIスタック",
+     "d": "7レイヤー市場マップの下調べに"
+    }
+   ]
+  }
  ],
  "stack": [
-  {"l": "L7", "name": "Application", "target": "AI SaaS、業務特化AI、エージェント", "ex": "Microsoft 365 Copilot、Harvey、Cursor"},
-  {"l": "L6", "name": "Middleware", "target": "RAG、オーケストレーション、評価、監視", "ex": "LangChain、Dify、Pinecone、Langfuse"},
-  {"l": "L5", "name": "Foundation Model", "target": "LLM、マルチモーダル、推論モデル", "ex": "GPT、Claude、Gemini、Llama"},
-  {"l": "L4", "name": "Cloud Infrastructure", "target": "GPUクラウド、AI開発・推論基盤", "ex": "AWS、Azure、Google Cloud、CoreWeave"},
-  {"l": "L3", "name": "Hardware & Semiconductor", "target": "GPU、ASIC、HBM、製造、ネットワーク", "ex": "NVIDIA、AMD、Broadcom、SK hynix、TSMC"},
-  {"l": "L2", "name": "Data Center", "target": "施設、冷却、電源、建設・運営", "ex": "Equinix、Digital Realty、Vertiv"},
-  {"l": "L1", "name": "Energy & Utilities", "target": "発電、送配電、蓄電、電力調達", "ex": "Constellation Energy、GE Vernova、NextEra Energy"},
-  {"l": "横断", "name": "Cross-Layer", "target": "セキュリティ、ガバナンス、データ、規制、資本市場", "ex": "横断分類"}
+  {
+   "l": "L7",
+   "name": "Application",
+   "target": "AI SaaS、業務特化AI、エージェント",
+   "ex": "Microsoft 365 Copilot、Harvey、Cursor"
+  },
+  {
+   "l": "L6",
+   "name": "Middleware",
+   "target": "RAG、オーケストレーション、評価、監視",
+   "ex": "LangChain、Dify、Pinecone、Langfuse"
+  },
+  {
+   "l": "L5",
+   "name": "Foundation Model",
+   "target": "LLM、マルチモーダル、推論モデル",
+   "ex": "GPT、Claude、Gemini、Llama"
+  },
+  {
+   "l": "L4",
+   "name": "Cloud Infrastructure",
+   "target": "GPUクラウド、AI開発・推論基盤",
+   "ex": "AWS、Azure、Google Cloud、CoreWeave"
+  },
+  {
+   "l": "L3",
+   "name": "Hardware & Semiconductor",
+   "target": "GPU、ASIC、HBM、製造、ネットワーク",
+   "ex": "NVIDIA、AMD、Broadcom、SK hynix、TSMC"
+  },
+  {
+   "l": "L2",
+   "name": "Data Center",
+   "target": "施設、冷却、電源、建設・運営",
+   "ex": "Equinix、Digital Realty、Vertiv"
+  },
+  {
+   "l": "L1",
+   "name": "Energy & Utilities",
+   "target": "発電、送配電、蓄電、電力調達",
+   "ex": "Constellation Energy、GE Vernova、NextEra Energy"
+  },
+  {
+   "l": "横断",
+   "name": "Cross-Layer",
+   "target": "セキュリティ、ガバナンス、データ、規制、資本市場",
+   "ex": "横断分類"
+  }
  ],
  "stack_note": "企業全体ではなく製品・事業単位で分類し、記事に主レイヤーと関連レイヤーを付ける。分類は The Chronicles 独自の編集上の枠組み。",
  "article": [
-  ["Executive Summary", "要点3行"],
-  ["What Happened", "事実、背景、企業、数値"],
-  ["Industry Structure", "産業構造・競争環境"],
-  ["Business & Financial Impact", "売上、利益、投資、コストへの影響"],
-  ["Cross-Layer Impact", "他レイヤーへの波及"],
-  ["Strategic Implications", "経営・投資・実務への示唆"],
-  ["Sources", "公式発表、IR、論文、URL"]
+  [
+   "Executive Summary",
+   "要点3行"
+  ],
+  [
+   "What Happened",
+   "事実、背景、企業、数値"
+  ],
+  [
+   "Industry Structure",
+   "産業構造・競争環境"
+  ],
+  [
+   "Business & Financial Impact",
+   "売上、利益、投資、コストへの影響"
+  ],
+  [
+   "Cross-Layer Impact",
+   "他レイヤーへの波及"
+  ],
+  [
+   "Strategic Implications",
+   "経営・投資・実務への示唆"
+  ],
+  [
+   "Sources",
+   "公式発表、IR、論文、URL"
+  ]
  ],
  "products": [
-  {"n": 1, "name": "AI Market Intelligence", "fn": "業界・競合の継続監視、分類、要約、定期配信", "price": "個人月額2,980円、法人月額19,800円〜"},
-  {"n": 2, "name": "AI Research Analyst", "fn": "市場・競合調査、出典付きレポート、Excel/PPT", "price": "買い切り19,800円、SaaS月額4,980円案"},
-  {"n": 3, "name": "AI Presentation Builder", "fn": "ストーリーライン、図解、編集可能PPT、整合性確認", "price": "買い切り19,800〜29,800円"},
-  {"n": 4, "name": "AI Financial Analyst", "fn": "財務三表、決算比較、DCF補助、原文照合", "price": "買い切り29,800円"},
-  {"n": 5, "name": "AI Excel Analyst", "fn": "データ品質確認、集計、要因分析、数式付きExcel", "price": "買い切り19,800円"}
+  {
+   "n": 1,
+   "name": "AI Market Intelligence",
+   "fn": "業界・競合の継続監視、分類、要約、定期配信",
+   "price": "個人月額2,980円、法人月額19,800円〜"
+  },
+  {
+   "n": 2,
+   "name": "AI Research Analyst",
+   "fn": "市場・競合調査、出典付きレポート、Excel/PPT",
+   "price": "買い切り19,800円、SaaS月額4,980円案"
+  },
+  {
+   "n": 3,
+   "name": "AI Presentation Builder",
+   "fn": "ストーリーライン、図解、編集可能PPT、整合性確認",
+   "price": "買い切り19,800〜29,800円"
+  },
+  {
+   "n": 4,
+   "name": "AI Financial Analyst",
+   "fn": "財務三表、決算比較、DCF補助、原文照合",
+   "price": "買い切り29,800円"
+  },
+  {
+   "n": 5,
+   "name": "AI Excel Analyst",
+   "fn": "データ品質確認、集計、要因分析、数式付きExcel",
+   "price": "買い切り19,800円"
+  }
  ],
  "tech": [
-  ["開発・レビュー", "Claude Code、ChatGPT、GitHub"],
-  ["モデル", "OpenAI API、Claude API、Gemini API（用途別に選択）"],
-  ["フロントエンド", "Next.js、React"],
-  ["バックエンド", "Python、FastAPI"],
-  ["DB・認証", "Supabase、PostgreSQL、Supabase Auth"],
-  ["ワークフロー", "LangGraph（必要時）"],
-  ["定期実行", "Python、GitHub Actions"],
-  ["ホスティング", "Vercel、Cloud Run等"],
-  ["決済", "Stripe"],
-  ["UI設計", "Figma"]
+  [
+   "開発・レビュー",
+   "Claude Code、ChatGPT、GitHub"
+  ],
+  [
+   "モデル",
+   "OpenAI API、Claude API、Gemini API（用途別に選択）"
+  ],
+  [
+   "フロントエンド",
+   "Next.js、React"
+  ],
+  [
+   "バックエンド",
+   "Python、FastAPI"
+  ],
+  [
+   "DB・認証",
+   "Supabase、PostgreSQL、Supabase Auth"
+  ],
+  [
+   "ワークフロー",
+   "LangGraph（必要時）"
+  ],
+  [
+   "定期実行",
+   "Python、GitHub Actions"
+  ],
+  [
+   "ホスティング",
+   "Vercel、Cloud Run等"
+  ],
+  [
+   "決済",
+   "Stripe"
+  ],
+  [
+   "UI設計",
+   "Figma"
+  ]
  ],
  "platform": {
-  "inputs": ["公式発表", "IR", "論文", "RSS", "公開資料"],
-  "steps": ["情報収集", "重複排除", "分類", "出典管理"],
+  "inputs": [
+   "公式発表",
+   "IR",
+   "論文",
+   "RSS",
+   "公開資料"
+  ],
+  "steps": [
+   "情報収集",
+   "重複排除",
+   "分類",
+   "出典管理"
+  ],
   "db": "共通ナレッジDB（SQLite / PostgreSQL / Markdown / JSON）",
   "engine": "Claude Code + Python + 必要なAI API",
-  "outputs": [["Media", "台本・画像・動画・音声・字幕"], ["Publishing", "記事・ニュースレター"], ["Digital Products", "Excel・PPT"], ["AI Productivity", "業務システム"], ["Localization", "専門翻訳"], ["Research", "調査・データ商品"]],
-  "tail": ["人による品質確認", "公開・販売", "KPI分析", "改善"],
+  "outputs": [
+   [
+    "Media",
+    "台本・画像・動画・音声・字幕"
+   ],
+   [
+    "Publishing",
+    "記事・ニュースレター"
+   ],
+   [
+    "Digital Products",
+    "Excel・PPT"
+   ],
+   [
+    "AI Productivity",
+    "業務システム"
+   ],
+   [
+    "Localization",
+    "専門翻訳"
+   ],
+   [
+    "Research",
+    "調査・データ商品"
+   ]
+  ],
+  "tail": [
+   "人による品質確認",
+   "公開・販売",
+   "KPI分析",
+   "改善"
+  ],
   "repo": "the-chronicles/\n├── CLAUDE.md\n├── businesses/\n│   ├── media/{the-origins,tipping-points,the-other-timeline}/\n│   └── business/{publishing,digital-products,ai-productivity,localization,research}/\n├── shared/{research,translation,fact-check,content,video,documents,quality}/\n├── assets/{images,audio,videos,templates}/\n├── data/{sources,analytics,finance}/\n├── configs/\n├── scripts/\n└── tests/",
   "repo_note": "APIキー、顧客機密、個人情報は GitHub に登録しない。公開資料の取得・再利用の条件も確かめる。"
  },
  "budget": {
   "items": [
-   {"name": "ChatGPT", "yen": 3000, "state": "契約済（申告額）", "group": "existing"},
-   {"name": "Gemini", "yen": 3000, "state": "契約済（申告額）", "group": "existing"},
-   {"name": "Claude", "yen": 20000, "state": "契約済（申告額）", "group": "existing"},
-   {"name": "Kling AI", "yen": 5000, "state": "追加候補。Veo で代替可能なら見送り", "group": "add"},
-   {"name": "ElevenLabs", "yen": 1500, "state": "追加候補", "group": "add"},
-   {"name": "AI API", "yen": 3000, "state": "従量課金予算", "group": "add"},
-   {"name": "ドメイン等", "yen": 300, "state": "月額換算予算", "group": "add"},
-   {"name": "クラウド・DB", "yen": 4000, "state": "製品販売開始後の予算", "group": "later"}
+   {
+    "name": "ChatGPT",
+    "yen": 3000,
+    "state": "契約済（申告額）",
+    "group": "existing"
+   },
+   {
+    "name": "Gemini",
+    "yen": 3000,
+    "state": "契約済（申告額）",
+    "group": "existing"
+   },
+   {
+    "name": "Claude",
+    "yen": 20000,
+    "state": "契約済（申告額）",
+    "group": "existing"
+   },
+   {
+    "name": "Kling AI",
+    "yen": 5000,
+    "state": "追加候補。Veo で代替可能なら見送り",
+    "group": "add"
+   },
+   {
+    "name": "ElevenLabs",
+    "yen": 1500,
+    "state": "追加候補",
+    "group": "add"
+   },
+   {
+    "name": "AI API",
+    "yen": 3000,
+    "state": "従量課金予算",
+    "group": "add"
+   },
+   {
+    "name": "ドメイン等",
+    "yen": 300,
+    "state": "月額換算予算",
+    "group": "add"
+   },
+   {
+    "name": "クラウド・DB",
+    "yen": 4000,
+    "state": "製品販売開始後の予算",
+    "group": "later"
+   }
   ],
-  "existing": 26000, "add": 9800, "initial_total": 35800, "with_cloud": 39800, "add_cap": 20000,
+  "existing": 26000,
+  "add": 9800,
+  "initial_total": 35800,
+  "with_cloud": 39800,
+  "add_cap": 20000,
   "notes": [
    "追加契約は Kling AI と ElevenLabs を優先候補とし、無料枠・既存契約で代替できるかを検証する。",
    "無料・OSS中心：Python、GitHub、Remotion、FFmpeg、DaVinci Resolve、NotebookLM、SQLite、pandas、openpyxl、PptxGenJS、Next.js、FastAPI、Figma。商用ライセンス・無料枠の条件は要確認。",
@@ -158,62 +801,359 @@
  "roadmap": {
   "premise": "前提：週10〜15時間、The Origins から開始。後続の事業は、先行する事業の成果に応じて延期する。",
   "months": [
-   {"ym": "2026-12", "label": "2026/12", "focus": "競合調査、ブランド、ツール選定、開発環境", "out": "日英試作動画、制作手順、テーマ100件候補", "target": null, "line": "準備"},
-   {"ym": "2027-01", "label": "2027/1", "focus": "The Origins 始動", "out": "10テーマ・40投稿、制作180分以内/テーマ", "target": 0, "line": "Media"},
-   {"ym": "2027-02", "label": "2", "focus": "共通リサーチ基盤", "out": "12テーマ・48投稿、記事5本下書き、制作90分以内/テーマ", "target": 0, "line": "Platform"},
-   {"ym": "2027-03", "label": "3", "focus": "Publishing 始動", "out": "無料記事8本、有料記事2本、商品試作", "target": 1, "line": "Publishing"},
-   {"ym": "2027-04", "label": "4", "focus": "Digital Products 始動", "out": "商品5点、初期販売", "target": 3, "line": "Digital Products"},
-   {"ym": "2027-05", "label": "5", "focus": "Research 始動", "out": "調査商品2点、データ・出典管理", "target": 5, "line": "Research"},
-   {"ym": "2027-06", "label": "6", "focus": "AI Productivity 有償検証", "out": "Market Intelligence 等の先行1製品、ベータ利用者3〜5名", "target": 10, "line": "AI Productivity"},
-   {"ym": "2027-07", "label": "7", "focus": "Localization 始動", "out": "ポートフォリオ、初案件獲得", "target": 15, "line": "Localization"},
-   {"ym": "2027-08", "label": "8", "focus": "海外展開", "out": "売れ筋商品の英語版", "target": 18, "line": "全体"},
-   {"ym": "2027-09", "label": "9", "focus": "Media 拡張", "out": "Tipping Points の試作・展開判断", "target": 25, "line": "Media"},
-   {"ym": "2027-10", "label": "10", "focus": "継続課金検証", "out": "定期レポート、製品更新", "target": 30, "line": "全体"},
-   {"ym": "2027-11", "label": "11", "focus": "収益性改善", "out": "価格・商品構成・工数の最適化", "target": 40, "line": "全体"},
-   {"ym": "2027-12", "label": "12", "focus": "年間評価", "out": "The Other Timeline の展開判断、翌年計画", "target": 50, "line": "全体"}
+   {
+    "ym": "2026-12",
+    "label": "2026/12",
+    "focus": "競合調査、ブランド、ツール選定、開発環境",
+    "out": "日英試作動画、制作手順、テーマ100件候補",
+    "target": null,
+    "line": "準備"
+   },
+   {
+    "ym": "2027-01",
+    "label": "2027/1",
+    "focus": "The Origins 始動",
+    "out": "10テーマ・40投稿、制作180分以内/テーマ",
+    "target": 0,
+    "line": "Media"
+   },
+   {
+    "ym": "2027-02",
+    "label": "2",
+    "focus": "共通リサーチ基盤",
+    "out": "12テーマ・48投稿、記事5本下書き、制作90分以内/テーマ",
+    "target": 0,
+    "line": "Platform"
+   },
+   {
+    "ym": "2027-03",
+    "label": "3",
+    "focus": "Publishing 始動",
+    "out": "無料記事8本、有料記事2本、商品試作",
+    "target": 1,
+    "line": "Publishing"
+   },
+   {
+    "ym": "2027-04",
+    "label": "4",
+    "focus": "Digital Products 始動",
+    "out": "商品5点、初期販売",
+    "target": 3,
+    "line": "Digital Products"
+   },
+   {
+    "ym": "2027-05",
+    "label": "5",
+    "focus": "Research 始動",
+    "out": "調査商品2点、データ・出典管理",
+    "target": 5,
+    "line": "Research"
+   },
+   {
+    "ym": "2027-06",
+    "label": "6",
+    "focus": "AI Productivity 有償検証",
+    "out": "Market Intelligence 等の先行1製品、ベータ利用者3〜5名",
+    "target": 10,
+    "line": "AI Productivity"
+   },
+   {
+    "ym": "2027-07",
+    "label": "7",
+    "focus": "Localization 始動",
+    "out": "ポートフォリオ、初案件獲得",
+    "target": 15,
+    "line": "Localization"
+   },
+   {
+    "ym": "2027-08",
+    "label": "8",
+    "focus": "海外展開",
+    "out": "売れ筋商品の英語版",
+    "target": 18,
+    "line": "全体"
+   },
+   {
+    "ym": "2027-09",
+    "label": "9",
+    "focus": "Media 拡張",
+    "out": "Tipping Points の試作・展開判断",
+    "target": 25,
+    "line": "Media"
+   },
+   {
+    "ym": "2027-10",
+    "label": "10",
+    "focus": "継続課金検証",
+    "out": "定期レポート、製品更新",
+    "target": 30,
+    "line": "全体"
+   },
+   {
+    "ym": "2027-11",
+    "label": "11",
+    "focus": "収益性改善",
+    "out": "価格・商品構成・工数の最適化",
+    "target": 40,
+    "line": "全体"
+   },
+   {
+    "ym": "2027-12",
+    "label": "12",
+    "focus": "年間評価",
+    "out": "The Other Timeline の展開判断、翌年計画",
+    "target": 50,
+    "line": "全体"
+   }
   ],
   "year_total": 197,
   "stretch": "年間売上目標の合計は197万円。12月の月商50万円はストレッチ目標であり、予測ではない。",
-  "dec_mix": [["Media", 10], ["Publishing", 5], ["Digital Products", 5], ["AI Productivity", 20], ["Localization", 5], ["Research", 5]],
+  "dec_mix": [
+   [
+    "Media",
+    10
+   ],
+   [
+    "Publishing",
+    5
+   ],
+   [
+    "Digital Products",
+    5
+   ],
+   [
+    "AI Productivity",
+    20
+   ],
+   [
+    "Localization",
+    5
+   ],
+   [
+    "Research",
+    5
+   ]
+  ],
   "gates": [
-   {"line": "Media", "gate": "30テーマ程度の投稿実績、視聴維持率、フォロー率、制作時間、収益化条件。"},
-   {"line": "Publishing", "gate": "無料20本・有料3本を目安に、購買・購買意向を確認。"},
-   {"line": "Digital Products", "gate": "60日以内に有償購入5件を目安に需要検証。"},
-   {"line": "AI Productivity", "gate": "実業務で50%以上の時間削減を目標に、品質・支払意欲・原価を測定。"},
-   {"line": "Localization", "gate": "実効時給5,000円以上を目安に採算を確認。"},
-   {"line": "Research", "gate": "2商品・有償販売5件を目安に需要検証。"}
+   {
+    "line": "Media",
+    "gate": "30テーマ程度の投稿実績、視聴維持率、フォロー率、制作時間、収益化条件。"
+   },
+   {
+    "line": "Publishing",
+    "gate": "無料20本・有料3本を目安に、購買・購買意向を確認。"
+   },
+   {
+    "line": "Digital Products",
+    "gate": "60日以内に有償購入5件を目安に需要検証。"
+   },
+   {
+    "line": "AI Productivity",
+    "gate": "実業務で50%以上の時間削減を目標に、品質・支払意欲・原価を測定。"
+   },
+   {
+    "line": "Localization",
+    "gate": "実効時給5,000円以上を目安に採算を確認。"
+   },
+   {
+    "line": "Research",
+    "gate": "2商品・有償販売5件を目安に需要検証。"
+   }
   ]
  },
  "synergy": [
-  ["Media", "共通リサーチから、3シリーズ・2言語・複数媒体へ展開。"],
-  ["Publishing", "専門性と信頼を形成し、AI製品・資料・調査商品へ送客。"],
-  ["AI Productivity", "内部利用で検証した情報収集・調査・資料生成の機能を外販。"],
-  ["Research", "共通DBから市場マップ・レポートを作成し販売。"],
-  ["Digital Products", "調査・分析・業務設計の成果物をテンプレート化。"],
-  ["Localization", "日英翻訳基盤・専門用語集をサービス提供にも再利用。"],
-  ["全体", "収益を共通基盤へ再投資し、制作時間と品質を改善する。"]
+  [
+   "Media",
+   "共通リサーチから、3シリーズ・2言語・複数媒体へ展開。"
+  ],
+  [
+   "Publishing",
+   "専門性と信頼を形成し、AI製品・資料・調査商品へ送客。"
+  ],
+  [
+   "AI Productivity",
+   "内部利用で検証した情報収集・調査・資料生成の機能を外販。"
+  ],
+  [
+   "Research",
+   "共通DBから市場マップ・レポートを作成し販売。"
+  ],
+  [
+   "Digital Products",
+   "調査・分析・業務設計の成果物をテンプレート化。"
+  ],
+  [
+   "Localization",
+   "日英翻訳基盤・専門用語集をサービス提供にも再利用。"
+  ],
+  [
+   "全体",
+   "収益を共通基盤へ再投資し、制作時間と品質を改善する。"
+  ]
  ],
  "status": {
-  "fixed": ["マスターブランド The Chronicles", "2事業構成", "Media の3シリーズ名", "The Origins 先行", "AI Intelligence のレイヤー別分類", "ビジネス向け実用AI製品", "既存AIツールの活用"],
-  "hypo": ["タグライン", "配下の事業名称", "具体的なツール選定", "価格", "予算", "KPI", "開始時期", "売上配分", "追加媒体", "技術構成"],
-  "todo": ["商標・ドメイン・SNS名称の重複", "競合・支払意欲", "公式料金・生成上限・商用利用条件", "各媒体の収益化規約", "著作権・素材ライセンス", "勤務先の副業・競業・知財規程", "顧客情報の管理", "販売手数料・税務"]
+  "fixed": [
+   "マスターブランド The Chronicles",
+   "2事業構成",
+   "Media の3シリーズ名",
+   "The Origins 先行",
+   "AI Intelligence のレイヤー別分類",
+   "ビジネス向け実用AI製品",
+   "既存AIツールの活用"
+  ],
+  "hypo": [
+   "タグライン",
+   "配下の事業名称",
+   "具体的なツール選定",
+   "価格",
+   "予算",
+   "KPI",
+   "開始時期",
+   "売上配分",
+   "追加媒体",
+   "技術構成"
+  ],
+  "todo": [
+   "商標・ドメイン・SNS名称の重複",
+   "競合・支払意欲",
+   "公式料金・生成上限・商用利用条件",
+   "各媒体の収益化規約",
+   "著作権・素材ライセンス",
+   "勤務先の副業・競業・知財規程",
+   "顧客情報の管理",
+   "販売手数料・税務"
+  ]
  },
  "hub_map": [
-  {"plan": "Media › The Origins", "go": "plans", "t": "企画帳・ネタ帳", "d": "ワインの企画とネタ帳を、起源の題材の候補に使う"},
-  {"plan": "Media › Tipping Points", "go": "plans", "t": "企画帳（歴史）", "d": "歴史の企画（決断の瞬間・出来事の瞬間）を、転換点の題材の候補に使う"},
-  {"plan": "Media › 展開媒体", "go": "media", "t": "媒体", "d": "各媒体の収益化・AI表示・酒類の決まりを確かめる"},
-  {"plan": "Media › 競合調査", "go": "accounts", "t": "参考アカウント", "d": "2026年12月の競合調査の出発点"},
-  {"plan": "Media › 制作ツール", "go": "tools", "t": "ツール比較", "d": "料金・商用利用・AI表示の条件を確かめる"},
-  {"plan": "Media › 制作フロー", "go": "video", "t": "AI動画の手順・自動化", "d": "企画から投稿までの手順の土台"},
-  {"plan": "Media › 人による品質確認", "go": "gate", "t": "事実確認の関門", "d": "出典と照合してから公開する決まり"},
-  {"plan": "要確認 › 収益化規約・著作権", "go": "rules", "t": "規制・リスク", "d": "媒体の規約・著作権・表示義務"},
-  {"plan": "Research › 市場マップ", "go": "market", "t": "市場", "d": "出典つきの市場データの作り方の手本"}
+  {
+   "plan": "Media › The Origins の始動（1〜2月）",
+   "go": "planx",
+   "t": "発信プラン",
+   "d": "週ごとの本数、1テーマから4投稿を作る工程、題材の候補100件"
+  },
+  {
+   "plan": "Media › The Origins",
+   "go": "plans",
+   "t": "企画帳・ネタ帳",
+   "d": "ワインの企画とネタ帳を、起源の題材の候補に使う"
+  },
+  {
+   "plan": "Media › Tipping Points",
+   "go": "plans",
+   "t": "企画帳（歴史）",
+   "d": "歴史の企画（決断の瞬間・出来事の瞬間）を、転換点の題材の候補に使う"
+  },
+  {
+   "plan": "Media › 展開媒体",
+   "go": "media",
+   "t": "媒体",
+   "d": "各媒体の収益化・AI表示・酒類の決まりを確かめる"
+  },
+  {
+   "plan": "Media › 競合調査",
+   "go": "accounts",
+   "t": "参考アカウント",
+   "d": "2026年12月の競合調査の出発点"
+  },
+  {
+   "plan": "Media › 制作ツール",
+   "go": "tools",
+   "t": "ツール比較",
+   "d": "料金・商用利用・AI表示の条件を確かめる"
+  },
+  {
+   "plan": "Media › 制作フロー",
+   "go": "video",
+   "t": "AI動画の手順・自動化",
+   "d": "企画から投稿までの手順の土台"
+  },
+  {
+   "plan": "Media › 人による品質確認",
+   "go": "gate",
+   "t": "事実確認の関門",
+   "d": "出典と照合してから公開する決まり"
+  },
+  {
+   "plan": "要確認 › 収益化規約・著作権",
+   "go": "rules",
+   "t": "規制・リスク",
+   "d": "媒体の規約・著作権・表示義務"
+  },
+  {
+   "plan": "Research › 市場マップ",
+   "go": "market",
+   "t": "市場",
+   "d": "出典つきの市場データの作り方の手本"
+  }
  ],
  "links": [
-  ["Claude Code", "https://code.claude.com/"], ["GitHub", "https://github.com/"], ["Kling AI", "https://klingai.com/"], ["ElevenLabs", "https://elevenlabs.io/"],
-  ["Remotion", "https://www.remotion.dev/"], ["FFmpeg", "https://ffmpeg.org/"], ["DaVinci Resolve", "https://www.blackmagicdesign.com/products/davinciresolve"],
-  ["NotebookLM", "https://notebooklm.google.com/"], ["note", "https://note.com/"], ["BOOTH", "https://booth.pm/"], ["Gumroad", "https://gumroad.com/"],
-  ["Substack", "https://substack.com/"], ["Upwork", "https://www.upwork.com/"], ["Fiverr", "https://www.fiverr.com/"], ["Supabase", "https://supabase.com/"],
-  ["Vercel", "https://vercel.com/"], ["Stripe", "https://stripe.com/"]
+  [
+   "Claude Code",
+   "https://code.claude.com/"
+  ],
+  [
+   "GitHub",
+   "https://github.com/"
+  ],
+  [
+   "Kling AI",
+   "https://klingai.com/"
+  ],
+  [
+   "ElevenLabs",
+   "https://elevenlabs.io/"
+  ],
+  [
+   "Remotion",
+   "https://www.remotion.dev/"
+  ],
+  [
+   "FFmpeg",
+   "https://ffmpeg.org/"
+  ],
+  [
+   "DaVinci Resolve",
+   "https://www.blackmagicdesign.com/products/davinciresolve"
+  ],
+  [
+   "NotebookLM",
+   "https://notebooklm.google.com/"
+  ],
+  [
+   "note",
+   "https://note.com/"
+  ],
+  [
+   "BOOTH",
+   "https://booth.pm/"
+  ],
+  [
+   "Gumroad",
+   "https://gumroad.com/"
+  ],
+  [
+   "Substack",
+   "https://substack.com/"
+  ],
+  [
+   "Upwork",
+   "https://www.upwork.com/"
+  ],
+  [
+   "Fiverr",
+   "https://www.fiverr.com/"
+  ],
+  [
+   "Supabase",
+   "https://supabase.com/"
+  ],
+  [
+   "Vercel",
+   "https://vercel.com/"
+  ],
+  [
+   "Stripe",
+   "https://stripe.com/"
+  ]
  ]
 }

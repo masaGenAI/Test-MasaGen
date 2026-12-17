@@ -674,6 +674,21 @@
   .sw-tc-bud label>.sw-sm{grid-column:2/-1}.sw-tc-bud .y{grid-column:2;text-align:left}.sw-tc-bud .bar{grid-column:3;width:90px}
   .sw-tc-pfm .outs{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.sw-pt-step{display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,220px);gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
+.sw-pt-step .bars{display:flex;flex-direction:column;gap:4px}
+.sw-pt-step .bars span{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px;align-items:center}
+.sw-pt-step .bars i{display:block;height:9px;border-radius:99px;min-width:3px}
+.sw-pt-step .bars b{font-size:12px;font-variant-numeric:tabular-nums;text-align:right}
+.sw-pt-wk{display:grid;grid-template-columns:90px 80px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid var(--line2);align-items:start}
+.sw-pt-cat{border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 11px;font-size:12.5px;font-weight:700;color:var(--ink2);cursor:pointer}
+.sw-pt-cat.on{background:var(--nav);border-color:var(--nav);color:#fff}
+.sw-pt-th{margin-top:10px}
+.sw-pt-th label{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 4px;border-top:1px solid var(--line2);cursor:pointer}
+.sw-pt-th label.on{background:#F7FAFF}
+.sw-pt-th input{width:16px;height:16px;accent-color:var(--blue);margin:0}
+.sw-pt-th .q{font-size:14.5px;line-height:1.5}
+.sw-pt-th .tg{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;align-items:center}
+@media (max-width:900px){.sw-pt-step{grid-template-columns:26px minmax(0,1fr)}.sw-pt-step .bars{grid-column:2}.sw-pt-wk{grid-template-columns:70px minmax(0,1fr)}.sw-pt-wk>:last-child{grid-column:1/-1}.sw-pt-th label{grid-template-columns:18px minmax(0,1fr)}.sw-pt-th .tg{grid-column:2;justify-content:flex-start}}
 `;
 
   // ---------- アイコン（線画） ----------
@@ -2072,9 +2087,9 @@
     const [, c] = KIND_INFO[e.kind];
     return <button className="sw-epchip" style={{ "--c": c }} onClick={() => onOpen(e)} title={e.st ? e.st.headline : e.title}>{splitTitle(e.title)[0]}{e.aud ? <span style={{ fontWeight: 600, color: "var(--sub)" }}>{tx(`　L${e.aud.l_fit}・C${e.aud.c_fit}`, `  L${e.aud.l_fit} · C${e.aud.c_fit}`)}</span> : null}</button>;
   }
-  function PlanPage({ openEp, go }) {
+  function PlanOld({ openEp, go }) {
     const [sig, setAll] = useFoldSig();
-    if (!PLAN) return <div><Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} lede={tx("計画のデータがありません。", "No plan data.")} /></div>;
+    if (!PLAN) return null;
     const P = PLAN;
     const arcT = Object.fromEntries(P.arcs.map((a) => [a.id, a]));
     const months = [];
@@ -2084,8 +2099,6 @@
     const nowM = new Date().toISOString().slice(0, 7);
     return (
       <div>
-        <Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} lede={tx("誰に向けて、どの順番で、どの形で出すかの1年の計画です。層の定義・頻度・測る数字は仮説で、公開後の数字でフェーズごとに見直します。", "A one-year plan for whom to reach, in what order and in which formats. Audience definitions, frequency and metrics are hypotheses, reviewed each phase against real numbers after launch.")} />
-        {SW_DATA.chronicles ? <div className="sw-note warn sw-sec"><b>{tx("時期は新しいロードマップを優先　", "Timing: follow the new roadmap. ")}</b>{tx(`この発信プランは2026年10月に作ったもので、ワインと歴史の題材で2026年11月に公開を始める前提です。The Chronicles の計画書（${SW_DATA.chronicles.as_of}）では、The Origins を2027年1月に始めます。層の分け方・6つの形・測る数字はそのまま参考になります。`, `This plan dates from October 2026 and assumed a November 2026 launch. The Chronicles plan (${SW_DATA.chronicles.as_of}) starts The Origins in January 2027. The audience layers, formats and metrics here still apply.`)}　<button type="button" className="sw-mu-go" onClick={() => go("roadmap")}>{tx("ロードマップ", "Roadmap")} →</button></div> : null}
         <div className="sw-note info sw-sec"><b>{tx("骨組みは3つ　", "Three pillars: ")}</b>{tx("①ライト層を短い動画とカルーセルで集め、コア層を長尺と note で深める。②1つの企画から6つの形を、いちばん詳しいコア版から作って切り出す。③物語の順番を決めたシリーズを、毎週ワイン1本・歴史1本ずつ進め、記念日には該当の回を差し込む。", "① Draw casual viewers with short videos and carousels, and deepen core fans with long-form and note. ② Make six formats from each episode, starting from the most detailed core version and cutting it down. ③ Run series in a set story order, one wine and one history episode a week, slotting in the matching episode on anniversaries.")}</div>
         <div className="sw-epd-bar"><FoldAll onSet={setAll} /></div>
         <FoldSig.Provider value={sig}>
@@ -2171,6 +2184,147 @@
     );
   }
 
+  // ----- 発信プラン（The Origins 版）。原稿は data/sidework/plan_tc.json、道具は data/sidework/plan_tc.py。旧プラン（PlanOld）は下に畳んで残す -----
+  function PlanPage({ openEp, go }) {
+    const [sig, setAll] = useFoldSig();
+    const [s, put] = useTc();
+    const [cat, setCat] = useState("all");
+    const [only, setOnly] = useState("all");
+    const N = SW_DATA.plan_tc || null;
+    if (!N) return PLAN ? <div><Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} /><PlanOld openEp={openEp} go={go} /></div> : <div><Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} lede={tx("計画のデータがありません。", "No plan data.")} /></div>;
+    const mt = N.month_targets, ppt = N.posts_per_theme;
+    const md = (iso) => `${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}`;
+    const TH = Object.fromEntries(N.themes.map((t) => [t.id, t]));
+    const CAT = Object.fromEntries(N.cats);
+    const sugg = {}; Object.entries(N.starter).forEach(([m, ids]) => ids.forEach((id) => { sugg[id] = m; }));
+    const pk = s.theme || {};
+    const picked = (t) => pk[t.id] === "on" ? true : pk[t.id] === "off" ? false : !!sugg[t.id];
+    const nPick = N.themes.filter(picked).length;
+    const need = Object.values(mt).reduce((a, x) => a + x.themes, 0);
+    // 週ごとに、最初のテーマの案を順に割り当てる
+    const slot = {}; Object.entries(N.starter).forEach(([m, ids]) => { let i = 0; N.weeks.filter((w) => w.start.startsWith(m)).forEach((w) => { slot[w.n] = ids.slice(i, i + w.themes); i += w.themes; }); });
+    // 3月以降、週 after_per_week 本で続けたときに、ゲートのテーマ数に届く週
+    const gateWeek = (() => { let cum = need; const d = new Date(N.weeks[N.weeks.length - 1].start + "T00:00:00Z"); for (let i = 0; i < 60 && cum < N.gate_themes; i++) { d.setUTCDate(d.getUTCDate() + 7); cum += N.after_per_week; } return { date: d.toISOString().slice(0, 10), cum }; })();
+    const maxMin = Math.max(...N.steps.map((x) => x.jan));
+    const months = Object.keys(mt);
+    const list = N.themes.filter((t) => (cat === "all" || t.cat === cat) && (only === "all" || (only === "pick" ? picked(t) : only === "pre" ? !!t.pre : true)));
+    const PC = { light: "#F59E0B", core: "#4F46E5" };
+    const mLabel = (m) => tx(`${Number(m.slice(5, 7))}月`, MONTH_EN[Number(m.slice(5, 7)) - 1]);
+    return (
+      <div>
+        <Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン（The Origins 版）", "Publishing plan (The Origins)")} lede={N.lead} right={<span className="sw-sm">{tx(`${N.as_of} 作成`, `Made ${N.as_of}`)}</span>} />
+        <TcJaOnly />
+        <div className="sw-g sw-g4">
+          <div className="sw-card"><div className="sw-sm">{tx("1〜2月に作るテーマ", "Themes in Jan–Feb")}</div><div className="sw-big">{need}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx(`テーマ・${need * ppt}投稿`, `themes · ${need * ppt} posts`)}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("1テーマの制作時間", "Time per theme")}</div><div className="sw-big">{mt[months[0]].min}<small style={{ fontSize: 14, margin: "0 6px" }}>→</small>{mt[months[1]].min}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("分", "min")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("展開ゲート", "Expansion gate")}</div><div className="sw-big">{N.gate_themes}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("テーマ", "themes")}</small></div><div className="sw-sm">{tx(`週${N.after_per_week}本を続けると ${md(gateWeek.date)} の週に累計${gateWeek.cum}（仮）`, `At ${N.after_per_week}/week: reached the week of ${md(gateWeek.date)} (${gateWeek.cum} total, assumed)`)}</div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("選んだ題材", "Themes picked")}</div><div className="sw-big" style={{ color: nPick >= need ? "var(--ok)" : "var(--warn)" }}>{nPick}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {need}</small></div><div className="sw-sm">{tx(`候補 ${N.themes.length}件から`, `from ${N.themes.length} candidates`)}</div></div>
+        </div>
+        <div className="sw-g sw-g2">
+          <div className="sw-note info" style={{ margin: 0 }}><b>{tx("計画書に書いてあること", "From the plan")}</b>{N.fixed.map((x) => <div key={x}>・{x}</div>)}<div style={{ marginTop: 6 }}><button type="button" className="sw-mu-go" onClick={() => go("roadmap")}>{tx("ロードマップ", "Roadmap")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("lines")}>{tx("媒体・制作ツール", "Channels & tools")} →</button></div></div>
+          <div className="sw-note warn" style={{ margin: 0 }}><b>{tx("このプランで置いた仮説", "Assumptions made here")}</b>{N.assume.map((x) => <div key={x}>・{x}</div>)}</div>
+        </div>
+        <div className="sw-epd-bar"><FoldAll onSet={setAll} /></div>
+        <FoldSig.Provider value={sig}>
+          <Fold id="pt:who" n={1} title={tx("狙う層と4つのアカウント", "Audiences & the four accounts")} meta={tx(`${N.personas.length}層・${N.accounts.length}アカウント`, `${N.personas.length} audiences · ${N.accounts.length} accounts`)}>
+            <div className="sw-tc-acc" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,200px),1fr))", marginBottom: 12 }}>{N.accounts.map(([lg, m]) => <span key={lg + m}><b>The Origins</b>{lg}・{m}</span>)}</div>
+            <div className="sw-g sw-g3" style={{ marginBottom: 0 }}>
+              {N.personas.map((p) => (
+                <div key={p.id} className="sw-persona" style={{ "--c": PC[p.layer] }}>
+                  <h4><span className={"sw-lyr " + (p.layer === "light" ? "l" : "c")} style={{ marginRight: 8 }}>{p.layer === "light" ? tx("ライト", "Casual") : tx("コア", "Core")}</span>{p.name}</h4>
+                  <div style={{ fontSize: 14 }}>{p.who}</div>
+                  <dl className="sw-kv">
+                    <dt>{tx("求めるもの", "Wants")}</dt><dd>{p.needs.join("／")}</dd>
+                    <dt>{tx("出す形", "Formats")}</dt><dd>{p.formats.join("／")}</dd>
+                    <dt>{tx("語り口", "Tone")}</dt><dd>{p.tone}</dd>
+                    <dt>{tx("避ける", "Avoid")}</dt><dd>{p.avoid.join("／")}</dd>
+                    <dt>{tx("確かめ方", "How to check")}</dt><dd>{p.check}</dd>
+                  </dl>
+                </div>
+              ))}
+            </div>
+          </Fold>
+          <Fold id="pt:steps" n={2} title={tx(`1つのテーマから${ppt}つの投稿を作る`, `One theme → ${ppt} posts`)} meta={tx(`${N.steps.length}工程・${mt[months[0]].min}分 → ${mt[months[1]].min}分`, `${N.steps.length} steps · ${mt[months[0]].min} → ${mt[months[1]].min} min`)}>
+            <p className="sw-sm" style={{ margin: "0 0 6px" }}><i className="sw-tc-lg" style={{ background: "#BFD3F6" }} />{tx(`1月（合計${mt[months[0]].min}分）`, `Jan (${mt[months[0]].min} min)`)}　<i className="sw-tc-lg" style={{ background: "var(--blue)" }} />{tx(`2月（合計${mt[months[1]].min}分）`, `Feb (${mt[months[1]].min} min)`)}　{tx("分数は目安の案。試作の実測で直す。", "Minutes are a proposed guide; adjust from the trial.")}</p>
+            {N.steps.map((x, i) => (
+              <div key={x.t} className="sw-pt-step">
+                <span className="sw-todo-n">{i + 1}</span>
+                <div style={{ minWidth: 0 }}><b style={{ fontSize: 14.5 }}>{x.t}</b><div className="sw-sm">{x.d}</div><div className="sw-sm" style={{ color: "var(--ink2)" }}>{x.tool}{x.go && PAGE_NAME[x.go] ? <span>　<button type="button" className="sw-mu-go" onClick={() => go(x.go)}>{tx(PAGE_NAME[x.go][0], PAGE_NAME[x.go][1])} →</button></span> : null}</div></div>
+                <div className="bars"><span><i style={{ width: `${x.jan / maxMin * 100}%`, background: "#BFD3F6" }} /><b>{x.jan}{tx("分", "m")}</b></span><span><i style={{ width: `${x.feb / maxMin * 100}%`, background: "var(--blue)" }} /><b>{x.feb}{tx("分", "m")}</b></span></div>
+              </div>
+            ))}
+          </Fold>
+          <Fold id="pt:funnel" n={3} title={tx("公開の流れ", "Publishing flow")} meta={N.funnel.map((f) => f.stage).join(" → ")}>
+            <div className="sw-funnel">{N.funnel.map((f, i) => <div key={f.stage}><span className="sw-sm" style={{ fontWeight: 800 }}>{i + 1}. {f.prio}</span><b>{f.stage}</b><div style={{ fontSize: 13.5, margin: "4px 0" }}>{f.what}</div><div className="sw-sm">{tx("ねらい：", "Aim: ")}{f.aim}</div><div className="sw-sm">{tx("測る：", "Measure: ")}{f.measure}</div><div className="sw-sm" style={{ fontWeight: 800, color: "var(--ink2)" }}>{f.when}</div></div>)}</div>
+          </Fold>
+          <Fold id="pt:phase" n={4} title={tx("進め方（フェーズ0〜4）", "Phases 0–4")} meta={`${N.phases[0].from.slice(0, 7)}${tx("〜", "–")}${N.phases[N.phases.length - 1].to.slice(0, 7)}`}>
+            {N.phases.map((p) => (
+              <div key={p.n} className="sw-ph">
+                <h4>{tx(`フェーズ${p.n}　${p.name}`, `Phase ${p.n}: ${p.name}`)}<span className="sw-sm" style={{ marginLeft: 8, fontWeight: 600 }}>{p.from}{tx("〜", "–")}{p.to}</span><span className="sw-pill" style={{ marginLeft: 8, color: p.src === "plan" ? "var(--blue-d)" : "var(--warn)", background: p.src === "plan" ? "var(--blue-soft)" : "var(--warn-soft)" }}>{p.src === "plan" ? tx("計画書どおり", "From the plan") : tx("このプランの仮説", "Assumption")}</span></h4>
+                <div style={{ fontSize: 14 }}>{tx("ねらい：", "Aim: ")}{p.goal}</div>
+                <ul>{p.do.map((x, i) => <li key={i}>{x}</li>)}</ul>
+                <div className="sw-sm"><b style={{ color: "var(--ink2)" }}>{tx("次へ進む目安", "When to move on")}</b>{tx("　", " ")}{p.next}</div>
+              </div>
+            ))}
+          </Fold>
+          <Fold id="pt:weeks" n={5} title={tx("週ごとの本数（1〜2月）", "Weekly volume (Jan–Feb)")} meta={tx(`${N.weeks.length}週・${need}テーマ・${need * ppt}投稿`, `${N.weeks.length} weeks · ${need} themes · ${need * ppt} posts`)}>
+            {months.map((m) => { const t = mt[m]; const ws = N.weeks.filter((w) => w.start.startsWith(m)); const hrs = t.themes * t.min / 60; return (
+              <div key={m} style={{ marginBottom: 12 }}>
+                <div className="sw-sub-h">{mLabel(m)}{tx(`　${t.themes}テーマ・${t.posts}投稿・1テーマ${t.min}分以内`, ` — ${t.themes} themes · ${t.posts} posts · ≤${t.min} min each`)}<span className="sw-sm" style={{ fontWeight: 600, marginLeft: 8 }}>{tx(`制作の合計 約${hrs}時間（週あたり約${Math.round(hrs / ws.length * 10) / 10}時間）`, `≈${hrs} h total (≈${Math.round(hrs / ws.length * 10) / 10} h/week)`)}</span></div>
+                {ws.map((w) => (
+                  <div key={w.n} className="sw-pt-wk">
+                    <div><div style={{ fontWeight: 800 }}>{tx(`第${w.n}週`, `Week ${w.n}`)}</div><div className="sw-wk-h">{tx(`${md(w.start)}〜`, `From ${md(w.start)}`)}</div></div>
+                    <div><b>{w.themes}</b><span className="sw-sm">{tx("テーマ", " themes")}</span><div className="sw-wk-h">{w.themes * ppt}{tx("投稿", " posts")}</div></div>
+                    <div><div className="sw-wk-h">{tx("題材の案", "Suggested themes")}</div>{(slot[w.n] || []).map((id) => <span key={id} className="sw-chip" style={{ display: "inline-block", margin: "2px 4px 2px 0", ...(picked(TH[id]) ? null : { textDecoration: "line-through", opacity: 0.55 }) }}>{TH[id].q}</span>)}</div>
+                  </div>
+                ))}
+              </div>
+            ); })}
+            <div className="sw-note info">{tx(`週10〜15時間のうち、制作に使うのは1月が週7.5時間前後、2月が週4.5時間前後の計算です。残りは、1月は競合調査の続きと手順の見直しに、2月は共通リサーチ基盤と記事5本の下書きに回します。3月以降の本数は計画書に書かれていないので、週${N.after_per_week}テーマを続ける仮定を置いています。その場合、${md(gateWeek.date)} の週に累計${gateWeek.cum}テーマで、ゲートの${N.gate_themes}テーマに届きます。`, `Of 10–15 h/week, production takes about 7.5 h/week in January and 4.5 h/week in February; the rest goes to research, the shared platform and article drafts. Volume from March is not in the plan, so ${N.after_per_week} themes/week is assumed, reaching ${gateWeek.cum} themes in the week of ${md(gateWeek.date)}.`)}</div>
+          </Fold>
+          <Fold id="pt:themes" n={6} title={tx("題材の候補（The Origins）", "Theme candidates (The Origins)")} meta={tx(`${N.themes.length}件・選んだ ${nPick} / ${need}`, `${N.themes.length} · picked ${nPick} / ${need}`)}>
+            <div className="sw-note warn" style={{ marginBottom: 10 }}>{N.theme_note}</div>
+            <div className="sw-chips" style={{ marginBottom: 8 }}>
+              <button type="button" className={"sw-pt-cat" + (cat === "all" ? " on" : "")} onClick={() => setCat("all")}>{tx("すべて", "All")} {N.themes.length}</button>
+              {N.cats.map(([k, l]) => <button key={k} type="button" className={"sw-pt-cat" + (cat === k ? " on" : "")} onClick={() => setCat(k)}>{l} {N.themes.filter((t) => t.cat === k).length}</button>)}
+            </div>
+            <Seg value={only} onChange={setOnly} options={[["all", tx("すべて", "All")], ["pick", tx(`選んだもの ${nPick}`, `Picked ${nPick}`)], ["pre", tx(`下調べ済み ${N.themes.filter((t) => t.pre).length}`, `Pre-researched ${N.themes.filter((t) => t.pre).length}`)]]} />
+            <div className="sw-pt-th">
+              {list.map((t) => (
+                <label key={t.id} className={picked(t) ? "on" : ""}>
+                  <input type="checkbox" checked={picked(t)} onChange={(e) => put("theme", t.id, e.target.checked ? "on" : "off")} />
+                  <span className="q">{t.q}</span>
+                  <span className="tg">
+                    <span className="sw-chip">{CAT[t.cat]}</span>
+                    {sugg[t.id] ? <span className="sw-pill" style={{ color: "var(--blue-d)", background: "var(--blue-soft)" }}>{tx(`${Number(sugg[t.id].slice(5, 7))}月の案`, `${MONTH_EN[Number(sugg[t.id].slice(5, 7)) - 1]} pick`)}</span> : null}
+                    {t.alc ? <span className="sw-pill" style={{ color: "var(--wine)", background: "var(--wine-soft)" }} title={tx("各媒体の酒類の決まりを確かめてから出す", "Check each platform's alcohol rules first")}>{tx("酒", "Alcohol")}</span> : null}
+                    {t.pre ? <span className="sw-pill" style={{ color: "var(--ok)", background: "var(--ok-soft)" }}>{tx("下調べ済み", "Pre-researched")}</span> : null}
+                    {(t.pre || []).map((id) => <EpLink key={id} id={id} onOpen={openEp} />)}
+                  </span>
+                </label>
+              ))}
+              {!list.length ? <p className="sw-sm">{tx("当てはまる題材がありません。", "No themes match.")}</p> : null}
+            </div>
+            <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("選んだ印はこの端末だけに保存されます。週の表の題材の案は、印を外すと取り消し線になります。", "Picks are saved on this device only; unpicked suggestions are struck through in the weekly table.")}</p>
+          </Fold>
+          <Fold id="pt:weekly" n={7} title={tx("1週間の作業の流れ", "Weekly workflow")} def={false}>
+            {N.weekly.map(([d, t], i) => <div key={i} className="sw-todo" style={{ gridTemplateColumns: "60px 1fr" }}><span className="sw-todo-n" style={{ width: 52 }}>{dowL(d)}</span><span style={{ fontSize: 14.5 }}>{t}</span></div>)}
+          </Fold>
+          <Fold id="pt:measure" n={8} title={tx("測る数字と見直しのルール", "Metrics & review rules")} def={false}>
+            {N.measure.map(([l, m, r], i) => <div key={i} className="sw-rule"><b>{l}</b><div className="sw-sm" style={{ color: "var(--ink2)" }}>{tx("測る：", "Measure: ")}{m}</div><div className="sw-sm" style={{ color: "var(--ink2)" }}>{tx("見直す：", "Review: ")}{r}</div></div>)}
+          </Fold>
+          {PLAN ? (
+            <Fold id="pt:old" n={9} title={tx("旧計画（2026年10月版・参考）", "Earlier plan (October 2026, for reference)")} meta={tx("ワイン・歴史の層分け、シリーズの並び、記念日つきの週表", "Wine/history audiences, series order, weekly table with anniversaries")} def={false}>
+              <div className="sw-note warn" style={{ marginBottom: 10 }}>{tx("2026年11月に公開を始める前提で作った計画です。時期は使いません。シリーズの物語の並びと記念日の表は、Tipping Points（2027年9月に試作）の題材選びの参考になります。", "Made on the assumption of a November 2026 launch; ignore its dates. The series order and anniversary table are useful when choosing Tipping Points topics (trial in September 2027).")}</div>
+              <PlanOld openEp={openEp} go={go} />
+            </Fold>
+          ) : null}
+        </FoldSig.Provider>
+        <p className="sw-sm" style={{ marginTop: 10 }}>{N.note}</p>
+      </div>
+    );
+  }
+
   // ---------- 03 作る：第1か月の台本 ----------
   const M1 = SW_DATA.m1 || null;
   const M1_KEY = "sw:m1:v1";
@@ -2234,6 +2388,7 @@
     return (
       <div>
         <Head kick={tx("03 作る", "03 MAKE")} title={tx("第1か月の台本", "Month 1 scripts")} lede={tx(`発信プランの第1〜${M1.weeks.length}週（${md(M1.weeks[0].start)}〜${md(M1.weeks[M1.weeks.length - 1].end)}）に出す台本です。ナレーション・画面の文字・映像・概要欄まで、そのまま収録に使える形にしてあります。`, `Scripts for weeks 1–${M1.weeks.length} of the publishing plan (${md(M1.weeks[0].start)}–${md(M1.weeks[M1.weeks.length - 1].end)}). Narration, on-screen text, footage and descriptions are ready to record as they are.`)} />
+        {SW_DATA.plan_tc ? <div className="sw-note warn sw-sec"><b>{tx("日付は旧計画のもの　", "Dates are from the earlier plan. ")}</b>{tx("この台本は、2026年11月に公開を始める前提の旧計画（ワイン・歴史）で作ったものです。公開日は使いません。15〜30秒ショートと60秒版の台本は、The Origins の試作と最初のテーマの下書きに使えます（事実は公開前に原文で確かめる）。", "These scripts were written for the earlier wine/history plan with a November 2026 launch; ignore the dates. The short scripts can serve as drafts for The Origins trial and first themes (check facts in the original before publishing).")}</div> : null}
         {M1.draft ? <div className="sw-note ng sw-sec"><b>{tx("下書きです　", "Draft: ")}</b>{tx("監査前の台本です。公開に使わないでください。", "These scripts haven't been audited yet. Don't publish them.")}</div> : null}
         <div className="sw-note warn sw-sec"><b>{tx("公開の前に必ず　", "Before publishing: ")}</b>{tx("台本の事実は、出典を検索結果や解説で確かめた段階で、原文での確認はまだです。各週の「公開前チェック」の事実を原文で確かめ、違っていたら台本を直してから出してください。", "Script facts have been checked only against search results and commentary, not the originals. Check each week's \"Pre-publish check\" facts against the originals, and fix the script before posting if anything differs.")}{M1.how.map((h, i) => <div key={i} className="sw-sm" style={{ marginTop: 4, color: "inherit" }}>・{h}</div>)}</div>
         <div className="sw-tbar">
@@ -3006,8 +3161,8 @@
         </div>
 
         <div className="sw-note info sw-sec">
-          <b>{tx("旧「発信プラン」との違い　", "Difference from the earlier publishing plan: ")}</b>
-          {tx("「02 企画する › 発信プラン」は2026年10月に作った、ワインと歴史の題材で2026年11月に公開を始める前提の計画です。この計画書（2026-12-18）は The Origins を2027年1月に日英4アカウントで始める前提なので、時期と構成が違います。時期はこちらを優先し、発信プランは層の分け方・6つの形・測る数字の参考に使います。", "The plan under 02 Plan › Publishing plan dates from October 2026 and assumed a November 2026 launch on wine and history. This plan (2026-12-18) starts The Origins in January 2027 with four JA/EN accounts, so timing and structure differ. Use this roadmap for timing and the older plan for audience layers, formats and metrics.")}
+          <b>{tx("発信プランはこのロードマップに合わせて作り直した　", "The publishing plan has been rebuilt to match this roadmap. ")}</b>
+          {tx("「02 企画する › 発信プラン」は、The Origins を2027年1月に日英4アカウントで始め、30テーマのゲートまで運ぶ版になっています。週ごとの本数、1テーマから4投稿を作る工程と分数の目安、題材の候補100件を載せています。2026年10月に作った旧計画は、同じ画面の一番下に参考として残しました。", "02 Plan › Publishing plan now covers starting The Origins in January 2027 with four JA/EN accounts through to the 30-theme gate: weekly volume, the one-theme-to-four-posts workflow with minute guides, and 100 theme candidates. The October 2026 plan is kept at the bottom of that screen for reference.")}
           　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プランを見る", "Open the publishing plan")} →</button>
         </div>
       </div>
