@@ -182,8 +182,8 @@ const NOVA_STATIONS = [
     Icon: IconSideWork,
     ja: "Side Work Hub",
     en: "Side Work Hub",
-    tagJa: "SNS副業・市場調査・AI動画",
-    tagEn: "Side work · research · AI video",
+    tagJa: "The Chronicles 事業構想・ロードマップ・AI動画",
+    tagEn: "The Chronicles plan · roadmap · AI video",
   },
 ];
 

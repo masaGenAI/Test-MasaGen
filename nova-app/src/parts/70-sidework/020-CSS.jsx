@@ -552,6 +552,128 @@
   .sw-bm-m.h>:first-child,.sw-bm-m.h>:last-child{display:none}
   .sw-bm-ml{display:inline}
 }
+.sw-tc-hero{border-radius:18px;padding:26px 24px 22px;background:linear-gradient(135deg,#0A1730,#1E3A8A 70%,#1D4ED8);color:#fff;box-shadow:0 10px 30px rgba(11,26,51,.18)}
+.sw-tc-brand{font-family:Georgia,"Times New Roman","Hiragino Mincho ProN",serif;font-size:36px;font-weight:700;letter-spacing:.01em;line-height:1.15}
+.sw-tc-tag{font-size:15px;color:#C7D7F5;font-style:italic;margin-top:6px}
+.sw-tc-tagj{font-size:13.5px;color:#9FB4DA;margin-bottom:18px}
+.sw-tc-tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sw-tc-pl{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;min-width:0}
+.sw-tc-pl .h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sw-tc-pl .h i{font-style:normal;font-family:Georgia,serif;font-size:13px;color:#93C5FD;font-weight:700}
+.sw-tc-pl .h b{font-size:19px}
+.sw-tc-pl .h span{font-size:12.5px;color:#B8C6DE}
+.sw-tc-pl .d{font-size:13px;color:#D5DFF2;line-height:1.65;margin:6px 0 10px}
+.sw-tc-pl .c{display:flex;flex-wrap:wrap;gap:6px}
+.sw-tc-pl .c button{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;cursor:pointer}
+.sw-tc-pl .c button:hover{background:rgba(255,255,255,.22)}
+.sw-tc-pf{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;text-align:left;border:1px dashed rgba(255,255,255,.4);background:rgba(255,255,255,.05);border-radius:14px;padding:12px 16px;color:#fff;cursor:pointer}
+.sw-tc-pf:hover{background:rgba(255,255,255,.12)}
+.sw-tc-pf b{font-size:15px}.sw-tc-pf span{font-size:12.5px;color:#C7D7F5;line-height:1.6}
+.sw-tc-first .sw-bighook{margin-bottom:10px}
+.sw-tc-log{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sw-tc-log label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:800;color:var(--sub);min-width:0}
+.sw-tc-log input,.sw-tc-months input[type=number]{border:1.5px solid var(--line);border-radius:8px;padding:7px 9px;font:inherit;font-size:14px;color:var(--ink);background:#fff;width:100%;min-width:0}
+.sw-tc-log input:focus,.sw-tc-months input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.sw-tc-ck{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--sub);cursor:pointer;white-space:nowrap}
+.sw-tc-ck.row{display:flex;align-items:flex-start;white-space:normal;font-weight:500;color:var(--ink2);padding:4px 0;font-size:14px;line-height:1.55}
+.sw-tc-ck input{width:16px;height:16px;accent-color:var(--blue);flex-shrink:0;margin:0}
+.sw-tc-ck.row input{margin-top:3px}
+.sw-tc-q{font-style:italic;color:var(--blue-dd);font-weight:700;font-size:14px}
+.sw-tc-hub{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-top:auto}
+.sw-tc-syn>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2);font-size:14px}
+.sw-tc-syn>div:first-child{border-top:0}
+.sw-tc-syn .sw-pill{justify-self:start}
+.sw-tc-map>div{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:8px 0;border-top:1px solid var(--line2)}
+.sw-tc-map>div:first-child{border-top:0}
+.sw-tc-map b{font-size:14px}
+.sw-tc-ch{display:grid;grid-template-columns:76px minmax(0,150px) minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line2);font-size:14px}
+.sw-tc-ch:first-of-type{border-top:0}
+.sw-tc-ch>.sw-pill{justify-self:start}
+.sw-tc-ch>span:last-child:nth-child(2){grid-column:2/-1}
+.sw-tc-acc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.sw-tc-acc span{border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12.5px;color:var(--sub);display:flex;flex-direction:column;line-height:1.45}
+.sw-tc-acc b{color:var(--wine);font-size:13px}
+.sw-tc-flow{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}
+.sw-tc-flow.c{justify-content:center}
+.sw-tc-flow span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 12px 5px 6px;font-size:13.5px;font-weight:700}
+.sw-tc-flow i{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--blue-soft);color:var(--blue);font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.sw-tc-tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.sw-tc-t{border-collapse:collapse;width:100%;font-size:14px}
+.sw-tc-t th{text-align:left;font-size:12px;letter-spacing:.06em;color:var(--faint);font-weight:800;background:#F7F9FD;padding:8px 12px;white-space:nowrap}
+.sw-tc-t td{padding:9px 12px;border-top:1px solid var(--line2);vertical-align:top;line-height:1.6}
+.sw-tc-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.sw-tc-items>div{border:1px solid var(--line);border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;gap:2px}
+.sw-tc-stack{display:flex;flex-direction:column;gap:5px}
+.sw-tc-stack>div{display:grid;grid-template-columns:46px minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;border-radius:10px;padding:8px 12px;background:rgba(29,78,216,calc(.05 + var(--o)*.11));border-left:4px solid rgba(29,78,216,var(--o))}
+.sw-tc-stack>div.x{background:#F3E8FF;border-left-color:#6D28D9;margin-top:6px}
+.sw-tc-stack i{font-style:normal;font-weight:800;font-size:13px;color:var(--blue-dd)}
+.sw-tc-stack .x i{color:#6D28D9}
+.sw-tc-stack b{display:block;font-size:14px;line-height:1.4}
+.sw-tc-stack em{font-style:normal;font-size:12.5px;color:var(--ink2);line-height:1.5}
+.sw-tc-art{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line2)}
+.sw-tc-art:first-of-type{border-top:0}
+.sw-tc-lg{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:baseline}
+.sw-tc-bars{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end}
+.sw-tc-bars>div{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;border-radius:8px;padding:4px 0}
+.sw-tc-bars>div.now{background:var(--blue-soft)}
+.sw-tc-bars .b{height:150px;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.sw-tc-bars .b i{display:block;width:42%;max-width:22px;border-radius:4px 4px 0 0;min-height:2px}
+.sw-tc-bars .v{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
+.sw-tc-bars .l{font-size:11.5px;color:var(--sub)}
+.sw-tc-months>div{display:grid;grid-template-columns:120px minmax(0,1fr) 74px 96px auto;gap:12px;align-items:center;padding:10px 8px;border-top:1px solid var(--line2);border-radius:8px}
+.sw-tc-months>div:first-child{border-top:0}
+.sw-tc-months>div.now{background:var(--blue-soft)}
+.sw-tc-months>div.dn .f b{text-decoration:line-through;color:var(--faint)}
+.sw-tc-months .m{display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+.sw-tc-months .f{display:flex;flex-direction:column;min-width:0}
+.sw-tc-months .t,.sw-tc-months .a{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
+.sw-tc-gate{padding:10px 0;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:8px}
+.sw-tc-gate:first-of-type{border-top:0}
+.sw-tc-gate>div:first-child{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:14px}
+.sw-tc-mix{display:flex;height:22px;border-radius:8px;overflow:hidden;margin-bottom:10px}
+.sw-tc-mix i{display:block;height:100%}
+.sw-tc-mixr{display:grid;grid-template-columns:12px minmax(0,1fr) auto 40px;gap:8px;align-items:center;padding:4px 0;font-size:14px}
+.sw-tc-mixr i{width:12px;height:12px;border-radius:3px}
+.sw-tc-mixr .sw-sm{text-align:right}
+.sw-tc-bud label{display:grid;grid-template-columns:20px minmax(0,150px) auto minmax(0,1fr) 84px 120px;gap:10px;align-items:center;padding:9px 4px;border-top:1px solid var(--line2);cursor:pointer}
+.sw-tc-bud label:first-child{border-top:0}
+.sw-tc-bud label.off b,.sw-tc-bud label.off .y{color:var(--faint);text-decoration:line-through}
+.sw-tc-bud input{width:16px;height:16px;accent-color:var(--blue);margin:0}
+.sw-tc-bud .y{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.sw-tc-bud .bar{height:8px;border-radius:99px;background:var(--line2);overflow:hidden}
+.sw-tc-bud .bar i{display:block;height:100%;border-radius:99px;max-width:100%}
+.sw-tc-pfm{display:flex;flex-direction:column;align-items:center;gap:6px}
+.sw-tc-pfm .sw-chips.c{justify-content:center}
+.sw-tc-arrow{color:var(--faint);font-size:18px;line-height:1}
+.sw-tc-pfm .box{border-radius:12px;padding:10px 18px;font-weight:800;text-align:center;max-width:100%}
+.sw-tc-pfm .box.db{background:var(--blue-soft);color:var(--blue-dd);border:1px solid #BFD3F6}
+.sw-tc-pfm .box.en{background:var(--nav);color:#fff}
+.sw-tc-pfm .outs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;width:100%}
+.sw-tc-pfm .outs button{border:1px solid var(--line);border-top:4px solid;border-radius:10px;background:#fff;padding:9px 10px;text-align:left;display:flex;flex-direction:column;gap:2px;cursor:pointer;min-width:0}
+.sw-tc-pfm .outs button:hover{box-shadow:0 6px 18px rgba(11,26,51,.08)}
+.sw-tc-home{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.sw-tc-home .sw-tc-hero{padding:20px 22px;display:flex;flex-direction:column;gap:2px}
+.sw-tc-home .sw-tc-brand{font-size:28px}
+.sw-tc-home .sw-tc-tagj{margin-bottom:10px}
+.sw-tc-home .go{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.sw-tc-home .go button{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;cursor:pointer}
+.sw-tc-home .go button:hover{background:rgba(255,255,255,.24)}
+@media (max-width:1180px){.sw-tc-pfm .outs{grid-template-columns:repeat(3,minmax(0,1fr))}.sw-tc-log{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+  .sw-tc-brand{font-size:28px}.sw-tc-tree,.sw-tc-home{grid-template-columns:1fr}
+  .sw-tc-syn>div{grid-template-columns:1fr;gap:3px}
+  .sw-tc-map>div{grid-template-columns:1fr;gap:3px}
+  .sw-tc-ch{grid-template-columns:70px minmax(0,1fr)}.sw-tc-ch>.sw-sm{grid-column:2}
+  .sw-tc-stack>div{grid-template-columns:40px minmax(0,1fr)}.sw-tc-stack em{grid-column:2}
+  .sw-tc-bars{gap:2px}.sw-tc-bars .b{height:110px}.sw-tc-bars .v{font-size:10.5px}.sw-tc-bars .l{font-size:10px}
+  .sw-tc-months>div{grid-template-columns:minmax(0,1fr) 88px;gap:6px 10px}
+  .sw-tc-months .m{flex-direction:row;align-items:center;grid-column:1/-1}.sw-tc-months .f{grid-column:1/-1}
+  .sw-tc-months .t{flex-direction:row;gap:6px;align-items:baseline}
+  .sw-tc-months .sw-tc-ck{grid-column:1/-1}
+  .sw-tc-bud label{grid-template-columns:20px minmax(0,1fr) auto;gap:4px 8px}
+  .sw-tc-bud label>.sw-sm{grid-column:2/-1}.sw-tc-bud .y{grid-column:2;text-align:left}.sw-tc-bud .bar{grid-column:3;width:90px}
+  .sw-tc-pfm .outs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 `;
 
   // ---------- アイコン（線画） ----------
@@ -579,6 +701,7 @@
   const NAV = [
     // 項目は [画面, 日本語, アイコン, 英語]
     { n: "00", label: "ダッシュボード", short: "ホーム", en: "Dashboard", shortEn: "Home", items: [["home", "ダッシュボード", "dash", "Dashboard"]] },
+    { n: "TC", label: "事業構想", short: "構想", en: "The Chronicles", shortEn: "Vision", items: [["vision", "全体構想", "target", "Vision"], ["lines", "事業ライン", "flow", "Business lines"], ["roadmap", "ロードマップ", "market", "Roadmap"], ["budget", "ツール・費用", "tool", "Tools & budget"], ["platform", "共通AI基盤", "plug", "Shared AI platform"]] },
     { n: "01", label: "調べる", short: "調べる", en: "Research", shortEn: "Research", items: [["market", "市場", "market", "Markets"], ["media", "媒体", "media", "Platforms"], ["accounts", "参考アカウント", "users", "Reference accounts"]] },
     { n: "02", label: "企画する", short: "企画", en: "Plan", shortEn: "Plan", items: [["planx", "発信プラン", "target", "Publishing plan"], ["plans", "企画帳", "plan", "Episode plans"], ["neta", "ネタ帳", "bulb", "Idea bank"]] },
     { n: "03", label: "作る", short: "作る", en: "Make", shortEn: "Make", items: [["m1", "第1か月の台本", "plan", "Month 1 scripts"], ["video", "AI動画の手順", "video", "AI video steps"], ["pipeline", "自動化", "flow", "Automation"], ["muse", "Museで回す", "flow", "Run it with Muse"], ["tools", "ツール比較", "tool", "Tool comparison"], ["connect", "MCP・連携", "plug", "MCP & integrations"]] },
@@ -733,6 +856,23 @@
     return (
       <div>
         <Head kick="DASHBOARD" title={tx("嘘のない発信を、仕組みで回す", "Honest posting, run as a system")} lede={tx("ワインと歴史を題材に、調べる・企画する・作る・確かめるを、AIと人の役割を分けて回すための作業場です。", "A workspace for researching, planning, making and checking posts about wine and history, with clear roles for AI and for people.")} right={<span className="sw-stamp">{tx("調査時点　2026年10月", "Researched October 2026")}</span>} />
+        {SW_DATA.chronicles ? (() => { const C0 = SW_DATA.chronicles; const ym = new Date().toISOString().slice(0, 7); const ms = C0.roadmap.months; const cur = ms.find((m) => m.ym === ym) || (ym < ms[0].ym ? ms[0] : null); const nx = cur ? ms[ms.indexOf(cur) + 1] : null; return (
+          <div className="sw-tc-home sw-sec">
+            <div className="sw-tc-hero">
+              <div className="sw-tc-brand">{C0.brand}</div>
+              <div className="sw-tc-tag">{C0.tagline_en}</div>
+              <div className="sw-tc-tagj">{C0.tagline_ja}</div>
+              <div style={{ fontSize: 13.5, color: "#D5DFF2", lineHeight: 1.7, marginBottom: 12 }}>{C0.lead}</div>
+              <div className="go">{[["vision", tx("全体構想", "Vision")], ["lines", tx("事業ライン", "Business lines")], ["roadmap", tx("ロードマップ", "Roadmap")], ["budget", tx("ツール・費用", "Tools & budget")], ["platform", tx("共通AI基盤", "Shared AI platform")]].map(([k, l]) => <button key={k} type="button" onClick={() => go(k)}>{l} →</button>)}</div>
+            </div>
+            <div className="sw-card sw-mcard">
+              <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("いまの重点", "Current focus")}</h2><span className="sw-sm">{cur ? cur.label : ""}</span></div>
+              {cur ? <div><b style={{ fontSize: 17, lineHeight: 1.45 }}>{cur.focus}</b><div className="sw-sm">{cur.out}</div></div> : <div className="sw-sm">{tx("計画の期間外です。", "Outside the plan period.")}</div>}
+              {nx ? <div className="sw-sm" style={{ borderTop: "1px solid var(--line2)", paddingTop: 8 }}><b style={{ color: "var(--ink2)" }}>{tx("次の月　", "Next: ")}</b>{nx.label}{tx("　", " — ")}{nx.focus}</div> : null}
+              <div className="sw-bighook" style={{ margin: 0, fontSize: 15.5 }}><span className="sw-sm" style={{ display: "block", fontWeight: 800 }}>{tx("最初の実行タスク", "First task")}</span>{C0.first_task}</div>
+            </div>
+          </div>
+        ); })() : null}
         {(() => { const cm = new Date().getMonth() + 1; const rs = EPS.filter((e) => e.st && MD(e.st.date_greg) && MD(e.st.date_greg)[0] === cm).sort((a, b) => MD(a.st.date_greg)[1] - MD(b.st.date_greg)[1]); return rs.length ? (
           <div className="sw-card sw-sec">
             <div className="sw-ch"><h2 className="sw-ct">{tx(`今月の「その時」　${cm}月の記念日`, `This month's "moments": anniversaries in ${MONTH_EN[cm - 1]}`)}</h2><button className="sw-btn" onClick={() => go("plans")}>{tx("企画帳へ", "Episode plans")}</button></div>
@@ -1945,6 +2085,7 @@
     return (
       <div>
         <Head kick={tx("02 企画する", "02 PLAN")} title={tx("発信プラン", "Publishing plan")} lede={tx("誰に向けて、どの順番で、どの形で出すかの1年の計画です。層の定義・頻度・測る数字は仮説で、公開後の数字でフェーズごとに見直します。", "A one-year plan for whom to reach, in what order and in which formats. Audience definitions, frequency and metrics are hypotheses, reviewed each phase against real numbers after launch.")} />
+        {SW_DATA.chronicles ? <div className="sw-note warn sw-sec"><b>{tx("時期は新しいロードマップを優先　", "Timing: follow the new roadmap. ")}</b>{tx(`この発信プランは2026年10月に作ったもので、ワインと歴史の題材で2026年11月に公開を始める前提です。The Chronicles の計画書（${SW_DATA.chronicles.as_of}）では、The Origins を2027年1月に始めます。層の分け方・6つの形・測る数字はそのまま参考になります。`, `This plan dates from October 2026 and assumed a November 2026 launch. The Chronicles plan (${SW_DATA.chronicles.as_of}) starts The Origins in January 2027. The audience layers, formats and metrics here still apply.`)}　<button type="button" className="sw-mu-go" onClick={() => go("roadmap")}>{tx("ロードマップ", "Roadmap")} →</button></div> : null}
         <div className="sw-note info sw-sec"><b>{tx("骨組みは3つ　", "Three pillars: ")}</b>{tx("①ライト層を短い動画とカルーセルで集め、コア層を長尺と note で深める。②1つの企画から6つの形を、いちばん詳しいコア版から作って切り出す。③物語の順番を決めたシリーズを、毎週ワイン1本・歴史1本ずつ進め、記念日には該当の回を差し込む。", "① Draw casual viewers with short videos and carousels, and deepen core fans with long-form and note. ② Make six formats from each episode, starting from the most detailed core version and cutting it down. ③ Run series in a set story order, one wine and one history episode a week, slotting in the matching episode on anniversaries.")}</div>
         <div className="sw-epd-bar"><FoldAll onSet={setAll} /></div>
         <FoldSig.Provider value={sig}>
@@ -2568,6 +2709,397 @@
     );
   }
 
+  // ---------- 事業構想：The Chronicles（全体構想・事業ライン・ロードマップ・ツール費用・共通AI基盤） ----------
+  // 原稿は data/sidework/chronicles.json（計画書を写したもの）。data/sidework/chronicles.py が検査して SW_DATA.chronicles に入れる。
+  // 中身は日本語だけ（英語の表示では見出しだけ英語）。端末に覚えるもの（sw:tc:v1）：月ごとの実績と完了の印・検証ゲートの状態・要確認の印・費用の切り替え・試作の記録。
+  const TC = SW_DATA.chronicles || null;
+  const TC_KEY = "sw:tc:v1";
+  const TC_COL = { Media: "#9D174D", Publishing: "#1D4ED8", "Digital Products": "#0E7490", "AI Productivity": "#6D28D9", Localization: "#B45309", Research: "#047857", Platform: "#475569", "全体": "#0B1A33", "準備": "#64748B" };
+  const TC_PRIO = { "最優先": ["var(--ng)", "var(--ng-soft)"], "高": ["var(--warn)", "var(--warn-soft)"], "高・後続": ["var(--warn)", "var(--warn-soft)"], "併用": ["var(--blue-d)", "var(--blue-soft)"], "補助": ["var(--blue-d)", "var(--blue-soft)"], "中": ["var(--blue-d)", "var(--blue-soft)"] };
+  const TC_GATE = [["todo", "未着手", "Not started", "#64748B", "#EEF2F7"], ["run", "検証中", "Testing", "var(--warn)", "var(--warn-soft)"], ["pass", "通過", "Passed", "var(--ok)", "var(--ok-soft)"], ["stop", "見送り", "Dropped", "var(--ng)", "var(--ng-soft)"]];
+  const useTc = () => {
+    const [s, setS] = useState(() => load(TC_KEY));
+    const put = (k, sub, v) => setS((p) => { const m = { ...(p[k] || {}) }; if (v === "" || v == null || v === false) delete m[sub]; else m[sub] = v; const n = { ...p, [k]: m }; save(TC_KEY, n); return n; });
+    return [s, put];
+  };
+  const tcYen = (n) => Number(n).toLocaleString("ja-JP");
+  const tcNowYm = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; };
+  // 計画書のツール名が「ツール比較」にあるか（名前の前方一致でゆるく探す）
+  const tcInTools = (name) => (SW_DATA.tools || []).some((t) => { const a = t.name.toLowerCase(), b = name.toLowerCase().replace(/ deep research| images/g, ""); return a.startsWith(b) || a.includes(b); });
+  const TcPrio = ({ p }) => { const c = TC_PRIO[p] || ["#475569", "#EEF2F7"]; return <span className="sw-pill" style={{ color: c[0], background: c[1] }}>{p}</span>; };
+  const TcLine = ({ l }) => <span className="sw-pill" style={{ color: "#fff", background: TC_COL[l] || "#475569" }}>{l}</span>;
+  const TcJaOnly = () => UI_EN ? <div className="sw-note info sw-sec" style={{ padding: "6px 12px", fontSize: 13 }}>The plan content below is in Japanese only.</div> : null;
+  const tcOpen = (hash, go) => { const [hub, tab] = String(hash).split("/"); if (hub === "sidework") go(tab); else { try { window.location.hash = "#" + hash; } catch (e) {} } };
+  const TcTable = ({ head, rows, min = 520 }) => (
+    <div className="sw-tc-tw"><table className="sw-tc-t" style={{ minWidth: min }}>
+      <thead><tr>{head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
+      <tbody>{rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+    </table></div>
+  );
+  const TcNone = ({ kick, title }) => <div><Head kick={kick} title={title} lede={tx("計画のデータがありません。", "No plan data.")} /></div>;
+
+  function TcFirstTask({ compact }) {
+    const [s, put] = useTc();
+    const log = s.log || {};
+    return (
+      <div className="sw-card sw-sec sw-tc-first">
+        <div className="sw-ch"><h2 className="sw-ct">{tx("最初の実行タスク", "First task")}</h2><label className="sw-tc-ck"><input type="checkbox" checked={!!log.done} onChange={(e) => put("log", "done", e.target.checked)} />{tx("完了", "Done")}</label></div>
+        <div className="sw-bighook" style={{ marginBottom: compact ? 0 : 10 }}>{TC.first_task}</div>
+        {compact ? null : (
+          <div className="sw-tc-log">
+            {TC.first_task_log.map((k) => (
+              <label key={k}><span>{k}</span><input type="text" value={log[k] || ""} placeholder={k === "制作時間" ? "例：210分" : k === "費用" ? "例：追加0円" : k === "品質" ? "例：字幕のずれ2か所" : "例：一次資料3件"} onChange={(e) => put("log", k, e.target.value)} /></label>
+            ))}
+            <span className="sw-sm" style={{ gridColumn: "1 / -1" }}>{tx("記録はこの端末だけに保存されます（公開されません）。", "Saved on this device only.")}</span>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // ----- 全体構想 -----
+  function TcVision({ go }) {
+    const [s, put] = useTc();
+    if (!TC) return <TcNone kick="THE CHRONICLES" title={tx("全体構想", "Vision")} />;
+    const W = ((SW_DATA.wine || {}).episodes || []).length, H = ((SW_DATA.history || {}).episodes || []).length;
+    const cnt = { wine: tx(`ワインの企画 ${W}本・ネタ帳 ${NETA.length}件`, `${W} wine plans · ${NETA.length} ideas`), history: tx(`歴史の企画 ${H}本`, `${H} history plans`) };
+    const todo = s.todo || {};
+    const nTodo = TC.status.todo.filter((t) => todo[t]).length;
+    return (
+      <div>
+        <Head kick="THE CHRONICLES" title={tx("全体構想", "Vision")} lede={TC.lead} right={<span className="sw-sm">{tx(`計画書 ${TC.as_of}`, `Plan dated ${TC.as_of}`)}</span>} />
+        <TcJaOnly />
+        <div className="sw-tc-hero sw-sec">
+          <div className="sw-tc-brand">{TC.brand}</div>
+          <div className="sw-tc-tag">{TC.tagline_en}</div>
+          <div className="sw-tc-tagj">{TC.tagline_ja}</div>
+          <div className="sw-tc-tree">
+            {TC.pillars.filter((p) => p.id !== "platform").map((p) => (
+              <div key={p.id} className="sw-tc-pl">
+                <div className="h"><i>{p.no}</i><b>{p.name}</b><span>{p.ja}</span></div>
+                <div className="d">{p.desc}</div>
+                <div className="c">{p.children.map((c) => <button key={c} type="button" onClick={() => go("lines")}>{c}</button>)}</div>
+              </div>
+            ))}
+            {TC.pillars.filter((p) => p.id === "platform").map((p) => (
+              <button key={p.id} type="button" className="sw-tc-pf" onClick={() => go("platform")}><b>{p.name}</b><span>{p.ja}　{p.desc}</span></button>
+            ))}
+          </div>
+        </div>
+        <div className="sw-note warn sw-sec">{TC.source_note}</div>
+        <TcFirstTask />
+
+        <div className="sw-ch"><h2 className="sw-ct">{tx("Media の3シリーズ", "Three Media series")}</h2><button className="sw-btn" onClick={() => go("lines")}>{tx("媒体・制作ツールへ", "Channels & tools")}</button></div>
+        <div className="sw-g sw-g3">
+          {TC.series.map((x, i) => (
+            <div key={x.id} className="sw-card sw-mcard">
+              <div><span className="sw-todo-n" style={{ marginRight: 8 }}>{i + 1}</span><b style={{ fontSize: 17 }}>{x.name}</b></div>
+              <div style={{ fontWeight: 700 }}>{x.concept}</div>
+              <div className="sw-chips">{x.themes.map((t) => <span key={t} className="sw-chip">{t}</span>)}</div>
+              <div className="sw-tc-q">{x.tagline}</div>
+              <span className="sw-pill" style={{ alignSelf: "flex-start", color: i === 0 ? "var(--ok)" : "#475569", background: i === 0 ? "var(--ok-soft)" : "#EEF2F7" }}>{x.status}</span>
+              {x.hub ? <div className="sw-tc-hub"><span className="sw-sm">{x.hub.note}</span><button type="button" className="sw-mu-go" onClick={() => go(x.hub.go)}>{cnt[x.hub.kind]} →</button></div> : <span className="sw-sm">{tx("このハブにまだ題材の候補はない。", "No candidate topics in this hub yet.")}</span>}
+            </div>
+          ))}
+        </div>
+        <p className="sw-sm sw-sec">{TC.series_note}</p>
+
+        <div className="sw-g sw-g3">
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("確定方針", "Decided")}</h2><span className="sw-pill" style={{ color: "var(--ok)", background: "var(--ok-soft)" }}>{TC.status.fixed.length}</span></div>
+            {TC.status.fixed.map((t) => <div key={t} className="sw-mu-li">{t}</div>)}
+          </div>
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("提案・仮説", "Proposals & hypotheses")}</h2><span className="sw-pill" style={{ color: "var(--warn)", background: "var(--warn-soft)" }}>{TC.status.hypo.length}</span></div>
+            <div className="sw-chips">{TC.status.hypo.map((t) => <span key={t} className="sw-chip">{t}</span>)}</div>
+            <p className="sw-sm" style={{ margin: "10px 0 0" }}>{tx("ここに挙げたものは、検証の結果で変える前提。", "Everything here is expected to change with evidence.")}</p>
+          </div>
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("要確認", "To confirm")}</h2><span className="sw-pill" style={{ color: "var(--ng)", background: "var(--ng-soft)" }}>{nTodo} / {TC.status.todo.length}</span></div>
+            {TC.status.todo.map((t) => <label key={t} className="sw-tc-ck row"><input type="checkbox" checked={!!todo[t]} onChange={(e) => put("todo", t, e.target.checked)} /><span style={todo[t] ? { textDecoration: "line-through", color: "var(--faint)" } : null}>{t}</span></label>)}
+            <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("印はこの端末だけに保存。", "Ticks are saved on this device only.")}</p>
+          </div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("事業どうしのつながり", "How the businesses feed each other")}</h2></div>
+          <div className="sw-tc-syn">{TC.synergy.map(([l, d]) => <div key={l}><TcLine l={l} /><span>{d}</span></div>)}</div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("計画と、このハブの画面の対応", "Where this hub already supports the plan")}</h2><span className="sw-sm">{tx("対応づけはこのハブでの見立て", "Mapping is this hub's own reading")}</span></div>
+          <div className="sw-tc-map">
+            {TC.hub_map.map((h) => (
+              <div key={h.plan + h.go + h.t}><b>{h.plan}</b><span className="sw-sm">{h.d}</span><button type="button" className="sw-mu-go" onClick={() => go(h.go)}>{h.t} →</button></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ----- 事業ライン -----
+  function TcLines({ go }) {
+    const [tab, setTab] = useState("media");
+    if (!TC) return <TcNone kick="THE CHRONICLES" title={tx("事業ライン", "Business lines")} />;
+    const L = TC.lines.find((x) => x.id === tab);
+    const chips = (xs) => <div className="sw-chips">{xs.map((t) => <span key={t} className="sw-chip">{t}</span>)}</div>;
+    const nova = (xs) => xs && xs.length ? (
+      <div className="sw-card sw-sec">
+        <div className="sw-ch"><h2 className="sw-ct">{tx("Project Nova の中で使える材料", "Material already in Project Nova")}</h2><span className="sw-sm">{tx("対応づけはこのハブでの見立て", "Mapping is this hub's own reading")}</span></div>
+        <div className="sw-tc-map">{xs.map((n) => <div key={n.hash + n.t}><b>{n.t}</b><span className="sw-sm">{n.d}</span><button type="button" className="sw-mu-go" onClick={() => tcOpen(n.hash, go)}>{tx("開く", "Open")} →</button></div>)}</div>
+      </div>
+    ) : null;
+    return (
+      <div>
+        <Head kick="THE CHRONICLES" title={tx("事業ライン", "Business lines")} lede={tx("Media と、Business の5つの事業を、内容・媒体・ツール・収益源・品質の条件で見る。価格とツール選定は仮説。", "Media and the five Business lines: content, channels, tools, revenue and quality conditions. Prices and tool choices are hypotheses.")} />
+        <TcJaOnly />
+        <Tabs value={tab} onChange={setTab} options={[["media", "Media"]].concat(TC.lines.map((x) => [x.id, x.name]))} />
+        {tab === "media" ? (
+          <div>
+            <div className="sw-g sw-g2">
+              <div className="sw-card">
+                <div className="sw-ch"><h2 className="sw-ct">{tx("展開媒体", "Channels")}</h2><button className="sw-btn" onClick={() => go("media")}>{tx("媒体の比較へ", "Platform comparison")}</button></div>
+                {TC.media_channels.map((m) => <div key={m.name} className="sw-tc-ch"><TcPrio p={m.prio} /><b>{m.name}</b><span className="sw-sm">{m.use}</span></div>)}
+              </div>
+              <div className="sw-card sw-mcard">
+                <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("運用と収益", "Operations & revenue")}</h2></div>
+                <div className="sw-note info">{TC.media_note}</div>
+                <div className="sw-note warn">{TC.media_revenue}</div>
+                <div><div className="sw-sm" style={{ fontWeight: 800, marginBottom: 4 }}>{tx("最初の4アカウント", "First four accounts")}</div>
+                  <div className="sw-tc-acc">{["日本語", "English"].map((lg) => ["YouTube Shorts", "Instagram Reels"].map((m) => <span key={lg + m}><b>The Origins</b>{lg}・{m}</span>))}</div></div>
+              </div>
+            </div>
+            <div className="sw-card sw-sec">
+              <div className="sw-ch"><h2 className="sw-ct">{tx("制作フロー", "Production flow")}</h2><button className="sw-btn" onClick={() => go("video")}>{tx("AI動画の手順へ", "AI video steps")}</button></div>
+              <div className="sw-tc-flow">{TC.media_flow.map((f, i) => <span key={f}><i>{i + 1}</i>{f}</span>)}</div>
+            </div>
+            <div className="sw-card sw-sec">
+              <div className="sw-ch"><h2 className="sw-ct">{tx("制作ツール（工程ごと）", "Tools by step")}</h2><button className="sw-btn" onClick={() => go("tools")}>{tx("ツール比較へ", "Tool comparison")}</button></div>
+              <TcTable head={[tx("工程", "Step"), tx("ツール", "Tools"), tx("用途", "Use")]} rows={TC.media_tools.map((t) => [<b>{t.step}</b>, <span className="sw-chips">{t.tools.map((n) => <span key={n} className="sw-chip" style={tcInTools(n) ? { borderColor: "#A7D8C2", background: "var(--ok-soft)", color: "var(--ok)" } : null} title={tcInTools(n) ? tx("ツール比較に載っている", "In the tool comparison") : tx("ツール比較にはまだ無い", "Not in the tool comparison yet")}>{n}</span>)}</span>, t.use])} />
+              <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("緑はこのハブの「ツール比較」に料金・商用利用・AI表示の条件が載っているもの。灰色はまだ載っていない（使う前に公式で確かめる）。", "Green tools are covered in this hub's tool comparison; grey ones are not yet (check official terms before use).")}</p>
+            </div>
+          </div>
+        ) : null}
+        {L ? (
+          <div>
+            <div className="sw-card sw-sec">
+              <div className="sw-ch"><h2 className="sw-ct">{L.name}{L.sub ? `｜${L.sub}` : ""}</h2><span className="sw-pill" style={{ color: "#fff", background: TC_COL[L.name] }}>{tx(`開始 ${L.start}`, `Start ${L.start}`)}</span></div>
+              <p style={{ margin: "0 0 10px" }}>{L.what}</p>
+              {L.items.length ? <div className="sw-tc-items">{L.items.map(([t, d]) => <div key={t}><b>{t}</b>{d ? <span className="sw-sm">{d}</span> : null}</div>)}</div> : null}
+              {L.note ? <div className="sw-note info" style={{ marginTop: 10 }}>{L.note}</div> : null}
+            </div>
+            {L.id === "publishing" ? (
+              <div className="sw-g sw-g-7-5">
+                <div className="sw-card">
+                  <div className="sw-ch"><h2 className="sw-ct">AI Industry Stack</h2><span className="sw-sm">AI Intelligence</span></div>
+                  <div className="sw-tc-stack">
+                    {TC.stack.map((x, i) => <div key={x.l} className={x.l === "横断" ? "x" : ""} style={{ "--o": x.l === "横断" ? 1 : 1 - i * 0.09 }}><i>{x.l}</i><div><b>{x.name}</b><span className="sw-sm">{x.target}</span></div><em>{x.ex}</em></div>)}
+                  </div>
+                  <p className="sw-sm" style={{ margin: "10px 0 0" }}>{TC.stack_note}</p>
+                </div>
+                <div className="sw-card">
+                  <div className="sw-ch"><h2 className="sw-ct">{tx("記事の標準構成", "Standard article structure")}</h2></div>
+                  {TC.article.map(([t, d], i) => <div key={t} className="sw-tc-art"><span className="sw-todo-n">{i + 1}</span><div><b>{t}</b><div className="sw-sm">{d}</div></div></div>)}
+                </div>
+              </div>
+            ) : null}
+            {L.id === "productivity" ? (
+              <div>
+                <div className="sw-card sw-sec">
+                  <div className="sw-ch"><h2 className="sw-ct">{tx("製品と価格仮説（開発順）", "Products & price hypotheses (build order)")}</h2></div>
+                  <TcTable head={[tx("順", "#"), tx("製品", "Product"), tx("主な機能", "Main functions"), tx("価格仮説", "Price hypothesis")]} rows={TC.products.map((p) => [<span className="sw-todo-n">{p.n}</span>, <b>{p.name}</b>, p.fn, <b style={{ color: "var(--blue-dd)" }}>{p.price}</b>])} min={640} />
+                  <div className="sw-note warn" style={{ marginTop: 10 }}>{L.price}</div>
+                </div>
+                <div className="sw-card sw-sec">
+                  <div className="sw-ch"><h2 className="sw-ct">{tx("技術構成（候補）", "Tech stack (candidates)")}</h2></div>
+                  <dl className="sw-kv" style={{ gridTemplateColumns: "120px 1fr" }}>{TC.tech.map(([k, v]) => <React.Fragment key={k}><dt>{k}</dt><dd>{v}</dd></React.Fragment>)}</dl>
+                </div>
+              </div>
+            ) : null}
+            <div className="sw-g sw-g2">
+              <div className="sw-card">
+                <div className="sw-ch"><h2 className="sw-ct">{tx("媒体", "Channels")}</h2></div>
+                {L.channels.map(([p, v]) => <div key={p + v} className="sw-tc-ch"><TcPrio p={p} /><span>{v}</span></div>)}
+              </div>
+              <div className="sw-card sw-mcard">
+                <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("収益源と条件", "Revenue & conditions")}</h2></div>
+                <div>{L.revenue}</div>
+                {L.price && L.id !== "productivity" ? <div className="sw-note warn">{L.price}</div> : null}
+                {L.quality.length ? <div><div className="sw-sm" style={{ fontWeight: 800, marginBottom: 4 }}>{L.id === "localization" ? tx("前提", "Preconditions") : tx("品質の条件", "Quality conditions")}</div>{L.quality.map((q) => <div key={q} className="sw-mu-li">{q}</div>)}</div> : null}
+              </div>
+            </div>
+            {L.tools.length ? <div className="sw-card sw-sec"><div className="sw-ch"><h2 className="sw-ct">{tx("ツール", "Tools")}</h2></div>{chips(L.tools)}</div> : null}
+            {nova(L.nova)}
+          </div>
+        ) : null}
+      </div>
+    );
+  }
+
+  // ----- ロードマップ -----
+  function TcRoadmap({ go }) {
+    const [s, put] = useTc();
+    if (!TC) return <TcNone kick="THE CHRONICLES" title={tx("ロードマップ", "Roadmap")} />;
+    const R = TC.roadmap, act = s.actual || {}, dn = s.done || {}, gt = s.gate || {};
+    const now = tcNowYm();
+    const cur = R.months.find((m) => m.ym === now) || (now < R.months[0].ym ? R.months[0] : null);
+    const top = Math.max(1, ...R.months.map((m) => Math.max(m.target || 0, Number(act[m.ym]) || 0)));
+    const sumAct = R.months.reduce((a, m) => a + (Number(act[m.ym]) || 0), 0);
+    const nDone = R.months.filter((m) => dn[m.ym]).length;
+    const mixTot = R.dec_mix.reduce((a, x) => a + x[1], 0);
+    return (
+      <div>
+        <Head kick="THE CHRONICLES" title={tx("2027年ロードマップ", "2027 roadmap")} lede={R.premise} />
+        <TcJaOnly />
+        <div className="sw-g sw-g4">
+          <div className="sw-card"><div className="sw-sm">{tx("年間売上目標（仮説）", "Year target (hypothesis)")}</div><div className="sw-big">{R.year_total}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("万円", "×¥10k")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("入力した実績の合計", "Actuals entered")}</div><div className="sw-big" style={{ color: "var(--ok)" }}>{sumAct}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("万円", "×¥10k")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("完了にした月", "Months marked done")}</div><div className="sw-big">{nDone}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {R.months.length}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("いまの重点", "Current focus")}</div><div style={{ fontWeight: 800, fontSize: 16, lineHeight: 1.45, marginTop: 4 }}>{cur ? cur.focus : tx("計画の期間外", "Outside the plan period")}</div>{cur ? <div className="sw-sm">{cur.label}</div> : null}</div>
+        </div>
+        <div className="sw-note warn sw-sec">{R.stretch}{tx("　月商目標はすべて仮説。実績と完了の印はこの端末だけに保存されます。", " All targets are hypotheses. Actuals and ticks are saved on this device only.")}</div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("月商目標と実績（万円）", "Monthly target vs actual (×¥10k)")}</h2><span className="sw-sm"><i className="sw-tc-lg" style={{ background: "#BFD3F6" }} />{tx("目標", "Target")}　<i className="sw-tc-lg" style={{ background: "var(--ok)" }} />{tx("実績", "Actual")}</span></div>
+          <div className="sw-tc-bars" role="img" aria-label={tx("月ごとの月商目標と実績の棒グラフ", "Bar chart of monthly targets and actuals")}>
+            {R.months.map((m) => { const a = Number(act[m.ym]) || 0; return (
+              <div key={m.ym} className={m.ym === now ? "now" : ""}>
+                <div className="b"><i style={{ height: `${(m.target || 0) / top * 100}%`, background: "#BFD3F6" }} title={`${m.label} ${tx("目標", "target")} ${m.target == null ? "—" : m.target}`} /><i style={{ height: `${a / top * 100}%`, background: "var(--ok)" }} title={`${m.label} ${tx("実績", "actual")} ${a}`} /></div>
+                <div className="v">{m.target == null ? "—" : m.target}</div>
+                <div className="l">{m.label.replace("2026/", "").replace("2027/", "")}{tx("月", "")}</div>
+              </div>
+            ); })}
+          </div>
+        </div>
+
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("月ごとの重点施策", "Focus by month")}</h2><span className="sw-sm">{tx("後続の事業は、先行する事業の成果に応じて延期する", "Later lines slip if earlier ones have not delivered")}</span></div>
+          <div className="sw-tc-months">
+            {R.months.map((m) => (
+              <div key={m.ym} className={(m.ym === now ? "now " : "") + (dn[m.ym] ? "dn" : "")}>
+                <div className="m"><b>{m.label}</b><TcLine l={m.line} /></div>
+                <div className="f"><b>{m.focus}</b><span className="sw-sm">{m.out}</span></div>
+                <div className="t"><span className="sw-sm">{tx("目標", "Target")}</span><b>{m.target == null ? "—" : tx(`${m.target}万円`, `${m.target}`)}</b></div>
+                <label className="a"><span className="sw-sm">{tx("実績", "Actual")}</span><input type="number" min="0" step="0.1" inputMode="decimal" value={act[m.ym] == null ? "" : act[m.ym]} placeholder="—" aria-label={`${m.label} ${tx("実績（万円）", "actual")}`} onChange={(e) => put("actual", m.ym, e.target.value)} /></label>
+                <label className="sw-tc-ck"><input type="checkbox" checked={!!dn[m.ym]} onChange={(e) => put("done", m.ym, e.target.checked)} />{tx("完了", "Done")}</label>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="sw-g sw-g-7-5">
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("検証指標・展開ゲート", "Validation gates")}</h2><span className="sw-sm">{tx("ゲートを通ってから次へ広げる", "Pass the gate before expanding")}</span></div>
+            {R.gates.map((g) => { const cur2 = gt[g.line] || "todo"; return (
+              <div key={g.line} className="sw-tc-gate">
+                <div><TcLine l={g.line} /><span>{g.gate}</span></div>
+                <div className="sw-seg" role="group" aria-label={`${g.line} ${tx("の状態", "status")}`}>{TC_GATE.map(([k, ja, en, c, bg]) => <button key={k} type="button" className={cur2 === k ? "on" : ""} style={cur2 === k ? { color: c, background: bg } : null} aria-pressed={cur2 === k} onClick={() => put("gate", g.line, k === "todo" ? "" : k)}>{tx(ja, en)}</button>)}</div>
+              </div>
+            ); })}
+          </div>
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("12月時点の月商配分（仮説）", "December revenue mix (hypothesis)")}</h2><b>{tx(`${mixTot}万円`, `${mixTot}`)}</b></div>
+            <div className="sw-tc-mix">{R.dec_mix.map(([l, v]) => <i key={l} style={{ width: `${v / mixTot * 100}%`, background: TC_COL[l] }} title={`${l} ${v}`} />)}</div>
+            {R.dec_mix.map(([l, v]) => <div key={l} className="sw-tc-mixr"><i style={{ background: TC_COL[l] }} /><span>{l}</span><b>{tx(`${v}万円`, `${v}`)}</b><span className="sw-sm">{Math.round(v / mixTot * 100)}%</span></div>)}
+          </div>
+        </div>
+
+        <div className="sw-note info sw-sec">
+          <b>{tx("旧「発信プラン」との違い　", "Difference from the earlier publishing plan: ")}</b>
+          {tx("「02 企画する › 発信プラン」は2026年10月に作った、ワインと歴史の題材で2026年11月に公開を始める前提の計画です。この計画書（2026-12-18）は The Origins を2027年1月に日英4アカウントで始める前提なので、時期と構成が違います。時期はこちらを優先し、発信プランは層の分け方・6つの形・測る数字の参考に使います。", "The plan under 02 Plan › Publishing plan dates from October 2026 and assumed a November 2026 launch on wine and history. This plan (2026-12-18) starts The Origins in January 2027 with four JA/EN accounts, so timing and structure differ. Use this roadmap for timing and the older plan for audience layers, formats and metrics.")}
+          　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プランを見る", "Open the publishing plan")} →</button>
+        </div>
+      </div>
+    );
+  }
+
+  // ----- ツール・費用 -----
+  function TcBudget({ go }) {
+    const [s, put] = useTc();
+    if (!TC) return <TcNone kick="THE CHRONICLES" title={tx("ツール・費用", "Tools & budget")} />;
+    const B = TC.budget, off = s.bud || {};
+    const on = (x) => off[x.name] === "on" ? true : off[x.name] === "off" ? false : x.group !== "later";
+    const tot = B.items.filter(on).reduce((a, x) => a + x.yen, 0);
+    const added = B.items.filter((x) => x.group !== "existing" && on(x)).reduce((a, x) => a + x.yen, 0);
+    const GL = { existing: [tx("契約済", "Existing"), "var(--ok)", "var(--ok-soft)"], add: [tx("追加候補", "Candidate"), "var(--warn)", "var(--warn-soft)"], later: [tx("販売開始後", "After launch"), "#475569", "#EEF2F7"] };
+    const over = added > B.add_cap;
+    return (
+      <div>
+        <Head kick="THE CHRONICLES" title={tx("ツール・費用", "Tools & budget")} lede={tx("契約中のAIツールを土台に、追加する候補を足したときの月額と年額を試算する。金額は計画書の予算仮説で、公式の料金ではない。", "Try what the monthly and yearly cost becomes when candidates are added on top of existing subscriptions. Amounts are the plan's budget hypotheses, not official prices.")} />
+        <TcJaOnly />
+        <div className="sw-g sw-g4">
+          <div className="sw-card"><div className="sw-sm">{tx("選んだものの月額", "Monthly, as selected")}</div><div className="sw-big">{tcYen(tot)}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("円", "JPY")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("年額に直すと", "Per year")}</div><div className="sw-big">{tcYen(tot * 12)}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("円", "JPY")}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx(`追加費用（上限の目安 ${tcYen(B.add_cap)}円）`, `Added cost (cap ${tcYen(B.add_cap)})`)}</div><div className="sw-big" style={{ color: over ? "var(--ng)" : "var(--ok)" }}>{tcYen(added)}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("円", "JPY")}</small></div><div className="sw-bar" style={{ marginTop: 8 }}><i style={{ width: `${Math.min(100, added / B.add_cap * 100)}%`, background: over ? "var(--ng)" : undefined }} /></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("計画書の3つの合計", "The plan's three totals")}</div><dl className="sw-kv" style={{ gridTemplateColumns: "1fr auto", marginTop: 4 }}><dt>{tx("既存契約", "Existing")}</dt><dd>{tcYen(B.existing)}</dd><dt>{tx("初期（＋追加）", "Initial")}</dt><dd>{tcYen(B.initial_total)}</dd><dt>{tx("クラウド追加後", "With cloud")}</dt><dd>{tcYen(B.with_cloud)}</dd></dl></div>
+        </div>
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("月額の内訳", "Monthly breakdown")}</h2><span className="sw-sm">{tx("入れる・外すを切り替えて試算（この端末だけに保存）", "Toggle items to try totals (saved on this device only)")}</span></div>
+          <div className="sw-tc-bud">
+            {B.items.map((x) => { const o = on(x); const g = GL[x.group]; return (
+              <label key={x.name} className={o ? "" : "off"}>
+                <input type="checkbox" checked={o} onChange={(e) => put("bud", x.name, e.target.checked ? "on" : "off")} />
+                <b>{x.name}</b>
+                <span className="sw-pill" style={{ color: g[1], background: g[2] }}>{g[0]}</span>
+                <span className="sw-sm">{x.state}</span>
+                <span className="y">{tcYen(x.yen)}{tx("円", "")}</span>
+                <span className="bar"><i style={{ width: `${x.yen / 20000 * 100}%`, background: o ? g[1] : "#CBD5E1" }} /></span>
+              </label>
+            ); })}
+          </div>
+        </div>
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("導入の方針と注意", "Adoption policy & cautions")}</h2><button className="sw-btn" onClick={() => go("tools")}>{tx("ツール比較へ", "Tool comparison")}</button></div>
+          {B.notes.map((n) => <div key={n} className="sw-mu-li">{n}</div>)}
+        </div>
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("公式リンク（参照先の候補）", "Official links (candidates)")}</h2><span className="sw-sm">{tx("料金・生成上限・商用利用の条件はここで確かめる", "Check prices, limits and commercial terms here")}</span></div>
+          <div className="sw-chips">{TC.links.map(([n, u]) => <a key={u} className="sw-chip" href={u} target="_blank" rel="noopener noreferrer">{n} ↗</a>)}</div>
+        </div>
+      </div>
+    );
+  }
+
+  // ----- 共通AI基盤 -----
+  function TcPlatform({ go }) {
+    if (!TC) return <TcNone kick="THE CHRONICLES" title={tx("共通AI基盤", "Shared AI platform")} />;
+    const P = TC.platform;
+    const arrow = <div className="sw-tc-arrow" aria-hidden="true">↓</div>;
+    return (
+      <div>
+        <Head kick="THE CHRONICLES" title={tx("共通AI基盤", "Shared AI platform")} lede={tx("6つの事業が同じ情報収集・分類・出典管理と共通ナレッジDBから作る。内部で使って確かめた機能を、あとで製品として外に出す。", "All six businesses build from the same collection, classification, source tracking and knowledge base. Functions proven internally are later sold as products.")} />
+        <TcJaOnly />
+        <div className="sw-card sw-sec sw-tc-pfm">
+          <div className="sw-chips c">{P.inputs.map((t) => <span key={t} className="sw-chip">{t}</span>)}</div>
+          {arrow}
+          <div className="sw-tc-flow c">{P.steps.map((f, i) => <span key={f}><i>{i + 1}</i>{f}</span>)}</div>
+          {arrow}
+          <div className="box db">{P.db}</div>
+          {arrow}
+          <div className="box en">{P.engine}</div>
+          {arrow}
+          <div className="outs">{P.outputs.map(([l, d]) => <button key={l} type="button" style={{ borderTopColor: TC_COL[l] }} onClick={() => go("lines")}><b style={{ color: TC_COL[l] }}>{l}</b><span className="sw-sm">{d}</span></button>)}</div>
+          {arrow}
+          <div className="sw-tc-flow c">{P.tail.map((f, i) => <span key={f}><i>{i + 1}</i>{f}</span>)}</div>
+        </div>
+        <div className="sw-g sw-g2">
+          <div className="sw-card">
+            <div className="sw-ch"><h2 className="sw-ct">{tx("リポジトリ構成案", "Proposed repository layout")}</h2><M1Copy text={P.repo} /></div>
+            <pre className="sw-m1-cap" style={{ whiteSpace: "pre", overflowX: "auto" }}>{P.repo}</pre>
+            <div className="sw-note ng" style={{ marginTop: 10 }}>{P.repo_note}</div>
+          </div>
+          <div className="sw-card sw-mcard">
+            <div className="sw-ch" style={{ marginBottom: 0 }}><h2 className="sw-ct">{tx("このハブで既に回っている部分", "Parts already running in this hub")}</h2></div>
+            {[["sources", tx("情報源", "Sources"), tx("出典の格付け（S〜D）と一覧。出典管理の決まりの土台", "Source tiers (S–D): the basis for source tracking")], ["gate", tx("事実確認の関門", "Fact-check gate"), tx("人による品質確認の手順", "The human quality-check step")], ["pipeline", tx("自動化", "Automation"), tx("集める→作る→投稿→振り返るの段取り", "Collect → make → post → review")], ["muse", tx("Museで回す", "Run it with Muse"), tx("定期の調べもの・数字の振り返りの割り振り", "Who does recurring research and reviews")], ["connect", tx("MCP・連携", "MCP & integrations"), tx("Claude Code から外部サービスをつなぐ手段", "Ways to connect services from Claude Code")]].map(([k, t, d]) => (
+              <div key={k} className="sw-tc-hub" style={{ borderTop: "1px solid var(--line2)", paddingTop: 8 }}><span><b>{t}</b><div className="sw-sm">{d}</div></span><button type="button" className="sw-mu-go" onClick={() => go(k)}>{tx("開く", "Open")} →</button></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   // ---------- 04 確かめる：品質レポート ----------
   function Quality({ openEp, done }) {
     const Q = SW_DATA.quality || {};
@@ -2733,7 +3265,7 @@
     const [pg, setPg] = useState("home");
     const [focus, setFocus] = useState(null);
     // 開いている画面を URL に残す（#sidework/<画面>）
-    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "connect", "gate", "home", "market", "media", "muse", "neta", "pipeline", "plans", "planx", "quality", "rules", "sources", "tools", "video"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
+    useNovaHubRoute("sidework", [pg === "home" ? "" : pg], (p) => { const ok = ["accounts", "budget", "connect", "gate", "home", "lines", "m1", "market", "media", "muse", "neta", "pipeline", "plans", "planx", "platform", "quality", "roadmap", "rules", "sources", "tools", "video", "vision"]; setPg(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
     const [checked, setChecked] = useState(() => load(CHECK_KEY));
     const toggle = (k) => { const c = { ...checked }; if (c[k]) delete c[k]; else c[k] = 1; setChecked(c); save(CHECK_KEY, c); };
     const done = FACTS.filter((f) => f.v || checked[f.key]).length;
@@ -2756,7 +3288,7 @@
         <aside ref={sideRef} className="sw-side" aria-label={tx("Side Work Hub のメニュー", "Side Work Hub menu")}>
           <div className="sw-logo">
             <span className="sw-logo-m"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 6h16v12H4zM10 9l5 3-5 3z" /></svg></span>
-            <span><span className="sw-logo-s">SIDE WORK HUB</span><div className="sw-logo-t">{tx("SNS副業ダッシュボード", "Social media dashboard")}</div></span>
+            <span><span className="sw-logo-s">SIDE WORK HUB</span><div className="sw-logo-t">{tx("The Chronicles 作業場", "The Chronicles workspace")}</div></span>
           </div>
           <LangToggle ui={ui} setUi={setUi} />
           <div className="sw-meter">
@@ -2777,6 +3309,11 @@
             {grp.items.length > 1 ? <div className="sw-mnav-i">{grp.items.map(([k, l, , le]) => <button key={k} className={pg === k ? "on" : ""} onClick={() => go(k)}>{tx(l, le)}</button>)}</div> : null}
           </nav>
           {pg === "home" && <Home go={go} done={done} checked={checked} openEp={(e) => { setFocus(e.kind + e.id); go("plans"); }} />}
+          {pg === "vision" && <TcVision go={go} />}
+          {pg === "lines" && <TcLines go={go} />}
+          {pg === "roadmap" && <TcRoadmap go={go} />}
+          {pg === "budget" && <TcBudget go={go} />}
+          {pg === "platform" && <TcPlatform go={go} />}
           {pg === "market" && <Market />}
           {pg === "media" && <Media />}
           {pg === "accounts" && <Accounts go={go} />}
