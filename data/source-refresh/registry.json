@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -637,6 +637,25 @@
    "cadence_days": 27,
    "last_run": null
   },
+  "th:itaudit": {
+   "key": "th:itaudit",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "itaudit",
+   "title": "Ensurer Next：IT監査・AIガバナンス",
+   "sub": "note「Ensurer Next」IT監査・AIガバナンス 全28本",
+   "count": 28,
+   "latest": "2026-10-06",
+   "period": "2025-02-02〜2026-10-06",
+   "sample_url": "https://note.com/it_audit/n/n6cf039cdbc32",
+   "url_hint": null,
+   "active": true,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://note.com/it_audit",
+   "collect": "note：アカウントの記事一覧を新しい順に見て、取り込む期間の無料公開の記事を集める（有料部分は入れない）。形は TechHub 実務論点マップの記事（論点・根拠・示唆・英訳）",
+   "memo": "2026-12-17に利用者が渡したダイジェスト（全28本、2025-02-02〜2026-10-06）から登録し、月次の対象にした。"
+  },
   "th:sec": {
    "key": "th:sec",
    "hub": "techhub",
@@ -740,12 +759,12 @@
    "period": "2026-09-24〜2026-12-08",
    "sample_url": "https://www.meti.go.jp/meti_lib/report/2025FY/report_202606121020_0.pdf",
    "url_hint": null,
-   "active": false,
-   "cadence_days": 27,
-   "last_run": null,
    "url": "https://x.com/MacopeninSUTABA",
    "collect": "X：自分では集めない（ログインが要る）。利用者が渡す資料リンク一覧（doclinks 形式）から notes_th.py で取り込む。資料の中身は開かず、紹介投稿の説明だけを根拠にする",
-   "memo": "2026-12-14に利用者が渡した資料リンク一覧（2026-12-09取得、204資料）から登録。月次では集めず、新しい一覧を渡されたときに足す。"
+   "active": false,
+   "memo": "2026-12-14に利用者が渡した資料リンク一覧（2026-12-09取得、204資料）から登録。月次では集めず、新しい一覧を渡されたときに足す。",
+   "cadence_days": 27,
+   "last_run": null
   },
   "th:xslide": {
    "key": "th:xslide",
