@@ -2663,6 +2663,8 @@ const HUB_TABS = {
   delivery: { ...L.tabs.delivery, d: ["プロジェクトの流れ・職位の役割・16のスキルと型", "Project flow, roles, 16 skills with templates"] },
   tools: { ...L.tabs.tools, d: ["関数・操作・スライドの書き方・グラフ選択ドリル", "Functions, slide rules, chart-choice drill"] },
   practicequiz: { ...L.tabs.practicequiz, d: ["実務の型から出す4択を1問ずつ", "Four-option questions on the practice patterns"] },
+  turning: { ...L.tabs.turning, d: ["日本と世界の転換点（逆転・事業転換・しくじり・ヒット）を同じ型で。出典・数字・教訓・顧客への問いつき", "Japanese and global turning points — turnarounds, pivots, failures and hits — with sources, numbers, lessons and client questions"] },
+  tpatterns: { ...L.tabs.tpatterns, d: ["転換点に共通する16のパターンと、型×地域・年代の一覧", "16 recurring patterns, type × region and by decade"] },
   cdiag: { ja: "自己診断", en: "Self-Check", d: ["目指す種類・職位までの差と、鍛える順", "Your gap to a target role and rank"] },
   progress: { ...L.tabs.progress, d: ["分野別の正答率と記録の書き出し", "Accuracy by domain, export"] },
 };
@@ -2672,6 +2674,7 @@ const HUB_SECS = [
   { id: "learn", ja: "学ぶ", en: "Learn", tabs: ["basics", "diagrams", "atlas", "glossary", "confuse"], lead: ["思考の型と用語を、定義と図で押さえる", "Patterns and terms, by definition and diagram"], col: C.blue },
   { id: "train", ja: "鍛える", en: "Train", tabs: ["daily", "quiz", "cases", "mock", "grand", "srs"], lead: ["問題とケースを解いて、使える力にする", "Turn it into skill by solving"], col: C.crimson },
   { id: "practice", ja: "実務の型", en: "Practice", tabs: ["bpr", "change", "delivery", "tools", "practicequiz"], lead: ["業務改革の進め方、人を動かすチェンジマネジメント、プロジェクトの回し方、Excel・PowerPoint の基本を型で覚える", "How to run process reform, move people through change, deliver a project, and use Excel & PowerPoint"], col: C.violet },
+  { id: "cases", ja: "事例に学ぶ", en: "Cases", tabs: ["turning", "tpatterns"], lead: ["日本と世界の事業の転換点を、出典つきで読み、パターンで束ね、自分ならどうするかを考える", "Read sourced turning-point cases worldwide, group them by pattern, and practise your own call"], col: C.crimson },
   { id: "review", ja: "振り返る", en: "Review", tabs: ["cdiag", "progress"], lead: ["現在地を測り、次に鍛える所を決める", "Measure where you are, pick what is next"], col: C.teal },
 ];
 const hubSecOf = (tab) => HUB_SECS.find((x) => x.tabs.includes(tab)) || HUB_SECS[0];
@@ -2733,7 +2736,7 @@ function ConsultingThinkingHub() {
   const [tabHist, setTabHist] = useState([]);
   const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
   // 開いているタブを URL に残す（#consulting/<タブ>）
-  useNovaHubRoute("consulting", [tab === "home" ? "" : tab], (p) => { const ok = ["home", "basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai", "bpr", "change", "delivery", "tools", "practicequiz"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
+  useNovaHubRoute("consulting", [tab === "home" ? "" : tab], (p) => { const ok = ["home", "basics", "cases", "confuse", "daily", "diagrams", "glossary", "grand", "mock", "progress", "quiz", "srs", "atlas", "cmap", "cskills", "cdiag", "couts", "cai", "bpr", "change", "delivery", "tools", "practicequiz", "turning", "tpatterns"]; _setTab(p[0] && ok.includes(p[0]) ? p[0] : "home"); });
   // アクティブな子コンポーネントの深い操作履歴（無ければタブ履歴を戻る）
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -2878,6 +2881,8 @@ function ConsultingThinkingHub() {
             {tab === "delivery" && <PracticeDeliveryTab lang={lang} />}
             {tab === "tools" && <PracticeToolsTab lang={lang} />}
             {tab === "practicequiz" && <PracticeQuizTab lang={lang} go={(id) => { setTab(id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} />}
+            {tab === "turning" && <TurningTab lang={lang} go={(id) => { setTab(id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} />}
+            {tab === "tpatterns" && <TurningPatternsTab lang={lang} go={(id) => { setTab(id); if (typeof window !== "undefined") window.scrollTo({ top: 0 }); }} />}
             {tab === "quiz" && <QuizTab key={"q" + quizDom} lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} initDomain={quizDom} />}
             {tab === "basics" && <BasicsTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} />}
             {tab === "daily" && <DailyTab lang={lang} stats={stats} recordAnswer={recordAnswer} tt={tt} t={t} srDue={srDue} onGoReview={() => setTab("srs")} />}

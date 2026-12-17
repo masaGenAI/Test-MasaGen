@@ -41,3 +41,18 @@ D8・D9 の `README.md.zip` は受け取った時点で中身が空（0件）だ
 - 社外秘・社内限定の研修資料や他社の資料は、ここに写さない・言い換えて載せない（リポジトリは公開）。参考にしてよいのは「どの技能を扱うか」の洗い出しまでで、中身は一般に知られた考え方から書き下ろす。
 - 実務クイズの記録は `consulting_practice_quiz_v1`（問題の添字で保存）、グラフ選択ドリルは `consulting_practice_drill_v1`。**問題は末尾に足すだけ**にし、途中に挿したり並べ替えたりしない（記録がずれる）。実務クイズの選択肢は保存した順のまま出す（長さの偏りの検査がその順を前提にしているため）。ドリルの選択肢だけ決まった順に並べ替える。
 - 問題数はポータルの Mastery Track の行「実務の型（実務クイズ）」（`Q-CP`、Consulting の行の末尾）と目次タグに `MASTERY_COUNTS.practice` から入る。
+
+## turning/ — 区分「事例に学ぶ」（`#consulting/turning`・`tpatterns`）
+部品 `nova-app/src/parts/30-consulting/028-TURNING.jsx` は `data/consulting/turning/` から生成する。部品を手で直さず、ここを直して `python3 data/consulting/turning/emit.py` で作り直す（`--add <file.json>` を付けると、先に `{"cases":[...]}` を検査して `cases/` に写す）。
+
+| ファイル | 中身 |
+|---|---|
+| `patterns.json` | 型5つ（逆転・再生／事業転換／破壊的変化への対応／しくじり・衰退／ヒット・新市場）、地域の一覧、共通パターン16（説明・見分けるサイン・典型の打ち手・顧客への問い。書き下ろし） |
+| `cases/*.json` | 事例（`{"cases":[{id, company, company_en, country, region, industry, type, period, year, title, before, trigger, moves, after, numbers[{text, src}], lessons, questions, patterns, check, src, conflict}]}`）。調べ役ごとに1ファイル |
+| `component.jsx` | 画面（事例集・演習「自分ならどうする」・パターンで見る） |
+| `emit.py` | 型・地域・パターンが一覧の値か、出典の URL、id の重複、同じ会社・同じ年の重複、簡体字・キリル文字、「確認済み」の書き込みを検査して部品を書く |
+
+- 事実と数字は出典に書かれている範囲だけ。`check` は `page`（出典の本文を開いて確かめた）か `search`（検索結果の要約で確かめた）。食い違いは `conflict` に両方書く。
+- 教訓・顧客への問い・パターンの説明は、事例の事実から引き出した筆者の見立て（画面にもそう書く）。
+- 手本にしたのは YouTube「へいるまん」のような企業のしくじり・逆転の紹介。動画の中身は使っていない（事例は各社の公式発表・報道・百科事典などの出典から集めた）。
+- 読んだ印は端末に保存する（`consulting_turning_read_v1`、事例の id がキー）。id を付け替えない。足すときは新しい id で足す。

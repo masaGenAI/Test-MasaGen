@@ -1,0 +1,849 @@
+{
+ "cases": [
+  {
+   "id": "eu1",
+   "company": "レゴ",
+   "company_en": "The Lego Group",
+   "country": "デンマーク",
+   "region": "欧州",
+   "industry": "玩具",
+   "type": "turnaround",
+   "period": "2004〜2009",
+   "year": 2004,
+   "title": "積み木の会社が、手を広げすぎた末に本業へ戻って立ち直る",
+   "before": "1990年代に新規ライン・ライセンス品・テーマパークなどへ広げ、1998年に創業以来初の赤字を出し人員1,000人を削減した。",
+   "trigger": "2004年に大幅な赤字を計上し、マーケティング担当役員が後に「ほぼ破綻」と振り返る状況になった。創業家のクリスチャンセン家出身の社長が退き、創業家外のクヌドストープが経営を担った。",
+   "moves": [
+    "中核製品に集中し、2004年末にデュプロを復活させた。",
+    "製造をメキシコへ、物流をチェコへ移し、外注化を進めた。",
+    "一部の事例研究によると、製品ラインを約3割削り、部品の種類を13,000から6,500へ半減させ、製品ごとの採算管理を入れた。"
+   ],
+   "after": "2011年に自社発の新テーマ「ニンジャゴー」を立ち上げ、世界的なヒットにした。2007年の従業員は4,200人（1998年は9,100人）に縮んだ。",
+   "numbers": [
+    {
+     "text": "2004年の純損失は1,931百万デンマーククローネ（旅行・テーマパークを含む売上高7,934百万クローネ規模）。創業家は同年10月に私財800百万クローネを会社に投じた",
+     "src": "https://en.wikipedia.org/wiki/History_of_Lego"
+    },
+    {
+     "text": "従業員は1998年の9,100人から2007年には4,200人に減った",
+     "src": "https://en.wikipedia.org/wiki/History_of_Lego"
+    },
+    {
+     "text": "2004年の損失は、一次資料でなく事例研究では1,800百万クローネ（閉鎖事業516百万を含む）とも書かれる",
+     "src": "https://www.internationalfinanceacademy.com/cases/lego-turnaround-case-study"
+    }
+   ],
+   "lessons": [
+    "拡大路線の失敗は、複雑さ（部品・ライン数）が利益を食うという形で表れた。",
+    "立て直しは、どの製品が儲かるかを見える化することから始まった。"
+   ],
+   "questions": [
+    "御社の製品・部品の種類は、利益に見合っているか。",
+    "本業の顧客が何に価値を感じているかを、最後に確かめたのはいつか。"
+   ],
+   "patterns": [
+    "選択と集中・撤退",
+    "経営者の交代・外部登用",
+    "コスト構造改革"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/History_of_Lego",
+    "https://en.wikipedia.org/wiki/The_Lego_Group",
+    "https://www.internationalfinanceacademy.com/cases/lego-turnaround-case-study"
+   ],
+   "conflict": "2004年の損失額は出典により1,931百万（Wikipedia）と1,800百万（事例研究）。連結の範囲の違いとみられるが、突き合わせられていない。製品ライン3割減・部品半減は二次の事例研究のみ。"
+  },
+  {
+   "id": "eu2",
+   "company": "バーバリー",
+   "company_en": "Burberry",
+   "country": "英国",
+   "region": "欧州",
+   "industry": "ファッション・ラグジュアリー",
+   "type": "turnaround",
+   "period": "2006〜2014",
+   "year": 2006,
+   "title": "安売りされたブランドを、ライセンス回収とデジタルで立て直す",
+   "before": "チェック柄の乱用や過剰なライセンス供与でブランド価値が下がり、いわゆる「チャブ」のイメージがついていた。",
+   "trigger": "2006年、ローズ・マリー・ブラボーの後任として米国人のアンジェラ・アーレンツがCEOに就いた。",
+   "moves": [
+    "チェック柄を使う製品を全体の10%に絞った。",
+    "香水・美容のライセンスを自社に取り戻し、売上の20%を占めていたスペインの販売権も買い戻した。",
+    "2006年から自社のオンライン販売を米国・英国・EUで順に始めた。"
+   ],
+   "after": "アーレンツのCEO在任中に売上は20億ポンドを超え、時価総額は3倍超の70億ポンドになったとされる。",
+   "numbers": [
+    {
+     "text": "アーレンツがCEOに就いたのは2006年7月1日。在任中に売上は20億ポンド超、時価総額は3倍超の70億ポンドになった",
+     "src": "https://en.wikipedia.org/wiki/Burberry"
+    },
+    {
+     "text": "2008年度の売上は17%増の9億9,540万ポンド、調整後営業利益は11%増の2億620万ポンド",
+     "src": "https://www.nbcnews.com/news/amp/wbna18838773"
+    }
+   ],
+   "lessons": [
+    "ブランドの価値は、売れる場所を絞ることで取り戻せることがある。",
+    "ライセンスで稼ぐ形から、自社で管理する形へ戻すには、短期の収入減を飲む必要がある。"
+   ],
+   "questions": [
+    "御社の看板は、安易な貸し出しで薄まっていないか。",
+    "直販・デジタルの接点で、顧客と直接つながれているか。"
+   ],
+   "patterns": [
+    "ブランド再構築",
+    "経営者の交代・外部登用",
+    "デジタル化・プラットフォーム化"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/Burberry",
+    "https://en.wikipedia.org/wiki/Burberry_Group",
+    "https://www.nbcnews.com/news/amp/wbna18838773"
+   ],
+   "conflict": "「売上が在任中に約3倍」「5年で売上と営業利益が倍」など二次情報で数字がばらつく。ここでは Wikipedia と2008年度の当時の報道の数字のみ採った。"
+  },
+  {
+   "id": "eu3",
+   "company": "フィアット",
+   "company_en": "Fiat",
+   "country": "イタリア",
+   "region": "欧州",
+   "industry": "自動車",
+   "type": "turnaround",
+   "period": "2004〜2006",
+   "year": 2004,
+   "title": "連続赤字の自動車部門が、新モデルとCEO交代で黒字に戻る",
+   "before": "自動車部門のFiat Autoは2004年に8億2,200万ユーロの営業（トレーディング）損失を出していた。",
+   "trigger": "2004年6月にセルジオ・マルキオンネがFiatグループのCEOに就き、2005年2月にはFiat AutoのCEOも兼ねて立て直しを急いだ。",
+   "moves": [
+    "Fiat Autoの経営を直接指揮し、損益改善を急いだ。",
+    "グランデ・プントとパンダの新型・派生車を投入した（2006年の年次報告が成果として挙げる）。"
+   ],
+   "after": "2005年第4四半期にFiat Autoは17四半期続いた赤字を脱して初めて営業黒字になり、2006年度は2億9,100万ユーロの営業黒字になった。",
+   "numbers": [
+    {
+     "text": "Fiat Autoの営業損失は2004年の822百万ユーロから2005年の281百万ユーロへ65.8%縮小",
+     "src": "https://www.sec.gov/Archives/edgar/data/842317/000095012306008493/i00480e20vf.htm"
+    },
+    {
+     "text": "グループの営業利益は2004年の50百万ユーロから2005年の1,000百万ユーロ、2006年の1,951百万ユーロへ",
+     "src": "https://www.sec.gov/Archives/edgar/data/842317/000095012306008493/i00480e20vf.htm"
+    }
+   ],
+   "lessons": [
+    "再生の手応えは、まず赤字幅の縮小、次に連続赤字の終了という段階で確かめられる。",
+    "トップ交代と製品刷新を同時に行った。"
+   ],
+   "questions": [
+    "赤字事業の改善に、人の交代と製品の刷新のどちらが足りないか。"
+   ],
+   "patterns": [
+    "経営者の交代・外部登用",
+    "コスト構造改革"
+   ],
+   "check": "search",
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/842317/000095012306008493/i00480e20vf.htm",
+    "https://en.wikipedia.org/wiki/Sergio_Marchionne"
+   ],
+   "conflict": "他サイトは2005年の純損益などを異なる数字で書く（2004年の純損失1.59十億ユーロ等）が、20-F（提出書類）と合わず採用していない。"
+  },
+  {
+   "id": "eu4",
+   "company": "オーステッド",
+   "company_en": "Ørsted (旧 DONG Energy)",
+   "country": "デンマーク",
+   "region": "欧州",
+   "industry": "エネルギー",
+   "type": "pivot",
+   "period": "2006〜2019",
+   "year": 2017,
+   "title": "石炭・石油ガスの会社が、洋上風力の世界最大手になる",
+   "before": "旧DONG Energyは石炭火力が中心で、石油・ガスの探鉱生産も持っていた。熱・電力の発電のうち再エネの割合は2006年に17%。",
+   "trigger": "巨額の投資負担と赤字（2015年に120億クローネの赤字）を抱える中で、洋上風力に集中する再編を進めた。",
+   "moves": [
+    "2014年に陸上風力の最後の風車を売却し、洋上風力に集中した。",
+    "2014年に外部投資家へ株式の一部を売却し、投資資金を確保した。2016年にコペンハーゲン証券取引所へ上場した。",
+    "2017年に石油・ガス事業をINEOSへ売却（10.5億米ドル）し、石炭火力も段階的に廃止する方針とした。同年11月に社名をオーステッドへ変更した。"
+   ],
+   "after": "2019年には熱・電力の発電に占める再エネ比率が86%になった。2022年1月時点で、建設済みの洋上風力発電所の数で世界最大の開発事業者。",
+   "numbers": [
+    {
+     "text": "発電に占める再エネ比率：2006年17%→2019年86%（同社の2019年年次報告）",
+     "src": "https://cdn.orsted.com/-/media/www/docs/corp/com/investor/financial-reports/2019/annual2019/annual-report-2019.pdf?rev=334895b2e83e4266afb7e97cfa9024f2&hash=06AF10394209E48AC0E53A80A045FBD0"
+    },
+    {
+     "text": "2015年に120億デンマーククローネの赤字（デンマーク企業として過去最大）。2017年に石油・ガス事業を10.5億米ドルでINEOSへ売却",
+     "src": "https://en.wikipedia.org/wiki/%C3%98rsted_(company)"
+    }
+   ],
+   "lessons": [
+    "転換の中心にあった収益源を売って、資金を新しい中核へ回した。",
+    "社名を変えて、事業の定義が変わったことを社内外に示した。"
+   ],
+   "questions": [
+    "稼ぎ頭の旧事業を手放してでも育てたい事業は何か。",
+    "事業が変わったことを、社名やブランドで示せているか。"
+   ],
+   "patterns": [
+    "本業の再定義",
+    "選択と集中・撤退",
+    "規制・制度変化への対応"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/%C3%98rsted_(company)",
+    "https://cdn.orsted.com/-/media/www/docs/corp/com/investor/financial-reports/2019/annual2019/annual-report-2019.pdf?rev=334895b2e83e4266afb7e97cfa9024f2&hash=06AF10394209E48AC0E53A80A045FBD0"
+   ],
+   "conflict": "2006年17%→2019年86%は「熱・電力の発電」の割合。他の記事は「再エネ90%」「2004年に化石が9割超」など別の指標で書いており、そのまま比べられない。"
+  },
+  {
+   "id": "eu5",
+   "company": "フィリップス",
+   "company_en": "Royal Philips",
+   "country": "オランダ",
+   "region": "欧州",
+   "industry": "電機・ヘルステック",
+   "type": "pivot",
+   "period": "2010年代〜2023",
+   "year": 2016,
+   "title": "家電・照明の総合電機が、ヘルステクノロジーの会社になる",
+   "before": "テレビ・照明・家電・半導体・音楽事業（ポリグラム）まで手がける総合電機メーカーだった。",
+   "trigger": "2000年代以降、消費者向け電機の競争が厳しくなり、2010年代にヘルステクノロジーへ集中する方針を進めた。",
+   "moves": [
+    "2012年にテレビ事業の大半を合弁会社TP Visionへ移した（TPVが70%・フィリップスが30%）。",
+    "2016年に照明事業を分離し、独立会社は2018年にSignifyへ社名変更した。",
+    "2021年に家電（Domestic Appliances）事業の売却を完了した（2023年にVersuniへ社名変更）。"
+   ],
+   "after": "2025年時点の事業は診断・治療、コネクテッドケア、パーソナルヘルスの3つ。",
+   "numbers": [
+    {
+     "text": "2025年のグループ売上は178億ユーロ。診断・治療85.31億、コネクテッドケア50.76億、パーソナルヘルス36.73億ユーロ",
+     "src": "https://finviz.com/news/305181/philips-delivers-full-year-2025-with-growth-acceleration-strong-margin-expansion-and-solid-cash-flow-announces-2026-2028-targets-at-capital-markets-day"
+    }
+   ],
+   "lessons": [
+    "主力だった消費者向け事業を手放す判断は、10年以上かけて段階的に進められた。",
+    "新しい中核（ヘルステック）は、既存の技術・顧客基盤との接点がある領域が選ばれた。"
+   ],
+   "questions": [
+    "御社のどの事業が、将来の中核の足を引っ張っていないか。"
+   ],
+   "patterns": [
+    "選択と集中・撤退",
+    "本業の再定義"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/Philips",
+    "https://finviz.com/news/305181/philips-delivers-full-year-2025-with-growth-acceleration-strong-margin-expansion-and-solid-cash-flow-announces-2026-2028-targets-at-capital-markets-day"
+   ],
+   "conflict": "照明分離の手法（上場）は検索では確認できず、記載していない。"
+  },
+  {
+   "id": "eu6",
+   "company": "ロールス・ロイス",
+   "company_en": "Rolls-Royce",
+   "country": "英国",
+   "region": "欧州",
+   "industry": "航空機エンジン",
+   "type": "pivot",
+   "period": "1962〜",
+   "year": 1962,
+   "title": "エンジンを売る会社が「飛行時間あたり」で課金する会社になる",
+   "before": "エンジンを製造して売り、整備・部品は別に売る典型的なものづくりだった。1971年には経営が行き詰まり、会社は清算に入り国有化された。",
+   "trigger": "顧客である航空会社が、整備コストの読めなさに悩んでいた。",
+   "moves": [
+    "1962年にViperエンジンで、飛行時間あたりの定額で整備を請け負う「パワー・バイ・ジ・アワー」を始めた（事例研究）。",
+    "大型民間エンジンにも同様の長期サービス契約「TotalCare」を広げた（1990年代後半とする事例もある）。"
+   ],
+   "after": "2011年にはグループ売上（基礎ベース113億ポンド）の半分超がサービスから生まれた。",
+   "numbers": [
+    {
+     "text": "2011年の基礎売上高113億ポンドの半分超がサービス由来",
+     "src": "https://quartr.com/insights/edge/rolls-royce-full-thrust-ahead"
+    },
+    {
+     "text": "1971年にRolls-Royce Limitedは任意清算に入り、事業は政府が作った新会社が引き継いだ",
+     "src": "https://en.wikipedia.org/wiki/Rolls-Royce_Holdings"
+    },
+    {
+     "text": "2017年2月に過去最大の税引前赤字46億ポンド（ヘッジ評価損44億ポンド、贈収賄の和解金6.71億ポンドを含む）",
+     "src": "https://en.wikipedia.org/wiki/Rolls-Royce_Holdings"
+    }
+   ],
+   "lessons": [
+    "製品を売る形から、成果（稼働）に課金する形へ変えると、顧客の悩みと自社の収益が結びつく。",
+    "長期契約は、収益の見込みを前倒しで計上する会計の影響を受けやすい。実際にIFRS15の導入で説明が変わった。"
+   ],
+   "questions": [
+    "御社の製品で、顧客が本当に買いたいのは「製品」か「成果」か。"
+   ],
+   "patterns": [
+    "ビジネスモデル転換（売り切り→継続課金など）",
+    "顧客の再発見"
+   ],
+   "check": "search",
+   "src": [
+    "https://www.meritshot.com/rolls-royce-case-study",
+    "https://quartr.com/insights/edge/rolls-royce-full-thrust-ahead",
+    "https://en.wikipedia.org/wiki/Rolls-Royce_Holdings"
+   ],
+   "conflict": "1962年開始とTotalCareの時期は事例研究ブログによる二次情報で、会社の一次資料では確かめていない。サービス比率は別の記事で「約55%」「50〜60%」とも。"
+  },
+  {
+   "id": "eu7",
+   "company": "マースク",
+   "company_en": "A.P. Moller - Maersk",
+   "country": "デンマーク",
+   "region": "欧州",
+   "industry": "海運・物流",
+   "type": "pivot",
+   "period": "2016〜2019",
+   "year": 2016,
+   "title": "海運・石油の複合企業が、コンテナ物流の統合企業へ絞る",
+   "before": "コンテナ海運に加え、石油・ガス、掘削、タンカーなどを抱える複合企業（コングロマリット）だった。",
+   "trigger": "2016年9月に、輸送・物流と、エネルギーを分ける方針を発表した。",
+   "moves": [
+    "石油関連事業を個別または合わせて切り離す方針を示し、Maersk OilをTotalへ75億米ドルで売却した。",
+    "2016年12月の資本市場説明会で、顧客がマースク1社で内陸輸送・通関・保険・金融まで手配できる「コンテナ物流のインテグレーター」を目指すと説明した。"
+   ],
+   "after": "エネルギー事業から離れ、コンテナ海運・物流を軸とする会社になった。",
+   "numbers": [
+    {
+     "text": "Maersk Oilは2016年の決算で最も利益の大きい部門だったが、売却する判断をした（Totalへ75億米ドル）",
+     "src": "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482"
+    },
+    {
+     "text": "コンテナ海運は世界の海上貨物の約15%を運ぶ",
+     "src": "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482"
+    }
+   ],
+   "lessons": [
+    "最も儲かる部門であっても、将来の勝ち方が別にあるなら売る判断はありうる。",
+    "「何をやらないか」を先に決めると、残る事業の戦略が明確になる。"
+   ],
+   "questions": [
+    "御社で、いま最も儲かっているが10年後に自社が勝てない事業はどれか。"
+   ],
+   "patterns": [
+    "選択と集中・撤退",
+    "本業の再定義"
+   ],
+   "check": "search",
+   "src": [
+    "https://theferrarigroup.com/maersk-discloses-strategy-to-become-a-shipping-and-logistics-services-integrator/",
+    "https://www.irishtimes.com/business/energy-and-resources/maersk-takes-step-towards-breaking-up-with-sale-of-oil-unit-1.3193482",
+    "https://en.wikipedia.org/wiki/Maersk"
+   ],
+   "conflict": "ドリリング部門の分離は今回の検索では確認していない。"
+  },
+  {
+   "id": "eu8",
+   "company": "ASML",
+   "company_en": "ASML",
+   "country": "オランダ",
+   "region": "欧州",
+   "industry": "半導体製造装置",
+   "type": "disruption",
+   "period": "1990年代後半〜2012",
+   "year": 2012,
+   "title": "露光装置の会社が、顧客を株主にしてEUVへ賭ける",
+   "before": "半導体の露光装置メーカーとして世界最大級の地位にあった。",
+   "trigger": "より微細な回路を作るための次世代技術EUV（極端紫外線）露光は、開発に長い時間と巨額の費用がかかる見通しだった。",
+   "moves": [
+    "1990年代後半からEUVの開発に取り組んだ。2006年に初のプロトタイプを出荷した。",
+    "2012年にインテル、TSMC、サムスンの3社に株式を売り、研究開発費の拠出を受ける顧客共同投資プログラムを実施した。"
+   ],
+   "after": "2026年時点でEUV露光装置を商用で作る唯一のメーカー。2026年11月の時価総額は約5,150億米ドルで、欧州最大の技術企業。",
+   "numbers": [
+    {
+     "text": "2012年、インテル・TSMC・サムスンが現金38.5億ユーロでASMLの株式計23%を取得し、研究開発費拠出13.8億ユーロの目標も達成",
+     "src": "https://www.sec.gov/Archives/edgar/data/0000937966/000119312512370598/d402810dex991.htm"
+    },
+    {
+     "text": "2026年11月の時価総額は約5,150億米ドル",
+     "src": "https://en.wikipedia.org/wiki/ASML"
+    }
+   ],
+   "lessons": [
+    "開発リスクを、使う側の顧客と分担した。",
+    "顧客が株主になることで、技術の標準を自社の装置に集められた。"
+   ],
+   "questions": [
+    "御社の大型の研究開発を、顧客や取引先と分担できないか。"
+   ],
+   "patterns": [
+    "M&A・提携",
+    "コア技術の転用"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/ASML_Holding",
+    "https://www.sec.gov/Archives/edgar/data/0000937966/000119312512370598/d402810dex991.htm"
+   ],
+   "conflict": "インテルの出資額・持分は出典で異なる（Wikipediaは41億米ドルで15%、同社リリースは3社合計38.5億ユーロで23%）。個別額は採っていない。EUV初の量産機の出荷時期は確認できていない。"
+  },
+  {
+   "id": "eu9",
+   "company": "アクセル・シュプリンガー",
+   "company_en": "Axel Springer",
+   "country": "ドイツ",
+   "region": "欧州",
+   "industry": "メディア",
+   "type": "disruption",
+   "period": "2013〜",
+   "year": 2013,
+   "title": "新聞・雑誌の老舗が、紙の地方紙を売ってデジタルへ寄る",
+   "before": "地方紙・テレビ誌・女性誌などの紙媒体を持つドイツ最大級の出版社だった。",
+   "trigger": "紙の広告と購読が先細る一方、デジタル事業の比重を高める必要があった。",
+   "moves": [
+    "2013年7月に、地方紙・テレビ番組誌・女性誌をFunkeへ9億2,000万ユーロで売却すると発表した（2014年1月1日に移管予定）。",
+    "売却後も、販売・マーケティングの合弁会社では主導権と過半を保った。"
+   ],
+   "after": "売却で紙の地方メディアを手放し、残る事業の重心をデジタル・主力ブランドへ移した（2013年の売上・利益に占めるデジタル比率は今回確認できていない）。",
+   "numbers": [
+    {
+     "text": "売却対象の2012年の売上は5億1,240万ユーロ、EBITDAは9,480万ユーロ。売却額は9億2,000万ユーロ",
+     "src": "https://wan-ifra.org/2013/07/axel-springer-sells-its-regional-papers-to-funke-mediengruppe-in-920-million-euro-deal/"
+    },
+    {
+     "text": "連邦カルテル庁は2013年12月に売却を認めた",
+     "src": "https://www.thefreelibrary.com/Axel+Springer+gets+regulatory+nod+for+sale+of+regional+newspapers+and...-a0380442977"
+    }
+   ],
+   "lessons": [
+    "創業以来の看板だった事業でも、将来の成長に使えない部分は売れる。",
+    "売却と同時に、残す側の事業（デジタル）の資金と経営の集中を確保した。"
+   ],
+   "questions": [
+    "御社の「歴史ある」事業のうち、成長のための資金を食っているものはないか。"
+   ],
+   "patterns": [
+    "選択と集中・撤退",
+    "デジタル化・プラットフォーム化"
+   ],
+   "check": "search",
+   "src": [
+    "https://wan-ifra.org/2013/07/axel-springer-sells-its-regional-papers-to-funke-mediengruppe-in-920-million-euro-deal/",
+    "https://www.mediamergers.co.uk/axel-springer-sells-regional-newspapers-and-some-magazines-to-funke/",
+    "https://en.wikipedia.org/wiki/Axel_Springer_SE"
+   ],
+   "conflict": "売却後のデジタル比率は検索では確認できておらず、記載していない。"
+  },
+  {
+   "id": "eu10",
+   "company": "ノキア",
+   "company_en": "Nokia",
+   "country": "フィンランド",
+   "region": "欧州",
+   "industry": "携帯電話・通信機器",
+   "type": "failure",
+   "period": "2007〜2014",
+   "year": 2011,
+   "title": "携帯電話の王者が、スマートフォンの波に乗り遅れて事業を手放す",
+   "before": "1998年から約10年間、世界最大の携帯電話ベンダーだった。1996〜2001年に売上は65億ユーロから310億ユーロへ5倍になった。",
+   "trigger": "2000年代後半にiPhoneとAndroidが台頭し、自社のSymbian端末が遅れをとった。",
+   "moves": [
+    "2011年2月11日にWindows Phoneを主力スマートフォンOSとする方針を発表した。",
+    "2014年にマイクロソフトが携帯電話事業（Nokia Devices & Services）を買収した。"
+   ],
+   "after": "携帯電話事業を失い、現在は大規模な通信インフラ・技術開発・ライセンスに軸足を置く。",
+   "numbers": [
+    {
+     "text": "1996〜2001年に売上は65億ユーロから310億ユーロへ。1999年ごろの携帯電話の世界シェアは30%で、2位の約2倍",
+     "src": "https://en.wikipedia.org/wiki/Nokia"
+    },
+    {
+     "text": "スマートフォンのシェアは2011年15.2%→2013年3.0%との報告もある",
+     "src": "https://aitimeline.in/nokia-fall-13698/"
+    }
+   ],
+   "lessons": [
+    "絶頂期の成功が、次の技術の波に対する危機感を鈍らせる。",
+    "OS（基盤）を他社に依存する決断は、自社の差別化の余地を狭めた。"
+   ],
+   "questions": [
+    "御社の市場で、顧客の使い方を変える新しい基盤が出てきていないか。"
+   ],
+   "patterns": [
+    "破壊的技術の過小評価",
+    "成功体験への固執"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/Nokia",
+    "https://slate.com/technology/2013/09/microsoft-nokia-deal-why-stephen-elop-chose-windows-phone-over-android-in-2011.html"
+   ],
+   "conflict": "買収額は二次情報で約72億米ドルとされるが、一次で確認できていないため本文には書かない。シェアの数字は出典・定義ごとに異なる。"
+  },
+  {
+   "id": "eu11",
+   "company": "フォルクスワーゲン",
+   "company_en": "Volkswagen",
+   "country": "ドイツ",
+   "region": "欧州",
+   "industry": "自動車",
+   "type": "failure",
+   "period": "2015〜2017",
+   "year": 2015,
+   "title": "ディーゼルの排ガス不正が発覚し、巨額の対価を払う",
+   "before": "「クリーンディーゼル」を売りに米国で拡販していた。",
+   "trigger": "2015年9月に米環境保護庁（EPA）が、同社が違法なソフトウェアを搭載したとしてClean Air Act違反を発表した。",
+   "moves": [
+    "CEOのマルティン・ヴィンターコルンが辞任した。",
+    "2016年4月に関連費用として162億ユーロを計上する計画を発表し、同年6月に米国の民事で最大147億米ドルの和解に合意した。",
+    "2017年1月に刑事上の有罪を認め、事実関係の陳述書に署名した。"
+   ],
+   "after": "規制対応と信頼回復に長い期間を要し、不正に関する費用は総額で数百億ドル規模と推計される。",
+   "numbers": [
+    {
+     "text": "EPA発表後の数日で株価は約3分の1下落。2016年4月に162億ユーロを計上、2016年6月に最大147億米ドルで和解",
+     "src": "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"
+    },
+    {
+     "text": "全世界で約1,100万台が関係し、2017年の有罪答弁で米国に43億米ドルを払った（刑事・民事の罰金）",
+     "src": "https://abcnews.com/US/volkswagen-pleads-guilty-pays-43-billion-fines-settle/story?id=44715043"
+    }
+   ],
+   "lessons": [
+    "規制の基準を満たせないとき、技術で解決せず不正に頼ると、損失は桁違いに大きくなる。",
+    "不正は、現場だけでなく経営が技術者に不可能な目標を課す構造から生まれうる（2017年の事実陳述書の記述）。"
+   ],
+   "questions": [
+    "御社で、現場が基準を満たせないときの相談経路は整っているか。"
+   ],
+   "patterns": [
+    "不祥事・ガバナンス不全",
+    "規制・制度変化への対応"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal",
+    "https://abcnews.com/US/volkswagen-pleads-guilty-pays-43-billion-fines-settle/story?id=44715043"
+   ],
+   "conflict": "総額の推計は出典により300億〜380億ドル台と幅がある（弁護士事務所系・Quartz）。確定値ではない。"
+  },
+  {
+   "id": "eu12",
+   "company": "ワイヤーカード",
+   "company_en": "Wirecard",
+   "country": "ドイツ",
+   "region": "欧州",
+   "industry": "決済・フィンテック",
+   "type": "failure",
+   "period": "2019〜2020",
+   "year": 2020,
+   "title": "DAX入りした決済企業が、19億ユーロの不在で破綻する",
+   "before": "決済処理会社として急成長し、2018年9月にDAX指数の構成銘柄になった。",
+   "trigger": "2019年にフィナンシャル・タイムズが会計不正の疑いを報じ、2020年6月に残高19億ユーロが確認できないことが明らかになった。",
+   "moves": [
+    "2020年6月25日に破産を申し立てた。",
+    "長年CEOだったマルクス・ブラウンは辞任後に逮捕された（のち起訴）。"
+   ],
+   "after": "2020年8月までにDAXから外れた。ブラウンの刑事裁判はおよそ4年続き、検察は禁錮13年を求刑した。判決は2027年1月14日の予定で、本人は容疑を否認している。",
+   "numbers": [
+    {
+     "text": "2020年6月25日に破産申立て。残高19億ユーロが「見当たらない」とされた",
+     "src": "https://en.wikipedia.org/wiki/Wirecard"
+    },
+    {
+     "text": "検察は約4年・300日の審理の後、ブラウンに禁錮13年を求刑（法定上限は15年）。起訴では銀行が30億ユーロをだまされたとされる",
+     "src": "https://www.newsminimalist.com/articles/wirecard-verdict-nears-as-prosecutors-seek-13-years-for-ex-ceo-braun-81699836"
+    }
+   ],
+   "lessons": [
+    "成長の速さと株価に頼る企業でも、現金の裏付けが確認できなければ短期間で破綻する。",
+    "外部の指摘が何年も続いても、内部統制・監査が機能しなければ止まらない。"
+   ],
+   "questions": [
+    "御社の取引先の「残高・売上」を、第三者の証憑で確かめる仕組みはあるか。"
+   ],
+   "patterns": [
+    "不祥事・ガバナンス不全",
+    "過大投資・過剰拡大"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/Wirecard",
+    "https://www.newsminimalist.com/articles/wirecard-verdict-nears-as-prosecutors-seek-13-years-for-ex-ceo-braun-81699836"
+   ],
+   "conflict": "刑事裁判は判決前で、被告は容疑を否認している。判決の予定日は報道で変わりうる（年内は難しいとの報道あり）。監査法人の役割は今回確認していない。"
+  },
+  {
+   "id": "eu13",
+   "company": "トーマス・クック",
+   "company_en": "Thomas Cook Group",
+   "country": "英国",
+   "region": "欧州",
+   "industry": "旅行",
+   "type": "failure",
+   "period": "2008〜2019",
+   "year": 2019,
+   "title": "老舗の旅行会社が、債務と資金不足で突然倒れる",
+   "before": "トーマス・クック＆サンに始まる老舗で、ツアー運営・航空・旅行代理店を欧州で展開していた。",
+   "trigger": "大きな債務を抱え、最大株主の復星旅遊（フォーサン）との救済案をまとめたが、冬を越すための追加の資金2億ポンドを確保できなかった。",
+   "moves": [
+    "2019年9月23日に強制清算に入り、運航を停止した。",
+    "英国政府はオペレーション・マターホーンで海外にいた顧客の帰国支援を行った。"
+   ],
+   "after": "約2万1,000人（英国9,000人）が職を失った。ブランド名は復星が1,100万ポンドで取得した。",
+   "numbers": [
+    {
+     "text": "倒産時に約21,000人が失職（英国9,000人）、約60万人の旅行者に影響",
+     "src": "https://en.wikipedia.org/wiki/Thomas_Cook_Group"
+    },
+    {
+     "text": "約15万人の英国人客の帰国を政府が支援。最初の5日で7万6,000人が帰国",
+     "src": "https://www.nbc24.com/news/nation-world/thomas-cook-repatriation-ramps-up-as-dispute-erupts-over-pay"
+    },
+    {
+     "text": "ブランドは復星が1,100万ポンドで取得",
+     "src": "https://www.bbc.com/news/business-50267453"
+    }
+   ],
+   "lessons": [
+    "大きな債務を抱えたままだと、小さな資金不足が致命傷になる。",
+    "顧客保護制度がなければ、被害はさらに大きかった。"
+   ],
+   "questions": [
+    "御社の資金繰りは、季節要因の落ち込みを乗り越えられる余力があるか。"
+   ],
+   "patterns": [
+    "過大投資・過剰拡大"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/Thomas_Cook_Group",
+    "https://www.cnbc.com/2019/09/23/rip-thomas-cook-holiday-dreams-washed-away-by-tide-of-debt.html",
+    "https://www.bbc.com/news/business-50267453"
+   ],
+   "conflict": "負債額は17億ポンド（約19億ユーロ）とも21億ドルとも報じられる。債務の主な理由は検索では確認していない（この項の見立ては一般論に近いので注意）。ブランド取得額11百万ポンドはWikipedia引用のBBC報道による。"
+  },
+  {
+   "id": "eu14",
+   "company": "クレディ・スイス",
+   "company_en": "Credit Suisse",
+   "country": "スイス",
+   "region": "欧州",
+   "industry": "銀行",
+   "type": "failure",
+   "period": "2021〜2023",
+   "year": 2023,
+   "title": "167年の大手銀行が、不祥事の連続で信頼を失い買収される",
+   "before": "1856年創業のスイスの大手銀行で、世界的な金融機関の一つだった。",
+   "trigger": "2021年にアルケゴス・キャピタルの破綻（投資銀行部門の損失が50.24億スイスフラン）とグリーンシル・キャピタルの破綻（100億米ドルの資金が凍結）が重なり、2023年3月の米銀行破綻で信用不安が強まった。",
+   "moves": [
+    "2023年3月19日にUBSが全額株式交換で約30億スイスフランで買収すると発表した。",
+    "スイス国立銀行がUBSへ1,000億スイスフラン超の流動性を供給し、政府は最大90億スイスフランの損失保証を付けた。"
+   ],
+   "after": "銀行として消滅しUBSに統合された。約160億スイスフラン（約170億米ドル）の追加Tier1債が全額評価減された。",
+   "numbers": [
+    {
+     "text": "UBSは約30億スイスフランでの買収に合意（2023年3月19日）。SNBは1,000億スイスフラン超の流動性、政府は最大90億スイスフランの損失保証",
+     "src": "https://www.fe.training/free-resources/ma/ubs-announces-takeover-of-credit-suisse/"
+    },
+    {
+     "text": "2021年上期の投資銀行部門のアルケゴス関連損失は5,024百万スイスフラン",
+     "src": "https://en.wikipedia.org/wiki/Archegos_Capital_Management"
+    }
+   ],
+   "lessons": [
+    "リスク管理の失敗が繰り返されると、ブランドの信頼を失い、預金流出は短期間で進む。",
+    "単独の事故より、事故が続いて「体質」と見なされることが致命傷になった。"
+   ],
+   "questions": [
+    "御社で同種の事故が繰り返されたとき、原因を構造として直す仕組みはあるか。"
+   ],
+   "patterns": [
+    "不祥事・ガバナンス不全",
+    "過大投資・過剰拡大"
+   ],
+   "check": "search",
+   "src": [
+    "https://www.fe.training/free-resources/ma/ubs-announces-takeover-of-credit-suisse/",
+    "https://en.wikipedia.org/wiki/Acquisition_of_Credit_Suisse_by_UBS",
+    "https://en.wikipedia.org/wiki/Credit_Suisse"
+   ],
+   "conflict": "アルケゴスの損失は報道で47億・55億米ドル、または50.24億フランなど幅がある。預金流出額は出典に数字がなく記載していない。"
+  },
+  {
+   "id": "eu15",
+   "company": "スポティファイ",
+   "company_en": "Spotify",
+   "country": "スウェーデン",
+   "region": "欧州",
+   "industry": "音楽配信",
+   "type": "hit",
+   "period": "2006〜",
+   "year": 2008,
+   "title": "海賊版に対抗する「無料＋有料」の合法ストリーミング",
+   "before": "音楽は違法ダウンロードが広がり、業界は売上減に悩んでいた。",
+   "trigger": "2006年にストックホルムでダニエル・エクとマーティン・ロレンツォンが創業し、合法的な代替として設計した。",
+   "moves": [
+    "2008年10月に欧州でサービスを開始し、2011年に米国へ展開した。",
+    "広告付きの無料版で入り口を広げ、有料版（広告なし・オフライン再生）へ移行させるフリーミアムを採った。"
+   ],
+   "after": "2026年9月時点で月間利用者7億8,800万人、有料会員3億600万人、無料利用者4億9,900万人。",
+   "numbers": [
+    {
+     "text": "2026年9月時点：月間利用者788百万人、有料306百万人、無料499百万人",
+     "src": "https://en.wikipedia.org/wiki/Spotify"
+    }
+   ],
+   "lessons": [
+    "違法利用に対し、取り締まりよりも使いやすい合法の代替を出して勝った。",
+    "無料を入り口に、有料へ移す設計が規模を支える。"
+   ],
+   "questions": [
+    "御社の市場の「違法・グレーな代替」を、正規のサービスで置き換えられないか。"
+   ],
+   "patterns": [
+    "ビジネスモデル転換（売り切り→継続課金など）",
+    "デジタル化・プラットフォーム化"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/Spotify"
+   ],
+   "conflict": "2025年末の会員数（2.9億人など）は二次ブログの数字しかなく、採っていない。"
+  },
+  {
+   "id": "eu16",
+   "company": "ネスプレッソ",
+   "company_en": "Nespresso (Nestlé)",
+   "country": "スイス",
+   "region": "欧州",
+   "industry": "食品・飲料",
+   "type": "hit",
+   "period": "1986〜1990年代",
+   "year": 1988,
+   "title": "事務所向けで売れなかったカプセル式を、家庭の会員制へ転換する",
+   "before": "エリック・ファーブルが1976年にカプセル式の特許を出願し、ネスレが1986年にNespresso SAを作ったが、事務所・飲食店向けで売上は伸びなかった。",
+   "trigger": "販売の不振が続いた。",
+   "moves": [
+    "1988年にジャン＝ポール・ガイヤールが経営を引き継ぎ、家庭向けのプレミアムな商品に位置づけを変えた。",
+    "機械の価格を下げ、カプセルで稼ぐ形にした。会員制クラブを作り、顧客の情報を直接つかんだ（開始時期は出典により1988〜89年）。"
+   ],
+   "after": "2011年には年間売上が30億スイスフラン超になった。",
+   "numbers": [
+    {
+     "text": "2011年の年間売上は30億スイスフラン超（2025年は64.81億フランとの報告もあるが低品質の出典）",
+     "src": "https://en.wikipedia.org/wiki/Nespresso"
+    }
+   ],
+   "lessons": [
+    "同じ商品でも、顧客と売り方（誰に・どこで・いくらで）を変えると市場が変わる。",
+    "機械を安く、消耗品で稼ぐ形は、会員データと結びつけて強くなった。"
+   ],
+   "questions": [
+    "御社の製品は、いまの顧客層が最適か。別の使い手がいないか。"
+   ],
+   "patterns": [
+    "顧客の再発見",
+    "ビジネスモデル転換（売り切り→継続課金など）"
+   ],
+   "check": "search",
+   "src": [
+    "https://en.wikipedia.org/wiki/Nespresso",
+    "https://perfectdailygrind.com/2020/08/a-brief-history-of-coffee-pods-nespresso-keurig-capsules/"
+   ],
+   "conflict": "会員制クラブの開始年は出典で1988年と1989年に分かれる。ガイヤールの手の内訳は二次情報。"
+  },
+  {
+   "id": "eu17",
+   "company": "スウォッチ",
+   "company_en": "Swatch",
+   "country": "スイス",
+   "region": "欧州",
+   "industry": "時計",
+   "type": "hit",
+   "period": "1970年代〜1983",
+   "year": 1983,
+   "title": "クォーツ危機の中、安価な樹脂製の腕時計で反撃する",
+   "before": "スイスの時計産業は伝統的な機械式に注力し、1970〜80年代に日本勢の安価なクォーツ式に押されて大きく縮んだ（クォーツ危機）。",
+   "trigger": "スイスの銀行が経営コンサルタントのニコラス・ハイエックに状況の分析を依頼した。",
+   "moves": [
+    "安価な第2の時計として樹脂製のSwatchを開発した。",
+    "1983年3月1日にチューリッヒで12モデルの最初のコレクションを39.90〜49.90スイスフランの価格で発売した。"
+   ],
+   "after": "Swatchの成功が、スイス時計産業の立て直しに寄与したとされる。",
+   "numbers": [
+    {
+     "text": "1983年3月1日に12モデルを発売。当初の価格は39.90〜49.90スイスフラン",
+     "src": "https://en.wikipedia.org/wiki/Swatch"
+    },
+    {
+     "text": "クォーツ危機でスイスでは約6万人の雇用が失われたとの推計がある",
+     "src": "https://www.montredo.com/the-quartz-crisis-the-almost-downfall-of-the-mechanical-watch/"
+    }
+   ],
+   "lessons": [
+    "高級品が壊滅した市場でも、安価・ファッション性という別の価値で入り口を作れた。",
+    "技術（クォーツ）をあえて安価品に使い、機械式の高級品は別に守る二段構えになった。"
+   ],
+   "questions": [
+    "御社が「高級・本格」にこだわって捨てているセグメントはないか。"
+   ],
+   "patterns": [
+    "顧客の再発見",
+    "コア技術の転用"
+   ],
+   "check": "page",
+   "src": [
+    "https://en.wikipedia.org/wiki/Swatch",
+    "https://en.wikipedia.org/wiki/Quartz_crisis"
+   ],
+   "conflict": "雇用の減少は6万人（推計）。90,000→28,000人などの数字は今回の検索で出典を確認できず採っていない。"
+  },
+  {
+   "id": "eu18",
+   "company": "ノボ ノルディスク",
+   "company_en": "Novo Nordisk",
+   "country": "デンマーク",
+   "region": "欧州",
+   "industry": "製薬",
+   "type": "hit",
+   "period": "2021〜2026",
+   "year": 2023,
+   "title": "糖尿病薬の会社が、肥満症薬で時価総額を急拡大し、競争で失速する",
+   "before": "インスリンなど糖尿病治療薬を主力とする製薬会社だった。",
+   "trigger": "GLP-1系の薬（セマグルチド）が、肥満症の治療薬として世界的に需要を集めた（OzempicとWegovy）。",
+   "moves": [
+    "糖尿病薬Ozempicと肥満症薬Wegovyを展開した。",
+    "2026年1月5日に米国で経口のWegovy錠を発売した。"
+   ],
+   "after": "2023年に売上は31%増の2,323億デンマーククローネになり、時価総額は約5,060億米ドルまで膨らんだ。のちにイーライリリーに差をつけられ、2026年12月時点の時価総額は約1,807億米ドル。",
+   "numbers": [
+    {
+     "text": "2023年の売上は前年比31%増の2,323億クローネ（337億米ドル）、時価総額は約5,060億米ドル",
+     "src": "https://benzinga.com/general/biotech/24/01/36862998/novo-nordisk-skyrockets-to-506b-valuation-driven-by-miracle-drugs-ozempic-wegovy"
+    },
+    {
+     "text": "2026年12月時点の時価総額はリリー約1.255兆米ドル、ノボ約1,807億米ドル",
+     "src": "https://www.globenewswire.com/news-release/2026/12/16/3422781/0/en/top-pharma-by-market-cap-eli-lilly-s-usd-1-255-trillion-lead-anchors-a-pharmaceutical-market-heading-to-usd-3-42-trillion-by-2036.html"
+    }
+   ],
+   "lessons": [
+    "新市場を創った商品でも、競合の追随で優位は短期間で縮みうる。",
+    "ヒット後の次の手（剤型・供給能力）が成否を分ける。"
+   ],
+   "questions": [
+    "御社のヒット商品の優位は、競合が追いついたあと何で守るのか。"
+   ],
+   "patterns": [
+    "本業の再定義",
+    "コア技術の転用"
+   ],
+   "check": "search",
+   "src": [
+    "https://benzinga.com/general/biotech/24/01/36862998/novo-nordisk-skyrockets-to-506b-valuation-driven-by-miracle-drugs-ozempic-wegovy",
+    "https://www.biopharmadive.com/news/lilly-novo-earnings-2q-2026-wegovy-pill-foundayo-obesity/827027/",
+    "https://en.wikipedia.org/wiki/Novo_Nordisk"
+   ],
+   "conflict": "Wegovyの2021年発売は今回の検索で確認できていない。時価総額の数字は報道・プレスリリースで時点が異なる。"
+  }
+ ]
+}
