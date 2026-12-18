@@ -2356,14 +2356,19 @@
     const [sig, setAll] = useFoldSig();
     const N = SW_DATA.plan_tc || null;
     const [mon, setMon] = useState("all");
+    const [cat, setCat] = useState("all");
+    const [q, setQ] = useState("");
     const [tc, putTc] = useTc();
     if (!ORG || !N) return <div><Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("台本のデータがありません。", "No script data.")} /></div>;
     const CAT = Object.fromEntries(N.cats);
     const TH = Object.fromEntries(N.themes.map((t) => [t.id, t]));
     const order = []; Object.entries(N.starter).forEach(([m, ids]) => ids.forEach((id, i) => order.push([id, m, i + 1])));
     const byId = Object.fromEntries(ORG.themes.map((t) => [t.id, t]));
-    const rows = order.filter(([id, m]) => byId[id] && (mon === "all" || m === mon)).map(([id, m, i]) => ({ t: byId[id], m, i }));
-    const extra = ORG.themes.filter((t) => !order.some(([id]) => id === t.id));
+    const qq = q.trim().toLowerCase();
+    const hit = (t) => (cat === "all" || (TH[t.id] || {}).cat === cat) && (!qq || [t.q, t.title_ja, t.title_en, t.answer].join(" ").toLowerCase().includes(qq));
+    // 1月・2月の案は発信プランの順、そのほかの候補は分野ごとに id 順
+    const rows = order.filter(([id, m]) => byId[id] && (mon === "all" || m === mon) && hit(byId[id])).map(([id, m, i]) => ({ t: byId[id], m, i }));
+    const extra = mon === "all" || mon === "rest" ? ORG.themes.filter((t) => !order.some(([id]) => id === t.id) && hit(t)) : [];
     const allF = ORG.themes.flatMap((t) => orgFacts(t));
     const okN = allF.filter((f) => f.verified || checked[f.key]).length;
     const mLabel = (m) => tx(`${Number(m.slice(5, 7))}月`, MONTH_EN[Number(m.slice(5, 7)) - 1]);
@@ -2435,16 +2440,23 @@
         <Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("発信プランの最初のテーマについて、出典を集めて事実を照合し、30〜60秒の日本語・英語の台本を下書きしたものです。原文で確かめていない事実が残る行には「要原文確認」と出ます。公開の前に、事実確認の関門を通してください。", "Sourced facts and 30–60 second Japanese and English script drafts for the first themes in the publishing plan. Lines resting on facts not yet checked in the original are flagged. Pass the fact-check gate before publishing.")} right={<span className="sw-sm">{tx(`${ORG.as_of} 時点`, `As of ${ORG.as_of}`)}</span>} />
         <TcJaOnly />
         <div className="sw-g sw-g4">
-          <div className="sw-card"><div className="sw-sm">{tx("下書きがある題材", "Themes drafted")}</div><div className="sw-big">{ORG.themes.length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {order.length}</small></div></div>
+          <div className="sw-card"><div className="sw-sm">{tx("下書きがある題材", "Themes drafted")}</div><div className="sw-big">{ORG.themes.length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {N.themes.length}</small></div><div className="sw-sm">{tx(`1〜2月の案 ${order.filter(([id]) => byId[id]).length} / ${order.length}`, `Jan–Feb picks ${order.filter(([id]) => byId[id]).length} / ${order.length}`)}</div></div>
           <div className="sw-card"><div className="sw-sm">{tx("事実", "Facts")}</div><div className="sw-big">{allF.length}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("件", "")}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("原文で確認した事実", "Checked in the original")}</div><div className="sw-big" style={{ color: "var(--ok)" }}>{okN}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {allF.length}</small></div><div className="sw-bar" style={{ marginTop: 8 }}><i style={{ width: `${allF.length ? okN / allF.length * 100 : 0}%` }} /></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("公開できる状態の題材", "Themes ready to publish")}</div><div className="sw-big">{ORG.themes.filter((t) => { const fs = orgFacts(t); const pr = tc["pre:" + t.id] || {}; const its = ORG_PRE.filter((x) => !x.alc || (TH[t.id] || {}).alc); return fs.every((f) => f.verified || checked[f.key]) && its.every((x) => pr[x.k]); }).length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {ORG.themes.length}</small></div><div className="sw-sm">{tx(`台本 ${ORG.themes.length * 2}本（日・英）`, `${ORG.themes.length * 2} scripts (JA + EN)`)}</div></div>
         </div>
         <div className="sw-note warn sw-sec">{ORG.note}　<button type="button" className="sw-mu-go" onClick={() => go("gate")}>{tx("事実確認の関門", "Fact-check gate")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プラン", "Publishing plan")} →</button></div>
-        <div className="sw-epd-bar"><Seg value={mon} onChange={setMon} options={[["all", tx("すべて", "All")]].concat(Object.keys(N.starter).map((m) => [m, tx(`${mLabel(m)}の案`, mLabel(m))]))} /><FoldAll onSet={setAll} /></div>
+        <div className="sw-epd-bar"><Seg value={mon} onChange={setMon} options={[["all", tx("すべて", "All")]].concat(Object.keys(N.starter).map((m) => [m, tx(`${mLabel(m)}の案`, mLabel(m))])).concat([["rest", tx("そのほかの候補", "Other candidates")]])} /><FoldAll onSet={setAll} /></div>
+        <div className="sw-chips" style={{ marginBottom: 10, alignItems: "center" }}>
+          <button type="button" className={"sw-pt-cat" + (cat === "all" ? " on" : "")} onClick={() => setCat("all")}>{tx("全分野", "All")}</button>
+          {N.cats.map(([k, l]) => <button key={k} type="button" className={"sw-pt-cat" + (cat === k ? " on" : "")} onClick={() => setCat(k)}>{l} {ORG.themes.filter((t) => (TH[t.id] || {}).cat === k).length}</button>)}
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tx("題材を探す", "Search themes")} aria-label={tx("題材を探す", "Search themes")} style={{ border: "1.5px solid var(--line)", borderRadius: 99, padding: "4px 12px", font: "inherit", fontSize: 13, minWidth: 0, flex: "1 1 160px", maxWidth: 260 }} />
+        </div>
         <FoldSig.Provider value={sig}>
-          {rows.map(card)}
-          {mon === "all" && extra.length ? extra.map((t) => card({ t, m: "", i: 0 })) : null}
+          {mon !== "rest" ? rows.map(card) : null}
+          {extra.length ? <div className="sw-sub-h" style={{ marginTop: 14 }}>{tx(`そのほかの候補（${extra.length}件）`, `Other candidates (${extra.length})`)}</div> : null}
+          {extra.map((t) => card({ t, m: "", i: 0 }))}
+          {!rows.length && !extra.length ? <p className="sw-sm">{tx("当てはまる題材がありません。", "No themes match.")}</p> : null}
         </FoldSig.Provider>
       </div>
     );

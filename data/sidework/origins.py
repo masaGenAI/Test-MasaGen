@@ -59,6 +59,8 @@ def merge(res_path, ver_path, today):
     for r in res:
         v = ver.get(r["id"]) or {}
         t = {k: r.get(k) for k in ("id", "q", "title_ja", "title_en", "answer") if r.get(k) is not None}
+        if r.get("ep_ref"):
+            t["ep_ref"] = r["ep_ref"]
         if r.get("ep"):
             t["ep"] = r["ep"]
         else:
@@ -102,6 +104,9 @@ def merge(res_path, ver_path, today):
 
 
 RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
+# Shift_JIS（cp932）に無いが、日本語の人名・地名で正しく使う漢字。足すときは用例を書く
+#   凞：平岡凞（野球を広めた鉄道技師）／鷗：武野紹鷗（茶人）／玠：王玠（868年の『金剛般若経』を作らせた人）
+JP_EXTRA = set("凞鷗玠")
 
 
 def apply_alt(f, x, today):
@@ -202,6 +207,8 @@ def check(doc, data):
         need(w in plan and plan.get(w, {}).get("q") == t.get("q"), f"{w}: 発信プランの題材に無い、または問いが違う")
         for k in ("title_ja", "title_en", "answer"):
             need(s_(t.get(k)), f"{w}: {k}")
+        if t.get("ep_ref"):
+            need(t["ep_ref"] in eps, f"{w}: 元の企画 {t['ep_ref']} が企画帳に無い")
         if t.get("ep"):
             need(t["ep"] in eps, f"{w}: 企画 {t['ep']} が企画帳に無い")
             need("facts" not in t, f"{w}: ep がある題材は facts を持たない")
@@ -244,7 +251,8 @@ def check(doc, data):
                 f["v"]["quote"] = []
             if isinstance(f.get("also"), dict):
                 f["also"]["quote"] = []
-        oc = odd_chars(json.dumps(bare, ensure_ascii=False))
+        # 人名などで正しく使う、Shift_JIS に無い日本の漢字は通す（簡体字の混入とは別）
+        oc = [c for c in odd_chars(json.dumps(bare, ensure_ascii=False)) if c not in JP_EXTRA]
         need(not oc, f"{w}: 簡体字・キリル文字 {''.join(sorted(set(oc)))}")
         need("確認済み" not in txt, f"{w}: 「確認済み」と書かない")
     return errs
@@ -257,6 +265,7 @@ def main():
     ap.add_argument("--upgrade")
     ap.add_argument("--ver")
     ap.add_argument("--date", default="2026-12-18")
+    ap.add_argument("--ep-ref", help="--merge と一緒に：<題材>=<企画>,… の形で、元の企画へのリンクを付ける")
     ap.add_argument("--file")
     a = ap.parse_args()
     global FILE
@@ -264,6 +273,14 @@ def main():
         FILE = a.file
     if a.merge:
         merge(a.merge, a.ver, a.date)
+        if a.ep_ref:
+            doc = load_file()
+            refs = dict(x.split("=", 1) for x in a.ep_ref.split(",") if "=" in x)
+            for t in doc["themes"]:
+                if t["id"] in refs:
+                    t["ep_ref"] = refs[t["id"]]
+            with open(FILE, "w", encoding="utf-8") as f:
+                json.dump(doc, f, ensure_ascii=False, indent=1)
         return
     if a.upgrade:
         upgrade(a.upgrade, a.date)
