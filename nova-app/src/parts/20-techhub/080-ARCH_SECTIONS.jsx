@@ -502,6 +502,7 @@ const TABS = [
   { id: "fs_refresh", k: "tab_fs_refresh" },
   { id: "fs_collection", k: "tab_fs_collection" },
   { id: "aidd", k: "tab_aidd" },
+  { id: "devbasics", k: "tab_devbasics" },
   { id: "aitools", k: "tab_aitools" },
   { id: "aiagents", k: "tab_aiagents" },
   { id: "airelated", k: "tab_airelated" },

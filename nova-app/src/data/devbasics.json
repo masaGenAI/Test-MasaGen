@@ -1,0 +1,2075 @@
+{
+ "asof": "2026-12-21",
+ "stages": [
+  {
+   "st": 1,
+   "name": "道具をそろえる",
+   "nameEn": "Set up your tools",
+   "sub": "ターミナル・Node.js・npm・Python・エディタ",
+   "subEn": "Terminal, Node.js, npm, Python, editor"
+  },
+  {
+   "st": 2,
+   "name": "書いて動かす",
+   "nameEn": "Write and run",
+   "sub": "localhost・フロント/バック・React・ビルド",
+   "subEn": "localhost, front/back end, React, build"
+  },
+  {
+   "st": 3,
+   "name": "保存して共有",
+   "nameEn": "Save and share",
+   "sub": "Git・ブランチ・コミット・PR・GitHub",
+   "subEn": "Git, branches, commits, PRs, GitHub"
+  },
+  {
+   "st": 4,
+   "name": "公開する",
+   "nameEn": "Publish",
+   "sub": "デプロイ・ホスティング・CI/CD・DNS・HTTPS",
+   "subEn": "Deploy, hosting, CI/CD, DNS, HTTPS"
+  },
+  {
+   "st": 5,
+   "name": "つなぐ",
+   "nameEn": "Connect",
+   "sub": "API・REST・JSON・SDK・APIキー・環境変数",
+   "subEn": "API, REST, JSON, SDK, API keys, env vars"
+  },
+  {
+   "st": 6,
+   "name": "守る・直す",
+   "nameEn": "Protect and fix",
+   "sub": "認証/認可・OAuth・ログ・テスト・エラー",
+   "subEn": "Auth, OAuth, logs, tests, errors"
+  }
+ ],
+ "terms": [
+  {
+   "id": "terminal",
+   "st": 1,
+   "t": "ターミナル・CLI",
+   "en": "Terminal & CLI",
+   "one": "文字で命令を打ってパソコンを動かす画面と、その操作のしかた（CLI）。",
+   "oneEn": "A window where you control the computer by typing commands. That style of use is called a CLI.",
+   "ana": "ボタンを押す代わりに、注文を紙に書いて厨房の窓口に渡すようなもの。",
+   "anaEn": "Instead of pressing buttons, you hand a written order through the kitchen window.",
+   "nova": "nova-app フォルダで npm run dev や npm run build を打つ。よく使う命令は CLAUDE.md に一覧がある。",
+   "novaEn": "You run npm run dev or npm run build inside the nova-app folder. CLAUDE.md lists the common commands.",
+   "arch": "AI エージェントはターミナルで命令を実行できる。客先では、実行を許す命令、人の承認が要る命令、記録の残し方を先に決める。",
+   "archEn": "AI agents can run terminal commands. With clients, decide first which are allowed, which need human approval, and how to log them.",
+   "trip": "Windows の cmd では ls が動かない（dir を使う）。rm で消したファイルはごみ箱に残らない。",
+   "tripEn": "ls fails in Windows cmd (use dir). Files removed with rm do not go to the recycle bin.",
+   "rel": [
+    "shell",
+    "path",
+    "npm"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line"
+   ],
+   "check": "page",
+   "cmd": "cd nova-app && npm run build"
+  },
+  {
+   "id": "shell",
+   "st": 1,
+   "t": "シェル",
+   "en": "Shell",
+   "one": "打った命令を読み取って実行するプログラム。bash や PowerShell など。",
+   "oneEn": "The program that reads your commands and runs them, such as bash or PowerShell.",
+   "ana": "ターミナルが受付の窓口なら、シェルは注文を聞いて手配する係の人。",
+   "anaEn": "If the terminal is the counter window, the shell is the clerk who takes the order and arranges it.",
+   "nova": "deploy-private.yml の run: と、govdojo-maintenance の fetch.sh（#!/bin/sh）がシェルの書き方。",
+   "novaEn": "The run: steps in deploy-private.yml and fetch.sh (#!/bin/sh) in govdojo-maintenance are shell scripts.",
+   "arch": "手順書や自動化は、どのシェルで動かすかで書き方が変わる。客先の PC（Windows）とサーバー（Linux）の違いを確かめ、対象を明記する。",
+   "archEn": "Scripts and runbooks differ by shell. Check the client's PCs (Windows) against the servers (Linux) and state which one you target.",
+   "trip": "ネットの命令をそのまま貼って失敗する。bash 向けと PowerShell 向けは書き方が違う。",
+   "tripEn": "A command copied from the web fails because it was written for bash, not PowerShell, or the reverse.",
+   "rel": [
+    "terminal",
+    "path",
+    "envvar"
+   ],
+   "quiz": [
+    "git",
+    "containers"
+   ],
+   "see": [],
+   "src": [
+    "https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line",
+    "https://docs.npmjs.com/cli/v11/commands/npm-run"
+   ],
+   "check": "page",
+   "cmd": "echo $PATH"
+  },
+  {
+   "id": "path",
+   "st": 1,
+   "t": "PATH（パス）",
+   "en": "PATH",
+   "one": "命令の名前を打ったとき、本体を探しに行くフォルダの一覧。",
+   "oneEn": "The list of folders searched to find a program when you type its name.",
+   "ana": "会社の内線表。表に載っている部署なら、名前を言うだけで取り次いでもらえる。",
+   "anaEn": "Like an office directory: if a team is listed, saying its name is enough to reach it.",
+   "nova": "PATH を自分で設定する箇所はない。dev の中身が vite だけで動くのは、npm run が node_modules/.bin を PATH に足すから。",
+   "novaEn": "The project sets no PATH itself. The dev script can just say vite because npm run adds node_modules/.bin to PATH.",
+   "arch": "道具の導入で PATH の変更や管理者権限が要ることがある。客先では誰が設定するか、全員の PC で同じにする方法を情報システム部門と確かめる。",
+   "archEn": "Installing tools may need PATH changes or admin rights. Ask IT who sets this up and how to keep every PC the same.",
+   "trip": "入れたのに「command not found」。PATH に無いか、古いターミナルを開いたままのことがある。",
+   "tripEn": "'command not found' after installing: the folder is not in PATH, or an old terminal is still open.",
+   "rel": [
+    "shell",
+    "terminal",
+    "envvar"
+   ],
+   "quiz": [],
+   "see": [],
+   "src": [
+    "https://www.gnu.org/software/bash/manual/html_node/Command-Search-and-Execution.html",
+    "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables",
+    "https://docs.npmjs.com/cli/v11/commands/npm-run"
+   ],
+   "check": "page",
+   "cmd": "echo $PATH（PowerShell は $Env:PATH）"
+  },
+  {
+   "id": "nodejs",
+   "st": 1,
+   "t": "Node.js",
+   "en": "Node.js",
+   "one": "ブラウザの外で JavaScript を動かすための実行環境。",
+   "oneEn": "A runtime that lets JavaScript run outside the browser.",
+   "ana": "ブラウザの中で働いていた JavaScript に、パソコンやサーバーという別の職場を用意するもの。",
+   "anaEn": "It gives JavaScript, once a browser-only worker, a second workplace on your PC or a server.",
+   "nova": "nova-src.mjs、ビルド、smoke.mjs は Node.js で動く。deploy-private.yml は版 20（サポート終了済み）を指定している。",
+   "novaEn": "nova-src.mjs, the build and smoke.mjs run on Node.js. deploy-private.yml pins version 20, which is past end of life.",
+   "arch": "本番では LTS（長期サポート版）を使うよう提案する。客先で使っている版と、サポート終了の時期、上げる担当者を確かめる。",
+   "archEn": "Recommend LTS (long-term support) releases for production. Check the client's version, its end date and who upgrades it.",
+   "trip": "「node が見つからない」は未導入か PATH の問題。版が違うと動かないこともある。",
+   "tripEn": "'node not found' means it is missing or not in PATH. A different version can also break things.",
+   "rel": [
+    "npm",
+    "path",
+    "backend"
+   ],
+   "quiz": [
+    "tsjs"
+   ],
+   "see": [],
+   "src": [
+    "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "https://nodejs.org/en/about/previous-releases"
+   ],
+   "check": "page",
+   "cmd": "node -v"
+  },
+  {
+   "id": "npm",
+   "st": 1,
+   "t": "npm と package.json",
+   "en": "npm & package.json",
+   "one": "npm は部品（パッケージ）を入れる道具。package.json はその注文書。",
+   "oneEn": "npm installs packages (reusable code). package.json is the project's order sheet.",
+   "ana": "package.json は料理の材料表と作り方のメモ。npm はそれを見て材料を仕入れる係。",
+   "anaEn": "package.json is the ingredient list and recipe notes; npm is the buyer who fetches them.",
+   "nova": "nova-app/package.json に react や vite などの部品と、dev・build・validate の命令が書いてある。",
+   "novaEn": "nova-app/package.json lists packages such as react and vite, plus the dev, build and validate scripts.",
+   "arch": "外部の部品を使うことは、他人のコードを取り込むこと。追加の承認ルール、ライセンス、脆弱性の確認を誰が担うかを決める。",
+   "archEn": "Adding a package means taking in other people's code. Decide who approves it and who checks licences and vulnerabilities.",
+   "trip": "package.json の無いフォルダで npm run すると失敗する。まず nova-app に移動する。",
+   "tripEn": "npm run fails in a folder without package.json. Move into nova-app first.",
+   "rel": [
+    "nodejs",
+    "lockfile",
+    "library"
+   ],
+   "quiz": [
+    "tsjs",
+    "containers"
+   ],
+   "see": [],
+   "src": [
+    "https://docs.npmjs.com/about-npm",
+    "https://docs.npmjs.com/cli/v11/configuring-npm/package-json"
+   ],
+   "check": "page",
+   "cmd": "npm install"
+  },
+  {
+   "id": "lockfile",
+   "st": 1,
+   "t": "lock ファイル",
+   "en": "Lock file",
+   "one": "実際に入れた部品の版を、すべて記録するファイル。",
+   "oneEn": "A file that records the exact version of every package installed.",
+   "ana": "材料表が「小麦粉」なら、lock ファイルは買った銘柄と製造番号まで残すレシート。",
+   "anaEn": "If the ingredient list says 'flour', the lock file is the receipt with the exact brand and batch.",
+   "nova": "nova-app/package-lock.json がこれ。deploy-private.yml は npm ci で、この記録どおりに部品を入れる。",
+   "novaEn": "This is nova-app/package-lock.json. deploy-private.yml uses npm ci to install exactly what it records.",
+   "arch": "「自分の PC では動く」を防ぐため、lock ファイルを Git に入れ、自動処理では npm ci を使うよう提案する。差分で部品の変化も追える。",
+   "archEn": "To avoid 'works on my machine', commit the lock file and use npm ci in pipelines. Diffs also show package changes.",
+   "trip": "package.json と lock の中身がずれると npm ci はエラーで止まる。npm install で直してコミットする。",
+   "tripEn": "npm ci stops if package.json and the lock file disagree. Fix with npm install, then commit.",
+   "rel": [
+    "npm",
+    "cicd",
+    "semver"
+   ],
+   "quiz": [
+    "containers",
+    "python"
+   ],
+   "see": [],
+   "src": [
+    "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json",
+    "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+   ],
+   "check": "page",
+   "cmd": "npm ci"
+  },
+  {
+   "id": "python",
+   "st": 1,
+   "t": "Python と pip",
+   "en": "Python & pip",
+   "one": "Python は読みやすい言語。pip はその追加部品を入れる道具。",
+   "oneEn": "Python is a readable programming language. pip installs add-on packages for it.",
+   "ana": "Python が台所なら、pip は必要な調理器具を取り寄せる通販の窓口。",
+   "anaEn": "If Python is the kitchen, pip is the mail-order desk for extra tools.",
+   "nova": "data/ や .claude/skills/ の道具の多くが Python。PDF を扱うときは pip で PyMuPDF をその都度入れる。",
+   "novaEn": "Many tools in data/ and .claude/skills/ are Python. PyMuPDF is installed with pip when a PDF task needs it.",
+   "arch": "AI の試作は Python が使われることが多い。客先では使える版、部品の取得元（PyPI か社内の置き場か）、持ち込みの承認を確かめる。",
+   "archEn": "AI prototypes often use Python. Check allowed versions, where packages come from (PyPI or internal) and who approves them.",
+   "trip": "入れたのに import できない。別の Python の pip を使っていることがある。python -m pip なら防げる。",
+   "tripEn": "Import fails after install: pip belonged to another Python. Use python -m pip.",
+   "rel": [
+    "venv",
+    "library",
+    "path"
+   ],
+   "quiz": [
+    "python",
+    "progbasics"
+   ],
+   "see": [],
+   "src": [
+    "https://docs.python.org/3/installing/index.html",
+    "https://docs.python.org/3/tutorial/venv.html"
+   ],
+   "check": "page",
+   "cmd": "python -m pip install pymupdf"
+  },
+  {
+   "id": "venv",
+   "st": 1,
+   "t": "仮想環境（venv）",
+   "en": "Virtual environment (venv)",
+   "one": "プロジェクトごとに、Python の部品を分けて置く専用の場所。",
+   "oneEn": "A separate place for each project's Python packages.",
+   "ana": "仕事ごとに別の道具箱を持つこと。ある箱の道具を替えても、他の箱は変わらない。",
+   "anaEn": "A separate toolbox for each job: changing a tool in one box leaves the others alone.",
+   "nova": "Project Nova では使っていない（.gitignore に .venv/ の行はある）。案件ごとに部品の版が違うときに出会う。",
+   "novaEn": "Project Nova does not use it, though .gitignore lists .venv/. You will need it when projects require different versions.",
+   "arch": "複数の AI 試作が同じ PC で壊し合わないよう、案件ごとの venv と requirements.txt（部品の一覧）を引き継ぎ物に含める。",
+   "archEn": "Keep AI prototypes from breaking each other: one venv per project, and include requirements.txt in the handover.",
+   "trip": "有効化を忘れると別の場所に入る。フォルダごと移すと壊れるので作り直す。",
+   "tripEn": "Skip activation and packages go elsewhere. Moving the folder breaks it, so recreate it.",
+   "rel": [
+    "python",
+    "path",
+    "gitignore"
+   ],
+   "quiz": [
+    "python"
+   ],
+   "see": [],
+   "src": [
+    "https://docs.python.org/3/library/venv.html",
+    "https://docs.python.org/3/tutorial/venv.html"
+   ],
+   "check": "page",
+   "cmd": "python -m venv .venv && source .venv/bin/activate"
+  },
+  {
+   "id": "editor",
+   "st": 1,
+   "t": "エディタ・IDE",
+   "en": "Editor & IDE",
+   "one": "エディタはコードを書く道具。IDE は実行や不具合調べもまとめた道具。",
+   "oneEn": "An editor is for writing code. An IDE also bundles building and debugging tools.",
+   "ana": "エディタは書きやすいノート。IDE は机・工具・検査台がそろった作業場。",
+   "anaEn": "An editor is a good notebook; an IDE is a workshop with a bench, tools and a test stand.",
+   "nova": "特定のエディタは指定していない（.vscode 設定は無い）。原稿の写し ProjectNova.jsx は約100MBで、丸ごと開かない。",
+   "novaEn": "No editor is required (there are no .vscode settings). The ProjectNova.jsx working copy is about 100 MB; do not open it whole.",
+   "arch": "AI 機能つきのエディタは、ファイルを書き換え命令も実行できる。客先では、コードの送り先、使える範囲、差分を人が確認する手順を確かめる。",
+   "archEn": "AI-enabled editors can edit files and run commands. Check where code is sent, what is allowed, and who reviews the changes.",
+   "trip": "知らないフォルダをすぐ「信頼」しない。中の設定やコードが動くことがある。",
+   "tripEn": "Do not trust an unknown folder right away: its code may then be run. Review it first.",
+   "rel": [
+    "extension",
+    "terminal",
+    "debug"
+   ],
+   "quiz": [],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://code.visualstudio.com/docs/getstarted/getting-started",
+    "https://code.visualstudio.com/docs/supporting/faq",
+    "https://developer.mozilla.org/en-US/docs/Glossary/IDE"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "extension",
+   "st": 1,
+   "t": "拡張機能",
+   "en": "Extensions",
+   "one": "エディタやブラウザに、あとから機能を足す追加部品。",
+   "oneEn": "Add-ons that give an editor or browser new features.",
+   "ana": "スマホに入れるアプリのようなもの。便利になるが、入れる相手は選ぶ。",
+   "anaEn": "Like apps on a phone: handy, but choose carefully whom you install from.",
+   "nova": "Project Nova では使っていない。VS Code で言語の補助や AI の機能を足すときに出会う。",
+   "novaEn": "Project Nova does not use any. You meet them when adding language support or AI features to VS Code.",
+   "arch": "VS Code の拡張機能は本体と同じ権限で動く。客先では許可する一覧を決め（extensions.allowed）、発行元を確かめるよう提案する。",
+   "archEn": "VS Code extensions run with the same permissions as VS Code. Propose an allow list (extensions.allowed) and check publishers.",
+   "trip": "名前が似た別物を入れてしまう。発行元と ID（publisher.extension）を確かめる。",
+   "tripEn": "Installing a look-alike by mistake. Check the publisher and the ID (publisher.extension).",
+   "rel": [
+    "editor",
+    "library",
+    "secrets"
+   ],
+   "quiz": [],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://code.visualstudio.com/docs/editor/extension-marketplace"
+   ],
+   "check": "page",
+   "cmd": "code --install-extension ms-python.python"
+  },
+  {
+   "id": "localhost",
+   "st": 2,
+   "t": "localhost とポート",
+   "en": "localhost & ports",
+   "one": "localhost は自分の機械を指す名前。ポートは通信の受付窓口の番号。",
+   "oneEn": "localhost is the name for your own machine. A port is a numbered door where a program receives traffic.",
+   "ana": "localhost は「自宅」、ポートは「部屋番号」。同じ家でも、部屋ごとに違う係が応対する。",
+   "anaEn": "localhost is your own house; the port is the room number. A different helper answers in each room.",
+   "nova": "npm run dev で http://localhost:5173 を開く。vite.config.js は host: true なので、同じネットワークの端末からも届く。",
+   "novaEn": "npm run dev serves http://localhost:5173. vite.config.js sets host: true, so devices on the same network can reach it too.",
+   "arch": "試作を社内の人に見せる前に、どの範囲から接続できるかを確かめる。localhost 以外に開くなら、認証とデータの中身を点検する。",
+   "archEn": "Before showing a prototype around the office, check who can connect to it. If it listens beyond localhost, review login and the data it holds.",
+   "trip": "localhost の URL を他人に送っても開けない。相手の localhost は相手の機械を指すため。",
+   "tripEn": "A localhost URL you send to someone will not open your app: on their side, localhost means their own machine.",
+   "rel": [
+    "server",
+    "vite",
+    "terminal",
+    "https"
+   ],
+   "quiz": [
+    "network",
+    "containers"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+    "https://www.rfc-editor.org/rfc/rfc6761.html#section-6.3",
+    "https://vite.dev/config/server-options"
+   ],
+   "check": "page",
+   "cmd": "npm run dev   →   http://localhost:5173"
+  },
+  {
+   "id": "frontend",
+   "st": 2,
+   "t": "フロントエンド",
+   "en": "Frontend",
+   "one": "利用者のブラウザの中で動く部分。画面の見た目と操作を受け持つ。",
+   "oneEn": "The part that runs in the user's browser and handles what people see and do.",
+   "ana": "お店でいう「客席と注文票」。お客さんが直接見て、触れるところ。",
+   "anaEn": "Like the dining room and order slip in a restaurant: what customers see and touch.",
+   "nova": "nova-app/src/parts/ の React 部品と、public/ の HTML ハブがフロントエンド。どれもブラウザの中で動く。",
+   "novaEn": "The React parts in nova-app/src/parts/ and the HTML hubs in public/ are the frontend. All of them run in the browser.",
+   "arch": "ブラウザに渡したコードは利用者が中身を見られる。APIキーや社外秘の判定ルールを画面側に置かない設計を提案し、確かめる。",
+   "archEn": "Users can inspect any code sent to the browser. Propose a design that keeps API keys and confidential rules out of it, and verify that.",
+   "trip": "画面の入力チェックだけで安全だと思いがち。ブラウザから来るデータは書き換えられる。",
+   "tripEn": "Screen-side input checks alone are not safety: any data coming from a browser can be altered.",
+   "rel": [
+    "backend",
+    "react",
+    "server",
+    "api"
+   ],
+   "quiz": [
+    "tsjs"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "backend",
+   "st": 2,
+   "t": "バックエンド",
+   "en": "Backend",
+   "one": "サーバー側で動く部分。データの保存や処理など、画面の裏側の仕事をする。",
+   "oneEn": "The part that runs on a server and does behind-the-screen work such as storing and processing data.",
+   "ana": "お店の「厨房と倉庫」。客席からは見えないが、注文に応じて料理を作る。",
+   "anaEn": "The kitchen and storeroom: out of sight, but they prepare what each order asks for.",
+   "nova": "自前のバックエンドは無い。進捗はブラウザの localStorage に保存し、AI講評はキーを入れた場合だけ Anthropic の API を直接呼ぶ。",
+   "novaEn": "It has no backend of its own. Progress stays in browser localStorage; AI feedback calls Anthropic's API directly only if you enter a key.",
+   "arch": "社内向け生成AIでは、APIキーの保管、権限の確認、利用ログの記録をバックエンドに置く構成を提案する。画面から直接AIを呼ばせない。",
+   "archEn": "For in-house generative AI, propose a backend that holds API keys, checks permissions and logs usage, rather than calling the AI from the screen.",
+   "trip": "保存先が無いことに気づかず、別の端末で開くと進捗が消えたように見える。",
+   "tripEn": "With no server-side storage, progress seems to vanish when you open the app on another device.",
+   "rel": [
+    "frontend",
+    "server",
+    "database",
+    "api"
+   ],
+   "quiz": [
+    "tsjs",
+    "network"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "framework",
+   "st": 2,
+   "t": "フレームワーク",
+   "en": "Framework",
+   "one": "アプリの作り方の型と、よく使う機能をまとめた土台。",
+   "oneEn": "A foundation that bundles common features with a set way of building an app.",
+   "ana": "間取りが決まった「建売の骨組み」。早く建つが、決まった流儀に沿って作る。",
+   "anaEn": "A prefabricated house frame: quick to build on, but you follow its layout.",
+   "nova": "Next.js などの全部入りの土台は使わず、画面は React、組み立ては Vite を組み合わせている（nova-app/package.json）。",
+   "novaEn": "No all-in-one framework such as Next.js: React draws the screens and Vite builds them (nova-app/package.json).",
+   "arch": "選定では、本当に必要か、チームが扱えるか、保守の情報が十分か、アクセシビリティや対応ブラウザを満たすかを確かめる。",
+   "archEn": "When choosing one, check whether it is needed, the team can handle it, docs and community are solid, and accessibility and browsers are covered.",
+   "trip": "流行で選び、学習の手間が勝って進まなくなる。小さな画面には不要なこともある。",
+   "tripEn": "Picking a trendy one can stall work on the learning curve. A small page may not need any.",
+   "rel": [
+    "library",
+    "react",
+    "vite"
+   ],
+   "quiz": [
+    "progbasics",
+    "python",
+    "tsjs"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "react",
+   "st": 2,
+   "t": "React と JSX",
+   "en": "React & JSX",
+   "one": "React は画面を部品で組み立てるライブラリ。JSX は部品の見た目を書く記法。",
+   "oneEn": "React is a library for building screens from components. JSX is the syntax for writing their markup.",
+   "ana": "画面をレゴで作るようなもの。ボタンや一覧という「部品」を組み合わせる。",
+   "anaEn": "Like building a screen with LEGO: you combine pieces such as buttons and lists.",
+   "nova": "nova-app/src/parts/ の .jsx ファイルが画面の原稿。src/main.jsx が全体をブラウザに表示する。",
+   "novaEn": "The .jsx files in nova-app/src/parts/ are the screen sources. src/main.jsx puts the app into the browser.",
+   "arch": "AIにUIを作らせるときは、部品を小さく分けて再利用する方針を指示する。引き継ぎ先に React を保守できる人がいるかも確かめる。",
+   "archEn": "When AI generates a UI, ask for small reusable components. Also check that whoever takes over can maintain React.",
+   "trip": "部品名を小文字で始めると、HTMLのタグと扱われて表示されない。タグの閉じ忘れもエラーになる。",
+   "tripEn": "A component name starting in lowercase is treated as an HTML tag and will not render. Unclosed tags are errors.",
+   "rel": [
+    "frontend",
+    "framework",
+    "vite",
+    "typescript"
+   ],
+   "quiz": [],
+   "see": [],
+   "src": [
+    "https://react.dev/learn",
+    "https://react.dev/learn/writing-markup-with-jsx",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction"
+   ],
+   "check": "page",
+   "cmd": "function Hello() { return <h1>こんにちは</h1>; }"
+  },
+  {
+   "id": "typescript",
+   "st": 2,
+   "t": "TypeScript",
+   "en": "TypeScript",
+   "one": "JavaScript に「型（値の種類の決まり）」を足した言語。実行前に間違いを見つける。",
+   "oneEn": "JavaScript plus types (rules about kinds of values), so mistakes are caught before the code runs.",
+   "ana": "記入欄に「数字のみ」と書いた申請書。出す前に書き間違いに気づける。",
+   "anaEn": "A form that says \"numbers only\" in a box, so you spot mistakes before submitting.",
+   "nova": "Project Nova では使っていない（画面は .jsx と .js）。型のあるコードの案件や、公式の見本を読むときに出会う。",
+   "novaEn": "Project Nova does not use it (screens are .jsx and .js). You will meet it in typed codebases and official samples.",
+   "arch": "AIが書くコードの点検手段として、型チェックを自動検査に入れる提案をする。型は実行時には消えるので、外から来るデータの確認は別に要る。",
+   "archEn": "Propose type checking as an automated guard on AI-written code. Types are erased at runtime, so incoming data still needs its own validation.",
+   "trip": "Vite は .ts を変換するだけで型を調べない。ビルドが通っても型の誤りは残ることがある。",
+   "tripEn": "Vite only converts .ts files and does not check types, so a successful build can still hide type errors.",
+   "rel": [
+    "react",
+    "build",
+    "testing",
+    "json"
+   ],
+   "quiz": [
+    "tsjs",
+    "progbasics"
+   ],
+   "see": [],
+   "src": [
+    "https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html",
+    "https://vite.dev/guide/features"
+   ],
+   "check": "page",
+   "cmd": "let count: number = 0;    /  npx tsc --noEmit"
+  },
+  {
+   "id": "build",
+   "st": 2,
+   "t": "ビルド",
+   "en": "Build",
+   "one": "書いたコードを、配って動かせる形のファイルに変換してまとめる作業。",
+   "oneEn": "Turning your source code into a set of files ready to publish and run.",
+   "ana": "原稿を印刷所で製本する工程。書いた紙の束が、配れる本になる。",
+   "anaEn": "Like a print shop binding a manuscript into a book you can hand out.",
+   "nova": "nova-app で npm run build。先に原稿と問題の検査が走り、通ると dist/ にファイルができる。check-dist.mjs が大きさを点検する。",
+   "novaEn": "Run npm run build in nova-app. Source and quiz checks run first, then files go to dist/. check-dist.mjs checks their size.",
+   "arch": "検査に通らないと公開できない流れを提案する。誰がどの版を作ったか追えるよう、手元ではなく自動の仕組みでビルドする。",
+   "archEn": "Propose that nothing ships unless checks pass, and build in an automated pipeline, not on a laptop, so every release can be traced.",
+   "trip": "原稿を直したのに画面が変わらないのは、ビルドし直していないか、古い dist を見ていることがある。",
+   "tripEn": "If an edit does not show up, you may not have rebuilt, or you are looking at an old dist folder.",
+   "rel": [
+    "vite",
+    "cicd",
+    "deploy",
+    "testing"
+   ],
+   "quiz": [
+    "containers",
+    "rust",
+    "cppcuda"
+   ],
+   "see": [],
+   "src": [
+    "https://vite.dev/guide/build",
+    "https://vite.dev/guide/static-deploy"
+   ],
+   "check": "page",
+   "cmd": "npm run build"
+  },
+  {
+   "id": "vite",
+   "st": 2,
+   "t": "Vite",
+   "en": "Vite",
+   "one": "開発中の確認用サーバーと、公開用ファイルを作るビルドを受け持つ道具。",
+   "oneEn": "A tool that provides a development server and builds the files you publish.",
+   "ana": "試作台と仕上げ機が一緒になった作業机。直すとすぐ見え、最後に製品にする。",
+   "anaEn": "A workbench with a test stand and a finishing machine: see changes quickly, then produce the product.",
+   "nova": "nova-app/vite.config.js で設定。npm run dev が確認用、npm run build が dist/ を作る。Nova は Vite 5 系。",
+   "novaEn": "Configured in nova-app/vite.config.js. npm run dev is for checking; npm run build makes dist/. Nova uses Vite 5.",
+   "arch": "版が上がると必要な Node.js の版や対応ブラウザが変わる。客先の端末のブラウザと開発環境の版を、更新の前に確かめる。",
+   "archEn": "New versions can change the required Node.js version and supported browsers. Check client browsers and dev setups before upgrading.",
+   "trip": "公式の最新手順をまねると、手元の Node.js や Vite の版が合わず起動しないことがある。",
+   "tripEn": "Following the latest docs can fail if your Node.js or Vite version does not match what they assume.",
+   "rel": [
+    "build",
+    "nodejs",
+    "react",
+    "localhost"
+   ],
+   "quiz": [
+    "tsjs"
+   ],
+   "see": [],
+   "src": [
+    "https://vite.dev/guide/",
+    "https://vite.dev/guide/build",
+    "https://vite.dev/config/server-options"
+   ],
+   "check": "page",
+   "cmd": "npm create vite@latest"
+  },
+  {
+   "id": "library",
+   "st": 2,
+   "t": "ライブラリと依存関係",
+   "en": "Libraries & dependencies",
+   "one": "ライブラリは再利用できる部品集。それが無いと動かない関係が依存関係。",
+   "oneEn": "A library is reusable code. A dependency is code your app needs in order to work.",
+   "ana": "料理の「市販のだし」。自分で作らずに使えるが、切れたり中身が変わると味に響く。",
+   "anaEn": "Like store-bought stock: it saves work, but if it runs out or changes, your dish changes.",
+   "nova": "nova-app/package.json の dependencies は react・react-dom・lucide-react（アイコン）。新しい追加は事前に相談する決まり。",
+   "novaEn": "nova-app/package.json lists react, react-dom and lucide-react (icons). Adding a new one requires asking first.",
+   "arch": "AI導入では、使う部品の一覧、ライセンス、脆弱性の点検方法、更新の担当を決める。AIが勧めた部品は実在と出所を確かめる。",
+   "archEn": "Agree on a parts list, licenses, vulnerability checks and an update owner. Verify that any package an AI suggests exists and is trustworthy.",
+   "trip": "「module not found」は、取り込みの命令（npm install）をしていないか、名前の打ち間違いが多い。",
+   "tripEn": "\"Module not found\" often means you have not run npm install, or the package name is misspelled.",
+   "rel": [
+    "npm",
+    "lockfile",
+    "framework",
+    "semver"
+   ],
+   "quiz": [
+    "progbasics",
+    "python",
+    "tsjs"
+   ],
+   "see": [
+    "itsec"
+   ],
+   "src": [
+    "https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file",
+    "https://docs.npmjs.com/cli/v11/commands/npm-audit"
+   ],
+   "check": "page",
+   "cmd": "npm install <名前>  /  npm audit"
+  },
+  {
+   "id": "static",
+   "st": 2,
+   "t": "静的サイト",
+   "en": "Static site",
+   "one": "用意したファイルを、サーバーがそのまま配るサイト。",
+   "oneEn": "A site where the server sends prepared files exactly as they are.",
+   "ana": "刷り上がったパンフレットを渡す窓口。相手に合わせて書き直さない。",
+   "anaEn": "A counter handing out printed leaflets: nothing is rewritten for each visitor.",
+   "nova": "ビルドでできた dist/ を Cloudflare Pages に置く静的サイト。クイズの操作や採点はブラウザ側で動く。",
+   "novaEn": "The built dist/ folder is published to Cloudflare Pages as a static site. Quizzes and scoring run in the browser.",
+   "arch": "社内の資料閲覧や試作は、静的サイトで足りるかを先に考える。守る対象が増える保存や権限管理が要るなら、サーバー側を足す。",
+   "archEn": "For internal docs or prototypes, first ask if static is enough. Add server-side parts only for saved data or per-user permissions.",
+   "trip": "「静的」でも誰でも見られる場所に置けば中身は丸見え。秘密は入れず、必要ならログインをかける。",
+   "tripEn": "Static does not mean private: anyone who can open the site can read its files. Keep secrets out and add login.",
+   "rel": [
+    "build",
+    "hosting",
+    "server",
+    "cdn"
+   ],
+   "quiz": [
+    "git",
+    "network"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+    "https://vite.dev/guide/static-deploy"
+   ],
+   "check": "page",
+   "cmd": "npm run build   →   dist/"
+  },
+  {
+   "id": "server",
+   "st": 2,
+   "t": "サーバー",
+   "en": "Server",
+   "one": "他の機器やプログラムの求めに応じてサービスを提供する機械やソフト。",
+   "oneEn": "A machine or program that provides a service when another device or program asks.",
+   "ana": "注文を受けて品を出す「カウンターの係」。頼む側をクライアントと呼ぶ。",
+   "anaEn": "The person at the counter who serves orders. The one asking is called the client.",
+   "nova": "手元では Vite の開発サーバー、公開先では Cloudflare Pages が画面を配る。自分で常時動かすサーバーは持たない。",
+   "novaEn": "Vite's dev server serves the app locally; Cloudflare Pages serves it online. You run no always-on server of your own.",
+   "arch": "自社で持つか、クラウドに任せるかを、運用の担当、停止時の影響、データの置き場所で比べて提案する。",
+   "archEn": "Compare running your own with using a cloud service: who operates it, what an outage costs, and where the data lives.",
+   "trip": "開発サーバーを止める（Ctrl+C）と画面が開けなくなる。本番公開の代わりにはならない。",
+   "tripEn": "Stop the dev server (Ctrl+C) and the page no longer loads. It is not a substitute for real publishing.",
+   "rel": [
+    "localhost",
+    "backend",
+    "static",
+    "serverless"
+   ],
+   "quiz": [
+    "network",
+    "containers",
+    "tsjs"
+   ],
+   "see": [
+    "cloud"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server",
+    "https://vite.dev/guide/static-deploy"
+   ],
+   "check": "page",
+   "cmd": "npm run preview   →   http://localhost:4173"
+  },
+  {
+   "id": "git",
+   "st": 3,
+   "t": "Git",
+   "en": "Git",
+   "one": "ファイルの変更の履歴を記録し、管理する道具（バージョン管理システム）。",
+   "oneEn": "A version control system that records the history of changes to your files.",
+   "ana": "ゲームのセーブ。区切りごとに保存しておけば、後でその時点を見たり戻したりできる。",
+   "anaEn": "Like save points in a game: save at each milestone, then look back at it or return to it later.",
+   "nova": "アプリの原稿（nova-app/src/parts/ など）の履歴を Git で残している。git log で過去の記録を一覧できる。",
+   "novaEn": "The app's source (such as nova-app/src/parts/) is kept under Git. Run git log to list its history.",
+   "arch": "AI にコードを書かせる案件ほど、Git を前提にする。何が変わったかを人が確かめ、問題があれば戻せる体制かを最初に確認する。",
+   "archEn": "The more AI writes the code, the more you need Git. Check early that people can review each change and undo it if something breaks.",
+   "trip": "Git と GitHub は別物。Git は自分の PC だけでも動く。GitHub は Git の保管と共有のサービス。",
+   "tripEn": "Git is not GitHub. Git works on your own computer; GitHub is a service for hosting and sharing Git projects.",
+   "rel": [
+    "repo",
+    "commit",
+    "github"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+    "https://docs.github.com/en/get-started/start-your-journey/what-is-github"
+   ],
+   "check": "page",
+   "cmd": "git status"
+  },
+  {
+   "id": "repo",
+   "st": 3,
+   "t": "リポジトリ",
+   "en": "Repository",
+   "one": "プロジェクトのファイルと、その変更の履歴をまとめた保管場所。",
+   "oneEn": "The place that holds a project's files together with their full change history.",
+   "ana": "案件ごとの書類棚。今の書類だけでなく、過去の版も全部しまってある。",
+   "anaEn": "A filing cabinet for one project that keeps the current papers and every past version.",
+   "nova": "このアプリ全体が1つのリポジトリ（masaGenAI/Test-MasaGen）。nova-app/、data/、docs/ などが入っている。",
+   "novaEn": "The whole app lives in one repository (masaGenAI/Test-MasaGen), including nova-app/, data/ and docs/.",
+   "arch": "公開か非公開か、誰が読み書きできるかを最初に決める。客先のコードやデータを置く場所は、情報システム部門の承認を取る。",
+   "archEn": "Decide first whether it is public or private and who can read or write. Get IT approval for where client code and data are stored.",
+   "trip": "公開（public）のリポジトリは誰でも中身を読める。客先の資料や鍵を置く前に公開範囲を確かめる。",
+   "tripEn": "Anyone can read a public repository. Check its visibility before adding client files or keys.",
+   "rel": [
+    "git",
+    "commit",
+    "github",
+    "gitignore"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
+   ],
+   "check": "page",
+   "cmd": "git clone <リポジトリのURL>"
+  },
+  {
+   "id": "commit",
+   "st": 3,
+   "t": "コミット",
+   "en": "Commit",
+   "one": "変更をひとまとまりにして、説明文つきで履歴に記録すること。",
+   "oneEn": "Recording a set of changes in the history, with a message that describes them.",
+   "ana": "作業日誌の1件。その時点の全体の写真に、「何をしたか」のメモを添えて残す。",
+   "anaEn": "One entry in a work diary: a snapshot of the project with a note saying what you did.",
+   "nova": "コミット前に nova-app/ で npm run nova:sync を実行する決まり。作業用の写しだけ直すと、変更が記録されない。",
+   "novaEn": "Rule: run npm run nova:sync in nova-app/ before committing. Edits made only to the working copy are not recorded.",
+   "arch": "AI が作った変更も、小さく分けてコミットさせる。説明文から目的が追えれば、監査や原因調査で「いつ何を変えたか」を示せる。",
+   "archEn": "Have AI-made changes committed in small steps. Clear messages let you show what changed and when during audits or troubleshooting.",
+   "trip": "保存しただけでは記録されない。git add で選び忘れたファイルは、コミットに入らない。",
+   "tripEn": "Saving a file does not record it. Changes you did not stage with git add are left out of the commit.",
+   "rel": [
+    "git",
+    "branch",
+    "pushpull"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/docs/git-commit",
+    "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+   ],
+   "check": "page",
+   "cmd": "git add ファイル名 && git commit -m \"Fix typo\""
+  },
+  {
+   "id": "branch",
+   "st": 3,
+   "t": "ブランチ",
+   "en": "Branch",
+   "one": "本流に影響を与えずに、別の流れで作業を進めるための枝分かれ。",
+   "oneEn": "A separate line of work that lets you make changes without touching the main line.",
+   "ana": "清書した企画書はそのままにして、コピーに下書きする。よければ清書に取り込む。",
+   "anaEn": "Keeping the final proposal untouched while you try ideas on a copy, then bringing the good ones back.",
+   "nova": "claude/app-usage-question-1rkdar ブランチに nova-app/ の変更を push すると、ログインが要るサイトに自動で置き直される。",
+   "novaEn": "Pushing nova-app/ changes to the claude/app-usage-question-1rkdar branch redeploys the login-protected site.",
+   "arch": "どのブランチが本番につながるかを確かめる。本番用には、直接の書き込みを止めてレビューを必須にする保護を提案する（使えるかはプランによる）。",
+   "archEn": "Find out which branch feeds production. Propose protecting it so changes need review (availability depends on the GitHub plan).",
+   "trip": "直したのに反映されない原因が、別のブランチで作業していたこと、はよくある。先に今の場所を見る。",
+   "tripEn": "A fix that never shows up is often on a different branch. Check which branch you are on first.",
+   "rel": [
+    "commit",
+    "merge",
+    "pr"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+    "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+   ],
+   "check": "page",
+   "cmd": "git switch -c 新しいブランチ名"
+  },
+  {
+   "id": "pushpull",
+   "st": 3,
+   "t": "プッシュとプル",
+   "en": "Push & pull",
+   "one": "プッシュは手元の記録を共有先へ送ること。プルは共有先の変更を取ってきて取り込むこと。",
+   "oneEn": "Push sends your commits to a shared repository. Pull fetches its changes and merges them into your branch.",
+   "ana": "共有フォルダーとのやりとり。プッシュは提出、プルはみんなの最新版の受け取り。",
+   "anaEn": "Like a shared folder: push is handing in your work, pull is getting everyone's latest.",
+   "nova": "push すると、nova-app/ の変更などがあれば deploy-private.yml が動く（対象のブランチだけ）。",
+   "novaEn": "A push to the target branch that changes nova-app/ (among other paths) triggers deploy-private.yml.",
+   "arch": "push が本番反映の引き金になる構成かを確かめる。そうなら、誰がどのブランチに push できるかと、反映前の検査を決める。",
+   "archEn": "Check whether a push goes straight to production. If so, decide who may push to which branch and what checks run first.",
+   "trip": "push が rejected になるのは、多くは共有先が先に進んでいるため。先に取り込む。強制の push で上書きしない。",
+   "tripEn": "A rejected push usually means the remote has newer commits. Pull them in first; do not force push over them.",
+   "rel": [
+    "commit",
+    "branch",
+    "merge",
+    "github"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/docs/git-push",
+    "https://git-scm.com/docs/git-pull"
+   ],
+   "check": "page",
+   "cmd": "git pull　／　git push origin ブランチ名"
+  },
+  {
+   "id": "pr",
+   "st": 3,
+   "t": "プルリクエスト",
+   "en": "Pull request",
+   "one": "変更を本流に取り込む前に、内容を見せて相談・確認してもらうための提案。",
+   "oneEn": "A proposal to merge changes, so others can discuss and review them first.",
+   "ana": "稟議書。「この変更を入れたい」と出して、確認と承認を受けてから反映する。",
+   "anaEn": "An approval request: you say what you want to change, and it goes in after people check it.",
+   "nova": "このリポジトリでもプルリクエストを使っている。例：#17（Consulting Hub への変更管理タブの追加）。",
+   "novaEn": "This repository uses pull requests. Example: #17, which added a change management tab to the Consulting Hub.",
+   "arch": "AI が書いたコードの人による確認点として提案する。誰が承認するか、自動テストの合格を条件にするかを客先と決める。",
+   "archEn": "Propose it as the human checkpoint for AI-written code. Agree who approves and whether tests must pass before merging.",
+   "trip": "作っただけでは本流に入らない。下書き（Draft）のままではマージできない。",
+   "tripEn": "Opening one does not change the main branch. A draft pull request cannot be merged.",
+   "rel": [
+    "branch",
+    "merge",
+    "github",
+    "commit"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "merge",
+   "st": 3,
+   "t": "マージと競合",
+   "en": "Merge & conflicts",
+   "one": "マージは分かれた変更を1つにまとめること。自動でまとめられない箇所が競合。",
+   "oneEn": "Merging combines separate lines of work. A conflict is a spot Git cannot combine by itself.",
+   "ana": "2人が直した原稿を1冊にまとめる作業。同じ段落を違う内容に直していたら、人が選ぶ。",
+   "anaEn": "Combining two people's edits into one document: if both rewrote the same paragraph, a person must choose.",
+   "nova": "履歴に「Merge pull request #17」などのマージの記録がある。git log --merges で一覧できる。",
+   "novaEn": "The history has merge commits such as 'Merge pull request #17'. List them with git log --merges.",
+   "arch": "同じファイルを人や AI が同時に直すと競合が起きやすい。担当の分け方、こまめな取り込み、解決後のテストを決めておく。",
+   "archEn": "Conflicts arise when people or AI agents edit the same lines. Plan who owns what, merge often and test after resolving.",
+   "trip": "<<<<<<< や >>>>>>> の印が残ったら未解決。直して印を消し、git add してコミットする。",
+   "tripEn": "Leftover <<<<<<< or >>>>>>> markers mean it is unresolved. Fix the text, remove them, git add and commit.",
+   "rel": [
+    "branch",
+    "pr",
+    "pushpull"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/docs/git-merge"
+   ],
+   "check": "page",
+   "cmd": "git merge ブランチ名　／　git merge --abort"
+  },
+  {
+   "id": "github",
+   "st": 3,
+   "t": "GitHub",
+   "en": "GitHub",
+   "one": "Git のリポジトリを置いて、共有・レビュー・自動化までできるサービス。",
+   "oneEn": "A platform for hosting Git repositories, reviewing changes and automating work.",
+   "ana": "Git が「記録帳」なら、GitHub はそれを預けて皆で使う「オンラインの共同オフィス」。",
+   "anaEn": "If Git is the logbook, GitHub is the online office where the team keeps it and works on it together.",
+   "nova": "原稿の置き場所で、GitHub Actions（.github/workflows/）が配置も受け持つ。100MiB を超えるファイルは置けない。",
+   "novaEn": "It hosts the source, and GitHub Actions (.github/workflows/) deploys the app. Files over 100 MiB are blocked.",
+   "arch": "客先の利用ルールを確かめる：使える契約、認証の方法、公開範囲、秘密情報の扱い。AI ツールをつなぐなら、読み書きできる範囲も決める。",
+   "archEn": "Check the client's rules: plan, sign-in method, visibility and secrets. If AI tools connect to it, limit what they can read and write.",
+   "trip": "鍵を push してしまったら、ファイルを消すだけでは足りない。まずその鍵を無効にして作り直す。",
+   "tripEn": "If you push a key, deleting the file is not enough. First revoke or rotate the key.",
+   "rel": [
+    "git",
+    "repo",
+    "pr",
+    "actions"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+    "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+    "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "gitignore",
+   "st": 3,
+   "t": ".gitignore",
+   "en": ".gitignore",
+   "one": "Git に記録させないファイルやフォルダーを書いておく一覧。",
+   "oneEn": "A file that lists which files and folders Git should leave untracked.",
+   "ana": "引っ越しの「持って行かない物リスト」。書いた物は箱に詰めない。",
+   "anaEn": "A 'do not pack' list for moving day: whatever is on it stays out of the box.",
+   "nova": "nova-app/.gitignore で node_modules/、dist/、作業用の写し src/ProjectNova.jsx などを記録から外している。",
+   "novaEn": "nova-app/.gitignore keeps node_modules/, dist/ and the working copy src/ProjectNova.jsx out of Git.",
+   "arch": ".env などの秘密情報、生成物、客先データを外す設定が、最初のコミット前にあるかを確かめる。AI にコードを書かせる前にも点検する。",
+   "archEn": "Before the first commit, check that secrets such as .env, build output and client data are ignored. Recheck before AI writes code.",
+   "trip": "一度記録したファイルは、後から書いても外れない。git rm --cached で記録の対象から外す（履歴には残る）。",
+   "tripEn": "Ignoring does not affect files already tracked. Use git rm --cached to untrack them; old commits still hold them.",
+   "rel": [
+    "git",
+    "repo",
+    "commit",
+    "secrets"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://git-scm.com/docs/gitignore"
+   ],
+   "check": "page",
+   "cmd": "node_modules/"
+  },
+  {
+   "id": "deploy",
+   "st": 4,
+   "t": "デプロイ",
+   "en": "Deploy",
+   "one": "作ったアプリを公開先に置いて、使える状態にすること。",
+   "oneEn": "Putting your app onto its target server so that people can actually use it.",
+   "ana": "台所で作った料理を、お店のカウンターに並べること。手元にあるだけでは、お客さんは食べられない。",
+   "anaEn": "Moving a dish from the kitchen to the counter. While it stays in the kitchen, no customer can eat it.",
+   "nova": "deploy-private.yml が npm run build のあと、wrangler pages deploy で dist を Cloudflare Pages に置く。",
+   "novaEn": "deploy-private.yml runs npm run build, then uses wrangler pages deploy to put dist on Cloudflare Pages.",
+   "arch": "誰がいつ本番に出せるか、承認は要るか、失敗したら前の版にどう戻すかを決める。AI機能は出す前の試し場所も用意するよう提案する。",
+   "archEn": "Decide who may release to production, whether approval is needed, and how to roll back. Propose a test site for AI features first.",
+   "trip": "手元では動くのに公開先で真っ白になる。ファイルを読む基準の場所（Vite の base）の設定違いがよくある原因。",
+   "tripEn": "It works locally but the live page is blank. A common cause is a wrong base path setting (Vite's base).",
+   "rel": [
+    "build",
+    "hosting",
+    "cicd",
+    "actions"
+   ],
+   "quiz": [
+    "containers",
+    "git"
+   ],
+   "see": [],
+   "src": [
+    "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+    "https://vite.dev/guide/static-deploy"
+   ],
+   "check": "page",
+   "cmd": "npx wrangler pages deploy dist"
+  },
+  {
+   "id": "hosting",
+   "st": 4,
+   "t": "ホスティング",
+   "en": "Hosting",
+   "one": "Webサイトのファイルやアプリを、ネット上のサーバーに置かせてもらうサービス。",
+   "oneEn": "A service that keeps your site or app on its servers so people can reach it online.",
+   "ana": "自分のお店を開くために借りる、商店街の貸しスペース。建物の管理は大家さんがしてくれる。",
+   "anaEn": "A rented stall in a shopping street. You bring the goods; the landlord looks after the building.",
+   "nova": "全部入りの版は Cloudflare Pages に置き、Cloudflare Access で本人だけがログインできる（docs/private-site-setup.md）。",
+   "novaEn": "The full edition is hosted on Cloudflare Pages, and Cloudflare Access lets only the owner log in (docs/private-site-setup.md).",
+   "arch": "客先のデータを置いてよい場所か、社内限定にできるか、容量の上限と料金を確かめる。画面だけか、処理も動かすかで選ぶサービスが変わる。",
+   "archEn": "Check where client data may live, whether access can be limited to staff, and the size limits and price. Static and dynamic need different services.",
+   "trip": "無料プランにも上限がある。Cloudflare Pages の無料枠は、1ファイル 25MiB までで、超えるファイルは置けない。",
+   "tripEn": "Free plans have limits. On Cloudflare Pages, a single file over 25 MiB cannot be uploaded.",
+   "rel": [
+    "deploy",
+    "static",
+    "server",
+    "dns"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website",
+    "https://developers.cloudflare.com/pages/platform/limits/"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "cicd",
+   "st": 4,
+   "t": "CI/CD",
+   "en": "CI/CD",
+   "one": "変更のたびに、検査・組み立て・公開を自動で行う仕組み。",
+   "oneEn": "Automation that tests, builds, and releases your code every time it changes.",
+   "ana": "工場の流れ作業。部品を置くと、検品・組み立て・出荷まで決まった順に進む。",
+   "anaEn": "A factory line: drop in a part, and it is inspected, assembled, and shipped in a fixed order.",
+   "nova": "push すると、ビルド前の検査（validate-quiz.mjs など）→ビルド→大きさの点検→配置の順に自動で進む。",
+   "novaEn": "On push, pre-build checks (such as validate-quiz.mjs), the build, a size check, and deployment run in order.",
+   "arch": "手作業のリリースを洗い出し、自動化を提案する。AI導入では、回答品質の評価も検査に入れ、合格しないと本番に出ない形にする。",
+   "archEn": "List manual release steps and propose automating them. For AI projects, add answer-quality evaluation as a gate before production.",
+   "trip": "自分のPCでは通るのに自動の検査で落ちる。Node.js の版や入っている部品が違うのがよくある原因。",
+   "tripEn": "It passes on your PC but fails in CI. Different Node.js versions or packages are a common cause.",
+   "rel": [
+    "actions",
+    "deploy",
+    "testing",
+    "build"
+   ],
+   "quiz": [
+    "git",
+    "containers",
+    "dataformats"
+   ],
+   "see": [
+    "cloud",
+    "gh900",
+    "itsec"
+   ],
+   "src": [
+    "https://docs.github.com/en/actions/get-started/continuous-integration",
+    "https://docs.github.com/en/actions/get-started/continuous-deployment"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "actions",
+   "st": 4,
+   "t": "GitHub Actions",
+   "en": "GitHub Actions",
+   "one": "GitHub 上で、push などをきっかけに決めた作業を自動で実行する機能。",
+   "oneEn": "GitHub's built-in automation that runs your tasks when events such as a push happen.",
+   "ana": "「書類が届いたら、この手順で処理して」と頼んでおける、GitHub に常駐する事務係。",
+   "anaEn": "A clerk living in GitHub who follows your checklist whenever something arrives.",
+   "nova": ".github/workflows に2本。deploy-private.yml は push で非公開サイトへ配置、deploy-pages.yml は手動実行だけ。",
+   "novaEn": "Two files in .github/workflows: deploy-private.yml deploys on push; deploy-pages.yml runs only by hand.",
+   "arch": "鍵は設定ファイルに書かず、Secrets に入れて権限を最小にする。外部の部品（action）を使ってよいか、客先の決まりを確かめる。",
+   "archEn": "Keep keys in Secrets, not in workflow files, with minimal permissions. Check the client's rules on third-party actions.",
+   "trip": "push したのに動かない。対象のブランチやフォルダの指定（branches・paths）に当てはまらないと実行されない。",
+   "tripEn": "You pushed but nothing ran. A workflow is skipped if the branch or paths filters do not match.",
+   "rel": [
+    "cicd",
+    "github",
+    "secrets",
+    "deploy"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "gh900",
+    "itsec"
+   ],
+   "src": [
+    "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "https://docs.github.com/en/actions/concepts/security/secrets",
+    "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+   ],
+   "check": "page",
+   "cmd": "on: push"
+  },
+  {
+   "id": "dns",
+   "st": 4,
+   "t": "ドメインと DNS",
+   "en": "Domains & DNS",
+   "one": "ドメインはネット上の住所の名前。DNS はその名前を番号（IPアドレス）に変える仕組み。",
+   "oneEn": "A domain is a readable web address; DNS turns that name into an IP address.",
+   "ana": "スマホの連絡先。名前を選ぶと、裏で電話番号に置き換えて発信してくれる。",
+   "anaEn": "Your phone's contacts: you tap a name, and it dials the number behind it.",
+   "nova": "独自ドメインは買わず、Cloudflare Pages が付ける project-nova-7o1.pages.dev という名前で開いている。",
+   "novaEn": "No custom domain was bought. The app uses the name given by Cloudflare Pages, project-nova-7o1.pages.dev.",
+   "arch": "ドメインの持ち主と更新の担当、DNS を変えられる人を確かめる。切り替えには反映の時間と、元に戻す手順を計画に入れる。",
+   "archEn": "Confirm who owns and renews the domain and who can edit DNS. Plan for propagation time and a way to switch back.",
+   "trip": "DNS の設定を変えた直後は、古い行き先につながることがある。途中のサーバーが前の情報をしばらく覚えているため。",
+   "tripEn": "Right after a DNS change you may still reach the old server, because DNS servers cache records for a while.",
+   "rel": [
+    "https",
+    "hosting",
+    "cdn"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "cloud",
+    "itsec"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name"
+   ],
+   "check": "page",
+   "cmd": "nslookup example.com"
+  },
+  {
+   "id": "https",
+   "st": 4,
+   "t": "HTTPS と証明書",
+   "en": "HTTPS & certificates",
+   "one": "通信を暗号にする仕組み。証明書は、相手が本物のサイトだと示す身分証。",
+   "oneEn": "HTTPS encrypts web traffic; a certificate proves the site is who it claims to be.",
+   "ana": "封をした手紙と、配達先の身分証の確認。途中の人は中身を読めず、書き換えると分かる。",
+   "anaEn": "A sealed letter plus an ID check at the door: others can't read it, and tampering shows.",
+   "nova": "公開先のアドレスは https で始まる。private-site.mjs は、その https の入口がログイン画面に飛ぶかを確かめている。",
+   "novaEn": "The site's address starts with https. private-site.mjs checks that this https entrance redirects to the login page.",
+   "arch": "全通信が HTTPS か、証明書を誰が発行し自動で更新するかを確かめる。HTTPS でも、接続先の会社に渡るデータの扱いは別に審査する。",
+   "archEn": "Check all traffic uses HTTPS and who issues and renews certificates. Review separately what the receiving company does with the data.",
+   "trip": "HTTPS のページから http の部品を読むと、止められて表示や動きが欠ける（混在コンテンツ）。",
+   "tripEn": "An HTTPS page that loads http resources may have them blocked, so parts break (mixed content).",
+   "rel": [
+    "dns",
+    "api",
+    "hosting"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "itsec"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+    "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content",
+    "https://letsencrypt.org/how-it-works/"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "cdn",
+   "st": 4,
+   "t": "CDN",
+   "en": "CDN",
+   "one": "世界各地のサーバーにファイルの写しを置き、利用者の近くから配る仕組み。",
+   "oneEn": "A network of servers worldwide that keeps copies of files and serves them from nearby.",
+   "ana": "全国のコンビニに同じ商品を置くこと。遠くの本店まで行かず、近くの店で受け取れる。",
+   "anaEn": "Stocking the same item in local stores, so nobody has to travel to the head office.",
+   "nova": "Cloudflare Pages に置いたファイルは、Cloudflare の世界中の拠点網から配られる。CDN の設定ファイルは持っていない。",
+   "novaEn": "Files on Cloudflare Pages are served from Cloudflare's global network. The repo has no CDN settings of its own.",
+   "arch": "利用者の地域と、何を写しに残してよいかを決める。個人向けの回答や社内データが写しに残らない設定かを確かめる。",
+   "archEn": "Decide which regions matter and what may be cached. Make sure personal answers and internal data are never cached and shared.",
+   "trip": "直して公開したのに古い画面が出る。CDN やブラウザに前の写し（キャッシュ）が残っていることがある。",
+   "tripEn": "You deployed a fix but still see the old page: the CDN or browser may still hold a cached copy.",
+   "rel": [
+    "hosting",
+    "static",
+    "dns"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "cloud"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/CDN",
+    "https://developers.cloudflare.com/pages/configuration/serving-pages/",
+    "https://developers.cloudflare.com/cache/concepts/default-cache-behavior/"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "docker",
+   "st": 4,
+   "t": "コンテナと Docker",
+   "en": "Containers & Docker",
+   "one": "アプリと必要な部品を一式にまとめ、どこでも同じように動かす技術。Docker はその代表。",
+   "oneEn": "Packaging an app with all it needs so it runs the same anywhere. Docker is a popular tool for it.",
+   "ana": "調理道具と材料がそろった弁当箱型のキッチン。どこへ運んでも同じ料理が作れる。",
+   "anaEn": "A kitchen in a box with tools and ingredients: carry it anywhere and cook the same dish.",
+   "nova": "Project Nova では使っていない（Dockerfile が無い）。自社サーバーやクラウドで自分のアプリを動かすときに出会う。",
+   "novaEn": "Project Nova does not use it (there is no Dockerfile). You meet it when running your own app on a server or cloud.",
+   "arch": "社内に置くAIの仕組みはコンテナで配ることが多い。誰が運用するか、元にする部品（イメージ）の入手先と更新方法を確かめる。",
+   "archEn": "Self-hosted AI tools often ship as containers. Check who operates them, where images come from, and how they are updated.",
+   "trip": "コンテナを消すと、中に書いたデータも消える。残したいデータは外の保存場所（ボリューム）に置く。",
+   "tripEn": "Deleting a container deletes the data written inside it. Keep important data outside, in a volume.",
+   "rel": [
+    "server",
+    "deploy",
+    "serverless",
+    "venv"
+   ],
+   "quiz": [
+    "containers"
+   ],
+   "see": [
+    "cloud",
+    "itsec"
+   ],
+   "src": [
+    "https://docs.docker.com/learn/content/what-is-a-container/"
+   ],
+   "check": "page",
+   "cmd": "docker run <イメージ名>"
+  },
+  {
+   "id": "serverless",
+   "st": 4,
+   "t": "サーバーレス",
+   "en": "Serverless",
+   "one": "サーバーの用意や管理をクラウドに任せ、自分はコードだけを動かすやり方。",
+   "oneEn": "Running your code while the cloud provider sets up and manages the servers for you.",
+   "ana": "タクシー。車を持たず整備もせず、乗った分だけ払う。車が無くなったわけではない。",
+   "anaEn": "A taxi: no car to own or maintain, and you pay per ride. The car still exists.",
+   "nova": "Project Nova では使っていない（画面のファイルを置くだけで、自前の処理は持たない）。APIキーを隠す中継役を作るときに出会う。",
+   "novaEn": "Not used: Project Nova only hosts front-end files. You would meet it when building a relay that hides an API key.",
+   "arch": "使う量の波が大きい処理の候補として提案する。実行時間などの上限、混んだときの料金、データを処理する地域を先に確かめる。",
+   "archEn": "Propose it for bursty workloads. First check limits such as run time, the cost at peak load, and where data is processed.",
+   "trip": "呼び出しのたびに別々に動くので、前回の内容を手元の変数に覚えさせても残るとは限らない。保存先を別に持つ。",
+   "tripEn": "Don't rely on variables to remember the last call. Each invocation is independent, so store state elsewhere.",
+   "rel": [
+    "backend",
+    "server",
+    "docker",
+    "apikey"
+   ],
+   "quiz": [],
+   "see": [
+    "cloud"
+   ],
+   "src": [
+    "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+    "https://developers.cloudflare.com/workers/"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "api",
+   "st": 5,
+   "t": "API",
+   "en": "API",
+   "one": "ソフトが別のソフトから使ってもらうために用意した、機能の窓口と決まりごと。",
+   "oneEn": "A set of features and rules that lets one program use another program.",
+   "ana": "レストランの注文窓口。決まった頼み方をすれば、厨房の中を知らなくても料理が届く。",
+   "anaEn": "A restaurant order counter: ask in the agreed way and you get your dish without seeing the kitchen.",
+   "nova": "AI講評は parts/20-techhub/050-SA_INTERVIEW_QA.jsx の callClaudeApi が Claude の API を呼んでいる。",
+   "novaEn": "AI feedback: callClaudeApi in parts/20-techhub/050-SA_INTERVIEW_QA.jsx calls the Claude API.",
+   "arch": "客先のシステムに API があるかを最初に確かめる。AI がデータを読み書きできる範囲と手段は、ここでほぼ決まる。認証、料金、利用制限も一緒に聞く。",
+   "archEn": "First ask whether the client's systems have APIs. They largely decide what AI can read and write. Also ask about auth, cost and limits.",
+   "trip": "画面で手作業できても、同じことが API でできるとは限らない。公式の説明で確かめる。",
+   "tripEn": "Something you can do on screen may not be possible through the API. Check the official docs.",
+   "rel": [
+    "rest",
+    "json",
+    "apikey",
+    "sdk"
+   ],
+   "quiz": [
+    "network",
+    "dataformats",
+    "testing",
+    "tsjs"
+   ],
+   "see": [
+    "itsec",
+    "cloud"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/API",
+    "https://platform.claude.com/docs/en/api/overview"
+   ],
+   "check": "page",
+   "cmd": "POST https://api.anthropic.com/v1/messages"
+  },
+  {
+   "id": "rest",
+   "st": 5,
+   "t": "REST",
+   "en": "REST",
+   "one": "URL で対象を示し、HTTP の決まりに沿ってやり取りする API の設計の考え方。",
+   "oneEn": "A design style for APIs: URLs name things, and standard HTTP rules move them.",
+   "ana": "図書館の棚番号。本（対象）ごとに番号（URL）があり、「見る」「足す」「消す」の操作は共通。",
+   "anaEn": "Library shelf numbers: each book has an address (URL), and view, add and remove work the same way.",
+   "nova": "AI講評で呼ぶ Claude の API は、公式の説明で RESTful API とされる。URL の /v1/messages に POST で送る。",
+   "novaEn": "The Claude API used for AI feedback is described officially as RESTful. Nova POSTs to /v1/messages.",
+   "arch": "「REST API あり」と言われても作りは製品ごとに違う。世の中では HTTP の API を広くそう呼ぶ。仕様書で URL、認証、制限を確かめる。",
+   "archEn": "'We have a REST API' varies by product; many HTTP APIs get that name. Check the spec for URLs, auth and limits.",
+   "trip": "URL の打ち間違いや版（/v1 など）の違いで 404 になる。仕様書の URL と見比べる。",
+   "tripEn": "A typo or wrong version in the URL (such as /v1) gives 404. Compare it with the docs.",
+   "rel": [
+    "api",
+    "httpmethod",
+    "status",
+    "json"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+    "https://platform.claude.com/docs/en/api/overview"
+   ],
+   "check": "page",
+   "cmd": "GET /users/123"
+  },
+  {
+   "id": "json",
+   "st": 5,
+   "t": "JSON",
+   "en": "JSON",
+   "one": "項目名と値の組でデータを表す、文字だけの書き方。",
+   "oneEn": "A text format that writes data as pairs of names and values.",
+   "ana": "記入欄の決まった申込書。「氏名：〇〇」のように欄の名前と中身が組になる。",
+   "anaEn": "A form with labelled boxes: each field name comes with its value.",
+   "nova": "nova-app/package.json や data/ の台帳が JSON。AI講評の依頼と返事も JSON でやり取りする。",
+   "novaEn": "nova-app/package.json and the ledgers in data/ are JSON. AI feedback requests and replies are JSON too.",
+   "arch": "AI の答えをシステムに渡すなら、JSON の項目と型を先に決める。形が崩れたときの検査とやり直しも設計に入れる。",
+   "archEn": "If AI output feeds a system, define the JSON fields and types first. Design checks and retries for broken output.",
+   "trip": "キーや文字列を ' で囲む、末尾に余分なカンマを置く、コメントを書くと読み込めない。",
+   "tripEn": "Single quotes, a trailing comma or a comment will make JSON fail to load.",
+   "rel": [
+    "api",
+    "rest",
+    "sdk"
+   ],
+   "quiz": [
+    "dataformats"
+   ],
+   "see": [
+    "lexicon"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON"
+   ],
+   "check": "page",
+   "cmd": "{\"name\": \"Nova\", \"tags\": [\"AI\", \"学習\"]}"
+  },
+  {
+   "id": "httpmethod",
+   "st": 5,
+   "t": "HTTP メソッド",
+   "en": "HTTP methods",
+   "one": "通信で「何をしたいか」を表す言葉。GET は取得、POST は送信など。",
+   "oneEn": "A word in a web request that says what to do, such as GET to read or POST to send.",
+   "ana": "役所の窓口の用件。「閲覧」「提出」「差し替え」「取り下げ」を最初に伝える。",
+   "anaEn": "Telling a service desk your purpose first: view, submit, replace or withdraw.",
+   "nova": "callClaudeApi は POST で送る。nova-app/scripts/private-site.mjs は Cloudflare の API をメソッドを指定して呼ぶ。",
+   "novaEn": "callClaudeApi sends a POST. nova-app/scripts/private-site.mjs passes a method to call the Cloudflare API.",
+   "arch": "AI エージェントに許す操作は、まず読み取り（GET）に絞る。更新や削除は人の承認を挟む。POST の再試行は二重登録に注意する。",
+   "archEn": "Start AI agents with read access (GET). Require approval for updates and deletes. Retrying a POST can duplicate records.",
+   "trip": "POST を繰り返すと同じデータが2件できることがある。PUT と DELETE は繰り返しても結果が同じ扱い。",
+   "tripEn": "Repeating a POST can create the same record twice. PUT and DELETE are defined as safe to repeat.",
+   "rel": [
+    "rest",
+    "status",
+    "api"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "cloud"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods"
+   ],
+   "check": "page",
+   "cmd": "GET / POST / PUT / PATCH / DELETE"
+  },
+  {
+   "id": "status",
+   "st": 5,
+   "t": "ステータスコード",
+   "en": "Status codes",
+   "one": "通信の結果を表す3桁の番号。200番台は成功、400番台と500番台は失敗。",
+   "oneEn": "A three-digit number for the result of a request: 2xx is success, 4xx and 5xx are errors.",
+   "ana": "宅配の不在票の理由欄。番号を見れば、届いたのか、宛先違いか、相手の都合かが分かる。",
+   "anaEn": "A delivery slip's reason code: it shows if it arrived, the address was wrong, or the other side had a problem.",
+   "nova": "callClaudeApi は 401 なら「APIキーが受け付けられません」と表示。private-site.mjs は 404 ならプロジェクトを作る。",
+   "novaEn": "callClaudeApi shows a key error on 401. private-site.mjs creates the project when it gets 404.",
+   "arch": "障害の切り分けを番号で決めておく。4xx は送る側（キー・権限・内容）、5xx は受ける側が基本。どれを再試行し誰に通知するか決める。",
+   "archEn": "Plan triage by code: 4xx usually means your request (key, rights, content), 5xx the server. Decide retries and alerts.",
+   "trip": "401 は本人確認ができない、403 は本人は分かるが権限が無い。直す場所が違う。",
+   "tripEn": "401 means you are not authenticated. 403 means you are known but not allowed. The fixes differ.",
+   "rel": [
+    "httpmethod",
+    "ratelimit",
+    "api",
+    "errors"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+   ],
+   "check": "page",
+   "cmd": "200 成功 / 401 未認証 / 404 無い / 429 多すぎ / 500 サーバー側の失敗"
+  },
+  {
+   "id": "sdk",
+   "st": 5,
+   "t": "SDK",
+   "en": "SDK",
+   "one": "ある製品やサービス向けの開発を楽にする、道具と部品のひとそろい。",
+   "oneEn": "A set of tools and code that makes it easier to build for a product or service.",
+   "ana": "料理キット。材料と手順がそろっていて、一から集めるより早く失敗が少ない。",
+   "anaEn": "A meal kit: ingredients and steps in one box, faster and with fewer mistakes than starting from scratch.",
+   "nova": "Project Nova では SDK を使わず、fetch（通信の命令）で Claude の API を直接呼ぶ。本格的な開発で出会う。",
+   "novaEn": "Nova uses no SDK; it calls the Claude API directly with fetch. You will meet SDKs in larger projects.",
+   "arch": "公式 SDK は認証の付け足し、再試行、エラー処理などを代わりにやる。本番では SDK を基本に提案し、使う言語の対応と版の更新を確かめる。",
+   "archEn": "Official SDKs handle auth, retries and errors. Suggest them for production, then check language support and updates.",
+   "trip": "古い記事の書き方が、今の版の SDK では動かないことがある。版を確かめて公式の説明を見る。",
+   "tripEn": "Code from an old article may not work with your SDK version. Check the version and official docs.",
+   "rel": [
+    "api",
+    "library",
+    "apikey",
+    "mcp"
+   ],
+   "quiz": [
+    "tsjs",
+    "go"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/SDK",
+    "https://platform.claude.com/docs/en/api/overview",
+    "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python"
+   ],
+   "check": "page",
+   "cmd": "pip install anthropic"
+  },
+  {
+   "id": "apikey",
+   "st": 5,
+   "t": "APIキー",
+   "en": "API key",
+   "one": "API を使う側を見分けるための秘密の文字列。漏れると他人に使われる。",
+   "oneEn": "A secret string that identifies who is using an API. If it leaks, others can use it.",
+   "ana": "法人カードの番号。持っている人が使えて、請求は持ち主に来る。",
+   "anaEn": "A company card number: whoever has it can use it, and the owner gets the bill.",
+   "nova": "AI講評は利用者が自分のキーを入力する。保存はブラウザ内で、進捗バックアップには入れない（main.jsx）。",
+   "novaEn": "Users enter their own key for AI feedback. It stays in the browser and is left out of backups (main.jsx).",
+   "arch": "誰の名義で発行し、どこに保管し、いつ作り直すかを決める。権限は必要最小限にする。ブラウザに届くコードに会社のキーを埋めない。",
+   "archEn": "Decide who owns each key, where it is stored and when to rotate it. Grant least privilege. Never ship it to browsers.",
+   "trip": "コードに直接書いて Git に入れてしまう。漏れたら消すだけでなく、キーを作り直して差し替える。",
+   "tripEn": "Keys get hardcoded and committed to Git. If one leaks, issue a new key and delete the old one.",
+   "rel": [
+    "envvar",
+    "secrets",
+    "auth",
+    "gitignore"
+   ],
+   "quiz": [
+    "network",
+    "containers",
+    "git"
+   ],
+   "see": [
+    "itsec",
+    "gh900"
+   ],
+   "src": [
+    "https://platform.claude.com/docs/en/api/overview",
+    "https://docs.github.com/en/rest/authentication/keeping-your-api-credentials-secure"
+   ],
+   "check": "page",
+   "cmd": "x-api-key: <APIキー>"
+  },
+  {
+   "id": "envvar",
+   "st": 5,
+   "t": "環境変数と .env",
+   "en": "Environment variables & .env",
+   "one": "プログラムの外から渡す設定値。.env はそれを並べて書くファイル。",
+   "oneEn": "Settings passed to a program from outside. A .env file lists them.",
+   "ana": "店ごとの設定メモ。同じマニュアル（コード）でも、店によって鍵や住所を差し替える。",
+   "anaEn": "A note kept at each shop: same manual (code), but each shop fills in its own keys and address.",
+   "nova": ".env は使っていない。deploy-private.yml が Cloudflare の値を渡し、private-site.mjs が process.env で読む。",
+   "novaEn": "No .env file. deploy-private.yml passes the Cloudflare values; private-site.mjs reads them via process.env.",
+   "arch": "開発用と本番用の値を分ける。秘密の値は .env を Git に入れず、本番は秘密情報の管理機能を使う。誰が見られるかも確かめる。",
+   "archEn": "Separate dev and production values. Keep secret .env files out of Git, use a secret store in production, check access.",
+   "trip": "Vite では VITE_ で始まる値が画面側に公開される。.env を直したら起動し直す。",
+   "tripEn": "In Vite, VITE_ values are visible in the browser. Restart the server after editing .env.",
+   "rel": [
+    "apikey",
+    "secrets",
+    "gitignore",
+    "actions"
+   ],
+   "quiz": [
+    "containers",
+    "git",
+    "go"
+   ],
+   "see": [
+    "itsec"
+   ],
+   "src": [
+    "https://nodejs.org/api/environment_variables.html",
+    "https://vite.dev/guide/env-and-mode",
+    "https://docs.github.com/en/rest/authentication/keeping-your-api-credentials-secure"
+   ],
+   "check": "page",
+   "cmd": "node --env-file=.env app.js"
+  },
+  {
+   "id": "webhook",
+   "st": 5,
+   "t": "Webhook",
+   "en": "Webhook",
+   "one": "出来事が起きたとき、相手のサービスがこちらの URL へ知らせを送る仕組み。",
+   "oneEn": "A way for a service to send a message to your URL when something happens.",
+   "ana": "宅配の到着通知。何度も郵便受けを見に行かなくても、届いたら知らせが来る。",
+   "anaEn": "A delivery alert: no need to keep checking the mailbox, you are told when it arrives.",
+   "nova": "Project Nova では使っていない。外のサービスの出来事をきっかけに処理を動かすときに出会う。",
+   "novaEn": "Nova does not use webhooks. You will meet them when an outside event should start your process.",
+   "arch": "「問い合わせが来たら AI が下書き」のような自動化の入口。署名の確認で送り主を確かめ、受信失敗時の再送と二重処理の対策を決める。",
+   "archEn": "A trigger for automation, like AI drafting a reply to a new inquiry. Verify signatures and plan redelivery and duplicates.",
+   "trip": "受けてすぐ返事をしないと失敗扱いになる（GitHub は10秒以内）。重い処理は後に回す。",
+   "tripEn": "Reply quickly or it counts as failed (GitHub: within 10 seconds). Do heavy work afterwards.",
+   "rel": [
+    "api",
+    "httpmethod",
+    "actions",
+    "json"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "gh900"
+   ],
+   "src": [
+    "https://docs.github.com/en/webhooks/about-webhooks",
+    "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "ratelimit",
+   "st": 5,
+   "t": "レート制限",
+   "en": "Rate limits",
+   "one": "一定の時間に使える回数や量の上限。超えると 429 が返ることが多い。",
+   "oneEn": "A cap on how much you can use in a period of time. Going over often returns 429.",
+   "ana": "人気店の整理券。一度に入れる人数が決まっていて、超えた人は少し待つ。",
+   "anaEn": "A busy shop's numbered tickets: only so many get in at once, and others wait.",
+   "nova": "callClaudeApi に自動の再試行は無い。失敗すると理由と、Claude に貼り付けて続ける窓が出る。",
+   "novaEn": "callClaudeApi has no auto-retry. On failure it shows why, plus a box to continue by pasting into Claude.",
+   "arch": "利用人数と処理量を見積もり、上限と照らす。429 は retry-after（待つ秒数）に従う。順番待ちの仕組みと費用の上限も設計する。",
+   "archEn": "Estimate users and volume against limits. On 429, obey retry-after (seconds to wait). Design queues and spend caps.",
+   "trip": "すぐ何度も送り直すと悪化する。Claude の API は利用段階の月額上限でも 429 になり、すぐには直らない。",
+   "tripEn": "Instant retries make it worse. The Claude API's tier spend cap also gives 429; a short wait will not fix it.",
+   "rel": [
+    "status",
+    "api",
+    "apikey",
+    "errors"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "lexicon",
+    "itsec"
+   ],
+   "src": [
+    "https://platform.claude.com/docs/en/api/rate-limits",
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+   ],
+   "check": "page",
+   "cmd": "retry-after: 30"
+  },
+  {
+   "id": "mcp",
+   "st": 5,
+   "t": "MCP",
+   "en": "MCP",
+   "one": "AI アプリを外のデータや道具につなぐための、公開された共通の決まり。",
+   "oneEn": "An open standard for connecting AI applications to outside data and tools.",
+   "ana": "USB-C の差し込み口。形が共通なので、いろいろな機器を同じやり方でつなげる。",
+   "anaEn": "A USB-C port: one common shape lets you connect many devices the same way.",
+   "nova": "アプリ本体は MCP サーバーではない。出典の確認手順では Microsoft Learn の MCP で公式文書を読む。",
+   "novaEn": "The app is not an MCP server. Its fact-check steps read official docs through the Microsoft Learn MCP.",
+   "arch": "社内データを AI につなぐ標準の候補。どのサーバーを許すか、読み取りだけか、誰の権限で動くかを決め、提供元を確かめる。",
+   "archEn": "A standard option for linking company data to AI. Decide allowed servers, read-only or not, whose rights, and vet providers.",
+   "trip": "つながらないときは、まずサーバーの起動の設定とログイン状態を確かめる。",
+   "tripEn": "If it will not connect, check the server settings and your sign-in first.",
+   "rel": [
+    "api",
+    "sdk",
+    "apikey",
+    "auth"
+   ],
+   "quiz": [
+    "tsjs"
+   ],
+   "see": [
+    "lexicon"
+   ],
+   "src": [
+    "https://modelcontextprotocol.io/docs/getting-started/intro",
+    "https://modelcontextprotocol.io/docs/learn/architecture"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "auth",
+   "st": 6,
+   "t": "認証と認可",
+   "en": "Authentication & authorization",
+   "one": "認証は「誰か」の確認。認可は、その人に「何を許すか」を決めること。",
+   "oneEn": "Authentication checks who you are. Authorization decides what you are allowed to do.",
+   "ana": "ホテルのフロントで身分証を見せるのが認証。渡されたカードキーで入れる部屋が決まっているのが認可。",
+   "anaEn": "Showing your ID at the hotel desk is authentication. The rooms your key card opens are authorization.",
+   "nova": "全部入りの版は Cloudflare Access で守る。メールの確認コードで認証し、本人のアドレスだけを許可する決まりが認可。",
+   "novaEn": "The full edition sits behind Cloudflare Access. An emailed code authenticates you; a policy allows only your address.",
+   "arch": "AI に社内文書を検索させるときは、利用者ごとの閲覧権限が回答にも効くかを確かめる。ログインできる＝全部読める、にしない設計を提案する。",
+   "archEn": "When AI searches company documents, check that each user's read permissions also apply to answers. Signing in must not mean seeing everything.",
+   "trip": "ログインできたのに「403」などで開けないのは、認証は通ったが認可（権限）が足りないことが多い。",
+   "tripEn": "Signed in but still blocked (often a 403)? Authentication worked; you probably lack permission.",
+   "rel": [
+    "oauth",
+    "apikey",
+    "status",
+    "secrets"
+   ],
+   "quiz": [
+    "git",
+    "network"
+   ],
+   "see": [
+    "itsec",
+    "cloud"
+   ],
+   "src": [
+    "https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Authentication",
+    "https://developers.cloudflare.com/cloudflare-one/access-controls/policies/"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "oauth",
+   "st": 6,
+   "t": "OAuth",
+   "en": "OAuth",
+   "one": "パスワードを渡さずに、別のアプリへ範囲を限った権限を与える仕組み。",
+   "oneEn": "A way to give another app limited access to your data without handing it your password.",
+   "ana": "家の合鍵を丸ごと渡さず、「この部屋だけ・期限つき」の入館証を発行して渡すようなもの。",
+   "anaEn": "Instead of copying your house key, you issue a visitor pass for one room, for a limited time.",
+   "nova": "Project Nova では使っていない。AI ツールに「Google や GitHub との連携を許可しますか」と聞かれる画面で出会う。",
+   "novaEn": "Project Nova does not use it. You meet it when an AI tool asks to connect to your Google or GitHub account.",
+   "arch": "AI エージェントを社内 SaaS につなぐときは、要求する権限の範囲（スコープ）を必要最小限にする。誰が許可し、どう取り消すかも決めておく。",
+   "archEn": "When connecting an AI agent to company SaaS, request the narrowest scopes. Decide who can approve access and how to revoke it.",
+   "trip": "「redirect_uri が一致しない」エラーは、登録した戻り先 URL と実際の URL が1文字でも違うと出る。",
+   "tripEn": "A redirect_uri mismatch error appears when the return URL differs from the registered one, even slightly.",
+   "rel": [
+    "auth",
+    "api",
+    "secrets",
+    "mcp"
+   ],
+   "quiz": [
+    "network"
+   ],
+   "see": [
+    "itsec"
+   ],
+   "src": [
+    "https://datatracker.ietf.org/doc/html/rfc6749",
+    "https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "secrets",
+   "st": 6,
+   "t": "シークレット管理",
+   "en": "Secrets management",
+   "one": "パスワードや APIキーなどの秘密を、コードと分けて安全に保管・利用すること。",
+   "oneEn": "Keeping passwords, API keys and other secrets out of your code, and storing and using them safely.",
+   "ana": "金庫の暗証番号を、作業手順書に書かずに、必要な人だけが開ける保管箱に入れておくこと。",
+   "anaEn": "You do not write the safe's code in the manual. You keep it in a locked box only the right people can open.",
+   "nova": "配置に使う CLOUDFLARE_API_TOKEN は GitHub の secrets に登録。AI講評のキーはブラウザ内に置き、進捗バックアップに入れない。",
+   "novaEn": "The deploy token is a GitHub secret. The AI feedback key stays in the browser and is left out of progress backups.",
+   "arch": "誰がキーを発行・保管・交換するかを決める。権限は最小にする。漏れたときは、まずそのキーを無効にして作り直す手順を用意する。",
+   "archEn": "Decide who issues, stores and rotates keys, and grant minimum rights. If one leaks, revoke and replace it first.",
+   "trip": "キーを書いたまま Git にコミットすると、後で消しても履歴に残る。消すより先にキーを無効にする。",
+   "tripEn": "A committed key stays in Git history even after you delete it. Revoke the key before cleaning up.",
+   "rel": [
+    "apikey",
+    "envvar",
+    "gitignore",
+    "auth"
+   ],
+   "quiz": [
+    "git",
+    "network",
+    "containers"
+   ],
+   "see": [
+    "itsec",
+    "gh900"
+   ],
+   "src": [
+    "https://docs.github.com/en/actions/concepts/security/secrets",
+    "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning"
+   ],
+   "check": "page",
+   "cmd": ""
+  },
+  {
+   "id": "logs",
+   "st": 6,
+   "t": "ログ",
+   "en": "Logs",
+   "one": "プログラムが「いつ何をしたか」を書き残した記録。",
+   "oneEn": "A written record of what a program did and when.",
+   "ana": "飛行機のフライトレコーダー。何か起きたあとで、順を追って原因をたどる手がかりになる。",
+   "anaEn": "Like a flight recorder: after something goes wrong, you can trace what happened step by step.",
+   "nova": "配置の経過は GitHub の Actions の実行ログで見る。画面側は、ハブが落ちると console.error で「[Nova] hub crashed:」と残す。",
+   "novaEn": "Deploy progress is in the GitHub Actions run logs. If a hub crashes, the app logs “[Nova] hub crashed:” to the console.",
+   "arch": "AI の入力・出力・操作をどこまで記録するかを決める。個人情報や秘密を残さないこと、保存期間、誰が見られるかを客先と確かめる。",
+   "archEn": "Decide how much AI input, output and actions to record. Agree on retention, access, and keeping personal data and secrets out.",
+   "trip": "長いログの最後だけ見て原因を見落とす。失敗した手順を開き、最初に出たエラーから読む。",
+   "tripEn": "Reading only the end of a long log hides the cause. Open the failed step and start at the first error.",
+   "rel": [
+    "errors",
+    "debug",
+    "actions",
+    "secrets"
+   ],
+   "quiz": [
+    "network",
+    "dataformats",
+    "containers",
+    "testing",
+    "python"
+   ],
+   "see": [
+    "itsec",
+    "cloud"
+   ],
+   "src": [
+    "https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs",
+    "https://developer.mozilla.org/en-US/docs/Web/API/console/error_static"
+   ],
+   "check": "page",
+   "cmd": "console.log(\"ここまで来た\", value)"
+  },
+  {
+   "id": "errors",
+   "st": 6,
+   "t": "エラーとスタックトレース",
+   "en": "Errors & stack traces",
+   "one": "エラーは失敗の知らせ。スタックトレースは、そこに至る呼び出しの道順。",
+   "oneEn": "An error says something failed. A stack trace shows the chain of calls that led there.",
+   "ana": "荷物の追跡記録。どこを通って、どこで止まったかが順に並んでいる。",
+   "anaEn": "Like parcel tracking: it lists the stops in order and shows where things got stuck.",
+   "nova": "ハブの1つでエラーが起きても全体は白くならない。「このセクションでエラーが発生しました」と原因の文が出る（90-portal.jsx）。",
+   "novaEn": "One failing hub does not blank the whole app. It shows “This section hit an error” with the message (90-portal.jsx).",
+   "arch": "AI の呼び出しは失敗することがある。失敗時に利用者へ何を見せ、再試行するか、誰に知らせるかを設計に入れる。",
+   "archEn": "AI calls can fail. Design what users see, whether to retry, and who gets notified.",
+   "trip": "長い英語に圧倒される。まず種類と説明の行、次に自分のファイル名と行番号を探す（Python は末尾の行から読む）。",
+   "tripEn": "Long traces look scary. Find the error type and message, then your file and line. In Python, start at the bottom.",
+   "rel": [
+    "logs",
+    "debug",
+    "status",
+    "testing"
+   ],
+   "quiz": [
+    "testing",
+    "python",
+    "go",
+    "rust",
+    "cppcuda"
+   ],
+   "see": [],
+   "src": [
+    "https://docs.python.org/3/tutorial/errors.html"
+   ],
+   "check": "page",
+   "cmd": "Traceback (most recent call last): … TypeError: …"
+  },
+  {
+   "id": "testing",
+   "st": 6,
+   "t": "テスト",
+   "en": "Testing",
+   "one": "プログラムが期待どおりに動くかを、決めた入力と答えで確かめること。",
+   "oneEn": "Checking that a program behaves as expected, using set inputs and expected results.",
+   "ana": "料理を出す前の味見。毎回同じ項目を確かめれば、味が変わったことにすぐ気づける。",
+   "anaEn": "Like tasting a dish before serving. Check the same things every time and you notice changes quickly.",
+   "nova": "npm run build は、先に問題バンクと体系図などの検査を走らせる。画面はビルド後に smoke.mjs で全ハブを開いて確かめる。",
+   "novaEn": "npm run build first runs checks on quiz banks and diagrams. After building, smoke.mjs opens every hub.",
+   "arch": "AI の答えは毎回同じとは限らない。評価用の質問集と合格ラインを客先と決め、モデルや指示文を変えるたびに測り直す。",
+   "archEn": "AI answers can vary. Agree on a test question set and a pass mark, and re-measure after each model or prompt change.",
+   "trip": "テストが通っても「全部正しい」ではない。確かめていない場面は、そのまま残っている。",
+   "tripEn": "Passing tests do not mean everything is right. Cases you did not test remain unchecked.",
+   "rel": [
+    "debug",
+    "cicd",
+    "build",
+    "errors"
+   ],
+   "quiz": [
+    "testing",
+    "python",
+    "containers",
+    "go"
+   ],
+   "see": [
+    "lexicon"
+   ],
+   "src": [
+    "https://nodejs.org/api/test.html",
+    "https://docs.python.org/3/library/unittest.html"
+   ],
+   "check": "page",
+   "cmd": "node --test ／ python -m unittest"
+  },
+  {
+   "id": "debug",
+   "st": 6,
+   "t": "デバッグ",
+   "en": "Debugging",
+   "one": "不具合の原因を突き止めて直す作業。",
+   "oneEn": "Finding the cause of a problem in a program and fixing it.",
+   "ana": "水漏れの調査。元栓から順に調べて、どこで漏れているかを絞り込んでから直す。",
+   "anaEn": "Like tracing a water leak: check section by section, narrow down the spot, then repair it.",
+   "nova": "エラーの行番号が作業用の写しのものなら、node nova-app/scripts/nova-src.mjs locate <行番号> で元の部品を探す。",
+   "novaEn": "For a line number in the combined source, run node nova-app/scripts/nova-src.mjs locate <line> to find the part.",
+   "arch": "不具合が指示文・参照データ・モデル・プログラムのどこから来るかを切り分ける。再現する手順と入力を残す運用を提案する。",
+   "archEn": "Separate whether a fault comes from the prompt, the data, the model or the code. Propose keeping inputs and steps to reproduce it.",
+   "trip": "一度に何か所も直すと、何が効いたか分からなくなる。1つ変えて、1回確かめる。",
+   "tripEn": "Changing many things at once hides what worked. Change one thing, then check.",
+   "rel": [
+    "logs",
+    "errors",
+    "testing",
+    "editor"
+   ],
+   "quiz": [
+    "testing",
+    "python"
+   ],
+   "see": [],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger",
+    "https://nodejs.org/en/learn/getting-started/debugging"
+   ],
+   "check": "page",
+   "cmd": "debugger; ／ node --inspect app.js"
+  },
+  {
+   "id": "semver",
+   "st": 6,
+   "t": "バージョン番号（SemVer）",
+   "en": "Version numbers (SemVer)",
+   "one": "「大.中.小」の3つの数字で、変更の大きさを伝える番号の付け方。",
+   "oneEn": "A MAJOR.MINOR.PATCH numbering scheme that signals how big a change is.",
+   "ana": "本の版。大は「作り直した改訂版」、中は「章の追加」、小は「誤字の修正」にあたる。",
+   "anaEn": "Like book editions: major is a rewrite, minor adds a chapter, patch fixes typos.",
+   "nova": "nova-app/package.json の react は ^18.3.1、vite は ^5.3.4。^ は大の数字を変えない新版を許す印。lock では vite は 5.4.21。",
+   "novaEn": "package.json has react ^18.3.1 and vite ^5.3.4. ^ allows newer releases with the same major; the lock file has vite 5.4.21.",
+   "arch": "部品を大の版で上げるときは、動かなくなる変更があり得る。更新の時期、試験、戻し方を保守の計画に入れるよう提案する。",
+   "archEn": "A major upgrade can break things. Put upgrade timing, testing and rollback into the maintenance plan.",
+   "trip": "大の数字が上がった版を何も確かめずに入れて動かなくなる。0.x の版は、小さな更新でも変わり得る。",
+   "tripEn": "Installing a new major version unchecked can break your app. With 0.x, any update may change things.",
+   "rel": [
+    "npm",
+    "lockfile",
+    "library",
+    "testing"
+   ],
+   "quiz": [
+    "go"
+   ],
+   "see": [],
+   "src": [
+    "https://semver.org/",
+    "https://docs.npmjs.com/about-semantic-versioning"
+   ],
+   "check": "page",
+   "cmd": "\"react\": \"^18.3.1\""
+  },
+  {
+   "id": "database",
+   "st": 6,
+   "t": "データベースと SQL",
+   "en": "Databases & SQL",
+   "one": "データベースは整理して保存し、探せる仕組み。SQL はそれを操作する言葉。",
+   "oneEn": "A database stores organized data so you can search it. SQL is the language for working with many of them.",
+   "ana": "図書館の書庫と目録。SQL は「この条件の本を出して」と司書に頼む注文票。",
+   "anaEn": "A library's stacks and catalog. SQL is the request slip: “bring me the books that match this.”",
+   "nova": "データベースは使っていない。学習の進捗はブラウザの localStorage に保存し、根拠データは data/ の JSON ファイルで持つ。",
+   "novaEn": "No database is used. Study progress lives in the browser's localStorage; source data is kept as JSON files in data/.",
+   "arch": "AI につなぐデータがどこにあり、誰が更新し、どこまで読ませるかを確かめる。AI に SQL を実行させるなら、読み取り専用の権限を提案する。",
+   "archEn": "Check where the data lives, who updates it and what AI may read. If AI runs SQL, propose read-only access.",
+   "trip": "入力の文字をそのまま SQL につなげると、命令を差し込まれる（SQL インジェクション）。値は ? などで別に渡す。",
+   "tripEn": "Gluing user input into SQL allows SQL injection. Pass values separately with placeholders such as ?.",
+   "rel": [
+    "backup",
+    "backend",
+    "json",
+    "server"
+   ],
+   "quiz": [
+    "sql",
+    "network",
+    "dataformats"
+   ],
+   "see": [
+    "cloud",
+    "itsec"
+   ],
+   "src": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+    "https://docs.python.org/3/library/sqlite3.html"
+   ],
+   "check": "page",
+   "cmd": "SELECT name FROM users WHERE id = ?;"
+  },
+  {
+   "id": "backup",
+   "st": 6,
+   "t": "バックアップ",
+   "en": "Backups",
+   "one": "壊れたり消したりしても戻せるように、データの写しを別に取っておくこと。",
+   "oneEn": "Keeping a separate copy of data so you can restore it after damage or deletion.",
+   "ana": "家の鍵の合鍵を、別の場所に預けておくこと。同じかばんに入れると一緒になくす。",
+   "anaEn": "Keep a spare key somewhere else. In the same bag, you lose both.",
+   "nova": "画面左下の「進捗バックアップ」で nova-progress-日付.json を書き出し、別の端末で読み込める。APIキーは入らない。",
+   "novaEn": "“Progress backup” (bottom left) exports nova-progress-<date>.json, which you can load elsewhere. API keys are not included.",
+   "arch": "どこまで戻せれば業務が続くか、何時間で戻すかを客先と決める。復元を実際に試す日も計画に入れる。",
+   "archEn": "Agree how much data loss and downtime the business can accept, and schedule real restore drills.",
+   "trip": "取っただけで戻したことがなく、いざという時に戻せない。ブラウザの保存データは消えることもある。",
+   "tripEn": "A backup never restored may fail when needed. Data stored in a browser can also be lost.",
+   "rel": [
+    "database",
+    "git",
+    "github",
+    "hosting"
+   ],
+   "quiz": [
+    "git"
+   ],
+   "see": [
+    "itsec"
+   ],
+   "src": [
+    "https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository",
+    "https://www.postgresql.org/docs/current/backup.html",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+   ],
+   "check": "page",
+   "cmd": "git clone --mirror <URL>"
+  }
+ ]
+}

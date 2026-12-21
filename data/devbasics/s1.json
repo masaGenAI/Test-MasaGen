@@ -1,0 +1,317 @@
+[
+ {
+  "id": "terminal",
+  "st": 1,
+  "t": "ターミナル・CLI",
+  "en": "Terminal & CLI",
+  "one": "文字で命令を打ってパソコンを動かす画面と、その操作のしかた（CLI）。",
+  "oneEn": "A window where you control the computer by typing commands. That style of use is called a CLI.",
+  "ana": "ボタンを押す代わりに、注文を紙に書いて厨房の窓口に渡すようなもの。",
+  "anaEn": "Instead of pressing buttons, you hand a written order through the kitchen window.",
+  "nova": "nova-app フォルダで npm run dev や npm run build を打つ。よく使う命令は CLAUDE.md に一覧がある。",
+  "novaEn": "You run npm run dev or npm run build inside the nova-app folder. CLAUDE.md lists the common commands.",
+  "arch": "AI エージェントはターミナルで命令を実行できる。客先では、実行を許す命令、人の承認が要る命令、記録の残し方を先に決める。",
+  "archEn": "AI agents can run terminal commands. With clients, decide first which are allowed, which need human approval, and how to log them.",
+  "trip": "Windows の cmd では ls が動かない（dir を使う）。rm で消したファイルはごみ箱に残らない。",
+  "tripEn": "ls fails in Windows cmd (use dir). Files removed with rm do not go to the recycle bin.",
+  "cmd": "cd nova-app && npm run build",
+  "rel": [
+   "shell",
+   "path",
+   "npm"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "shell",
+  "st": 1,
+  "t": "シェル",
+  "en": "Shell",
+  "one": "打った命令を読み取って実行するプログラム。bash や PowerShell など。",
+  "oneEn": "The program that reads your commands and runs them, such as bash or PowerShell.",
+  "ana": "ターミナルが受付の窓口なら、シェルは注文を聞いて手配する係の人。",
+  "anaEn": "If the terminal is the counter window, the shell is the clerk who takes the order and arranges it.",
+  "nova": "deploy-private.yml の run: と、govdojo-maintenance の fetch.sh（#!/bin/sh）がシェルの書き方。",
+  "novaEn": "The run: steps in deploy-private.yml and fetch.sh (#!/bin/sh) in govdojo-maintenance are shell scripts.",
+  "arch": "手順書や自動化は、どのシェルで動かすかで書き方が変わる。客先の PC（Windows）とサーバー（Linux）の違いを確かめ、対象を明記する。",
+  "archEn": "Scripts and runbooks differ by shell. Check the client's PCs (Windows) against the servers (Linux) and state which one you target.",
+  "trip": "ネットの命令をそのまま貼って失敗する。bash 向けと PowerShell 向けは書き方が違う。",
+  "tripEn": "A command copied from the web fails because it was written for bash, not PowerShell, or the reverse.",
+  "cmd": "echo $PATH",
+  "rel": [
+   "terminal",
+   "path",
+   "envvar"
+  ],
+  "quiz": [
+   "git",
+   "containers"
+  ],
+  "see": [],
+  "src": [
+   "https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line",
+   "https://docs.npmjs.com/cli/v11/commands/npm-run"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "path",
+  "st": 1,
+  "t": "PATH（パス）",
+  "en": "PATH",
+  "one": "命令の名前を打ったとき、本体を探しに行くフォルダの一覧。",
+  "oneEn": "The list of folders searched to find a program when you type its name.",
+  "ana": "会社の内線表。表に載っている部署なら、名前を言うだけで取り次いでもらえる。",
+  "anaEn": "Like an office directory: if a team is listed, saying its name is enough to reach it.",
+  "nova": "PATH を自分で設定する箇所はない。dev の中身が vite だけで動くのは、npm run が node_modules/.bin を PATH に足すから。",
+  "novaEn": "The project sets no PATH itself. The dev script can just say vite because npm run adds node_modules/.bin to PATH.",
+  "arch": "道具の導入で PATH の変更や管理者権限が要ることがある。客先では誰が設定するか、全員の PC で同じにする方法を情報システム部門と確かめる。",
+  "archEn": "Installing tools may need PATH changes or admin rights. Ask IT who sets this up and how to keep every PC the same.",
+  "trip": "入れたのに「command not found」。PATH に無いか、古いターミナルを開いたままのことがある。",
+  "tripEn": "'command not found' after installing: the folder is not in PATH, or an old terminal is still open.",
+  "cmd": "echo $PATH（PowerShell は $Env:PATH）",
+  "rel": [
+   "shell",
+   "terminal",
+   "envvar"
+  ],
+  "quiz": [],
+  "see": [],
+  "src": [
+   "https://www.gnu.org/software/bash/manual/html_node/Command-Search-and-Execution.html",
+   "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables",
+   "https://docs.npmjs.com/cli/v11/commands/npm-run"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "nodejs",
+  "st": 1,
+  "t": "Node.js",
+  "en": "Node.js",
+  "one": "ブラウザの外で JavaScript を動かすための実行環境。",
+  "oneEn": "A runtime that lets JavaScript run outside the browser.",
+  "ana": "ブラウザの中で働いていた JavaScript に、パソコンやサーバーという別の職場を用意するもの。",
+  "anaEn": "It gives JavaScript, once a browser-only worker, a second workplace on your PC or a server.",
+  "nova": "nova-src.mjs、ビルド、smoke.mjs は Node.js で動く。deploy-private.yml は版 20（サポート終了済み）を指定している。",
+  "novaEn": "nova-src.mjs, the build and smoke.mjs run on Node.js. deploy-private.yml pins version 20, which is past end of life.",
+  "arch": "本番では LTS（長期サポート版）を使うよう提案する。客先で使っている版と、サポート終了の時期、上げる担当者を確かめる。",
+  "archEn": "Recommend LTS (long-term support) releases for production. Check the client's version, its end date and who upgrades it.",
+  "trip": "「node が見つからない」は未導入か PATH の問題。版が違うと動かないこともある。",
+  "tripEn": "'node not found' means it is missing or not in PATH. A different version can also break things.",
+  "cmd": "node -v",
+  "rel": [
+   "npm",
+   "path",
+   "backend"
+  ],
+  "quiz": [
+   "tsjs"
+  ],
+  "see": [],
+  "src": [
+   "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+   "https://nodejs.org/en/about/previous-releases"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "npm",
+  "st": 1,
+  "t": "npm と package.json",
+  "en": "npm & package.json",
+  "one": "npm は部品（パッケージ）を入れる道具。package.json はその注文書。",
+  "oneEn": "npm installs packages (reusable code). package.json is the project's order sheet.",
+  "ana": "package.json は料理の材料表と作り方のメモ。npm はそれを見て材料を仕入れる係。",
+  "anaEn": "package.json is the ingredient list and recipe notes; npm is the buyer who fetches them.",
+  "nova": "nova-app/package.json に react や vite などの部品と、dev・build・validate の命令が書いてある。",
+  "novaEn": "nova-app/package.json lists packages such as react and vite, plus the dev, build and validate scripts.",
+  "arch": "外部の部品を使うことは、他人のコードを取り込むこと。追加の承認ルール、ライセンス、脆弱性の確認を誰が担うかを決める。",
+  "archEn": "Adding a package means taking in other people's code. Decide who approves it and who checks licences and vulnerabilities.",
+  "trip": "package.json の無いフォルダで npm run すると失敗する。まず nova-app に移動する。",
+  "tripEn": "npm run fails in a folder without package.json. Move into nova-app first.",
+  "cmd": "npm install",
+  "rel": [
+   "nodejs",
+   "lockfile",
+   "library"
+  ],
+  "quiz": [
+   "tsjs",
+   "containers"
+  ],
+  "see": [],
+  "src": [
+   "https://docs.npmjs.com/about-npm",
+   "https://docs.npmjs.com/cli/v11/configuring-npm/package-json"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "lockfile",
+  "st": 1,
+  "t": "lock ファイル",
+  "en": "Lock file",
+  "one": "実際に入れた部品の版を、すべて記録するファイル。",
+  "oneEn": "A file that records the exact version of every package installed.",
+  "ana": "材料表が「小麦粉」なら、lock ファイルは買った銘柄と製造番号まで残すレシート。",
+  "anaEn": "If the ingredient list says 'flour', the lock file is the receipt with the exact brand and batch.",
+  "nova": "nova-app/package-lock.json がこれ。deploy-private.yml は npm ci で、この記録どおりに部品を入れる。",
+  "novaEn": "This is nova-app/package-lock.json. deploy-private.yml uses npm ci to install exactly what it records.",
+  "arch": "「自分の PC では動く」を防ぐため、lock ファイルを Git に入れ、自動処理では npm ci を使うよう提案する。差分で部品の変化も追える。",
+  "archEn": "To avoid 'works on my machine', commit the lock file and use npm ci in pipelines. Diffs also show package changes.",
+  "trip": "package.json と lock の中身がずれると npm ci はエラーで止まる。npm install で直してコミットする。",
+  "tripEn": "npm ci stops if package.json and the lock file disagree. Fix with npm install, then commit.",
+  "cmd": "npm ci",
+  "rel": [
+   "npm",
+   "cicd",
+   "semver"
+  ],
+  "quiz": [
+   "containers",
+   "python"
+  ],
+  "see": [],
+  "src": [
+   "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json",
+   "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "python",
+  "st": 1,
+  "t": "Python と pip",
+  "en": "Python & pip",
+  "one": "Python は読みやすい言語。pip はその追加部品を入れる道具。",
+  "oneEn": "Python is a readable programming language. pip installs add-on packages for it.",
+  "ana": "Python が台所なら、pip は必要な調理器具を取り寄せる通販の窓口。",
+  "anaEn": "If Python is the kitchen, pip is the mail-order desk for extra tools.",
+  "nova": "data/ や .claude/skills/ の道具の多くが Python。PDF を扱うときは pip で PyMuPDF をその都度入れる。",
+  "novaEn": "Many tools in data/ and .claude/skills/ are Python. PyMuPDF is installed with pip when a PDF task needs it.",
+  "arch": "AI の試作は Python が使われることが多い。客先では使える版、部品の取得元（PyPI か社内の置き場か）、持ち込みの承認を確かめる。",
+  "archEn": "AI prototypes often use Python. Check allowed versions, where packages come from (PyPI or internal) and who approves them.",
+  "trip": "入れたのに import できない。別の Python の pip を使っていることがある。python -m pip なら防げる。",
+  "tripEn": "Import fails after install: pip belonged to another Python. Use python -m pip.",
+  "cmd": "python -m pip install pymupdf",
+  "rel": [
+   "venv",
+   "library",
+   "path"
+  ],
+  "quiz": [
+   "python",
+   "progbasics"
+  ],
+  "see": [],
+  "src": [
+   "https://docs.python.org/3/installing/index.html",
+   "https://docs.python.org/3/tutorial/venv.html"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "venv",
+  "st": 1,
+  "t": "仮想環境（venv）",
+  "en": "Virtual environment (venv)",
+  "one": "プロジェクトごとに、Python の部品を分けて置く専用の場所。",
+  "oneEn": "A separate place for each project's Python packages.",
+  "ana": "仕事ごとに別の道具箱を持つこと。ある箱の道具を替えても、他の箱は変わらない。",
+  "anaEn": "A separate toolbox for each job: changing a tool in one box leaves the others alone.",
+  "nova": "Project Nova では使っていない（.gitignore に .venv/ の行はある）。案件ごとに部品の版が違うときに出会う。",
+  "novaEn": "Project Nova does not use it, though .gitignore lists .venv/. You will need it when projects require different versions.",
+  "arch": "複数の AI 試作が同じ PC で壊し合わないよう、案件ごとの venv と requirements.txt（部品の一覧）を引き継ぎ物に含める。",
+  "archEn": "Keep AI prototypes from breaking each other: one venv per project, and include requirements.txt in the handover.",
+  "trip": "有効化を忘れると別の場所に入る。フォルダごと移すと壊れるので作り直す。",
+  "tripEn": "Skip activation and packages go elsewhere. Moving the folder breaks it, so recreate it.",
+  "cmd": "python -m venv .venv && source .venv/bin/activate",
+  "rel": [
+   "python",
+   "path",
+   "gitignore"
+  ],
+  "quiz": [
+   "python"
+  ],
+  "see": [],
+  "src": [
+   "https://docs.python.org/3/library/venv.html",
+   "https://docs.python.org/3/tutorial/venv.html"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "editor",
+  "st": 1,
+  "t": "エディタ・IDE",
+  "en": "Editor & IDE",
+  "one": "エディタはコードを書く道具。IDE は実行や不具合調べもまとめた道具。",
+  "oneEn": "An editor is for writing code. An IDE also bundles building and debugging tools.",
+  "ana": "エディタは書きやすいノート。IDE は机・工具・検査台がそろった作業場。",
+  "anaEn": "An editor is a good notebook; an IDE is a workshop with a bench, tools and a test stand.",
+  "nova": "特定のエディタは指定していない（.vscode 設定は無い）。原稿の写し ProjectNova.jsx は約100MBで、丸ごと開かない。",
+  "novaEn": "No editor is required (there are no .vscode settings). The ProjectNova.jsx working copy is about 100 MB; do not open it whole.",
+  "arch": "AI 機能つきのエディタは、ファイルを書き換え命令も実行できる。客先では、コードの送り先、使える範囲、差分を人が確認する手順を確かめる。",
+  "archEn": "AI-enabled editors can edit files and run commands. Check where code is sent, what is allowed, and who reviews the changes.",
+  "trip": "知らないフォルダをすぐ「信頼」しない。中の設定やコードが動くことがある。",
+  "tripEn": "Do not trust an unknown folder right away: its code may then be run. Review it first.",
+  "cmd": "",
+  "rel": [
+   "extension",
+   "terminal",
+   "debug"
+  ],
+  "quiz": [],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://code.visualstudio.com/docs/getstarted/getting-started",
+   "https://code.visualstudio.com/docs/supporting/faq",
+   "https://developer.mozilla.org/en-US/docs/Glossary/IDE"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "extension",
+  "st": 1,
+  "t": "拡張機能",
+  "en": "Extensions",
+  "one": "エディタやブラウザに、あとから機能を足す追加部品。",
+  "oneEn": "Add-ons that give an editor or browser new features.",
+  "ana": "スマホに入れるアプリのようなもの。便利になるが、入れる相手は選ぶ。",
+  "anaEn": "Like apps on a phone: handy, but choose carefully whom you install from.",
+  "nova": "Project Nova では使っていない。VS Code で言語の補助や AI の機能を足すときに出会う。",
+  "novaEn": "Project Nova does not use any. You meet them when adding language support or AI features to VS Code.",
+  "arch": "VS Code の拡張機能は本体と同じ権限で動く。客先では許可する一覧を決め（extensions.allowed）、発行元を確かめるよう提案する。",
+  "archEn": "VS Code extensions run with the same permissions as VS Code. Propose an allow list (extensions.allowed) and check publishers.",
+  "trip": "名前が似た別物を入れてしまう。発行元と ID（publisher.extension）を確かめる。",
+  "tripEn": "Installing a look-alike by mistake. Check the publisher and the ID (publisher.extension).",
+  "cmd": "code --install-extension ms-python.python",
+  "rel": [
+   "editor",
+   "library",
+   "secrets"
+  ],
+  "quiz": [],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://code.visualstudio.com/docs/editor/extension-marketplace"
+  ],
+  "check": "page"
+ }
+]

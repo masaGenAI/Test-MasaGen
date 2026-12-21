@@ -25,6 +25,8 @@ import ITSEC_SCEN from "./data/itsec-scenarios.json";
 import ITSEC_PRAC from "./data/itsec-practice.json";
 // TechHub「AI駆動開発 資料」の資料一覧・示唆（2026-12-15 調査）。技術道場の問題の src はここの id を指す
 import AIDD_LIB from "./data/aidd-library.json";
+// TechHub「開発の基礎」の60語（原稿 data/devbasics/、python3 data/devbasics/build.py が生成）
+import DEVBASICS from "./data/devbasics.json";
 
 // =============================================================================
 // QUIZ SAVE SLOT — ゲームのセーブのように、クイズの途中経過を1スロット保存/再開する

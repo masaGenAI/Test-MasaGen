@@ -3551,6 +3551,14 @@ function DevLangView() {
     setCatKey(c.key);
     setOrderMode(null); setOrder(null);
   };
+  // 「開発の基礎」のカードから分野を指定して開いたとき
+  const { jump: __dbJump } = useJump();
+  useEffect(() => {
+    if (__dbJump && __dbJump.tab === "dojo" && __dbJump.dojoView === "devlang" && __dbJump.devCat) {
+      const c = DEV_QUIZ.find((x) => x.key === __dbJump.devCat);
+      if (c) { setDone(false); setPos(0); pickCat(c); }
+    }
+  }, [__dbJump && __dbJump.nonce]);
   // 出題順を確定してクイズ開始
   const startWithOrder = (mode) => {
     const idxs = cat.questions.map((_, i) => i);

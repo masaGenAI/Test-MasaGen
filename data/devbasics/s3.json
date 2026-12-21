@@ -1,0 +1,301 @@
+[
+ {
+  "id": "git",
+  "st": 3,
+  "t": "Git",
+  "en": "Git",
+  "one": "ファイルの変更の履歴を記録し、管理する道具（バージョン管理システム）。",
+  "oneEn": "A version control system that records the history of changes to your files.",
+  "ana": "ゲームのセーブ。区切りごとに保存しておけば、後でその時点を見たり戻したりできる。",
+  "anaEn": "Like save points in a game: save at each milestone, then look back at it or return to it later.",
+  "nova": "アプリの原稿（nova-app/src/parts/ など）の履歴を Git で残している。git log で過去の記録を一覧できる。",
+  "novaEn": "The app's source (such as nova-app/src/parts/) is kept under Git. Run git log to list its history.",
+  "arch": "AI にコードを書かせる案件ほど、Git を前提にする。何が変わったかを人が確かめ、問題があれば戻せる体制かを最初に確認する。",
+  "archEn": "The more AI writes the code, the more you need Git. Check early that people can review each change and undo it if something breaks.",
+  "trip": "Git と GitHub は別物。Git は自分の PC だけでも動く。GitHub は Git の保管と共有のサービス。",
+  "tripEn": "Git is not GitHub. Git works on your own computer; GitHub is a service for hosting and sharing Git projects.",
+  "cmd": "git status",
+  "rel": [
+   "repo",
+   "commit",
+   "github"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+   "https://docs.github.com/en/get-started/start-your-journey/what-is-github"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "repo",
+  "st": 3,
+  "t": "リポジトリ",
+  "en": "Repository",
+  "one": "プロジェクトのファイルと、その変更の履歴をまとめた保管場所。",
+  "oneEn": "The place that holds a project's files together with their full change history.",
+  "ana": "案件ごとの書類棚。今の書類だけでなく、過去の版も全部しまってある。",
+  "anaEn": "A filing cabinet for one project that keeps the current papers and every past version.",
+  "nova": "このアプリ全体が1つのリポジトリ（masaGenAI/Test-MasaGen）。nova-app/、data/、docs/ などが入っている。",
+  "novaEn": "The whole app lives in one repository (masaGenAI/Test-MasaGen), including nova-app/, data/ and docs/.",
+  "arch": "公開か非公開か、誰が読み書きできるかを最初に決める。客先のコードやデータを置く場所は、情報システム部門の承認を取る。",
+  "archEn": "Decide first whether it is public or private and who can read or write. Get IT approval for where client code and data are stored.",
+  "trip": "公開（public）のリポジトリは誰でも中身を読める。客先の資料や鍵を置く前に公開範囲を確かめる。",
+  "tripEn": "Anyone can read a public repository. Check its visibility before adding client files or keys.",
+  "cmd": "git clone <リポジトリのURL>",
+  "rel": [
+   "git",
+   "commit",
+   "github",
+   "gitignore"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "commit",
+  "st": 3,
+  "t": "コミット",
+  "en": "Commit",
+  "one": "変更をひとまとまりにして、説明文つきで履歴に記録すること。",
+  "oneEn": "Recording a set of changes in the history, with a message that describes them.",
+  "ana": "作業日誌の1件。その時点の全体の写真に、「何をしたか」のメモを添えて残す。",
+  "anaEn": "One entry in a work diary: a snapshot of the project with a note saying what you did.",
+  "nova": "コミット前に nova-app/ で npm run nova:sync を実行する決まり。作業用の写しだけ直すと、変更が記録されない。",
+  "novaEn": "Rule: run npm run nova:sync in nova-app/ before committing. Edits made only to the working copy are not recorded.",
+  "arch": "AI が作った変更も、小さく分けてコミットさせる。説明文から目的が追えれば、監査や原因調査で「いつ何を変えたか」を示せる。",
+  "archEn": "Have AI-made changes committed in small steps. Clear messages let you show what changed and when during audits or troubleshooting.",
+  "trip": "保存しただけでは記録されない。git add で選び忘れたファイルは、コミットに入らない。",
+  "tripEn": "Saving a file does not record it. Changes you did not stage with git add are left out of the commit.",
+  "cmd": "git add ファイル名 && git commit -m \"Fix typo\"",
+  "rel": [
+   "git",
+   "branch",
+   "pushpull"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/docs/git-commit",
+   "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "branch",
+  "st": 3,
+  "t": "ブランチ",
+  "en": "Branch",
+  "one": "本流に影響を与えずに、別の流れで作業を進めるための枝分かれ。",
+  "oneEn": "A separate line of work that lets you make changes without touching the main line.",
+  "ana": "清書した企画書はそのままにして、コピーに下書きする。よければ清書に取り込む。",
+  "anaEn": "Keeping the final proposal untouched while you try ideas on a copy, then bringing the good ones back.",
+  "nova": "claude/app-usage-question-1rkdar ブランチに nova-app/ の変更を push すると、ログインが要るサイトに自動で置き直される。",
+  "novaEn": "Pushing nova-app/ changes to the claude/app-usage-question-1rkdar branch redeploys the login-protected site.",
+  "arch": "どのブランチが本番につながるかを確かめる。本番用には、直接の書き込みを止めてレビューを必須にする保護を提案する（使えるかはプランによる）。",
+  "archEn": "Find out which branch feeds production. Propose protecting it so changes need review (availability depends on the GitHub plan).",
+  "trip": "直したのに反映されない原因が、別のブランチで作業していたこと、はよくある。先に今の場所を見る。",
+  "tripEn": "A fix that never shows up is often on a different branch. Check which branch you are on first.",
+  "cmd": "git switch -c 新しいブランチ名",
+  "rel": [
+   "commit",
+   "merge",
+   "pr"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+   "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "pushpull",
+  "st": 3,
+  "t": "プッシュとプル",
+  "en": "Push & pull",
+  "one": "プッシュは手元の記録を共有先へ送ること。プルは共有先の変更を取ってきて取り込むこと。",
+  "oneEn": "Push sends your commits to a shared repository. Pull fetches its changes and merges them into your branch.",
+  "ana": "共有フォルダーとのやりとり。プッシュは提出、プルはみんなの最新版の受け取り。",
+  "anaEn": "Like a shared folder: push is handing in your work, pull is getting everyone's latest.",
+  "nova": "push すると、nova-app/ の変更などがあれば deploy-private.yml が動く（対象のブランチだけ）。",
+  "novaEn": "A push to the target branch that changes nova-app/ (among other paths) triggers deploy-private.yml.",
+  "arch": "push が本番反映の引き金になる構成かを確かめる。そうなら、誰がどのブランチに push できるかと、反映前の検査を決める。",
+  "archEn": "Check whether a push goes straight to production. If so, decide who may push to which branch and what checks run first.",
+  "trip": "push が rejected になるのは、多くは共有先が先に進んでいるため。先に取り込む。強制の push で上書きしない。",
+  "tripEn": "A rejected push usually means the remote has newer commits. Pull them in first; do not force push over them.",
+  "cmd": "git pull　／　git push origin ブランチ名",
+  "rel": [
+   "commit",
+   "branch",
+   "merge",
+   "github"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/docs/git-push",
+   "https://git-scm.com/docs/git-pull"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "pr",
+  "st": 3,
+  "t": "プルリクエスト",
+  "en": "Pull request",
+  "one": "変更を本流に取り込む前に、内容を見せて相談・確認してもらうための提案。",
+  "oneEn": "A proposal to merge changes, so others can discuss and review them first.",
+  "ana": "稟議書。「この変更を入れたい」と出して、確認と承認を受けてから反映する。",
+  "anaEn": "An approval request: you say what you want to change, and it goes in after people check it.",
+  "nova": "このリポジトリでもプルリクエストを使っている。例：#17（Consulting Hub への変更管理タブの追加）。",
+  "novaEn": "This repository uses pull requests. Example: #17, which added a change management tab to the Consulting Hub.",
+  "arch": "AI が書いたコードの人による確認点として提案する。誰が承認するか、自動テストの合格を条件にするかを客先と決める。",
+  "archEn": "Propose it as the human checkpoint for AI-written code. Agree who approves and whether tests must pass before merging.",
+  "trip": "作っただけでは本流に入らない。下書き（Draft）のままではマージできない。",
+  "tripEn": "Opening one does not change the main branch. A draft pull request cannot be merged.",
+  "cmd": "",
+  "rel": [
+   "branch",
+   "merge",
+   "github",
+   "commit"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "merge",
+  "st": 3,
+  "t": "マージと競合",
+  "en": "Merge & conflicts",
+  "one": "マージは分かれた変更を1つにまとめること。自動でまとめられない箇所が競合。",
+  "oneEn": "Merging combines separate lines of work. A conflict is a spot Git cannot combine by itself.",
+  "ana": "2人が直した原稿を1冊にまとめる作業。同じ段落を違う内容に直していたら、人が選ぶ。",
+  "anaEn": "Combining two people's edits into one document: if both rewrote the same paragraph, a person must choose.",
+  "nova": "履歴に「Merge pull request #17」などのマージの記録がある。git log --merges で一覧できる。",
+  "novaEn": "The history has merge commits such as 'Merge pull request #17'. List them with git log --merges.",
+  "arch": "同じファイルを人や AI が同時に直すと競合が起きやすい。担当の分け方、こまめな取り込み、解決後のテストを決めておく。",
+  "archEn": "Conflicts arise when people or AI agents edit the same lines. Plan who owns what, merge often and test after resolving.",
+  "trip": "<<<<<<< や >>>>>>> の印が残ったら未解決。直して印を消し、git add してコミットする。",
+  "tripEn": "Leftover <<<<<<< or >>>>>>> markers mean it is unresolved. Fix the text, remove them, git add and commit.",
+  "cmd": "git merge ブランチ名　／　git merge --abort",
+  "rel": [
+   "branch",
+   "pr",
+   "pushpull"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/docs/git-merge"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "github",
+  "st": 3,
+  "t": "GitHub",
+  "en": "GitHub",
+  "one": "Git のリポジトリを置いて、共有・レビュー・自動化までできるサービス。",
+  "oneEn": "A platform for hosting Git repositories, reviewing changes and automating work.",
+  "ana": "Git が「記録帳」なら、GitHub はそれを預けて皆で使う「オンラインの共同オフィス」。",
+  "anaEn": "If Git is the logbook, GitHub is the online office where the team keeps it and works on it together.",
+  "nova": "原稿の置き場所で、GitHub Actions（.github/workflows/）が配置も受け持つ。100MiB を超えるファイルは置けない。",
+  "novaEn": "It hosts the source, and GitHub Actions (.github/workflows/) deploys the app. Files over 100 MiB are blocked.",
+  "arch": "客先の利用ルールを確かめる：使える契約、認証の方法、公開範囲、秘密情報の扱い。AI ツールをつなぐなら、読み書きできる範囲も決める。",
+  "archEn": "Check the client's rules: plan, sign-in method, visibility and secrets. If AI tools connect to it, limit what they can read and write.",
+  "trip": "鍵を push してしまったら、ファイルを消すだけでは足りない。まずその鍵を無効にして作り直す。",
+  "tripEn": "If you push a key, deleting the file is not enough. First revoke or rotate the key.",
+  "cmd": "",
+  "rel": [
+   "git",
+   "repo",
+   "pr",
+   "actions"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+   "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+   "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "gitignore",
+  "st": 3,
+  "t": ".gitignore",
+  "en": ".gitignore",
+  "one": "Git に記録させないファイルやフォルダーを書いておく一覧。",
+  "oneEn": "A file that lists which files and folders Git should leave untracked.",
+  "ana": "引っ越しの「持って行かない物リスト」。書いた物は箱に詰めない。",
+  "anaEn": "A 'do not pack' list for moving day: whatever is on it stays out of the box.",
+  "nova": "nova-app/.gitignore で node_modules/、dist/、作業用の写し src/ProjectNova.jsx などを記録から外している。",
+  "novaEn": "nova-app/.gitignore keeps node_modules/, dist/ and the working copy src/ProjectNova.jsx out of Git.",
+  "arch": ".env などの秘密情報、生成物、客先データを外す設定が、最初のコミット前にあるかを確かめる。AI にコードを書かせる前にも点検する。",
+  "archEn": "Before the first commit, check that secrets such as .env, build output and client data are ignored. Recheck before AI writes code.",
+  "trip": "一度記録したファイルは、後から書いても外れない。git rm --cached で記録の対象から外す（履歴には残る）。",
+  "tripEn": "Ignoring does not affect files already tracked. Use git rm --cached to untrack them; old commits still hold them.",
+  "cmd": "node_modules/",
+  "rel": [
+   "git",
+   "repo",
+   "commit",
+   "secrets"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://git-scm.com/docs/gitignore"
+  ],
+  "check": "page"
+ }
+]

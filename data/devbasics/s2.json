@@ -1,0 +1,374 @@
+[
+ {
+  "id": "localhost",
+  "st": 2,
+  "t": "localhost とポート",
+  "en": "localhost & ports",
+  "one": "localhost は自分の機械を指す名前。ポートは通信の受付窓口の番号。",
+  "oneEn": "localhost is the name for your own machine. A port is a numbered door where a program receives traffic.",
+  "ana": "localhost は「自宅」、ポートは「部屋番号」。同じ家でも、部屋ごとに違う係が応対する。",
+  "anaEn": "localhost is your own house; the port is the room number. A different helper answers in each room.",
+  "nova": "npm run dev で http://localhost:5173 を開く。vite.config.js は host: true なので、同じネットワークの端末からも届く。",
+  "novaEn": "npm run dev serves http://localhost:5173. vite.config.js sets host: true, so devices on the same network can reach it too.",
+  "arch": "試作を社内の人に見せる前に、どの範囲から接続できるかを確かめる。localhost 以外に開くなら、認証とデータの中身を点検する。",
+  "archEn": "Before showing a prototype around the office, check who can connect to it. If it listens beyond localhost, review login and the data it holds.",
+  "trip": "localhost の URL を他人に送っても開けない。相手の localhost は相手の機械を指すため。",
+  "tripEn": "A localhost URL you send to someone will not open your app: on their side, localhost means their own machine.",
+  "cmd": "npm run dev   →   http://localhost:5173",
+  "rel": [
+   "server",
+   "vite",
+   "terminal",
+   "https"
+  ],
+  "quiz": [
+   "network",
+   "containers"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/Port",
+   "https://www.rfc-editor.org/rfc/rfc6761.html#section-6.3",
+   "https://vite.dev/config/server-options"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "frontend",
+  "st": 2,
+  "t": "フロントエンド",
+  "en": "Frontend",
+  "one": "利用者のブラウザの中で動く部分。画面の見た目と操作を受け持つ。",
+  "oneEn": "The part that runs in the user's browser and handles what people see and do.",
+  "ana": "お店でいう「客席と注文票」。お客さんが直接見て、触れるところ。",
+  "anaEn": "Like the dining room and order slip in a restaurant: what customers see and touch.",
+  "nova": "nova-app/src/parts/ の React 部品と、public/ の HTML ハブがフロントエンド。どれもブラウザの中で動く。",
+  "novaEn": "The React parts in nova-app/src/parts/ and the HTML hubs in public/ are the frontend. All of them run in the browser.",
+  "arch": "ブラウザに渡したコードは利用者が中身を見られる。APIキーや社外秘の判定ルールを画面側に置かない設計を提案し、確かめる。",
+  "archEn": "Users can inspect any code sent to the browser. Propose a design that keeps API keys and confidential rules out of it, and verify that.",
+  "trip": "画面の入力チェックだけで安全だと思いがち。ブラウザから来るデータは書き換えられる。",
+  "tripEn": "Screen-side input checks alone are not safety: any data coming from a browser can be altered.",
+  "cmd": "",
+  "rel": [
+   "backend",
+   "react",
+   "server",
+   "api"
+  ],
+  "quiz": [
+   "tsjs"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "backend",
+  "st": 2,
+  "t": "バックエンド",
+  "en": "Backend",
+  "one": "サーバー側で動く部分。データの保存や処理など、画面の裏側の仕事をする。",
+  "oneEn": "The part that runs on a server and does behind-the-screen work such as storing and processing data.",
+  "ana": "お店の「厨房と倉庫」。客席からは見えないが、注文に応じて料理を作る。",
+  "anaEn": "The kitchen and storeroom: out of sight, but they prepare what each order asks for.",
+  "nova": "自前のバックエンドは無い。進捗はブラウザの localStorage に保存し、AI講評はキーを入れた場合だけ Anthropic の API を直接呼ぶ。",
+  "novaEn": "It has no backend of its own. Progress stays in browser localStorage; AI feedback calls Anthropic's API directly only if you enter a key.",
+  "arch": "社内向け生成AIでは、APIキーの保管、権限の確認、利用ログの記録をバックエンドに置く構成を提案する。画面から直接AIを呼ばせない。",
+  "archEn": "For in-house generative AI, propose a backend that holds API keys, checks permissions and logs usage, rather than calling the AI from the screen.",
+  "trip": "保存先が無いことに気づかず、別の端末で開くと進捗が消えたように見える。",
+  "tripEn": "With no server-side storage, progress seems to vanish when you open the app on another device.",
+  "cmd": "",
+  "rel": [
+   "frontend",
+   "server",
+   "database",
+   "api"
+  ],
+  "quiz": [
+   "tsjs",
+   "network"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "framework",
+  "st": 2,
+  "t": "フレームワーク",
+  "en": "Framework",
+  "one": "アプリの作り方の型と、よく使う機能をまとめた土台。",
+  "oneEn": "A foundation that bundles common features with a set way of building an app.",
+  "ana": "間取りが決まった「建売の骨組み」。早く建つが、決まった流儀に沿って作る。",
+  "anaEn": "A prefabricated house frame: quick to build on, but you follow its layout.",
+  "nova": "Next.js などの全部入りの土台は使わず、画面は React、組み立ては Vite を組み合わせている（nova-app/package.json）。",
+  "novaEn": "No all-in-one framework such as Next.js: React draws the screens and Vite builds them (nova-app/package.json).",
+  "arch": "選定では、本当に必要か、チームが扱えるか、保守の情報が十分か、アクセシビリティや対応ブラウザを満たすかを確かめる。",
+  "archEn": "When choosing one, check whether it is needed, the team can handle it, docs and community are solid, and accessibility and browsers are covered.",
+  "trip": "流行で選び、学習の手間が勝って進まなくなる。小さな画面には不要なこともある。",
+  "tripEn": "Picking a trendy one can stall work on the learning curve. A small page may not need any.",
+  "cmd": "",
+  "rel": [
+   "library",
+   "react",
+   "vite"
+  ],
+  "quiz": [
+   "progbasics",
+   "python",
+   "tsjs"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "react",
+  "st": 2,
+  "t": "React と JSX",
+  "en": "React & JSX",
+  "one": "React は画面を部品で組み立てるライブラリ。JSX は部品の見た目を書く記法。",
+  "oneEn": "React is a library for building screens from components. JSX is the syntax for writing their markup.",
+  "ana": "画面をレゴで作るようなもの。ボタンや一覧という「部品」を組み合わせる。",
+  "anaEn": "Like building a screen with LEGO: you combine pieces such as buttons and lists.",
+  "nova": "nova-app/src/parts/ の .jsx ファイルが画面の原稿。src/main.jsx が全体をブラウザに表示する。",
+  "novaEn": "The .jsx files in nova-app/src/parts/ are the screen sources. src/main.jsx puts the app into the browser.",
+  "arch": "AIにUIを作らせるときは、部品を小さく分けて再利用する方針を指示する。引き継ぎ先に React を保守できる人がいるかも確かめる。",
+  "archEn": "When AI generates a UI, ask for small reusable components. Also check that whoever takes over can maintain React.",
+  "trip": "部品名を小文字で始めると、HTMLのタグと扱われて表示されない。タグの閉じ忘れもエラーになる。",
+  "tripEn": "A component name starting in lowercase is treated as an HTML tag and will not render. Unclosed tags are errors.",
+  "cmd": "function Hello() { return <h1>こんにちは</h1>; }",
+  "rel": [
+   "frontend",
+   "framework",
+   "vite",
+   "typescript"
+  ],
+  "quiz": [],
+  "see": [],
+  "src": [
+   "https://react.dev/learn",
+   "https://react.dev/learn/writing-markup-with-jsx",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "typescript",
+  "st": 2,
+  "t": "TypeScript",
+  "en": "TypeScript",
+  "one": "JavaScript に「型（値の種類の決まり）」を足した言語。実行前に間違いを見つける。",
+  "oneEn": "JavaScript plus types (rules about kinds of values), so mistakes are caught before the code runs.",
+  "ana": "記入欄に「数字のみ」と書いた申請書。出す前に書き間違いに気づける。",
+  "anaEn": "A form that says \"numbers only\" in a box, so you spot mistakes before submitting.",
+  "nova": "Project Nova では使っていない（画面は .jsx と .js）。型のあるコードの案件や、公式の見本を読むときに出会う。",
+  "novaEn": "Project Nova does not use it (screens are .jsx and .js). You will meet it in typed codebases and official samples.",
+  "arch": "AIが書くコードの点検手段として、型チェックを自動検査に入れる提案をする。型は実行時には消えるので、外から来るデータの確認は別に要る。",
+  "archEn": "Propose type checking as an automated guard on AI-written code. Types are erased at runtime, so incoming data still needs its own validation.",
+  "trip": "Vite は .ts を変換するだけで型を調べない。ビルドが通っても型の誤りは残ることがある。",
+  "tripEn": "Vite only converts .ts files and does not check types, so a successful build can still hide type errors.",
+  "cmd": "let count: number = 0;    /  npx tsc --noEmit",
+  "rel": [
+   "react",
+   "build",
+   "testing",
+   "json"
+  ],
+  "quiz": [
+   "tsjs",
+   "progbasics"
+  ],
+  "see": [],
+  "src": [
+   "https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html",
+   "https://vite.dev/guide/features"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "build",
+  "st": 2,
+  "t": "ビルド",
+  "en": "Build",
+  "one": "書いたコードを、配って動かせる形のファイルに変換してまとめる作業。",
+  "oneEn": "Turning your source code into a set of files ready to publish and run.",
+  "ana": "原稿を印刷所で製本する工程。書いた紙の束が、配れる本になる。",
+  "anaEn": "Like a print shop binding a manuscript into a book you can hand out.",
+  "nova": "nova-app で npm run build。先に原稿と問題の検査が走り、通ると dist/ にファイルができる。check-dist.mjs が大きさを点検する。",
+  "novaEn": "Run npm run build in nova-app. Source and quiz checks run first, then files go to dist/. check-dist.mjs checks their size.",
+  "arch": "検査に通らないと公開できない流れを提案する。誰がどの版を作ったか追えるよう、手元ではなく自動の仕組みでビルドする。",
+  "archEn": "Propose that nothing ships unless checks pass, and build in an automated pipeline, not on a laptop, so every release can be traced.",
+  "trip": "原稿を直したのに画面が変わらないのは、ビルドし直していないか、古い dist を見ていることがある。",
+  "tripEn": "If an edit does not show up, you may not have rebuilt, or you are looking at an old dist folder.",
+  "cmd": "npm run build",
+  "rel": [
+   "vite",
+   "cicd",
+   "deploy",
+   "testing"
+  ],
+  "quiz": [
+   "containers",
+   "rust",
+   "cppcuda"
+  ],
+  "see": [],
+  "src": [
+   "https://vite.dev/guide/build",
+   "https://vite.dev/guide/static-deploy"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "vite",
+  "st": 2,
+  "t": "Vite",
+  "en": "Vite",
+  "one": "開発中の確認用サーバーと、公開用ファイルを作るビルドを受け持つ道具。",
+  "oneEn": "A tool that provides a development server and builds the files you publish.",
+  "ana": "試作台と仕上げ機が一緒になった作業机。直すとすぐ見え、最後に製品にする。",
+  "anaEn": "A workbench with a test stand and a finishing machine: see changes quickly, then produce the product.",
+  "nova": "nova-app/vite.config.js で設定。npm run dev が確認用、npm run build が dist/ を作る。Nova は Vite 5 系。",
+  "novaEn": "Configured in nova-app/vite.config.js. npm run dev is for checking; npm run build makes dist/. Nova uses Vite 5.",
+  "arch": "版が上がると必要な Node.js の版や対応ブラウザが変わる。客先の端末のブラウザと開発環境の版を、更新の前に確かめる。",
+  "archEn": "New versions can change the required Node.js version and supported browsers. Check client browsers and dev setups before upgrading.",
+  "trip": "公式の最新手順をまねると、手元の Node.js や Vite の版が合わず起動しないことがある。",
+  "tripEn": "Following the latest docs can fail if your Node.js or Vite version does not match what they assume.",
+  "cmd": "npm create vite@latest",
+  "rel": [
+   "build",
+   "nodejs",
+   "react",
+   "localhost"
+  ],
+  "quiz": [
+   "tsjs"
+  ],
+  "see": [],
+  "src": [
+   "https://vite.dev/guide/",
+   "https://vite.dev/guide/build",
+   "https://vite.dev/config/server-options"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "library",
+  "st": 2,
+  "t": "ライブラリと依存関係",
+  "en": "Libraries & dependencies",
+  "one": "ライブラリは再利用できる部品集。それが無いと動かない関係が依存関係。",
+  "oneEn": "A library is reusable code. A dependency is code your app needs in order to work.",
+  "ana": "料理の「市販のだし」。自分で作らずに使えるが、切れたり中身が変わると味に響く。",
+  "anaEn": "Like store-bought stock: it saves work, but if it runs out or changes, your dish changes.",
+  "nova": "nova-app/package.json の dependencies は react・react-dom・lucide-react（アイコン）。新しい追加は事前に相談する決まり。",
+  "novaEn": "nova-app/package.json lists react, react-dom and lucide-react (icons). Adding a new one requires asking first.",
+  "arch": "AI導入では、使う部品の一覧、ライセンス、脆弱性の点検方法、更新の担当を決める。AIが勧めた部品は実在と出所を確かめる。",
+  "archEn": "Agree on a parts list, licenses, vulnerability checks and an update owner. Verify that any package an AI suggests exists and is trustworthy.",
+  "trip": "「module not found」は、取り込みの命令（npm install）をしていないか、名前の打ち間違いが多い。",
+  "tripEn": "\"Module not found\" often means you have not run npm install, or the package name is misspelled.",
+  "cmd": "npm install <名前>  /  npm audit",
+  "rel": [
+   "npm",
+   "lockfile",
+   "framework",
+   "semver"
+  ],
+  "quiz": [
+   "progbasics",
+   "python",
+   "tsjs"
+  ],
+  "see": [
+   "itsec"
+  ],
+  "src": [
+   "https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file",
+   "https://docs.npmjs.com/cli/v11/commands/npm-audit"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "static",
+  "st": 2,
+  "t": "静的サイト",
+  "en": "Static site",
+  "one": "用意したファイルを、サーバーがそのまま配るサイト。",
+  "oneEn": "A site where the server sends prepared files exactly as they are.",
+  "ana": "刷り上がったパンフレットを渡す窓口。相手に合わせて書き直さない。",
+  "anaEn": "A counter handing out printed leaflets: nothing is rewritten for each visitor.",
+  "nova": "ビルドでできた dist/ を Cloudflare Pages に置く静的サイト。クイズの操作や採点はブラウザ側で動く。",
+  "novaEn": "The built dist/ folder is published to Cloudflare Pages as a static site. Quizzes and scoring run in the browser.",
+  "arch": "社内の資料閲覧や試作は、静的サイトで足りるかを先に考える。守る対象が増える保存や権限管理が要るなら、サーバー側を足す。",
+  "archEn": "For internal docs or prototypes, first ask if static is enough. Add server-side parts only for saved data or per-user permissions.",
+  "trip": "「静的」でも誰でも見られる場所に置けば中身は丸見え。秘密は入れず、必要ならログインをかける。",
+  "tripEn": "Static does not mean private: anyone who can open the site can read its files. Keep secrets out and add login.",
+  "cmd": "npm run build   →   dist/",
+  "rel": [
+   "build",
+   "hosting",
+   "server",
+   "cdn"
+  ],
+  "quiz": [
+   "git",
+   "network"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction",
+   "https://vite.dev/guide/static-deploy"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "server",
+  "st": 2,
+  "t": "サーバー",
+  "en": "Server",
+  "one": "他の機器やプログラムの求めに応じてサービスを提供する機械やソフト。",
+  "oneEn": "A machine or program that provides a service when another device or program asks.",
+  "ana": "注文を受けて品を出す「カウンターの係」。頼む側をクライアントと呼ぶ。",
+  "anaEn": "The person at the counter who serves orders. The one asking is called the client.",
+  "nova": "手元では Vite の開発サーバー、公開先では Cloudflare Pages が画面を配る。自分で常時動かすサーバーは持たない。",
+  "novaEn": "Vite's dev server serves the app locally; Cloudflare Pages serves it online. You run no always-on server of your own.",
+  "arch": "自社で持つか、クラウドに任せるかを、運用の担当、停止時の影響、データの置き場所で比べて提案する。",
+  "archEn": "Compare running your own with using a cloud service: who operates it, what an outage costs, and where the data lives.",
+  "trip": "開発サーバーを止める（Ctrl+C）と画面が開けなくなる。本番公開の代わりにはならない。",
+  "tripEn": "Stop the dev server (Ctrl+C) and the page no longer loads. It is not a substitute for real publishing.",
+  "cmd": "npm run preview   →   http://localhost:4173",
+  "rel": [
+   "localhost",
+   "backend",
+   "static",
+   "serverless"
+  ],
+  "quiz": [
+   "network",
+   "containers",
+   "tsjs"
+  ],
+  "see": [
+   "cloud"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server",
+   "https://vite.dev/guide/static-deploy"
+  ],
+  "check": "page"
+ }
+]

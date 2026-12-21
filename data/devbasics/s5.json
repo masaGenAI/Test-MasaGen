@@ -1,0 +1,378 @@
+[
+ {
+  "id": "api",
+  "st": 5,
+  "t": "API",
+  "en": "API",
+  "one": "ソフトが別のソフトから使ってもらうために用意した、機能の窓口と決まりごと。",
+  "oneEn": "A set of features and rules that lets one program use another program.",
+  "ana": "レストランの注文窓口。決まった頼み方をすれば、厨房の中を知らなくても料理が届く。",
+  "anaEn": "A restaurant order counter: ask in the agreed way and you get your dish without seeing the kitchen.",
+  "nova": "AI講評は parts/20-techhub/050-SA_INTERVIEW_QA.jsx の callClaudeApi が Claude の API を呼んでいる。",
+  "novaEn": "AI feedback: callClaudeApi in parts/20-techhub/050-SA_INTERVIEW_QA.jsx calls the Claude API.",
+  "arch": "客先のシステムに API があるかを最初に確かめる。AI がデータを読み書きできる範囲と手段は、ここでほぼ決まる。認証、料金、利用制限も一緒に聞く。",
+  "archEn": "First ask whether the client's systems have APIs. They largely decide what AI can read and write. Also ask about auth, cost and limits.",
+  "trip": "画面で手作業できても、同じことが API でできるとは限らない。公式の説明で確かめる。",
+  "tripEn": "Something you can do on screen may not be possible through the API. Check the official docs.",
+  "cmd": "POST https://api.anthropic.com/v1/messages",
+  "rel": [
+   "rest",
+   "json",
+   "apikey",
+   "sdk"
+  ],
+  "quiz": [
+   "network",
+   "dataformats",
+   "testing",
+   "tsjs"
+  ],
+  "see": [
+   "itsec",
+   "cloud"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/API",
+   "https://platform.claude.com/docs/en/api/overview"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "rest",
+  "st": 5,
+  "t": "REST",
+  "en": "REST",
+  "one": "URL で対象を示し、HTTP の決まりに沿ってやり取りする API の設計の考え方。",
+  "oneEn": "A design style for APIs: URLs name things, and standard HTTP rules move them.",
+  "ana": "図書館の棚番号。本（対象）ごとに番号（URL）があり、「見る」「足す」「消す」の操作は共通。",
+  "anaEn": "Library shelf numbers: each book has an address (URL), and view, add and remove work the same way.",
+  "nova": "AI講評で呼ぶ Claude の API は、公式の説明で RESTful API とされる。URL の /v1/messages に POST で送る。",
+  "novaEn": "The Claude API used for AI feedback is described officially as RESTful. Nova POSTs to /v1/messages.",
+  "arch": "「REST API あり」と言われても作りは製品ごとに違う。世の中では HTTP の API を広くそう呼ぶ。仕様書で URL、認証、制限を確かめる。",
+  "archEn": "'We have a REST API' varies by product; many HTTP APIs get that name. Check the spec for URLs, auth and limits.",
+  "trip": "URL の打ち間違いや版（/v1 など）の違いで 404 になる。仕様書の URL と見比べる。",
+  "tripEn": "A typo or wrong version in the URL (such as /v1) gives 404. Compare it with the docs.",
+  "cmd": "GET /users/123",
+  "rel": [
+   "api",
+   "httpmethod",
+   "status",
+   "json"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+   "https://platform.claude.com/docs/en/api/overview"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "json",
+  "st": 5,
+  "t": "JSON",
+  "en": "JSON",
+  "one": "項目名と値の組でデータを表す、文字だけの書き方。",
+  "oneEn": "A text format that writes data as pairs of names and values.",
+  "ana": "記入欄の決まった申込書。「氏名：〇〇」のように欄の名前と中身が組になる。",
+  "anaEn": "A form with labelled boxes: each field name comes with its value.",
+  "nova": "nova-app/package.json や data/ の台帳が JSON。AI講評の依頼と返事も JSON でやり取りする。",
+  "novaEn": "nova-app/package.json and the ledgers in data/ are JSON. AI feedback requests and replies are JSON too.",
+  "arch": "AI の答えをシステムに渡すなら、JSON の項目と型を先に決める。形が崩れたときの検査とやり直しも設計に入れる。",
+  "archEn": "If AI output feeds a system, define the JSON fields and types first. Design checks and retries for broken output.",
+  "trip": "キーや文字列を ' で囲む、末尾に余分なカンマを置く、コメントを書くと読み込めない。",
+  "tripEn": "Single quotes, a trailing comma or a comment will make JSON fail to load.",
+  "cmd": "{\"name\": \"Nova\", \"tags\": [\"AI\", \"学習\"]}",
+  "rel": [
+   "api",
+   "rest",
+   "sdk"
+  ],
+  "quiz": [
+   "dataformats"
+  ],
+  "see": [
+   "lexicon"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "httpmethod",
+  "st": 5,
+  "t": "HTTP メソッド",
+  "en": "HTTP methods",
+  "one": "通信で「何をしたいか」を表す言葉。GET は取得、POST は送信など。",
+  "oneEn": "A word in a web request that says what to do, such as GET to read or POST to send.",
+  "ana": "役所の窓口の用件。「閲覧」「提出」「差し替え」「取り下げ」を最初に伝える。",
+  "anaEn": "Telling a service desk your purpose first: view, submit, replace or withdraw.",
+  "nova": "callClaudeApi は POST で送る。nova-app/scripts/private-site.mjs は Cloudflare の API をメソッドを指定して呼ぶ。",
+  "novaEn": "callClaudeApi sends a POST. nova-app/scripts/private-site.mjs passes a method to call the Cloudflare API.",
+  "arch": "AI エージェントに許す操作は、まず読み取り（GET）に絞る。更新や削除は人の承認を挟む。POST の再試行は二重登録に注意する。",
+  "archEn": "Start AI agents with read access (GET). Require approval for updates and deletes. Retrying a POST can duplicate records.",
+  "trip": "POST を繰り返すと同じデータが2件できることがある。PUT と DELETE は繰り返しても結果が同じ扱い。",
+  "tripEn": "Repeating a POST can create the same record twice. PUT and DELETE are defined as safe to repeat.",
+  "cmd": "GET / POST / PUT / PATCH / DELETE",
+  "rel": [
+   "rest",
+   "status",
+   "api"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "cloud"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "status",
+  "st": 5,
+  "t": "ステータスコード",
+  "en": "Status codes",
+  "one": "通信の結果を表す3桁の番号。200番台は成功、400番台と500番台は失敗。",
+  "oneEn": "A three-digit number for the result of a request: 2xx is success, 4xx and 5xx are errors.",
+  "ana": "宅配の不在票の理由欄。番号を見れば、届いたのか、宛先違いか、相手の都合かが分かる。",
+  "anaEn": "A delivery slip's reason code: it shows if it arrived, the address was wrong, or the other side had a problem.",
+  "nova": "callClaudeApi は 401 なら「APIキーが受け付けられません」と表示。private-site.mjs は 404 ならプロジェクトを作る。",
+  "novaEn": "callClaudeApi shows a key error on 401. private-site.mjs creates the project when it gets 404.",
+  "arch": "障害の切り分けを番号で決めておく。4xx は送る側（キー・権限・内容）、5xx は受ける側が基本。どれを再試行し誰に通知するか決める。",
+  "archEn": "Plan triage by code: 4xx usually means your request (key, rights, content), 5xx the server. Decide retries and alerts.",
+  "trip": "401 は本人確認ができない、403 は本人は分かるが権限が無い。直す場所が違う。",
+  "tripEn": "401 means you are not authenticated. 403 means you are known but not allowed. The fixes differ.",
+  "cmd": "200 成功 / 401 未認証 / 404 無い / 429 多すぎ / 500 サーバー側の失敗",
+  "rel": [
+   "httpmethod",
+   "ratelimit",
+   "api",
+   "errors"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "sdk",
+  "st": 5,
+  "t": "SDK",
+  "en": "SDK",
+  "one": "ある製品やサービス向けの開発を楽にする、道具と部品のひとそろい。",
+  "oneEn": "A set of tools and code that makes it easier to build for a product or service.",
+  "ana": "料理キット。材料と手順がそろっていて、一から集めるより早く失敗が少ない。",
+  "anaEn": "A meal kit: ingredients and steps in one box, faster and with fewer mistakes than starting from scratch.",
+  "nova": "Project Nova では SDK を使わず、fetch（通信の命令）で Claude の API を直接呼ぶ。本格的な開発で出会う。",
+  "novaEn": "Nova uses no SDK; it calls the Claude API directly with fetch. You will meet SDKs in larger projects.",
+  "arch": "公式 SDK は認証の付け足し、再試行、エラー処理などを代わりにやる。本番では SDK を基本に提案し、使う言語の対応と版の更新を確かめる。",
+  "archEn": "Official SDKs handle auth, retries and errors. Suggest them for production, then check language support and updates.",
+  "trip": "古い記事の書き方が、今の版の SDK では動かないことがある。版を確かめて公式の説明を見る。",
+  "tripEn": "Code from an old article may not work with your SDK version. Check the version and official docs.",
+  "cmd": "pip install anthropic",
+  "rel": [
+   "api",
+   "library",
+   "apikey",
+   "mcp"
+  ],
+  "quiz": [
+   "tsjs",
+   "go"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/SDK",
+   "https://platform.claude.com/docs/en/api/overview",
+   "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "apikey",
+  "st": 5,
+  "t": "APIキー",
+  "en": "API key",
+  "one": "API を使う側を見分けるための秘密の文字列。漏れると他人に使われる。",
+  "oneEn": "A secret string that identifies who is using an API. If it leaks, others can use it.",
+  "ana": "法人カードの番号。持っている人が使えて、請求は持ち主に来る。",
+  "anaEn": "A company card number: whoever has it can use it, and the owner gets the bill.",
+  "nova": "AI講評は利用者が自分のキーを入力する。保存はブラウザ内で、進捗バックアップには入れない（main.jsx）。",
+  "novaEn": "Users enter their own key for AI feedback. It stays in the browser and is left out of backups (main.jsx).",
+  "arch": "誰の名義で発行し、どこに保管し、いつ作り直すかを決める。権限は必要最小限にする。ブラウザに届くコードに会社のキーを埋めない。",
+  "archEn": "Decide who owns each key, where it is stored and when to rotate it. Grant least privilege. Never ship it to browsers.",
+  "trip": "コードに直接書いて Git に入れてしまう。漏れたら消すだけでなく、キーを作り直して差し替える。",
+  "tripEn": "Keys get hardcoded and committed to Git. If one leaks, issue a new key and delete the old one.",
+  "cmd": "x-api-key: <APIキー>",
+  "rel": [
+   "envvar",
+   "secrets",
+   "auth",
+   "gitignore"
+  ],
+  "quiz": [
+   "network",
+   "containers",
+   "git"
+  ],
+  "see": [
+   "itsec",
+   "gh900"
+  ],
+  "src": [
+   "https://platform.claude.com/docs/en/api/overview",
+   "https://docs.github.com/en/rest/authentication/keeping-your-api-credentials-secure"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "envvar",
+  "st": 5,
+  "t": "環境変数と .env",
+  "en": "Environment variables & .env",
+  "one": "プログラムの外から渡す設定値。.env はそれを並べて書くファイル。",
+  "oneEn": "Settings passed to a program from outside. A .env file lists them.",
+  "ana": "店ごとの設定メモ。同じマニュアル（コード）でも、店によって鍵や住所を差し替える。",
+  "anaEn": "A note kept at each shop: same manual (code), but each shop fills in its own keys and address.",
+  "nova": ".env は使っていない。deploy-private.yml が Cloudflare の値を渡し、private-site.mjs が process.env で読む。",
+  "novaEn": "No .env file. deploy-private.yml passes the Cloudflare values; private-site.mjs reads them via process.env.",
+  "arch": "開発用と本番用の値を分ける。秘密の値は .env を Git に入れず、本番は秘密情報の管理機能を使う。誰が見られるかも確かめる。",
+  "archEn": "Separate dev and production values. Keep secret .env files out of Git, use a secret store in production, check access.",
+  "trip": "Vite では VITE_ で始まる値が画面側に公開される。.env を直したら起動し直す。",
+  "tripEn": "In Vite, VITE_ values are visible in the browser. Restart the server after editing .env.",
+  "cmd": "node --env-file=.env app.js",
+  "rel": [
+   "apikey",
+   "secrets",
+   "gitignore",
+   "actions"
+  ],
+  "quiz": [
+   "containers",
+   "git",
+   "go"
+  ],
+  "see": [
+   "itsec"
+  ],
+  "src": [
+   "https://nodejs.org/api/environment_variables.html",
+   "https://vite.dev/guide/env-and-mode",
+   "https://docs.github.com/en/rest/authentication/keeping-your-api-credentials-secure"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "webhook",
+  "st": 5,
+  "t": "Webhook",
+  "en": "Webhook",
+  "one": "出来事が起きたとき、相手のサービスがこちらの URL へ知らせを送る仕組み。",
+  "oneEn": "A way for a service to send a message to your URL when something happens.",
+  "ana": "宅配の到着通知。何度も郵便受けを見に行かなくても、届いたら知らせが来る。",
+  "anaEn": "A delivery alert: no need to keep checking the mailbox, you are told when it arrives.",
+  "nova": "Project Nova では使っていない。外のサービスの出来事をきっかけに処理を動かすときに出会う。",
+  "novaEn": "Nova does not use webhooks. You will meet them when an outside event should start your process.",
+  "arch": "「問い合わせが来たら AI が下書き」のような自動化の入口。署名の確認で送り主を確かめ、受信失敗時の再送と二重処理の対策を決める。",
+  "archEn": "A trigger for automation, like AI drafting a reply to a new inquiry. Verify signatures and plan redelivery and duplicates.",
+  "trip": "受けてすぐ返事をしないと失敗扱いになる（GitHub は10秒以内）。重い処理は後に回す。",
+  "tripEn": "Reply quickly or it counts as failed (GitHub: within 10 seconds). Do heavy work afterwards.",
+  "cmd": "",
+  "rel": [
+   "api",
+   "httpmethod",
+   "actions",
+   "json"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://docs.github.com/en/webhooks/about-webhooks",
+   "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "ratelimit",
+  "st": 5,
+  "t": "レート制限",
+  "en": "Rate limits",
+  "one": "一定の時間に使える回数や量の上限。超えると 429 が返ることが多い。",
+  "oneEn": "A cap on how much you can use in a period of time. Going over often returns 429.",
+  "ana": "人気店の整理券。一度に入れる人数が決まっていて、超えた人は少し待つ。",
+  "anaEn": "A busy shop's numbered tickets: only so many get in at once, and others wait.",
+  "nova": "callClaudeApi に自動の再試行は無い。失敗すると理由と、Claude に貼り付けて続ける窓が出る。",
+  "novaEn": "callClaudeApi has no auto-retry. On failure it shows why, plus a box to continue by pasting into Claude.",
+  "arch": "利用人数と処理量を見積もり、上限と照らす。429 は retry-after（待つ秒数）に従う。順番待ちの仕組みと費用の上限も設計する。",
+  "archEn": "Estimate users and volume against limits. On 429, obey retry-after (seconds to wait). Design queues and spend caps.",
+  "trip": "すぐ何度も送り直すと悪化する。Claude の API は利用段階の月額上限でも 429 になり、すぐには直らない。",
+  "tripEn": "Instant retries make it worse. The Claude API's tier spend cap also gives 429; a short wait will not fix it.",
+  "cmd": "retry-after: 30",
+  "rel": [
+   "status",
+   "api",
+   "apikey",
+   "errors"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "lexicon",
+   "itsec"
+  ],
+  "src": [
+   "https://platform.claude.com/docs/en/api/rate-limits",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "mcp",
+  "st": 5,
+  "t": "MCP",
+  "en": "MCP",
+  "one": "AI アプリを外のデータや道具につなぐための、公開された共通の決まり。",
+  "oneEn": "An open standard for connecting AI applications to outside data and tools.",
+  "ana": "USB-C の差し込み口。形が共通なので、いろいろな機器を同じやり方でつなげる。",
+  "anaEn": "A USB-C port: one common shape lets you connect many devices the same way.",
+  "nova": "アプリ本体は MCP サーバーではない。出典の確認手順では Microsoft Learn の MCP で公式文書を読む。",
+  "novaEn": "The app is not an MCP server. Its fact-check steps read official docs through the Microsoft Learn MCP.",
+  "arch": "社内データを AI につなぐ標準の候補。どのサーバーを許すか、読み取りだけか、誰の権限で動くかを決め、提供元を確かめる。",
+  "archEn": "A standard option for linking company data to AI. Decide allowed servers, read-only or not, whose rights, and vet providers.",
+  "trip": "つながらないときは、まずサーバーの起動の設定とログイン状態を確かめる。",
+  "tripEn": "If it will not connect, check the server settings and your sign-in first.",
+  "cmd": "",
+  "rel": [
+   "api",
+   "sdk",
+   "apikey",
+   "auth"
+  ],
+  "quiz": [
+   "tsjs"
+  ],
+  "see": [
+   "lexicon"
+  ],
+  "src": [
+   "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "https://modelcontextprotocol.io/docs/learn/architecture"
+  ],
+  "check": "page"
+ }
+]

@@ -1,0 +1,310 @@
+[
+ {
+  "id": "deploy",
+  "st": 4,
+  "t": "デプロイ",
+  "en": "Deploy",
+  "one": "作ったアプリを公開先に置いて、使える状態にすること。",
+  "oneEn": "Putting your app onto its target server so that people can actually use it.",
+  "ana": "台所で作った料理を、お店のカウンターに並べること。手元にあるだけでは、お客さんは食べられない。",
+  "anaEn": "Moving a dish from the kitchen to the counter. While it stays in the kitchen, no customer can eat it.",
+  "nova": "deploy-private.yml が npm run build のあと、wrangler pages deploy で dist を Cloudflare Pages に置く。",
+  "novaEn": "deploy-private.yml runs npm run build, then uses wrangler pages deploy to put dist on Cloudflare Pages.",
+  "arch": "誰がいつ本番に出せるか、承認は要るか、失敗したら前の版にどう戻すかを決める。AI機能は出す前の試し場所も用意するよう提案する。",
+  "archEn": "Decide who may release to production, whether approval is needed, and how to roll back. Propose a test site for AI features first.",
+  "trip": "手元では動くのに公開先で真っ白になる。ファイルを読む基準の場所（Vite の base）の設定違いがよくある原因。",
+  "tripEn": "It works locally but the live page is blank. A common cause is a wrong base path setting (Vite's base).",
+  "cmd": "npx wrangler pages deploy dist",
+  "rel": [
+   "build",
+   "hosting",
+   "cicd",
+   "actions"
+  ],
+  "quiz": [
+   "containers",
+   "git"
+  ],
+  "see": [],
+  "src": [
+   "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+   "https://vite.dev/guide/static-deploy"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "hosting",
+  "st": 4,
+  "t": "ホスティング",
+  "en": "Hosting",
+  "one": "Webサイトのファイルやアプリを、ネット上のサーバーに置かせてもらうサービス。",
+  "oneEn": "A service that keeps your site or app on its servers so people can reach it online.",
+  "ana": "自分のお店を開くために借りる、商店街の貸しスペース。建物の管理は大家さんがしてくれる。",
+  "anaEn": "A rented stall in a shopping street. You bring the goods; the landlord looks after the building.",
+  "nova": "全部入りの版は Cloudflare Pages に置き、Cloudflare Access で本人だけがログインできる（docs/private-site-setup.md）。",
+  "novaEn": "The full edition is hosted on Cloudflare Pages, and Cloudflare Access lets only the owner log in (docs/private-site-setup.md).",
+  "arch": "客先のデータを置いてよい場所か、社内限定にできるか、容量の上限と料金を確かめる。画面だけか、処理も動かすかで選ぶサービスが変わる。",
+  "archEn": "Check where client data may live, whether access can be limited to staff, and the size limits and price. Static and dynamic need different services.",
+  "trip": "無料プランにも上限がある。Cloudflare Pages の無料枠は、1ファイル 25MiB までで、超えるファイルは置けない。",
+  "tripEn": "Free plans have limits. On Cloudflare Pages, a single file over 25 MiB cannot be uploaded.",
+  "cmd": "",
+  "rel": [
+   "deploy",
+   "static",
+   "server",
+   "dns"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website",
+   "https://developers.cloudflare.com/pages/platform/limits/"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "cicd",
+  "st": 4,
+  "t": "CI/CD",
+  "en": "CI/CD",
+  "one": "変更のたびに、検査・組み立て・公開を自動で行う仕組み。",
+  "oneEn": "Automation that tests, builds, and releases your code every time it changes.",
+  "ana": "工場の流れ作業。部品を置くと、検品・組み立て・出荷まで決まった順に進む。",
+  "anaEn": "A factory line: drop in a part, and it is inspected, assembled, and shipped in a fixed order.",
+  "nova": "push すると、ビルド前の検査（validate-quiz.mjs など）→ビルド→大きさの点検→配置の順に自動で進む。",
+  "novaEn": "On push, pre-build checks (such as validate-quiz.mjs), the build, a size check, and deployment run in order.",
+  "arch": "手作業のリリースを洗い出し、自動化を提案する。AI導入では、回答品質の評価も検査に入れ、合格しないと本番に出ない形にする。",
+  "archEn": "List manual release steps and propose automating them. For AI projects, add answer-quality evaluation as a gate before production.",
+  "trip": "自分のPCでは通るのに自動の検査で落ちる。Node.js の版や入っている部品が違うのがよくある原因。",
+  "tripEn": "It passes on your PC but fails in CI. Different Node.js versions or packages are a common cause.",
+  "cmd": "",
+  "rel": [
+   "actions",
+   "deploy",
+   "testing",
+   "build"
+  ],
+  "quiz": [
+   "git",
+   "containers",
+   "dataformats"
+  ],
+  "see": [
+   "cloud",
+   "gh900",
+   "itsec"
+  ],
+  "src": [
+   "https://docs.github.com/en/actions/get-started/continuous-integration",
+   "https://docs.github.com/en/actions/get-started/continuous-deployment"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "actions",
+  "st": 4,
+  "t": "GitHub Actions",
+  "en": "GitHub Actions",
+  "one": "GitHub 上で、push などをきっかけに決めた作業を自動で実行する機能。",
+  "oneEn": "GitHub's built-in automation that runs your tasks when events such as a push happen.",
+  "ana": "「書類が届いたら、この手順で処理して」と頼んでおける、GitHub に常駐する事務係。",
+  "anaEn": "A clerk living in GitHub who follows your checklist whenever something arrives.",
+  "nova": ".github/workflows に2本。deploy-private.yml は push で非公開サイトへ配置、deploy-pages.yml は手動実行だけ。",
+  "novaEn": "Two files in .github/workflows: deploy-private.yml deploys on push; deploy-pages.yml runs only by hand.",
+  "arch": "鍵は設定ファイルに書かず、Secrets に入れて権限を最小にする。外部の部品（action）を使ってよいか、客先の決まりを確かめる。",
+  "archEn": "Keep keys in Secrets, not in workflow files, with minimal permissions. Check the client's rules on third-party actions.",
+  "trip": "push したのに動かない。対象のブランチやフォルダの指定（branches・paths）に当てはまらないと実行されない。",
+  "tripEn": "You pushed but nothing ran. A workflow is skipped if the branch or paths filters do not match.",
+  "cmd": "on: push",
+  "rel": [
+   "cicd",
+   "github",
+   "secrets",
+   "deploy"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "gh900",
+   "itsec"
+  ],
+  "src": [
+   "https://docs.github.com/en/actions/get-started/understand-github-actions",
+   "https://docs.github.com/en/actions/concepts/security/secrets",
+   "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "dns",
+  "st": 4,
+  "t": "ドメインと DNS",
+  "en": "Domains & DNS",
+  "one": "ドメインはネット上の住所の名前。DNS はその名前を番号（IPアドレス）に変える仕組み。",
+  "oneEn": "A domain is a readable web address; DNS turns that name into an IP address.",
+  "ana": "スマホの連絡先。名前を選ぶと、裏で電話番号に置き換えて発信してくれる。",
+  "anaEn": "Your phone's contacts: you tap a name, and it dials the number behind it.",
+  "nova": "独自ドメインは買わず、Cloudflare Pages が付ける project-nova-7o1.pages.dev という名前で開いている。",
+  "novaEn": "No custom domain was bought. The app uses the name given by Cloudflare Pages, project-nova-7o1.pages.dev.",
+  "arch": "ドメインの持ち主と更新の担当、DNS を変えられる人を確かめる。切り替えには反映の時間と、元に戻す手順を計画に入れる。",
+  "archEn": "Confirm who owns and renews the domain and who can edit DNS. Plan for propagation time and a way to switch back.",
+  "trip": "DNS の設定を変えた直後は、古い行き先につながることがある。途中のサーバーが前の情報をしばらく覚えているため。",
+  "tripEn": "Right after a DNS change you may still reach the old server, because DNS servers cache records for a while.",
+  "cmd": "nslookup example.com",
+  "rel": [
+   "https",
+   "hosting",
+   "cdn"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "cloud",
+   "itsec"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "https",
+  "st": 4,
+  "t": "HTTPS と証明書",
+  "en": "HTTPS & certificates",
+  "one": "通信を暗号にする仕組み。証明書は、相手が本物のサイトだと示す身分証。",
+  "oneEn": "HTTPS encrypts web traffic; a certificate proves the site is who it claims to be.",
+  "ana": "封をした手紙と、配達先の身分証の確認。途中の人は中身を読めず、書き換えると分かる。",
+  "anaEn": "A sealed letter plus an ID check at the door: others can't read it, and tampering shows.",
+  "nova": "公開先のアドレスは https で始まる。private-site.mjs は、その https の入口がログイン画面に飛ぶかを確かめている。",
+  "novaEn": "The site's address starts with https. private-site.mjs checks that this https entrance redirects to the login page.",
+  "arch": "全通信が HTTPS か、証明書を誰が発行し自動で更新するかを確かめる。HTTPS でも、接続先の会社に渡るデータの扱いは別に審査する。",
+  "archEn": "Check all traffic uses HTTPS and who issues and renews certificates. Review separately what the receiving company does with the data.",
+  "trip": "HTTPS のページから http の部品を読むと、止められて表示や動きが欠ける（混在コンテンツ）。",
+  "tripEn": "An HTTPS page that loads http resources may have them blocked, so parts break (mixed content).",
+  "cmd": "",
+  "rel": [
+   "dns",
+   "api",
+   "hosting"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "itsec"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+   "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content",
+   "https://letsencrypt.org/how-it-works/"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "cdn",
+  "st": 4,
+  "t": "CDN",
+  "en": "CDN",
+  "one": "世界各地のサーバーにファイルの写しを置き、利用者の近くから配る仕組み。",
+  "oneEn": "A network of servers worldwide that keeps copies of files and serves them from nearby.",
+  "ana": "全国のコンビニに同じ商品を置くこと。遠くの本店まで行かず、近くの店で受け取れる。",
+  "anaEn": "Stocking the same item in local stores, so nobody has to travel to the head office.",
+  "nova": "Cloudflare Pages に置いたファイルは、Cloudflare の世界中の拠点網から配られる。CDN の設定ファイルは持っていない。",
+  "novaEn": "Files on Cloudflare Pages are served from Cloudflare's global network. The repo has no CDN settings of its own.",
+  "arch": "利用者の地域と、何を写しに残してよいかを決める。個人向けの回答や社内データが写しに残らない設定かを確かめる。",
+  "archEn": "Decide which regions matter and what may be cached. Make sure personal answers and internal data are never cached and shared.",
+  "trip": "直して公開したのに古い画面が出る。CDN やブラウザに前の写し（キャッシュ）が残っていることがある。",
+  "tripEn": "You deployed a fix but still see the old page: the CDN or browser may still hold a cached copy.",
+  "cmd": "",
+  "rel": [
+   "hosting",
+   "static",
+   "dns"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "cloud"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/CDN",
+   "https://developers.cloudflare.com/pages/configuration/serving-pages/",
+   "https://developers.cloudflare.com/cache/concepts/default-cache-behavior/"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "docker",
+  "st": 4,
+  "t": "コンテナと Docker",
+  "en": "Containers & Docker",
+  "one": "アプリと必要な部品を一式にまとめ、どこでも同じように動かす技術。Docker はその代表。",
+  "oneEn": "Packaging an app with all it needs so it runs the same anywhere. Docker is a popular tool for it.",
+  "ana": "調理道具と材料がそろった弁当箱型のキッチン。どこへ運んでも同じ料理が作れる。",
+  "anaEn": "A kitchen in a box with tools and ingredients: carry it anywhere and cook the same dish.",
+  "nova": "Project Nova では使っていない（Dockerfile が無い）。自社サーバーやクラウドで自分のアプリを動かすときに出会う。",
+  "novaEn": "Project Nova does not use it (there is no Dockerfile). You meet it when running your own app on a server or cloud.",
+  "arch": "社内に置くAIの仕組みはコンテナで配ることが多い。誰が運用するか、元にする部品（イメージ）の入手先と更新方法を確かめる。",
+  "archEn": "Self-hosted AI tools often ship as containers. Check who operates them, where images come from, and how they are updated.",
+  "trip": "コンテナを消すと、中に書いたデータも消える。残したいデータは外の保存場所（ボリューム）に置く。",
+  "tripEn": "Deleting a container deletes the data written inside it. Keep important data outside, in a volume.",
+  "cmd": "docker run <イメージ名>",
+  "rel": [
+   "server",
+   "deploy",
+   "serverless",
+   "venv"
+  ],
+  "quiz": [
+   "containers"
+  ],
+  "see": [
+   "cloud",
+   "itsec"
+  ],
+  "src": [
+   "https://docs.docker.com/learn/content/what-is-a-container/"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "serverless",
+  "st": 4,
+  "t": "サーバーレス",
+  "en": "Serverless",
+  "one": "サーバーの用意や管理をクラウドに任せ、自分はコードだけを動かすやり方。",
+  "oneEn": "Running your code while the cloud provider sets up and manages the servers for you.",
+  "ana": "タクシー。車を持たず整備もせず、乗った分だけ払う。車が無くなったわけではない。",
+  "anaEn": "A taxi: no car to own or maintain, and you pay per ride. The car still exists.",
+  "nova": "Project Nova では使っていない（画面のファイルを置くだけで、自前の処理は持たない）。APIキーを隠す中継役を作るときに出会う。",
+  "novaEn": "Not used: Project Nova only hosts front-end files. You would meet it when building a relay that hides an API key.",
+  "arch": "使う量の波が大きい処理の候補として提案する。実行時間などの上限、混んだときの料金、データを処理する地域を先に確かめる。",
+  "archEn": "Propose it for bursty workloads. First check limits such as run time, the cost at peak load, and where data is processed.",
+  "trip": "呼び出しのたびに別々に動くので、前回の内容を手元の変数に覚えさせても残るとは限らない。保存先を別に持つ。",
+  "tripEn": "Don't rely on variables to remember the last call. Each invocation is independent, so store state elsewhere.",
+  "cmd": "",
+  "rel": [
+   "backend",
+   "server",
+   "docker",
+   "apikey"
+  ],
+  "quiz": [],
+  "see": [
+   "cloud"
+  ],
+  "src": [
+   "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+   "https://developers.cloudflare.com/workers/"
+  ],
+  "check": "page"
+ }
+]

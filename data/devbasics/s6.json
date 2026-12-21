@@ -1,0 +1,358 @@
+[
+ {
+  "id": "auth",
+  "st": 6,
+  "t": "認証と認可",
+  "en": "Authentication & authorization",
+  "one": "認証は「誰か」の確認。認可は、その人に「何を許すか」を決めること。",
+  "oneEn": "Authentication checks who you are. Authorization decides what you are allowed to do.",
+  "ana": "ホテルのフロントで身分証を見せるのが認証。渡されたカードキーで入れる部屋が決まっているのが認可。",
+  "anaEn": "Showing your ID at the hotel desk is authentication. The rooms your key card opens are authorization.",
+  "nova": "全部入りの版は Cloudflare Access で守る。メールの確認コードで認証し、本人のアドレスだけを許可する決まりが認可。",
+  "novaEn": "The full edition sits behind Cloudflare Access. An emailed code authenticates you; a policy allows only your address.",
+  "arch": "AI に社内文書を検索させるときは、利用者ごとの閲覧権限が回答にも効くかを確かめる。ログインできる＝全部読める、にしない設計を提案する。",
+  "archEn": "When AI searches company documents, check that each user's read permissions also apply to answers. Signing in must not mean seeing everything.",
+  "trip": "ログインできたのに「403」などで開けないのは、認証は通ったが認可（権限）が足りないことが多い。",
+  "tripEn": "Signed in but still blocked (often a 403)? Authentication worked; you probably lack permission.",
+  "cmd": "",
+  "rel": [
+   "oauth",
+   "apikey",
+   "status",
+   "secrets"
+  ],
+  "quiz": [
+   "git",
+   "network"
+  ],
+  "see": [
+   "itsec",
+   "cloud"
+  ],
+  "src": [
+   "https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization",
+   "https://developer.mozilla.org/en-US/docs/Glossary/Authentication",
+   "https://developers.cloudflare.com/cloudflare-one/access-controls/policies/"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "oauth",
+  "st": 6,
+  "t": "OAuth",
+  "en": "OAuth",
+  "one": "パスワードを渡さずに、別のアプリへ範囲を限った権限を与える仕組み。",
+  "oneEn": "A way to give another app limited access to your data without handing it your password.",
+  "ana": "家の合鍵を丸ごと渡さず、「この部屋だけ・期限つき」の入館証を発行して渡すようなもの。",
+  "anaEn": "Instead of copying your house key, you issue a visitor pass for one room, for a limited time.",
+  "nova": "Project Nova では使っていない。AI ツールに「Google や GitHub との連携を許可しますか」と聞かれる画面で出会う。",
+  "novaEn": "Project Nova does not use it. You meet it when an AI tool asks to connect to your Google or GitHub account.",
+  "arch": "AI エージェントを社内 SaaS につなぐときは、要求する権限の範囲（スコープ）を必要最小限にする。誰が許可し、どう取り消すかも決めておく。",
+  "archEn": "When connecting an AI agent to company SaaS, request the narrowest scopes. Decide who can approve access and how to revoke it.",
+  "trip": "「redirect_uri が一致しない」エラーは、登録した戻り先 URL と実際の URL が1文字でも違うと出る。",
+  "tripEn": "A redirect_uri mismatch error appears when the return URL differs from the registered one, even slightly.",
+  "cmd": "",
+  "rel": [
+   "auth",
+   "api",
+   "secrets",
+   "mcp"
+  ],
+  "quiz": [
+   "network"
+  ],
+  "see": [
+   "itsec"
+  ],
+  "src": [
+   "https://datatracker.ietf.org/doc/html/rfc6749",
+   "https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "secrets",
+  "st": 6,
+  "t": "シークレット管理",
+  "en": "Secrets management",
+  "one": "パスワードや APIキーなどの秘密を、コードと分けて安全に保管・利用すること。",
+  "oneEn": "Keeping passwords, API keys and other secrets out of your code, and storing and using them safely.",
+  "ana": "金庫の暗証番号を、作業手順書に書かずに、必要な人だけが開ける保管箱に入れておくこと。",
+  "anaEn": "You do not write the safe's code in the manual. You keep it in a locked box only the right people can open.",
+  "nova": "配置に使う CLOUDFLARE_API_TOKEN は GitHub の secrets に登録。AI講評のキーはブラウザ内に置き、進捗バックアップに入れない。",
+  "novaEn": "The deploy token is a GitHub secret. The AI feedback key stays in the browser and is left out of progress backups.",
+  "arch": "誰がキーを発行・保管・交換するかを決める。権限は最小にする。漏れたときは、まずそのキーを無効にして作り直す手順を用意する。",
+  "archEn": "Decide who issues, stores and rotates keys, and grant minimum rights. If one leaks, revoke and replace it first.",
+  "trip": "キーを書いたまま Git にコミットすると、後で消しても履歴に残る。消すより先にキーを無効にする。",
+  "tripEn": "A committed key stays in Git history even after you delete it. Revoke the key before cleaning up.",
+  "cmd": "",
+  "rel": [
+   "apikey",
+   "envvar",
+   "gitignore",
+   "auth"
+  ],
+  "quiz": [
+   "git",
+   "network",
+   "containers"
+  ],
+  "see": [
+   "itsec",
+   "gh900"
+  ],
+  "src": [
+   "https://docs.github.com/en/actions/concepts/security/secrets",
+   "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "logs",
+  "st": 6,
+  "t": "ログ",
+  "en": "Logs",
+  "one": "プログラムが「いつ何をしたか」を書き残した記録。",
+  "oneEn": "A written record of what a program did and when.",
+  "ana": "飛行機のフライトレコーダー。何か起きたあとで、順を追って原因をたどる手がかりになる。",
+  "anaEn": "Like a flight recorder: after something goes wrong, you can trace what happened step by step.",
+  "nova": "配置の経過は GitHub の Actions の実行ログで見る。画面側は、ハブが落ちると console.error で「[Nova] hub crashed:」と残す。",
+  "novaEn": "Deploy progress is in the GitHub Actions run logs. If a hub crashes, the app logs “[Nova] hub crashed:” to the console.",
+  "arch": "AI の入力・出力・操作をどこまで記録するかを決める。個人情報や秘密を残さないこと、保存期間、誰が見られるかを客先と確かめる。",
+  "archEn": "Decide how much AI input, output and actions to record. Agree on retention, access, and keeping personal data and secrets out.",
+  "trip": "長いログの最後だけ見て原因を見落とす。失敗した手順を開き、最初に出たエラーから読む。",
+  "tripEn": "Reading only the end of a long log hides the cause. Open the failed step and start at the first error.",
+  "cmd": "console.log(\"ここまで来た\", value)",
+  "rel": [
+   "errors",
+   "debug",
+   "actions",
+   "secrets"
+  ],
+  "quiz": [
+   "network",
+   "dataformats",
+   "containers",
+   "testing",
+   "python"
+  ],
+  "see": [
+   "itsec",
+   "cloud"
+  ],
+  "src": [
+   "https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs",
+   "https://developer.mozilla.org/en-US/docs/Web/API/console/error_static"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "errors",
+  "st": 6,
+  "t": "エラーとスタックトレース",
+  "en": "Errors & stack traces",
+  "one": "エラーは失敗の知らせ。スタックトレースは、そこに至る呼び出しの道順。",
+  "oneEn": "An error says something failed. A stack trace shows the chain of calls that led there.",
+  "ana": "荷物の追跡記録。どこを通って、どこで止まったかが順に並んでいる。",
+  "anaEn": "Like parcel tracking: it lists the stops in order and shows where things got stuck.",
+  "nova": "ハブの1つでエラーが起きても全体は白くならない。「このセクションでエラーが発生しました」と原因の文が出る（90-portal.jsx）。",
+  "novaEn": "One failing hub does not blank the whole app. It shows “This section hit an error” with the message (90-portal.jsx).",
+  "arch": "AI の呼び出しは失敗することがある。失敗時に利用者へ何を見せ、再試行するか、誰に知らせるかを設計に入れる。",
+  "archEn": "AI calls can fail. Design what users see, whether to retry, and who gets notified.",
+  "trip": "長い英語に圧倒される。まず種類と説明の行、次に自分のファイル名と行番号を探す（Python は末尾の行から読む）。",
+  "tripEn": "Long traces look scary. Find the error type and message, then your file and line. In Python, start at the bottom.",
+  "cmd": "Traceback (most recent call last): … TypeError: …",
+  "rel": [
+   "logs",
+   "debug",
+   "status",
+   "testing"
+  ],
+  "quiz": [
+   "testing",
+   "python",
+   "go",
+   "rust",
+   "cppcuda"
+  ],
+  "see": [],
+  "src": [
+   "https://docs.python.org/3/tutorial/errors.html"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "testing",
+  "st": 6,
+  "t": "テスト",
+  "en": "Testing",
+  "one": "プログラムが期待どおりに動くかを、決めた入力と答えで確かめること。",
+  "oneEn": "Checking that a program behaves as expected, using set inputs and expected results.",
+  "ana": "料理を出す前の味見。毎回同じ項目を確かめれば、味が変わったことにすぐ気づける。",
+  "anaEn": "Like tasting a dish before serving. Check the same things every time and you notice changes quickly.",
+  "nova": "npm run build は、先に問題バンクと体系図などの検査を走らせる。画面はビルド後に smoke.mjs で全ハブを開いて確かめる。",
+  "novaEn": "npm run build first runs checks on quiz banks and diagrams. After building, smoke.mjs opens every hub.",
+  "arch": "AI の答えは毎回同じとは限らない。評価用の質問集と合格ラインを客先と決め、モデルや指示文を変えるたびに測り直す。",
+  "archEn": "AI answers can vary. Agree on a test question set and a pass mark, and re-measure after each model or prompt change.",
+  "trip": "テストが通っても「全部正しい」ではない。確かめていない場面は、そのまま残っている。",
+  "tripEn": "Passing tests do not mean everything is right. Cases you did not test remain unchecked.",
+  "cmd": "node --test ／ python -m unittest",
+  "rel": [
+   "debug",
+   "cicd",
+   "build",
+   "errors"
+  ],
+  "quiz": [
+   "testing",
+   "python",
+   "containers",
+   "go"
+  ],
+  "see": [
+   "lexicon"
+  ],
+  "src": [
+   "https://nodejs.org/api/test.html",
+   "https://docs.python.org/3/library/unittest.html"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "debug",
+  "st": 6,
+  "t": "デバッグ",
+  "en": "Debugging",
+  "one": "不具合の原因を突き止めて直す作業。",
+  "oneEn": "Finding the cause of a problem in a program and fixing it.",
+  "ana": "水漏れの調査。元栓から順に調べて、どこで漏れているかを絞り込んでから直す。",
+  "anaEn": "Like tracing a water leak: check section by section, narrow down the spot, then repair it.",
+  "nova": "エラーの行番号が作業用の写しのものなら、node nova-app/scripts/nova-src.mjs locate <行番号> で元の部品を探す。",
+  "novaEn": "For a line number in the combined source, run node nova-app/scripts/nova-src.mjs locate <line> to find the part.",
+  "arch": "不具合が指示文・参照データ・モデル・プログラムのどこから来るかを切り分ける。再現する手順と入力を残す運用を提案する。",
+  "archEn": "Separate whether a fault comes from the prompt, the data, the model or the code. Propose keeping inputs and steps to reproduce it.",
+  "trip": "一度に何か所も直すと、何が効いたか分からなくなる。1つ変えて、1回確かめる。",
+  "tripEn": "Changing many things at once hides what worked. Change one thing, then check.",
+  "cmd": "debugger; ／ node --inspect app.js",
+  "rel": [
+   "logs",
+   "errors",
+   "testing",
+   "editor"
+  ],
+  "quiz": [
+   "testing",
+   "python"
+  ],
+  "see": [],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger",
+   "https://nodejs.org/en/learn/getting-started/debugging"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "semver",
+  "st": 6,
+  "t": "バージョン番号（SemVer）",
+  "en": "Version numbers (SemVer)",
+  "one": "「大.中.小」の3つの数字で、変更の大きさを伝える番号の付け方。",
+  "oneEn": "A MAJOR.MINOR.PATCH numbering scheme that signals how big a change is.",
+  "ana": "本の版。大は「作り直した改訂版」、中は「章の追加」、小は「誤字の修正」にあたる。",
+  "anaEn": "Like book editions: major is a rewrite, minor adds a chapter, patch fixes typos.",
+  "nova": "nova-app/package.json の react は ^18.3.1、vite は ^5.3.4。^ は大の数字を変えない新版を許す印。lock では vite は 5.4.21。",
+  "novaEn": "package.json has react ^18.3.1 and vite ^5.3.4. ^ allows newer releases with the same major; the lock file has vite 5.4.21.",
+  "arch": "部品を大の版で上げるときは、動かなくなる変更があり得る。更新の時期、試験、戻し方を保守の計画に入れるよう提案する。",
+  "archEn": "A major upgrade can break things. Put upgrade timing, testing and rollback into the maintenance plan.",
+  "trip": "大の数字が上がった版を何も確かめずに入れて動かなくなる。0.x の版は、小さな更新でも変わり得る。",
+  "tripEn": "Installing a new major version unchecked can break your app. With 0.x, any update may change things.",
+  "cmd": "\"react\": \"^18.3.1\"",
+  "rel": [
+   "npm",
+   "lockfile",
+   "library",
+   "testing"
+  ],
+  "quiz": [
+   "go"
+  ],
+  "see": [],
+  "src": [
+   "https://semver.org/",
+   "https://docs.npmjs.com/about-semantic-versioning"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "database",
+  "st": 6,
+  "t": "データベースと SQL",
+  "en": "Databases & SQL",
+  "one": "データベースは整理して保存し、探せる仕組み。SQL はそれを操作する言葉。",
+  "oneEn": "A database stores organized data so you can search it. SQL is the language for working with many of them.",
+  "ana": "図書館の書庫と目録。SQL は「この条件の本を出して」と司書に頼む注文票。",
+  "anaEn": "A library's stacks and catalog. SQL is the request slip: “bring me the books that match this.”",
+  "nova": "データベースは使っていない。学習の進捗はブラウザの localStorage に保存し、根拠データは data/ の JSON ファイルで持つ。",
+  "novaEn": "No database is used. Study progress lives in the browser's localStorage; source data is kept as JSON files in data/.",
+  "arch": "AI につなぐデータがどこにあり、誰が更新し、どこまで読ませるかを確かめる。AI に SQL を実行させるなら、読み取り専用の権限を提案する。",
+  "archEn": "Check where the data lives, who updates it and what AI may read. If AI runs SQL, propose read-only access.",
+  "trip": "入力の文字をそのまま SQL につなげると、命令を差し込まれる（SQL インジェクション）。値は ? などで別に渡す。",
+  "tripEn": "Gluing user input into SQL allows SQL injection. Pass values separately with placeholders such as ?.",
+  "cmd": "SELECT name FROM users WHERE id = ?;",
+  "rel": [
+   "backup",
+   "backend",
+   "json",
+   "server"
+  ],
+  "quiz": [
+   "sql",
+   "network",
+   "dataformats"
+  ],
+  "see": [
+   "cloud",
+   "itsec"
+  ],
+  "src": [
+   "https://developer.mozilla.org/en-US/docs/Glossary/Database",
+   "https://docs.python.org/3/library/sqlite3.html"
+  ],
+  "check": "page"
+ },
+ {
+  "id": "backup",
+  "st": 6,
+  "t": "バックアップ",
+  "en": "Backups",
+  "one": "壊れたり消したりしても戻せるように、データの写しを別に取っておくこと。",
+  "oneEn": "Keeping a separate copy of data so you can restore it after damage or deletion.",
+  "ana": "家の鍵の合鍵を、別の場所に預けておくこと。同じかばんに入れると一緒になくす。",
+  "anaEn": "Keep a spare key somewhere else. In the same bag, you lose both.",
+  "nova": "画面左下の「進捗バックアップ」で nova-progress-日付.json を書き出し、別の端末で読み込める。APIキーは入らない。",
+  "novaEn": "“Progress backup” (bottom left) exports nova-progress-<date>.json, which you can load elsewhere. API keys are not included.",
+  "arch": "どこまで戻せれば業務が続くか、何時間で戻すかを客先と決める。復元を実際に試す日も計画に入れる。",
+  "archEn": "Agree how much data loss and downtime the business can accept, and schedule real restore drills.",
+  "trip": "取っただけで戻したことがなく、いざという時に戻せない。ブラウザの保存データは消えることもある。",
+  "tripEn": "A backup never restored may fail when needed. Data stored in a browser can also be lost.",
+  "cmd": "git clone --mirror <URL>",
+  "rel": [
+   "database",
+   "git",
+   "github",
+   "hosting"
+  ],
+  "quiz": [
+   "git"
+  ],
+  "see": [
+   "itsec"
+  ],
+  "src": [
+   "https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository",
+   "https://www.postgresql.org/docs/current/backup.html",
+   "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+  ],
+  "check": "page"
+ }
+]

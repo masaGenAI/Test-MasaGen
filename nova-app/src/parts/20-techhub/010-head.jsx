@@ -53,6 +53,7 @@ const UI = {
   tab_airelated: ["関連", "Related"],
   tab_aisecurity: ["セキュリティ・ガバナンス", "Security & Governance"],
   tab_aidd: ["AI駆動開発 資料", "AI-Driven Dev Library"],
+  tab_devbasics: ["開発の基礎", "Dev Basics"],
   tab_architect: ["AIアーキテクト道場", "Architect Academy"],
   tab_archcase: ["アーキテクチャ事例", "Architecture Cases"],
   tab_govdojo: ["セキュリティ・ガバナンス道場", "Security & Governance Dojo"],

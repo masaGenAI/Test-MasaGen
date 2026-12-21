@@ -1,0 +1,8 @@
+[
+ {"st": 1, "name": "道具をそろえる", "nameEn": "Set up your tools", "sub": "ターミナル・Node.js・npm・Python・エディタ", "subEn": "Terminal, Node.js, npm, Python, editor", "ids": ["terminal", "shell", "path", "nodejs", "npm", "lockfile", "python", "venv", "editor", "extension"]},
+ {"st": 2, "name": "書いて動かす", "nameEn": "Write and run", "sub": "localhost・フロント/バック・React・ビルド", "subEn": "localhost, front/back end, React, build", "ids": ["localhost", "frontend", "backend", "framework", "react", "typescript", "build", "vite", "library", "static", "server"]},
+ {"st": 3, "name": "保存して共有", "nameEn": "Save and share", "sub": "Git・ブランチ・コミット・PR・GitHub", "subEn": "Git, branches, commits, PRs, GitHub", "ids": ["git", "repo", "commit", "branch", "pushpull", "pr", "merge", "github", "gitignore"]},
+ {"st": 4, "name": "公開する", "nameEn": "Publish", "sub": "デプロイ・ホスティング・CI/CD・DNS・HTTPS", "subEn": "Deploy, hosting, CI/CD, DNS, HTTPS", "ids": ["deploy", "hosting", "cicd", "actions", "dns", "https", "cdn", "docker", "serverless"]},
+ {"st": 5, "name": "つなぐ", "nameEn": "Connect", "sub": "API・REST・JSON・SDK・APIキー・環境変数", "subEn": "API, REST, JSON, SDK, API keys, env vars", "ids": ["api", "rest", "json", "httpmethod", "status", "sdk", "apikey", "envvar", "webhook", "ratelimit", "mcp"]},
+ {"st": 6, "name": "守る・直す", "nameEn": "Protect and fix", "sub": "認証/認可・OAuth・ログ・テスト・エラー", "subEn": "Auth, OAuth, logs, tests, errors", "ids": ["auth", "oauth", "secrets", "logs", "errors", "testing", "debug", "semver", "database", "backup"]}
+]
