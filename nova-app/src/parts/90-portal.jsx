@@ -2766,15 +2766,8 @@ function DailyInfoModule({ lang, onHome }) {
     if (onHome) onHome();
     if (toDaily) setTimeout(() => { try { const el = document.querySelector("[data-nova-daily]"); if (el) el.scrollIntoView({ block: "start" }); } catch (e) {} }, 120);
   };
-  const backBtn = (
-    <button type="button" onClick={() => goHome(true)} data-nova-dailyinfo-back=""
-      style={{ display: "inline-flex", alignItems: "center", gap: 6, background: NOVA.bg, border: "1px solid " + NOVA.line, borderRadius: 999, padding: "7px 14px", fontSize: 12.5, fontWeight: 700, color: NOVA.accent, cursor: "pointer", fontFamily: NOVA_SANS, minHeight: 36 }}>
-      ← {en ? "Back to Project Nova" : "Project Nova に戻る"}
-    </button>
-  );
   return (
     <div style={{ maxWidth: 1060, margin: "0 auto", padding: "22px 16px 40px", fontFamily: NOVA_SANS, color: NOVA.ink }} data-nova-dailyinfo="">
-      <div style={{ marginBottom: 10 }}>{backBtn}</div>
       <nav aria-label={en ? "Breadcrumb" : "現在地"} style={{ fontSize: 11, color: NOVA.sub, marginBottom: 6, display: "flex", alignItems: "center", gap: 4, flexWrap: "wrap" }}>
         <button type="button" onClick={() => goHome(false)} style={crumbBtn}>Project Nova</button> ›
         <button type="button" onClick={() => goHome(true)} style={crumbBtn}>Daily Others</button> › <span>Daily-info</span>
@@ -2829,7 +2822,6 @@ function DailyInfoModule({ lang, onHome }) {
       <div style={{ fontSize: 11, color: NOVA.sub, lineHeight: 1.6, marginTop: 12, background: NOVA.panel, borderRadius: 8, padding: "8px 12px" }}>
         {en ? "“Open latest” goes to each digest's page on claude.ai (sign-in required). If a run failed, check it in Claude's scheduled tasks. This page only lists contents and links, and keeps today's read marks on this device; it does not fetch run results." : "「最新号を開く」は各朝刊の claude.ai のページへ（ログインが要ります）。実行に失敗した日は、Claude の予定タスクの画面で確かめます。このページは中身・リンクの案内と、その日の既読の記録（この端末だけ）を持ちます。実行結果は取りに行きません。"}
       </div>
-      <div style={{ marginTop: 16, display: "flex", justifyContent: "center" }}>{backBtn}</div>
     </div>
   );
 }
