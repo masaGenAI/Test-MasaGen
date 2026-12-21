@@ -2753,16 +2753,32 @@ function PortalDailyInfoLink({ lang, onOpen }) {
   );
 }
 // Daily-info のページ
-function DailyInfoModule({ lang }) {
+function DailyInfoModule({ lang, onHome }) {
   const items = novaDailyInfoItems();
   const [day, read] = useNovaDailyInfoToday();
   const en = lang === "en";
   if (!items.length) return null;
   const n = items.filter((x) => read[x.id]).length;
   const sec = { fontSize: 11, letterSpacing: 1.5, color: NOVA.sub, fontWeight: 700, margin: "20px 0 8px" };
+  const crumbBtn = { background: "none", border: "none", padding: "4px 0", fontSize: 11, color: NOVA.accent, cursor: "pointer", fontFamily: NOVA_SANS, textDecoration: "underline", textUnderlineOffset: 2 };
+  // ポータルへ戻る。toDaily のときは戻ったあと Daily Others の位置まで送る
+  const goHome = (toDaily) => {
+    if (onHome) onHome();
+    if (toDaily) setTimeout(() => { try { const el = document.querySelector("[data-nova-daily]"); if (el) el.scrollIntoView({ block: "start" }); } catch (e) {} }, 120);
+  };
+  const backBtn = (
+    <button type="button" onClick={() => goHome(true)} data-nova-dailyinfo-back=""
+      style={{ display: "inline-flex", alignItems: "center", gap: 6, background: NOVA.bg, border: "1px solid " + NOVA.line, borderRadius: 999, padding: "7px 14px", fontSize: 12.5, fontWeight: 700, color: NOVA.accent, cursor: "pointer", fontFamily: NOVA_SANS, minHeight: 36 }}>
+      ← {en ? "Back to Project Nova" : "Project Nova に戻る"}
+    </button>
+  );
   return (
     <div style={{ maxWidth: 1060, margin: "0 auto", padding: "22px 16px 40px", fontFamily: NOVA_SANS, color: NOVA.ink }} data-nova-dailyinfo="">
-      <div style={{ fontSize: 11, color: NOVA.sub, marginBottom: 6 }}>Project Nova › Daily Others › Daily-info</div>
+      <div style={{ marginBottom: 10 }}>{backBtn}</div>
+      <nav aria-label={en ? "Breadcrumb" : "現在地"} style={{ fontSize: 11, color: NOVA.sub, marginBottom: 6, display: "flex", alignItems: "center", gap: 4, flexWrap: "wrap" }}>
+        <button type="button" onClick={() => goHome(false)} style={crumbBtn}>Project Nova</button> ›
+        <button type="button" onClick={() => goHome(true)} style={crumbBtn}>Daily Others</button> › <span>Daily-info</span>
+      </nav>
       <h1 style={{ margin: 0, fontFamily: NOVA_SERIF, fontSize: "clamp(24px, 5vw, 30px)", fontWeight: 700 }}>Daily-info</h1>
       <div style={{ fontSize: 13, color: NOVA.sub, lineHeight: 1.6, maxWidth: 640, marginTop: 4 }}>
         {en ? "Four morning digests made every day by Claude's scheduled tasks, summarising the previous day's YouTube, newsletters, note and Instagram." : "毎朝 Claude の予定タスクが作る4つの朝刊。YouTube・ニュースレター・note・Instagram の前日分をまとめます。"}
@@ -2812,6 +2828,7 @@ function DailyInfoModule({ lang }) {
       <div style={{ fontSize: 11, color: NOVA.sub, lineHeight: 1.6, marginTop: 12, background: NOVA.panel, borderRadius: 8, padding: "8px 12px" }}>
         {en ? "“Open latest” goes to each digest's page on claude.ai (sign-in required). If a run failed, check it in Claude's scheduled tasks. This page only lists contents and links, and keeps today's read marks on this device; it does not fetch run results." : "「最新号を開く」は各朝刊の claude.ai のページへ（ログインが要ります）。実行に失敗した日は、Claude の予定タスクの画面で確かめます。このページは中身・リンクの案内と、その日の既読の記録（この端末だけ）を持ちます。実行結果は取りに行きません。"}
       </div>
+      <div style={{ marginTop: 16, display: "flex", justifyContent: "center" }}>{backBtn}</div>
     </div>
   );
 }
@@ -3094,7 +3111,7 @@ function ProjectNova() {
   else if (active === "sidework") rawHub = <SideWorkHubModule />;
   else if (active === "training") rawHub = <TrainingHubModule />;
   else if (active === "linguisticshub") rawHub = <LinguisticsHubModule />;
-  else if (active === "dailyinfo" && novaDailyInfoItems().length) rawHub = <DailyInfoModule lang={lang} />;
+  else if (active === "dailyinfo" && novaDailyInfoItems().length) rawHub = <DailyInfoModule lang={lang} onHome={() => setActive(null)} />;
   // 英語モードで開いても中身が日本語のままのハブ（翻訳していないことを先に知らせる）
   const NOVA_JA_ONLY = {
     languagehub: "Lessons, word meanings and grammar explanations are in Japanese (this hub teaches Spanish, German and French to Japanese speakers); the interface is in English.",
