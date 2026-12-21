@@ -149,6 +149,37 @@
     {
       "prefix": "data/quiz-key-audit/",
       "hub": null
+    },
+    {
+      "prefix": "data/sidework/",
+      "hub": "sidework",
+      "what": "Side Work Hub の原稿（事業構想・発信プラン・The Origins の台本。スクリプトで画面の定数に差し込む）"
+    },
+    {
+      "prefix": "data/consulting/",
+      "hub": "consulting",
+      "what": "Consulting Hub の原稿（転換点の事例集など。ビルドで画面の定数に生成）"
+    },
+    {
+      "prefix": "data/aistack/",
+      "hub": "megatech",
+      "tab": "aistack",
+      "what": "AIスタック タブの原稿と出典台帳（emit_part.py で部品を生成）"
+    },
+    {
+      "prefix": "data/aitools-map/",
+      "hub": "megatech",
+      "what": "AIツール・エージェント タブのデータ（emit.py で部品を生成）"
+    },
+    {
+      "prefix": "data/source-refresh/",
+      "offapp": "月次ソース更新の台帳（対象・実行記録・持ち越し。アプリには出ない）"
+    },
+    {
+      "prefix": "nova-app/src/data/aidd-library.json",
+      "hub": "megatech",
+      "tab": "aidd",
+      "what": "AI駆動開発 資料のリンク集"
     }
   ],
   "names": {
