@@ -2686,19 +2686,19 @@ const NOVA_DAILYINFO_KEY = "nova_dailyinfo_v1";
 function novaDailyInfoItems() {
   if (typeof __NOVA_PUBLIC__ !== "undefined" && __NOVA_PUBLIC__) return [];
   return [
-    { id: "biz", short: "Biz", name: "登録チャンネル朝刊", task: "Daily-Biz", col: "#15803D", ic: "▶",
+    { id: "biz", short: "Biz", name: "Daily-Biz", col: "#15803D", ic: "▶",
       url: "https://claude.ai/artifact/Q688zbRoaSxuLFAfCec6jp",
       what: "YouTube の登録チャンネル（ビジネス・投資・キャリアなど7ジャンル）の前日分の新着。横断の示唆6本と7日分のまとめ付き。",
       src: ["YouTube 登録チャンネル"], flow: ["① 全体の概要", "② チャンネル", "③ 各動画", "④ 示唆", "⑤ 7日まとめ"] },
-    { id: "ai", short: "AI", name: "AI朝刊", task: "Daily-AI", col: "#1B4B8C", ic: "AI",
+    { id: "ai", short: "AI", name: "Daily-AI", col: "#1B4B8C", ic: "AI",
       url: "https://claude.ai/artifact/7FZFXns3UDgrw3Cc2SJUxm",
       what: "AI 関連の YouTube と AI ニュースレター6誌。論点マップと「自社の AI 活用にとって何を意味するか」の示唆、9ジャンルの7日まとめ。",
       src: ["YouTube（AI）", "TLDR AI", "Semafor", "Exponential View", "DIGITAL STORM weekly", "we all are robots", "FutureTools"], flow: ["① 概要", "② 更新元", "③ 概要", "④ 示唆", "⑤ 7日まとめ"] },
-    { id: "note", short: "note", name: "note朝刊", task: "Daily-note", col: "#0E7490", ic: "n",
+    { id: "note", short: "note", name: "Daily-note", col: "#0E7490", ic: "n",
       url: "https://claude.ai/artifact/PdfCHHgV62VvivupBAt3RE",
       what: "フォロー中の note 57アカウントの前日分の記事。クラスタ別のカード（要点・示唆）と、使い方マップ（実務/戦略 × すぐ/中長期）。",
       src: ["note（フォロー中 57）"], flow: ["① 概要", "② クラスタ別の記事", "③ 内訳とフィード状況"] },
-    { id: "side", short: "副業", name: "副業朝刊", task: "Daily-副業", col: "#B45309", ic: "¥",
+    { id: "side", short: "Sidework", name: "Daily-Sidework", col: "#B45309", ic: "¥",
       url: "https://claude.ai/artifact/5qxziaAhBVSF14tKmWBe6D",
       what: "フォロー中の note と Instagram から副業に関するものだけ。固定9ジャンル（SNS運用・知識販売・受託・個人開発…）の7日まとめ。",
       src: ["note", "Instagram（フォロー中）"], flow: ["① 概要", "② 更新元", "③ 概要", "④ 示唆", "⑤ 9ジャンル"] },
@@ -2788,7 +2788,7 @@ function DailyInfoModule({ lang }) {
               <div style={{ padding: "12px 14px", display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                   <span aria-hidden="true" style={{ width: 38, height: 38, borderRadius: 10, background: x.col, color: "#fff", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 17, fontWeight: 700, flexShrink: 0 }}>{x.ic}</span>
-                  <div style={{ minWidth: 0 }}><div style={{ fontSize: 16, fontWeight: 700 }}>{x.name}</div><div style={{ fontSize: 11, color: NOVA.sub }}>{x.task}</div></div>
+                  <div style={{ minWidth: 0, fontSize: 16, fontWeight: 700 }}>{x.name}</div>
                 </div>
                 <div style={{ fontSize: 12.5, lineHeight: 1.6 }}>{x.what}</div>
                 <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>{x.src.map((s) => <span key={s} style={{ fontSize: 10.5, borderRadius: 6, padding: "2px 7px", background: NOVA.panelSoft }}>{s}</span>)}</div>
