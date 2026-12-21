@@ -471,7 +471,7 @@ const COMP = [
       { tab: "archcase", d: "core", m: "read", n: ["公開事例の構成と選定理由", "Published architectures and why they were chosen"] },
       { tab: "lexicon", d: "ref", m: "read", n: ["辞書として引く", "Use as a dictionary"] },
       { tab: "frontier", d: "ref", m: "read", n: ["先端技術の成熟度", "Maturity of frontier technology"] },
-      { tab: "aistack", d: "ref", m: "quiz", n: ["AIスタックの層・責任分界・お金の流れ", "AI stack layers, responsibility split and money flows"] },
+      { tab: "aistack", d: "ref", m: "quiz", n: ["AIスタックの9層と横断7軸・責任分界・お金の流れ", "AI stack: 9 layers and 7 axes, responsibility split, money flows"] },
     ] },
   { id: "eval", short: ["評価・運用", "Evals & ops"], name: ["評価と運用", "Evaluation and operations"],
     can: ["合格の基準を数字で決め、評価セットと採点方法を設計し、1件あたりの費用と応答時間を見積もって運用に渡せる。", "Set pass criteria in numbers, design the evaluation set and scoring, estimate cost and latency per request, and hand it to operations."],

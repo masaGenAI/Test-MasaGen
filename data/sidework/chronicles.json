@@ -302,7 +302,7 @@
     {
      "hash": "megatech/aistack",
      "t": "TechHub › AIスタック",
-     "d": "AI Intelligence のレイヤー分類の下調べに"
+     "d": "AI Intelligence のレイヤー分類の下調べに（TechHub は9層。番号の対応は「事業構想」のレイヤー表の注記）"
     },
     {
      "hash": "megatech/aitools",
@@ -525,7 +525,7 @@
     {
      "hash": "megatech/aistack",
      "t": "TechHub › AIスタック",
-     "d": "7レイヤー市場マップの下調べに"
+     "d": "7レイヤー市場マップの下調べに（TechHub は9層＋横断7軸。番号の対応はレイヤー表の注記）"
     }
    ]
   }
@@ -580,7 +580,7 @@
    "ex": "横断分類"
   }
  ],
- "stack_note": "企業全体ではなく製品・事業単位で分類し、記事に主レイヤーと関連レイヤーを付ける。分類は The Chronicles 独自の編集上の枠組み。",
+ "stack_note": "企業全体ではなく製品・事業単位で分類し、記事に主レイヤーと関連レイヤーを付ける。分類は The Chronicles 独自の編集上の枠組み。TechHub の AIスタック（9層＋横断7軸）とは番号が違う：L7＝8層、L6＝7層、L5＝6層、L4＝4層、L3＝1〜2層、L2＝3層、L1＝0層、横断＝A1〜A7。TechHub の5層（端末・エッジ）はこの分類に無い。",
  "article": [
   [
    "Executive Summary",
@@ -1035,7 +1035,7 @@
    "plan": "Media › The Origins の台本",
    "go": "origins",
    "t": "The Origins の台本",
-   "d": "最初の22テーマの出典つきの事実と、30〜60秒の日英台本の下書き"
+   "d": "候補の全題材の出典つきの事実と、30〜60秒の日英台本の下書き"
   },
   {
    "plan": "Media › The Origins",

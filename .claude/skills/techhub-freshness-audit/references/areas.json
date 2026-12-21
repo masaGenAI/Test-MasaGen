@@ -751,7 +751,7 @@
   },
   {
    "key": "aistack",
-   "title": "AIスタック（層・お金の流れ・粗利率・クイズ300問）",
+   "title": "AIスタック（9層＋横断7軸・マトリクス・お金の流れ・営業利益率・クイズ300問）",
    "tabs": [
     "aistack"
    ],
@@ -773,9 +773,23 @@
     "learn.microsoft.com",
     "www.nist.gov",
     "www.anthropic.com",
-    "www.gartner.com"
+    "www.gartner.com",
+    "www.trendforce.com",
+    "www.occto.or.jp",
+    "www.techinsights.com",
+    "it.impress.co.jp",
+    "www.sec.gov",
+    "www.tomshardware.com",
+    "sharedresearch.jp",
+    "www.group.ntt",
+    "www2.jpx.co.jp",
+    "www.cao.go.jp",
+    "artificialintelligenceact.eu",
+    "digital-strategy.ec.europa.eu",
+    "www.govinfo.gov",
+    "blog.google"
    ],
-   "hint": "タブ aistack。部品 215-AISTACK.jsx は生成物なので手で直さない。data/aistack/ の sources.py（台帳）・data_src.py（図）・quiz_src.py（クイズ）を直し、README の手順（build_bank.py → check-batch → emit_part.py）で作り直す。時点のある数字：Menlo（年1回、次は2027年11月頃）、NVIDIA の四半期決算（粗利率・データセンター売上・見通し）、ICONIQ（半年ごと）、Gartner の AI 支出予測（本家はボット確認で取得不可。報道で確認）、IDC Japan、Epoch AI の推計。粗利率のカードは同じ時期の数字だけを並べる。クイズは添字で記録するので並べ替え・削除はしない。"
+   "hint": "タブ aistack。部品 215-AISTACK.jsx は生成物なので手で直さない。data/aistack/ の sources.py（台帳）・data_src.py（図）・quiz_src.py（クイズ）を直し、README の手順（build_bank.py → check-batch → emit_part.py）で作り直す。時点のある数字：Menlo（年1回、次は2027年11月頃）、NVIDIA の四半期決算（粗利率・データセンター売上・見通し）、ICONIQ（半年ごと）、Gartner の AI 支出予測（本家はボット確認で取得不可。報道で確認）、IDC Japan、Epoch AI の推計。粗利率のカードは同じ時期の数字だけを並べる。クイズは添字で記録するので並べ替え・削除はしない。 2026-12-21 に9層（0〜8層）＋横断7軸（A1〜A7）へ組み替えた（旧5層→8層、旧4層→7層、旧3層→6層、旧2層→4層、旧1層→2層と1層、旧0層→0層と3層）。追加で時点のある数字：HBMシェア（Counterpoint・四半期。本家はボット確認で報道経由）、ファウンドリシェア（TrendForce・四半期）、クラウド市場とシェア（TechInsights／Synergy・四半期）、大手の設備投資計画（決算ごと）、Gartner の区分別支出（報道の表）、層ごとの営業利益率の表（OPM：各社の四半期決算）、OCCTO の需要想定（年1回）、日本のAI基本計画（改定あり）。"
   },
   {
    "key": "aidd-library",

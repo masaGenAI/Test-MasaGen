@@ -161,6 +161,11 @@ def main():
     mt = module_range(s, "MegaTechHubModule")
     tabs = array_after(s, "const TABS = [", within=mt)
     f["TechHub.tabs"] = len(tabs)
+    # AIスタック（2026-12-21 に 6層＋横串3本 → 9層＋横断7軸へ組み替え）
+    asl = array_after(s, "const AISTACK_LAYERS = [")
+    f["TechHub.aistack_layers"] = len(asl) if asl else None
+    asp = array_after(s, "const AISTACK_PILLARS = [")
+    f["TechHub.aistack_axes"] = len(asp) if asp else None
     comp = array_after(s, "const COMPANIES = [")
     f["TechHub.companies"] = len(comp) if comp else None
     lg = module_range(s, "LinguisticsHubModule")
