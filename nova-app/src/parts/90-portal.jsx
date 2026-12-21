@@ -2673,6 +2673,171 @@ function PortalDaily({ lang, onResume }) {
           </div>
         </div>
       )}
+      <PortalDailyInfoLink lang={lang} onOpen={() => onResume && onResume("dailyinfo")} />
+    </div>
+  );
+}
+
+// ── Daily-info（全部入りの版だけ）：毎朝 Claude の予定タスクが作る4つの朝刊の案内と、その日の既読の記録 ──
+// 中身（時刻・まとめる範囲・情報源・構成）は各予定タスクの設定から写したもの。2026-12-21 時点。
+// 公開版（npm run build:public）では __NOVA_PUBLIC__ が true になり、下の関数は空を返す（データごとビルドから落ちる）。
+// 既読は端末だけに覚える（localStorage）。Daily Others の12項目の数には入れない。
+const NOVA_DAILYINFO_KEY = "nova_dailyinfo_v1";
+function novaDailyInfoItems() {
+  if (typeof __NOVA_PUBLIC__ !== "undefined" && __NOVA_PUBLIC__) return [];
+  return [
+    { id: "biz", short: "Biz", name: "登録チャンネル朝刊", task: "Daily-Biz", t: "6:03", cut: "6:00", col: "#15803D", ic: "▶",
+      url: "https://claude.ai/artifact/Q688zbRoaSxuLFAfCec6jp",
+      what: "YouTube の登録チャンネル（ビジネス・投資・キャリアなど7ジャンル）の前日6:00〜当日6:00の新着。横断の示唆6本と7日分のまとめ付き。",
+      src: ["YouTube 登録チャンネル"], flow: ["① 全体の概要", "② チャンネル", "③ 各動画", "④ 示唆", "⑤ 7日まとめ"] },
+    { id: "ai", short: "AI", name: "AI朝刊", task: "Daily-AI", t: "6:44", cut: "6:00", col: "#1B4B8C", ic: "AI",
+      url: "https://claude.ai/artifact/7FZFXns3UDgrw3Cc2SJUxm",
+      what: "AI 関連の YouTube と AI ニュースレター6誌。論点マップと「自社の AI 活用にとって何を意味するか」の示唆、9ジャンルの7日まとめ。",
+      src: ["YouTube（AI）", "TLDR AI", "Semafor", "Exponential View", "DIGITAL STORM weekly", "we all are robots", "FutureTools"], flow: ["① 概要", "② 更新元", "③ 概要", "④ 示唆", "⑤ 7日まとめ"] },
+    { id: "note", short: "note", name: "note朝刊", task: "Daily-note", t: "7:00", cut: "7:00", col: "#0E7490", ic: "n",
+      url: "https://claude.ai/artifact/PdfCHHgV62VvivupBAt3RE",
+      what: "フォロー中の note 57アカウントの前日17:00〜当日7:00の記事。クラスタ別のカード（要点・示唆）と、使い方マップ（実務/戦略 × すぐ/中長期）。",
+      src: ["note（フォロー中 57）"], flow: ["① 概要", "② クラスタ別の記事", "③ 内訳とフィード状況"] },
+    { id: "side", short: "副業", name: "副業朝刊", task: "Daily-副業", t: "7:13", cut: "6:00", col: "#B45309", ic: "¥",
+      url: "https://claude.ai/artifact/5qxziaAhBVSF14tKmWBe6D",
+      what: "フォロー中の note と Instagram から副業に関するものだけ。固定9ジャンル（SNS運用・知識販売・受託・個人開発…）の7日まとめ。",
+      src: ["note", "Instagram（フォロー中）"], flow: ["① 概要", "② 更新元", "③ 概要", "④ 示唆", "⑤ 9ジャンル"] },
+  ];
+}
+function novaDailyInfoRead() {
+  try { const o = JSON.parse(window.localStorage.getItem(NOVA_DAILYINFO_KEY) || "null"); if (o && typeof o === "object" && o.days && typeof o.days === "object") return o; } catch (e) {}
+  return { v: 1, days: {} };
+}
+function novaDailyInfoToggle(day, id) {
+  const o = novaDailyInfoRead();
+  const d = o.days[day] || (o.days[day] = {});
+  if (d[id]) delete d[id]; else d[id] = 1;
+  if (!Object.keys(d).length) delete o.days[day];
+  try { window.localStorage.setItem(NOVA_DAILYINFO_KEY, JSON.stringify(o)); } catch (e) {}
+  try { window.dispatchEvent(new Event("nova-dailyinfo")); } catch (e) {}
+}
+// 既読の記録（今日）を読み、変わったら描き直す
+function useNovaDailyInfoToday() {
+  const [, bump] = useState(0);
+  useEffect(() => {
+    const f = () => bump((x) => x + 1);
+    window.addEventListener("nova-dailyinfo", f);
+    window.addEventListener("storage", f);
+    return () => { window.removeEventListener("nova-dailyinfo", f); window.removeEventListener("storage", f); };
+  }, []);
+  const day = novaLocalDay();
+  return [day, novaDailyInfoRead().days[day] || {}];
+}
+// ポータル「Daily Others」の下に置くリンク
+function PortalDailyInfoLink({ lang, onOpen }) {
+  const items = novaDailyInfoItems();
+  const [, read] = useNovaDailyInfoToday();
+  if (!items.length) return null;
+  const en = lang === "en";
+  const n = items.filter((x) => read[x.id]).length;
+  return (
+    <button type="button" onClick={onOpen} data-nova-dailyinfo-link=""
+      style={{ display: "flex", alignItems: "center", gap: 12, width: "100%", boxSizing: "border-box", marginTop: 10, border: "1px solid " + NOVA.line, borderRadius: 12, padding: "10px 14px", background: NOVA.panel, cursor: "pointer", textAlign: "left", fontFamily: NOVA_SANS, color: NOVA.ink }}>
+      <span aria-hidden="true" style={{ width: 34, height: 34, borderRadius: 9, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 17, background: "linear-gradient(135deg,#0E1E38,#1F6FB0)" }}>📰</span>
+      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 4 }}>
+        <span><b style={{ fontFamily: NOVA_SERIF, fontSize: 14 }}>Daily-info</b> <span style={{ fontSize: 11, color: NOVA.sub }}>{en ? "4 morning digests (arrive 6:03–7:13)" : "毎朝の4誌（6:03〜7:13に届く）"}</span></span>
+        <span style={{ display: "flex", gap: 5, flexWrap: "wrap", alignItems: "center" }}>
+          {items.map((x) => (
+            <span key={x.id} style={{ fontSize: 10.5, borderRadius: 999, padding: "2px 8px", border: "1px solid " + (read[x.id] ? NOVA.accent : NOVA.line), background: read[x.id] ? NOVA.accent : NOVA.bg, color: read[x.id] ? "#fff" : NOVA.sub }}>{read[x.id] ? "✓ " : ""}{x.short}</span>
+          ))}
+          <span style={{ fontSize: 10.5, color: NOVA.sub }}>{en ? "Today " + n + "/" + items.length + " read" : "今日 " + n + "/" + items.length + " 既読"}</span>
+        </span>
+      </span>
+      <span style={{ fontSize: 12, fontWeight: 700, color: NOVA.accent, whiteSpace: "nowrap", flexShrink: 0 }}>{en ? "Open" : "開く"} →</span>
+    </button>
+  );
+}
+// Daily-info のページ
+function DailyInfoModule({ lang }) {
+  const items = novaDailyInfoItems();
+  const [day, read] = useNovaDailyInfoToday();
+  const en = lang === "en";
+  if (!items.length) return null;
+  const n = items.filter((x) => read[x.id]).length;
+  const mins = (s) => { const p = s.split(":").map(Number); return p[0] * 60 + p[1]; };
+  const pos = (s) => Math.max(0, Math.min(100, ((mins(s) - 330) / 120) * 100)); // 5:30〜7:30
+  const cuts = [...new Set(items.map((x) => x.cut))];
+  const sec = { fontSize: 11, letterSpacing: 1.5, color: NOVA.sub, fontWeight: 700, margin: "20px 0 8px" };
+  return (
+    <div style={{ maxWidth: 1060, margin: "0 auto", padding: "22px 16px 40px", fontFamily: NOVA_SANS, color: NOVA.ink }} data-nova-dailyinfo="">
+      <div style={{ fontSize: 11, color: NOVA.sub, marginBottom: 6 }}>Project Nova › Daily Others › Daily-info</div>
+      <h1 style={{ margin: 0, fontFamily: NOVA_SERIF, fontSize: "clamp(24px, 5vw, 30px)", fontWeight: 700 }}>Daily-info</h1>
+      <div style={{ fontSize: 13, color: NOVA.sub, lineHeight: 1.6, maxWidth: 640, marginTop: 4 }}>
+        {en ? "Four morning digests made every day by Claude's scheduled tasks: the previous day's YouTube, newsletters, note and Instagram, cut off at 6:00 (note digest: 7:00)." : "毎朝 Claude の予定タスクが作る4つの朝刊。YouTube・ニュースレター・note・Instagram の前日分を、朝6時（note朝刊は7時）で締めてまとめます。"}
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 8, margin: "14px 0" }}>
+        {[[String(items.length), en ? "Digests (scheduled tasks)" : "朝刊（予定タスク）"],
+          [items[0].t + "–" + items[items.length - 1].t, en ? "Arrival (JST)" : "届く時刻（日本時間）"],
+          ["4", en ? "Source types (YouTube, newsletters, note, Instagram)" : "情報源の種類（YouTube・ニュースレター・note・Instagram）"],
+          [n + "/" + items.length, en ? "Read today" : "今日の既読"]].map(([v, t]) => (
+          <div key={t} style={{ background: NOVA.panel, borderRadius: 10, padding: "10px 12px" }}>
+            <div style={{ fontSize: 22, fontWeight: 700 }}>{v}</div>
+            <div style={{ fontSize: 11, color: NOVA.sub, lineHeight: 1.4 }}>{t}</div>
+          </div>
+        ))}
+      </div>
+
+      <div style={sec}>{en ? "THIS MORNING (cut-off → made → arrives)" : "けさの流れ（締め → 作成 → 届く）"}</div>
+      <div role="img" aria-label={items.map((x) => x.name + " " + x.t).join("、")} style={{ position: "relative", height: 106, borderRadius: 10, background: NOVA.panel }}>
+        <div style={{ position: "absolute", left: 18, right: 18, top: 0, bottom: 0 }}>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 54, height: 2, background: NOVA.faint }} />
+          {cuts.map((c) => (
+            <div key={c} style={{ position: "absolute", left: pos(c) + "%", top: 8, height: 54, borderLeft: "2px dashed #C2410C" }}>
+              <span style={{ position: "absolute", top: -1, left: 5, fontSize: 10, fontWeight: 700, color: "#C2410C", whiteSpace: "nowrap" }}>{c} {en ? "cut-off" : "締め"}</span>
+            </div>
+          ))}
+          {items.map((x, i) => (
+            <React.Fragment key={x.id}>
+              <span style={{ position: "absolute", left: pos(x.t) + "%", top: 47, width: 16, height: 16, borderRadius: "50%", transform: "translateX(-50%)", background: x.col, border: "3px solid #fff", boxSizing: "border-box", boxShadow: "0 0 0 1px " + NOVA.line }} />
+              <span style={{ position: "absolute", left: pos(x.t) + "%", top: i % 2 ? 68 : 28, transform: i === items.length - 1 ? "translateX(-75%)" : i % 2 ? "translateX(-50%)" : "translateX(-30%)", fontSize: 11, fontWeight: 700, color: x.col, whiteSpace: "nowrap" }}>{x.short} {x.t}</span>
+            </React.Fragment>
+          ))}
+          {["5:30", "6:00", "6:30", "7:00", "7:30"].map((tk, i) => (
+            <span key={tk} style={{ position: "absolute", left: pos(tk) + "%", top: 88, transform: i === 0 ? "none" : i === 4 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 10, color: NOVA.sub }}>{tk}</span>
+          ))}
+        </div>
+      </div>
+
+      <div style={sec}>{en ? "THE FOUR DIGESTS (in order of arrival)" : "4つの朝刊（届く順）"}</div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 380px), 1fr))", gap: 12 }}>
+        {items.map((x) => {
+          const on = !!read[x.id];
+          return (
+            <div key={x.id} style={{ border: "1px solid " + NOVA.line, borderRadius: 12, overflow: "hidden", background: NOVA.bg, display: "flex", flexDirection: "column" }}>
+              <div style={{ height: 6, background: x.col }} />
+              <div style={{ padding: "12px 14px", display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                  <span aria-hidden="true" style={{ width: 38, height: 38, borderRadius: 10, background: x.col, color: "#fff", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 17, fontWeight: 700, flexShrink: 0 }}>{x.ic}</span>
+                  <div style={{ minWidth: 0 }}><div style={{ fontSize: 16, fontWeight: 700 }}>{x.name}</div><div style={{ fontSize: 11, color: NOVA.sub }}>{x.task}</div></div>
+                  <div style={{ marginLeft: "auto", textAlign: "right", flexShrink: 0 }}><b style={{ fontSize: 18 }}>{x.t}</b><div style={{ fontSize: 10, color: NOVA.sub }}>{en ? "daily · cut-off " + x.cut : "毎日・" + x.cut + "締め"}</div></div>
+                </div>
+                <div style={{ fontSize: 12.5, lineHeight: 1.6 }}>{x.what}</div>
+                <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>{x.src.map((s) => <span key={s} style={{ fontSize: 10.5, borderRadius: 6, padding: "2px 7px", background: NOVA.panelSoft }}>{s}</span>)}</div>
+                <div style={{ display: "flex", gap: 4, alignItems: "center", flexWrap: "wrap", fontSize: 10.5, color: NOVA.sub }}>
+                  {en ? "Sections" : "構成"}
+                  {x.flow.map((f, i) => <React.Fragment key={f}>{i ? <span aria-hidden="true">→</span> : null}<span style={{ border: "1px solid " + NOVA.line, borderRadius: 5, padding: "2px 6px", color: NOVA.ink }}>{f}</span></React.Fragment>)}
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: 8, borderTop: "1px solid " + NOVA.line, paddingTop: 8, marginTop: "auto" }}>
+                  <button type="button" aria-pressed={on} onClick={() => novaDailyInfoToggle(day, x.id)}
+                    style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, fontWeight: 600, border: "1px solid " + (on ? NOVA.accent : NOVA.line), background: on ? NOVA.accent : NOVA.bg, color: on ? "#fff" : NOVA.ink, borderRadius: 999, padding: "6px 12px", cursor: "pointer", minHeight: 32, fontFamily: NOVA_SANS }}>
+                    {on ? "✓" : "○"} {en ? "Read" : "読んだ"}
+                  </button>
+                  <a href={x.url} target="_blank" rel="noopener noreferrer"
+                    style={{ marginLeft: "auto", fontSize: 12.5, fontWeight: 700, color: "#fff", background: x.col, borderRadius: 8, padding: "8px 12px", textDecoration: "none" }}>{en ? "Open latest ↗" : "最新号を開く ↗"}</a>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <div style={{ fontSize: 11, color: NOVA.sub, lineHeight: 1.6, marginTop: 12, background: NOVA.panel, borderRadius: 8, padding: "8px 12px" }}>
+        {en ? "“Open latest” goes to each digest's page on claude.ai (sign-in required). If a run failed, check it in Claude's scheduled tasks. This page only lists times, contents and links, and keeps today's read marks on this device; it does not fetch run results." : "「最新号を開く」は各朝刊の claude.ai のページへ（ログインが要ります）。実行に失敗した日は、Claude の予定タスクの画面で確かめます。このページは時刻・中身・リンクの案内と、その日の既読の記録（この端末だけ）を持ちます。実行結果は取りに行きません。"}
+      </div>
     </div>
   );
 }
@@ -2838,6 +3003,8 @@ class HubErrorBoundary extends React.Component {
 }
 // ハッシュの先頭（ハブ名）。#megatech/govdojo/... のように深い位置が続いてもハブとして読む
 const NOVA_HUBS = ["finance", "megatech", "consulting", "certification", "languagehub", "booksummary", "tracker", "anythingmemo", "linguisticshub", "liberalarts", "sidework", "training"];
+// Daily-info は全部入りの版だけ（公開版では novaDailyInfoItems() が空）
+if (novaDailyInfoItems().length) NOVA_HUBS.push("dailyinfo");
 function novaHashHub() {
   try { const h = (window.location.hash || "").replace(/^#\/?/, "").split(/[/?]/)[0]; return NOVA_HUBS.includes(h) ? h : null; } catch (e) { return null; }
 }
@@ -2953,6 +3120,7 @@ function ProjectNova() {
   else if (active === "sidework") rawHub = <SideWorkHubModule />;
   else if (active === "training") rawHub = <TrainingHubModule />;
   else if (active === "linguisticshub") rawHub = <LinguisticsHubModule />;
+  else if (active === "dailyinfo" && novaDailyInfoItems().length) rawHub = <DailyInfoModule lang={lang} />;
   // 英語モードで開いても中身が日本語のままのハブ（翻訳していないことを先に知らせる）
   const NOVA_JA_ONLY = {
     languagehub: "Lessons, word meanings and grammar explanations are in Japanese (this hub teaches Spanish, German and French to Japanese speakers); the interface is in English.",
@@ -2961,6 +3129,7 @@ function ProjectNova() {
     liberalarts: "Liberal Arts is available in Japanese only (English names are shown for people where available).",
     tracker: "The Learning Tracker is available in Japanese only.",
     anythingmemo: "Anything Memo is available in Japanese only.",
+    dailyinfo: "Daily-info describes Japanese-language morning digests; the descriptions are in Japanese.",
     sidework: "Research data, episode plans, scripts and sources are in Japanese (this hub produces Japanese-language posts); the interface is in English.",
   };
   const hubEl = rawHub ? (
@@ -3030,7 +3199,7 @@ function ProjectNova() {
                 color: activeStation ? nvInk(activeStation.accent, "#FFFFFF") : NOVA.sub,
               }}
             >
-              {activeStation ? (lang === "ja" ? activeStation.ja : activeStation.en) : ""}
+              {activeStation ? (lang === "ja" ? activeStation.ja : activeStation.en) : active === "dailyinfo" ? "Daily-info" : ""}
             </div>
           </div>
         </div>
