@@ -2352,6 +2352,17 @@
     { k: "alc", alc: true, ja: "酒の題材：各媒体の酒類の決まりを公式で確かめ、飲酒を勧める表現・20歳未満を想起させる表現がない", en: "Alcohol topic: platform alcohol rules checked; nothing encourages drinking or evokes minors" },
   ];
   const ORG_ALC = (SW_DATA.media || []).filter((x) => /^(YouTube|Instagram)/.test(x.name) && x.alcohol);
+  // 出典の格（S〜D）の内訳を1本の帯で見せる（色と名前は TIER_INFO）
+  function OrgTierBar({ facts, h }) {
+    const c = { S: 0, A: 0, B: 0, C: 0, D: 0 }; facts.forEach((f) => { c[f.tier || "D"]++; });
+    const n = facts.length || 1;
+    const lab = Object.keys(c).filter((k) => c[k]).map((k) => `${k} ${TIER_INFO[k][0]} ${c[k]}`).join("・");
+    return (
+      <div role="img" aria-label={tx(`出典の格の内訳：${lab}`, `Source tiers: ${lab}`)} title={lab} style={{ display: "flex", height: h || 8, borderRadius: 99, overflow: "hidden", background: "var(--line2)" }}>
+        {Object.keys(c).filter((k) => c[k]).map((k) => <i key={k} style={{ width: `${c[k] / n * 100}%`, background: TIER_INFO[k][1] }} />)}
+      </div>
+    );
+  }
   function OriginsPage({ checked, toggle, openEp, go }) {
     const [sig, setAll] = useFoldSig();
     const N = SW_DATA.plan_tc || null;
@@ -2396,6 +2407,7 @@
           <div className="sw-bighook" style={{ fontSize: 16 }}><span className="sw-sm" style={{ display: "block", fontWeight: 800 }}>{tx("答えを一言で", "The answer in a line")}</span>{t.answer}</div>
           <div className="sw-sub-h">{tx("事実と出典", "Facts & sources")}<span className="sw-sm" style={{ fontWeight: 600, marginLeft: 8 }}>{tx(`原文で確認 ${ok} / ${facts.length}`, `Checked ${ok} / ${facts.length}`)}</span></div>
           <div className="sw-bar" style={{ marginBottom: 4 }}><i style={{ width: `${facts.length ? ok / facts.length * 100 : 0}%` }} /></div>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, margin: "2px 0 6px" }}><span className="sw-sm" style={{ flexShrink: 0 }}>{tx("出典の格", "Source tiers")}</span><div style={{ flex: 1 }}><OrgTierBar facts={facts} h={6} /></div></div>
           {facts.map((f, j) => (
             <label key={j} className="sw-fact" style={f.verified ? { cursor: "default" } : null}>
               <input type="checkbox" checked={!!(f.verified || checked[f.key])} disabled={!!f.verified} onChange={() => toggle(f.key)} aria-label={tx("原文で確認した", "Checked in the original")} />
@@ -2437,13 +2449,34 @@
     };
     return (
       <div>
-        <Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("発信プランの最初のテーマについて、出典を集めて事実を照合し、30〜60秒の日本語・英語の台本を下書きしたものです。原文で確かめていない事実が残る行には「要原文確認」と出ます。公開の前に、事実確認の関門を通してください。", "Sourced facts and 30–60 second Japanese and English script drafts for the first themes in the publishing plan. Lines resting on facts not yet checked in the original are flagged. Pass the fact-check gate before publishing.")} right={<span className="sw-sm">{tx(`${ORG.as_of} 時点`, `As of ${ORG.as_of}`)}</span>} />
+        <Head kick={tx("03 作る", "03 MAKE")} title={tx("The Origins の台本", "The Origins scripts")} lede={tx("発信プランの題材の候補すべてについて、出典を集めて事実を照合し、30〜60秒の日本語・英語の台本を下書きしたものです。原文で確かめていない事実が残る行には「要原文確認」と出ます。公開の前に、事実確認の関門を通してください。", "Sourced facts and 30–60 second Japanese and English script drafts for every theme candidate in the publishing plan. Lines that rely on facts not yet checked in the original are marked. Pass the fact-check gate before publishing.")} right={<span className="sw-sm">{tx(`${ORG.as_of} 時点`, `As of ${ORG.as_of}`)}</span>} />
         <TcJaOnly />
         <div className="sw-g sw-g4">
           <div className="sw-card"><div className="sw-sm">{tx("下書きがある題材", "Themes drafted")}</div><div className="sw-big">{ORG.themes.length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {N.themes.length}</small></div><div className="sw-sm">{tx(`1〜2月の案 ${order.filter(([id]) => byId[id]).length} / ${order.length}`, `Jan–Feb picks ${order.filter(([id]) => byId[id]).length} / ${order.length}`)}</div></div>
           <div className="sw-card"><div className="sw-sm">{tx("事実", "Facts")}</div><div className="sw-big">{allF.length}<small style={{ fontSize: 14, marginLeft: 4 }}>{tx("件", "")}</small></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("原文で確認した事実", "Checked in the original")}</div><div className="sw-big" style={{ color: "var(--ok)" }}>{okN}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {allF.length}</small></div><div className="sw-bar" style={{ marginTop: 8 }}><i style={{ width: `${allF.length ? okN / allF.length * 100 : 0}%` }} /></div></div>
           <div className="sw-card"><div className="sw-sm">{tx("公開できる状態の題材", "Themes ready to publish")}</div><div className="sw-big">{ORG.themes.filter((t) => { const fs = orgFacts(t); const pr = tc["pre:" + t.id] || {}; const its = ORG_PRE.filter((x) => !x.alc || (TH[t.id] || {}).alc); return fs.every((f) => f.verified || checked[f.key]) && its.every((x) => pr[x.k]); }).length}<small style={{ fontSize: 14, marginLeft: 4 }}>/ {ORG.themes.length}</small></div><div className="sw-sm">{tx(`台本 ${ORG.themes.length * 2}本（日・英）`, `${ORG.themes.length * 2} scripts (JA + EN)`)}</div></div>
+        </div>
+        <div className="sw-card sw-sec">
+          <div className="sw-ch"><h2 className="sw-ct">{tx("分野ごとの題材と出典の格", "Themes and source tiers by category")}</h2><span className="sw-sm">{tx("行を押すとその分野だけ表示", "Tap a row to filter")}</span></div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 10 }}>
+            {Object.entries(TIER_INFO).map(([k, [l, c]]) => <span key={k} className="sw-sm" style={{ display: "inline-flex", alignItems: "center", gap: 4 }}><span className="sw-tier-s" style={{ background: c, margin: 0 }}>{k}</span>{l}</span>)}
+          </div>
+          {N.cats.map(([k, l]) => {
+            const ts = ORG.themes.filter((t) => (TH[t.id] || {}).cat === k);
+            if (!ts.length) return null;
+            const fs = ts.flatMap((t) => orgFacts(t));
+            const okc = fs.filter((f) => f.verified || checked[f.key]).length;
+            return (
+              <button key={k} type="button" onClick={() => setCat(cat === k ? "all" : k)} aria-pressed={cat === k}
+                style={{ display: "grid", gridTemplateColumns: "minmax(0,150px) minmax(0,1fr) auto", gap: 10, alignItems: "center", width: "100%", textAlign: "left", background: cat === k ? "var(--accent-soft, rgba(37,99,235,.08))" : "transparent", border: 0, borderBottom: "1px solid var(--line)", padding: "7px 4px", cursor: "pointer", font: "inherit", color: "inherit" }}>
+                <span style={{ fontSize: 13, fontWeight: 700 }}>{l} <span className="sw-sm">{tx(`${ts.length}題材`, `${ts.length}`)}</span></span>
+                <OrgTierBar facts={fs} h={10} />
+                <span className="sw-sm" style={{ textAlign: "right", whiteSpace: "nowrap" }}>{tx(`事実${fs.length}・確認${okc}`, `${fs.length} facts · ${okc} ok`)}</span>
+              </button>
+            );
+          })}
+          <p className="sw-sm" style={{ margin: "8px 0 0" }}>{tx("帯は、その分野の事実が頼る出典の格の内訳。S・Aが多いほど公的・専門の出典に支えられている。", "Each bar shows the mix of source tiers behind that category's facts; more S and A means more official or expert sources.")}</p>
         </div>
         <div className="sw-note warn sw-sec">{ORG.note}　<button type="button" className="sw-mu-go" onClick={() => go("gate")}>{tx("事実確認の関門", "Fact-check gate")} →</button>　<button type="button" className="sw-mu-go" onClick={() => go("planx")}>{tx("発信プラン", "Publishing plan")} →</button></div>
         <div className="sw-epd-bar"><Seg value={mon} onChange={setMon} options={[["all", tx("すべて", "All")]].concat(Object.keys(N.starter).map((m) => [m, tx(`${mLabel(m)}の案`, mLabel(m))])).concat([["rest", tx("そのほかの候補", "Other candidates")]])} /><FoldAll onSet={setAll} /></div>

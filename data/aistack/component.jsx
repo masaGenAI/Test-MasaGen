@@ -305,6 +305,7 @@ function AiStackMoney({ en }) {
       <Card>
         <div style={{ fontSize: 13.5, fontWeight: 800, marginBottom: 4 }}>{L(AISTACK_OPM.title)}</div>
         <div style={{ fontSize: 11.5, color: C.muted, marginBottom: 10, lineHeight: 1.7 }}>{L(AISTACK_OPM.note)}</div>
+        <div style={{ fontSize: 11, color: C.dim, marginBottom: 6 }}>{en ? "Bar = operating margin (full width = 80%). Faded bar = operating loss." : "棒＝営業利益率（端まで＝80%）。薄い棒は営業損失。"}</div>
         <div className="gh-figscroll">
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
             <thead><tr>{[en ? "Company" : "会社", en ? "Layer" : "層", en ? "Operating margin" : "営業利益率", en ? "Period and basis" : "期間と根拠"].map((h) => <th key={h} style={{ textAlign: "left", fontSize: 11, color: C.muted, fontWeight: 700, padding: "6px 8px", borderBottom: `1px solid ${C.line}` }}>{h}</th>)}</tr></thead>
@@ -313,7 +314,14 @@ function AiStackMoney({ en }) {
                 <tr key={i}>
                   <td style={{ fontSize: 12, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, fontWeight: 700 }}>{L(r.k)}</td>
                   <td style={{ fontSize: 11.5, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, color: C.dim, whiteSpace: "nowrap" }}>{L(r.layer)}</td>
-                  <td style={{ fontSize: 14, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{L(r.v)}</td>
+                  <td style={{ fontSize: 14, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", minWidth: 150 }}>
+                    {L(r.v)}
+                    <div aria-hidden="true" style={{ position: "relative", height: 7, background: C.surface2, borderRadius: 4, marginTop: 4 }}>
+                      {r.n >= 0
+                        ? <div style={{ width: `${Math.max(1.5, (r.n / 80) * 100)}%`, height: "100%", borderRadius: 4, background: r.n >= 50 ? C.wine : r.n >= 20 ? C.teal : C.gold }} />
+                        : <div style={{ width: `${Math.max(2, (-r.n / 80) * 100)}%`, height: "100%", borderRadius: 4, background: C.wineInk, opacity: 0.6 }} />}
+                    </div>
+                  </td>
                   <td style={{ fontSize: 11, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, color: C.muted, lineHeight: 1.6 }}>{L(r.p)} · <AiStackSrc id={r.s} en={en} /></td>
                 </tr>
               ))}

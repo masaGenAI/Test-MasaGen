@@ -27,6 +27,11 @@ function TnTypeBadge({ t, small }) {
   const x = TN_TYPE[t] || { ja: t, col: C.sub };
   return <span style={{ display: "inline-block", fontSize: small ? 10.5 : 11, fontWeight: 800, color: "#fff", background: x.col, borderRadius: 6, padding: small ? "1px 6px" : "2px 8px", whiteSpace: "nowrap" }}>{x.ja}</span>;
 }
+// 転換の流れ：①転換前 → ②引き金 → ③打った手 → ④転換後 を矢印でつなぐ（狭い画面では縦に並べて ↓）
+const TN_FLOW_CSS = `.tn-flow{display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr) 18px minmax(0,1.3fr) 18px minmax(0,1fr);gap:4px;align-items:stretch;margin:8px 0}
+.tn-flow .tn-ar{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.tn-flow .tn-ar::before{content:"→"}
+@media (max-width:760px){.tn-flow{grid-template-columns:minmax(0,1fr)}.tn-flow .tn-ar{height:14px;font-size:13px}.tn-flow .tn-ar::before{content:"↓"}}`;
 function TnFlow({ c }) {
   const box = (lab, col, body) => (
     <div style={{ background: "#fff", border: `1px solid ${C.line}`, borderTop: `3px solid ${col}`, borderRadius: 8, padding: "8px 10px", minWidth: 0 }}>
@@ -34,12 +39,36 @@ function TnFlow({ c }) {
       <div style={{ fontSize: 12.8, lineHeight: 1.7, color: C.txt }}>{body}</div>
     </div>
   );
+  const ar = (col) => <div className="tn-ar" aria-hidden="true" style={{ color: col }} />;
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,200px),1fr))", gap: 8, margin: "8px 0" }}>
-      {box("① 転換前", C.sub, c.before)}
-      {box("② 引き金", C.crimson, c.trigger)}
-      {box("③ 打った手", C.blue, <PrBullets items={c.moves} mark="▸" col={C.blue} />)}
-      {box("④ 転換後", C.green, c.after)}
+    <>
+      <style>{TN_FLOW_CSS}</style>
+      <div className="tn-flow" role="group" aria-label="転換前・引き金・打った手・転換後の流れ">
+        {box("① 転換前", C.sub, c.before)}
+        {ar(C.crimson)}
+        {box("② 引き金", C.crimson, c.trigger)}
+        {ar(C.blue)}
+        {box("③ 打った手", C.blue, <PrBullets items={c.moves} mark="▸" col={C.blue} />)}
+        {ar(C.green)}
+        {box("④ 転換後", C.green, c.after)}
+      </div>
+    </>
+  );
+}
+// 時代の位置：1960〜2030年の帯の上に、転換の中心の年を置く（期間の書き方は事例の表記のまま）
+function TnEra({ c }) {
+  const y0 = 1960, y1 = 2030;
+  if (!c.year) return null;
+  const x = Math.max(0, Math.min(100, ((c.year - y0) / (y1 - y0)) * 100));
+  const ticks = [1960, 1980, 2000, 2020];
+  return (
+    <div style={{ margin: "4px 0 6px" }} aria-label={`転換の中心の年 ${c.year}（${c.period}）`}>
+      <div style={{ position: "relative", height: 30 }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 13, height: 4, borderRadius: 2, background: C.line }} />
+        {ticks.map((t) => <div key={t} style={{ position: "absolute", left: `${((t - y0) / (y1 - y0)) * 100}%`, top: 19, fontSize: 9.5, color: C.sub, transform: "translateX(-50%)" }}>{t}</div>)}
+        <div style={{ position: "absolute", left: `${x}%`, top: 8, width: 14, height: 14, borderRadius: "50%", background: C.blue, border: "2px solid #fff", boxShadow: `0 0 0 1px ${C.blue}`, transform: "translateX(-50%)" }} />
+        <div style={{ position: "absolute", left: `${x}%`, top: -4, fontSize: 10.5, fontWeight: 800, color: C.blue, transform: `translateX(${x > 85 ? "-100%" : x < 15 ? "0" : "-50%"})`, whiteSpace: "nowrap" }}>{String(c.period) === String(c.year) ? c.year : `${c.year}・${c.period}`}</div>
+      </div>
     </div>
   );
 }
@@ -56,6 +85,7 @@ function TnSources({ c }) {
 function TnCaseBody({ c, onPattern, hideAfter }) {
   return (
     <div style={{ marginTop: 8 }}>
+      <TnEra c={c} />
       {hideAfter ? null : <TnFlow c={c} />}
       {c.numbers && c.numbers.length ? (
         <div style={{ margin: "8px 0" }}>

@@ -364,14 +364,14 @@ GUIDE_ROLES = [
 OPM = dict(
   title=["層ごとの営業利益率（各社の決算。期間は行ごとに違うので合算しない）", "Operating margin by layer (company results; periods differ by row—do not add up)"],
   note=["GAAPの営業利益率。期間は2026年7〜9月期に近い四半期（NVIDIAは8〜10月、Accentureは6〜8月）で、Anthropicだけは目論見書の1〜9月の9か月。売上の大きさより、代わりの効きにくい層に利益が偏る。", "GAAP operating margins for the quarter closest to Jul–Sep 2026 (NVIDIA Aug–Oct, Accenture Jun–Aug); Anthropic alone is the nine months Jan–Sep from its prospectus. Profit gathers in layers that are hard to substitute, more than where revenue is largest."],
-  rows=[dict(k=["SK hynix", "SK hynix"], layer=["2層", "L2"], v=["約80%", "~80%"], p=["2026年7〜9月（売上104.6兆ウォン・営業利益83.3兆ウォン）", "Jul–Sep 2026 (revenue ₩104.6T, operating profit ₩83.3T)"], s="skh_q3_26"),
-        dict(k=["NVIDIA", "NVIDIA"], layer=["2層", "L2"], v=["約66.9%", "~66.9%"], p=["2026年8〜10月（営業利益775億ドル÷売上1,158億ドル、本タブの計算）", "Aug–Oct 2026 (operating income $77.5B ÷ revenue $115.8B, computed here)"], s="nv_q3fy27_oi"),
-        dict(k=["TSMC", "TSMC"], layer=["1層", "L1"], v=["58.7%", "58.7%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="tsmc_q3_26"),
-        dict(k=["AWS", "AWS"], layer=["4層", "L4"], v=["38.7%", "38.7%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="amzn_q3_26"),
-        dict(k=["Google Cloud", "Google Cloud"], layer=["4層", "L4"], v=["36.2%", "36.2%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="goog_q3_26"),
-        dict(k=["Accenture", "Accenture"], layer=["A7", "A7"], v=["15.3%", "15.3%"], p=["2026年6〜8月（2026会計年度第4四半期）", "Jun–Aug 2026 (Q4 FY2026)"], s="acn_q4fy26"),
-        dict(k=["CoreWeave", "CoreWeave"], layer=["4層", "L4"], v=["約6%", "~6%"], p=["2026年7〜9月。支払利息8.46億ドルで純損失", "Jul–Sep 2026; net interest of $0.85B leaves a net loss"], s="crwv_q3_26pr"),
-        dict(k=["Anthropic", "Anthropic"], layer=["6層", "L6"], v=["約−3.8%", "~−3.8%"], p=["2026年1〜9月の9か月（営業損失12.60億ドル÷売上332.42億ドル、本タブの計算）", "Nine months Jan–Sep 2026 (operating loss $1.26B ÷ revenue $33.24B, computed here)"], s="anth_424b4")])
+  rows=[dict(n=80, k=["SK hynix", "SK hynix"], layer=["2層", "L2"], v=["約80%", "~80%"], p=["2026年7〜9月（売上104.6兆ウォン・営業利益83.3兆ウォン）", "Jul–Sep 2026 (revenue ₩104.6T, operating profit ₩83.3T)"], s="skh_q3_26"),
+        dict(n=66.9, k=["NVIDIA", "NVIDIA"], layer=["2層", "L2"], v=["約66.9%", "~66.9%"], p=["2026年8〜10月（営業利益775億ドル÷売上1,158億ドル、本タブの計算）", "Aug–Oct 2026 (operating income $77.5B ÷ revenue $115.8B, computed here)"], s="nv_q3fy27_oi"),
+        dict(n=58.7, k=["TSMC", "TSMC"], layer=["1層", "L1"], v=["58.7%", "58.7%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="tsmc_q3_26"),
+        dict(n=38.7, k=["AWS", "AWS"], layer=["4層", "L4"], v=["38.7%", "38.7%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="amzn_q3_26"),
+        dict(n=36.2, k=["Google Cloud", "Google Cloud"], layer=["4層", "L4"], v=["36.2%", "36.2%"], p=["2026年7〜9月", "Jul–Sep 2026"], s="goog_q3_26"),
+        dict(n=15.3, k=["Accenture", "Accenture"], layer=["A7", "A7"], v=["15.3%", "15.3%"], p=["2026年6〜8月（2026会計年度第4四半期）", "Jun–Aug 2026 (Q4 FY2026)"], s="acn_q4fy26"),
+        dict(n=6, k=["CoreWeave", "CoreWeave"], layer=["4層", "L4"], v=["約6%", "~6%"], p=["2026年7〜9月。支払利息8.46億ドルで純損失", "Jul–Sep 2026; net interest of $0.85B leaves a net loss"], s="crwv_q3_26pr"),
+        dict(n=-3.8, k=["Anthropic", "Anthropic"], layer=["6層", "L6"], v=["約−3.8%", "~−3.8%"], p=["2026年1〜9月の9か月（営業損失12.60億ドル÷売上332.42億ドル、本タブの計算）", "Nine months Jan–Sep 2026 (operating loss $1.26B ÷ revenue $33.24B, computed here)"], s="anth_424b4")])
 # 9層×横断7軸：各セルは、その層でその軸が問うこと（None＝対象外）。強弱の評価は付けない（論点の所在を示すだけ）
 MATRIX = dict(
   lead=["9層（縦）と横断7軸（横）を掛け合わせ、それぞれの層でその軸が何を問うかを短く示す。横断軸は全部の層に同じ強さで効くわけではない。どの層の論点として持ち込むかを決めてから手を打つ。", "Crossing the nine layers (rows) with the seven axes (columns) shows briefly what each axis asks at each layer. The axes do not bite equally everywhere: decide at which layer an issue belongs before acting on it."],
