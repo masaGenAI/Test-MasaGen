@@ -1,16 +1,16 @@
 // ---------- AIスタック タブの画面 ----------
 const AISTACK_TYPE = { act: ["実績", "Actual"], fc: ["予測", "Forecast"], est: ["推計", "Estimate"], plan: ["計画", "Plan"], dec: ["決定額", "Decided"] };
 const AISTACK_STATUS = { "verified": ["一次情報で確認", "Checked at source"], "verified-secondary": ["一次情報を引く報道で確認", "Checked via a report citing the source"], "unfetched": ["サイトが取得を拒否（規格番号のみ使用）", "Site refused retrieval (standard ID only)"] };
-const AISTACK_VIEWS = [["stack", ["スタック図", "Stack"]], ["frame", ["フレームワーク比較", "Frameworks"]], ["resp", ["責任分界", "Responsibility"]], ["money", ["お金の流れ", "Money flows"]]];
+const AISTACK_VIEWS = [["stack", ["スタック図", "Stack"]], ["frame", ["フレームワーク比較", "Frameworks"]], ["resp", ["責任分界", "Responsibility"]], ["matrix", ["9層×横断7軸", "9 layers × 7 axes"]], ["money", ["お金の流れ", "Money flows"]]];
 const AISTACK_CSS = `
-.aist-grid{display:grid;grid-template-columns:30px 26px minmax(0,1fr) 40px 40px 40px;gap:6px;}
+.aist-grid{display:grid;grid-template-columns:30px 26px minmax(0,1fr) repeat(7,30px);gap:5px;}
 .aist-group{writing-mode:vertical-rl;text-orientation:mixed;display:flex;align-items:center;justify-content:center;border-radius:8px;font-size:11.5px;font-weight:800;letter-spacing:.1em;padding:6px 0;}
 .aist-layer{text-align:left;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;cursor:pointer;color:${C.text};transition:opacity .2s,border-color .15s;min-width:0;}
 .aist-layer:focus-visible,.aist-pillar:focus-visible,.aist-tab:focus-visible{outline:2px solid ${C.gold};outline-offset:2px;}
 .aist-pillar{writing-mode:vertical-rl;text-orientation:mixed;border-radius:10px;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.08em;padding:8px 0;transition:opacity .2s;}
 .aist-chip{flex-shrink:0;font-size:11px;font-weight:700;border:1px solid ${C.line};border-radius:999px;padding:2px 9px;color:${C.muted};white-space:nowrap;}
 .aist-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;}
-@media (max-width:560px){.aist-chip{display:none;}.aist-grid{grid-template-columns:24px 20px minmax(0,1fr) 28px 28px 28px;gap:4px;}.aist-pillar,.aist-group{font-size:10.5px;letter-spacing:.02em;}}
+@media (max-width:560px){.aist-chip{display:none;}.aist-grid{grid-template-columns:20px 18px minmax(0,1fr) repeat(7,17px);gap:3px;}.aist-pillar,.aist-group{font-size:9.5px;letter-spacing:0;padding:4px 0;}.aist-layer{padding:8px 8px;gap:6px;}}
 @media (prefers-reduced-motion: reduce){.aist-layer,.aist-pillar{transition:none;}}
 `;
 const aistCol = (k) => C[k] || C.muted;
@@ -37,14 +37,14 @@ function AiStackTypeBadge({ t, en }) {
   return <span style={{ fontSize: 10.5, fontWeight: 800, color: col, border: `1px solid ${col}`, borderRadius: 5, padding: "0 6px", marginRight: 6 }}>{lab[en ? 1 : 0]}</span>;
 }
 
-// スタック図：一番上にユーザー、その下に0〜5層、右に横串3本。左の括りで「現場・頭脳・AIインフラ（クラウド／物理インフラ）」を示す。
+// スタック図：一番上にユーザー、その下に0〜8層、右に横断7軸。左の括りで「現場・頭脳・AIインフラ（計算基盤／物理インフラ）」を示す。
 // 層を押すと右（狭い画面では下）に詳細。視点を選ぶと関係の深い層だけ明るくなる
 const AISTACK_GROUPS = [
-  { col: 1, from: "L5", to: "L5", name: ["現場", "Front line"], key: false },
-  { col: 1, from: "L4", to: "L3", name: ["頭脳", "Brains"], key: false },
-  { col: 1, from: "L2", to: "L0", name: ["AIインフラ", "AI infrastructure"], key: true },
-  { col: 2, from: "L2", to: "L2", name: ["計算基盤", "Compute"], key: true },
-  { col: 2, from: "L1", to: "L0", name: ["物理インフラ", "Physical infra"], key: true },
+  { col: 1, from: "L8", to: "L8", name: ["現場", "Front line"], key: false },
+  { col: 1, from: "L7", to: "L6", name: ["頭脳", "Brains"], key: false },
+  { col: 1, from: "L5", to: "L0", name: ["AIインフラ", "AI infrastructure"], key: true },
+  { col: 2, from: "L5", to: "L4", name: ["計算基盤", "Compute"], key: true },
+  { col: 2, from: "L3", to: "L0", name: ["物理インフラ", "Physical infra"], key: true },
 ];
 function AiStackDiagram({ en, sel, setSel, hi }) {
   const L = (x) => x[en ? 1 : 0];
@@ -90,8 +90,8 @@ function AiStackDiagram({ en, sel, setSel, hi }) {
     </div>
     <div style={{ fontSize: 11.5, color: C.muted, lineHeight: 1.7, marginTop: 8 }}>
       {en
-        ? "Left brackets: AI infrastructure = layers 0–2 (from power to renting out compute), made of physical infrastructure (L0–1, facilities and hardware) and cloud & compute platforms (L2, rented or owned). Brains = L3–4. Front line = L5."
-        : "左の括り：AIインフラ＝0〜2層（電力から計算資源の提供まで）。うち0〜1層は物理インフラ（設備と機器）、2層はクラウド・計算基盤（借りる／自社で持つ）。頭脳＝3〜4層、現場＝5層。"}
+        ? "Left brackets: AI infrastructure = layers 0–5, made of physical infrastructure (L0–3: power, chipmaking, hardware, data centres) and compute platforms (L4–5: cloud, devices). Brains = L6–7 (models, middleware). Front line = L8 (apps). Right: seven cross-cutting axes A1–A7; each bar spans the layers where it matters most."
+        : "左の括り：AIインフラ＝0〜5層。うち0〜3層は物理インフラ（電力・半導体製造・ハードウェア・データセンター）、4〜5層は計算基盤（クラウド・端末）。頭脳＝6〜7層（モデル・ミドルウェア）、現場＝8層（アプリ）。右の縦の帯は横断7軸（A1〜A7）で、帯の長さは特に効く層の範囲。"}
     </div>
     </div>
   );
@@ -105,7 +105,7 @@ function AiStackDetail({ en, item, lens }) {
   const head = (s) => <div style={{ fontSize: 10.5, fontWeight: 800, color: C.gold, letterSpacing: ".1em", margin: "12px 0 6px" }}>{s}</div>;
   return (
     <Card style={{ borderTop: `3px solid ${col}` }}>
-      <div style={{ fontSize: 11, color: col, fontWeight: 800, letterSpacing: ".08em" }}>{item.no != null ? (en ? `LAYER ${item.no}` : `${item.no}層`) : item.id === AISTACK_USER.id ? (en ? "TOP BAND — THE USER" : "最上段（利用者）") : (en ? "CROSS-CUTTING PILLAR" : "横串")}</div>
+      <div style={{ fontSize: 11, color: col, fontWeight: 800, letterSpacing: ".08em" }}>{item.no != null ? (en ? `LAYER ${item.no}` : `${item.no}層`) : item.id === AISTACK_USER.id ? (en ? "TOP BAND — THE USER" : "最上段（利用者）") : (en ? "CROSS-CUTTING AXIS" : "横断軸")}</div>
       <div className="gh-display" style={{ fontSize: 19, fontWeight: 700, margin: "2px 0 6px" }}>{L(item.name)}</div>
       <div style={{ fontSize: 12.5, lineHeight: 1.8, color: C.text }}>{L(item.defn)}</div>
       {item.decide ? <div style={{ fontSize: 12.5, lineHeight: 1.8, marginTop: 6 }}><b style={{ color: C.gold }}>{en ? "User decides: " : "ユーザーが決めること："}</b>{L(item.decide)}</div> : null}
@@ -124,6 +124,7 @@ function AiStackDetail({ en, item, lens }) {
         </>
       ) : null}
       {head(en ? "KEY FIGURES (definition and period on each line)" : "主な数字（定義と期間を各行に明記）")}
+      {item.figs.length === 0 ? <div style={{ fontSize: 12, color: C.dim, lineHeight: 1.7 }}>{en ? "No figure is shown yet: none could be confirmed in a public source's own text." : "公開の出典の本文で確かめられた数字がまだ無いため、載せていない。"}</div> : null}
       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
         {item.figs.map((f, i) => (
           <div key={i} style={{ borderLeft: `2px solid ${C.line}`, paddingLeft: 9 }}>
@@ -301,6 +302,57 @@ function AiStackMoney({ en }) {
         </div>
         {AISTACK_MARGINS.note && <div style={{ fontSize: 11.5, color: C.muted, marginTop: 10, lineHeight: 1.7 }}>{L(AISTACK_MARGINS.note)}</div>}
       </Card>
+      <Card>
+        <div style={{ fontSize: 13.5, fontWeight: 800, marginBottom: 4 }}>{L(AISTACK_OPM.title)}</div>
+        <div style={{ fontSize: 11.5, color: C.muted, marginBottom: 10, lineHeight: 1.7 }}>{L(AISTACK_OPM.note)}</div>
+        <div className="gh-figscroll">
+          <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
+            <thead><tr>{[en ? "Company" : "会社", en ? "Layer" : "層", en ? "Operating margin" : "営業利益率", en ? "Period and basis" : "期間と根拠"].map((h) => <th key={h} style={{ textAlign: "left", fontSize: 11, color: C.muted, fontWeight: 700, padding: "6px 8px", borderBottom: `1px solid ${C.line}` }}>{h}</th>)}</tr></thead>
+            <tbody>
+              {AISTACK_OPM.rows.map((r, i) => (
+                <tr key={i}>
+                  <td style={{ fontSize: 12, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, fontWeight: 700 }}>{L(r.k)}</td>
+                  <td style={{ fontSize: 11.5, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, color: C.dim, whiteSpace: "nowrap" }}>{L(r.layer)}</td>
+                  <td style={{ fontSize: 14, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{L(r.v)}</td>
+                  <td style={{ fontSize: 11, padding: "7px 8px", borderBottom: `1px solid ${C.line}`, color: C.muted, lineHeight: 1.6 }}>{L(r.p)} · <AiStackSrc id={r.s} en={en} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Card>
+    </div>
+  );
+}
+
+// 9層×横断7軸：各セルは、その層でその軸が問うこと（—は対象外）。強弱の評価はしない
+function AiStackMatrix({ en }) {
+  const L = (x) => x[en ? 1 : 0];
+  const th = { fontSize: 11, color: C.gold, fontWeight: 800, padding: "6px 6px", borderBottom: `1px solid ${C.line}`, textAlign: "left", whiteSpace: "nowrap" };
+  return (
+    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+      <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.75 }}>{L(AISTACK_MATRIX.lead)}</div>
+      <Card>
+        <div className="gh-figscroll">
+          <table style={{ borderCollapse: "collapse", minWidth: 860, width: "100%" }}>
+            <thead><tr><th style={th}>{en ? "Layer \\ Axis" : "層 ＼ 横断軸"}</th>{AISTACK_PILLARS.map((p) => <th key={p.id} style={{ ...th, color: aistCol(p.col) }}>{L(p.name)}</th>)}</tr></thead>
+            <tbody>
+              {AISTACK_MATRIX.rows.map((r) => {
+                const ly = AISTACK_LAYERS.find((x) => x.id === r.id);
+                return (
+                  <tr key={r.id}>
+                    <td style={{ fontSize: 12, fontWeight: 800, padding: "7px 6px", borderBottom: `1px solid ${C.line}`, whiteSpace: "nowrap", borderLeft: `4px solid ${aistCol(ly.col)}` }}>{en ? `L${ly.no} ` : `${ly.no}層 `}{L(ly.name).replace(/（.*）/, "")}</td>
+                    {r.c.map((c, k) => (
+                      <td key={k} style={{ fontSize: 11.5, padding: "7px 6px", borderBottom: `1px solid ${C.line}`, color: c ? C.text : C.dim, lineHeight: 1.5, verticalAlign: "top" }}>{c ? L(c) : "—"}</td>
+                    ))}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <div style={{ fontSize: 11, color: C.dim, marginTop: 8, lineHeight: 1.7 }}>{L(AISTACK_MATRIX.note)}</div>
+      </Card>
     </div>
   );
 }
@@ -310,7 +362,7 @@ function TabAiStack() {
   const en = lang === "en";
   const L = (x) => x[en ? 1 : 0];
   const [view, setView] = useState("stack");
-  const [sel, setSel] = useState("L5");
+  const [sel, setSel] = useState("L8");
   const [lensId, setLensId] = useState("all");
   const [qmode, setQmode] = useState("drill");
   const lens = AISTACK_LENSES.find((x) => x.id === lensId) || AISTACK_LENSES[0];
@@ -353,6 +405,7 @@ function TabAiStack() {
       ) : null}
       {view === "frame" ? <AiStackFrameworks en={en} /> : null}
       {view === "resp" ? <AiStackResponsibility en={en} /> : null}
+      {view === "matrix" ? <AiStackMatrix en={en} /> : null}
       {view === "money" ? <AiStackMoney en={en} /> : null}
 
       <div style={{ marginTop: 22, display: "flex", flexDirection: "column", gap: 4 }}>

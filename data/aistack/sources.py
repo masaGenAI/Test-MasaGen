@@ -251,6 +251,75 @@ SOURCES = {
         name=["欧州委員会「AI Omnibus enters into force」", "European Commission, \"AI Omnibus enters into force\""],
         date="2026-07-27", url="https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force", status="verified",
         facts=["高リスクAI（附属書III）の規則は2027年12月2日から適用", "製品に組み込まれた高リスクAI（附属書I）の規則は2028年8月2日から適用"]),
+    # 2026-12-21：9層＋横断7軸への組み替えで、公開の出典の本文で確かめた事実
+    "occto26": dict(
+        name=["電力広域的運営推進機関「全国及び供給区域ごとの需要想定（2026年度）」", "OCCTO, Demand Forecast for FY2026"],
+        date="2026-01-21", url="https://www.occto.or.jp/assets/news/juyousoutei/260121_juyousoutei_r1.pdf", status="verified",
+        facts=["2034年度、データセンター・半導体工場の新増設による最大需要電力（送電端・全国計）の個別計上は+716万kW（2035年度は+762万kW、全国の4.63%）", "2035年度、データセンター・半導体工場の新増設による需要電力量の個別計上は合計+568億kWh（全国の6.71%）", "上の個別計上のうちデータセンター分の需要電力量は2035年度494億kWh（半導体工場分は74億kWh）", "前回想定と比べ、主にデータセンターで事業者の工事延期・遅延や設計変更により、運転開始や最終需要規模への到達が後ろ倒しになった"]),
+    "trendforce_3q26": dict(
+        name=["TrendForce プレスリリース（2026年第3四半期 ファウンドリ上位10社売上）", "TrendForce press release: Global Top Ten Foundry Revenue, 3Q26"],
+        date="2026-12-10", url="https://www.trendforce.com/presscenter/news/20261210-13349.html", status="verified",
+        facts=["2026年第3四半期のファウンドリ上位10社の売上合計は609.4億ドル（前期比+13.9%、過去最高）", "TSMCの売上は前期比+16.2%の467億ドル超、市場シェア74%", "Samsung Foundryは売上34.3億ドル、シェア5.4%で2位", "SMICは売上31.9億ドル、シェア5.1%で3位", "UMCは売上23.2億ドル、シェア3.7%で4位", "GlobalFoundriesは売上約19億ドル、世界市場の3%で5位"]),
+    "rapidus_delay": dict(
+        name=["TrendForce News（日経・ロイターの報道を引用）", "TrendForce News, citing Nikkei and Reuters"],
+        date="2026-12-14", url="https://www.trendforce.com/news/2026/12/14/news-rapidus-advances-600mm-panel-level-packaging-unveils-prototype-with-eight-hbm-stacks-reportedly-from-micron/", status="verified-secondary",
+        facts=["ラピダスは当初、すべての先端品の量産を2027年度後半に始める予定だった（日経の報道）", "一部の最先端品の生産は、2029年3月期（2028年度）以降に延期された（日経の報道。AIの進展で顧客の要求仕様が厳しくなったため）", "全顧客の要求を満たす設計キット（PDK）を目指す方針から、段階的な生産計画に切り替えた（ロイター、同社広報の話）", "車載・ロボット向けの標準2nm PDKは早ければ2027年初め、AIデータセンター向けの高性能版は2028年ごろの見込み（日経の報道）"]),
+    "capex_msft26": dict(
+        name=["Microsoft FY26 第3四半期 決算説明会（記録）", "Microsoft FY26 Q3 earnings call transcript"],
+        date="2026-04-29", url="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3", status="verified",
+        facts=["Microsoftは2026暦年の設備投資を約1,900億ドルと見込む（2026年4月29日の決算説明会）", "そのうち約250億ドルは部品価格の上昇の影響"]),
+    "capex_meta26": dict(
+        name=["Meta「Meta Reports First Quarter 2026 Results」", "Meta Reports First Quarter 2026 Results"],
+        date="2026-04-29", url="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/default.aspx", status="verified",
+        facts=["Metaは2026年の設備投資（ファイナンスリースの元本返済を含む）を1,250〜1,450億ドルと見込む（従来は1,150〜1,350億ドル）", "Metaの2026年1〜3月期の設備投資（同定義）は198.4億ドル"]),
+    "crwv_q3_26pr": dict(
+        name=["CoreWeave 2026年第3四半期決算 プレスリリース（SEC 8-K 別紙99.1）", "CoreWeave Q3 2026 results press release (Form 8-K Ex.99.1)"],
+        date="2026-11-10", url="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm", status="verified",
+        facts=["2026年第3四半期（2026年9月30日終了の3か月）売上36.61億ドル（前年同期13.65億ドル）", "同四半期のGAAP営業利益2.07億ドル（前年同期0.52億ドル）、営業利益率6%", "同四半期の支払利息（純額）8.46億ドル（前年同期3.10億ドル）", "同四半期の純損失7.09億ドル（前年同期1.10億ドル）", "受注残（revenue backlog：残存履行義務＋確定契約で将来計上見込みの額）約1,325億ドル（2026年9月30日時点）"]),
+    "nv_q3fy27_oi": dict(
+        name=["NVIDIA 2027年度第3四半期決算（プレスリリース）", "NVIDIA Q3 fiscal 2027 results press release"],
+        date="2026-11-17", url="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027", status="verified",
+        facts=["2027年度第3四半期（2026年10月25日終了）の売上1,158億ドル（前四半期比+20%・前年比+103%）", "同四半期のGAAP営業利益775億ドル（前年同期360億ドル）。売上1,158.44億ドルに対し営業利益率は約66.9%（計算値）", "同四半期のGAAP粗利率74.8%（非GAAP 74.9%）", "2027年度第4四半期（追加の1週を含む）の売上見通し1,300億ドル±3%", "同第4四半期の粗利率見通しはGAAP・非GAAPとも71.0〜72.0%"]),
+    "acn_q4fy26": dict(
+        name=["Accenture 2026会計年度第4四半期決算（SEC 8-K 別紙）", "Accenture Q4 FY2026 results (Form 8-K exhibit)"],
+        date="2026-10-01", url="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm", status="verified",
+        facts=["2026会計年度第4四半期（2026年6〜8月、8月31日終了）の売上187億ドル（ドル建て+6%・現地通貨建て+7%）", "同四半期のGAAP営業利益28.6億ドル（前年同期20.5億ドルから+40%）", "同四半期のGAAP営業利益率15.3%（前年同期比+370bp）", "2026会計年度通期のGAAP営業利益率15.4%（調整後15.8%）"]),
+    "ntt_tsuzumi2": dict(
+        name=["ITmedia AI＋「NTT、独自のAIモデル『tsuzumi 2』発表」", "ITmedia AI+, NTT announces tsuzumi 2"],
+        date="2025-10-20", url="https://www.itmedia.co.jp/aiplus/articles/2510/20/news101.html", status="verified-secondary",
+        facts=["NTTは2025年10月20日に大規模言語モデル「tsuzumi 2」を発表した", "tsuzumi 2のパラメータ数は300億（前世代tsuzumiは70億）", "NVIDIAのGPU「A100 40GB」1基で動作する"]),
+    "pfn_plamo3": dict(
+        name=["ITmedia AI＋「国産フルスクラッチAI『PLaMo 3.0 Prime』提供開始」", "ITmedia AI+, PFN launches PLaMo 3.0 Prime"],
+        date="2026-06-22", url="https://www.itmedia.co.jp/aiplus/article/2606/22/2000000113/", status="verified-secondary",
+        facts=["Preferred Networksは2026年6月22日に「PLaMo 3.0 Prime」の提供開始を発表した（フルスクラッチ開発の国産モデル）", "ReasoningモデルとNon-reasoningモデルを用意し、APIまたはオンプレミスで提供する", "コンテキスト長を3月のβ版の6万4000トークンから25万6000トークン（256k）に拡大した", "API料金（Standardプラン）は100万トークンあたり入力60円・出力250円（12万8000トークンまで）"]),
+    "geniac_p4": dict(
+        name=["日経クロステック「経産省の『GENIAC』第4期に16件採択」", "Nikkei xTECH, GENIAC phase 4 selects 16 projects"],
+        date="2026-06-08", url="https://xtech.nikkei.com/atcl/nxt/column/18/00001/11804/", status="verified-secondary",
+        facts=["GENIAC第4期で16件のプロジェクトを採択（経産省とNEDOが2026年6月4日に公表）", "第4期の採択にはSakana AI・Preferred Networks・KDDI・ABEJA・メルカリ・Sansanなど16社が含まれる"]),
+    "geniac_p3": dict(
+        name=["日経クロステック「鍵は軽量・業界特化、GENIAC第3期」", "Nikkei xTECH, GENIAC phase 3"],
+        date="2025-07-30", url="https://xtech.nikkei.com/atcl/nxt/column/18/00001/10950/", status="verified-secondary",
+        facts=["GENIAC第3期で24件の開発テーマを採択（2025年7月15日発表）"]),
+    "wiz_close": dict(
+        name=["Google「Google completes acquisition of Wiz」", "Google: Google completes acquisition of Wiz"],
+        date="2026-03-11", url="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/", status="verified",
+        facts=["Google は2026年3月11日に Wiz の買収完了を発表した"]),
+    "wiz_deal": dict(
+        name=["Google「Google announces agreement to acquire Wiz」", "Google: Google announces agreement to acquire Wiz"],
+        date="2025-03-18", url="https://blog.google/company-news/inside-google/company-announcements/google-agreement-acquire-wiz/", status="verified",
+        facts=["Google は2025年3月18日、Wiz を320億ドル（クロージング調整あり・全額現金）で買収する最終契約を発表した"]),
+    "eu_aia_dates": dict(
+        name=["EU AI Act 第113条（artificialintelligenceact.eu 掲載）", "EU AI Act Article 113 (artificialintelligenceact.eu)"],
+        date="2024-07-12", url="https://artificialintelligenceact.eu/article/113/", status="verified-secondary",
+        facts=["AI法は原則として2026年8月2日から適用される", "第I章・第II章（総則〔AIリテラシーの第4条を含む〕・禁止慣行の第5条）は2025年2月2日から適用", "第V章（汎用AIモデル）などは2025年8月2日から適用（第101条を除く）"]),
+    "eu_aia_fines": dict(
+        name=["EU AI Act 第99条（artificialintelligenceact.eu 掲載）", "EU AI Act Article 99 (artificialintelligenceact.eu)"],
+        date="2024-07-12", url="https://artificialintelligenceact.eu/article/99/", status="verified-secondary",
+        facts=["禁止慣行（第5条）違反の制裁金は最大3,500万ユーロか前年度の世界年間売上高の7%の高いほう", "その他の事業者等の義務違反は最大1,500万ユーロか世界売上高の3%の高いほう", "当局への不正確・誤解を招く情報提供は最大750万ユーロか世界売上高の1%の高いほう"]),
+    "bis_h200": dict(
+        name=["米連邦官報「Revision to License Review Policy for Advanced Computing Commodities」（BIS、FR Doc 2026-00789）", "Federal Register: Revision to License Review Policy for Advanced Computing Commodities (BIS)"],
+        date="2026-01-15", url="https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm", status="verified",
+        facts=["BIS は中国・マカオ向けの一部先端半導体の輸出許可審査を「原則不許可」から「個別審査」に改めた", "対象は TPP 21,000 未満かつ DRAM 総帯域 6,500GB/s 未満の製品で、NVIDIA H200 や AMD MI325X が例", "規則の施行日は2026年1月15日"]),
 }
 
 # 300問化で一次資料の本文から追加で確かめた事実（2026-12-02）
