@@ -2813,9 +2813,10 @@ function DailyInfoModule({ lang, onHome }) {
                   {x.flow.map((f, i) => <React.Fragment key={f}>{i ? <span aria-hidden="true">→</span> : null}<span style={{ border: "1px solid " + NOVA.line, borderRadius: 5, padding: "2px 6px", color: NOVA.ink }}>{f}</span></React.Fragment>)}
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 8, borderTop: "1px solid " + NOVA.line, paddingTop: 8, marginTop: "auto" }}>
-                  <button type="button" aria-pressed={on} onClick={() => novaDailyInfoToggle(day, x.id)}
-                    style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, fontWeight: 600, border: "1px solid " + (on ? NOVA.accent : NOVA.line), background: on ? NOVA.accent : NOVA.bg, color: on ? "#fff" : NOVA.ink, borderRadius: 999, padding: "6px 12px", cursor: "pointer", minHeight: 32, fontFamily: NOVA_SANS }}>
-                    {on ? "✓" : "○"} {en ? "Read" : "読んだ"}
+                  <button type="button" aria-pressed={on} aria-label={x.name + (en ? " read" : " 既読")} onClick={() => novaDailyInfoToggle(day, x.id)}
+                    style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12.5, fontWeight: 600, border: "1px solid " + (on ? "transparent" : NOVA.line), background: on ? NOVA.panelSoft : NOVA.bg, color: on ? NOVA.accent : NOVA.sub, borderRadius: 8, padding: "7px 12px", cursor: "pointer", minHeight: 36, fontFamily: NOVA_SANS }}>
+                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={on ? 3 : 2.2} strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+                    {on ? (en ? "Read" : "既読") : (en ? "Mark as read" : "既読にする")}
                   </button>
                   <a href={x.url} target="_blank" rel="noopener noreferrer"
                     style={{ marginLeft: "auto", fontSize: 12.5, fontWeight: 700, color: "#fff", background: x.col, borderRadius: 8, padding: "8px 12px", textDecoration: "none" }}>{en ? "Open latest ↗" : "最新号を開く ↗"}</a>

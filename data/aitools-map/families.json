@@ -35,7 +35,7 @@
        "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で GPT-6.3 Astra Max は 64（Persistent 63、Xhigh 62）。Claude Fable 5.2 Max の 65 に次ぐ2位で、Gemini 4 Neon Xhigh の 62 を上回る。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で GPT-6.3 Astra Max は 61。Claude Opus 5.6 Max の 65、Claude Fable 5.2 Max の 62 に次ぐ3位（2026-12-22 時点。12-16 時点の表示は 64）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -84,7 +84,7 @@
        "src": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で GPT-6.2 Sol Max は 57（Claude Opus 5.5 Max 59 の下、Claude Sonnet 5.5 Max 55 の上）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で GPT-6.2 Sol Max は 54（2026-12-22 時点。12-16 時点の表示は 57）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -130,7 +130,7 @@
        "src": "https://openai.com/index/introducing-gpt-6-1-terra/"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で GPT-6.1 Terra Max は 51（Gemini 4 Argon High と同点）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で GPT-6.1 Terra Max は 47（2026-12-22 時点。12-16 時点の表示は 51）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -624,9 +624,101 @@
    "vendor": "Anthropic",
    "name": "Claude",
    "genre": "汎用LLM",
-   "now": "Claude Fable 5.2（2026-11-09。同時に出た Mythos 5.2 は審査済み組織に限定）",
-   "summary": "最上位の Fable（と、安全策を絞って審査済み組織にだけ出す Mythos）、その下に Claude 5.5 ファミリーの Opus・Sonnet・Haiku が並ぶ。2026-12-16 時点の最新の一般提供モデルは Claude Fable 5.2 で、12月の新モデルは見つからなかった。",
+   "now": "Claude Opus 5.6（2026-12-21。Sonnet 5.6 と同時。最上位の価格帯は Claude Fable 5.2）",
+   "summary": "日常の仕事の中心は Opus 5.6 と Sonnet 5.6（2026-12-21 公開）。いちばん難しい技術的な仕事には最上位の Fable 5.2 があり、安全策を絞った Mythos 5.2 は審査済み組織だけが使える。軽くて速い仕事には Haiku 5.5。独立評価の総合点では、Opus 5.6 が価格の高い Fable 5.2 を上回った（2026-12-22 時点）。",
    "versions": [
+    {
+     "name": "Claude Opus 5.6",
+     "short": "Opus 5.6",
+     "date": "2026-12-21",
+     "check": "page",
+     "changed": [
+      "価格は Opus 5.5 のまま、性能を上げた。既定の Medium effort で、同じか低い費用で Opus 5.5 を上回る、と Anthropic はいう。",
+      "資料を深く読み、自分の作業をより多く確かめるようになった、と Anthropic はいう。図表・3D・画面の操作など、視覚と空間の理解も伸びた。",
+      "知識の区切りは2026年10月。コンテキストは100万トークン、出力は最大128Kトークン。",
+      "会話の途中の発言・システムプロンプト・ツールを後から書き換えると、API がエラーを返すことがある。5.5 用のコードはモデル名を変えるだけでは動かない場合がある。",
+      "Anthropic の開発者向け文書は、迷ったらまず Opus 5.6 を使うよう勧めている。"
+     ],
+     "can_now": [
+      "12時間の制限で、動く仮想コンピューターを作った。起動は35秒（Opus 5.5 は2分）、と Anthropic は報告。",
+      "画面操作のジグソーパズルを5回とも13〜17分で完成させた（Opus 5.5 は0回）、と Anthropic は報告。",
+      "1つの指示から24時間、制作の作業を続けた、と早期テスターの iGent は述べている。"
+     ],
+     "edge": [
+      {
+       "text": "Anthropic の表で FrontierCode 2.0 Main 57.6%（Xhigh。Fable 5.2 50.2%、Opus 5.5 47.3%、Gemini 4 Neon 46.2%、GPT-6.3 Astra 44.1%）、Terminal-Bench 4.1 73.0%（Opus 5.5 69.2%、GPT-6.3 Astra 67.3%）、Terminal-Bench-Science 0.1 79.3%（GPT-6.3 Astra 78.9%、Opus 5.5 58.7%）、BenchCAD 2.1（ツールあり）91.4%（Fable 5.2 83.5%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "text": "同じ Medium effort の比較で、FrontierCode は 56% 対 Opus 5.5 の 31%。1回あたりの費用は Opus 5.5 より低い（Anthropic）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index v5.1 で Claude Opus 5.6 Max は 65 で首位（Xhigh 62、High 61、Medium 59、Low 59）。Max の1タスク平均費用は 11.37ドルで、Fable 5.2 Max の 32.63ドルより低く、GPT-6.3 Astra Max の 8.06ドルより高い。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/models/claude-opus-5-6"
+      }
+     ],
+     "limits": [
+      "AutomationBench 1.5 は 63.0% で、Gemini 4 Neon の 71.0% を下回る（Anthropic の表）。",
+      "安全策は厳しめに始めたと Anthropic は書いている。生物の依頼は Opus 5 へ、暗号と LLM の事前学習の研究は Opus 5.5 へ回ることがある。",
+      "思考は切れない。切る指定をするとエラーになる。",
+      "データを30日間保存する設定が要る。ゼロデータ保持（ZDR）は対象の企業契約だけで、条件を満たさない組織の API 呼び出しはエラーになる。",
+      "アプリで使えるのは有料プラン。無料プランの既定は Sonnet 5.6。"
+     ],
+     "price": "入力 $4／出力 $20、キャッシュ読み取り $0.20、キャッシュ書き込み $5（100万トークンあたり。Opus 5.5 と同額）。fast mode は入力 $8／出力 $40 で、Google Cloud で提供（Claude Platform は近日）。",
+     "src": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://www.anthropic.com/claude/opus",
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+      "https://artificialanalysis.ai/models/claude-opus-5-6"
+     ],
+     "conflict": "Opus 5.5 の FrontierCode 2.0 は、Fable 5.2 の発表（11月）で 45.5%、この発表で 47.3%。Fable 5.2 も 49.1% と 50.2% で違う。再測定とみられるが確かめていない。"
+    },
+    {
+     "name": "Claude Sonnet 5.6",
+     "short": "Sonnet 5.6",
+     "date": "2026-12-21",
+     "check": "page",
+     "changed": [
+      "価格は Sonnet 5.5 のまま、知能を上げた。量の多い仕事での安定も増した、と Anthropic はいう。",
+      "claude.ai の無料プランの既定モデルになった。",
+      "生物と暗号の安全策が新しくかかり、止まった依頼は Sonnet 5.5 へ回る。"
+     ],
+     "can_now": [
+      "範囲のはっきりした、量の多い仕事を任せる（Anthropic の勧め）。",
+      "FrontierFinance で Opus 5.5 並みの結果を約半分の時間で出した、と早期テスターの Samaya は述べている。"
+     ],
+     "edge": [
+      {
+       "text": "Anthropic の表で FrontierCode 2.0 Main 52.1%（Xhigh。Sonnet 5.5 42.2%、GPT-6.3 Astra 44.1%）、Terminal-Bench-Science 0.1 74.9%（Sonnet 5.5 59.9%）、HealthBench Professional 76.1%（Sonnet 5.5 70.8%、Gemini 4 Neon 75.1%）。",
+       "by": "vendor",
+       "src": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "text": "Artificial Analysis Intelligence Index v5.1 で Claude Sonnet 5.6 Max は 59（Xhigh 57、High 54、Medium 49、Low 46）。Gemini 4 Neon Xhigh と同点で、Max の1タスク平均費用は 7.82ドル。",
+       "by": "independent",
+       "src": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+      }
+     ],
+     "limits": [
+      "Terminal-Bench 4.1 は 67.9% で、Sonnet 5.5 の 68.8% をわずかに下回る（Anthropic の表）。",
+      "Claude Code の既定の設定では、Sonnet 5.5 より費用が約10%高い（ツールを多く読み込むため。Anthropic）。",
+      "思考は切れない。切る指定をするとエラーになる。"
+     ],
+     "price": "入力 $2／出力 $10、キャッシュ読み取り $0.10（100万トークンあたり。Sonnet 5.5 と同額）。",
+     "src": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://www.anthropic.com/claude/sonnet",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+     ],
+     "conflict": "既定の effort は、Anthropic の文書では medium、Artificial Analysis のページでは high と書かれている。"
+    },
     {
      "name": "Claude Fable 5.2 / Claude Mythos 5.2",
      "date": "2026-11-09",
@@ -651,7 +743,7 @@
        "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Claude Fable 5.2 Max は 65 で首位（GPT-6.3 Astra Max 64、Gemini 4 Neon Xhigh 62）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Claude Fable 5.2 Max は 62。Claude Opus 5.6 Max の 65 に次ぐ2位（2026-12-22 時点。12-16 時点の表示では 65 で首位）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       },
@@ -730,7 +822,7 @@
        "src": "https://www.anthropic.com/claude-sonnet-5-5"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Claude Sonnet 5.5 Max は 55（GPT-6.2 Sol Max 57 の下、Gemini 4 Hydrogen Xhigh 54 の上）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Claude Sonnet 5.5 Max は 52（2026-12-22 時点。12-16 時点の表示は 55）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -768,7 +860,7 @@
        "src": "https://www.anthropic.com/claude-opus-5-5"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Claude Opus 5.5 Max は 59。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Claude Opus 5.5 Max は 55（2026-12-22 時点。12-16 時点の表示は 59）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1255,7 +1347,7 @@
        "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Gemini 4 Neon Xhigh は 62 で3位（Fable 5.2 Max 65、GPT-6.3 Astra Max 64 に次ぐ）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Gemini 4 Neon Xhigh は 59。Claude Sonnet 5.6 Max と同点（2026-12-22 時点。12-16 時点の表示では 62 で3位）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1298,7 +1390,7 @@
        "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Gemini 4 Hydrogen Xhigh は 54（Gemini 4 Argon High の 51 より上）。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Gemini 4 Hydrogen Xhigh は 50（2026-12-22 時点。12-16 時点の表示は 54）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1340,7 +1432,7 @@
        "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Gemini 4 Carbon High は 60。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Gemini 4 Carbon High は 55（2026-12-22 時点。12-16 時点の表示は 60）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1379,7 +1471,7 @@
        "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Gemini 4 Argon High は 51。",
+       "text": "Artificial Analysis Intelligence Index で Gemini 4 Argon High は 51（2026-12-16 時点の表示。その後の版では確かめていない）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1753,7 +1845,7 @@
      ],
      "edge": [
       {
-       "text": "Artificial Analysis Intelligence Index で Muse Ember 1.1 Max は 41。1M トークンあたりの混合価格が $0.15 未満のモデルの中央値 14 を大きく上回る。Terminal-Bench 4.1 54.0%、AutomationBench-AA 71.6%。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Muse Ember 1.1 Max は 37（2026-12-22 時点）。以下は 2026-12-16 時点の表示：総合点 41。1M トークンあたりの混合価格が $0.15 未満のモデルの中央値 14 を大きく上回る。Terminal-Bench 4.1 54.0%、AutomationBench-AA 71.6%。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/models/muse-ember-1-1"
       },
@@ -1829,7 +1921,7 @@
        "src": "https://research.meta.ai/blog/muse-spark-open"
       },
       {
-       "text": "Artificial Analysis Intelligence Index では Muse Spark Open Xhigh は 25（同じ表の Muse Wonder Max 44、Muse Ember 1.1 Max 41 より低い）。",
+       "text": "Artificial Analysis Intelligence Index では Muse Spark Open Xhigh は 25（同じ表の Muse Wonder Max 44、Muse Ember 1.1 Max 41 より低い）（2026-12-16 時点の表示。その後の版では確かめていない）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -1868,7 +1960,7 @@
        "src": "https://www.eesel.ai/blog/meta-muse-wonder-review"
       },
       {
-       "text": "Artificial Analysis Intelligence Index で Muse Wonder Full Max は 50、Muse Wonder Max は 44。Claude Opus 5.5 Max の 59 より下。",
+       "text": "Artificial Analysis Intelligence Index v5.1 で Muse Wonder Full Max は 46、Muse Wonder Max は 40（2026-12-22 時点。12-16 時点の表示は 50 と 44）。",
        "by": "independent",
        "src": "https://artificialanalysis.ai/leaderboards/models"
       }
@@ -3329,7 +3421,6 @@
   "LMArena（arena.ai）の順位：ページが 403 で開けず、確かめていない。",
   "Claude Haiku 5.5 のコンテキスト長：二次情報は100万トークンとするが、公式ページに記載がない。",
   "Gemini 4 Argon の一般提供日（2026-10-13）：Google の続報の存在は検索で確かめたが本文は開いていない。",
-  "Anthropic の Sonnet 5.6・Opus 5.6（2M コンテキスト）を準備中とする報道（KuCoin）は未発表の話で、確かめていない。",
   "Muse Glimmer（30B、Apache 2.0 の重み公開、2026-08-10 とされる）と Muse Spark 1.1（2026-07-09、公式ページで確認）は、直近の版から外したため詳しく載せていない。",
   "macrumors.com、community.openai.com、techcrunch.com などはこの環境のネットワーク設定で開けず、検索結果の要約で確かめた。",
   "OpenAI：GPT-5.3-Codex（2026-02-05、Wikipedia の検索要約のみ）・GPT-5.1-Codex-Max（2025-11-19）・GPT-5.4 mini/nano（2026-03-17）は系統の主要な版として入れていない。GPT-5.5 Instant（2026-05-05）も別枠。",
@@ -3347,6 +3438,7 @@
   "DeepSeek V4 の API 料金は第三者サイトで食い違い、公式価格表で未確認。V3.1 の『SWE-bench・Terminal-bench で40%超』は Wikipedia の記述のみ。",
   "Mistral Large 2 の 123B・128k は Wikipedia 記載のみで一次確認できず。Medium 3 の料金・Large 2 の日付（24.11 版）も未確認。",
   "Grok 3 の文脈長、Grok 4 の文脈長（256k とされる）、Grok 4.6 の公式発表本文、Qwen2.5 の 18T トークン・128K 文脈は確かめられず入れていない。",
-  "Mistral の Magistral 以外の中間版（Small 3.x、Devstral、Codestral、Pixtral など）は系統の主要版として入れていない。"
+  "Mistral の Magistral 以外の中間版（Small 3.x、Devstral、Codestral、Pixtral など）は系統の主要版として入れていない。",
+  "[2026-12-22] Claude Opus 5.6：システムカードの本文と、fast mode が Claude Platform に来る日は確かめていない。"
  ]
 }

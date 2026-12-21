@@ -9,12 +9,12 @@
 "src": ["https://openai.com/enterprise-privacy/", "https://openai.com/en-US/business-data/", "https://openai.com/index/march-20-chatgpt-outage", "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines"]
 },
 "anthropic-claude": {
-"data": "個人向け（Free・Pro・Max）は、2025年8月の規約改定で、学習への利用を許す設定が既定でオン（設定でオフにできる）。許すと保持が5年、許さないと30日。2025-10-08 付の規約には、オフにしてもフィードバックや安全審査の対象になった内容は学習に使われうると書かれている。法人向け（Team・Enterprise・API）の学習不使用の明記は、今回確かめた範囲では取れていない。",
+"data": "個人向け（Free・Pro・Max）は、2025年8月の規約改定で、学習への利用を許す設定が既定でオン（設定でオフにできる）。許すと保持が5年、許さないと30日。2025-10-08 付の規約には、オフにしてもフィードバックや安全審査の対象になった内容は学習に使われうると書かれている。法人向け（Team・Enterprise・API）の学習不使用の明記は、今回確かめた範囲では取れていない。Opus 5.6（2026-12-21）は30日間のデータ保持が必須で、ゼロデータ保持（ZDR）は対象の企業契約だけ（Opus 5.5 にこの条件はない）。",
 "admin": "Team・Enterprise で SSO（SAML 2.0・OIDC）、SCIM・JIT による作成、役割ごとの権限。監査ログは Enterprise のみで、直近約180日の書き出しができる（IDのみで会話内容は含まない）。Claude Code・Cowork のツール呼び出しの詳細は Compliance API から取る。",
 "cert": "ISO/IEC 42001:2023（2025年1月に発表、認証機関は Schellman）、SOC 2 Type I・II、ISO 27001:2022、HIPAA 対応の構成（BAA あり）。対象は Claude for Work・API などの商用製品。",
 "risks": ["2025-11-13 Anthropic 自身が、中国政府系と見立てる集団が Claude Code を使い約30の標的に侵入を試みた事案を公表（作業の80〜90%を AI が実行）。", "2026-01 公式の Git MCP サーバー（mcp-server-git）に3件の脆弱性（CVE-2025-68143・68144・68145）。2025-12-18 版で修正。", "2026-01-14 Cowork の研究プレビュー直後に、隠し指示でローカルのファイルが攻撃者のアカウントへ送られる実証（PromptArmor）。"],
 "check": "search",
-"src": ["https://www.anthropic.com/news/updates-to-our-consumer-terms", "https://anthropic.com/legal/terms", "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai", "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained", "https://claude.com/resources/articles/claude-enterprise-security-updates", "https://www.anthropic.com/news/disrupting-AI-espionage"]
+"src": ["https://www.anthropic.com/news/updates-to-our-consumer-terms", "https://anthropic.com/legal/terms", "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai", "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained", "https://claude.com/resources/articles/claude-enterprise-security-updates", "https://www.anthropic.com/news/disrupting-AI-espionage", "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"]
 },
 "google-gemini": {
 "data": "Workspace の Gemini は、プロンプトを顧客データとして扱い、顧客の許可なしにモデルの学習に使わない（公式）。Gemini アプリの会話は許可がなければ人のレビュー対象にならない。個人向けの Gemini アプリは履歴オフでも最大72時間保存、レビューされた会話は別に保持と書かれている。2026-11-17 の TechCrunch は、履歴オフでも約2か月保存に延びると報じており、公式での反映は未確認。",

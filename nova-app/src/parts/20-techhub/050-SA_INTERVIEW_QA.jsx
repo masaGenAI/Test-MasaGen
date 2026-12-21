@@ -1936,7 +1936,7 @@ function McqView() {
 // どちらの道でも callClaude(system, messages) は講評の本文（文字列）を返すので、呼び出し側の採点表示はそのまま使える。
 // キーは名前を nova_secret_ で始め、進捗バックアップ（main.jsx の collectProgress）に入らないようにしている。
 const AI_SECRET_KEY = "nova_secret_anthropic_api_key";
-const AI_MODEL = "claude-opus-5-5";
+const AI_MODEL = "claude-opus-5-6";
 // 表示言語は TechHub の切替に合わせる（aiSetLang）。まだ呼ばれていなければポータルの言語を使う
 let AI_LANG = "";
 function aiSetLang(l) { AI_LANG = l || ""; }
@@ -1963,7 +1963,7 @@ async function callClaudeApi(key, system, messages) {
       "anthropic-beta": "server-side-fallback-2026-07-01",
       "anthropic-dangerous-direct-browser-access": "true",
     },
-    // 講評は1回の応答。思考は常にオン（Claude Opus 5.5）なので max_tokens は余裕を持たせる。断られたときは既定の代替モデルで続ける
+    // 講評は1回の応答。思考は常にオン（Claude Opus 5.6）なので max_tokens は余裕を持たせる。断られたときは既定の代替モデルで続ける
     body: JSON.stringify({ model: AI_MODEL, max_tokens: 16000, output_config: { effort: "medium" }, fallbacks: "default", system, messages }),
   });
   let data = null;

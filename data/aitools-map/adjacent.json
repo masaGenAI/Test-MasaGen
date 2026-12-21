@@ -411,7 +411,7 @@
    "name": "Artificial Analysis（Intelligence Index v5）",
    "genre": "情報源・比較サイト",
    "date": "初出 Intelligence Index v5 は 2026年10月下旬〜11月（第三者記事による。正確な日付は未確認）",
-   "latest": "v5.0.1 の表記が出ている（公開後に更新された）",
+   "latest": "2026-12-22 時点のモデルページは v5.1。首位は Claude Opus 5.6 Max の 65（v5.1 で各モデルの点数が 12-16 時点より下がっている。何が変わったかの説明は見つからなかった）",
    "check": "search",
    "what": "独立の評価機関。複数のベンチマークをまとめた Intelligence Index のほか、Coding Agent Index・Cyber Index などの個別指数と、速度・価格の比較を出す。",
    "can": [
@@ -425,6 +425,7 @@
     "v5 の公開時は Claude Opus 5.5 が 58 で首位、GPT-6 Astra が 57 だった（第三者記事）"
    ],
    "src": [
+    "https://artificialanalysis.ai/models/claude-opus-5-6",
     "https://www.siliconreport.com/artificial-analysis-shifts-60-of-model-index-to-private-test-sets",
     "https://www.benchleader.com/benchmarks/aa_intelligence_index_v5",
     "https://explainx.ai/blog/artificial-analysis-intelligence-index-v5-opus-5-5-58-private-benchmarks-open-weight-gap-12-points-2026"

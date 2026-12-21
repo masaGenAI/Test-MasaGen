@@ -3,7 +3,7 @@
   "asof": "2026-12-16",
   "timeline": {
     "from": "2022-11-01",
-    "to": "2026-12-16"
+    "to": "2026-12-22"
   },
   "families": {
     "openai-gpt": {
@@ -51,7 +51,9 @@
         "Claude 3.5 Sonnet": "3.5 Sonnet",
         "Claude 3（Haiku / Sonnet / Opus）": "Claude 3",
         "Claude 2": "Claude 2",
-        "Claude（1）／ Claude Instant": "Claude 1"
+        "Claude（1）／ Claude Instant": "Claude 1",
+        "Claude Sonnet 5.6": "Sonnet 5.6",
+        "Claude Opus 5.6": "Opus 5.6"
       }
     },
     "google-gemini": {
@@ -161,61 +163,73 @@
     }
   },
   "aa_index": {
-    "name": "Artificial Analysis Intelligence Index",
-    "asof": "2026-12-16",
+    "name": "Artificial Analysis Intelligence Index v5.1",
+    "asof": "2026-12-22",
     "max": 70,
     "bars": [
       {
-        "label": "Claude Fable 5.2 Max",
+        "label": "Claude Opus 5.6 Max",
         "value": 65,
+        "family": "anthropic-claude",
+        "version": "Claude Opus 5.6"
+      },
+      {
+        "label": "Claude Fable 5.2 Max",
+        "value": 62,
         "family": "anthropic-claude",
         "version": "Claude Fable 5.2 / Claude Mythos 5.2"
       },
       {
         "label": "GPT-6.3 Astra Max",
-        "value": 64,
+        "value": 61,
         "family": "openai-gpt",
         "version": "GPT-6.3 Astra"
       },
       {
+        "label": "Claude Sonnet 5.6 Max",
+        "value": 59,
+        "family": "anthropic-claude",
+        "version": "Claude Sonnet 5.6"
+      },
+      {
         "label": "Gemini 4 Neon Xhigh",
-        "value": 62,
+        "value": 59,
         "family": "google-gemini",
         "version": "Gemini 4 Neon"
       },
       {
         "label": "Gemini 4 Carbon High",
-        "value": 60,
+        "value": 55,
         "family": "google-gemini",
         "version": "Gemini 4 Carbon"
       },
       {
         "label": "Claude Opus 5.5 Max",
-        "value": 59,
+        "value": 55,
         "family": "anthropic-claude",
         "version": "Claude Opus 5.5"
       },
       {
         "label": "GPT-6.2 Sol Max",
-        "value": 57,
+        "value": 54,
         "family": "openai-gpt",
         "version": "GPT-6.2 Astra / GPT-6.2 Sol"
       },
       {
         "label": "Claude Sonnet 5.5 Max",
-        "value": 55,
+        "value": 52,
         "family": "anthropic-claude",
         "version": "Claude Sonnet 5.5"
       },
       {
         "label": "Muse Wonder Full Max",
-        "value": 50,
+        "value": 46,
         "family": "meta-muse",
         "version": "Muse Wonder / Muse Wonder Full"
       },
       {
         "label": "Muse Ember 1.1 Max",
-        "value": 41,
+        "value": 37,
         "family": "meta-muse",
         "version": "Muse Ember 1.1"
       }

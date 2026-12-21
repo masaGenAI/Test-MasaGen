@@ -550,9 +550,9 @@
     "Build an abstraction layer that lets models be swapped, and an evaluation platform, into the initial design."
    ],
    "read": {
-    "ja": "Anthropic のニュースルームは、2026年9月22日に Opus 5.5、9月28日に Sonnet 5.5、10月7日に Haiku 5.5、11月9日に Claude Fable 5.2 と Claude Mythos 5.2 の公開を掲載している。同社は、Opus 5.5 は Opus 5 より実行費用が40%低く、Sonnet 5.5 は Sonnet 5 より30%高速で、多くの用途で費用が最大30%低いとしている。Fable 5.2 と Mythos 5.2 については、困難な技術的作業に向けた同社で最も高性能なモデルで、コーディング・金融・科学で新たな水準を示すとしている。",
-    "en": "Anthropic's newsroom lists the releases of Opus 5.5 (September 22, 2026), Sonnet 5.5 (September 28) and Haiku 5.5 (October 7), and Claude Fable 5.2 and Claude Mythos 5.2 (November 9). The company states that Opus 5.5 costs 40% less to run than Opus 5, and that Sonnet 5.5 runs 30% faster than Sonnet 5 and costs up to 30% less for most work. It describes Fable 5.2 and Mythos 5.2 as its most capable models for daunting technical work, setting a new bar in coding, finance and the sciences.",
-    "asOf": "2026-11",
+    "ja": "Anthropic のニュースルームは、2026年9月22日に Opus 5.5、9月28日に Sonnet 5.5、10月7日に Haiku 5.5、11月9日に Claude Fable 5.2 と Claude Mythos 5.2、12月21日に Opus 5.6 と Sonnet 5.6 の公開を掲載している。同社は、Opus 5.6 は Opus 5.5 と同じ価格のまま、既定の設定では同じか低い費用でそれを上回るとしている。一方で、生物・暗号・LLM の事前学習の研究では、依頼を前の世代のモデルへ回す安全策をかけている。Fable 5.2 と Mythos 5.2 については、困難な技術的作業に向けた同社で最も高性能なモデルで、コーディング・金融・科学で新たな水準を示すとしている。",
+    "en": "Anthropic's newsroom lists the releases of Opus 5.5 (September 22, 2026), Sonnet 5.5 (September 28) and Haiku 5.5 (October 7), Claude Fable 5.2 and Claude Mythos 5.2 (November 9), and Opus 5.6 and Sonnet 5.6 (December 21). The company states that Opus 5.6, at the same price as Opus 5.5, outperforms it at a similar or lower cost per task at the default setting. It also applies safeguards that send some requests on biology, cryptography and LLM pretraining research to earlier models. It describes Fable 5.2 and Mythos 5.2 as its most capable models for daunting technical work, setting a new bar in coding, finance and the sciences.",
+    "asOf": "2026-12",
     "src": [
      "s075"
     ]
