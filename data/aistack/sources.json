@@ -825,6 +825,280 @@
         "対象は TPP 21,000 未満かつ DRAM 総帯域 6,500GB/s 未満の製品で、NVIDIA H200 や AMD MI325X が例",
         "規則の施行日は2026年1月15日"
       ]
+    },
+    "cp_hbm_q3": {
+      "name_ja": "The Korea Times「SK・サムスンのHBMシェア差が1桁に縮小」（Counterpoint Research の数字を引用）",
+      "name_en": "The Korea Times: Gap between SK, Samsung in HBM market share narrows to single digits (citing Counterpoint Research)",
+      "date": "2026-12-13",
+      "url": "https://koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Counterpoint Research によると、2026年第3四半期の世界HBM市場（売上高ベース）のシェアは SK hynix 44%、Samsung 35%、Micron 21%",
+        "1年前（2025年第3四半期）は SK hynix 56%、Samsung 23%で、SK hynix は12ポイント低下、Samsung は12ポイント上昇した",
+        "Samsung の1年前のシェアは23%（12ポイント上昇して35%）",
+        "首位と2位の差は1年前の33ポイントから9ポイントに縮まった",
+        "Counterpoint は、2027年から各社のHBM売上に占めるHBM4の比率が2桁になると予測している"
+      ]
+    },
+    "techinsights_q3_26": {
+      "name_ja": "TechInsights「世界クラウド市場、第3四半期に1,677億ドル・成長率55%」（Synergy Research Group）",
+      "name_en": "TechInsights: Global Cloud Market Reaches $167.7 Billion in Q3 as Growth Hits 55%",
+      "date": "2026-10-30",
+      "url": "https://www.techinsights.com/blog/global-cloud-market-q3-2026-growth",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "2026年第3四半期の世界のクラウドインフラサービス支出（企業支出、推計）は1,677億ドルで、前年同期比55%増（Synergy Research Group 調べ）",
+        "市場の成長率は12四半期連続で上昇した",
+        "2026年第3四半期のシェアは Amazon 26%で首位",
+        "Microsoft のシェアは19%、Google は16%（両社とも Amazon より高い成長率）",
+        "AI専用のクラウドサービスが市場全体の約3分の1を占める",
+        "IaaS・PaaS は第3四半期に59%伸びた。IaaS・PaaS・ホステッドプライベートクラウドを含む直近12か月の売上は5,580億ドル（推計）",
+        "米国が世界市場の44%を占める最大の市場で、主要国で最も成長率が高い"
+      ]
+    },
+    "tel_ctdev": {
+      "name_ja": "シェアードリサーチ「東京エレクトロン（8035）」企業レポート",
+      "name_en": "Shared Research: Tokyo Electron (8035) company report",
+      "date": "2026-12-07",
+      "url": "https://sharedresearch.jp/ja/companies/8035",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "東京エレクトロンはコータ/デベロッパ（フォトレジストの塗布・現像装置）で世界市場シェア91%（2025年暦年、同社調べ）",
+        "東京エレクトロンは売上高で世界第4位の半導体製造装置メーカー"
+      ]
+    },
+    "tel_euv_ctdev_ir": {
+      "name_ja": "東京エレクトロン 統合報告書2026（英語版）",
+      "name_en": "Tokyo Electron Integrated Report 2026",
+      "date": "2026-09-01",
+      "url": "https://www.tel.com/ir/library/ar/g4alje00000000pq-att/ir2026_all_en.pdf",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "東京エレクトロンは EUV 露光用のコータ/デベロッパでシェア100%（同社推計）",
+        "同社の製品群は各分野で上位の市場シェアを持つとし、シェアの数値は同社推計と注記している"
+      ]
+    },
+    "capex4_26": {
+      "name_ja": "Tom's Hardware「Google・Microsoft・Meta・Amazon の2026年の設備投資は7,250億ドル、前年比77%増」",
+      "name_en": "Tom's Hardware: Google, Microsoft, Meta, and Amazon capex spending to hit $725 billion in 2026, up 77% from last year",
+      "date": "2026-04-30",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Google・Amazon・Microsoft・Meta の2026年の設備投資計画は合計7,250億ドルで、前年（過去最高の4,100億ドル）から77%増（第1四半期決算を Financial Times が集計）",
+        "Microsoft は2026暦年の設備投資を1,900億ドルとした（アナリスト予想平均1,520億ドル）。うち250億ドルはメモリ等の部品価格上昇による",
+        "Meta は通期見通しを100億ドル引き上げ、1,450億ドルを上回る幅とした",
+        "Alphabet は設備投資見通しを50億ドル引き上げ、最大1,900億ドルとした"
+      ]
+    },
+    "ntt_ai_orders": {
+      "name_ja": "NTT「2025年度 第3四半期決算について」（決算説明資料）",
+      "name_en": "NTT, Inc.: FY2025 Q3 Financial Results presentation",
+      "date": "2026-02-05",
+      "url": "https://www.group.ntt/jp/newsrelease/2026/02/05/pdf/260205aa.pdf",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "NTT グループ全体の AI ビジネスの受注額は、2025年度第3四半期まで（2025年4〜12月）で1,478億円",
+        "NTT は純国産 LLM tsuzumi の開発・提供に加え、グローバルの主要 LLM にも対応した AI 導入支援を進めている"
+      ]
+    },
+    "fujitsu_uvance": {
+      "name_ja": "富士通「2025年度 決算概要」（2026年4月28日、東証適時開示）",
+      "name_en": "Fujitsu: FY2025 Financial Results Summary (TSE disclosure, April 28, 2026)",
+      "date": "2026-04-28",
+      "url": "https://www2.jpx.co.jp/disc/67020/140120260428512997.pdf",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "富士通の Uvance の売上収益は2025年度で7,093億円、前年比+47%（2024年度は4,828億円、増加率46.9%）",
+        "2025年度のサービスソリューションの売上収益は2兆3,469億円（前年比+4.5%）",
+        "2025年度のモダナイゼーションの売上収益は2,497億円（前年比+24%）"
+      ]
+    },
+    "rapidus_reuters": {
+      "name_ja": "Reuters「日本のラピダス、一部の先端半導体の生産開始を延期」（The Star 掲載の配信記事）",
+      "name_en": "Reuters: Japan's Rapidus delays production start for some cutting-edge chips (as carried by The Star)",
+      "date": "2026-12-03",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/japan039s-rapidus-delays-production-start-for-some-cutting-edge-chips",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "ラピダスは2026年12月3日、一部の先端半導体の量産開始を2029年3月期（2028年度）以降に延期したと発表した。AIの進歩で顧客がより高い仕様を求めるようになったため",
+        "すべての顧客要件を満たすプロセスデザインキットを目指していたが、段階的な生産計画に切り替えた。一部の品目は2028年3月期に生産し、他はさらに時間がかかる（広報担当者）",
+        "ラピダスは2022年設立で、150億ドルの政府支援を受けているが、商業生産はまだ始めていない。北海道で2ナノの半導体の生産を目指す"
+      ]
+    },
+    "jp_ai_law_cao": {
+      "name_ja": "内閣府 New Wave「AI法 全面施行 －次なるフェーズへ－」ほか内閣府 AI 戦略のページ",
+      "name_en": "Cabinet Office of Japan: AI Act fully in force – toward the next phase (and related CAO AI strategy pages)",
+      "date": "2025-10-03",
+      "url": "https://www.cao.go.jp/press/new_wave/20251003.html",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "AI法（人工知能関連技術の研究開発及び活用の推進に関する法律）は令和7年（2025年）6月4日に公布・一部施行された",
+        "AI法は2025年9月1日に、AI戦略本部の設置に係る規定等も含めて全面施行された",
+        "AI法は令和7年法律第53号で、第19条に基づき2025年9月1日に内閣総理大臣を本部長とする人工知能戦略本部が内閣に設置された（内閣府科学技術・イノベーション 2025年9月1日のお知らせ）",
+        "AI戦略本部の初会合は2025年9月12日に開かれた",
+        "人工知能基本計画（最初の版）は令和7年（2025年）12月23日に閣議決定された（内閣府「人工知能基本計画」ページ）",
+        "人工知能基本計画は令和8年（2026年）7月14日に改めて閣議決定され、2025年12月23日の版は「過去の人工知能基本計画」とされている",
+        "AI指針（人工知能関連技術の研究開発及び活用の適正性確保に関する指針）は令和7年（2025年）12月19日に人工知能戦略本部が決定した（閣議決定ではなく本部決定）"
+      ]
+    },
+    "gartner26_seg": {
+      "name_ja": "IT Leaders「2026年の世界AI支出は前年比49.5％増、AIインフラやAIエージェントへの投資が加速─ガートナー」（Gartner 2026年9月16日発表の表を転載）",
+      "name_en": "IT Leaders (Impress): Gartner worldwide AI spending forecast, Sep 2026 (reproduces Gartner's segment table)",
+      "date": "2026-09-18",
+      "url": "https://it.impress.co.jp/articles/-/29814",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Gartner は2026年9月16日、2026年の世界AI支出を2兆6,705億ドル（前年比49.5%増）と予測した（1月予測2兆5,200億ドル、5月予測2兆5,900億ドルから上方修正）",
+        "AIインフラ（AI向けIaaS・サーバー・ネットワーク・半導体・デバイス）は2026年1兆4,844億ドルで総額の過半（2025年9,819億ドル→約51%増は表からの算出、2027年1兆9,777億ドル）",
+        "AIサイバーセキュリティは2025年259.2億ドル→2026年513.5億ドル→2027年860.0億ドル（2026年は約1.98倍＝約98%増、表からの算出）",
+        "AIデータは2025年8.26億ドル→2026年31.26億ドル→2027年64.8億ドル（2026年は約278%増、表からの算出）",
+        "生成AIモデルの2026年成長率予測は117%（5月時点110%から引き上げ）。金額は2025年130.2億ドル→2026年282.7億ドル→2027年516.2億ドル",
+        "AIエージェント・アシスタントは2025年164.8億ドル→2026年292.2億ドル→2027年654.7億ドル（2026年は約77%増、表からの算出）",
+        "AIソフトウェアは2025年2,881.7億ドル→2026年4,616.4億ドル→2027年6,563.5億ドル（2026年は約60%増、表からの算出）",
+        "AIサービスは2025年4,340.5億ドル→2026年5,764.8億ドル→2027年7,456.6億ドル（2026年は約33%増、表からの算出）",
+        "データサイエンス・機械学習向けAI基盤は2025年194.1億ドル→2026年264.4億ドル→2027年355.5億ドル（2026年は約36%増、表からの算出）",
+        "AIアプリケーション開発基盤の2026年成長率予測は39%（5月時点28%から引き上げ）。金額は2025年68.9億ドル→2026年95.4億ドル→2027年124.8億ドル"
+      ]
+    },
+    "ai_pc26": {
+      "name_ja": "ITPro「…PC sales are set to drop by 10% in 2026 as enterprises stretch out device lifetimes」（Gartner 2026年2月26日予測の報道）",
+      "name_en": "ITPro: Gartner memory-cost forecast coverage (Feb 2026)",
+      "date": "2026-02-27",
+      "url": "https://www.itpro.com/hardware/this-is-the-lowest-level-of-device-shipments-witnessed-in-over-a-decade-memory-cost-increases-have-reached-a-critical-level-pc-sales-are-set-to-drop-by-10-percent-in-2026-as-enterprises-stretch-out-device-lifetimes",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Gartner（2026年2月26日の予測）は、AI PCの価格上昇により、AI PCの市場浸透率50%到達が2028年にずれ込むとした"
+      ]
+    },
+    "pc_mem26": {
+      "name_ja": "Tom's Hardware「2026 will bring sharpest PC declines in over a decade — PC shipments to fall 10.4%」",
+      "name_en": "Tom's Hardware: 2026 will bring sharpest PC declines in over a decade",
+      "date": "2026-03-03",
+      "url": "https://www.tomshardware.com/tech-industry/2026-will-bring-sharpest-pc-declines-in-over-a-decade",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Gartner（2026年2月26日）によると、PCの部材コスト（BOM）に占めるメモリの比率は2025年の16%から2026年に23%へ上がる",
+        "同予測では、DRAMとSSDを合わせた価格が2026年末までに130%上昇するとした",
+        "同予測では、2026年の世界PC出荷は前年比10.4%減、スマートフォン出荷は8.4%減",
+        "同予測では、PC価格は前年比17%上昇"
+      ]
+    },
+    "lenovo_4q25": {
+      "name_ja": "DQ India「Global PC shipments rise 9.3% in Q4 and 9.1% in 2025…: Gartner」（Gartner 2026年1月の速報表を転載）",
+      "name_en": "DQ India: Global PC shipments rise 9.3% in Q4 and 9.1% in 2025 (Gartner preliminary tables)",
+      "date": "2026-01-21",
+      "url": "https://www.dqindia.com/news/global-pc-shipments-rise-93-in-q4-and-91-in-2025-on-higher-demand-windows-11-upgrade-gartner-11017724",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "Gartner の速報値で、2025年第4四半期の Lenovo のPC出荷は1,943.7万台、シェア27.2%（前年同期26.0%）で首位",
+        "同じく速報値で、2025年通年の Lenovo のPC出荷は7,356.7万台、シェア27.2%（2024年25.3%）",
+        "2025年第4四半期の世界PC出荷は7,150万台で前年同期比9.3%増、2025年通年は2.7億台超で9.1%増（Gartner 速報）"
+      ]
+    },
+    "mck_soa25": {
+      "name_ja": "IDM「McKinsey: Few Organisations Fully Scaling AI Despite Uptake」（McKinsey『The state of AI in 2025』の報道）",
+      "name_en": "IDM: McKinsey: Few Organisations Fully Scaling AI Despite Uptake",
+      "date": "2025-11-06",
+      "url": "https://idm.net.au/node/15415",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "McKinsey『The state of AI in 2025』では、回答者の88%が少なくとも1つの業務機能でAIを定常的に使っている（2024年は78%）",
+        "AIハイパフォーマー（AIによるEBIT影響が5%以上かつ『大きな価値』と回答）は回答者の約6%",
+        "回答者の62%が少なくともAIエージェントを試しており、23%は社内のどこかでエージェントの規模拡大（スケーリング）に入っている",
+        "調査は2025年6月25日〜7月29日、105か国の1,993人が回答"
+      ]
+    },
+    "mck_compute": {
+      "name_ja": "CorCom（Corriere Comunicazioni）「AI e investimenti nei data center: 7 trilioni di dollari entro il 2030 secondo McKinsey」（McKinsey『The cost of compute』の報道）",
+      "name_en": "Corriere Comunicazioni: coverage of McKinsey 'The cost of compute: A $7 trillion race to scale data centers'",
+      "date": "2025-05-30",
+      "url": "https://www.corrierecomunicazioni.it/?p=321016",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "McKinsey は、AI向けデータセンターに2030年までに5.2兆ドルの投資が必要と試算（基準シナリオ）。別に従来IT向けに1.5兆ドル",
+        "シナリオ幅は、需要加速で追加205GW・7.9兆ドル、抑制で78GW・3.7兆ドル（基準は5.2兆ドル）",
+        "5.2兆ドルのうち builders（土地・資材・用地開発）は約8,000億ドル（約15%、算出）",
+        "energizers（発電・送電、冷却・電気設備）は約1.3兆ドル（約25%、算出）",
+        "technology developers（チップ・計算ハードウェア）は3.1兆ドル超（約60%、算出）",
+        "モデルやソフト基盤をつくる AI architects は、計算能力だけの支出を切り分けにくいため試算に含めていない"
+      ]
+    },
+    "aisec_ma_pan": {
+      "name_ja": "Palo Alto Networks「Palo Alto Networks Announces Intent to Acquire Protect AI…」",
+      "name_en": "Palo Alto Networks press release: Intent to Acquire Protect AI",
+      "date": "2025-04-28",
+      "url": "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-announces-intent-to-acquire-protect-ai--a-game-changing-security-for-ai-company",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "Palo Alto Networks は2025年4月28日、AI/MLのセキュリティ企業 Protect AI を買収する最終合意を発表した",
+        "買収は同社の2026会計年度第1四半期までに完了する見込みとした（発表時点）"
+      ]
+    },
+    "aisec_ma_cp": {
+      "name_ja": "Check Point「Check Point Acquires Lakera to Deliver End-to-End AI Security for Enterprises」",
+      "name_en": "Check Point press release: Check Point Acquires Lakera",
+      "date": "2025-09-16",
+      "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "Check Point は2025年9月16日、エージェント型AI向けセキュリティの Lakera を買収する合意を発表した",
+        "取引は2025年第4四半期に完了する見込みとした（発表時点）"
+      ]
+    },
+    "aisec_ma_s1": {
+      "name_ja": "SiliconANGLE「SentinelOne acquires AI security startup Prompt Security」",
+      "name_en": "SiliconANGLE: SentinelOne acquires AI security startup Prompt Security",
+      "date": "2025-08-05",
+      "url": "https://siliconangle.com/2025/08/05/sentinelone-acquires-ai-security-startup-prompt-security/",
+      "url_secondary": null,
+      "status": "verified-secondary",
+      "facts": [
+        "SentinelOne は2025年8月5日、生成AI利用のセキュリティを担う Prompt Security の買収計画を発表した",
+        "金額は非開示。Globes は評価額を2.5億〜3億ドルと報道（報道値）"
+      ]
+    },
+    "aisec_ma_cs": {
+      "name_ja": "CrowdStrike「CrowdStrike to Acquire Pangea to Secure Every Layer of Enterprise AI」",
+      "name_en": "CrowdStrike press release: CrowdStrike to Acquire Pangea",
+      "date": "2025-09-16",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-pangea-to-secure-every-layer-of-enterprise-ai/",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "CrowdStrike は2025年9月16日（Fal.Con 2025）、AIセキュリティの Pangea を買収する最終合意を発表した",
+        "買収で Falcon プラットフォームに AI Detection and Response（AIDR）を加えるとした"
+      ]
+    },
+    "aisec_ma_f5": {
+      "name_ja": "F5「F5 to acquire CalypsoAI to bring advanced AI guardrails to large enterprises」",
+      "name_en": "F5 press release: F5 to acquire CalypsoAI",
+      "date": "2025-09-11",
+      "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-calypsoai-to-bring-advanced-ai-guardrails-to-large-enterprises",
+      "url_secondary": null,
+      "status": "verified",
+      "facts": [
+        "F5 は2025年9月11日、企業向けAIセキュリティの CalypsoAI（ダブリン）を買収すると発表した",
+        "買収対価は1.8億ドルで、主に現金でまかなう",
+        "F5 の2025会計年度第4四半期（2025年9月30日まで）に完了する見込みとした（発表時点）"
+      ]
     }
   }
 }

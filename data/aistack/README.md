@@ -5,7 +5,7 @@ TechHub › 基礎 › **AIスタック**（`#megatech/aistack`）の部品 `nov
 
 | ファイル | 中身 |
 |---|---|
-| `sources.py` | 出典台帳（59件。2026-12-07 に13件、2026-12-21 に9層化で17件追加。`EXTRA_FACTS` は300問化で一次資料の本文から追加で確かめた事実）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
+| `sources.py` | 出典台帳（79件。2026-12-07 に13件、2026-12-21 に9層化で37件追加（ネットワークの許可を足した2回目の照合の20件を含む）。`EXTRA_FACTS` は300問化で一次資料の本文から追加で確かめた事実）。各事実を本文で確認した日・URL・状態（verified / verified-secondary / unfetched） |
 | `data_src.py` | 図解のデータ（最上段のユーザー・0〜8層（9層）・横断7軸（A1〜A7。変数名は PILLARS のまま）・9層×横断7軸のマトリクス（MATRIX）・視点・フレームワーク比較・責任分界・お金の流れ（SPEND・MARGINS・層ごとの営業利益率 OPM）・誤解・対立点） |
 | `quiz_src.py` | クイズ原稿（300問・8テーマ。105問目以降は2026-12-02の追加で、末尾に足している）。正解＝A、誤答＝W。並びと正解位置は `build_bank.py` が決める |
 | `component.jsx` | 画面（TabAiStack ほか） |
