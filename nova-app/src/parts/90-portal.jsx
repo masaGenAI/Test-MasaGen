@@ -2740,7 +2740,7 @@ function PortalDailyInfoLink({ lang, onOpen }) {
       style={{ display: "flex", alignItems: "center", gap: 12, width: "100%", boxSizing: "border-box", marginTop: 10, border: "1px solid " + NOVA.line, borderRadius: 12, padding: "10px 14px", background: NOVA.panel, cursor: "pointer", textAlign: "left", fontFamily: NOVA_SANS, color: NOVA.ink }}>
       <span aria-hidden="true" style={{ width: 34, height: 34, borderRadius: 9, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 17, background: "linear-gradient(135deg,#0E1E38,#1F6FB0)" }}>📰</span>
       <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 4 }}>
-        <span><b style={{ fontFamily: NOVA_SERIF, fontSize: 14 }}>Daily-info</b> <span style={{ fontSize: 11, color: NOVA.sub }}>{en ? "4 morning digests (arrive 6:03–7:13)" : "毎朝の4誌（6:03〜7:13に届く）"}</span></span>
+        <b style={{ fontFamily: NOVA_SERIF, fontSize: 14 }}>Daily-info</b>
         <span style={{ display: "flex", gap: 5, flexWrap: "wrap", alignItems: "center" }}>
           {items.map((x) => (
             <span key={x.id} style={{ fontSize: 10.5, borderRadius: 999, padding: "2px 8px", border: "1px solid " + (read[x.id] ? NOVA.accent : NOVA.line), background: read[x.id] ? NOVA.accent : NOVA.bg, color: read[x.id] ? "#fff" : NOVA.sub }}>{read[x.id] ? "✓ " : ""}{x.short}</span>
