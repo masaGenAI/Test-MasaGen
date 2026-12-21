@@ -5,9 +5,50 @@
    "vendor": "OpenAI",
    "name": "GPT",
    "genre": "汎用LLM",
-   "now": "GPT-6.3 Astra（2026-12-11）",
-   "summary": "GPT-6 系は、難しい仕事向けの Astra、日常の仕事向けの Sol、安価で速い Terra、最安の Luna に分かれている。2026-12-11 の GPT-6.3 Astra が ChatGPT と Codex の新しい最上位モデルになった。",
+   "now": "GPT-6.3 Astra（2026-12-11。一般向けの最上位）。招待制の GPT-Ada（2026-12-21）は審査を通った企業だけが使える",
+   "summary": "GPT-6 系は、難しい仕事向けの Astra、日常の仕事向けの Sol、安価で速い Terra、最安の Luna に分かれている。2026-12-11 の GPT-6.3 Astra が ChatGPT と Codex の新しい最上位モデルになった。2026-12-21 には、審査を通った企業だけが使える招待制の GPT-Ada（OpenAI Voyager）が出た。",
    "versions": [
+    {
+     "name": "GPT-Ada（OpenAI Voyager）",
+     "short": "Ada",
+     "date": "2026-12-21",
+     "check": "page",
+     "changed": [
+      "OpenAI が、難しい課題に取り組む企業・研究機関向けの招待制プログラム「OpenAI Voyager」を始め、最初のモデルとして GPT-Ada を出した。名前はエイダ・ラブレスにちなむ。",
+      "一般には公開しない。審査（適格性・地域の条件・プレビューの規約）を通った企業に、Codex・API・提携クラウドで提供する。",
+      "入力は文字・画像・音声、出力は文字。推論の強さを選べ、時間の予算を与える Persistent mode もある（システムカード）。",
+      "システムカードは GPT-6.3 Astra のものへの追補として出た。"
+     ],
+     "can_now": [
+      "約70のエージェントを同時に動かし、2日で延べ3,000時間超働かせて JavaScript エンジンを作った。エンジニア1人が送った指示は88通・2,130語、選んだテストの98%超に通った、と OpenAI は報告（複数のモデルを使った作業を含む、とも注記）。",
+      "CPU の設計で、合格した設計の推定スループットが基準のコアの平均5.0倍（GPT-6.3 Astra は2.1倍）。シミュレーションによる推定値（OpenAI）。",
+      "GPT-Ada のエージェントが Codex での GPT-6.3 Astra の処理量を、同程度の待ち時間で30%超増やした、と OpenAI は報告。"
+     ],
+     "edge": [
+      {
+       "text": "SemiAnalysis の GDPx で GPT-Ada（persistent mode）は 37.1、Claude Fable 5.2（Max）の 15.6 の2倍超、と OpenAI の発表にある。",
+       "by": "vendor",
+       "src": "https://openai.com/index/voyager/"
+      },
+      {
+       "text": "システムカードの表で GPQA Diamond（ツールなし）96.97%（GPT-6.3 Astra 96.6%）。",
+       "by": "vendor",
+       "src": "https://deploymentsafety.openai.com/gpt-ada"
+      }
+     ],
+     "limits": [
+      "招待制で、一般向けに広げる時期は書かれていない。価格・コンテキスト長・API のモデル名は公開されていない（2026-12-22 時点）。",
+      "Artificial Analysis などの独立評価はまだない。数字はすべて OpenAI の発表かシステムカードによる。",
+      "GPT-6.3 Astra と同じく、サイバーセキュリティで「Critical」、生物・化学と AI の自己改善で「High」の基準に達したと OpenAI 自身が書いている。不正利用や蒸留を防ぐため、提供先を審査済みの企業に絞った。"
+     ],
+     "price": "公開されていない（招待制のプレビュー）。",
+     "src": [
+      "https://openai.com/index/voyager/",
+      "https://deploymentsafety.openai.com/gpt-ada",
+      "https://openai.com/news/"
+     ],
+     "conflict": "システムカードの本文と表で数字が少し違う（例：AAV のカプシド評価が本文 0.6007、表 0.6010）。表は観測された最良値を載せているためとみられるが、説明はない。"
+    },
     {
      "name": "GPT-6.3 Astra",
      "date": "2026-12-11",
@@ -3439,6 +3480,7 @@
   "Mistral Large 2 の 123B・128k は Wikipedia 記載のみで一次確認できず。Medium 3 の料金・Large 2 の日付（24.11 版）も未確認。",
   "Grok 3 の文脈長、Grok 4 の文脈長（256k とされる）、Grok 4.6 の公式発表本文、Qwen2.5 の 18T トークン・128K 文脈は確かめられず入れていない。",
   "Mistral の Magistral 以外の中間版（Small 3.x、Devstral、Codestral、Pixtral など）は系統の主要版として入れていない。",
-  "[2026-12-22] Claude Opus 5.6：システムカードの本文と、fast mode が Claude Platform に来る日は確かめていない。"
+  "[2026-12-22] Claude Opus 5.6：システムカードの本文と、fast mode が Claude Platform に来る日は確かめていない。",
+  "[2026-12-22] OpenAI GPT-Ada：システムカードのサイバー・自己改善の表と、物理学の論文（gpt-ada-physics）の中身は読み切れていない。"
  ]
 }

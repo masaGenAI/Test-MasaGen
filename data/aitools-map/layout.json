@@ -27,7 +27,8 @@
         "GPT-4o": "GPT-4o",
         "GPT-4 Turbo": "GPT-4 Turbo",
         "GPT-4": "GPT-4",
-        "ChatGPT（GPT-3.5 系）": "ChatGPT"
+        "ChatGPT（GPT-3.5 系）": "ChatGPT",
+        "GPT-Ada（OpenAI Voyager）": "Ada"
       }
     },
     "anthropic-claude": {
