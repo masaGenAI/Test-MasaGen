@@ -19,7 +19,8 @@ python3 .claude/skills/update-digest/scripts/changes.py --since 2026-10-29 --unt
 
 - 初回は 1 コミットあたり数秒かかる（ProjectNova.jsx の差分が重い）。結果は `.git/update-digest-cache.json` に残るので 2 回目からは速い。
   時間がかかるときはバックグラウンドで回す。
-- `--pages` は `gh api` で GitHub Pages に公開中のコミットを調べる。取れなければ「未確認」と出る。
+- `--pages` は `gh api` で、ログインが要るサイトの配置（`deploy-private.yml`）が最後に成功したコミットを調べる。取れなければ「未確認」と出る。
+  GitHub Pages の公開版は 2026-12-21 から自動では置き直さないので見ない。
 - `--min-lines N` で、ProjectNova.jsx を N 行未満しか触っていない場所を省ける（共通の小修正が多い期間向け）。
 - 出力は「場所ごと」と「コミットごと」の 2 部。場所はポータルのハブ順、TechHub はタブ順に並ぶ。
 
@@ -31,8 +32,9 @@ python3 .claude/skills/update-digest/scripts/changes.py --since 2026-10-29 --unt
 - **中身は変化**：同じ場所の複数コミットは 1〜3 行にまとめる（例：「規制マップ・業界別チェックを追加し、7業種＋5業種と問題 216 問を追加」）。
 - **数はコミット件名か差分から取る**。件名にない数を書くときは `git show <hash> --stat` や差分で数え直す。推測で数を書かない。
 - **英語の件名は意味で訳す**。迷ったら `git show <hash>` で中身を見る。
-- **反映状況を必ず書く**：`--pages` の「公開中のコミット」がブランチ最新と同じなら「公開済み」。違えば、どのコミットまで公開されたかを書く。
-  公開ページそのものを開いて確かめられない環境（github.io への接続が拒否される等）では、そのことも書く。
+- **反映状況を必ず書く**：`--pages` の「最後に成功したコミット」がブランチ最新と同じなら「配置済み」。違えば、どのコミットまで配置されたかを書く。
+  ただし配置は nova-app を変えたときだけ走るので、docs やスキルだけのコミットが後にあるときは、nova-app を変えた最後のコミットと比べる。
+  ログインが要るサイトそのものを開いて確かめられない環境では、そのことも書く。
 - **アプリに出ない変更は最後に別枠**：作業用スキル、CLAUDE.md・docs、ビルドの仕組み（読み込みの分割など）。
   ただしビルドの変更でも「表示が速くなった」など利用者に見える効果があるなら、その効果を該当の場所に書く。
 - 1 つのコミットが多くの場所にまたがる（コントラスト修正・英語表示・名称変更など）ときは、
@@ -83,8 +85,8 @@ python3 .claude/skills/update-digest/scripts/changes.py --since 2026-10-29 --unt
    - 期間が長い一覧（1か月など）では、直近の項目に `"recent": true` を付け、`recent_label`（例「直近1週間（10/29〜）だけ表示」）を入れる。
      絞り込みのチェックボックスが出る。
    - 日別のコミット数の棒グラフ：`"days": "auto"` にして `--changes` に `changes.py --json` の出力を渡す。手で書くなら `[["10/30", 4], …]`。実測した数だけを書く。
-   - `pages`：`state` は `published`（公開済み）・`partial`（途中のコミットまで公開）・`unknown`（未確認）。
-     `note` に、どう確かめたか（GitHub 側のデプロイ記録か、公開ページを開いたか）を書く。
+   - `pages`：ログインが要るサイトの配置の状況。`state` は `published`（配置済み）・`partial`（途中のコミットまで配置）・`unknown`（未確認）。
+     `note` に、どう確かめたか（GitHub Actions の deploy-private.yml の実行記録か、サイトを開いたか）を書く。
 2. **ページを作る**：
    ```bash
    python3 .claude/skills/update-digest/scripts/make_page.py summary.json page.html --changes changes.json

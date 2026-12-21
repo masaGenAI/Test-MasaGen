@@ -70,7 +70,7 @@ def main() -> None:
     P = S.get("pages")
     if P:
         cls = "fact ok" if P.get("state") == "published" else "fact"
-        label = {"published": "GitHub Pages：公開済み", "partial": "GitHub Pages：一部のみ公開", "unknown": "GitHub Pages：未確認"}.get(P.get("state"), "GitHub Pages")
+        label = {"published": "配置済み（ログインが要るサイト）", "partial": "一部のみ配置", "unknown": "配置：未確認"}.get(P.get("state"), "配置")
         facts.append(f'<span class="{cls}">{label} <b>{E(P.get("sha", ""))}</b></span>')
     out.append('    <div class="facts">' + "".join(facts) + "</div>")
     days = S.get("days")

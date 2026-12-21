@@ -1,8 +1,8 @@
 # Project Nova — プロジェクトガイド
 
 学習ダッシュボード（ハブ）を1つのポータルにまとめた個人用の Web アプリ。
-GitHub Pages に公開している（`.github/workflows/deploy-pages.yml`。公開するのは Book-Summary の中身を除いた「公開版」）。
-全部入りの版は、ログインが要る置き場所にも置く（`.github/workflows/deploy-private.yml`。準備と決まりは `docs/private-site-setup.md`）。
+配置先は、ログインが要る全部入りの版だけ（`.github/workflows/deploy-private.yml`。準備と決まりは `docs/private-site-setup.md`）。push すると自動で置き直す。
+GitHub Pages の公開版（Book-Summary の中身を除いたもの。`.github/workflows/deploy-pages.yml`）は、2026-12-21 から自動では置き直さない（手で Run workflow したときだけ。`docs/publication-scope.md`）。
 
 ## 構成
 - `nova-app/` — アプリ本体（Vite + React）。詳しくは `nova-app/README.md`

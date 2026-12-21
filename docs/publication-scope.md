@@ -7,7 +7,7 @@
 | | 公開版 | ローカル版（全部入り） |
 |---|---|---|
 | 作り方 | `npm run build:public` | `npm run build` |
-| 使う場面 | GitHub Pages に出す（`.github/workflows/deploy-pages.yml`） | 自分の PC で開く |
+| 使う場面 | GitHub Pages に出す（`.github/workflows/deploy-pages.yml`。2026-12-21 から手で動かしたときだけ） | ログインが要るサイト（`deploy-private.yml`、push で自動）と自分の PC |
 | Book-Summary | **入れない**（開くと「公開版には入れていません」と、ログインが要るサイトへのリンクが出る） | 入る |
 | 外すもの | `booksummaryhub.html`・`booksummary-*.js`・`kindle-figs/`・横断検索の書名索引・`liberal-arts-quotes.js`（リベラルアーツの「スポーツ・アニメの名言」。Book-Summary の YouTube・Instagram の要約から抜き出したもの） | なし |
 | Daily-info（2026-12-21 追加） | **出さない**（Daily Others のリンクも `#dailyinfo` の入口も出ない。朝刊4本の URL と説明はビルドから落ちる） | 入る（Daily Others の下のリンク、`#dailyinfo`） |
@@ -37,6 +37,9 @@ Daily-info は、本人の予定タスク（朝刊4本）の案内と各号へ�
 
 **2026-11-27 に B を選び、2026-12-01 に設定を終えて公開した**（<https://project-nova-7o1.pages.dev/>。本人のメールアドレスだけがログインできる）（スマホは不要だが、Android タブレットと PC のブラウザでは Book-Summary を開きたい、という希望による）。
 準備の手順は [`private-site-setup.md`](private-site-setup.md)。公開サイト（A）は公開版のまま並行して残る。
+
+**2026-12-21：公開版は公開しなくてよい（本人の判断）。** `deploy-pages.yml` から push での自動配置を外した（手で Run workflow したときだけ動く）。
+GitHub Pages のサイトは、最後に配置した版（2026-12-21 の da83332）のまま残る。取り下げは GitHub の設定（Settings › Pages）で本人が行う。
 
 | 選び方 | できること | 必要なもの |
 |---|---|---|

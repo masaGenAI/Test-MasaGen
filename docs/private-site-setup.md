@@ -5,7 +5,7 @@ Book-Summary を含む**全部入りの版**を、ログインが要る置き場
 
 **いまのアドレス：<https://project-nova-7o1.pages.dev/>**（`project-nova` の名前が先に使われていたため、末尾に `-7o1` が付いた）。
 公開サイトの Book-Summary の案内からも、このアドレスへのリンクを出している（`nova-app/src/parts/60-embedded/010-html-loader.jsx` の `NOVA_PRIVATE_SITE`）。
-公開サイト（GitHub Pages）には Book-Summary の中身を出さないことにしたので（[`publication-scope.md`](publication-scope.md)）、
+公開サイト（GitHub Pages）には Book-Summary の中身を出さないことにしたので（[`publication-scope.md`](publication-scope.md)。2026-12-21 からは公開サイトの自動配置もやめ、普段の配置先はここだけ）、
 Book-Summary を Android タブレットや PC のブラウザで読むには、こちらを使う。
 
 ## できあがりの姿

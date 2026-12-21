@@ -6,13 +6,12 @@ name: Deploy nova-app to GitHub Pages
 # 公開するのは「公開版」（npm run build:public）。Book-Summary の中身は入れない（理由と切り替え方は docs/publication-scope.md）。
 # 注意: 学習進捗はブラウザの localStorage に保存されるため端末間では同期しない
 # （アプリ内の「バックアップ（書き出し/読み込み）」で手動移行は可能）。
+#
+# 2026-12-21 から push での自動配置はしない（本人の判断。公開版は公開しなくてよい）。
+# いま GitHub Pages に置いてあるのは最後に配置した版のまま残る。置き直すときだけ Actions から手で Run workflow する。
+# 普段の配置先は、ログインが要る全部入りの版（deploy-private.yml）だけ。
 
 on:
-  push:
-    branches: ["claude/app-usage-question-1rkdar"]
-    paths:
-      - "nova-app/**"
-      - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
 # Pages へのデプロイに必要な権限

@@ -4,7 +4,7 @@
 使い方:
   python3 .claude/skills/update-digest/scripts/changes.py --since 2026-10-29 [--until 2026-11-05]
   python3 .claude/skills/update-digest/scripts/changes.py --days 7 --json out.json
-  python3 .claude/skills/update-digest/scripts/changes.py --days 7 --pages   # Pages の公開状況も見る
+  python3 .claude/skills/update-digest/scripts/changes.py --days 7 --pages   # 配置の状況（ログインが要るサイト）も見る
 
 しくみ:
   - nova-app/src/ProjectNova.jsx は 1 ファイルに全ハブが入っている。コミットごとに差分の行番号を取り、
@@ -263,18 +263,23 @@ def owner_repo() -> str | None:
     return f"{m.group(1)}/{m.group(2)}" if m else None
 
 
-def pages_status() -> str:
+# 配置の状況：2026-12-21 から普段の配置先はログインが要るサイト（deploy-private.yml）だけ。
+# GitHub Pages は自動では置き直さないので見ない。そのワークフローが最後に成功したコミットを返す。
+PRIVATE_WORKFLOW = "deploy-private.yml"
+
+
+def pages_status(rev: str = "HEAD") -> str:
     repo = owner_repo()
     if not repo:
-        return "Pages: リモートが分からないので未確認"
+        return "配置（ログインが要るサイト）: リモートが分からないので未確認"
+    branch = git("rev-parse", "--abbrev-ref", rev, check=False).strip()
+    q = f"?status=success&per_page=1" + (f"&branch={branch}" if branch and branch != "HEAD" else "")
     try:
-        r = subprocess.run(["gh", "api", f"repos/{repo}/deployments?environment=github-pages&per_page=1"], capture_output=True, text=True, timeout=60)
-        dep = json.loads(r.stdout)[0]
-        r2 = subprocess.run(["gh", "api", f"repos/{repo}/deployments/{dep['id']}/statuses"], capture_output=True, text=True, timeout=60)
-        st = json.loads(r2.stdout)[0]
-        return f"Pages: 公開中のコミット {dep['sha'][:7]}（状態 {st['state']}、{st['created_at']}）"
+        r = subprocess.run(["gh", "api", f"repos/{repo}/actions/workflows/{PRIVATE_WORKFLOW}/runs{q}"], capture_output=True, text=True, timeout=60)
+        run = json.loads(r.stdout)["workflow_runs"][0]
+        return f"配置（ログインが要るサイト）: 最後に成功したコミット {run['head_sha'][:7]}（{run['updated_at']}）"
     except Exception as e:  # noqa: BLE001 — 取れなければ未確認と書く
-        return f"Pages: 未確認（{type(e).__name__}）"
+        return f"配置（ログインが要るサイト）: 未確認（{type(e).__name__}）"
 
 
 def main() -> None:
@@ -284,7 +289,7 @@ def main() -> None:
     ap.add_argument("--days", type=int, help="今日から遡る日数（--since の代わり）")
     ap.add_argument("--rev", default="HEAD", help="どのブランチ・コミットまでを見るか（既定 HEAD）")
     ap.add_argument("--json", help="JSON の出力先")
-    ap.add_argument("--pages", action="store_true", help="GitHub Pages の公開中コミットも調べる（gh api）")
+    ap.add_argument("--pages", action="store_true", help="ログインが要るサイトに配置済みのコミットも調べる（gh api）")
     ap.add_argument("--min-lines", type=int, default=0, help="ProjectNova.jsx でこの行数未満しか触っていない場所は省く")
     a = ap.parse_args()
     since = a.since or (dt.date.today() - dt.timedelta(days=a.days or 7)).isoformat()
@@ -363,7 +368,7 @@ def main() -> None:
     if head:
         lines.append(f"最新コミット: {head[0][:7]} {head[1]} {head[2]}")
     if a.pages:
-        lines.append(pages_status())
+        lines.append(pages_status(a.rev))
     lines += ["", "## 場所ごと", ""]
     for p in sorted(by_place):
         lines.append(f"### {p[2]}（{len(by_place[p])} 件）")
