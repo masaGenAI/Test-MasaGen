@@ -10,9 +10,11 @@
 | 使う場面 | GitHub Pages に出す（`.github/workflows/deploy-pages.yml`） | 自分の PC で開く |
 | Book-Summary | **入れない**（開くと「公開版には入れていません」と、ログインが要るサイトへのリンクが出る） | 入る |
 | 外すもの | `booksummaryhub.html`・`booksummary-*.js`・`kindle-figs/`・横断検索の書名索引・`liberal-arts-quotes.js`（リベラルアーツの「スポーツ・アニメの名言」。Book-Summary の YouTube・Instagram の要約から抜き出したもの） | なし |
+| Daily-info（2026-12-21 追加） | **出さない**（Daily Others のリンクも `#dailyinfo` の入口も出ない。朝刊4本の URL と説明はビルドから落ちる） | 入る（Daily Others の下のリンク、`#dailyinfo`） |
 | それ以外のハブ | 同じ | 同じ |
 
 切り替えは `nova-app/vite.config.js` の `mode === "public"` の1か所。アプリ側は `NOVA_PUBLIC_BUILD`（`src/parts/60-embedded/010-html-loader.jsx`）を見る。
+Daily-info は `src/parts/90-portal.jsx` の `novaDailyInfoItems()` が `__NOVA_PUBLIC__` を直接見て、公開版では空を返す（データごとビルドから落ちる）。
 
 ## なぜ（Why）
 
@@ -23,6 +25,8 @@ Book-Summary には、有料・会員制のサービスや市販の本をもと�
 - TechHub の Gartner 図（`gartner-figs/`、692枚）は、公開されている Instagram 投稿を日本語で組み直したもので、今回は外していない。Gartner は社外での利用に独自の基準を置いているので、気になる場合は同じ方法で外せる。出典：[Gartner Content Compliance Policy](https://www.gartner.com/en/about/policies/content-compliance)
 
 規約の解釈を確定させるものではない。判断に迷う点は、規約の原文か専門家に当たること。
+
+Daily-info は、本人の予定タスク（朝刊4本）の案内と各号への個人用リンク（claude.ai。開くにはログインが要る）なので、本人だけが開ける全部入りの版に置く。
 
 ## 残っている作業（本人にしかできないこと）
 
