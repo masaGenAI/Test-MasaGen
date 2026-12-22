@@ -18,7 +18,9 @@ const PAL = {
 };
 const FAMILY = { aib: "ai", aif: "ai", mla: "ai", aip: "ai", soa: "ops", dop: "ops", dea: "data", dva: "build", sap: "build", scs: "sec",
   cdl: "gblue", gail: "gpurple", ace: "gblue", paa: "gpurple", pca: "gblue", pcdb: "gteal", pcd: "gamber", pde: "ggreen", pcdo: "gamber", pcse: "gred", pcne: "gteal", pmle: "gpurple", psoe: "gred" };
-const [primary, deep, light, mid] = PAL[FAMILY[task.id] || (aws ? "build" : "gblue")];
+// AWS・Google 以外（例：IIA の CIA）は task.json の palette（PAL のキー）・docsJa・docsEn・unit で上書きする
+PAL.purple = ["#7A4E9C", "#4B2E63", "#F3ECF8", "#D9C6E8"];
+const [primary, deep, light, mid] = PAL[task.palette || FAMILY[task.id] || (aws ? "build" : "gblue")];
 const C = `{ primary:"${primary}", deep:"${deep}", light:"${light}", mid:"${mid}", ink:"#202124", ok:"#188038", ng:"#D93025", warn:"#F29900" }`;
 // 分野の色：deep → primary → 白に寄せた primary を等間隔で
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -29,12 +31,12 @@ const hues = g.domains.map((_, i) => { const t = N === 1 ? 0 : i / (N - 1); retu
 // 合格ラインが公表されていないとき（「記載なし」「非公表」など）は無いものとして扱う
 const passScore = g.exam.passScore && !/記載なし|非公表|not published|unpublished/i.test(String(g.exam.passScore)) ? g.exam.passScore : null;
 const hours = (m) => (m % 60 === 0 ? `${m / 60}時間` : `${m}分`);
-const vendorDocs = aws ? "AWS の公式ドキュメント" : "Google Cloud の公式ドキュメント";
+const vendorDocs = task.docsJa || (aws ? "AWS の公式ドキュメント" : "Google Cloud の公式ドキュメント");
 const spec = {
   id: task.id, pfx: task.pfx, seq: task.seq, vendor: task.vendor, level: task.level,
   code: task.code, ja: g.nameJa || g.nameEn, en: g.nameEn,
   official: g.official, guide: g.guide,
-  unit: aws ? "ドメイン" : "セクション",
+  unit: task.unit || (aws ? "ドメイン" : "セクション"),
   C,
   domains: g.domains.map((d, i) => ({ id: d.id, name: d.nameJa, nameEn: d.shortEn || d.nameEn, pct: Number(d.pct), hue: hues[i] })),
   exam: {
@@ -45,9 +47,10 @@ const spec = {
     fee: g.exam.fee || "", languages: g.exam.languages || "",
   },
   renameNoteJa: `このキットの事実は、公式の試験ガイドと${vendorDocs}で ${task.today.slice(0, 4)}年${Number(task.today.slice(5, 7))}月に確かめたもの。サービスの名前・既定値・上限・料金は変わることがあるので、受験前に公式ドキュメントで確かめ直すこと。`,
-  renameNoteEn: `Facts in this kit were checked against the official exam guide and ${aws ? "AWS" : "Google Cloud"} documentation in ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(task.today.slice(5, 7)) - 1]} ${task.today.slice(0, 4)}.`,
+  renameNoteEn: `Facts in this kit were checked against the official exam guide and ${task.docsEn || (aws ? "AWS" : "Google Cloud") + " documentation"} in ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][Number(task.today.slice(5, 7)) - 1]} ${task.today.slice(0, 4)}.`,
   sourceComment: `事実はすべて公式の試験ガイドと${vendorDocs}で確かめたもの（${task.today.slice(0, 7)} 時点）。`,
   dataComment: `試験ガイドの各分野について、${vendorDocs}の本文で確かめた事実カードから作成し、検査スクリプトを通した。${task.today}`,
+  hubCard: task.hubCard || null,
   storeKey: `${task.id}_study_v1`, reviewKey: `${task.id}_review_v1`,
   notes: g.notes || "",
   checked: g.checked || task.today,

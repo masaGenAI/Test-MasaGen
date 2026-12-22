@@ -49,6 +49,7 @@ for (const dir of dirs) {
   const desc = readJSON(path.join(dir, "desc.json"));
   const { id, pfx, code } = spec;
   const aws = spec.vendor === "AWS";
+  const hc = spec.hubCard || {}; // AWS・Google 以外：{vendor, category, accent, deep}（task.json の hubCard）
   const station = `Station_${pfx}`;
 
   // 1. 試験時間
@@ -58,8 +59,8 @@ for (const dir of dirs) {
   const entry = [
     "  {", `    id: ${js(id)},`, `    official: ${js(spec.official)},`, `    code: ${js(code)},`, `    ja: ${js(spec.ja)},`, `    en: ${js(spec.en)},`,
     `    descJa: ${js(desc.ja)},`, `    descEn: ${js(desc.en)},`,
-    `    accent: ${js(aws ? "#FF9900" : "#1A73E8")},`, `    deep: ${js(aws ? "#232F3E" : "#174EA6")},`,
-    `    vendor: ${js(aws ? "AWS" : "Google Cloud")},`, `    category: ${js(aws ? "aws" : "googlecloud")},`, `    Comp: ${station},`, "  },",
+    `    accent: ${js(hc.accent || (aws ? "#FF9900" : "#1A73E8"))},`, `    deep: ${js(hc.deep || (aws ? "#232F3E" : "#174EA6"))},`,
+    `    vendor: ${js(hc.vendor || (aws ? "AWS" : "Google Cloud"))},`, `    category: ${js(hc.category || (aws ? "aws" : "googlecloud"))},`, `    Comp: ${station},`, "  },",
   ].join("\n");
   {
     const [i, end] = span(text.hub, "const HUB_STATIONS = [");
@@ -67,7 +68,7 @@ for (const dir of dirs) {
     const mine = new RegExp(`\\n  \\{\\n    id: ${js(id).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")},[\\s\\S]*?\\n  \\},`);
     if (mine.test(body)) body = body.replace(mine, "\n" + entry);
     else {
-      const cat = aws ? "aws" : "googlecloud";
+      const cat = hc.category || (aws ? "aws" : "googlecloud");
       const re = new RegExp(`\\n    category: "${cat}",\\n    Comp: [A-Za-z_0-9]+,\\n  \\},`, "g");
       let last = -1, m; while ((m = re.exec(body))) last = m.index + m[0].length;
       if (last < 0) fail("同じベンダーの資格が一覧にありません: " + cat);

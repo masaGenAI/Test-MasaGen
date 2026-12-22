@@ -1024,6 +1024,20 @@ const HUB_STATIONS = [
     Comp: Station_CIA,
   },
   {
+    id: "uscpa",
+    official: "https://nasba.org/education/becomingacpa/whatistheuniformcpaexam",
+    code: "USCPA",
+    ja: "米国公認会計士（Uniform CPA Examination）",
+    en: "U.S. Certified Public Accountant",
+    descJa: "米国の公認会計士試験。必須3科目と選択1科目の計4科目。いまは枠だけで、学習用のダッシュボードはあとで入れる。",
+    descEn: "The U.S. CPA Exam: three Core sections plus one Discipline section. Placeholder only — the study dashboard comes later.",
+    accent: "#7A4E9C",
+    deep: "#4B2E63",
+    vendor: "AICPA / NASBA",
+    category: "abitus",
+    Comp: Station_USCPA,
+  },
+  {
     id: "govmix",
     code: "GOV MIX",
     ja: "AIガバナンス横断模試",
@@ -1093,6 +1107,7 @@ const CERT_LEVEL = {
   aair: "professional", // AAIR Advanced in AI Risk（ISACA）
   aaia: "professional", // AAIA Advanced in AI Audit（ISACA）
   cia: "professional", // CIA 公認内部監査人（IIA）
+  uscpa: "professional", // USCPA 米国公認会計士（AICPA / NASBA）
   cisa: "professional", // CISA Certified Information Systems Auditor（ISACA）
   // Professional / Expert（上級・アーキテクト）
   ab100: "professional", // AB-100 Agentic AI Business Solutions Architect
@@ -1141,6 +1156,7 @@ const CERT_ELIGIBILITY = {
   aair:       { tier: "prereq",     label: "Prior cert required", tipJa: "個人が取得する上級資格。受験にはCISA/CISM/CRISC/CISSP等（対象資格のいずれか）の保有が前提です（ISACA）。（2026年10月確認）", tipEn: "Individual advanced credential — requires one qualifying cert first (CISA/CISM/CRISC/CISSP, etc.) (ISACA). (checked October 2026)" },
   aaia:       { tier: "prereq",     label: "Prior cert required", tipJa: "個人が取得する上級資格。受験にはCISAの保有、またはIT監査・ITアドバイザリーの職務にあるCIA・米国公認会計士（CPA）等の保有が前提です（ISACA）。（2026年10月確認）", tipEn: "Individual advanced credential — requires holding CISA, or CIA / US CPA etc. while in an IT audit or IT advisory role (ISACA). (checked October 2026)" },
   cia:        { tier: "experience", label: "Experience required", tipJa: "個人が取得する資格。学士（または同等）と内部監査の実務1年が要件ですが、実務経験を積む前に受験できます（IIA）。（2026年12月確認）", tipEn: "Individual credential. Requires a bachelor's degree (or equivalent) and one year of internal audit experience; you may sit the exam before gaining the experience (IIA). (Checked Dec 2026)" },
+  uscpa:      { tier: "experience", label: "Experience required", tipJa: "個人が取得する資格。免許は55の州・地域の会計士委員会が出し、教育・実務経験（目安は CPA が確認した約2,000時間）・倫理・試験の4つが要件です。要件は州ごとに違います（NASBA）。（2026年12月確認）", tipEn: "Individual credential. Licences are issued by boards of accountancy in 55 jurisdictions and require education, experience (about 2,000 hours verified by a CPA), ethics and the Exam; requirements vary by jurisdiction (NASBA). (Checked Dec 2026)" },
 };
 
 // 資格はベンダー別にグルーピングする（Microsoft は Microsoft でまとめる）。

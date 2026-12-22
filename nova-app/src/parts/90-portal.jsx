@@ -109,8 +109,8 @@ const NOVA_STATIONS = [
     Icon: IconCert,
     ja: "Certification Hub",
     en: "Certification Hub",
-    tagJa: "52資格＋横断模試",
-    tagEn: "52 certs + cross mock",
+    tagJa: "53資格＋横断模試",
+    tagEn: "53 certs + cross mock",
   },
   {
     id: "languagehub",
