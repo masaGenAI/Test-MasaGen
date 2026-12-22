@@ -461,6 +461,7 @@ function QuizTab({ section, lang, progress, saveProgress }) {
               {picked === ansIdx ? L("正解", "Correct", lang) : L("不正解", "Incorrect", lang)}
             </div>
             <div style={{ fontSize: 13.5, lineHeight: 1.75, color: C.slate }}>{L(item.exp.ja, item.exp.en, lang)}</div>
+            <FinRefs texts={[section.title && section.title.ja, item.q && item.q.ja, item.exp.ja]} lang={lang} />
           </div>
         )}
       </div>
@@ -539,6 +540,7 @@ function MockView({ section, lang }) {
         {revealed && (
           <div style={{ marginTop: 16, padding: "14px 16px", background: "#f8fafc", borderLeft: `4px solid ${section.accentActive}`, borderRadius: 6, fontSize: 13.5, lineHeight: 1.75, color: C.slate }}>
             {L(item.exp.ja, item.exp.en, lang)}
+            <FinRefs texts={[section.title && section.title.ja, item.q && item.q.ja, item.exp.ja]} lang={lang} />
           </div>
         )}
       </div>
@@ -686,6 +688,7 @@ function JournalView({ section, lang, bankKey, progress, saveProgress }) {
             {j.exp && (
               <div style={{ marginTop: 10, fontSize: 13.5, lineHeight: 1.85, color: C.slate, whiteSpace: "pre-wrap" }}>
                 <span style={{ fontWeight: 700 }}>{L("解説", "Explanation", lang)}:</span> {L(j.exp.ja, j.exp.en, lang)}
+                <FinRefs texts={[section.title && section.title.ja, j.q && j.q.ja, j.exp.ja]} lang={lang} />
               </div>
             )}
             <button onClick={() => setState({ ...state, [j.id]: { rows: Array.from({ length: nRows }, () => ({ da: "", dm: "", ca: "", cm: "" })), graded: false, correct: false } })}
@@ -784,6 +787,7 @@ function CalcView({ section, lang }) {
                   {pk === c.ans ? L("正解", "Correct", lang) : L("不正解", "Incorrect", lang)}
                 </div>
                 <div style={{ fontSize: 13.5, lineHeight: 1.8, color: C.slate, whiteSpace: "pre-wrap" }}>{L(c.exp.ja, c.exp.en, lang)}</div>
+                <FinRefs texts={[section.title && section.title.ja, c.q && c.q.ja, c.exp.ja]} lang={lang} />
               </div>
             )}
           </>
@@ -796,6 +800,7 @@ function CalcView({ section, lang }) {
             {open[c.id] && (
               <div style={{ marginTop: 12, padding: "14px 16px", background: "#f8fafc", borderLeft: `4px solid ${section.accentActive}`, borderRadius: 6, fontSize: 13.5, lineHeight: 1.8, color: C.slate, whiteSpace: "pre-wrap" }}>
                 {L((c.sol || c.exp).ja, (c.sol || c.exp).en, lang)}
+                <FinRefs texts={[section.title && section.title.ja, c.q && c.q.ja, (c.sol || c.exp).ja]} lang={lang} />
               </div>
             )}
           </>

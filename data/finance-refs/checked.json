@@ -1,0 +1,262 @@
+{
+ "companies-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/417AC0000000086",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "会社法"
+ },
+ "fiea": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/323AC0000000025",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "金融商品取引法"
+ },
+ "antimonopoly": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/322AC0000000054",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "昭和二十二年法律第五十四号（私的独占の禁止及び公正取引の確保に関する法律）"
+ },
+ "corp-tax-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/340AC0000000034",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "法人税法"
+ },
+ "consumption-tax-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/363AC0000000108",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "消費税法"
+ },
+ "civil-rehab": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/411AC0000000225",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "民事再生法"
+ },
+ "corp-reorg": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/414AC0000000154",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "会社更生法"
+ },
+ "stamp-tax": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/342AC0000000023",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "印紙税法"
+ },
+ "appi": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/415AC0000000057",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "個人情報の保護に関する法律"
+ },
+ "premiums-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/337AC0000000134",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "不当景品類及び不当表示防止法"
+ },
+ "subcontract-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/331AC0000000120",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "製造委託等に係る中小受託事業者に対する代金の支払の遅延等の防止に関する法律"
+ },
+ "whistleblower": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/416AC0000000122",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "公益通報者保護法"
+ },
+ "tokushoho": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/351AC0000000057",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "特定商取引に関する法律"
+ },
+ "copyright-act": {
+  "status": "200",
+  "final": "https://laws.e-gov.go.jp/law/345AC0000000048",
+  "title": "e-Gov 法令検索",
+  "checked": "2026-12-22",
+  "law_title": "著作権法"
+ },
+ "cg-code": {
+  "status": "200",
+  "final": "https://www.jpx.co.jp/equities/listing/cg/index.html",
+  "title": "コーポレートガバナンス・コード | コーポレート・ガバナンス | 日本取引所グループ",
+  "checked": "2026-12-22"
+ },
+ "stewardship": {
+  "status": "200",
+  "final": "https://www.fsa.go.jp/singi/stewardship/index.html",
+  "title": "スチュワードシップ・コードに関する有識者会議：金融庁",
+  "checked": "2026-12-22"
+ },
+ "tse-capital-cost": {
+  "status": "200",
+  "final": "https://www.jpx.co.jp/equities/follow-up/02.html",
+  "title": "資本コストや株価を意識した経営の実現に向けた対応（プライム・スタンダード市場） | 市場区分の見直しに関するフォローアップ | 日本取引所グループ",
+  "checked": "2026-12-22"
+ },
+ "jsox": {
+  "status": "200",
+  "final": "https://www.fsa.go.jp/news/r4/sonota/20230407/20230407.html",
+  "title": "「財務報告に係る内部統制の評価及び監査の基準並びに財務報告に係る内部統制の評価及び監査に関する実施基準の改訂について（意見書）」の公表について：金融庁",
+  "checked": "2026-12-22"
+ },
+ "ifrs3": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/",
+  "title": "IFRS - IFRS 3 Business Combinations",
+  "checked": "2026-12-22"
+ },
+ "ifrs9": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+  "title": "IFRS - IFRS 9 Financial Instruments",
+  "checked": "2026-12-22"
+ },
+ "ifrs13": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/",
+  "title": "IFRS - IFRS 13 Fair Value Measurement",
+  "checked": "2026-12-22"
+ },
+ "ifrs15": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/",
+  "title": "IFRS - IFRS 15 Revenue from Contracts with Customers",
+  "checked": "2026-12-22"
+ },
+ "ifrs16": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/",
+  "title": "IFRS - IFRS 16 Leases",
+  "checked": "2026-12-22"
+ },
+ "ias36": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/",
+  "title": "IFRS - IAS 36 Impairment of Assets",
+  "checked": "2026-12-22"
+ },
+ "ias37": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/",
+  "title": "IFRS - IAS 37 Provisions, Contingent Liabilities and Contingent Assets",
+  "checked": "2026-12-22"
+ },
+ "nta-tp": {
+  "status": "200",
+  "final": "https://www.nta.go.jp/taxes/shiraberu/kokusai/itenkakakuzeisei/index.htm",
+  "title": "�ړ]���i�K�C�h�u�b�N�`�����I�ȐŖ��R���v���C�A���X�̈ێ��E����Ɍ����ā`�b���Œ�",
+  "checked": "2026-12-22"
+ },
+ "jcci-boki": {
+  "status": "200",
+  "final": "https://www.kentei.ne.jp/bookkeeping",
+  "title": "簿記 | 商工会議所の検定試験",
+  "checked": "2026-12-22"
+ },
+ "github-copilot": {
+  "status": "200",
+  "final": "https://docs.github.com/en/copilot/get-started/plans",
+  "title": "Plans for GitHub Copilot - GitHub Docs",
+  "checked": "2026-12-22"
+ },
+ "devin": {
+  "status": "200",
+  "final": "https://devin.ai/pricing",
+  "title": "Plans and Pricing | Devin",
+  "checked": "2026-12-22"
+ },
+ "agentforce": {
+  "status": "200",
+  "final": "https://www.salesforce.com/agentforce/pricing/?bc=OTH",
+  "title": "Salesforce Agentforce Pricing | Salesforce",
+  "checked": "2026-12-22"
+ },
+ "intercom-fin": {
+  "status": "200",
+  "final": "https://www.intercom.com/pricing",
+  "title": "Intercom Pricing | Plans for every team size",
+  "checked": "2026-12-22"
+ },
+ "m365-copilot": {
+  "status": "200",
+  "final": "https://www.microsoft.com/en-us/copilot/pricing/business",
+  "title": "Microsoft Copilot Plans and Pricing—AI for Business | Microsoft 365",
+  "checked": "2026-12-22"
+ },
+ "zendesk": {
+  "status": "200",
+  "final": "https://www.zendesk.com/pricing/",
+  "title": "Zendesk Pricing Plans | Starting from $19/month",
+  "checked": "2026-12-22"
+ },
+ "openai-api": {
+  "status": "200",
+  "final": "https://openai.com/business/pricing/",
+  "title": "Business Pricing | OpenAI",
+  "checked": "2026-12-22"
+ },
+ "anthropic-api": {
+  "status": "200",
+  "final": "https://claude.com/pricing",
+  "title": "Plans &amp; pricing | Claude by Anthropic",
+  "checked": "2026-12-22"
+ },
+ "gemini-api": {
+  "status": "200",
+  "final": "https://aistudio.google.com/docs/pricing",
+  "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
+  "checked": "2026-12-22"
+ },
+ "mof-intl-tax": {
+  "status": "200",
+  "final": "https://www.mof.go.jp/tax_policy/summary/international/index.htm",
+  "title": "国際課税 : 財務省",
+  "checked": "2026-12-22"
+ },
+ "mof-gmt": {
+  "status": "200",
+  "final": "https://www.mof.go.jp/tax_policy/summary/international/337.html",
+  "title": "グローバル・ミニマム課税の概要 : 財務省",
+  "checked": "2026-12-22"
+ },
+ "fsa-disclosure": {
+  "status": "200",
+  "final": "https://www.fsa.go.jp/policy/kaiji/kaiji.html",
+  "title": "企業情報の開示に関する情報（記述情報の充実）：金融庁",
+  "checked": "2026-12-22"
+ },
+ "zengin-sme-guideline": {
+  "status": "200",
+  "final": "https://www.zenginkyo.or.jp/adr/sme/sme-guideline/",
+  "title": "中小企業事業再生等ガイドライン | 中小企業向け融資に関する相談窓口 | 一般社団法人 全国銀行協会",
+  "checked": "2026-12-22"
+ },
+ "ifrs-list": {
+  "status": "200",
+  "final": "https://www.ifrs.org/issued-standards/list-of-standards/",
+  "title": "IFRS - IFRS Accounting Standards Navigator",
+  "checked": "2026-12-22"
+ }
+}

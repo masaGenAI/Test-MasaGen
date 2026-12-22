@@ -1,0 +1,426 @@
+[
+ {
+  "id": "companies-act",
+  "kind": "law",
+  "t": {
+   "ja": "会社法（e-Gov法令検索）",
+   "en": "Companies Act (e-Gov law search)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/417AC0000000086",
+  "re": "会社法",
+  "law_title": "会社法"
+ },
+ {
+  "id": "fiea",
+  "kind": "law",
+  "t": {
+   "ja": "金融商品取引法（e-Gov法令検索）",
+   "en": "Financial Instruments and Exchange Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/323AC0000000025",
+  "re": "金融商品取引法|金商法|公開買付|TOB|大量保有",
+  "law_title": "金融商品取引法"
+ },
+ {
+  "id": "antimonopoly",
+  "kind": "law",
+  "t": {
+   "ja": "独占禁止法（e-Gov法令検索）",
+   "en": "Antimonopoly Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/322AC0000000054",
+  "re": "独占禁止法|独禁法",
+  "law_title": "私的独占の禁止及び公正取引の確保に関する法律"
+ },
+ {
+  "id": "corp-tax-act",
+  "kind": "law",
+  "t": {
+   "ja": "法人税法（e-Gov法令検索）",
+   "en": "Corporation Tax Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/340AC0000000034",
+  "re": "法人税|適格合併|グループ通算|組織再編税制",
+  "law_title": "法人税法"
+ },
+ {
+  "id": "consumption-tax-act",
+  "kind": "law",
+  "t": {
+   "ja": "消費税法（e-Gov法令検索）",
+   "en": "Consumption Tax Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/363AC0000000108",
+  "re": "消費税|インボイス",
+  "law_title": "消費税法"
+ },
+ {
+  "id": "civil-rehab",
+  "kind": "law",
+  "t": {
+   "ja": "民事再生法（e-Gov法令検索）",
+   "en": "Civil Rehabilitation Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/411AC0000000225",
+  "re": "民事再生",
+  "law_title": "民事再生法"
+ },
+ {
+  "id": "corp-reorg",
+  "kind": "law",
+  "t": {
+   "ja": "会社更生法（e-Gov法令検索）",
+   "en": "Corporate Reorganization Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/414AC0000000154",
+  "re": "会社更生",
+  "law_title": "会社更生法"
+ },
+ {
+  "id": "stamp-tax",
+  "kind": "law",
+  "t": {
+   "ja": "印紙税法（e-Gov法令検索）",
+   "en": "Stamp Tax Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/342AC0000000023",
+  "re": "印紙税",
+  "law_title": "印紙税法"
+ },
+ {
+  "id": "appi",
+  "kind": "law",
+  "t": {
+   "ja": "個人情報の保護に関する法律（e-Gov法令検索）",
+   "en": "Act on the Protection of Personal Information (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/415AC0000000057",
+  "re": "個人情報保護法",
+  "law_title": "個人情報の保護に関する法律"
+ },
+ {
+  "id": "premiums-act",
+  "kind": "law",
+  "t": {
+   "ja": "景品表示法（e-Gov法令検索）",
+   "en": "Act against Unjustifiable Premiums and Misleading Representations (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/337AC0000000134",
+  "re": "景品表示法",
+  "law_title": "不当景品類及び不当表示防止法"
+ },
+ {
+  "id": "subcontract-act",
+  "kind": "law",
+  "t": {
+   "ja": "中小受託取引適正化法（旧下請法・e-Gov法令検索）",
+   "en": "Act on Ensuring Fair Transactions with Small and Medium Subcontractors (formerly the Subcontract Act; e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/331AC0000000120",
+  "re": "中小受託取引適正化法|下請法",
+  "law_title": "中小受託事業者に対する代金の支払の遅延等の防止に関する法律"
+ },
+ {
+  "id": "whistleblower",
+  "kind": "law",
+  "t": {
+   "ja": "公益通報者保護法（e-Gov法令検索）",
+   "en": "Whistleblower Protection Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/416AC0000000122",
+  "re": "公益通報者保護法",
+  "law_title": "公益通報者保護法"
+ },
+ {
+  "id": "tokushoho",
+  "kind": "law",
+  "t": {
+   "ja": "特定商取引法（e-Gov法令検索）",
+   "en": "Act on Specified Commercial Transactions (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/351AC0000000057",
+  "re": "特定商取引法",
+  "law_title": "特定商取引に関する法律"
+ },
+ {
+  "id": "copyright-act",
+  "kind": "law",
+  "t": {
+   "ja": "著作権法（e-Gov法令検索）",
+   "en": "Copyright Act (e-Gov)"
+  },
+  "u": "https://laws.e-gov.go.jp/law/345AC0000000048",
+  "re": "著作権",
+  "law_title": "著作権法"
+ },
+ {
+  "id": "cg-code",
+  "kind": "guideline",
+  "t": {
+   "ja": "コーポレートガバナンス・コード（日本取引所グループ）",
+   "en": "Corporate Governance Code (Japan Exchange Group)"
+  },
+  "u": "https://www.jpx.co.jp/equities/listing/cg/index.html",
+  "re": "ガバナンス・?コード|社外取締役|独立社外"
+ },
+ {
+  "id": "stewardship",
+  "kind": "guideline",
+  "t": {
+   "ja": "スチュワードシップ・コード（金融庁）",
+   "en": "Japan's Stewardship Code (FSA)"
+  },
+  "u": "https://www.fsa.go.jp/singi/stewardship/index.html",
+  "re": "スチュワードシップ"
+ },
+ {
+  "id": "tse-capital-cost",
+  "kind": "guideline",
+  "t": {
+   "ja": "資本コストや株価を意識した経営の実現に向けた対応（日本取引所グループ）",
+   "en": "Action to implement management that is conscious of cost of capital and stock price (JPX)"
+  },
+  "u": "https://www.jpx.co.jp/equities/follow-up/02.html",
+  "re": "資本コストや株価|PBR"
+ },
+ {
+  "id": "jsox",
+  "kind": "guideline",
+  "t": {
+   "ja": "財務報告に係る内部統制の評価及び監査の基準（金融庁・2023年改訂）",
+   "en": "Standards for internal control over financial reporting (FSA, revised 2023)"
+  },
+  "u": "https://www.fsa.go.jp/news/r4/sonota/20230407/20230407.html",
+  "re": "J-SOX|内部統制報告"
+ },
+ {
+  "id": "ifrs3",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS 第3号「企業結合」（IFRS財団）",
+   "en": "IFRS 3 Business Combinations (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/",
+  "re": "IFRS ?3(?!\\d)"
+ },
+ {
+  "id": "ifrs9",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS 第9号「金融商品」（IFRS財団）",
+   "en": "IFRS 9 Financial Instruments (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+  "re": "IFRS ?9(?!\\d)"
+ },
+ {
+  "id": "ifrs13",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS 第13号「公正価値測定」（IFRS財団）",
+   "en": "IFRS 13 Fair Value Measurement (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/",
+  "re": "IFRS ?13"
+ },
+ {
+  "id": "ifrs15",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS 第15号「顧客との契約から生じる収益」（IFRS財団）",
+   "en": "IFRS 15 Revenue from Contracts with Customers (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/",
+  "re": "IFRS ?15"
+ },
+ {
+  "id": "ifrs16",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS 第16号「リース」（IFRS財団）",
+   "en": "IFRS 16 Leases (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/",
+  "re": "IFRS ?16|IAS ?17"
+ },
+ {
+  "id": "ias36",
+  "kind": "standard",
+  "t": {
+   "ja": "IAS 第36号「資産の減損」（IFRS財団）",
+   "en": "IAS 36 Impairment of Assets (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/",
+  "re": "IAS ?36"
+ },
+ {
+  "id": "ias37",
+  "kind": "standard",
+  "t": {
+   "ja": "IAS 第37号「引当金、偶発負債及び偶発資産」（IFRS財団）",
+   "en": "IAS 37 Provisions, Contingent Liabilities and Contingent Assets (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/",
+  "re": "IAS ?37"
+ },
+ {
+  "id": "nta-tp",
+  "kind": "guideline",
+  "t": {
+   "ja": "移転価格税制（国税庁）",
+   "en": "Transfer pricing (National Tax Agency)"
+  },
+  "u": "https://www.nta.go.jp/taxes/shiraberu/kokusai/itenkakakuzeisei/index.htm",
+  "re": "移転価格"
+ },
+ {
+  "id": "jcci-boki",
+  "kind": "guideline",
+  "t": {
+   "ja": "簿記検定試験（日本商工会議所）",
+   "en": "Bookkeeping examinations (Japan Chamber of Commerce and Industry)"
+  },
+  "u": "https://www.kentei.ne.jp/bookkeeping",
+  "re": "日商簿記|簿記[23２３]級"
+ },
+ {
+  "id": "github-copilot",
+  "kind": "pricing",
+  "t": {
+   "ja": "GitHub Copilot のプラン（GitHub Docs）",
+   "en": "Plans for GitHub Copilot (GitHub Docs)"
+  },
+  "u": "https://docs.github.com/en/copilot/get-started/plans",
+  "re": "GitHub Copilot"
+ },
+ {
+  "id": "devin",
+  "kind": "pricing",
+  "t": {
+   "ja": "Devin の料金（公式）",
+   "en": "Devin pricing (official)"
+  },
+  "u": "https://devin.ai/pricing",
+  "re": "Devin"
+ },
+ {
+  "id": "agentforce",
+  "kind": "pricing",
+  "t": {
+   "ja": "Salesforce Agentforce の料金（公式）",
+   "en": "Salesforce Agentforce pricing (official)"
+  },
+  "u": "https://www.salesforce.com/agentforce/pricing/",
+  "re": "Agentforce"
+ },
+ {
+  "id": "intercom-fin",
+  "kind": "pricing",
+  "t": {
+   "ja": "Intercom（Fin）の料金（公式）",
+   "en": "Intercom pricing incl. Fin (official)"
+  },
+  "u": "https://www.intercom.com/pricing",
+  "re": "Intercom"
+ },
+ {
+  "id": "m365-copilot",
+  "kind": "pricing",
+  "t": {
+   "ja": "Microsoft 365 Copilot の法人向け料金（公式）",
+   "en": "Microsoft 365 Copilot business plans and pricing (official)"
+  },
+  "u": "https://www.microsoft.com/en-us/copilot/pricing/business",
+  "re": "Microsoft 365 Copilot|M365 Copilot|Microsoft Copilot"
+ },
+ {
+  "id": "zendesk",
+  "kind": "pricing",
+  "t": {
+   "ja": "Zendesk の料金（公式）",
+   "en": "Zendesk pricing (official)"
+  },
+  "u": "https://www.zendesk.com/pricing/",
+  "re": "Zendesk"
+ },
+ {
+  "id": "openai-api",
+  "kind": "pricing",
+  "t": {
+   "ja": "OpenAI の法人向け料金（公式）",
+   "en": "OpenAI business pricing (official)"
+  },
+  "u": "https://openai.com/business/pricing/",
+  "re": "OpenAI"
+ },
+ {
+  "id": "anthropic-api",
+  "kind": "pricing",
+  "t": {
+   "ja": "Claude（Anthropic）の料金（公式）",
+   "en": "Claude pricing (Anthropic, official)"
+  },
+  "u": "https://claude.com/pricing",
+  "re": "Anthropic|Claude"
+ },
+ {
+  "id": "gemini-api",
+  "kind": "pricing",
+  "t": {
+   "ja": "Gemini API の料金（Google 公式）",
+   "en": "Gemini API pricing (Google, official)"
+  },
+  "u": "https://aistudio.google.com/docs/pricing",
+  "re": "Gemini"
+ },
+ {
+  "id": "mof-intl-tax",
+  "kind": "guideline",
+  "t": {
+   "ja": "国際課税（財務省）",
+   "en": "International taxation (Ministry of Finance, Japan)"
+  },
+  "u": "https://www.mof.go.jp/tax_policy/summary/international/index.htm",
+  "re": "BEPS"
+ },
+ {
+  "id": "mof-gmt",
+  "kind": "guideline",
+  "t": {
+   "ja": "グローバル・ミニマム課税の概要（財務省）",
+   "en": "Overview of the global minimum tax (Ministry of Finance, Japan)"
+  },
+  "u": "https://www.mof.go.jp/tax_policy/summary/international/337.html",
+  "re": "Pillar|ピラー|グローバル・ミニマム|第2の柱"
+ },
+ {
+  "id": "fsa-disclosure",
+  "kind": "guideline",
+  "t": {
+   "ja": "企業情報の開示に関する情報（金融庁）",
+   "en": "Corporate disclosure information (FSA)"
+  },
+  "u": "https://www.fsa.go.jp/policy/kaiji/kaiji.html",
+  "re": "有価証券報告書|半期報告書|四半期報告"
+ },
+ {
+  "id": "zengin-sme-guideline",
+  "kind": "guideline",
+  "t": {
+   "ja": "中小企業の事業再生等に関するガイドライン（全国銀行協会）",
+   "en": "Guidelines for Business Revitalization of SMEs (Japanese Bankers Association)"
+  },
+  "u": "https://www.zenginkyo.or.jp/adr/sme/sme-guideline/",
+  "re": "私的整理|事業再生等に関するガイドライン"
+ },
+ {
+  "id": "ifrs-list",
+  "kind": "standard",
+  "t": {
+   "ja": "IFRS会計基準の一覧（IFRS財団）",
+   "en": "List of IFRS Accounting Standards (IFRS Foundation)"
+  },
+  "u": "https://www.ifrs.org/issued-standards/list-of-standards/",
+  "re": "IFRS(?! ?\\d)|国際財務報告基準"
+ }
+]

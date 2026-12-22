@@ -1,0 +1,94 @@
+[
+ {
+  "id": "meti-takeover",
+  "kind": "guideline",
+  "t": {
+   "ja": "企業買収における行動指針（経済産業省・2023年）",
+   "en": "Guidelines for Corporate Takeovers (METI, 2023)"
+  },
+  "u": "https://www.meti.go.jp/press/2023/08/20230831003/20230831003.html",
+  "re": "企業買収における行動指針|買収行動指針",
+  "why": "経済産業省のサイトが、この環境からの取得を全ページ403で拒否"
+ },
+ {
+  "id": "meti-fair-ma",
+  "kind": "guideline",
+  "t": {
+   "ja": "公正なM&Aの在り方に関する指針（経済産業省・2019年）",
+   "en": "Fair M&A Guidelines (METI, 2019)"
+  },
+  "u": "https://www.meti.go.jp/press/2019/06/20190628004/20190628004.html",
+  "re": "公正なM&A|MBO",
+  "why": "同上（経済産業省）"
+ },
+ {
+  "id": "edinet",
+  "kind": "guideline",
+  "t": {
+   "ja": "EDINET（金融庁・有価証券報告書等の開示書類）",
+   "en": "EDINET (FSA disclosure system for annual securities reports)"
+  },
+  "u": "https://disclosure2.edinet-fsa.go.jp/",
+  "re": "有価証券報告書",
+  "why": "EDINETが Service unavailable を返す"
+ },
+ {
+  "id": "asbj-revenue",
+  "kind": "standard",
+  "t": {
+   "ja": "企業会計基準第29号「収益認識に関する会計基準」（企業会計基準委員会）",
+   "en": "ASBJ Statement No. 29 Accounting Standard for Revenue Recognition"
+  },
+  "u": "https://www.asb-or.jp/jp/accounting_standards/accounting_standards/y2020/2020-0331.html",
+  "re": "収益認識",
+  "why": "企業会計基準委員会のサイトに接続できない（プロキシ502）"
+ },
+ {
+  "id": "oecd-beps",
+  "kind": "guideline",
+  "t": {
+   "ja": "BEPS（OECD）",
+   "en": "Base Erosion and Profit Shifting (OECD)"
+  },
+  "u": "https://www.oecd.org/en/topics/base-erosion-and-profit-shifting-beps.html",
+  "re": "BEPS|Pillar|ピラー",
+  "why": "OECDのサイトがボット確認（Cloudflare）を返す。回避しない"
+ },
+ {
+  "id": "gdpr",
+  "kind": "law",
+  "t": {
+   "ja": "GDPR 規則（EU）2016/679（EUR-Lex）",
+   "en": "GDPR, Regulation (EU) 2016/679 (EUR-Lex)"
+  },
+  "u": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "re": "GDPR",
+  "why": "EUR-Lexが確認用ページ（202）を返す"
+ },
+ {
+  "id": "cursor",
+  "kind": "pricing",
+  "t": {
+   "ja": "Cursor の料金（公式）",
+   "en": "Cursor pricing (official)"
+  },
+  "u": "https://cursor.com/pricing",
+  "re": "Cursor",
+  "why": "公式の料金URLが別会社（grok.com）の料金ページへ転送される"
+ },
+ {
+  "id": "fasb-asc",
+  "u": "https://asc.fasb.org/",
+  "why": "FASB のサイトがボット確認（Cloudflare）を返す。回避しない"
+ },
+ {
+  "id": "jatp-adr",
+  "u": "https://www.jatp.or.jp/adr/",
+  "why": "事業再生実務家協会のサイトに接続できない（プロキシ502）"
+ },
+ {
+  "id": "chusho-saisei",
+  "u": "https://www.chusho.meti.go.jp/keiei/saisei/index.html",
+  "why": "中小企業庁のサイトが403を返す"
+ }
+]
