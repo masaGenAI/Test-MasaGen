@@ -470,6 +470,8 @@ const COMP = [
       { tab: "dojo", d: "core", m: "quiz", n: ["図面道場・クイズ", "Diagram dojo, quizzes"] },
       { tab: "architect", d: "core", m: "quiz", n: ["設計プロセス・確認クイズ", "Design process, quizzes"] },
       { tab: "archcase", d: "core", m: "read", n: ["公開事例の構成と選定理由", "Published architectures and why they were chosen"] },
+      { tab: "devbasics", d: "core", m: "read", n: ["自分で作って公開するまでの60語", "60 terms for building and publishing an app yourself"] },
+      { tab: "dojo", v: "devlang", d: "core", m: "quiz", n: ["開発・言語道場（Git・API・コンテナ・Python・SQL など）", "Dev & languages dojo (Git, APIs, containers, Python, SQL and more)"] },
       { tab: "lexicon", d: "ref", m: "read", n: ["辞書として引く", "Use as a dictionary"] },
       { tab: "frontier", d: "ref", m: "read", n: ["先端技術の成熟度", "Maturity of frontier technology"] },
       { tab: "aistack", d: "ref", m: "quiz", n: ["AIスタックの9層と横断7軸・責任分界・お金の流れ", "AI stack: 9 layers and 7 axes, responsibility split, money flows"] },

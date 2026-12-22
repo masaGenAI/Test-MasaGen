@@ -1024,7 +1024,7 @@ const BOOTCAMP_QUEST = {
     { id: "Q-M13", name: ["Expertise", "Expertise"], ...mqRow("Expertise"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 12 },
     { id: "Q-M14", name: ["最新動向", "Latest Trends"], ...mqRow("最新動向"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 13 },
     { id: "Q-MK", name: ["Key Numbers", "Key Numbers"], ...mqRow("Key numbers"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE },
-    { id: "Q-MDEV", name: ["AI駆動開発ドリル​（DEV_QUIZ）", "Dev drills"], qn: MQC.dev, s: 5, e: 6, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 8 },
+    { id: "Q-MDEV", name: ["開発・言語道場​（DEV_QUIZ）", "Dev & languages dojo"], qn: MQC.dev, s: 5, e: 6, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 8 },
     { id: "Q-MBANK", name: ["クラウド開発クイズ​（BANK）", "Cloud/dev quiz"], qn: MQC.bank, s: 6, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 7 },
     { id: "Q-MARCH", name: ["アーキテクチャ演習​（ARCH）", "Architecture exercises"], qn: MQC.arch, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
     { id: "Q-MACAD", name: ["AIアーキテクト道場​（ACAD）", "Architect academy"], qn: MQC.acad, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
