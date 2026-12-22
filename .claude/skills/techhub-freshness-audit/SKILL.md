@@ -42,7 +42,7 @@ python3 -I $K/consts_index.py --unassigned --min-chars 300   # どの範囲に�
 
 ## 2. 回す範囲を決める
 
-`due.py` が出す「回す順」の**1組（最大4範囲）ずつ**回す。組をまたいで一度に出さない（使用量の上限に当たる。下の「使用量」を参照）。
+`due.py` が出す「回す順」の**1組（最大4範囲）ずつ**回す。範囲 `finance-pricing` だけは TechHub ではなく Finance Hub の sec12（AIツールの料金、部品 `10-finance/030-block.jsx`）で、ほかの範囲と同じ道具で回す。組をまたいで一度に出さない（使用量の上限に当たる。下の「使用量」を参照）。
 
 ```bash
 python3 -I $K/prep.py $W --areas <範囲,範囲,...>

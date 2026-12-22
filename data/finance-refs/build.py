@@ -40,6 +40,10 @@ print(f"検査: 合格（参照先 {len(refs)} 件。解説 {len(exps)} 件の�
 for r in sorted(refs, key=lambda r: -r["_n"]): print(f"  {r['_n']:5d}  {r['id']}")
 if "--check" in sys.argv: sys.exit(0)
 dates = sorted({checked[r["id"]]["checked"] for r in refs})
+asof_p = os.path.join(HERE, "asof.json")
+asof = json.load(open(asof_p, encoding="utf-8")) if os.path.exists(asof_p) else {}
+bad = [k for k, v in asof.items() if not re.fullmatch(r"sec\d+:[A-Za-z0-9_]+", k) or not re.fullmatch(r"20\d\d年\d{1,2}月", v)]
+if bad: sys.exit("ERROR: asof.json の形が違う: " + ", ".join(bad[:5]))
 data = [{"id": r["id"], "k": r["kind"], "t": r["t"], "u": r["u"], "re": r["re"]} for r in refs]
 js = f'''// @@nova-part 10-finance/065-FIN_REFS.jsx
 
@@ -48,17 +52,21 @@ js = f'''// @@nova-part 10-finance/065-FIN_REFS.jsx
 // 各 URL は data/finance-refs/verify.py で開いて確かめたもの（確認日 {", ".join(dates)}。法令は e-Gov の公式 API で法令名も照合）。
 // 参照先は解説が名前を挙げた法令・基準などの原文への道しるべで、解説の一文ごとの裏付けを確かめたものではない。
 const FIN_REFS_CHECKED = {json.dumps(dates[-1])};
+// 制度（法令・税制）の記述が何年何月時点か（鍵は「セクションid:項目id」。data/finance-refs/asof.json から）
+const FIN_ASOF = {json.dumps(asof, ensure_ascii=False)};
 const FIN_REFS = {json.dumps(data, ensure_ascii=False)}.map((r) => ({{ ...r, rx: new RegExp(r.re) }}));
 function finRefsFor(text) {{
   const s = String(text || "");
   return s ? FIN_REFS.filter((r) => r.rx.test(s)).slice(0, 5) : [];
 }}
-function FinRefs({{ texts, lang }}) {{
+function FinRefs({{ texts, lang, ak }}) {{
   const hits = finRefsFor((texts || []).filter(Boolean).join(" "));
-  if (!hits.length) return null;
+  const asof = ak ? FIN_ASOF[ak] : null;
+  if (!hits.length && !asof) return null;
   const pricing = hits.some((r) => r.k === "pricing");
   return (
     <div style={{{{ marginTop: 10, paddingTop: 8, borderTop: "1px dashed #cbd5e1", fontSize: 12, lineHeight: 1.7, color: "#475569" }}}}>
+      {{hits.length > 0 && (<>
       <span style={{{{ fontWeight: 700 }}}}>{{L("参照先", "References", lang)}}</span>
       <span style={{{{ color: "#64748b" }}}}>{{L("（解説が挙げた法令・基準・公式ページの原文）", " (originals of the laws, standards and official pages named above)", lang)}}</span>
       <div style={{{{ display: "flex", flexWrap: "wrap", gap: "4px 14px", marginTop: 2 }}}}>
@@ -66,6 +74,8 @@ function FinRefs({{ texts, lang }}) {{
           <a key={{r.id}} href={{r.u}} target="_blank" rel="noopener noreferrer" style={{{{ color: "#1d4ed8", textDecoration: "underline", textUnderlineOffset: 2 }}}}>{{L(r.t.ja, r.t.en, lang)}}</a>
         ))}}
       </div>
+      </>)}}
+      {{asof && <div style={{{{ color: "#64748b", marginTop: hits.length ? 2 : 0 }}}}>{{L(`制度の記述は${{asof}}時点。改正は法令の原文で確かめてください。`, `Rules as described are as of ${{asof.replace(/(\\d+)年(\\d+)月/, (m, y, mo) => ["January","February","March","April","May","June","July","August","September","October","November","December"][+mo - 1] + " " + y)}}. Check the original law for later amendments.`, lang)}}</div>}}
       {{pricing && <div style={{{{ color: "#64748b", marginTop: 2 }}}}>{{L("料金は改定されます。解説の額は記載時点のものなので、公式ページで今の額を確かめてください。", "Prices change. Amounts in the explanation are as of writing; check the official page for current prices.", lang)}}</div>}}
     </div>
   );
