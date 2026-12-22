@@ -101,12 +101,15 @@ def apply(batch):
         mine = [x for x in arts if x.get("k") == k]
         ds = sorted(x["d"] for x in mine)
         start = c.get("period", "").split("〜")[0] or ds[0]
-        before = {t["t"]: int(t["n"]) for t in c["themes"]}
+        # 差し込む前の件数（テーマの n が空欄のコーパスもあるので、記事から数える）
+        bids = {a["id"] for a in batch["articles"]}
+        before = {t["t"]: sum(1 for x in mine if x.get("th") == t["t"] and x["id"] not in bids) for t in c["themes"]}
         c["period"] = f"{start}〜{ds[-1]}"
         if "n" in c: c["n"] = len(mine)
         for t in c["themes"]:
             n = sum(1 for x in mine if x.get("th") == t["t"])
-            t["n"] = str(n) if isinstance(t["n"], str) else n
+            if t["n"] != "":  # 空欄のまま運用しているコーパスは空欄を保つ
+                t["n"] = str(n) if isinstance(t["n"], str) else n
             if n - before[t["t"]] >= max(3, before[t["t"]] // 5):
                 notes.append(f"{k}「{t['t']}」: {before[t['t']]}→{n} 本。テーマの説明（who・c・e・a）を読み直す")
         notes.append(f"{k}: {len(mine)} 本・期間 {c['period']}")

@@ -390,5 +390,229 @@
   "added": 0,
   "carried": true,
   "note": "Instagram はログインが要り、クラウドのセッションからは読めないため持ち越し（利用者の Chrome での実行が必要）。"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:note/aiia",
+  "added": 9,
+  "carried": false,
+  "note": "週間ダイジェスト2本・週間ニュース2本は既存の慣行どおり入れない"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:note/chang",
+  "added": 3,
+  "carried": false,
+  "note": ""
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:arch",
+  "added": 25,
+  "carried": false,
+  "note": "RSSで読めたのは2026-11-08以降の25本。09-21〜11-07はRSSにもBook-Summaryにも記事が無い"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:future",
+  "added": 10,
+  "carried": false,
+  "note": "映画・お知らせ・無料部分が薄い有料記事など7本は入れない"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:itaudit",
+  "added": 0,
+  "carried": false,
+  "note": "期間内の新着なし（RSSで確認）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:studymeter",
+  "added": 0,
+  "carried": false,
+  "note": "期間内の新着なし（サイトマップと照合）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:ig/insiderjp",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:ig/strongotoko",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:gartner",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/abataro",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/aristotle",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/ashi",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/bouningen",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/gakushiki",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/gariben",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/hackuniv",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/momotaro",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/motocrab",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/paranoia",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/salatame",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/sam",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/sekaishi",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/think",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:yt/youyaku",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:bpr",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:hayatasu",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:stabiji",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:follow",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:audit",
+  "added": 0,
+  "carried": true,
+  "note": "このクラウド作業環境には利用者のChromeがつながっていないため集められない（次回、Chromeのある環境で）"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "bs:note/aijinzai",
+  "added": 0,
+  "carried": true,
+  "note": "note の検索結果（人気順）は画面の描画が要り、ここでは一覧を取れない"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:sec",
+  "added": 0,
+  "carried": true,
+  "note": "note の検索結果（人気順）は画面の描画が要り、ここでは一覧を取れない"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "th:talent",
+  "added": 0,
+  "carried": true,
+  "note": "note の検索結果（人気順）は画面の描画が要り、ここでは一覧を取れない"
  }
 ]
