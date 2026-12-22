@@ -136,6 +136,51 @@ const TrainingHubModule = (function () {
     "First goal: 88 kg / 26% → about 81 kg / 20%. A rough estimate assuming you keep your muscle",
   ];
   const GOAL = { fromKg: 88, fromBf: 26, kg: 81, bf: 20 };
+  // ---- プランの根拠（2026-12-22 確認。数値は各文献の抄録で確かめた範囲。PubMed で書誌を照合し、DOI でリンクする） ----
+  // 医療の助言ではない。持病・けががあるときは医師に相談する前提の、一般的な目安との照らし合わせ。
+  const EV_SRC = {
+    issn: { t: "ISSN Position Stand: protein and exercise（Jäger ほか, 2017）", u: "https://doi.org/10.1186/s12970-017-0177-8" },
+    helms: { t: "Evidence-based recommendations for natural bodybuilding contest preparation: nutrition（Helms ほか, 2014）", u: "https://doi.org/10.1186/1550-2783-11-20" },
+    acsm: { t: "ACSM position stand: Progression models in resistance training（2009）", u: "https://doi.org/10.1249/MSS.0b013e3181915670" },
+    who: { t: "WHO 2020 guidelines on physical activity and sedentary behaviour（Bull ほか, 2020）", u: "https://doi.org/10.1136/bjsports-2020-102955" },
+  };
+  // st: in＝一般的な目安の範囲内／part＝一部一致／own＝個人の設定（一般的な根拠は確かめていない）／calc＝計算
+  const EVIDENCE = [
+    { st: "in", r: ["タンパク質 160〜180g／日", "Protein 160–180 g/day"], src: ["issn", "helms"],
+      b: ["88kgなら体重1kgあたり約1.8〜2.0g（除脂肪量65kgあたりなら約2.5〜2.8g）。ISSNは運動する人の多くに1.4〜2.0g/kg/日で十分とし、減量中は筋肉を保つために2.3〜3.1g/kg/日が要る場合があるとする。Helmsらは除脂肪量1kgあたり2.3〜3.1gを挙げる。",
+          "About 1.8–2.0 g per kg at 88 kg (about 2.5–2.8 g per kg of the ~65 kg lean mass). ISSN says 1.4–2.0 g/kg/day suffices for most exercising people and that 2.3–3.1 g/kg/day may be needed to keep lean mass in a calorie deficit; Helms et al. give 2.3–3.1 g per kg of lean mass."] },
+    { st: "in", r: ["脂質 60〜70g／日", "Fat 60–70 g/day"], src: ["helms"],
+      b: ["540〜630kcalで、2,300〜2,400kcalの約23〜27%。Helmsらは減量期の脂質を総カロリーの15〜30%とする。",
+          "540–630 kcal, about 23–27% of 2,300–2,400 kcal. Helms et al. suggest 15–30% of calories from fat during a cut."] },
+    { st: "own", r: ["摂取カロリー 2,300〜2,400kcal／日", "Calories 2,300–2,400 kcal/day"], src: ["helms"],
+      b: ["消費カロリーを測っていないので、この量そのものの根拠はない（試しの出発点）。見直しの物差しとして、Helmsらは筋肉を保つために体重の減少を週0.5〜1%に抑えるよう勧める。88kgなら週約0.4〜0.9kg。7日平均の減り方がこの幅より速ければ増やし、止まれば減らす。",
+          "There is no measured expenditure behind this number; it is a starting point. As a yardstick, Helms et al. recommend losing about 0.5–1% of body weight per week to keep muscle: about 0.4–0.9 kg a week at 88 kg. Eat more if the 7-day average falls faster than that, less if it stalls."] },
+    { st: "calc", r: ["目標 88kg・26％ → 81kg前後・20％前後", "Goal 88 kg / 26% → about 81 kg / 20%"], src: ["helms"],
+      b: ["除脂肪量 88×0.74＝約65.1kg を保ったまま体脂肪率20%にすると 65.1÷0.80＝約81.4kg。週0.5〜1%の減り方が続けば、約7kgの減量に粗く8〜15週。",
+          "Keeping lean mass at 88 × 0.74 ≈ 65.1 kg, 20% body fat means 65.1 ÷ 0.80 ≈ 81.4 kg. At 0.5–1% a week, the ~7 kg takes roughly 8–15 weeks."] },
+    { st: "in", r: ["有酸素 60分 × 週5回前後", "Cardio 60 min × about 5 sessions a week"], src: ["who"],
+      b: ["1巡7日にSetが5回なので週約300分。WHOは成人に週150〜300分の中強度（または75〜150分の高強度）の有酸素運動を勧める。傾斜ウォーキングがどの強度に当たるかは人による。",
+          "Five Sets per 7-day cycle is about 300 min a week. WHO recommends adults do 150–300 min of moderate (or 75–150 min of vigorous) aerobic activity a week. How hard incline walking is varies by person."] },
+    { st: "in", r: ["筋トレを毎Setに入れる", "Strength work in every Set"], src: ["who", "acsm"],
+      b: ["WHOはすべての年代に定期的な筋力トレーニングを勧める。ACSMは頻度の目安を初心者で週2〜3日、中級で3〜4日とする。",
+          "WHO recommends regular muscle-strengthening activity for all ages. ACSM suggests 2–3 days a week for novices and 3–4 for intermediates."] },
+    { st: "in", r: ["記載順に筋トレ（スクワット → チェスト → ラット → トルソー）→ 有酸素", "Strength in the listed order (squat → chest → lat → torso), then cardio"], src: ["acsm"],
+      b: ["ACSMは、大きな筋群を小さな筋群より先に、多関節種目を単関節種目より先に行うよう勧める。",
+          "ACSM recommends large before small muscle groups and multiple-joint before single-joint exercises."] },
+    { st: "part", r: ["セット間休憩：主要3種目2〜3分、トルソー1〜2分", "Rest: 2–3 min for the three main lifts, 1–2 min for the torso"], src: ["acsm"],
+      b: ["ACSMは筋肥大（6〜12RM中心）で1〜2分、重い負荷（1〜6RM）の筋力づくりで3〜5分とする。2〜3分はその中間。",
+          "ACSM gives 1–2 min for hypertrophy (mostly 6–12 RM) and 3–5 min for heavy strength work (1–6 RM). 2–3 min sits between."] },
+    { st: "own", r: ["重量はあと2〜3回できる余力を残す", "Leave 2–3 reps in reserve"], src: ["acsm"],
+      b: ["余力の回数そのものは文献で確かめていない（個人の設定）。重量を上げる目安として、ACSMは目標回数を1〜2回上回ってこなせたら2〜10%重くするとする。",
+          "The reps-in-reserve number itself was not checked against a source (personal setting). As a cue to add weight, ACSM suggests a 2–10% increase once you can do one or two reps over the target."] },
+    { st: "own", r: ["毎朝同条件で体重を測り、7日平均で確認", "Weigh every morning, track the 7-day average"], src: [],
+      b: ["日々の水分などの揺れをならすための運用ルール。出典では確かめていない。",
+          "A habit to smooth out day-to-day swings such as water. Not checked against a source."] },
+    { st: "own", r: ["スクワットの間隔は2〜3日以上", "At least 2–3 days between squat sessions"], src: ["acsm"],
+      b: ["同じ部位の間隔の数値は、ACSMの抄録にはない（個人の設定）。頻度の目安は上の行のとおり。",
+          "ACSM's abstract gives no number for spacing the same muscle group (personal setting); see the frequency row above."] },
+  ];
+  const EV_ST = { in: ["目安の範囲内", "Within guidelines"], part: ["一部一致", "Partly matches"], own: ["個人の設定", "Personal setting"], calc: ["計算", "Calculation"] };
   const MONTH_TARGET = 4; // 各Setの月間目安
 
   // ---- Set調整（元のプランとの差分だけを保存する） ----
@@ -1056,6 +1101,22 @@ const TrainingHubModule = (function () {
         <div style={card}>
           <div style={h2}>{tx("食事・体重管理", "Food and weight")}</div>
           {list(tx(FOOD_RULES, FOOD_RULES_EN))}
+        </div>
+        <div style={card}>
+          <div style={h2}>{tx("プランの根拠", "What the plan rests on")}</div>
+          <div style={{ ...cap, marginTop: 0 }}>{tx("ルールを一般的な目安（学会の見解・WHOの指針）と照らし合わせたもの。数値は各文献の抄録で確かめた範囲（2026-12-22）。医療の助言ではありません。", "Each rule checked against general guidance (society position stands, WHO guidelines). Figures are as stated in each paper's abstract (checked 2026-12-22). Not medical advice.")}</div>
+          {EVIDENCE.map((e, i) => (
+            <div key={i} style={{ borderTop: i ? `1px solid ${TC.line || "#e5e7eb"}` : "none", padding: "10px 0" }}>
+              <div style={{ display: "flex", gap: 8, alignItems: "baseline", flexWrap: "wrap" }}>
+                <span style={{ fontSize: 11, fontWeight: 800, borderRadius: 6, padding: "1px 7px", color: "#fff", background: e.st === "in" ? "#2e7d32" : e.st === "part" ? "#b26a00" : e.st === "calc" ? "#455a64" : "#6b7280" }}>{tx(EV_ST[e.st][0], EV_ST[e.st][1])}</span>
+                <span style={{ fontSize: 13.5, fontWeight: 700, color: TC.ink }}>{tx(e.r[0], e.r[1])}</span>
+              </div>
+              <div style={{ fontSize: 13, lineHeight: 1.75, color: TC.ink, marginTop: 4 }}>{tx(e.b[0], e.b[1])}</div>
+              {e.src.length ? (
+                <div style={{ fontSize: 11.5, color: TC.sub, marginTop: 2 }}>{tx("出典", "Sources")}: {e.src.map((k, j) => <React.Fragment key={k}>{j ? " / " : ""}<a href={EV_SRC[k].u} target="_blank" rel="noopener noreferrer" style={{ color: TC.accent }}>{EV_SRC[k].t}</a></React.Fragment>)}</div>
+              ) : null}
+            </div>
+          ))}
         </div>
       </div>
     );
