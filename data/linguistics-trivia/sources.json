@@ -1,0 +1,3244 @@
+{
+ "checked": "2026-12-22",
+ "items": [
+  {
+   "key": "theoretical:phonetics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "International Phonetic Alphabet - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
+    },
+    {
+     "title": "WALS Online - Chapter Consonant Inventories",
+     "url": "https://wals.info/chapter/1"
+    }
+   ],
+   "quote": "107 letters represent consonants and vowels",
+   "note": "100以上（107）は子音だけでなく子音と母音を合わせた字母の数。子音だけで100以上とは言えないので修正案を付けた。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:phonetics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "History of the IPA | International Phonetic Association",
+     "url": "https://www.internationalphoneticassociation.org/content/history-ipa"
+    }
+   ],
+   "quote": "founded in 1886 in Paris by Paul Passy and other linguists and language teachers",
+   "note": "1888年の最初の記号表は同ページの参考文献の説明にある。"
+  },
+  {
+   "key": "theoretical:phonetics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Hearing lips and seeing voices | Nature",
+     "url": "https://www.nature.com/articles/264746a0"
+    },
+    {
+     "title": "McGurk effect - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/McGurk_effect"
+    }
+   ],
+   "quote": "dubbed on to lip movements for [ga], normal adults reported hearing [da]",
+   "note": "要旨で確認。名称「マガーク効果」はWikipedia。"
+  },
+  {
+   "key": "theoretical:phonetics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "English phonology - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/English_phonology"
+    },
+    {
+     "title": "Nguyễn - Wiktionary, the free dictionary",
+     "url": "https://en.wiktionary.org/wiki/Nguy%E1%BB%85n"
+    }
+   ],
+   "quote": "The consonant /ŋ/ does not occur in syllable-initial position",
+   "note": "Wikipediaを使用。ベトナム語の発音はWiktionaryのIPA（[ŋwiən]など）。"
+  },
+  {
+   "key": "theoretical:phonetics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Dental click - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dental_click"
+    }
+   ],
+   "quote": "the tut-tut! ... or tsk! tsk! ... sound used to express disapproval or pity is ... dental click",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:phonology",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Chapter 11.6: Allophones – ALIC – Analyzing Language in Context",
+     "url": "https://alic.sites.unlv.edu/chapter-11-6-allophones/"
+    }
+   ],
+   "quote": "Both [ph] and [p] are allophones of the phoneme /p/",
+   "note": "「気づかない」は一般的な説明で、この出典が直接裏づけるのは同一音素の異音という点。"
+  },
+  {
+   "key": "theoretical:phonology",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "PHOIBLE 2.0 - Language Rotokas",
+     "url": "https://phoible.org/languages/roto1249"
+    },
+    {
+     "title": "WALS Online - Chapter Consonant Inventories",
+     "url": "https://wals.info/chapter/1"
+    },
+    {
+     "title": "Rotokas language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rotokas_language"
+    }
+   ],
+   "quote": "ROTOKAS (UPSID 528), 11 segments. / Rotokas ... has only six consonants.",
+   "note": "母音の長短を別に数えない場合の11個。WikipediaのRotokas項は中央方言の母音に長短の対立があるとする。"
+  },
+  {
+   "key": "theoretical:phonology",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Ubykh language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ubykh_language"
+    },
+    {
+     "title": "Northwest Caucasian languages - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Northwest_Caucasian_languages"
+    }
+   ],
+   "quote": "Ubykh (Ubyx), for example, had two vowels",
+   "note": "子音84（うち4は借用語のみ）、最後の話者は1992年没。Ubykh項は母音を3つとしており、本文の「諸説ある」で吸収できる。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:phonology",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Hawaiian alphabet - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+    },
+    {
+     "title": "Hawaiian phonology - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hawaiian_phonology"
+    }
+   ],
+   "quote": "The current official Hawaiian alphabet consists of 13 letters",
+   "note": "Wikipediaを使用。アルファベット項はWebFetchで確認。"
+  },
+  {
+   "key": "theoretical:phonology",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Mora (linguistics) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mora_(linguistics)"
+    }
+   ],
+   "quote": "all have four morae, even though ... they have two, three and four syllables, respectively",
+   "note": "Wikipediaを使用。WebFetchで確認。"
+  },
+  {
+   "key": "theoretical:morphology",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "A Word Grammar of Turkish with Morphophonemic Rules (arXiv cmp-lg/9608013)",
+     "url": "https://arxiv.org/pdf/cmp-lg/9608013"
+    },
+    {
+     "title": "Turkish grammar - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Turkish_grammar"
+    }
+   ],
+   "quote": "long words which may be the equivalent of a whole phrase, clause, or even a sentence in non-agglutinative languages",
+   "note": "arXivの題名は検索結果の表記。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:morphology",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Rinderkennzeichnungs- und Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rinderkennzeichnungs-_und_Rindfleischetikettierungs%C3%BCberwachungsaufgaben%C3%BCbertragungsgesetz"
+    },
+    {
+     "title": "Law change spells end for Germany's longest word - Salon.com",
+     "url": "https://www.salon.com/2013/06/03/law_change_spells_end_for_germanys_longest_word_ap/"
+    }
+   ],
+   "quote": "coming in at 58 and 63 letters, respectively",
+   "note": "州法(1999年)、2013年廃止も確認。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:morphology",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "cranberry morpheme - Wiktionary, the free dictionary",
+     "url": "https://en.wiktionary.org/wiki/cranberry_morpheme"
+    }
+   ],
+   "quote": "From the cran- of cranberry as an archetype.",
+   "note": "語源上はcran-は低地ドイツ語の「鶴」だが、現代話者には意味が不透明な拘束形態素、という説明。"
+  },
+  {
+   "key": "theoretical:morphology",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Antidisestablishmentarianism (word) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Antidisestablishmentarianism_(word)"
+    }
+   ],
+   "quote": "notable for its unusual length of 28 letters and 12 syllables",
+   "note": "語の組み立ての節でestablish, dis-, -ment, -arian, anti-, -ismの6要素を確認。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:morphology",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Through the Looking-glass | Project Gutenberg",
+     "url": "https://www.gutenberg.org/files/12/12-h/12-h.htm"
+    },
+    {
+     "title": "PORTMANTEAU Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/portmanteau"
+    },
+    {
+     "title": "Through the Looking-Glass - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Through_the_Looking-Glass"
+    }
+   ],
+   "quote": "‘slithy’ means ‘lithe and slimy.’ ... it’s like a portmanteau",
+   "note": "刊年1871はWikipedia（1871年12月）。"
+  },
+  {
+   "key": "theoretical:syntax",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Parse tree - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Parse_tree"
+    },
+    {
+     "title": "parsingIntro.pdf (CS380C lecture, University of Texas at Austin)",
+     "url": "https://www.cs.utexas.edu/~pingali/CS380C/2016/lectures/parsingIntro.pdf"
+    }
+   ],
+   "quote": "The term parse tree itself is used primarily in computational linguistics; in theoretical syntax, the term syntax tree is more common.",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:syntax",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Colorless green ideas sleep furiously - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously"
+    }
+   ],
+   "quote": "Chomsky wrote in his 1957 book Syntactic Structures: Colorless green ideas sleep furiously.",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:syntax",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo"
+    }
+   ],
+   "quote": "the verb \"buffalo\" meaning to outwit, confuse, deceive, intimidate, or baffle",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:syntax",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Garden-path sentence - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Garden-path_sentence"
+    }
+   ],
+   "quote": "classic example of a garden-path sentence is attributed to Thomas Bever",
+   "note": "Wikipediaを使用。1970年は参考文献のBever論文の初出年表示[1970]。"
+  },
+  {
+   "key": "theoretical:syntax",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Greenberg's linguistic universals - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Greenberg%27s_linguistic_universals"
+    },
+    {
+     "title": "Kalin, MA thesis on OVS word order in Hixkaryana (UCLA)",
+     "url": "https://static1.squarespace.com/static/586960e5197aea52834230a2/t/5962cd259de4bb7b8d15d95c/1499647269809/Kalin-MA.pdf"
+    },
+    {
+     "title": "WALS Online - Chapter Order of Subject, Object and Verb",
+     "url": "https://wals.info/chapter/81"
+    }
+   ],
+   "quote": "the dominant order is almost always one in which the subject",
+   "note": "OVSが基本語順(Derbyshire 1977)、Greenberg(1963)の普遍性1で主語が目的語に先行するのが「ほぼ常に」とされた点から確認。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:semantics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "BANK | English meaning - Cambridge Dictionary",
+     "url": "https://dictionary.cambridge.org/dictionary/english/bank"
+    }
+   ],
+   "quote": "sloping raised land, especially along the sides of a river",
+   "note": "銀行と土手が別の見出し義。「定番例」という評価自体は数値なしの一般的説明。"
+  },
+  {
+   "key": "theoretical:semantics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "OMG! OED makes headlines with new words - CSMonitor.com",
+     "url": "https://www.csmonitor.com/The-Culture/Verbal-Energy/2011/0412/OMG!-OED-makes-headlines-with-new-words"
+    },
+    {
+     "title": "Oxford English Dictionary - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oxford_English_Dictionary"
+    }
+   ],
+   "quote": "The verb alone contains 645 senses ... and is now the largest single entry",
+   "note": "2011年3月改訂時点の数。Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:semantics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Colorless green ideas sleep furiously - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously"
+    }
+   ],
+   "quote": "his 1957 book Syntactic Structures. There is no obvious understandable meaning that can be derived from it",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "theoretical:semantics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Michel Bréal - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michel_Br%C3%A9al"
+    }
+   ],
+   "quote": "In 1883, Bréal coined the term semantics",
+   "note": "Wikipediaを使用。1897年の『Essai de sémantique』も同ページ。"
+  },
+  {
+   "key": "theoretical:semantics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Semantic Conception of Truth (Tarski 1944; PDF, University of Alberta)",
+     "url": "https://sites.ualberta.ca/~francisp/Phil426/TarskiTruth1944.pdf"
+    },
+    {
+     "title": "Truth (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/truth/"
+    }
+   ],
+   "quote": "The sentence \"snow is white\" is true if, and only if, snow is white.",
+   "note": "タルスキ本人の1944年論文の複製で確認。題名は論文名で表記。"
+  },
+  {
+   "key": "theoretical:pragmatics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Speech Acts (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/speech-acts/"
+    }
+   ],
+   "quote": "whether you can pass the salt is normally taken as a request that you do so",
+   "note": "出典は「間接発話行為」として説明しており「含意に反する」という言い方はしていない。趣旨は一致と判断（迷った点）。"
+  },
+  {
+   "key": "theoretical:pragmatics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Paul Grice (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/grice/"
+    }
+   ],
+   "quote": "the William James Lectures which he gave at Harvard in early 1967",
+   "note": "4つのカテゴリー(量・質・関係・様態)と論文題名 Logic and Conversation も同ページ。講義名 Logic and Conversation は刊行論文(1975)の題名としての確認で、同ページは1967年の講義を「William James Lectures」と呼んでいる。"
+  },
+  {
+   "key": "theoretical:pragmatics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "John Langshaw Austin (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/austin-jl/"
+    }
+   ],
+   "quote": "He gave the William James Lectures in Harvard in 1955",
+   "note": "1962年刊、1960年没も同ページ。"
+  },
+  {
+   "key": "theoretical:pragmatics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Charles Morris",
+     "url": "https://academicweb.nd.edu/~ehalton/Morrisbio.htm"
+    },
+    {
+     "title": "Pragmatics (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/pragmatics/"
+    }
+   ],
+   "quote": "semiotics as consisting of syntactics, semantics, and pragmatics",
+   "note": "SEPの引用では「解釈者(interpreters)との関係」。"
+  },
+  {
+   "key": "theoretical:pragmatics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Politeness theory - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Politeness_theory"
+    }
+   ],
+   "quote": "[First published 1978 as part of Esther N. Goody (ed.): Questions and Politeness.",
+   "note": "Wikipediaを使用。1987年刊とGoffmanのfaceも同ページ。"
+  },
+  {
+   "key": "historical:historical-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "knight — Wordorigins.org",
+     "url": "https://www.wordorigins.org/big-list-entries/knight"
+    },
+    {
+     "title": "KNIGHT Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/knight"
+    }
+   ],
+   "quote": "In both Old and Middle English, the word was pronounced with an initial /k/ sound.",
+   "note": ""
+  },
+  {
+   "key": "historical:historical-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Laryngeal theory - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Laryngeal_theory"
+    }
+   ],
+   "quote": "This changed in 1927 when a Polish linguist, Jerzy Kuryłowicz, discovered",
+   "note": "Wikipediaを使用。1879年の単著も同ページ。"
+  },
+  {
+   "key": "historical:historical-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Great Vowel Shift - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+    },
+    {
+     "title": "What Was the Great Vowel Shift and Why Did it Happen? - Discovery UK",
+     "url": "https://www.discoveryuk.com/mysteries/what-was-the-great-vowel-shift-and-why-did-it-happen/"
+    }
+   ],
+   "quote": "these would have been pronounced as ... “moos”",
+   "note": "houseの/uː/と1400–1700はWikipedia、mouse=moosはDiscovery UK（一般向け記事で、学術出典ではない）。"
+  },
+  {
+   "key": "historical:historical-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Why Does A Cow Become Beef? | Dictionary.com",
+     "url": "https://www.dictionary.com/articles/animal-names-change-become-food"
+    }
+   ],
+   "quote": "Animal (Anglo-Saxon, Old English): Cu (cow), Picg (pig) or Swīn (swine), Scēp (sheep)",
+   "note": "pigの古英語由来は辞書により扱いが慎重（語形の実例が少ない）。"
+  },
+  {
+   "key": "historical:historical-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "NICE Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/nice"
+    }
+   ],
+   "quote": "Middle English nice \"foolish, stupid,\" from early French nice (same meaning), from Latin nescius \"ignorant,\"",
+   "note": ""
+  },
+  {
+   "key": "historical:comparative-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "FATHER Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/father"
+    },
+    {
+     "title": "Vater – Schreibung, Definition, Bedeutung, Etymologie, Synonyme, Beispiele | DWDS",
+     "url": "https://www.dwds.de/wb/Vater"
+    }
+   ],
+   "quote": "akin to Old High German fater father, Latin pater",
+   "note": "DWDSでVater, father, pater が同じ印欧語形にさかのぼることを確認。"
+  },
+  {
+   "key": "historical:comparative-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Schleicher's fable - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Schleicher%27s_fable"
+    }
+   ],
+   "quote": "Schleicher was the first scholar to compose a text in PIE.",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "historical:comparative-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "János Sajnovics - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/J%C3%A1nos_Sajnovics"
+    }
+   ],
+   "quote": "Demonstratio idioma Hungarorum et Lapporum idem esse (1770)",
+   "note": "Wikipediaを使用。1769年の金星日面通過遠征も同ページ。"
+  },
+  {
+   "key": "historical:comparative-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Tocharische Sprachen – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tocharische_Sprachen"
+    },
+    {
+     "title": "Emil Sieg – Wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Emil_Sieg"
+    },
+    {
+     "title": "Introduction to Tocharian",
+     "url": "https://lrc.la.utexas.edu/eieol/tokol/0"
+    }
+   ],
+   "quote": "1908 gelang es den deutschen Sprachwissenschaftlern Emil Sieg und Wilhelm Siegling erstmals",
+   "note": "Wikipediaを使用。ドイツ語版。"
+  },
+  {
+   "key": "historical:comparative-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introduction to Hittite",
+     "url": "https://lrc.la.utexas.edu/eieol/hitol/0"
+    },
+    {
+     "title": "Bedřich Hrozný - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bed%C5%99ich_Hrozn%C3%BD"
+    }
+   ],
+   "quote": "it was not identified as Indo-European until 1915, when Bedřich Hrozný made the discovery",
+   "note": "本格的な記述の公刊は1917年。Wikipediaを使用。"
+  },
+  {
+   "key": "historical:typology",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Word order - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Word_order"
+    },
+    {
+     "title": "WALS Online - Chapter Order of Subject, Object and Verb",
+     "url": "https://wals.info/chapter/81"
+    }
+   ],
+   "quote": "about 45% of the world's languages employ subject–object–verb order (SOV); about 42% ... (SVO)",
+   "note": "Wikipediaを使用。45%はTomlin(1986)の値。WALS 81A では SOV 564/SVO 488（全1,376言語の約41%）で、順位は同じ。"
+  },
+  {
+   "key": "historical:typology",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Greenberg's linguistic universals - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Greenberg%27s_linguistic_universals"
+    },
+    {
+     "title": "Dryer, The Greenbergian word order correlations (PDF)",
+     "url": "https://www.acsu.buffalo.edu/%7Edryer/DryerGreenbergian.pdf"
+    }
+   ],
+   "quote": "a sample of 30 languages",
+   "note": "最大の番号が45であること、30言語標本を確認。Wikipediaを使用。"
+  },
+  {
+   "key": "historical:typology",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Greenbergs klassifikasjon av afrikanske språk – Store norske leksikon",
+     "url": "https://snl.no/Greenbergs_klassifikasjon_av_afrikanske_spr%C3%A5k"
+    },
+    {
+     "title": "Word Order Universals: Refinements and Clarifications | Cambridge Core",
+     "url": "https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/abs/word-order-universals-refinements-and-clarifications/C447D4EF90C140D2F5CCFE797EA82CDF"
+    }
+   ],
+   "quote": "i 1963 ut boka The languages of Africa, der han delte dei afrikanske språka i fire hovudfamiliar",
+   "note": ""
+  },
+  {
+   "key": "historical:typology",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Hixkaryana language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hixkaryana_language"
+    },
+    {
+     "title": "Greenberg's linguistic universals - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Greenberg%27s_linguistic_universals"
+    },
+    {
+     "title": "WALS Online - Chapter Order of Subject, Object and Verb",
+     "url": "https://wals.info/chapter/81"
+    },
+    {
+     "title": "Kalin, MA thesis on OVS word order in Hixkaryana (UCLA)",
+     "url": "https://static1.squarespace.com/static/586960e5197aea52834230a2/t/5962cd259de4bb7b8d15d95c/1499647269809/Kalin-MA.pdf"
+    }
+   ],
+   "quote": "the dominant order is almost always one in which the subject",
+   "note": "OVSと1977年の報告は確認。ただし「そうした言語はないと見られていた」は言い過ぎで、Greenbergは「ほぼ常に主語が目的語に先行」と留保付き。Derbyshireは1961年にも語順に短く触れている（検索結果のみ、未開封）。Wikipediaを使用。"
+  },
+  {
+   "key": "historical:typology",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "PHOIBLE 2.0 - Language Rotokas",
+     "url": "https://phoible.org/languages/roto1249"
+    },
+    {
+     "title": "WALS Online - Chapter Consonant Inventories",
+     "url": "https://wals.info/chapter/1"
+    },
+    {
+     "title": "Rotokas language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rotokas_language"
+    },
+    {
+     "title": "Rotokas alphabet - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rotokas_alphabet"
+    }
+   ],
+   "quote": "The Rotokas orthography uses 12 letters of the Latin alphabet",
+   "note": "11音素はPHOIBLE(UPSID)で確認。母音の長短は別に数えない。Wikipediaを使用。"
+  },
+  {
+   "key": "social:sociolinguistics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Intra-speaker Variation (LINGUIST 159 American Dialects)",
+     "url": "https://web.stanford.edu/class/linguist159/materials/slides/IntraspkrVariation.pdf"
+    }
+   ],
+   "quote": "There are no single-style speakers: everyone engages in style-shifting",
+   "note": "上司と友人の対比は出典の例ではなく、場面による切り替えの一例。「無意識に」までは本文で確認していない。"
+  },
+  {
+   "key": "social:sociolinguistics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Social Stratification of (r) in New York City Department Stores (Labov)",
+     "url": "https://languagelog.ldc.upenn.edu/myl/labov1986.pdf"
+    }
+   ],
+   "quote": "62 percent of Saks employees, 51 percent of Macy's, and 20 percent of Kleins used all or some (r-1).",
+   "note": "調査は1962年11月。4階の売り場を尋ねた（4階では「ここは何階か」と尋ねた）。"
+  },
+  {
+   "key": "social:sociolinguistics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Thomas Callan Hodson - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Callan_Hodson"
+    },
+    {
+     "title": "SOCIOLINGUISTICS Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/sociolinguistics"
+    }
+   ],
+   "quote": "notable for his writings on Indian anthropology and for coining the term sociolinguistics",
+   "note": "カリーが初出ではない。Wikipedia（本文）はホドソン1939年の論文題名を初出とし、Merriam-Websterの初出年は1938年。Wikipediaを使用。カリー1952年の論文の書誌はCambridge (Language in Society 9(3)) の参考文献欄で確認。"
+  },
+  {
+   "key": "social:sociolinguistics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "50 years of language study began on Martha's Vineyard - MV Times",
+     "url": "https://www.mvtimes.com/2011/08/16/50-years-language-study-began-marthas-vineyard-6918/"
+    },
+    {
+     "title": "INTD0111A Lecture 19: Sociolinguistics (Middlebury College)",
+     "url": "https://cr.middlebury.edu/public/usoltan/intd0111a-s09-html/content/lecture19_sociolinguistics3.pdf"
+    }
+   ],
+   "quote": "He came to the Vineyard in the summer of 1961 for field research.",
+   "note": "帰属意識（島への態度）と中央寄り化の相関はMiddleburyの講義資料とMIT OCWで確認。"
+  },
+  {
+   "key": "social:sociolinguistics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Social Networks (Lesley Milroy, Blackwell Handbook chapter 22)",
+     "url": "https://www.blackwellpublishing.com/content/bpl_images/content_store/WWW_Content/9780631218036/25Chap22.pdf"
+    },
+    {
+     "title": "Lesley Milroy, Language and social networks. Oxford: Basil Blackwell, 1980. Pp. xii + 218.",
+     "url": "https://www.cambridge.org/core/journals/journal-of-linguistics/article/abs/lesley-milroy-language-and-social-networks-oxford-basil-blackwell-1980-pp-xii-218/E8AA32583ABAE2CC386E967804C33D51"
+    }
+   ],
+   "quote": "Networks constituted chiefly of strong (dense and multiplex) ties support localized linguistic norms",
+   "note": "3地区（Ballymacarrett, Hammer, Clonard）は章本文で確認。研究はMilroy夫妻の共同研究でもある。"
+  },
+  {
+   "key": "social:anthro-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Language Log: Sasha Aikhenvald on Inuit snow words: a clarification",
+     "url": "http://itre.cis.upenn.edu/~myl/languagelog/archives/000405.html",
+     "http_only": true
+    }
+   ],
+   "quote": "The story about Inuit (or Inuktitut, or Yup'ik, or more generally, Eskimo) words for snow is completely wrong.",
+   "note": "雪を表す語根は少数で、接尾辞で語が多数作れる点が説明されている。"
+  },
+  {
+   "key": "social:anthro-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Basic Color Terms and Basic Color Categories (C. L. Hardin)",
+     "url": "https://aardvark.ucsd.edu/color/hardin2.html"
+    }
+   ],
+   "quote": "native-speaking informants ... for 20 languages, supplementing this limited sample with a literature search on 78 additional languages",
+   "note": "20+78=98言語。最少2・最多11（11超の例外の可能性に言及あり）。順序はHardinの事典項目(UCI)でも確認。"
+  },
+  {
+   "key": "social:anthro-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Hopi time controversy - Cavacopedia",
+     "url": "https://cavac.at/cavacopedia/Hopi%20time%20controversy"
+    },
+    {
+     "title": "Ekkehart Malotki - Hopi Time Reviews",
+     "url": "https://ac.nau.edu/~malotki/html/hopi_time_reviews.html"
+    }
+   ],
+   "quote": "In 1983, linguist Ekkehart Malotki published a 600-page study of the grammar of time in the Hopi language",
+   "note": "CavacopediaはWikipedia記事の転載とみられる百科サイト。NAUは著者側の書評抜粋ページ。"
+  },
+  {
+   "key": "social:anthro-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introduction (Franz Boas, Handbook of American Indian Languages, Bulletin 40)",
+     "url": "https://biblio.wdfiles.com/local--files/boas-1911-introduction/boas_1911_introduction.pdf"
+    }
+   ],
+   "quote": "the psychological groupings which are given depend entirely upon the inner form of each language",
+   "note": "OCRのPDF。引用は字形の崩れを直した。"
+  },
+  {
+   "key": "social:anthro-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Phatic communion (Charles University, EAP text quoting Malinowski 1923)",
+     "url": "https://iuuk.mff.cuni.cz/~andrew/EAP/PhaticCommunion.pdf"
+    },
+    {
+     "title": "Phatic Communication | Research Starters | EBSCOhost",
+     "url": "https://www.ebsco.com/research-starters/communication-and-mass-media/phatic-communication/"
+    }
+   ],
+   "quote": "Supplement 1: The Problem of Meaning in Primitive Languages (1923)",
+   "note": ""
+  },
+  {
+   "key": "social:dialectology",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "方言の地図帳 | 日本方言大辞典",
+     "url": "https://japanknowledge.com/contents/hogen/atlas01.html"
+    },
+    {
+     "title": "マイマイVSデンデンムシ！日本の方言研究はカタツムリから始まった？ | 和樂web",
+     "url": "https://intojapanwaraku.com/rock/culture-rock/148290/"
+    }
+   ],
+   "quote": "柳田は全国の「かたつむり」の方言を通信調査によって収集して…「方言周圏論」を唱えた。",
+   "note": "ENの'dialect wave theory'は周圏論の訳としてはやや不正確（波動説は別の呼び名）。直すなら 'center-and-periphery theory (hogen shukenron)' 程度。"
+  },
+  {
+   "key": "social:dialectology",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Atlas linguistiques de la France - bibliographie (BnF)",
+     "url": "https://www.bnf.fr/sites/default/files/2026-09/atlas_linguistiques_France_bibliographie.pdf"
+    },
+    {
+     "title": "Edmond Edmont. : languagehat.com",
+     "url": "https://languagehat.com/edmond-edmont/"
+    },
+    {
+     "title": "Atlas linguistique de la France - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Atlas_Linguistique_de_la_France"
+    }
+   ],
+   "quote": "639 points d'enquête sont déterminés ... E. Edmont réalise seul cette enquête.",
+   "note": "BnFは質問1920、Wikipediaは1,500超（どちらでも「1,500超」は成立）。地点は638とする資料もある。自転車はlanguagehat（引用元記事と読者コメント）による。Wikipediaを併用。"
+  },
+  {
+   "key": "social:dialectology",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Wenker Phrases (Philipps-Universität Marburg, DSA)",
+     "url": "https://www.uni-marburg.de/en/fb09/dsa/research-documentation-center/wenkersaetze"
+    }
+   ],
+   "quote": "After completion of the surveys, a total of 44,251 questionnaires from 40,736 school locations were available.",
+   "note": "帝国内の調査票は44,251通で「5万通近い」は多すぎる。国外の追加調査を含めると51,480通。地域により38文・42文の版もある。"
+  },
+  {
+   "key": "social:dialectology",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "日本言語地図 | 国立国語研究所",
+     "url": "https://www2.ninjal.ac.jp/past-publications/publication/catalogue/laj_map/"
+    },
+    {
+     "title": "『日本言語地図』データベース",
+     "url": "https://www.lajdb.org/TOP.html"
+    }
+   ],
+   "quote": "全6巻，各巻50図計300図 (参考地図添付)",
+   "note": "285項目はLAJDBとリポジトリ(records/1572)で確認。ことば研究館の記事は「260のことば」と表現。"
+  },
+  {
+   "key": "social:dialectology",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Survey of English Dialects | Special Collections | University of Leeds",
+     "url": "https://library.leeds.ac.uk/special-collections/collection/2574"
+    },
+    {
+     "title": "Towards an updated dialect atlas of British English (White Rose)",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/179878/7/towards-an-updated-dialect-atlas-of-british-english.pdf"
+    }
+   ],
+   "quote": "from nonmobile older rural males in 313 localities across England in the 1950s",
+   "note": "Leedsは現地調査を1951〜61年とする。"
+  },
+  {
+   "key": "psycho:psycholinguistics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Integrating surprisal and uncertain-input models in online sentence comprehension (Levy, ACL 2011)",
+     "url": "https://www.mit.edu/~rplevy/papers/levy-2011-acl.pdf"
+    }
+   ],
+   "quote": "The most famous example is (1) below (Bever, 1970): (1) The horse raced past the barn fell.",
+   "note": "定番の例は文末のfellまでが必要。日本語訳「馬が納屋を通り過ぎて走らされた」はfellが抜けていて、ガーデンパス文になっていない。"
+  },
+  {
+   "key": "psycho:psycholinguistics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Hearing lips and seeing voices | Nature",
+     "url": "https://www.nature.com/articles/264746a0"
+    }
+   ],
+   "quote": "[ba] had been dubbed on to lip movements for [ga], normal adults reported hearing [da].",
+   "note": ""
+  },
+  {
+   "key": "psycho:psycholinguistics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Spooner (Anderson-Talbi, New College Notes 8, 2017)",
+     "url": "https://www.new.ox.ac.uk/sites/default/files/2018-07/8NCN8%20(2017)%20Anderson-Talbi%20on%20Spooner.pdf"
+    },
+    {
+     "title": "SPOONERISM Definition & Meaning - Merriam-Webster",
+     "url": "https://www.merriam-webster.com/dictionary/spoonerism"
+    }
+   ],
+   "quote": "the more ridiculous the Spoonerism, the more likely that it is made up.",
+   "note": "New Collegeの資料は「言ったことはあるが整った形ではない」としており、「多くは作り話」と整合。"
+  },
+  {
+   "key": "psycho:psycholinguistics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The role of perceptual and word identification spans in reading efficiency (NSF PAR)",
+     "url": "https://par.nsf.gov/servlets/purl/10617623"
+    },
+    {
+     "title": "Deaf readers use leftward information to read more efficiently (Stringer et al. 2024)",
+     "url": "https://www.rit.edu/ntid/sites/rit.edu.ntid/files/radlab/stringer-et-al-2024-deaf-readers-use-leftward-information-to-read-more-efficiently-evidence-from-eye-tracking.pdf"
+    }
+   ],
+   "quote": "the perceptual span only extends out to 3-4 characters to the left of fixation (McConkie & Rayner, 1976",
+   "note": "1975年は窓移動法と右側の範囲。左3〜4文字（左右非対称）は1976年の別論文。原論文は未読で、引用文献の記述で確認。"
+  },
+  {
+   "key": "psycho:psycholinguistics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Linguistic Structure and Speech Shadowing at Very Short Latencies | Nature",
+     "url": "https://www.nature.com/articles/244522a0"
+    },
+    {
+     "title": "Language Log » Close verbal shadowing",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=28365"
+    }
+   ],
+   "quote": "the delay between hearing a speech stimulus and repeating it is reduced to 250 msec or less",
+   "note": "1973年論文は冒頭要約のみ閲覧可。250msはLanguage Logが引くMarslen-Wilson 1985で確認。「理解が音の終わりを待たない」という1973年の論旨は本文未確認。"
+  },
+  {
+   "key": "psycho:neurolinguistics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Aphasia | NIDCD",
+     "url": "https://www.nidcd.nih.gov/health/aphasia"
+    }
+   ],
+   "quote": "People with Wernicke's aphasia may speak fluently in long, complete sentences that have little meaning",
+   "note": ""
+  },
+  {
+   "key": "psycho:neurolinguistics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Classics in the History of Psychology -- Broca (1861b English)",
+     "url": "https://psychclassics.yorku.ca/Broca/aphemie-e.htm"
+    },
+    {
+     "title": "Mysterious \"Monsieur Leborgne\": The mystery of the famous patient in the history of neuropsychology is explained (J Hist Neurosci, 2013)",
+     "url": "https://doi.org/10.1080/0964704X.2012.667528"
+    }
+   ],
+   "quote": "a 50-year-old man, named Leborgne ... The patient died on 17 April",
+   "note": "姓ルボルニュは1861年のブローカの報告にすでにある。2013年に明らかになったのは身元と経歴の詳細。EN案の名'Louis'は本文で未確認のため外した。"
+  },
+  {
+   "key": "psycho:neurolinguistics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Riding the Incongruity Wave – Improbable Research",
+     "url": "https://improbable.com/2014/10/06/riding-the-incongruity-wave-30-years-of-brainwave-research/"
+    },
+    {
+     "title": "Reading senseless sentences: brain potentials reflect semantic incongruity (Science, 1980)",
+     "url": "https://doi.org/10.1126/science.7350657"
+    }
+   ],
+   "quote": "the original 1980 paper, displays the N400 ... following the sentence \"He spread the warm bread with socks.\"",
+   "note": ""
+  },
+  {
+   "key": "psycho:neurolinguistics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Cerebral anesthesia for localization of speech: the contribution of W. James Gardner (Brain Lang, 1997)",
+     "url": "https://doi.org/10.1006/brln.1997.1745"
+    }
+   ],
+   "quote": "In 1949, the neurologist Juhn Wada reported ... injecting a barbiturate, sodium amytal, into the internal carotid artery",
+   "note": ""
+  },
+  {
+   "key": "psycho:neurolinguistics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Affective Prosody and Its Impact on the Neurology of Language, Depression, Memory and Emotions (MDPI)",
+     "url": "https://www.mdpi.com/2076-3425/13/11/1572"
+    },
+    {
+     "title": "A historical perspective on the neurobiology of speech and language (Frontiers in Psychology 2024)",
+     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1420133/pdf"
+    }
+   ],
+   "quote": "Wernicke predicted the existence of various aphasic syndromes ... in particular conduction aphasia",
+   "note": ""
+  },
+  {
+   "key": "psycho:l1-acquisition",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Overregularization in language acquisition (Monogr Soc Res Child Dev, 1992; PubMed)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1518508/"
+    }
+   ],
+   "quote": "resulting in overregularizations like comed, often after a period of correct performance",
+   "note": "例は'comed'。'goed'は同種の例。"
+  },
+  {
+   "key": "psycho:l1-acquisition",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Genie (feral child) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Genie_(feral_child)"
+    }
+   ],
+   "quote": "resulted in an unusually large disparity between her mastery of vocabulary and grammar.",
+   "note": "Wikipediaを使用（UCLAの原論文PDFはボット確認のため使わず）。"
+  },
+  {
+   "key": "psycho:l1-acquisition",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Newborns' cry melody is shaped by their native language (Curr Biol, 2009)",
+     "url": "https://doi.org/10.1016/j.cub.2009.09.064"
+    }
+   ],
+   "quote": "Since the babies made these cries at only between two and five days after birth",
+   "note": "日齢は資料で割れる（ScienceDailyは3〜5日）。原論文本文は未読。上昇・下降調はアブストラクトで確認。"
+  },
+  {
+   "key": "psycho:l1-acquisition",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "What Toddlers Know They Don't Know About Plurals - The American Scholar",
+     "url": "https://theamericanscholar.org/what-toddlers-know-they-dont-know-about-plurals/"
+    }
+   ],
+   "quote": "In 1958, psychologist Jean Berko Gleason developed her ingenious Wug Test",
+   "note": "対象は4〜7歳。"
+  },
+  {
+   "key": "psycho:l1-acquisition",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Cross-language speech perception (Werker & Tees 1984; 2002 reprint)",
+     "url": "https://sites.socsci.uci.edu/~lpearl/courses/readings/WerkerTees2002_FunctionalReorganization.pdf"
+    }
+   ],
+   "quote": "infants aged 6–8 months can discriminate these sounds as well as Hindi adults",
+   "note": "10〜12か月の成績は本文の表1（反り舌/歯音で到達2人、未到達8人）で確認。"
+  },
+  {
+   "key": "psycho:l2-acquisition",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Center for Advanced Research on Language Acquisition (CARLA)",
+     "url": "https://archive.carla.umn.edu/learnerlanguage/interlanguage.html"
+    },
+    {
+     "title": "Interlanguage | Research Starters | EBSCOhost",
+     "url": "https://www.ebsco.com/research-starters/language-and-linguistics/interlanguage/"
+    }
+   ],
+   "quote": "Interlanguage encompasses the influence of a learner's native language on their second language performance",
+   "note": ""
+  },
+  {
+   "key": "psycho:l2-acquisition",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Critical period effects in second language learning (Cogn Psychol, 1989)",
+     "url": "https://doi.org/10.1016/0010-0285(89)90003-0"
+    }
+   ],
+   "quote": "46 native Korean or Chinese speakers who had arrived in the United States between the ages of 3 and 39",
+   "note": ""
+  },
+  {
+   "key": "psycho:l2-acquisition",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Critical evidence: a test of the critical-period hypothesis for second-language acquisition (Psychol Sci, 2003)",
+     "url": "https://doi.org/10.1111/1467-9280.01415"
+    }
+   ],
+   "quote": "2.3 million immigrants with Spanish or Chinese language backgrounds",
+   "note": "対象はスペイン語・中国語背景の移民。文に補うとより正確。"
+  },
+  {
+   "key": "psycho:l2-acquisition",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The St. Lambert Experiment in French Immersion Revisited: Fifty Years Later – Olga Lawes Melikoff",
+     "url": "https://olgamelikoff.com/the-st-lambert-experiment-in-french-immersion-revisited-fifty-years-later/"
+    },
+    {
+     "title": "ERIC ED323801 (Ouellet)",
+     "url": "https://files.eric.ed.gov/fulltext/ED323801.pdf"
+    }
+   ],
+   "quote": "English-speaking children were taught exclusively in French",
+   "note": "幼稚園と小1がフランス語のみ、という記述で確認。開始は1965年9月。"
+  },
+  {
+   "key": "psycho:l2-acquisition",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Bridge, ACIE Newsletter (CARLA)",
+     "url": "https://archive.carla.umn.edu/immersion/acie/vol2/Bridge2.3.pdf"
+    },
+    {
+     "title": "Manipulating and Complementing Content Teaching to Maximize Second Language Learning (Swain, TESL Canada Journal 1988)",
+     "url": "https://teslcanadajournal.ca/index.php/tesl/article/download/542/373/569"
+    }
+   ],
+   "quote": "immersion learners demonstrate native-like competence in listening comprehension and reading skills, they generally fall behind",
+   "note": "1985年の原典は未読。「comprehensible output (Swain, 1985)」の記述で確認。"
+  },
+  {
+   "key": "computational:corpus",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "[bnc] About the British National Corpus",
+     "url": "https://www.natcorp.ox.ac.uk/corpus/"
+    },
+    {
+     "title": "Introducing Meta Llama 3: The most capable openly available LLM to date",
+     "url": "https://ai.meta.com/blog/meta-llama-3/"
+    }
+   ],
+   "quote": "Llama 3 is pretrained on over 15T tokens",
+   "note": "BNCは1億語。LLM側の単位は「語」ではなくトークン（15兆トークン超）。差は桁として1万倍以上で成り立つ。全LLMが数兆規模という意味ではない。"
+  },
+  {
+   "key": "computational:corpus",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Brown Corpus Manual",
+     "url": "https://listings.lib.msu.edu/public-corpora/cd421/manuals/brown/INDEX.HTM"
+    },
+    {
+     "title": "CoRD | The Brown Corpus (BROWN)",
+     "url": "https://varieng.helsinki.fi/CoRD/corpora/BROWN/"
+    }
+   ],
+   "quote": "consists of 1,014,312 words l of running text of edited English prose printed in the United States during the calendar year 1961",
+   "note": "マニュアルは500見本・各2000語以上と記載。"
+  },
+  {
+   "key": "computational:corpus",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Zipf's law - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zipf%27s_law"
+    }
+   ],
+   "quote": "accounts for nearly 7% of all word occurrences (69,971 out of slightly over 1 million)",
+   "note": "Wikipedia使用。"
+  },
+  {
+   "key": "computational:corpus",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "C01.pdf（Lancaster大学 xCBLS 教材）",
+     "url": "https://www.lancaster.ac.uk/fass/projects/corpus/ZJU/xCBLS/chapters/C01.pdf"
+    },
+    {
+     "title": "Oxford Advanced Learner's Dictionary - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Oxford_Advanced_Learner%27s_Dictionary"
+    }
+   ],
+   "quote": "only in 1987 that the Collins COBUILD English Dictionary was published as the first ‘fully corpus-based’ dictionary",
+   "note": "学習者向け辞書としてはOALD（1948年初版）が先行するため「学習者向けの最初期の辞書」は誤解を招く。1987年版が初の全面コーパス準拠という点は一致。OALDの年はWikipedia。"
+  },
+  {
+   "key": "computational:corpus",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Find out what’s in a word, or five, with the Google Books Ngram Viewer",
+     "url": "https://research.google/blog/find-out-whats-in-a-word-or-five-with-the-google-books-ngram-viewer/"
+    },
+    {
+     "title": "Oh, the humanity — Harvard Gazette",
+     "url": "https://news.harvard.edu/gazette/story/2010/12/cultural-genome/"
+    }
+   ],
+   "quote": "The Ngram Viewer lets you graph and compare phrases from these datasets over time",
+   "note": "公開記事は2010年12月16日付。"
+  },
+  {
+   "key": "computational:nlp",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "bcn6-12.pdf（Groningen大学掲載の構文解析解説）",
+     "url": "https://www.let.rug.nl/vannoord/alp/bcn6-12.pdf"
+    }
+   ],
+   "quote": "tested their parser with the sentence “Time flies like an arrow” and were rewarded with four separate readings",
+   "note": "日本語の「時蝿は矢を好む」は読みの一つの訳。"
+  },
+  {
+   "key": "computational:nlp",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "ELIZA - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/ELIZA"
+    },
+    {
+     "title": "Joseph Weizenbaum, professor emeritus of computer science, 85 | MIT News",
+     "url": "https://news.mit.edu/2008/obit-weizenbaum-0310"
+    }
+   ],
+   "quote": "developed from 1964 to 1967 ... at MIT by Joseph Weizenbaum",
+   "note": "Wikipedia使用。キーワード照合とELIZA効果はWikipedia本文。"
+  },
+  {
+   "key": "computational:nlp",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Linguistic Regularities in Continuous Space Word Representations (PDF)",
+     "url": "https://aclanthology.org/N13-1090.pdf"
+    }
+   ],
+   "quote": "“King - Man + Woman” results in a vector very close to “Queen.”",
+   "note": "「話題を集めた」は評価であり出典の対象外。"
+  },
+  {
+   "key": "computational:nlp",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "[1706.03762] Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    }
+   ],
+   "quote": "the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely",
+   "note": "「LLMの基本構造になった」は後年の事実でこの論文自体には書かれていない。"
+  },
+  {
+   "key": "computational:nlp",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Winograd Schema Challenge",
+     "url": "https://cs.nyu.edu/~davise/papers/WinogradSchemas/WS.html"
+    }
+   ],
+   "quote": "Hector Levesque (2011) proposes to assemble a set of such Winograd schemas",
+   "note": ""
+  },
+  {
+   "key": "computational:speech-processing",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Automatic speech recognition and speech variability: A review (PDF)",
+     "url": "https://www.eurecom.fr/publication/2363/download/mm-wellch-071001b.pdf"
+    },
+    {
+     "title": "An Overview of Noise-Robust Automatic Speech Recognition - Microsoft Research",
+     "url": "https://www.microsoft.com/en-us/research/publication/an-overview-of-noise-robust-automatic-speech-recognition/"
+    }
+   ],
+   "quote": "speaker, gender, speaking rate, vocal effort, regional accent, speaking style, non-stationarity",
+   "note": "スマートスピーカー固有の資料ではなく、音声認識一般の変動要因として確認。"
+  },
+  {
+   "key": "computational:speech-processing",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Audrey, Alexa, Hal, and More - CHM",
+     "url": "https://computerhistory.org/blog/audrey-alexa-hal-and-more/"
+    }
+   ],
+   "quote": "can recognize the digits zero to nine, with 90% accuracy, but only if spoken by its inventor",
+   "note": "「開発者本人の声」は精度90%の条件としての記述。"
+  },
+  {
+   "key": "computational:speech-processing",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Speech recognition（IBM Heritage）",
+     "url": "https://www.ibm.com/history/voice-recognition"
+    }
+   ],
+   "quote": "understanding the numbers zero through nine and six command words",
+   "note": "発表自体は1961年で、1962年シアトル万博にも出展。"
+  },
+  {
+   "key": "computational:speech-processing",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Voder",
+     "url": "https://ccrma.stanford.edu/%7Ejos/sasp/Voder.html"
+    }
+   ],
+   "quote": "The Voder was manually operated by trained technicians. ... Pitch was controlled by a foot pedal",
+   "note": "出典は「1939 World's Fair」で開催地の明記はない（ベル研究所の開発は明記）。「ten fingers」と追加キーで操作。"
+  },
+  {
+   "key": "computational:speech-processing",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Enter the Dragon | MIT Technology Review",
+     "url": "https://www.technologyreview.com/1998/09/01/236899/enter-the-dragon/"
+    }
+   ],
+   "quote": "When the company first shipped NaturallySpeaking in June 1997",
+   "note": ""
+  },
+  {
+   "key": "computational:mt",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "\"The whisky was invisible\", or Persistent myths of MT (John Hutchins)",
+     "url": "https://aclanthology.org/www.mt-archive.info/90/MTNI-1995-Hutchins.pdf"
+    }
+   ],
+   "quote": "\"The spirit is willing, but the flesh is weak\" ... \"The whisky is strong, but the meat is rotten\"",
+   "note": "逸話の存在は確認。ただしHutchinsは神話（実話の裏づけなし）としており、訳文もウォッカ版など異形がある。"
+  },
+  {
+   "key": "computational:mt",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Georgetown-IBM experiment demonstrated in January 1954 (W. John Hutchins)",
+     "url": "https://aclanthology.org/www.mt-archive.info/00/AMTA-2004-Hutchins.pdf"
+    },
+    {
+     "title": "MT News International 1994（Hutchins）",
+     "url": "https://aclanthology.org/www.mt-archive.info/90/MTNI-1994-Hutchins.pdf"
+    }
+   ],
+   "quote": "a small-scale experiment of just 250 words and six ‘grammar’ rules",
+   "note": ""
+  },
+  {
+   "key": "computational:mt",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "ALPAC: the (in)famous report (John Hutchins)",
+     "url": "https://aclanthology.org/www.mt-archive.info/90/MTNI-1996-Hutchins.pdf"
+    }
+   ],
+   "quote": "Its effect was to bring to an end the substantial funding of MT research in the United States",
+   "note": "遅く高いという評価は、後編集つき訳が人手より少し長くかかり高価、という本文記述で確認。"
+  },
+  {
+   "key": "computational:mt",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Translation（Warren Weaver, 1949 覚書）",
+     "url": "https://aclanthology.org/www.mt-archive.info/Weaver-1949.pdf"
+    },
+    {
+     "title": "WARREN WEAVER MEMORANDUM, JULY 1949 (W. John Hutchins)",
+     "url": "https://open.unive.it/hitrade/books/HutchinsWarren.pdf"
+    }
+   ],
+   "quote": "This is really written in English, but it has been coded in some strange symbols.",
+   "note": ""
+  },
+  {
+   "key": "computational:mt",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "A Neural Network for Machine Translation, at Production Scale",
+     "url": "https://research.google/blog/a-neural-network-for-machine-translation-at-production-scale/"
+    },
+    {
+     "title": "Found in translation: More accurate, fluent sentences in Google Translate",
+     "url": "https://blog.google/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+    }
+   ],
+   "quote": "Ten years ago, we announced the launch of Google Translate, together with the use of Phrase-Based Machine Translation",
+   "note": ""
+  },
+  {
+   "key": "computational:ir",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Good times with inbound links | Google Search Central Blog",
+     "url": "https://developers.google.com/search/blog/2008/10/good-times-with-inbound-links"
+    },
+    {
+     "title": "A Guide to Google Search Ranking Systems",
+     "url": "https://developers.google.com/search/docs/ranking/ranking-systems-guide"
+    }
+   ],
+   "quote": "over 200 signals (including the analysis of the site's content and inbound links",
+   "note": "「数百」は2008年の「200超」が根拠。現行ガイドは数を示さず「many factors and signals」。"
+  },
+  {
+   "key": "computational:ir",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "REF Case study search（City University London）",
+     "url": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=44357"
+    },
+    {
+     "title": "Okapi at TREC-3 (PDF)",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/okapi_trec3.pdf"
+    }
+   ],
+   "quote": "BM for `Best Match', 25 for the function number in software",
+   "note": ""
+  },
+  {
+   "key": "computational:ir",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "PageRank - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/PageRank"
+    }
+   ],
+   "quote": "It is named after both the term \"web page\" and co-founder Larry Page",
+   "note": "Wikipedia使用。"
+  },
+  {
+   "key": "computational:ir",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Automatic Creation of Literature Abstracts (H. P. Luhn)",
+     "url": "https://courses.ischool.berkeley.edu/i256/f06/papers/luhn58.pdf"
+    }
+   ],
+   "quote": "Statistical information derived from word frequency and distribution is used by the machine",
+   "note": "IBM Journal 1958年4月号。"
+  },
+  {
+   "key": "computational:ir",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "TREC-1 Preface",
+     "url": "https://trec.nist.gov/pubs/trec1/preface.txt"
+    },
+    {
+     "title": "About TREC",
+     "url": "https://trec.nist.gov/about.html"
+    }
+   ],
+   "quote": "co-sponsored by the National Institute of Standards and Technology (NI~ and the Defense Advanced Research Projects Agency (DARPA)",
+   "note": "quoteの'NI~'は原文テキストの文字化け（NIST）。"
+  },
+  {
+   "key": "computational:llm",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Q&A: UW researcher discusses just how much energy ChatGPT uses | UW News",
+     "url": "https://www.washington.edu/news/2023/07/27/how-much-energy-does-chatgpt-use/"
+    },
+    {
+     "title": "Introducing Llama 3.1: Our most capable models to date",
+     "url": "https://ai.meta.com/blog/meta-llama-3-1/"
+    }
+   ],
+   "quote": "roughly equivalent to the yearly electricity consumption of over 1,000 U.S. households",
+   "note": "出典は「米国1000世帯超の年間使用量」（最大10GWhの推計）。原文の「数千軒分」は期間がなく、数も出典より大きい。GPT-3には約120世帯分とする別推計もある（検索結果で見ただけで未確認）。パラメータ数千億は405Bで確認。"
+  },
+  {
+   "key": "computational:llm",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "[1706.03762] Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    }
+   ],
+   "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task",
+   "note": "著者8人（筆頭＋他7人）。"
+  },
+  {
+   "key": "computational:llm",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "[2005.14165] Language Models are Few-Shot Learners",
+     "url": "https://arxiv.org/abs/2005.14165"
+    }
+   ],
+   "quote": "175 billion parameters, 10x more than any previous non-sparse language model",
+   "note": "「流れを決定づけた」は評価で出典の対象外。"
+  },
+  {
+   "key": "computational:llm",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers (PDF)",
+     "url": "https://arxiv.org/pdf/1810.04805"
+    }
+   ],
+   "quote": "BERTBASE contains 110M parameters and BERTLARGE contains 340M parameters",
+   "note": ""
+  },
+  {
+   "key": "computational:llm",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Training Compute-Optimal Large Language Models (PDF)",
+     "url": "https://arxiv.org/pdf/2203.15556"
+    }
+   ],
+   "quote": "a more compute-optimal 70B model, called Chinchilla, on 1.4 trillion tokens",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:ontology",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "What is SNOMED CT | SNOMED International",
+     "url": "https://www.snomed.org/what-is-snomed-ct"
+    }
+   ],
+   "quote": "the SNOMED CT International Edition includes more than 360,000 concepts.",
+   "note": "現行値は36万超。「35万以上」は誤りではないが、更新するなら36万以上。"
+  },
+  {
+   "key": "computational:knowledge-rep:ontology",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Remembering Doug Lenat (1950–2023) and His Quest to Capture the World with Logic—Stephen Wolfram Writings",
+     "url": "https://writings.stephenwolfram.com/2023/09/remembering-doug-lenat-1950-2023-and-his-quest-to-capture-the-world-with-logic/"
+    },
+    {
+     "title": "Cyc - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cyc"
+    }
+   ],
+   "quote": "In 1984 Doug’s project—now named CYC—became a flagship part of MCC ... in Austin, TX",
+   "note": "Wikipedia を併用（開始は1984年7月）。"
+  },
+  {
+   "key": "computational:knowledge-rep:ontology",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Microelectronics and Computer Technology Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Microelectronics_and_Computer_Technology_Corporation"
+    },
+    {
+     "title": "Remembering Doug Lenat (1950–2023) and His Quest to Capture the World with Logic—Stephen Wolfram Writings",
+     "url": "https://writings.stephenwolfram.com/2023/09/remembering-doug-lenat-1950-2023-and-his-quest-to-capture-the-world-with-logic/"
+    }
+   ],
+   "quote": "several major computer and semiconductor manufacturers in the United States banded together and founded MCC",
+   "note": "Wikipedia を使用。Wolfram は「産学官」ではなく industry-government consortium と表現。Britannica と TSHA はボット確認のため不使用。"
+  },
+  {
+   "key": "computational:knowledge-rep:ontology",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Gene Ontology: tool for the unification of biology | Nature Genetics",
+     "url": "https://www.nature.com/articles/ng0500_25"
+    }
+   ],
+   "quote": "biological process, molecular function and cellular component.",
+   "note": "2000年5月刊。公開されている冒頭部分で確認。"
+  },
+  {
+   "key": "computational:knowledge-rep:ontology",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "History of Ontology from Suárez to Kant (1597-1781)",
+     "url": "https://www.ontology.co/history.htm"
+    }
+   ],
+   "quote": "\"Ontologia\" is used synonymously with \"Metaphysica\".",
+   "note": "ontology.co は研究者個人運営の専門サイト（学術機関ではない）。"
+  },
+  {
+   "key": "computational:knowledge-rep:knowledge-graph",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "How Google's Knowledge Graph works - Knowledge Panel Help",
+     "url": "https://support.google.com/knowledgepanel/answer/9787176"
+    }
+   ],
+   "quote": "Knowledge Panels are created automatically ... when there is enough information available on the open web.",
+   "note": "パネルの情報は知識グラフ由来であることも同ページで確認。"
+  },
+  {
+   "key": "computational:knowledge-rep:knowledge-graph",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introducing the Knowledge Graph: things, not strings",
+     "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/"
+    }
+   ],
+   "quote": "more than 500 million objects, as well as more than 3.5 billion facts about and relationships",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:knowledge-graph",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introducing the Knowledge Graph: things, not strings",
+     "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/"
+    }
+   ],
+   "quote": "rooted in public sources such as Freebase, Wikipedia and the CIA World Factbook. It’s also augmented at a much larger scale",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:knowledge-graph",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Projekt Wikidata",
+     "url": "https://www.wikimedia.de/projekte/wikidata/"
+    },
+    {
+     "title": "Wikidata:Introduction - Wikidata",
+     "url": "https://www.wikidata.org/wiki/Wikidata:Introduction"
+    }
+   ],
+   "quote": "Das 2012 von Wikimedia Deutschland gestartete mehrsprachige Projekt",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:knowledge-graph",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "DBpedia: A Nucleus for a Web of Open Data (PDF)",
+     "url": "https://www.cis.upenn.edu/~zives/research/dbpedia.pdf"
+    },
+    {
+     "title": "About DBpedia - DBpedia Association",
+     "url": "https://www.dbpedia.org/about/"
+    }
+   ],
+   "quote": "The project was started in 2007 by Sören Auer and Jens Lehmann ... and Christian Bizer",
+   "note": "論文（ISWC 2007）の infobox 抽出と Linked Data 公開を PDF 本文で確認。"
+  },
+  {
+   "key": "computational:knowledge-rep:rdf",
+   "slot": "m",
+   "status": "unverified",
+   "src": [],
+   "quote": "",
+   "note": "「文法から直接着想を得た」という由来を述べる出典が見つからない（W3C の /TR/ は robots.txt で不可）。由来の部分を落とす案を fix に記載。"
+  },
+  {
+   "key": "computational:knowledge-rep:rdf",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "W3C Issues Recommendation for Resource Description Framework (RDF)",
+     "url": "https://www.w3.org/press-releases/1999/rdf/"
+    },
+    {
+     "title": "World Wide Web Consortium Issues RDF and OWL Recommendations",
+     "url": "https://www.w3.org/press-releases/2004/sws/"
+    }
+   ],
+   "quote": "24 February 1999 ... releases the Resource Description Framework (RDF) Model and Syntax specification as a W3C Recommendation",
+   "note": "2004年分は2004年2月10日の発表。"
+  },
+  {
+   "key": "computational:knowledge-rep:rdf",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "RDF - Semantic Web Standards",
+     "url": "https://www.w3.org/RDF/"
+    }
+   ],
+   "quote": "RDF extends the linking structure of the Web to use URIs to name the relationship between things as well as the two ends",
+   "note": "「別組織のデータを結びつけやすい」は同ページのデータ統合・共有の記述による。"
+  },
+  {
+   "key": "computational:knowledge-rep:rdf",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "RDF 1.1 is a W3C Recommendation",
+     "url": "https://www.w3.org/news/2014/rdf-1-1-is-a-w3c-recommendation/"
+    },
+    {
+     "title": "W3C Recommendation RDF 1.1 from Guus Schreiber on 2014-02-25",
+     "url": "https://lists.w3.org/Archives/Public/semantic-web/2014Feb/0186.html"
+    }
+   ],
+   "quote": "Published: 25 February 2014 The RDF Working Group has published today a set of eight ... Recommendations",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:rdf",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "DCMI: DCMI History",
+     "url": "https://www.dublincore.org/about/history/"
+    },
+    {
+     "title": "Dublin Core - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dublin_Core"
+    }
+   ],
+   "quote": "a joint workshop to discuss metadata semantics in Dublin, Ohio, March 1995.",
+   "note": "名前の由来を明言した文はなく、開催地と名称の対応で確認。"
+  },
+  {
+   "key": "computational:knowledge-rep:owl",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "World Wide Web Consortium Issues Web Ontology Language Candidate Recommendations",
+     "url": "https://www.w3.org/press-releases/2003/owl/"
+    }
+   ],
+   "quote": "the Working Group disliked the acronym \"WOL.\" We decided to call it OWL.",
+   "note": "公式FAQの理由は「WOLを嫌った」こと（後付けで『くまのプーさん』のOwlを引用）。「覚えやすくするため」とは書かれていない。"
+  },
+  {
+   "key": "computational:knowledge-rep:owl",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "World Wide Web Consortium Issues RDF and OWL Recommendations",
+     "url": "https://www.w3.org/press-releases/2004/sws/"
+    },
+    {
+     "title": "W3C Standard Facilitates Information Management and Integration",
+     "url": "https://www.w3.org/press-releases/2009/owl2/"
+    }
+   ],
+   "quote": "Published: 27 October 2009 OWL 2 Connects the Web of Knowledge with the Web of Data",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:owl",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "World Wide Web Consortium Issues RDF and OWL Recommendations",
+     "url": "https://www.w3.org/press-releases/2004/sws/"
+    },
+    {
+     "title": "Web Ontology Language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Web_Ontology_Language"
+    }
+   ],
+   "quote": "OWL builds on RDF and RDF Schema and adds more vocabulary",
+   "note": "RDF/XML が規範の交換構文である点は Wikipedia で確認（W3C /TR/ は robots.txt で不可）。"
+  },
+  {
+   "key": "computational:knowledge-rep:owl",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "OWL 2 Web Ontology Language Profiles (W3C Editor's Draft)",
+     "url": "https://www.w3.org/2007/OWL/draft/owl2-profiles/all.pdf"
+    },
+    {
+     "title": "Web Ontology Language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Web_Ontology_Language"
+    }
+   ],
+   "quote": "This document does not list OWL Lite ... all OWL Lite ontologies are OWL 2 ontologies",
+   "note": "勧告本体ではなく2012年の編集者草案で確認。Lite は禁止されたのではなく区分として定義されなくなった。3種（Lite/DL/Full）は Wikipedia。"
+  },
+  {
+   "key": "computational:knowledge-rep:owl",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "World Wide Web Consortium Issues Web Ontology Language Candidate Recommendations",
+     "url": "https://www.w3.org/press-releases/2003/owl/"
+    },
+    {
+     "title": "World Wide Web Consortium Issues RDF and OWL Recommendations",
+     "url": "https://www.w3.org/press-releases/2004/sws/"
+    }
+   ],
+   "quote": "released a new version of this language which merges DAML with the OIL.",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:semantic-web",
+   "slot": "m",
+   "status": "unverified",
+   "src": [],
+   "quote": "By Tim Berners-Lee, James Hendler and Ora Lassila",
+   "note": "2001年5月号の記事で3人の共著。「論文」は厳密には雑誌記事。"
+  },
+  {
+   "key": "computational:knowledge-rep:semantic-web",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introducing Schema.org: Bing, Google and Yahoo Unite to Build the...",
+     "url": "https://blogs.bing.com/search/2011/6/Introducing-Schema-org-Bing,-Google-and-Yahoo-Uni/"
+    },
+    {
+     "title": "November 2011 – Schema.org • Blog",
+     "url": "https://blog.schema.org/2011/11/"
+    }
+   ],
+   "quote": "Yandex has announced its support for schema.org.",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:semantic-web",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "FAQ - schema.org",
+     "url": "https://schema.org/docs/faq.html"
+    }
+   ],
+   "quote": "Creating a schema supported by all the major search engines makes it easier for webmasters to add markup",
+   "note": "乱立を避ける目的だったのは共通の語彙を作ること。3書式への対応は後から広がった（当初は Microdata 中心）。元の文は3書式がその目的だったように読める。"
+  },
+  {
+   "key": "computational:knowledge-rep:semantic-web",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Wikidata - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wikidata"
+    },
+    {
+     "title": "Projekt Wikidata",
+     "url": "https://www.wikimedia.de/projekte/wikidata/"
+    }
+   ],
+   "quote": "Wikidata was launched on 29 October 2012",
+   "note": "日付とSPARQLは Wikipedia で確認。"
+  },
+  {
+   "key": "computational:knowledge-rep:semantic-web",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introducing the Knowledge Graph: things, not strings",
+     "url": "https://blog.google/products-and-platforms/products/search/introducing-knowledge-graph-things-not/"
+    }
+   ],
+   "quote": "we can summarize relevant content around that topic, including key facts",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:reasoning",
+   "slot": "m",
+   "status": "unverified",
+   "src": [],
+   "quote": "",
+   "note": "「数百万ルールをミリ秒」「人間なら何日も」を裏づける出典がない。性能はエンジン・論理の種類・問いに強く依存する。数を外す案を fix に記載。"
+  },
+  {
+   "key": "computational:knowledge-rep:reasoning",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Kowalski, The Early Years of Logic Programming (PDF)",
+     "url": "https://www.doc.ic.ac.uk/~rak/papers/the%20early%20years.pdf"
+    },
+    {
+     "title": "Prolog and Logic Programming Historical Sources Archive",
+     "url": "https://softwarepreservation.computerhistory.org/prolog/"
+    }
+   ],
+   "quote": "developed by Alain Colmerauer and Phillipe Roussel in the summer of 1972.",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:reasoning",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Kowalski, The Early Years of Logic Programming (PDF)",
+     "url": "https://www.doc.ic.ac.uk/~rak/papers/the%20early%20years.pdf"
+    }
+   ],
+   "quote": "The name was suggested by Roussel’s wife, Jacqueline, as an abbreviation for programmation en logique.",
+   "note": ""
+  },
+  {
+   "key": "computational:knowledge-rep:reasoning",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Logic Theorist - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Logic_Theorist"
+    },
+    {
+     "title": "History of Information",
+     "url": "https://www.historyofinformation.com/detail.php?id=742"
+    }
+   ],
+   "quote": "Logic Theorist proved 38 of the first 52 theorems in chapter two",
+   "note": "Wikipedia を使用。arXiv 2603.13514 は、38という結果は1957年の実行に由来するとする。「1956年の（プログラム）」としては成り立つが、厳密には年に注意。"
+  },
+  {
+   "key": "computational:knowledge-rep:reasoning",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Aristotle's syllogisms (mediaeval syllogisms, University of Edinburgh, Informatics 1A, PDF)",
+     "url": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/inf1a/2023/mediaeval-syllogisms.pdf"
+    },
+    {
+     "title": "Medieval Theories of the Syllogism (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/medieval-syllogism/"
+    }
+   ],
+   "quote": "The first three vowels tell you the proposition forms.",
+   "note": ""
+  },
+  {
+   "key": "applied:language-education",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The CEFR Companion Volume: Opportunities and challenges for language assessment",
+     "url": "https://dislaw-journal.uibk.ac.at/ds/en/article/download/63/59/105"
+    },
+    {
+     "title": "UvA DARE | The Common European Framework of Reference for Languages: A challenge for applied linguistics",
+     "url": "https://dare.uva.nl/id/33e68c25-a872-48c0-bbc0-1459b8e7dea0"
+    }
+   ],
+   "quote": "“is not intended to imply native speaker or near native speaker competence” (Council of Europe, 2001, 36)",
+   "note": "CEFR本文は C2 を「ネイティブ並み」と位置づけていない(引用は論文内のCEFR 2001の孫引き。coe.int は拒否ページのため原典は開いていない)。「多くのネイティブがC2の学術文章に苦労する」は裏づけが取れないため直し案から外した。"
+  },
+  {
+   "key": "applied:language-education",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Audiolingual Method (Chapter 4) - Approaches and Methods in Language Teaching",
+     "url": "https://www.cambridge.org/core/books/abs/approaches-and-methods-in-language-teaching/audiolingual-method/1E2D43287D205943AA618B7DCCD22C7A"
+    }
+   ],
+   "quote": "the Army Specialized Training Program (ASTP) was established in 1942.",
+   "note": "章の公開要約部分で確認。集中的な会話訓練とオーディオリンガル法への系譜も同章の扱う内容。"
+  },
+  {
+   "key": "applied:language-education",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "BERLITZ, Maximilian Delphinus | Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/berlitz-maximilian-delphinus"
+    },
+    {
+     "title": "Berlitz Story: Immersive Language Learning School | Berlitz US",
+     "url": "https://www.berlitz.com/about/our-story"
+    }
+   ],
+   "quote": "opened a language school in Providence, Rhode Island (1878)",
+   "note": "同事典は、ベルリッツ法を直接法と呼ぶことが多いが改革運動の直接法とは異なる点がある、とも述べる。"
+  },
+  {
+   "key": "applied:language-education",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Common European Framework of Reference for Languages: Learning, teaching, assessment (frontmatter)",
+     "url": "https://assets.cambridge.org/97805218/03137/frontmatter/9780521803137_frontmatter.pdf"
+    },
+    {
+     "title": "Document summary | Legislative Observatory | European Parliament",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=54283"
+    }
+   ],
+   "quote": "2001 was designated the European Year of Languages 2001 by the European Union and the Council of Europe",
+   "note": "刊行年は奥付の First published 2001。"
+  },
+  {
+   "key": "applied:language-education",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "TOEFL iBT Research Insight, Series 1, Volume 6: TOEFL Program History",
+     "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-insight-s1v6.pdf"
+    }
+   ],
+   "quote": "Since its inception in 1964, the TOEFL test has evolved ... in 2005, to an internet-based test.",
+   "note": ""
+  },
+  {
+   "key": "applied:translation",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Bible translations - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bible_translations"
+    },
+    {
+     "title": "EN Translation Statistics Report 2025 (United Bible Societies)",
+     "url": "https://www.die-bibel.ch/wp-content/uploads/2026/05/EN-Translation-Statistics-Report-2025.pdf"
+    }
+   ],
+   "quote": "The Bible is the most translated book in the world",
+   "note": "「最も多い」の出典はWikipedia。同ページの表では2026年9月時点で一部以上の翻訳が4,170言語なので「2000以上」は誤りではないが控えめ(更新するなら「4000以上の言語に少なくとも一部が翻訳」)。"
+  },
+  {
+   "key": "applied:translation",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "International Translation Day | United Nations",
+     "url": "https://www.un.org/en/observances/international-translation-day"
+    }
+   ],
+   "quote": "on 24 May 2017, the General Assembly adopted resolution 71/288 ... declared 30 September as International Translation Day",
+   "note": ""
+  },
+  {
+   "key": "applied:translation",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Science history: Rosetta stone is deciphered, opening a window into ancient Egyptian civilization — Sept. 27, 1822 | Live Science",
+     "url": "https://www.livescience.com/archaeology/science-history-rosetta-stone-is-deciphered-opening-a-window-into-ancient-egyptian-civilization-sept-27-1822"
+    }
+   ],
+   "quote": "inscribed in Greek, hieroglyphics and demotic",
+   "note": "3つは文字(言語はギリシャ語とエジプト語の2つ)。「3種類の文字」は妥当。"
+  },
+  {
+   "key": "applied:translation",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Georgetown–IBM experiment - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment"
+    },
+    {
+     "title": "The Georgetown-IBM experiment demonstrated in January 1954 (W. John Hutchins)",
+     "url": "https://aclanthology.org/www.mt-archive.info/00/AMTA-2004-Hutchins.pdf"
+    }
+   ],
+   "quote": "completely automatic translation of more than sixty Russian sentences into English",
+   "note": "文の数はWikipediaで確認。Hutchins論文は公開実演(1954年1月、ニューヨーク)の確認。"
+  },
+  {
+   "key": "applied:translation",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "20 fun facts to celebrate Google Translate turning 20",
+     "url": "https://blog.google/products-and-platforms/products/translate/fun-facts-google-translate-20-years/"
+    },
+    {
+     "title": "Found in translation: More accurate, fluent sentences in Google Translate",
+     "url": "https://blog.google/products-and-platforms/products/translate/found-translation-more-accurate-fluent-sentences-google-translate/"
+    }
+   ],
+   "quote": "Neural Machine Translation into action with a total of eight language pairs",
+   "note": ""
+  },
+  {
+   "key": "applied:interpretation",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Boothmates forever? – On teamwork in a simultaneous interpreting booth",
+     "url": "https://repozytorium.amu.edu.pl/server/api/core/bitstreams/48bb136b-1eb0-4657-b793-5912c0395f16/content"
+    },
+    {
+     "title": "Will I have the same ASL Interpreter for all of my classes? | Disabled Students' Program",
+     "url": "https://dsp.berkeley.edu/faq/american-sign-language-asl-faqs-students/will-i-have-same-asl-interpreter-all-my-classes"
+    }
+   ],
+   "quote": "two interpreters working in a booth and taking turns every 30 minutes or so",
+   "note": "会議通訳は約30分、15〜20分は大学の手話通訳の例。「15〜30分」の範囲として可。AIIC本文は未確認。"
+  },
+  {
+   "key": "applied:interpretation",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Simultaneous Interpretation at Nuremberg | American Experience | PBS",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/nuremberg-interpretation/"
+    }
+   ],
+   "quote": "its successful use there in 1945 gave the method new importance.",
+   "note": "以前にも国際連盟などで使われた例はある(同ページ)。項目の「最初期の例」は許容範囲。1946年に国連総会が試行。"
+  },
+  {
+   "key": "applied:interpretation",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "L’histoire de l’Association internationale des interprètes de conférence (AIIC)",
+     "url": "https://open.unive.it/hitrade/books/KeiserAIIC.pdf"
+    },
+    {
+     "title": "FIT through history – International Federation of Translators",
+     "url": "https://en.fit-ift.org/history/"
+    }
+   ],
+   "quote": "1953 Creation of the Fédération internationale des traducteurs – International Federation of Translators (FIT) in Paris",
+   "note": "AIICの設立総会は1953年11月11日(1件目、仏語)。"
+  },
+  {
+   "key": "applied:interpretation",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Avalon Project : The Versailles Treaty June 28, 1919",
+     "url": "https://avalon.law.yale.edu/imt/partxv.asp"
+    },
+    {
+     "title": "The Treaty of Versailles - The National Archives",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-treaty-of-versailles/"
+    }
+   ],
+   "quote": "THE PRESENT TREATY, of which the French and English texts are both authentic, shall be ratified.",
+   "note": "両正文は確認。「外交がフランス語一色でなくなった例」という評価はこれらのページには書かれていない(一般的な解釈)。"
+  },
+  {
+   "key": "applied:interpretation",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "What are the official languages of the United Nations? - Ask DAG!",
+     "url": "https://ask.un.org/faq/14463"
+    }
+   ],
+   "quote": "On 18 December 1973, General Assembly resolution 3190 (XXVIII) decided to include Arabic as an official language and a working language",
+   "note": ""
+  },
+  {
+   "key": "applied:lexicography",
+   "slot": "m",
+   "status": "unverified",
+   "src": [],
+   "quote": "when, after 71 years of preparation, the complete work appeared in 1928",
+   "note": "約70年は確認(当初予定は10年・4巻とも記載)。「編纂方針が大きく変化した」を裏づける本文は開けなかった(Oxford Hertfordの OED史サイトは接続失敗)。直すなら下の案。"
+  },
+  {
+   "key": "applied:lexicography",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Johnson’s Dictionary and “the Lexicons of Ancient Tongues”",
+     "url": "https://oajournals.fupress.net/index.php/bsfm-lea/article/download/15825/14426/38424"
+    }
+   ],
+   "quote": "forty times forty is sixteen hundred. As three to sixteen hundred, so is the proportion of an Englishman to a Frenchman.",
+   "note": "冗談は完成前の見込み(3年)についての発言で、実際は8年余り。「と伝わる」の範囲では可。"
+  },
+  {
+   "key": "applied:lexicography",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Resource Record (Cambridge Language Centre)",
+     "url": "https://www.langcen.cam.ac.uk/resources/lange/data/en_630.html"
+    },
+    {
+     "title": "COBUILD | Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cobuild"
+    }
+   ],
+   "quote": "Sinclair, John (editor in chief) (1987) ... based on specially commissioned language research by the University of Birmingham",
+   "note": ""
+  },
+  {
+   "key": "applied:lexicography",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "#EYACrime - OUP Archives",
+     "url": "https://archives.oup.com/eyacrime/"
+    },
+    {
+     "title": "Doctor and dictionary - Hektoen International",
+     "url": "https://hekint.org/2017/02/01/doctor-and-dictionary/"
+    }
+   ],
+   "quote": "Over the course of his work on the Dictionary he contributed tens of thousands of quotations.",
+   "note": "収容先はブロードムア。元軍医は2件目の retired army surgeon で確認。"
+  },
+  {
+   "key": "applied:lexicography",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Monolingual learner's dictionary - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Monolingual_learner%27s_dictionary"
+    },
+    {
+     "title": "A.S. Hornby biography (Warwick ELT Archive)",
+     "url": "https://warwick.ac.uk/fac/soc/al/research/collections/elt_archive/halloffame/hornby/life/"
+    },
+    {
+     "title": "Cowie, Phraseology: the Hornby legacy (Euralex 2004)",
+     "url": "https://www.euralex.org/elx_proceedings/Euralex2004/004_2004_V1_Anthony%20COWIE_University%20of%20Leeds%20Phraseology_the%20Hornby%20legacy.pdf"
+    }
+   ],
+   "quote": "The first English MLD, published in 1935, was the New Method English Dictionary by Michael West and James Endicott",
+   "note": "最初の学習者用英英辞典は通常1935年のWest & Endicott(出典はWikipedia)。1942年東京刊と1948年OUP刊はWarwick・Euralexで確認。"
+  },
+  {
+   "key": "applied:language-testing",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "IELTS | News and Insights - IELTS continues to lead, support, and…",
+     "url": "https://ielts.org/news-and-insights/ielts-trusted-by-millions-in-2023"
+    },
+    {
+     "title": "IELTS | Trust IELTS: fair and reliable English testing",
+     "url": "https://www.ielts.org/take-a-test/preparation-resources/trust-ielts"
+    }
+   ],
+   "quote": "More than 4 million tests were taken around the world.",
+   "note": "IELTSは2023年に400万件超、試験官は訓練と監督を受ける。TOEFL単独の年間受験者数と「多大なコスト」は数値の出典なし。"
+  },
+  {
+   "key": "applied:language-testing",
+   "slot": "x0",
+   "status": "unverified",
+   "src": [],
+   "quote": "同年8月、文部省後援のもとに第1回実用英語技能検定（1級・2級・3級）を全国47都市で実施",
+   "note": "1963年・1〜3級は確認。当初の各級が大学・高校・中学程度だったことは出典で確認できず(現行の級の目安としてはWikipediaにある)。直すなら下の案。"
+  },
+  {
+   "key": "applied:language-testing",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Test of English as a Foreign Language - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/TOEFL"
+    },
+    {
+     "title": "TOEFL iBT Research Insight, Series 1, Volume 6: TOEFL Program History",
+     "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-insight-s1v6.pdf"
+    }
+   ],
+   "quote": "English language proficiency for non-native speakers wishing to study at U.S. universities",
+   "note": "対象者の部分はWikipedia、1964年はETS資料。"
+  },
+  {
+   "key": "applied:language-testing",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "History｜About IIBC｜IIBC Official English Site｜IIBC",
+     "url": "https://www.iibc-global.org/english/iibc/history.html"
+    }
+   ],
+   "quote": "Yasuo Kitaoka commissioned ETS (Educational Testing Service) in the United States to develop the TOEIC Test.",
+   "note": "1979年12月に札幌・東京・名古屋・大阪・福岡で第1回(2,773人)。"
+  },
+  {
+   "key": "applied:language-testing",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "110 years of Cambridge English exams | Cambridge University Press & Assessment",
+     "url": "https://www.cambridge.org/news-and-insights/110-years-of-cambridge-english-exams"
+    }
+   ],
+   "quote": "In June 1913, three candidates in the UK took the first ever 'C2 Proficiency' English exam",
+   "note": ""
+  },
+  {
+   "key": "applied:forensic-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Computerized Analysis Helps Researchers Define Shakespeare's Work Using 'Literary Fingerprint' — History News Network",
+     "url": "https://www.hnn.us/article/computerized-analysis-helps-researchers-define-sha"
+    },
+    {
+     "title": "Penn Engineers’ Network Analysis Uncovers New Evidence of Collaboration in Shakespeare’s Plays | Penn Engineering",
+     "url": "https://www.engineering.upenn.edu/stories/penn-engineers-network-analysis-uncovers-new-evidence-of-collaboration-in-shakespeare-s-plays-3a3858804454/"
+    }
+   ],
+   "quote": "using computerized analysis of the writing of William Shakespeare to dispel lingering doubts about his authorship of many works",
+   "note": ""
+  },
+  {
+   "key": "applied:forensic-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introduction to special issue on forensic linguistics: European perspectives (Cambridge)",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1937E0201CB5C49BACFE15AE282B61E/S0332586518000112a.pdf/introduction-to-special-issue-on-forensic-linguistics-european-perspectives.pdf"
+    }
+   ],
+   "quote": "the first use of the term ‘forensic linguistics’ is attributed to the Swedish linguist Jan Svartvik",
+   "note": "出典の表現は「最初の使用とされる」。"
+  },
+  {
+   "key": "applied:forensic-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Unabomber manifesto published | September 19, 1995 | HISTORY",
+     "url": "https://www.history.com/this-day-in-history/september-19/unabomber-manifesto-published"
+    }
+   ],
+   "quote": "David Kaczynski linked the writing style to that of his older brother Ted",
+   "note": "逮捕は1996年4月3日。紙面に刷ったのは実際にはワシントン・ポストで費用を両紙が分担(検索結果での情報、本文未確認)。出典は両紙が掲載としている。"
+  },
+  {
+   "key": "applied:forensic-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Language Log » Rowling and \"Galbraith\": an authorial analysis",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=5315"
+    }
+   ],
+   "quote": "Less than a day later, Rowling confirmed through a spokesman that she had indeed written the novel",
+   "note": ""
+  },
+  {
+   "key": "applied:forensic-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Ernesto A. MIRANDA, Petitioner, v. STATE OF ARIZONA. | LII",
+     "url": "https://www.law.cornell.edu/supremecourt/text/384/436"
+    }
+   ],
+   "quote": "the person must be warned that he has a right to remain silent",
+   "note": "判決日 Decided June 13, 1966 も同ページ。"
+  },
+  {
+   "key": "applied:medical-business-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Eliciting the Patient’s Agenda- Secondary Analysis of Recorded Clinical Encounters - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6318197/"
+    }
+   ],
+   "quote": "the clinician interrupted the patient after a median of 11 seconds",
+   "note": "研究が測ったのは医師の説明時間ではなく、患者が遮られるまでの時間。enはほぼ一致(遮ったのは聞き出した診察の67%)。"
+  },
+  {
+   "key": "applied:medical-business-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Public Law 111–274 (Plain Writing Act of 2010)",
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-111publ274/pdf/PLAW-111publ274.pdf"
+    }
+   ],
+   "quote": "This Act may be cited as the ‘‘Plain Writing Act of 2010’’.",
+   "note": "冒頭に PUBLIC LAW 111–274—OCT. 13, 2010。"
+  },
+  {
+   "key": "applied:medical-business-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "「病院の言葉」を分かりやすくする提案（最終報告 PDF）",
+     "url": "https://www2.ninjal.ac.jp/byoin/pdf/byoin_teian200903.pdf"
+    }
+   ],
+   "quote": "「病院の言葉」を分かりやすくする提案 平成２１年３月 国立国語研究所「病院の言葉」委員会",
+   "note": "重篤・予後は類型Aの「日常語で言い換える」語。"
+  },
+  {
+   "key": "applied:medical-business-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Martin Salgo and the Dawn of Patient Autonomy - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12727246/"
+    },
+    {
+     "title": "Recovering the History of Informed Consent for Data Science and Internet Industry Research Ethics",
+     "url": "https://arxiv.org/pdf/1609.03266"
+    }
+   ],
+   "quote": "most famously gave rise to the medicolegal term of art informed consent",
+   "note": "「とされる」の範囲で一致。"
+  },
+  {
+   "key": "applied:medical-business-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "法律第百二十五号（平九・一二・一七） 医療法の一部を改正する法律（衆議院）",
+     "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/14119971217125.htm"
+    }
+   ],
+   "quote": "医療を提供するに当たり、適切な説明を行い、医療を受ける者の理解を得るよう努めなければならない。",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:philosophy-language",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Gottlob Frege (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/frege/"
+    }
+   ],
+   "quote": "the morning star is identical to the evening star",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:philosophy-language",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Kripke, Naming and Necessity (Preface and Lectures I-II)",
+     "url": "https://warwick.ac.uk/fac/soc/philosophy/news/seminars/consciousness/kripke_nn_lectures_i_ii.pdf"
+    },
+    {
+     "title": "Naming and Necessity - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Naming_and_Necessity"
+    }
+   ],
+   "quote": "I gave the talks without a written text, and, in fact, without notes.",
+   "note": "本文は「逐語の書き起こし(verbatim transcript)」とあり、録音という語は確認していない。1972年の論文集と1980年の単行本はWikipediaで確認。"
+  },
+  {
+   "key": "interdisciplinary:philosophy-language",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "John Langshaw Austin (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/austin-jl/"
+    }
+   ],
+   "quote": "He gave the William James Lectures in Harvard in 1955",
+   "note": "同ページで1960年没、書籍は1962年刊を確認。"
+  },
+  {
+   "key": "interdisciplinary:philosophy-language",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Ludwig Wittgenstein (Stanford Encyclopedia of Philosophy)",
+     "url": "https://plato.stanford.edu/entries/wittgenstein/"
+    }
+   ],
+   "quote": "was first published in German in 1921 and then translated",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:philosophy-language",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Word and Object by Willard Van Orman Quine | Literature and Writing | Research Starters | EBSCOhost",
+     "url": "https://www.ebsco.com/research-starters/literature-and-writing/word-and-object-willard-van-orman-quine/"
+    },
+    {
+     "title": "Word and Object - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Word_and_Object"
+    }
+   ],
+   "quote": "Suppose a rabbit hops by and the native says, “Gavagai.”",
+   "note": "訳の不確定性の呼称は2件目(Wikipedia)でも確認。"
+  },
+  {
+   "key": "interdisciplinary:cognitive-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introduction to Cognitive Science: Metaphor",
+     "url": "https://cse.buffalo.edu/~rapaport/575/metaphor.html"
+    }
+   ],
+   "quote": "TIME IS MONEY: You're wasting my time. This gadget will save you hours.",
+   "note": "例文は『save you hours』で、『save time』そのものではない。"
+  },
+  {
+   "key": "interdisciplinary:cognitive-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Women, Fire, and Dangerous Things - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Women,_Fire,_and_Dangerous_Things"
+    }
+   ],
+   "quote": "The book's title was inspired by the noun class system of the Dyirbal language",
+   "note": "Wikipediaを使用。出版社ページにはディルバル語の記載なし。"
+  },
+  {
+   "key": "interdisciplinary:cognitive-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Eleanor Rosch - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Eleanor_Rosch"
+    },
+    {
+     "title": "Color categories are not universal: replications and new evidence from a stone-age culture ",
+     "url": "https://repository.essex.ac.uk/12996/"
+    }
+   ],
+   "quote": "Rosch Heider (1972) found that focals for English categories were better recognized and easier to learn",
+   "note": "2語の点はWikipedia。1972年の原論文は本文・要旨を開けず、後続論文(2件目)の記述で確認。追試の異論は3件目(ダニ族ではなくベリンモ語話者での追試)。"
+  },
+  {
+   "key": "interdisciplinary:cognitive-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Metaphors We Live By (George Lakoff and Mark Johnson)",
+     "url": "https://cs.uwaterloo.ca/~jhoey/teaching/cs886-affect/papers/LakoffJohnsonMetaphorsWeLiveBy.pdf"
+    },
+    {
+     "title": "Metaphors We Live By - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Metaphors_We_Live_By"
+    }
+   ],
+   "quote": "Imagine a culture where an argument is viewed as a dance",
+   "note": "1件目は大学の授業ページに置かれた本文の写し(公式版ではない)。1980年刊は2件目(Wikipedia)。"
+  },
+  {
+   "key": "interdisciplinary:cognitive-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Verb framing - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Verb_framing"
+    }
+   ],
+   "quote": "entró corriendo \"he/it ran in\", literally \"he/it entered running\"",
+   "note": "Wikipediaを使用。例は entró corriendo と ran in。run into という句そのものは出てこない。"
+  },
+  {
+   "key": "interdisciplinary:generative-grammar",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Noam Chomsky - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Noam_Chomsky"
+    }
+   ],
+   "quote": "theoretical computer science , especially programming language theory",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "interdisciplinary:generative-grammar",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Chomsky, Review of Verbal Behavior (Language 35, 1959)",
+     "url": "https://home.csulb.edu/~cwallis/382/readings/482/chomsky.review.verbal.1959.pdf"
+    },
+    {
+     "title": "On Chomsky's Appraisal of Skinner's Verbal Behavior: A Half Century of Misunderstanding - PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2223153/"
+    }
+   ],
+   "quote": "Chomsky's paper appeared in the journal Language in 1959.",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:generative-grammar",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Syntactic Structures - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Syntactic_Structures"
+    }
+   ],
+   "quote": "an example of a grammatically correct sentence that has no discernible meaning",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "interdisciplinary:generative-grammar",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Language Log » R.I.P., John R. \"Haj\" Ross (1938-2025)",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=69155"
+    },
+    {
+     "title": "John R. Ross - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/John_R._Ross"
+    }
+   ],
+   "quote": "are universally called \"islands\" — Haj's term.",
+   "note": "1967年のMIT博士論文は2件目(Wikipedia)。"
+  },
+  {
+   "key": "interdisciplinary:generative-grammar",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "The Logical Structure of Linguistic Theory - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Logical_Structure_of_Linguistic_Theory"
+    }
+   ],
+   "quote": "It was written in 1955 and published in 1975.",
+   "note": "Wikipediaを使用。1975年版がどの部分を省いたかは確かめていない。"
+  },
+  {
+   "key": "interdisciplinary:functional-ling",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Halliday's Theory of Language: A Brief Introduction",
+     "url": "https://petaa.edu.au/litportal/Getting-started/Teaching-strategies/Pedagogy-101/halliday_theory"
+    }
+   ],
+   "quote": "The Australian Curriculum: English uses systemic functional linguistics to frame our teaching of language",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:functional-ling",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Michael Halliday - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michael_Halliday"
+    },
+    {
+     "title": "Academy of Europe: Halliday Michael",
+     "url": "https://www.ae-info.org/ae/Member/Halliday_Michael"
+    }
+   ],
+   "quote": "he studied under Luo Changpei at Peking University and under Wang Li at Lingnan University",
+   "note": "Wikipediaを使用。本文は1945年以降に中国で学んだ流れで、中国滞在の西暦そのものは明記なし。"
+  },
+  {
+   "key": "interdisciplinary:functional-ling",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Functional sentence perspective - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Functional_sentence_perspective"
+    },
+    {
+     "title": "Prague linguistic circle - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Prague_linguistic_circle"
+    },
+    {
+     "title": "The Prague School of Linguistics: How a Circle of Scholars Reshaped Modern Linguistic Thought.",
+     "url": "https://linguistically.substack.com/p/the-prague-school-of-linguistics"
+    }
+   ],
+   "quote": "The term 'functional sentence perspective' was created by Jan Firbas",
+   "note": "「機能的文展望」という英語の名称はフィルバスが作ったもので、マテジウス自身の用語はチェコ語の aktuální členění větné。創設(1926年)は一致。"
+  },
+  {
+   "key": "interdisciplinary:functional-ling",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Embodied simulation, body language, and symbolization: understanding somatic symptoms in psychoanalysis",
+     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1642418/xml"
+    },
+    {
+     "title": "Halliday, Towards a Language-Based Theory of Learning",
+     "url": "https://lchc.ucsd.edu/MCA/Paper/JuneJuly05/HallidayLangBased.pdf"
+    }
+   ],
+   "quote": "Halliday (2004) observed his son Nigel from 9 months to 2.5 years",
+   "note": "年齢は後年の別論文の記述(Halliday 2004を引用)。1975年の書名と幼児の機能は2件目で確認。"
+  },
+  {
+   "key": "interdisciplinary:functional-ling",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "La double articulation du langage",
+     "url": "https://web.unica.it/unica/protected/409840/0/def/ref/MAT407472/"
+    },
+    {
+     "title": "SFU: Introduction to French Linguistics I",
+     "url": "https://www.sfu.ca/fren270/semiologie/page2_11.html"
+    }
+   ],
+   "quote": "La double articulation du langage est une caractéristique fondamentale des langues naturelles",
+   "note": "「マルティネ自身が動物との違いとして述べた」原文は未確認。二次資料での確認。"
+  },
+  {
+   "key": "interdisciplinary:discourse-analysis",
+   "slot": "m",
+   "status": "unverified",
+   "src": [],
+   "quote": "",
+   "note": "談話標識(言い換え・話題転換)を批判的談話分析が権力関係の手がかりにするという記述を裏づける出典が見つからなかった。jaの例(つまり/ところで)とenの例(in other wordsのみ)もずれている。"
+  },
+  {
+   "key": "interdisciplinary:discourse-analysis",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Discourse Analysis | Language | Cambridge Core",
+     "url": "https://www.cambridge.org/core/journals/language/article/abs/discourse-analysis/D193CEC78CDEFDFFD63A17B444FDFDD1"
+    },
+    {
+     "title": "Discourse analysis - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Discourse_analysis"
+    }
+   ],
+   "quote": "depending only on the occurrence of morphemes as distinguishable elements",
+   "note": "用語が広まった経緯は2件目(Wikipedia、要出典の注記あり)。"
+  },
+  {
+   "key": "interdisciplinary:discourse-analysis",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Cohesion (linguistics) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cohesion_(linguistics)"
+    },
+    {
+     "title": "Information Cohesion in English (book review), VNU Journal of Foreign Studies",
+     "url": "https://js.vnu.edu.vn/FS/article/download/4406/4068"
+    }
+   ],
+   "quote": "identify five general categories of cohesive devices",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:discourse-analysis",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Introduction to the language of life and death (Chapter 1) - The Language of Life and Death",
+     "url": "https://www.cambridge.org/core/books/abs/language-of-life-and-death/introduction-to-the-language-of-life-and-death/6205402F1E90AA873A285AC646FF2156"
+    },
+    {
+     "title": "William Labov - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/William_Labov"
+    }
+   ],
+   "quote": "Were you ever in a situation where you thought you were in serious danger of being killed?",
+   "note": "要約・評価などの構成要素はWikipedia。"
+  },
+  {
+   "key": "interdisciplinary:discourse-analysis",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "TEUN A. VAN DIJK | discoursestudies",
+     "url": "https://www.discoursestudies.org/teun-a-van-dijk"
+    }
+   ],
+   "quote": "He founded 6 international journals, Poetics, Text (now Text & Talk), Discourse & Society",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:conversation-analysis",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Kendrick and Torreira, The Timing and Construction of Preference: A Quantitative Study",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/116177/1/Kendrick_and_Torreira_2015_.pdf"
+    }
+   ],
+   "quote": "the classic finding that dispreferred responses tend to be delayed",
+   "note": "対象は「非優先応答」全般(依頼の断りを含む)。同論文は間の長さだけでは判別しきれないとも述べる。"
+  },
+  {
+   "key": "interdisciplinary:conversation-analysis",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Universals and cultural variation in turn-taking in conversation - International Cognition and Culture Institute",
+     "url": "https://cognitionandculture.net/blogs/icci-blog/universals-and-cultural-variation-in-turn-taking-in-conversation/index.html"
+    }
+   ],
+   "quote": "within a range of 250 ms from the cross-language mean",
+   "note": "250msは言語間の差の幅ではなく、全言語平均からの隔たりの範囲。出典はPNAS論文の要旨を載せた研究所ブログ(PubMed/PMCはボット確認で使わず)。"
+  },
+  {
+   "key": "interdisciplinary:conversation-analysis",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Is “Huh?” a Universal Word? Conversational Infrastructure and the Convergent Evolution of Linguistic Items | PLOS One",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078273"
+    }
+   ],
+   "quote": "the vowels of the OIR interjections all cluster in the same low-front region",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:conversation-analysis",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Stacy Lee Burns, Sacks and Garfinkel, Early On",
+     "url": "https://journals.ltn.lodz.pl/Przeglad-Socjologiczny/en/article/download/2900/2561/5415"
+    },
+    {
+     "title": "Conversation Analysis | Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/conversation-analysis"
+    }
+   ],
+   "quote": "Research Fellows at the Center for the Scientific Study of Suicide",
+   "note": "研究員(Fellow)の所属は自殺予防センターではなく Center for the Scientific Study of Suicide(1963〜64年ごろ)。電話録音は自殺予防センターのもの(2件目は『a suicide prevention center』)。"
+  },
+  {
+   "key": "interdisciplinary:conversation-analysis",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Harvey Sacks - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Harvey_Sacks"
+    }
+   ],
+   "quote": "held from Spring 1964 through to 1972, and comprises about 1200 pages in a two-volume work",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "interdisciplinary:stylistics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Stylometry - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stylometry"
+    },
+    {
+     "title": "Language Log » Rowling and \"Galbraith\": an authorial analysis",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=5315"
+    }
+   ],
+   "quote": "the resolution of disputed authorship of twelve of The Federalist Papers",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:stylistics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "How Statistics Solved a 175-Year-Old Mystery About Alexander Hamilton - Priceonomics",
+     "url": "https://priceonomics.com/how-statistics-solved-a-175-year-old-mystery-about/"
+    },
+    {
+     "title": "[2503.01869] From Small to Large Language Models: Revisiting the Federalist Papers",
+     "url": "https://arxiv.org/abs/2503.01869"
+    }
+   ],
+   "quote": "Mosteller and Wallace (1963) provided the first statistical evidence for attributing all disputed papers to Madison.",
+   "note": "機能語(接続詞・前置詞・冠詞)は1件目で確認。"
+  },
+  {
+   "key": "interdisciplinary:stylistics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Language Log » Rowling and \"Galbraith\": an authorial analysis",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=5315"
+    }
+   ],
+   "quote": "the paper had received an anonymous tip via Twitter",
+   "note": "疑いの発端は分析ではなく匿名のツイート。分析(語長・頻出語など)は記者の依頼で裏づけとして行われた。"
+  },
+  {
+   "key": "interdisciplinary:stylistics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Jakobson, Linguistics and Poetics",
+     "url": "https://commons.princeton.edu/eng266-s25/wp-content/uploads/sites/433/2025/04/Jakobson-Linguistics-and-Poetics.pdf"
+    },
+    {
+     "title": "Varenne: Selections from \"Concluding statement...\"",
+     "url": "https://varenne.tc.columbia.edu/bib/info/jakbsromn600constat.html"
+    },
+    {
+     "title": "Draft Eisenhower movement - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/I_Like_Ike"
+    }
+   ],
+   "quote": "The political slogan \"I like Ike\"",
+   "note": "1952年の選挙スローガンである点は3件目(Wikipedia)。"
+  },
+  {
+   "key": "interdisciplinary:stylistics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Exercises in Style - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Exercises_in_Style"
+    }
+   ],
+   "quote": "is a collection of 99 retellings of the same story, each in a different style.",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "interdisciplinary:semiotics",
+   "slot": "m",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Semiotics for Beginners: Signs",
+     "url": "http://visual-memory.co.uk/daniel/Documents/S4B/sem02.html",
+     "http_only": true
+    }
+   ],
+   "quote": "Even in the case of the 'arbitrary' colours of traffic lights",
+   "note": "同じ箇所で、赤の選択は危険の連想があり完全に恣意的ではないとも述べる。"
+  },
+  {
+   "key": "interdisciplinary:semiotics",
+   "slot": "x0",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Geneva school (linguistics) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Geneva_school_(linguistics)"
+    },
+    {
+     "title": "Lost and not found: The Course in General Linguistics between “Saussurism” and “Saussurology”",
+     "url": "https://rprt.northwestern.edu/people/gasparov-lost-and-not-found.pdf"
+    }
+   ],
+   "quote": "Sehechaye and Bally did not themselves take part in these lecture classes",
+   "note": "1件目はWikipedia(curlは429のためWebFetchで確認)。死後の編集とノート利用は2件目。"
+  },
+  {
+   "key": "interdisciplinary:semiotics",
+   "slot": "x1",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Umberto Eco - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Umberto_Eco"
+    }
+   ],
+   "quote": "he was promoted to Professor of Semiotics at the University of Bologna",
+   "note": "Wikipediaを使用。"
+  },
+  {
+   "key": "interdisciplinary:semiotics",
+   "slot": "x2",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Saussure, Course in General Linguistics (excerpts)",
+     "url": "https://openlab.citytech.cuny.edu/langecomd3504fa2019/files/2019/02/Saussure_GenLing_exc.pdf"
+    }
+   ],
+   "quote": "Linguistics is only a part of the general science of",
+   "note": ""
+  },
+  {
+   "key": "interdisciplinary:semiotics",
+   "slot": "x3",
+   "status": "verified",
+   "src": [
+    {
+     "title": "Jakob Johann von Uexküll - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jakob_Johann_von_Uexk%C3%BCll"
+    },
+    {
+     "title": "Umwelt - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Umwelt"
+    }
+   ],
+   "quote": "(3) The hairiness of mammals.",
+   "note": "Wikipediaを使用。第3の手がかりは「皮膚の感触」ではなく哺乳類の体毛(触覚)。"
+  }
+ ]
+}
