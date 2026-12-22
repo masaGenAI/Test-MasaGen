@@ -2,36 +2,16 @@
  "areas": {
   "companies-a": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 4,
+   "last_attempt": "2026-12-22",
+   "fixed": 6,
    "partial": 0,
    "rejected": 0,
-   "unverified": 8,
+   "unverified": 2,
    "checked_ok": 15,
-   "blocked_hosts": [
-    "www.apple.com",
-    "apple.com",
-    "developers.openai.com",
-    "help.openai.com",
-    "ai.google.dev",
-    "developer.nvidia.com",
-    "docs.nvidia.com",
-    "devblogs.microsoft.com",
-    "www.neowin.net"
-   ],
-   "coverage": "carry 9件は全て処理（findings 1・unverified 6・checked_ok 2に振り分け）。出典を開いて照合した項目は約30件（OpenAI・Google・Meta・Anthropic・Amazon・Microsoft・NVIDIA）。COMPANIES の Google/Amazon/Meta/Apple/Microsoft/Anthropic/OpenAI/NVIDIA の製品・アーキ・確認日の行を読み、COMPARE（比較表）は『Claude』『GPT』など総称のみで誤りなし。CASES は Agent 基盤の競争の一般記述のみで固有の古い事実なし。見ていない範囲：面接・職種・採用ループの記述（roles/loop/fit/asks/edge/ask_them）、Project Mariner 終了日、Apple Foundation Models 第3世代の詳細、Anthropic の IPO・Mythos 5.2 の追記要否（アプリに該当記述なし／Mythos は検証済み組織向けで未追記のまま）、企業の時価総額・調達額（COMPANIES の担当行には記述なし）。Gemini API 側の Argon の自動切替（検索要約が12月15日と述べたが ai.google.dev は開けず、Cloud 側の版表では Argon の廃止日は2027-10-1…",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "www.apple.com",
-    "apple.com",
-    "developers.openai.com",
-    "help.openai.com",
-    "ai.google.dev",
-    "developer.nvidia.com",
-    "docs.nvidia.com",
-    "devblogs.microsoft.com",
-    "www.neowin.net"
-   ]
+   "blocked_hosts": [],
+   "coverage": "COMPANIES の8社（Google/Amazon/Meta/Apple/Microsoft/Anthropic/OpenAI/NVIDIA）の日本語の prod・arch と一部の欄を読み、モデル名・製品名・終了日を公式ページで照合。COMPARE・CASES は8社に関わる箇所を目視（置換なし）。carry 9件は checked_ok 8・unverified 1（DGX Cloud）。候補の「最新」2件は OpenAI を修正、IBM Granite は担当外。「古いと確かめた語の残り」は0件。見ていない：面接の進め方・職種名（10月25日確認のまま）、組織名（AWS AI / AGI、Microsoft AI）の現状、資金調達・評価額（この8社の欄に数字なし）、COMPANIES 英語欄の日本語との差（Anthropic の archEn はモデル名と Cowork 統合の記述が無い）。AI ツール地図（AITOOLS_DATA）の Argon は日付つきの履歴で対象外。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "companies-b": {
    "status": "checked",
@@ -80,48 +60,21 @@
   },
   "companies-c": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 4,
    "partial": 0,
    "rejected": 0,
-   "unverified": 13,
-   "checked_ok": 12,
+   "unverified": 7,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "www.jetro.go.jp",
-    "prtimes.jp",
-    "www.amazon.jobs",
-    "newsroom.ibm.com",
-    "www.ibm.com",
-    "www.helpnetsecurity.com",
-    "www.varonis.com",
-    "www.asisonline.org",
-    "www.juas.or.jp",
-    "minkabu.jp",
-    "voix.jp",
-    "www.excite.co.jp",
-    "www.mckinsey.com(503)",
-    "www.gartner.com(403)",
-    "laboro.ai(全パス404)",
-    "tracks.run",
-    "gomana.ai",
-    "www.laboro.ai"
+    "laboro.ai",
+    "www.laboro.ai",
+    "www.gartner.com",
+    "www.mckinsey.com"
    ],
-   "coverage": "前回の未確認15件は全て再確認したが、直せた件は0（公式本文を開けたのは Slalom 日本サイト、総務省白書、NRI、IPA、PwC、Stanford HAI の各ページのみ）。JP_MARKET は総務省・NRI・Stanford・IPA・PwC 由来の行を照合（JUAS・IDC・Gartner・McKinsey・IBM・MIT NANDA・経産省は未照合）。PKSHA・エクサウィザーズ・ABEJA・ギブリー・FLUX は WebFetch では開けず、追加で Bash の curl で公式サイトを取得して確認した（Laboro.AI は laboro.ai の全パスが HTTP 404 で未確認）。DELIVERY_MODELS・職種別攻略・面接準備・逆質問の本文は走査しておらず（候補に日付つきの該当なし）。候補の『最新』8件のうち COMPANIES の OpenAI/IBM 行は担当外、REVERSE_Q の『最新動向』は一般語で対象外、26.7% は過去値として正しいので残した。 前回 unverified の15件のうち2件（exaBase AI 改称・ABEJA 事業名称変更）は公式で確認でき checked_ok に移した。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "www.jetro.go.jp",
-    "prtimes.jp",
-    "www.amazon.jobs",
-    "newsroom.ibm.com",
-    "www.ibm.com",
-    "www.helpnetsecurity.com",
-    "www.varonis.com",
-    "www.asisonline.org",
-    "www.juas.or.jp",
-    "minkabu.jp",
-    "voix.jp",
-    "www.excite.co.jp"
-   ]
+   "coverage": "確認：企業7社（公式サイト・適時開示）、JP_MARKETの主要な数値、LP16、carry 15件。「26.7%」は1か所（JP_MARKET note/noteEn）で前年度の値として正しく書かれているため残した。「最新」の8件はCOMPANIESの他社分（担当外）と逆質問の問い文で、直す事実なし。未確認・未照合：DELIVERY_MODELSは固有の事実がほぼ無く読了のみ、ROLES_GUIDEの『Sierra×Nordstromの5週間導入』『Gemini Enterprise Agent Platform』は今回は未照合、逆質問のRSP/ASLは未照合、JP_MARKETの経産省79万人・IDC 3.7倍・MIT 95%・McKinsey 2023・自治体導入率・AI事業者ガイドライン81/46%は未照合。+67万ドル（IBM 2025）を書く他タブ（149763・149797・151010付近）は2025年版の値として残した（151010は年の明記なし）。行290502のIDC二次引用は担当外で未変更。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "factbook-a": {
    "status": "checked",
@@ -151,29 +104,27 @@
   },
   "factbook-b": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 9,
    "partial": 0,
    "rejected": 0,
-   "unverified": 12,
-   "checked_ok": 4,
+   "unverified": 11,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "docs.snowflake.com",
-    "www.snowflake.com(403)",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "www.mckinsey.com",
+    "www.gartner.com",
+    "www.weforum.org",
+    "www.meti.go.jp",
+    "www.iea.org",
+    "www.iso.org",
+    "www.oecd.org",
+    "www.gov-online.go.jp",
+    "mlq.ai",
+    "github.com"
    ],
-   "coverage": "MEGATECH_FACTBOOK（約12万字・1行）全体を、Vertex AI・Agentspace・Agent Builder・Kendra・Bedrock Agents・Q Business・Quick/QuickSight・Azure AI Studio/Foundry・Bard・Duet・PaLM・Chronicle・Redis と、Claude/GPT/Gemini/Llama/Muse/Grok/DeepSeek/Qwen/Copilot/Cursor/Devin などのモデル・製品名で grep。古い名称・古い世代を『現行・最新・主力』として書いた箇所は無し（モデル名は Menlo 統計の引用と年明記の歴史記述のみ）。FB_PROPOSAL・FB_GROUPS・FB_CATS・FACTBOOK_CATS_EN も同様に該当なし。統計の新版（McKinsey・IBM・PwC・IEA など）は製品名に絞る方針のため今回は見ていない（carry を unverified に持ち越し）。factbook-a/b は同じ定数を共有するため結果は共通で、先に見た側に重複して書いている。",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": [
-    "docs.snowflake.com",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
-   ]
+   "coverage": "factbook の市場・マクロ／導入・普及／成果・ROI以外（106件）の見出しと値を一覧で確認。carry 11件は全件を分類。候補の「過ぎた予定」1件(JUAS DI値39.9)は2026年度予測で対象年度内のため現状維持。「最新」候補の担当分(No.96・161)は内容に食い違いなし。「残り」の26.7%は個人利用率の英訳で担当外ジャンル(導入・普及)のため触れていない。全出典URL68件の到達を確認(403・McKinseyは内容未照合)。見ていない範囲：No.31・45・46・72・76・77・100・101・107・108・111〜113・119・124〜130・135〜140・142・143 の数値の原文照合、Stanford AI Index 2026 にNo.45・46の後継値があるか、DORAの39%/30%の原文。クイズ・本文の置換は今回直す値を引く箇所に限った。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "lexicon-frontier": {
    "status": "checked",
@@ -254,20 +205,20 @@
   },
   "dojo-certs": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
    "rejected": 0,
-   "unverified": 10,
-   "checked_ok": 3,
+   "unverified": 1,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "github.blog"
+    "www.gartner.com",
+    "www.law.go.kr",
+    "www.msit.go.kr"
    ],
-   "coverage": "DEV_QUIZ・ARCH_QUIZ・DRILLS・VERSUS・PLAYBOOK・CASE_DRILLS・AIGP/CISSP/CC/ISO42001F の DOMAINS・QUIZ・CERTS・L1_CURRICULUM・L2〜L5_WEEKS から固有名詞を洗い出した。製品名・サービス名で改称の疑いがあるのは Vertex AI／Copilot／Agentic Workflows のみ。L1〜L5・CERTS・各資格の DOMAINS/QUIZ に製品名はほぼ無し。DEV_QUIZ の NVIDIA TensorRT／CUDA／Hugging Face／Kubernetes／Terraform などは汎用技術名で、改称を示す情報は見つからず個別には出典を開いていない。DRILLS の『DeepSeek-V3級』『H100』は仮定条件の表現で『現行の主力』ではない。",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": [
-    "github.blog"
-   ]
+   "coverage": "候補53件（すべて『最新』の語で、Git等の一般的な説明。GIL・GitHubの2問以外は時点依存なし）と持ち越し10件を確認。CERTS・AIGP/CC/CISSP/ISO42001のドメインは公式で照合。DEV_QUIZ（約139万字）・ARCH_QUIZ・VERSUS・DRILLS・CASE_DRILLS・PLAYBOOK・L1〜L5は、日付・版・製品名のgrepと代表の照合で、全問の通読はしていない。AIGP/CC/CISSP/ISO42001の確認クイズの正解の中身、ISO/IEC 42001のAnnex A管理策数（38・9目的）は未照合。料金表示はDRILLSの仮定値のみ。『既に古いと確かめた語の残り』は0件。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "strategy-xform": {
    "status": "checked",
@@ -744,6 +695,19 @@
    "partial": 0,
    "rejected": 0,
    "unverified": 22
+  },
+  {
+   "date": "2026-12-22",
+   "areas": [
+    "companies-a",
+    "companies-c",
+    "factbook-b",
+    "dojo-certs"
+   ],
+   "fixed": 21,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 21
   }
  ]
 }

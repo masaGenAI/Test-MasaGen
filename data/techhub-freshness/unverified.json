@@ -459,105 +459,6 @@
   "last_tried": "2026-11-13"
  },
  {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "世界平均のデータ侵害コスト 444万ドル（米国1,022万ドル）／シャドーAI起因の追加侵害コスト +67万ドル／AI活用によるセキュリティ節約 約190万ドル／AIアクセス統制を欠く割合 97%／攻撃者がAIを使った侵害 16%／未承認AIの定期監査実施 34%（いずれも IBM「Cost of a Data Breach 2025」）。提案材料の「シャドーAI起因の漏洩コスト +67万ドル（IBM）」も同じ。",
-  "concern": "2026年版が2026年7月29日に公表済みとみられ、検索結果の要約では世界平均499万ドル（前年比12%増・過去最高）、米国1,150万ドル、AI・自動化の広範な活用で193万ドル節約・65日短縮、AIを使った攻撃は悪意ある侵害の4件に1件。アプリの6項目すべてが旧版になっている可能性が高い。",
-  "why": "www.ibm.com がこのセッションの許可ホストに無く、一次情報を開けなかった（検索結果の要約だけでは根拠にしない）。ibm.com を許可すれば確認できる。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "時間当たり労働生産性の国際順位 OECD38カ国中29位（56.8ドル）／就業者一人当たり労働生産性 OECD38カ国中32位（92,663ドル）｜日本生産性本部「労働生産性の国際比較2024」",
-  "concern": "「労働生産性の国際比較2025」（2025年12月公表）が出ており、検索結果の要約では2024年の時間当たり60.1ドル・28位、一人当たり98,344ドル・29位。",
-  "why": "www.jpc-net.jp と配信元の kyodonewsprwire.jp が許可ホストに無く、原典を開けなかった。許可されている報道サイトでも該当記事を見つけられなかった。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "AIスキルの賃金プレミアム（2025年版） 56%（前年25%）｜PwC「Global AI Jobs Barometer」",
-  "concern": "2026年版（2026年6月15日公表）が出ており、検索結果の要約では賃金プレミアムは62%。アプリの注記も「62%（2026年版）は別年次」と触れているが、見出しは旧版のまま。",
-  "why": "www.pwc.com は 403（ボット確認）で開けなかった。回避はしていない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "構文品質と安全性の乖離 構文95% vs 安全性55%（横ばい）｜Veracode「Spring 2026 GenAI Code Security Update」／AI生成コードに脆弱性が混入する割合 45%｜Veracode「2025 GenAI Code Security Report」",
-  "concern": "検索結果の要約では、2026年7月28日に2026年版レポート（合格率56%で停滞）、2026年10月29日に秋の更新（平均合格率62%へ上昇）が出ている。「横ばい」「改善していない」という説明が最新版と食い違う可能性がある。",
-  "why": "www.veracode.com が許可ホストに無く開けなかった。10月の数字は二次情報のみ。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "AIインシデント経験企業 51%／高パフォーマーは変革志向が3倍（いずれも McKinsey「State of AI 2025」、リンクは …/the-state-of-ai）／AIで内製できるためソフト購入を見送った企業 32%（高パフォーマーは約45%）｜McKinsey「State of AI 2026」／ワークフロー再設計21%・CEO監督28%（2025年3月版）",
-  "concern": "検索結果では同じURLが「The state of AI in 2026: On the road to ROI」に更新されている。2025年版として引いている51%・3倍の後継の数字があるか、32%に「高パフォーマー約45%」が対応するかは未確認。",
-  "why": "www.mckinsey.com は curl では HTTP/2 エラー、WebFetch では 503 で本文を取得できなかった。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "AIエージェントは内製＋購入のハイブリッドが主流 ハイブリッド57%（既製品購入41%）…前四半期51%から上昇｜KPMG「AI Quarterly Pulse Survey Q3 2025」",
-  "concern": "四半期調査で、検索結果では Q4 2025 と Q3 2026（2026年7月24日〜8月25日調査）まで出ている。「前四半期」という相対表現のまま1年前の値を示している。新しい四半期のハイブリッド比率は見つけられなかった。",
-  "why": "kpmg.com が許可ホストに無い。同じ理由で KPMG×メルボルン大学の信頼調査（46%・48%・70%）も未確認。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "CMの質による目標達成率の差 88% vs 13%／スポンサー有効性による達成率の差 79% vs 27%｜第12版（8,000データポイント超）｜Prosci「Best Practices in Change Management」",
-  "concern": "検索結果では Prosci のサイトが第13版の知見に言及している。第13版で数字が変わったかは不明。",
-  "why": "www.prosci.com が許可ホストに無い。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "AIユースケースの外部購入比率 76%（2025年）「今や76%が購入」／コーディング用途のAnthropicシェア 54%「18ヶ月連続…半年前の42%から上昇」／horizontal AIのコパイロット比率 86%（72億ドル）「移行は途上」／業務利用のうち私的ツール経由 約27%（いずれも Menlo Ventures 2025年版）",
-  "concern": "Menlo の2026年版（2026年11月3日）が出たが、これら4項目と同じ指標は載っていない（2025年版ページの記載とは一致を確認）。「今や」「半年前」「途上」は2025年12月時点の表現で、2026年版はコーディング市場340億ドルのうち Claude Code と Codex が70%、エージェントが OpenRouter のトークンの80% と報告しており、趣旨が古くなっている。",
-  "why": "同じ指標の新しい値が無く、置換案を事実だけで作れない。年の表記（yr=2025）はあるので誤りではない。扱いは編集判断。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "（他タブ）ISSUE_TREE「『真のエージェント』を本番投入できている企業は16%にとどまる（Menlo Ventures）」「営業支援領域ではAIスタートアップが既にシェア78%」／IND_DATA・IND_DEEP・PHEN_ITEMS「垂直特化AIでヘルスケアは43%（15億ドル）」／提案材料「企業の生成AI支出 370億ドル（2025・前年比3.2倍／Menlo）」／CHECK_CORE_GEN2 の Menlo 問題（$37B・16%・$1.5B/43%・約40/27/21%）",
-  "concern": "いずれも Menlo 2025年版の数字。2026年版（原文確認済み）では、企業のAI導入支出は2025年330億ドル（分類見直し後）→2026年9月時点1,768億ドル、垂直特化AIは101億ドルでヘルスケアは37億ドル・37%、ビルダーの74%がエージェントを利用。担当範囲外のタブ・クイズで、論旨や選択肢の作り直しが要るため置換案は出していない。",
-  "why": "担当範囲（factbook の5ジャンル）の外。数字の入れ替えだけでは文意・クイズの成立が保てない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "都道府県では87.2%が導入している一方、市区町村では29.9%にとどまり、ガイドライン策定率は82.7%である（CHECK_CORE_GEN3 の正解肢と解説）",
-  "concern": "総務省の令和7年度版では都道府県・指定都市とも導入済100%、その他の市区町村45.6%、導入済団体の策定率81%。誤答肢「指定都市の導入率90.0%が3階層の中で最も低く…」などが新しい数字では成立しない。",
-  "why": "事実は一次情報で確認済みだが、クイズは作り直しが必要で、置換だけでは正解と選択肢の釣り合いを保てない（導入率は factbook-a の担当と重なる）。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "factbook-b",
-  "tab": "factbook",
-  "current_text": "円換算の目安（例：1億ドル超＝約150億円、444万ドル＝約6.7億円、時間当たり 約8,520円）",
-  "concern": "1ドル＝約150円で固定した換算になっている。現在の為替水準と離れていないかは確かめていない。",
-  "why": "為替の一次情報を開いていない。換算の前提レートが画面に書かれていない点も含め、扱いは編集判断。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "foresight-briefs",
   "tab": "fs_craft",
   "current_text": "ブリーフ f21「期待と実装の時間差」の直近の読み（\"read\": null、空欄のまま）",
@@ -608,96 +509,6 @@
   "current_text": "ブリーフ f01 METR の読み（2026年4月公開の Claude Mythos Preview の約17時間）など fs_macro の f04〜f07",
   "concern": "METR は9月8日の更新を最後に定期更新を止めたと同ページに書かれているので古くはなさそうだが、他の情報源に新しい値が出ている可能性は未確認。",
   "why": "METR 以外の情報源は個別に開いていない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (CISSP_DOMAINS)",
-  "current_text": "CISSP 8ドメイン（セキュリティとリスクマネジメント〜ソフトウェア開発セキュリティ）",
-  "concern": "CISSP の現行アウトラインは2024-04-15 発効の8ドメインで、アプリの8ドメインと整合する見込み。2027-04-15 発効の新アウトラインが発表済みとの報告が複数あるが、公式で確認できない（2026-11 時点ではまだ現行版が有効）。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。www.isc2.org は開けない。検索結果の要約のみで、公式アウトラインを開いていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (CERTS / CC_DOMAINS)",
-  "current_text": "ISC2 CC（Certified in Cybersecurity）5ドメイン、ISO/IEC 42001 Foundation（PECB）5ドメイン",
-  "concern": "ISO 42001 Foundation（PECB）の公式ページ(pecb.com)を開いたところ、試験は「2つのコンピテンシードメイン（Domain 1: AIMSの基本原則と概念／Domain 2: AIMS）」と記載され、アプリの5ドメインと粒度が異なる。画面注記の『学習用に簡略化』で説明できる可能性があり、構成の作り替えが要るため置換案は出さない。ISC2 CC のアウトライン版は未確認。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。PECB 側は構成差のみ確認（試験時間・形式は記載なし）。ISC2 CC は www.isc2.org が開けない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (PLAYBOOK / DEV_QUIZ / ARCH_QUIZ / VERSUS / DRILLS / CURRICULUM)",
-  "current_text": "PLAYBOOK(行146354付近) 内の製品名・規制の時点記述",
-  "concern": "PLAYBOOK 本体に時点依存の記述は見当たらない。範囲全体（DEV_QUIZ〜CERTS）を grep すると製品名・規制の時点は『2026年10月/11月時点』と明記済みの注記が多く、その代表は下の checked_ok のとおり出典で再確認できた。残りの製品名は個別には開いていない。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。代表のみ確認。全件は見ていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (資料: EU AI Act デジタル・オムニバス)",
-  "current_text": "デジタル・オムニバス(2026年7月27日発効)により、Annex III単体高リスクAIシステムの義務適用開始日は当初の2026年8月2日から2027年12月2日に延期された(Annex Iの製品組込み型は2028年8月2日)。",
-  "concern": "検索では 2027-12-02 / 2028-08-02 への延期は複数の記事で一致（2026-05-07 に政治合意、6月に採択）。ただし『7月27日発効』を示す記事は無く、官報(EUR-Lex)を開いていない。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。一次情報を開いて原文を控えるところまで届かなかった（検索要約のみ）。誤りの兆候は無い。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (CERTS / ISO42001F_DOMAINS)",
-  "current_text": "ISO/IEC 42001 Foundation（PECB）5ドメイン",
-  "concern": "PECB の公式ページでは試験が2つのコンピテンシードメインと記載との報告（前回）。構成差で置換案は作れず、今回も公式を開けず。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。www.pecb.com がプロキシで拒否（403）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (DEV_QUIZ・Python GIL の問題)",
-  "current_text": "\"exp\":\"PEP 703等を経て、GILを無効化できるfree-threadedビルドが公式サポートへ移行中。\"",
-  "concern": "Python 3.14 で PEP 779 により free-threaded ビルドが公式サポートになったとの報告があり、『移行中』は古い可能性が高い。正解選択肢の文との食い違いも疑う。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。docs.python.org・peps.python.org が開けず（名前解決失敗／403）、原文を控えられなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (韓国AI基本法)",
-  "current_text": "韓国AI基本法(2026年1月22日施行)",
-  "concern": "報道では一致。法令の一次情報の本文を控えていない。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。law.go.kr はトップだけ開けたが該当法令の本文までは確認しておらず、報道のみ。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (Gartner agentic AI 予測)",
-  "current_text": "Gartnerは、2028年までに日常業務の判断の約15%をagentic AIが自律的に行うと予測している",
-  "concern": "2025-06-25 のプレスリリースと報道で一致、改訂の形跡なし。原文を控えていない。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。gartner.com は403（ボット制限）で開けず、回避しない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (CISSP_DOMAINS 2027新アウトライン)",
-  "current_text": "CISSP 8ドメイン",
-  "concern": "2027-04-15 発効の新アウトライン（8ドメイン構成か、名称・配点がどう変わるか）の中身。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。新アウトラインのPDF（edge.sitecorecloud.io）が403で開けず、ドメイン名・配点を確認できない。公式ページの『Effective April 15, 2027』の告知のみ確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-certs",
-  "tab": "dojo-certs (PLAYBOOK / DEV_QUIZ / ARCH_QUIZ / VERSUS / DRILLS / CURRICULUM)",
-  "current_text": "範囲内の製品名・規制の時点記述",
-  "concern": "時点が明記された注記の代表だけ確認。残りの製品名・料金・版は個別に開いていない。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。時間内に全件は見られず。",
   "first_seen": "2026-11-12",
   "last_tried": "2026-11-13"
  },
@@ -970,87 +781,6 @@
   "why": "拒否されたサイトは回避していない。別の公式の根拠（自社の別ドメイン、SEC）が無いものは推測で埋めない。",
   "first_seen": "2026-11-14",
   "last_tried": "2026-11-14"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "CUDA・NIM・NeMo・Dynamo-Triton（旧Triton Inference Server）・DGX Cloud",
-  "concern": "DGX Cloud を顧客向け製品として並べているが、NVIDIA の公式ページは「DGX Cloud is NVIDIA's internal cloud environment for building and operating AI at scale to support NVIDIA's most demanding internal AI use cases.」と自社内向けの環境として説明している。",
-  "why": "同じページに「NVIDIA DGX Cloud with AWS／Google Cloud／Microsoft Azure／OCI」の提供案内も残っており、外販をやめたとは断定できない。縮小の報道は検索結果の要約しか見られていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "…ChatGPT Enterpriseの業務統合、Secure MCP Tunnel、評価とファインチューニング。",
-  "concern": "「Secure MCP Tunnel」という名称と現在の提供状況が未確認。",
-  "why": "検索結果に developers.openai.com の公式ページ（secure-mcp-tunnels）と公式ブログが出るが、developers.openai.com は名前解決できず本文を開けなかった。openai.com 側に該当ページは見つからず。名称は存在する兆候あり、現状の提供段階は未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Apple Intelligence（Siri AI・iOS 27で2026年9月に英語ベータ開始）・オンデバイスML・Private Cloud Compute",
-  "concern": "現在もベータか、対応言語・地域（EU・中国の扱い）がどうなったか。検索結果の要約では iOS 27.2 で仏・日・韓・葡・西語が追加、27.3 ベータでさらに追加、EU は未提供とされる。",
-  "why": "apple.com（newsroom 含む）は名前解決できず本文を開けなかった。記述の「2026年9月に英語ベータ開始」は過去の事実として矛盾は見つからないが、一次情報では未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Apple｜AIML (Apple Intelligence)",
-  "concern": "組織名「AIML」が現状と合うか。Apple の2025年12月1日の発表では Giannandrea 氏が退任（2026年春）し、Subramanya 氏が AI 担当VPとして Federighi 氏の下で Foundation Models・ML研究・AI安全性を率い、残りは Khan 氏と Cue 氏へ移るとされる。",
-  "why": "apple.com の newsroom は開けず、検索結果の要約だけ。「AIML」という部門名が今も使われているかは確かめられない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Gemini Enterprise（旧Agentspace）",
-  "concern": "「旧Agentspace」の改称を一次情報で確かめられない。",
-  "why": "開いた Google Cloud の2026-04-22付ブログと名称変更表には Agentspace の語が無い。cloud.google.com/gemini-enterprise の題は「Gemini for business」で、既存の「Gemini Enterprise」顧客向けの案内が残る。検索結果では cloud.google.com/products/agentspace の題が「Gemini for enterprise」。名称の経緯は未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Amazon Q（Q Businessは2026年7月31日以降は新規顧客の受付終了、…）",
-  "concern": "受付終了の日付が資料で食い違う：AWS の「Service Availability Updates」（2026年6月）は「2026年7月30日から新規顧客はアクセス不可」、Q Business のドキュメントは検索結果の要約では7月31日。開けた Q Business の availability-change と what-is のページ本文には日付が無かった。",
-  "why": "一次情報どうしで30日・31日が割れ、どちらかを断定できない。受付終了と Amazon Quick への移行推奨自体は確認済み。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Muse Spark（2026年4月・Superintelligence Labs初のモデル）／2026年4月公開のMuse Sparkはウェイト非公開でMeta AIに搭載",
-  "concern": "「Superintelligence Labs 初のモデル」「ウェイト非公開」。",
-  "why": "Meta AI Research のページは Muse Spark の各版の日付までで、ウェイトの公開状況や「初のモデル」の位置づけは書かれていない（Muse Image/Video を「Superintelligence Labs 初のメディア生成モデル」とする文のみ）。about.fb.com は開けず。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "…ADK v1.0とA2A本番、managed MCPサーバ…（現行の文は「ADK 2.0（Python版は2026年5月にGA）とA2A本番、managed MCPサーバ」）",
-  "concern": "「ADK 2.0（Python版は2026年5月にGA）」「A2A本番」「managed MCPサーバ」の現在の提供状況。",
-  "why": "Gemini Enterprise Agent Platform のリリースノート先頭10万字（71千字は未読）に該当記載なし。ai.google.dev は開けず。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "Dynamo-Triton（旧Triton Inference Server）",
-  "concern": "改称の事実（2025-03-18）は検索結果の要約で確認できるが、NVIDIA の本文は開けていない。",
-  "why": "developer.nvidia.com と docs.nvidia.com は名前解決できず。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
  },
  {
   "area": "companies-b",
@@ -1377,141 +1107,6 @@
   "last_tried": "2026-12-16"
  },
  {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エクサウィザーズ：法人向け生成AI「exaBase AI」〔旧exaBase 生成AI・2026年7月1日改称〕",
-  "concern": "改称の日付（7月1日）と提供会社。検索要約では「2026年7月より exaBase AI に名称変更」、提供は Exa Enterprise AI、親会社の代表取締役社長CEOは春田真氏で、アプリと矛盾しない。",
-  "why": "2026-11-13 に再試行。exawizards.com が通信許可の外で開けなかった。日付（1日）までは要約で確認できていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ABEJA：エンタープライズプラットフォーム事業（旧デジタルプラットフォーム事業・2026年4月に名称変更）",
-  "concern": "名称変更の時期。検索要約では 2026-04-14 に変更を発表しており、アプリと一致する見込み。2026年8月期の通期決算は確認できていない。",
-  "why": "2026-11-13 に再試行。abejainc.com・TDnet の開示PDF（jpx.co.jp、finboard）が通信許可の外で開けなかった。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "PKSHA Technology：対話AI（PKSHA ChatAgent〔旧PKSHA Chatbot・2025年8月改称〕・PKSHA VoiceAgent / AIヘルプデスク）",
-  "concern": "公式 pkshatech.com で確認：PKSHA ChatAgent・PKSHA VoiceAgent は現行製品、社内向けは英語名「PKSHA AI Helpdesk」（アプリの『AIヘルプデスク』と同じ製品）、代表取締役は上野山勝也氏。未確認は『旧PKSHA Chatbot・2025年8月改称』の改称月のみ（検索要約は2025年7月とも書く）。",
-  "why": "公式サイトの現行ページに改称の記載が無く、2025年のお知らせ一覧は JS で取得できない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
-  "concern": "経営陣・事業名は未確認。",
-  "why": "laboro.ai はトップを含む全パスが HTTP 404（エラーページ本文のみ）で、会社概要を取得できない。www.laboro.ai は許可外。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "ギブリー：Track（Track Test・Track Talent Assessmentなど）・法人向け生成AI研修/導入支援・DX人材事業",
-  "concern": "公式 givery.co.jp で確認：『Track』は現役でスキルインテリジェンスプラットフォーム（導入650社以上、2026年12月に日本e-Learning大賞・HRテクノロジー大賞を受賞）、代表取締役社長は井手高志氏、AX事業に MANA。ただし『Track Test・Track Talent Assessment』という名称は公式の現行ページに見当たらず（Track Test は役員紹介に過去のプロダクトとして出るのみ）、アプリの記述がTrackの現在の説明（採用・育成・配置まで）より狭い可能性がある。MANA Studio は公式に記載を開けず。",
-  "why": "tracks.run・gomana.ai が許可外で製品ページを開けず、現行の製品名を確定できない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
-  "concern": "公式 flux.jp で確認：代表取締役CEO 永井元治氏、シリーズC ファーストクローズ総額60億円（2026-05-29）、JAPAN & AI SUMMIT 2026 は8月26日開催、連結従業員752名（2026年11月末）、サービスは FLUX Insight / Agent / Marketing。『9ドメイン/27オファリング』は営業資料ベースで公式サイトに記載が無く、確かめられない（アプリも資料ベースと明記）。",
-  "why": "公式サイトが許可外、公開の一次情報に記載なし。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：日本法人は2019年設立・2021年本格始動、港区愛宕。",
-  "concern": "公式日本語サイト（slalom.com/jp/ja/who-we-are）は「日本での事業を本格化／2020／日本で設立されました」と表示。アプリは「2019年6月設立・2021年3月本格始動」（JETRO告知）。法人の登記日と事業の起点で別の年を指している可能性があり、どちらが誤りとは決められない。所在地（港区愛宕2-5-1 愛宕グリーンヒルズMORIタワー7F）と日本の Country Lead 渡邉知志氏は公式サイトで確認済み。",
-  "why": "JETRO（www.jetro.go.jp）が許可外で、登記上の設立年月を確かめられない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "Slalom：規模は資料により差（全社 約1万〜1.3万人／売上 約30億ドル）。",
-  "concern": "公式日本語サイトは「11カ国、45拠点」と表示（グローバル）。日本法人の人数・売上の公式記載は見つからない。米国サイトは12カ国に所在と表示。アプリの「約1万〜1.3万人／約30億ドル」は『資料により差』と範囲で断っており、公式で確かめる手段がない。",
-  "why": "公式に人数・売上の記載が無い。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "シャドーAI起因の情報漏洩コスト +67万ドル／漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）",
-  "concern": "検索結果（二次記事）では IBM 2026年版（2026-07-29公表）で世界平均499万ドル・シャドーAI関与43%（前年の2倍超）・AIガバナンス未整備68%（前年63%）。アプリは2025年版の値を『IBM 2025』と時点明記しているが、2026年版が最新。+67万ドルに当たる2026年の差額は二次記事で5.39百万ドル対4.63百万ドル（差0.76百万ドル）との記述があるが一次で未確認。",
-  "why": "ibm.com・newsroom.ibm.com・varonis.com・helpnetsecurity.com・asisonline.org が許可外で、本文を開けず。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
-  "concern": "McKinsey の2026年版の存在は検索要約のみ。数値は未確認。",
-  "why": "mckinsey.com が HTTP 503（2026-12-16 再試行）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "AIのROIを完全達成した企業 28%／57%が『期待値が高すぎた』と回答。投資規律とROI設計が課題（Gartner 2026）",
-  "concern": "Gartner 2026-04-07 リリースの『28%』の対象が I&O 部門のユースケースか企業全体かを確かめられない。",
-  "why": "gartner.com が HTTP 403。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
-  "concern": "Gartner が予測を更新したか未確認。",
-  "why": "gartner.com が HTTP 403。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "国内 生成AI市場規模 1,016億→8,028億円／2024→2028、CAGR84.4%。JEITAは2030年に1兆7,774億円と別予測（IDC Japan）",
-  "concern": "IDC Japan 生成AI市場予測の期間表記（2023→2028 か 2024→2028）と後継予測を確かめられない。",
-  "why": "IDC・it.impress.co.jp が許可外。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
-  "concern": "NRI「IT活用実態調査（2026年）」は2026-11-20公表（nri.com で開いて確認。566社、2026年9月調査）。生成AIは「導入済み（または導入推進中）」が73.1%と書かれ、2025年版の『導入済み』57.7%とは区分が違い、『導入済み』単独の2026年値は本文・PDFに無い。したがって57.7%を73.1%へ置換できない（定義違い）。アプリは『NRI 2025』と時点を明記しており、直ちに誤りではない。2026年版の『導入済み』単独値が分かれば更新する。",
-  "why": "『導入済み』単独の2026年値が公開資料に見当たらない（図2は画像）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-c",
-  "tab": "companies",
-  "current_text": "面接準備（INTERVIEW_PLAYBOOK）：「LP16項目に案件をマッピング」",
-  "concern": "LP の数（16）の現行性は未確認。古い疑いは弱い。",
-  "why": "amazon.jobs・aboutamazon.com が許可外。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
   "area": "aidd-library",
   "tab": "aidd",
   "current_text": "https://home.jeita.or.jp/system/seminar/pdf/seminar_yanoo.pdf",
@@ -1591,5 +1186,248 @@
   "why": "HTTP 200/206 で開けることのみ確認。本文の再読はしていない",
   "first_seen": "2026-12-16",
   "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "…ChatGPT Enterpriseの業務統合、Secure MCP Tunnel、評価とファインチューニング。",
+  "concern": "「Secure MCP Tunnel」という名称と現在の提供状況が未確認。",
+  "why": "検索結果に developers.openai.com の公式ページ（secure-mcp-tunnels）と公式ブログが出るが、developers.openai.com は名前解決できず本文を開けなかった。openai.com 側に該当ページは見つからず。名称は存在する兆候あり、現状の提供段階は未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Apple｜AIML (Apple Intelligence)",
+  "concern": "組織名「AIML」が現状と合うか。Apple の2025年12月1日の発表では Giannandrea 氏が退任（2026年春）し、Subramanya 氏が AI 担当VPとして Federighi 氏の下で Foundation Models・ML研究・AI安全性を率い、残りは Khan 氏と Cue 氏へ移るとされる。",
+  "why": "apple.com の newsroom は開けず、検索結果の要約だけ。「AIML」という部門名が今も使われているかは確かめられない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Gemini Enterprise（旧Agentspace）",
+  "concern": "「旧Agentspace」の改称を一次情報で確かめられない。",
+  "why": "開いた Google Cloud の2026-04-22付ブログと名称変更表には Agentspace の語が無い。cloud.google.com/gemini-enterprise の題は「Gemini for business」で、既存の「Gemini Enterprise」顧客向けの案内が残る。検索結果では cloud.google.com/products/agentspace の題が「Gemini for enterprise」。名称の経緯は未確認。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Amazon Q（Q Businessは2026年7月31日以降は新規顧客の受付終了、…）",
+  "concern": "受付終了の日付が資料で食い違う：AWS の「Service Availability Updates」（2026年6月）は「2026年7月30日から新規顧客はアクセス不可」、Q Business のドキュメントは検索結果の要約では7月31日。開けた Q Business の availability-change と what-is のページ本文には日付が無かった。",
+  "why": "一次情報どうしで30日・31日が割れ、どちらかを断定できない。受付終了と Amazon Quick への移行推奨自体は確認済み。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Muse Spark（2026年4月・Superintelligence Labs初のモデル）／2026年4月公開のMuse Sparkはウェイト非公開でMeta AIに搭載",
+  "concern": "「Superintelligence Labs 初のモデル」「ウェイト非公開」。",
+  "why": "Meta AI Research のページは Muse Spark の各版の日付までで、ウェイトの公開状況や「初のモデル」の位置づけは書かれていない（Muse Image/Video を「Superintelligence Labs 初のメディア生成モデル」とする文のみ）。about.fb.com は開けず。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "…ADK v1.0とA2A本番、managed MCPサーバ…（現行の文は「ADK 2.0（Python版は2026年5月にGA）とA2A本番、managed MCPサーバ」）",
+  "concern": "「ADK 2.0（Python版は2026年5月にGA）」「A2A本番」「managed MCPサーバ」の現在の提供状況。",
+  "why": "Gemini Enterprise Agent Platform のリリースノート先頭10万字（71千字は未読）に該当記載なし。ai.google.dev は開けず。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-16"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "CUDA・NIM・NeMo・Dynamo-Triton（旧Triton Inference Server）・DGX Cloud",
+  "concern": "DGX Cloud を顧客向け製品として並べているが、NVIDIA の公式ページは「DGX Cloud is NVIDIA's internal cloud environment for building and operating AI at scale to support NVIDIA's most demanding internal AI use cases.」と自社内向けの環境として説明している。",
+  "why": "2026-12-22も公式ページの主文は社内向け環境との説明だが、同じページのHTMLに AWS／Azure／OCI 向けの提供文とマーケットプレイスへのリンクが残り、外販終了の告知は確認できない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-a",
+  "tab": "companies",
+  "current_text": "Llama・Meta AI／Llamaのオープンウェイト／なぜ企業はLlamaを選ぶか",
+  "concern": "Llama が今も Meta の現役の主力オープンモデルか。llama.com は dev.meta.ai へ転送され、公式のモデル一覧は Muse 系（Muse Spark Open・Muse Glimmer を含む）だけで Llama が載っていない。",
+  "why": "Llama の終了や後継を明言した公式の告知は見つけていない（専用の検索はしていない）。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "Laboro.AI：カスタムAIソリューション／ソリューションデザイナ、機械学習エンジニア、AXプロデューサー",
+  "concern": "適時開示PDF（2026-08-13）で代表取締役CEOは椎橋徹夫氏、COO藤原氏は2026-09-30辞任、東証グロース上場を確認。事業は『カスタムAIソリューション事業』で矛盾なし。職種名（ソリューションデザイナ・AXプロデューサー）は未確認。アプリは経営陣を書いていないので修正不要。",
+  "why": "laboro.ai は全パス404（本文空）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "FLUX：9ドメイン/27オファリング体制（…提供営業資料ベース）／確認日「未再確認（記載は2026年7〜9月の作成時点のもの）」",
+  "concern": "flux.jpで代表CEO永井元治氏・連結752名（2026年11月末）・サービスFLUX Insight/Agent/Marketing、2026-12-07リコーと資本業務提携を確認。9ドメイン/27オファリングは公式に記載なし。",
+  "why": "営業資料ベースで公開一次情報が無い。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "世界のAI利用企業／エージェント本格化 88%／エージェント型AIは23%がスケール中・39%が実験中（McKinsey State of AI 2025）",
+  "concern": "McKinseyの2026年版（2026年8月『On the road to ROI』）は公表済み（The Registerで確認。年商10億ドル超の企業のエージェント拡大40%、前年27%）。『1業務以上でAI利用』『実験中』の2026年値は原文で未確認。アプリは2025年版と明記。",
+  "why": "mckinsey.com が 503／HTTP2エラー。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "エージェントAIの中止見込み（2027末）40%超／実体あるエージェントベンダーは約130社のみ（Gartner 2025）",
+  "concern": "検索の範囲では2025-06の予測の更新は見当たらない（本文は未確認）。",
+  "why": "gartner.com が 403。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "生成AIを導入済みの企業 57.7%（野村総研 IT活用実態調査2025）",
+  "concern": "NRI 2026年版（2026-11-20）は『導入済み（または導入推進中）』の区分で、57.7%と定義が違う。",
+  "why": "比較できる『導入済み』単独の2026年値が無い。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "国内 生成AI市場規模 1,016億→8,028億円（IDC Japan）",
+  "concern": "IDC Japanが2026年にAI市場の新しい予測を出した可能性（解説記事の記述のみ）。",
+  "why": "後継の生成AI市場予測を一次情報で開けていない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-c",
+  "tab": "companies",
+  "current_text": "世界の生成AI 民間投資額 1,709億ドル／注目AIモデル 欧2",
+  "concern": "金額1,709億ドルと欧州2件は本文で未照合（200%超増・約半分、米59・中35は確認）。",
+  "why": "章の要約ページに該当の数値が無い。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "AIインシデント経験企業 51%／高パフォーマーは変革志向が3倍（いずれも McKinsey「State of AI 2025」、リンクは …/the-state-of-ai）／AIで内製できるためソフト購入を見送った企業 32%（高パフォーマーは約45%）｜McKinsey「State of AI 2026」／ワークフロー再設計21%・CEO監督28%（2025年3月版）",
+  "concern": "McKinsey「State of AI 2026」で、AIインシデント51%・変革志向3倍の後継値と「高パフォーマー約45%」が確かめられていない。No.103・106・109・110・131・132・134 の出典ページも同じ理由で今回開けていない。",
+  "why": "www.mckinsey.com は curl が HTTP/2 エラー・タイムアウト、WebFetch が 503。回避していない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "AIユースケースの外部購入比率 76%（2025年）「今や76%が購入」／コーディング用途のAnthropicシェア 54%「18ヶ月連続…半年前の42%から上昇」／horizontal AIのコパイロット比率 86%（72億ドル）「移行は途上」／業務利用のうち私的ツール経由 約27%（いずれも Menlo Ventures 2025年版）",
+  "concern": "2025年版の4指標（76%・54%・86%・27%）は2025年版ページに記載があることを今回確認。2026年版に同じ指標は見当たらず、「今や」「半年前」「途上」は2025年12月時点の表現。",
+  "why": "同じ指標の新しい値が無い。年表記(2025)はあるので誤りではない。扱いは編集判断。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "（他タブ）ISSUE_TREE「『真のエージェント』を本番投入できている企業は16%にとどまる（Menlo Ventures）」「営業支援領域ではAIスタートアップが既にシェア78%」／IND_DATA・IND_DEEP・PHEN_ITEMS「垂直特化AIでヘルスケアは43%（15億ドル）」／提案材料「企業の生成AI支出 370億ドル（2025・前年比3.2倍／Menlo）」／CHECK_CORE_GEN2 の Menlo 問題（$37B・16%・$1.5B/43%・約40/27/21%）",
+  "concern": "他タブ・クイズが Menlo 2025年版の数字を使っている。2026年版は企業の導入支出 2025年330億ドル→2026年9月時点1,768億ドル（今回ページで確認）。",
+  "why": "担当範囲の外で、論旨や選択肢の作り直しが要る。置換だけでは文意が保てない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "都道府県では87.2%が導入している一方、市区町村では29.9%にとどまり、ガイドライン策定率は82.7%である（CHECK_CORE_GEN3 の正解肢と解説）",
+  "concern": "CHECK_CORE_GEN3 の自治体導入率クイズは令和6年度調査の数字のまま（令和7年度版は都道府県・指定都市100%、その他市区町村45.6%）。",
+  "why": "クイズの作り直しが必要で、置換では正解と選択肢の釣り合いが保てない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "円換算の目安（例：1億ドル超＝約150億円、444万ドル＝約6.7億円、時間当たり 約8,520円）",
+  "concern": "円換算は1ドル150円の固定。日本銀行の2026-12-22 17時時点は161.52〜54円で約8%の開きがある。前提は画面の注意書き（「円換算の前提」「@150円換算」と明記する）に書かれている。",
+  "why": "前提を明記した単純換算なので誤りではない。レートを変えるかは編集判断。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "シャドーAI起因の追加侵害コスト +67万ドル／未承認AIの定期監査実施 34%（IBM 2025）",
+  "concern": "2026年版の報道では、シャドーAIが関わる事案は43%（前年20%）、平均539万ドル（前年463万ドル）。+67万ドルと34%に当たる指標は確かめていない。年を明記した2025年の値のまま。",
+  "why": "IBMの発表文・解説記事に同じ指標が無く、報告書本文は登録フォームが必要。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "外部購入 vs 内製の成功率 購入約67% vs 内製は約1/3（MIT NANDA）",
+  "concern": "出典PDF(mlq.ai)を照合していない。",
+  "why": "mlq.ai が 403。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "「本物の」エージェントベンダー数 約130／データ品質不良コスト 1,290万ドル（Gartner）",
+  "concern": "出典ページを今回照合していない。",
+  "why": "www.gartner.com が 403。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "データセンター電力消費 約950TWh（2030年）／ISO/IEC 42001 認証 350組織超",
+  "concern": "IEA・ISOの本文を照合していない。認証数は公式統計が無い。",
+  "why": "www.iea.org・www.iso.org が 403。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "WEF（1.7億人・約40%）、経産省（12兆円・約79万人ほかNo.94〜96・98・99）、OECD（約40%）、政府広報（AI推進法）",
+  "concern": "出典を今回照合していない（多くは年を明記した過去の推計）。",
+  "why": "www.weforum.org・www.meti.go.jp・www.oecd.org・www.gov-online.go.jp が 403。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "factbook-b",
+  "tab": "factbook",
+  "current_text": "ハルシネーション率 最良1.8%〜最悪24.2%（2026年11月30日時点、Vectara）",
+  "concern": "12月の更新の有無を確かめていない。",
+  "why": "github.com の当該ページが 403（このセッションの GitHub 制限）。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "dojo-certs",
+  "tab": "dojo-certs",
+  "current_text": "Gartnerは、2028年までに日常業務の判断の約15%をagentic AIが自律的に行うと予測している",
+  "concern": "Gartnerの15%予測（dojo-quizの定数MCQS内）の原文。改訂の形跡は前回時点でなし。",
+  "why": "gartner.comは403（ボット制限）で開けず、回避しない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
  }
 ]
