@@ -20,7 +20,7 @@ DATA = Path(__file__).resolve().parents[1] / "src/data"
 SRC = DATA / "foresight-sources.json"
 BRIEFS = DATA / "foresight-briefs.json"
 # ブラウザのふりはしない（自動アクセスを断るサイトは reachable として記録し、回避しない）
-UA = "Mozilla/5.0 (compatible; ProjectNova-linkcheck/1.1; monthly source check)"
+UA = "nova-refs-check/1.0 (ProjectNova-linkcheck; monthly source check)"
 
 
 def check(url: str, http1: bool = False) -> dict:

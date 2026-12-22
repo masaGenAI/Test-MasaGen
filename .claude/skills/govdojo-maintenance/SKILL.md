@@ -23,7 +23,7 @@ description: TechHub「セキュリティ・ガバナンス道場」の規制マ
 | `data/govdojo/usecases.json` | ユースケースの入口（採用・与信・チャットボットなど）。規制の1行・業界の規定・シナリオ・事例・問題の語への**対応づけ（判断）**。中身の文は持たず、規制マップ・業界の検証済みの文を指すだけ |
 | `nova-app/src/ProjectNova.jsx` | 画面。`GOVREG_ASOF`・`GOVREG_ITEMS`・`GOVIND`・`GOVLC`・`GOVKIT`・`GOVREG_CMP`・`GOVUC`・`GOVTPL` は **data から生成する**（手で直さない）。`GOVDOJO_BANK`（判定演習）と `GOVDOJO_SCENARIOS` は jsx が正本 |
 | `nova-app/scripts/validate-govdojo.mjs` | facts.json の照合。`npm run build` の前に自動で走る（prebuild） |
-| `scripts/` | build.py（生成）・urlcheck.py（出典の取り直し）・fetch.sh / h2t.py（取得）・qcheck.py（下書きの引用確認）・qlen.py（問題の長さ）・cite_index.py（根拠に指せる行の索引とポインタの解決）・tpl_check.py（ひな形と根拠の照合表） |
+| `scripts/` | build.py（生成）・urlcheck.py（出典の取り直し）・fetch.sh / h2t.py（取得。UA は nova-refs-check/1.0、robots.txt が禁じる URL は robots_ok.py で止めて取りに行かない）・qcheck.py（下書きの引用確認）・qlen.py（問題の長さ）・cite_index.py（根拠に指せる行の索引とポインタの解決）・tpl_check.py（ひな形と根拠の照合表） |
 | `references/` | 調査・検算・作問の指示書（下の対応表を見る） |
 
 公開する画面には引用（quote）を出さない。出典は名前・種類・URL だけを出す。
