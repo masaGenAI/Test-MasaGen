@@ -78,29 +78,24 @@
   },
   "factbook-a": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 9,
    "partial": 0,
    "rejected": 0,
-   "unverified": 9,
-   "checked_ok": 4,
+   "unverified": 6,
+   "checked_ok": 12,
    "blocked_hosts": [
-    "docs.snowflake.com",
-    "www.snowflake.com(403)",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "www.mckinsey.com",
+    "www.chusho.meti.go.jp",
+    "www.gartner.com",
+    "my.idc.com",
+    "mlq.ai",
+    "www.spglobal.com",
+    "www.nber.org"
    ],
-   "coverage": "MEGATECH_FACTBOOK（約12万字・1行）全体を、Vertex AI・Agentspace・Agent Builder・Kendra・Bedrock Agents・Q Business・Quick/QuickSight・Azure AI Studio/Foundry・Bard・Duet・PaLM・Chronicle・Redis と、Claude/GPT/Gemini/Llama/Muse/Grok/DeepSeek/Qwen/Copilot/Cursor/Devin などのモデル・製品名で grep。古い名称・古い世代を『現行・最新・主力』として書いた箇所は無し（モデル名は Menlo 統計の引用と年明記の歴史記述のみ）。FB_PROPOSAL・FB_GROUPS・FB_CATS・FACTBOOK_CATS_EN も同様に該当なし。統計の新版（McKinsey・IBM・PwC・IEA など）は製品名に絞る方針のため今回は見ていない（carry を unverified に持ち越し）。factbook-a/b は同じ定数を共有するため結果は共通で、先に見た側に重複して書いている。",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": [
-    "docs.snowflake.com",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
-   ]
+   "coverage": "MEGATECH_FACTBOOKの市場・マクロ／導入・普及／成果・ROI（約68件）は見出し・値・出典年を全件目視し、URL 43件を開き直した。版の更新は NRI・PwC・DORA・CNNIC・IBM・NBER掲載版を本文で照合。Menlo 2025系の項目、Goldman、Stanford、総務省、IPA白書2023は年が明記されておりURL確認のみ（中身の全数照合はしていない）。IDCの2029年予測、Google Cloud ROI、Microsoft/IDC 3.7ドル、Copilot、Bain、中国製造業AI適用率は後継版を探していないか、URL確認のみ。「26.7%」の残り1件は前年値として正しく書かれているので直さない。過ぎた予定の候補（IT予算DI 2026年度予測）は年度内かつ担当ジャンル外。data/foresight-briefs.json のNRI 2025年の記事要約は当時の記録なので直さない。150109・151784・クイズの「DX成果実感 日58% vs 米89%」（DX白書2023）はIPA 2025年の比較（約6割 vs 8割超）があるが年つきの別数字なので直していない。151378・151639・158413 の安定性-7.2%は方向が2025年版でも同じなので直していない。ハブ内の記事要約（NOTE系）にあるIBM 2025年版の引用は元…",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "factbook-b": {
    "status": "checked",
@@ -179,29 +174,20 @@
   },
   "cloud-dojo": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 1,
+   "last_attempt": "2026-12-22",
+   "fixed": 18,
    "partial": 0,
    "rejected": 0,
-   "unverified": 6,
-   "checked_ok": 12,
+   "unverified": 3,
+   "checked_ok": 14,
    "blocked_hosts": [
-    "docs.oracle.com",
     "blogs.oracle.com",
-    "www.oracle.com(403)",
-    "www.srgresearch.com",
-    "www.theregister.com",
-    "www.infoq.com"
+    "www.canalys.com",
+    "www.oracle.com(roving-edge)"
    ],
-   "coverage": "carry 8件は全て findings/checked_ok/unverified に振り分け。残りの語（Vertex AI・Kendra・Bedrock Agents・Fraud Detector・Forecast・Migration Hub・Cache for Redis・Anomaly Detector・AD B2C・Deployment Manager・Custom Vision）は、BANK では既に時点と状態つきの注記があり正しいと確認、CLOUD_KW はキーワード列挙で事実の主張ではないため直さない。Migration Hub のみ終了日の追記案。見ていない範囲：BANK 全体（約320KB）は時点注記つきの問題が中心で全問は読んでいない、GLOSSARY・CLOUD_GLOSSARY_EN・CLOUD_DOJO_EN の固有名詞は市場シェアと23ai以外は精査せず、OCI の記述は公式ページを開けず未確認。リポジトリは worktree が存在しなかったためメインの /home/user/Test-MasaGen（読み取りのみ）を R として使用。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "docs.oracle.com",
-    "blogs.oracle.com",
-    "www.srgresearch.com",
-    "www.theregister.com",
-    "www.infoq.com"
-   ]
+   "coverage": "候補と『残り』の語はすべて目を通した。残り: Vertex AI/Kendra/Bedrock Agents/Fraud Detector/Forecast/Migration Hub/Cache for Redis/Anomaly Detector/AD B2C/Deployment Manager/Custom Vision は、CLOUD_KW(正解判定用キーワード。表示されない)は残し、BANK・比較表は注記済みのため追加の修正なし。CLOUD_DATAは4社の行を一通り確認(出典を開いたのは変化が疑わしい行)、BANKは『時点』注記の25問とサービス名で抽出した問題のみで、481問の全文は読んでいない。GLOSSARYは市場シェア以外は一般用語として未照合。CLOUD_DOJO_EN・CLOUD_GLOSSARY_ENは直した行の対訳のみ。4社の違い早見は生成AI基盤と自社AIチップ以外の数値(Exada 100万IOPS等)未照合。料金図・移行7R図は未確認。画面表示(tabtext)は未実施。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "dojo-certs": {
    "status": "checked",
@@ -275,22 +261,26 @@
   },
   "toolbox-proposal": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 1,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
    "rejected": 0,
    "unverified": 4,
-   "checked_ok": 9,
+   "checked_ok": 13,
    "blocked_hosts": [
     "www.dbs.com",
-    "iea.org"
+    "www.mckinsey.com",
+    "www.meti.go.jp",
+    "www.iea.org",
+    "www.sec.gov",
+    "ir.aboutamazon.com",
+    "www.spglobal.com",
+    "mlq.ai",
+    "www.gartner.com"
    ],
-   "coverage": "carry 4件はすべて処理（$0.99・Intercom改称＝確認済で原稿は反映済み、Amazon耐用年数＝確認済、DBS・MIT＝二次情報のみで一部未確認、IFRIC/日本基準＝未着手）。照合は約15件（Fin料金、Intercom改称、Amazon 10-K、DBS、Menlo、AI事業者ガイドライン1.2版、AI推進法、コロラド、EU AIオムニバス、総務省45.6%、IEA、BCG、パーソル総研1,775万時間（二次のみ・2024-10推計が最新）、Moderna 750 GPTs（OpenAI事例・二次のみ））。見ていない範囲：TBX の Evals ツール名（固有名詞が少なく、TBX_EVAL_OPS 等はツール名を含まないため）、PF3_PLANS・LAB_*・CONTRACT_FORMS の料金・単価の個別照合、salesdojo・livedojo の個別事例、data/govdojo/facts.json との機械的な突き合わせ（コロラド・AI事業者ガイドライン・AI推進法は原稿内の文言を目視で確認したのみ）。モデル価格は担当定数内に記述が無かった。cand の『最新と書く』21件は『最新版管理』『今年度』等の一般語で時点依存の事実ではなく、過ぎた予定のIEA・古い時点の総務省は上記で確認。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "www.dbs.com",
-    "iea.org"
-   ]
+   "coverage": "見た：候補全件と持ち越し8件、PROP_*・CONTRACT_FORMS・GOV_GATE_*・FIN_GATE_*・TBX_CASES ほかの主な箇所、SALES_DRILLS・DISC_QS・CASE_CARDS は固有名詞と数字の grep と該当箇所の抜き読みのみ（全文は読んでいない）。「古いと確かめた語の残り」は0件。見ていない：BCG 2.4倍・TSR2.3倍、46% PoC放棄（S&P）、Splunk 55%、Agentforce 70%、パーソル 1,775万時間、LIVE_PERSONAS・PF3_PLANS・WSX_* の細部、画面(tabtext)での確認。Amazon の耐用年数は前回(12-16)の確認のまま。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "govdojo": {
    "status": "checked",
@@ -454,45 +444,21 @@
   },
   "aidd-library": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
    "rejected": 0,
-   "unverified": 9,
-   "checked_ok": 8,
+   "unverified": 4,
+   "checked_ok": 12,
    "blocked_hosts": [
-    "thoughtworks.com",
-    "www.thoughtworks.com",
-    "dora.dev",
-    "www.infoq.com",
-    "web.archive.org",
-    "www.hitachi.co.jp",
-    "www.hitachi.com",
-    "resources.anthropic.com",
-    "www.greptile.com",
     "mckinsey.com",
-    "resources.jetbrains.com",
-    "www.nttdata.com",
-    "(403) www.pwc.com",
-    "(403) www.meti.go.jp",
-    "(403) www.bcg.com"
+    "www.mckinsey.com",
+    "www.meti.go.jp（403の2件）",
+    "home.jeita.or.jp/system/seminar/（403/404）"
    ],
-   "coverage": "全95件のURLを curl で1件ずつ開閉確認（200/206＝開く 79、404＝3、403＝4、接続拒否＝9）。本文まで照合したのは v01・v10・v21・v52・v56・v63・v65・v69 の8件（日付・主要数値）と IPA DX動向の一覧。DORA・Thoughtworks Radar・McKinsey・JetBrains・日立・NTTデータ等はホスト不許可で原文を見ていない。スピーカーデック約50件は到達確認のみ。示唆6観点(i1〜i6)の refs に含まれる資料は、404の3件を含まず、根拠を失っていない。要旨・主要データは各資料の記述として直していない。",
-   "proxy_blocked": [
-    "thoughtworks.com",
-    "www.thoughtworks.com",
-    "dora.dev",
-    "www.infoq.com",
-    "web.archive.org",
-    "www.hitachi.co.jp",
-    "www.hitachi.com",
-    "resources.anthropic.com",
-    "www.greptile.com",
-    "mckinsey.com",
-    "resources.jetbrains.com",
-    "www.nttdata.com"
-   ],
-   "last_checked": "2026-12-16"
+   "coverage": "資料95件の全URLを curl で確認（2026-12-22）：89件は200/206でHTMLやPDFを返す（うち v31 は301で移転、v42 は www 付きへ転送）、404が3件（v25・v26・v39、原稿で dead 表示済み）、403が2件（v24・v60）、取得エラー1件（v66）。HTMLの資料はページ題名を原稿と照合。PDFの本文は読み直していない（v21の新旧のみ比較）。定点資料：DORA・IPA DX動向・IPAソフトウェア動向調査は原稿の版が最新。Technology Radar は Vol.35 あり（未確認欄に判断事項として記載）。BCG・Anthropic の新版は検索で見つからず（発行元の一覧ページでは未確認）。JetBrains・Greptile・McKinsey・PwC・CSA・JRIなどの後続版は系統的には調べていない。示唆6観点は refs の実在とリンク切れ非該当を機械確認し、資料の差し替え・削除が無いので文は変えていない。クイズ MCQS の変更なし。",
+   "proxy_blocked": [],
+   "last_checked": "2026-12-22"
   }
  },
  "runs": [
@@ -708,6 +674,19 @@
    "partial": 0,
    "rejected": 0,
    "unverified": 21
+  },
+  {
+   "date": "2026-12-22",
+   "areas": [
+    "factbook-a",
+    "cloud-dojo",
+    "toolbox-proposal",
+    "aidd-library"
+   ],
+   "fixed": 31,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 17
   }
  ]
 }
