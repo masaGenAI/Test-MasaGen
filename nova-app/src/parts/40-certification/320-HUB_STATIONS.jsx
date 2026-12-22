@@ -205,7 +205,7 @@ function App(){
             <button onClick={() => setLang(en ? "ja" : "en")} style={{ marginLeft: "auto", background: "#fff", border: `1px solid ${GC.mid}`, color: GC.deep, borderRadius: 8, padding: "5px 12px", fontSize: 12, fontWeight: 700, cursor: "pointer" }}>{en ? "日本語" : "EN"}</button>
           </div>
           <div style={{ fontSize: 12.5, color: "#4A6157", lineHeight: 1.75, marginBottom: 14 }}>
-            {en ? "Forty-five questions per set, five drawn from each of the nine security & governance banks, with the source certificate hidden until you answer. The point is transfer: seeing that one piece of knowledge serves several exams — and which certificate's territory you are weakest in. Unofficial study aid; verify scope against each official outline." : "1セット45問 — セキュリティ・ガバナンス9資格の問題バンクから5問ずつを横断出題する。出題元の資格は答えるまで伏せられる。狙いは転移の実感：1つの知識が複数の試験に効くこと、そして自分がどの資格の領域で弱いかを見ること。非公式の学習補助であり、出題範囲は各公式の試験要項で確認すること。"}
+            {en ? "Forty-five questions per set, five drawn from each of the nine governance & audit banks, with the source certificate hidden until you answer. The point is transfer: seeing that one piece of knowledge serves several exams — and which certificate's territory you are weakest in. Unofficial study aid; verify scope against each official outline." : "1セット45問 — ガバナンス・監査9資格（セキュリティ・ガバナンスの7資格と Abitus の CISA・AAIA）の問題バンクから5問ずつを横断出題する。出題元の資格は答えるまで伏せられる。狙いは転移の実感：1つの知識が複数の試験に効くこと、そして自分がどの資格の領域で弱いかを見ること。非公式の学習補助であり、出題範囲は各公式の試験要項で確認すること。"}
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,200px),1fr))", gap: 10 }}>
             {[1, 2, 3].map((n) => (
@@ -992,7 +992,7 @@ const HUB_STATIONS = [
     accent: "#455A64",
     deep: "#2E3B42",
     vendor: "ISACA",
-    category: "secgov",
+    category: "abitus",
     Comp: Station_AAIA,
   },
   {
@@ -1006,16 +1006,30 @@ const HUB_STATIONS = [
     accent: "#2C5282",
     deep: "#1A365D",
     vendor: "ISACA",
-    category: "secgov",
+    category: "abitus",
     Comp: Station_CISA,
+  },
+  {
+    id: "cia",
+    official: "https://www.theiia.org/en/certifications/cia/",
+    code: "CIA",
+    ja: "公認内部監査人（Certified Internal Auditor）",
+    en: "Certified Internal Auditor",
+    descJa: "IIA（内部監査人協会）が認定する内部監査の国際資格。3科目。いまは枠だけで、問題と対策はまだ無い。",
+    descEn: "The IIA's global internal audit credential, in three parts. Placeholder only — no questions or study material yet.",
+    accent: "#7A4E9C",
+    deep: "#4B2E63",
+    vendor: "IIA",
+    category: "abitus",
+    Comp: Station_CIA,
   },
   {
     id: "govmix",
     code: "GOV MIX",
     ja: "AIガバナンス横断模試",
     en: "Cross-Cert Governance Mock",
-    descJa: "セキュリティ・ガバナンス9資格の問題バンクから毎セット45問（各5問）を横断出題。出題元の資格は解答後に表示され、結果は「弱い資格順」で返る。1つの知識が複数試験に効く感覚を作るための混成演習。",
-    descEn: "Forty-five questions per set drawn across the nine security & governance banks, five each, with the source certificate revealed only after answering. Results return weakest-certificate-first.",
+    descJa: "ガバナンス・監査9資格（セキュリティ・ガバナンスの7資格と Abitus の CISA・AAIA）の問題バンクから毎セット45問（各5問）を横断出題。出題元の資格は解答後に表示され、結果は「弱い資格順」で返る。1つの知識が複数試験に効く感覚を作るための混成演習。",
+    descEn: "Forty-five questions per set drawn across the nine governance & audit banks (seven security & governance certs plus CISA and AAIA under Abitus), five each, with the source certificate revealed only after answering. Results return weakest-certificate-first.",
     accent: "#3ED6A7",
     deep: "#0E7A5F",
     vendor: "統合演習",
@@ -1078,6 +1092,7 @@ const CERT_LEVEL = {
   aaism: "professional", // AAISM Advanced in AI Security Management（ISACA）
   aair: "professional", // AAIR Advanced in AI Risk（ISACA）
   aaia: "professional", // AAIA Advanced in AI Audit（ISACA）
+  cia: "professional", // CIA 公認内部監査人（IIA）
   cisa: "professional", // CISA Certified Information Systems Auditor（ISACA）
   // Professional / Expert（上級・アーキテクト）
   ab100: "professional", // AB-100 Agentic AI Business Solutions Architect
@@ -1125,6 +1140,7 @@ const CERT_ELIGIBILITY = {
   aaism:      { tier: "prereq",     label: "Prior cert required", tipJa: "個人が取得する上級資格。受験にはCISMまたはCISSPの保有が前提です（ISACA）。（2026年10月確認）", tipEn: "Individual advanced credential — requires holding CISM or CISSP first (ISACA). (checked October 2026)" },
   aair:       { tier: "prereq",     label: "Prior cert required", tipJa: "個人が取得する上級資格。受験にはCISA/CISM/CRISC/CISSP等（対象資格のいずれか）の保有が前提です（ISACA）。（2026年10月確認）", tipEn: "Individual advanced credential — requires one qualifying cert first (CISA/CISM/CRISC/CISSP, etc.) (ISACA). (checked October 2026)" },
   aaia:       { tier: "prereq",     label: "Prior cert required", tipJa: "個人が取得する上級資格。受験にはCISAの保有、またはIT監査・ITアドバイザリーの職務にあるCIA・米国公認会計士（CPA）等の保有が前提です（ISACA）。（2026年10月確認）", tipEn: "Individual advanced credential — requires holding CISA, or CIA / US CPA etc. while in an IT audit or IT advisory role (ISACA). (checked October 2026)" },
+  cia:        { tier: "experience", label: "Experience required", tipJa: "個人が取得する資格。学士（または同等）と内部監査の実務1年が要件ですが、実務経験を積む前に受験できます（IIA）。（2026年12月確認）", tipEn: "Individual credential. Requires a bachelor's degree (or equivalent) and one year of internal audit experience; you may sit the exam before gaining the experience (IIA). (Checked Dec 2026)" },
 };
 
 // 資格はベンダー別にグルーピングする（Microsoft は Microsoft でまとめる）。
@@ -1133,7 +1149,8 @@ const HUB_CATEGORIES = [
   { id: "microsoft", ja: "Microsoft", en: "Microsoft", accent: "#1F6FEB" },
   { id: "googlecloud", ja: "Google Cloud", en: "Google Cloud", accent: "#1A73E8" },
   { id: "anthropic", ja: "Anthropic", en: "Anthropic", accent: "#C8633F" },
-  { id: "others", ja: "Others", en: "Others", accent: "#2563EB" },
+  { id: "others", ja: "AICX", en: "AICX", accent: "#2563EB" },
+  { id: "abitus", ja: "Abitus", en: "Abitus", accent: "#7A4E9C" },
   { id: "secgov", ja: "セキュリティ・ガバナンス", en: "Security & Governance", accent: "#5B54C9" },
 ];
 
@@ -1188,7 +1205,7 @@ function CertOverlapMap({ lang }) {
     <div style={{ background: HUB.panel, border: `1px solid ${HUB.border}`, borderRadius: 14, marginTop: 26, overflow: "hidden" }}>
       <button onClick={() => setOpen(!open)}
         style={{ width: "100%", textAlign: "left", background: "transparent", border: "none", color: HUB.ink, padding: "16px 20px", cursor: "pointer", display: "flex", alignItems: "center", gap: 10 }}>
-        <span style={{ fontSize: 14, fontWeight: 800 }}>{ja ? "セキュリティ・ガバナンス9資格の重なりマップ — 学習順序の設計" : "Overlap Map for the Nine Security & Governance Certifications"}</span>
+        <span style={{ fontSize: 14, fontWeight: 800 }}>{ja ? "ガバナンス・監査9資格の重なりマップ — 学習順序の設計" : "Overlap Map for the Nine Security & Governance Certifications"}</span>
         <span style={{ marginLeft: "auto", fontSize: 18, color: HUB.signal }}>{open ? "−" : "+"}</span>
       </button>
       {open && (

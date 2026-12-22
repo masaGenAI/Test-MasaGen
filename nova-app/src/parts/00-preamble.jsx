@@ -27,6 +27,8 @@ import ITSEC_PRAC from "./data/itsec-practice.json";
 import AIDD_LIB from "./data/aidd-library.json";
 // TechHub「開発の基礎」の60語（原稿 data/devbasics/、python3 data/devbasics/build.py が生成）
 import DEVBASICS from "./data/devbasics.json";
+// Consulting Hub「構造化・言語化ドリル」（原稿 data/consulting/struct/、python3 data/consulting/struct/build.py が生成）
+import STRUCT_DRILLS from "./data/struct-drills.json";
 
 // =============================================================================
 // QUIZ SAVE SLOT — ゲームのセーブのように、クイズの途中経過を1スロット保存/再開する

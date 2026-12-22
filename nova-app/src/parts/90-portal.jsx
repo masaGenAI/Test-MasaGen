@@ -109,8 +109,8 @@ const NOVA_STATIONS = [
     Icon: IconCert,
     ja: "Certification Hub",
     en: "Certification Hub",
-    tagJa: "51資格＋横断模試",
-    tagEn: "51 certs + cross mock",
+    tagJa: "52資格＋横断模試",
+    tagEn: "52 certs + cross mock",
   },
   {
     id: "languagehub",
@@ -1101,7 +1101,11 @@ const BOOTCAMP_OPTIONAL = [
   { id:"OPT-LA", opt:true, hub:"liberalarts", to:"liberalarts", name:["Liberal Arts","Liberal Arts"],
     ...(() => {
       const la = __NOVA_HUB_STATS__.la, EN = { art: "Arts & expression", lang: "Language & thought", human: "People & society", nature: "Nature & cosmos" };
-      const tasks = (la.groups || []).map(([g, ja]) => ({ g: [ja, EN[g] || ja], items: (la.doms || []).filter((d) => d[3] === g).map((d) => [d[1], d[2]]) }));
+      // 2026-12-22 以降に足した領域（キャッチコピーなど）は、前からの記録がずれないよう末尾の別グループにまとめる
+      const LATE = ["copy"];
+      const tasks = (la.groups || []).map(([g, ja]) => ({ g: [ja, EN[g] || ja], items: (la.doms || []).filter((d) => d[3] === g && !LATE.includes(d[0])).map((d) => [d[1], d[2]]) }));
+      const late = (la.doms || []).filter((d) => LATE.includes(d[0]));
+      if (late.length) tasks.push({ g: ["あとから足した領域", "Domains added later"], items: late.map((d) => [d[1], d[2]]) });
       return { meta: [`${la.domains}領域（1領域=1タスク）・雑学${nf(la.trivia)}問`, `${la.domains} domains · ${nf(la.trivia)} trivia`], tasks };
     })() },
 ];

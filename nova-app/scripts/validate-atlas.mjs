@@ -47,7 +47,10 @@ function checkLang(A, tag, qmark) {
     for (const k of ['n', 'en', 'by', 'y', 'd', 's', 'c', 'ai', 'ask']) if (typeof it[k] !== 'string' || !it[k]) errs.push(`${tag} 欠損 ${k}: ${it.id}`);
     if (it.ask && !it.ask.trim().endsWith(qmark)) errs.push(`${tag} 問いの末尾: ${it.id}`);
     if (!it.m || !it.m.length || it.m.some((m) => !A.meta[m])) errs.push(`${tag} メタ原理不正: ${it.id}`);
-    if (it.id[0] === 'L' ? !A.grades[it.g] : it.g) errs.push(`${tag} 根拠グレード不正: ${it.id}`);
+    // 根拠グレード：法則は必須。戦略・フレームワークは 2026-12-22 から付ける（付けるなら S〜D のどれか）
+    if (it.id[0] === 'L' ? !A.grades[it.g] : (it.g !== undefined && !A.grades[it.g])) errs.push(`${tag} 根拠グレード不正: ${it.id}`);
+    // 原典（src）：あるなら [{t, u(https)}]
+    if (it.src !== undefined && !(Array.isArray(it.src) && it.src.length && it.src.every((x) => x && typeof x.t === 'string' && x.t && /^https:\/\//.test(x.u || '')))) errs.push(`${tag} 原典の形が不正: ${it.id}`);
   }
   for (const [c, nums] of Object.entries(byCat)) nums.forEach((n, i) => { if (n !== i + 1) errs.push(`${tag} 連番の欠落: ${c}`); });
   const need = (arr, where, layer) => (arr || []).forEach((id) => {
@@ -96,9 +99,11 @@ const nEN = checkLang(EN, 'EN', '?');
     return a.forEach((v, i) => parity(v, b[i], `${p}/${i}`));
   }
   if (a && typeof a === 'object') {
-    const ka = Object.keys(a).sort().join(), kb = b && typeof b === 'object' ? Object.keys(b).sort().join() : '';
+    // 原典（src）と根拠の説明（gn）は日本語版だけに持つ（書誌は原語のまま。英語版の画面も日本語版から引く）
+    const JA_ONLY = /^\/items\/\d+$/.test(p) ? ['src', 'gn'] : [];
+    const ka = Object.keys(a).filter((k) => !JA_ONLY.includes(k)).sort().join(), kb = b && typeof b === 'object' ? Object.keys(b).filter((k) => !JA_ONLY.includes(k)).sort().join() : '';
     if (ka !== kb) return errs.push(`キーの不一致 ${p}`);
-    return Object.keys(a).forEach((k) => parity(a[k], b[k], `${p}/${k}`));
+    return Object.keys(a).filter((k) => !JA_ONLY.includes(k)).forEach((k) => parity(a[k], b[k], `${p}/${k}`));
   }
   if (a !== b) errs.push(`値の不一致 ${p}`);
 })(JA, EN, '');

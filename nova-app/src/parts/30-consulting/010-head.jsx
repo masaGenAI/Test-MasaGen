@@ -44,7 +44,7 @@ const L = {
     progress: { ja: "進捗", en: "Progress" }, srs: { ja: "間隔反復", en: "Spaced Rep" },
     bpr: { ja: "業務改革の進め方", en: "Process Reform" }, change: { ja: "チェンジマネジメント", en: "Change Management" }, delivery: { ja: "デリバリーの基本", en: "Delivery Basics" },
     tools: { ja: "Excel・PowerPoint の基本", en: "Excel & PowerPoint" }, practicequiz: { ja: "実務クイズ", en: "Practice Quiz" },
-    turning: { ja: "事業転換の事例集", en: "Turning-Point Cases" }, tpatterns: { ja: "パターンで見る", en: "Patterns" },
+    turning: { ja: "事業転換の事例集", en: "Turning-Point Cases" }, structdrill: { ja: "構造化・言語化ドリル", en: "Structuring Drills" }, tpatterns: { ja: "パターンで見る", en: "Patterns" },
   },
   check: { ja: "回答する", en: "Check" }, next: { ja: "次の問題", en: "Next" }, prev: { ja: "前へ", en: "Back" },
   backStep: { ja: "1つ戻る", en: "Step back" },

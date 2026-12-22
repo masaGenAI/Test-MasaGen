@@ -1,0 +1,2937 @@
+{
+ "L1-01": {
+  "src": [
+   {
+    "t": "V. Pareto『Cours d'économie politique』Lausanne, 1896–97（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Vilfredo_Pareto"
+   },
+   {
+    "t": "J. M. Juranによる品質管理への一般化（Pareto principle）（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Pareto_principle"
+   }
+  ],
+  "g": "C",
+  "gn": "所得・土地の偏りの観察をジュランが品質管理へ一般化した経験則。80対20の比率は固定ではない"
+ },
+ "L1-02": {
+  "src": [
+   {
+    "t": "B. Mandelbrot「The Variation of Certain Speculative Prices」The Journal of Business, 36, 1963",
+    "u": "https://ideas.repec.org/a/ucp/jnlbus/v36y1963p394.html"
+   },
+   {
+    "t": "X. Gabaix「Power Laws in Economics and Finance」Annual Review of Economics, 1, 2009",
+    "u": "https://ideas.repec.org/a/anr/reveco/v1y2009p255-294.html"
+   },
+   {
+    "t": "A. Clauset, C. R. Shalizi & M. E. J. Newman「Power-law distributions in empirical data」2007（arXiv）",
+    "u": "https://arxiv.org/abs/0706.1062"
+   }
+  ],
+  "g": "A",
+  "gn": "所得・都市規模・株価収益などで裾の厚い分布が広く確認。ただし厳密なべき乗則かはデータ次第"
+ },
+ "L1-03": {
+  "src": [
+   {
+    "t": "L. Pacioli『Summa de arithmetica』Venice, 1494（72の法則の早い記述）（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Rule_of_72"
+   },
+   {
+    "t": "MacTutor数学史「Luca Pacioli」（セント・アンドルーズ大学）",
+    "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/"
+   }
+  ],
+  "g": "S",
+  "gn": "利息が元本に加わる計算の数学的帰結。72の法則は倍になる期間の近似式"
+ },
+ "L1-04": {
+  "src": [
+   {
+    "t": "J. Bernoulli『Ars Conjectandi』1713（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Law_of_large_numbers"
+   },
+   {
+    "t": "MacTutor数学史「Jacob Bernoulli」（セント・アンドルーズ大学）",
+    "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/"
+   }
+  ],
+  "g": "S",
+  "gn": "確率論で証明された定理。独立同分布などの前提のもとで成り立つ"
+ },
+ "L1-05": {
+  "src": [
+   {
+    "t": "F. Galton「Regression towards Mediocrity in Hereditary Stature」Journal of the Anthropological Institute, 1886",
+    "u": "https://pdf.galton.org/essays/1880-1889/galton-1886-jaigi-regression-stature.pdf"
+   },
+   {
+    "t": "平均への回帰の数理（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+   }
+  ],
+  "g": "S",
+  "gn": "相関が完全でない2つの測定値の間では、統計的に必ず生じる現象"
+ },
+ "L1-06": {
+  "src": [
+   {
+    "t": "フィードバックの概説（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Feedback"
+   },
+   {
+    "t": "The Donella Meadows Project「Systems Thinking Resources」",
+    "u": "https://donellameadows.org/systems-thinking-resources/"
+   }
+  ],
+  "g": "S",
+  "gn": "制御理論・システム論で数学的に記述できる構造。個々の社会システムへの当てはめは別途検証が要る"
+ },
+ "L1-07": {
+  "src": [
+   {
+    "t": "C. Sprengel・J. von Liebigの最小律（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Liebig%27s_law_of_the_minimum"
+   }
+  ],
+  "g": "S",
+  "gn": "最も不足する要素が全体を制約するという関係。実際の作物生育では要素間の相互作用もある"
+ },
+ "L1-08": {
+  "src": [
+   {
+    "t": "R. Clausiusによるエントロピーの定義（1865）（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Entropy"
+   },
+   {
+    "t": "熱力学第二法則（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"
+   }
+  ],
+  "g": "S",
+  "gn": "熱力学第二法則として物理学で確立。比喩として組織に使う場合は別の話"
+ },
+ "L1-09": {
+  "src": [
+   {
+    "t": "W. R. Ashby『An Introduction to Cybernetics』Chapman & Hall, 1956（Principia Cyberneticaの紹介ページ）",
+    "u": "https://pespmc1.vub.ac.be/ASHBBOOK.html"
+   },
+   {
+    "t": "必要多様性の法則（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Variety_(cybernetics)"
+   }
+  ],
+  "g": "S",
+  "gn": "情報量の観点から制御に必要な多様性の下限を示す論理的帰結"
+ },
+ "L1-10": {
+  "src": [
+   {
+    "t": "J. Gall『General Systemantics』1975（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/John_Gall_(author)"
+   }
+  ],
+  "g": "C",
+  "gn": "著者の観察に基づく経験則で、定量的な検証は限られる"
+ },
+ "L1-11": {
+  "src": [
+   {
+    "t": "R. Lusserの積の法則（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Lusser%27s_law"
+   }
+  ],
+  "g": "S",
+  "gn": "独立した直列要素の信頼性は各信頼性の積になるという確率の帰結。独立性が前提"
+ },
+ "L1-12": {
+  "src": [
+   {
+    "t": "J. Reason「Human error: models and management」BMJ, 320, 2000",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/"
+   },
+   {
+    "t": "J. Reason『Human Error』Cambridge University Press, 1990（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Swiss_cheese_model"
+   }
+  ],
+  "g": "C",
+  "gn": "事故の起こり方を説明する概念モデルで、定量的な検証は限られる"
+ },
+ "L1-13": {
+  "src": [
+   {
+    "t": "G. Amdahlの1967年の発表と法則（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+   }
+  ],
+  "g": "S",
+  "gn": "並列化できない部分が速度向上の上限を決めるという数学的な帰結"
+ },
+ "L1-14": {
+  "src": [
+   {
+    "t": "J. D. C. Little「A Proof for the Queuing Formula: L = λW」Operations Research, 9(3), 1961",
+    "u": "https://ideas.repec.org/a/inm/oropre/v9y1961i3p383-387.html"
+   }
+  ],
+  "g": "S",
+  "gn": "定常状態などの緩い前提で L=λW が数学的に証明されている"
+ },
+ "L1-15": {
+  "src": [
+   {
+    "t": "R. K. Merton「The Matthew Effect in Science」Science, 159(3810), 1968",
+    "u": "https://garfield.library.upenn.edu/merton/matthew1.pdf"
+   },
+   {
+    "t": "A.-L. Barabási & R. Albert「Emergence of Scaling in Random Networks」1999（arXiv）",
+    "u": "https://arxiv.org/abs/cond-mat/9910332"
+   },
+   {
+    "t": "A. Broido & A. Clauset「Scale-free networks are rare」2018（arXiv）",
+    "u": "https://arxiv.org/abs/1801.03400"
+   }
+  ],
+  "g": "B",
+  "gn": "引用などで実証は多いが、ネットワークが広くべき乗則に従うという主張には反証もある"
+ },
+ "L1-16": {
+  "src": [
+   {
+    "t": "S. Newcomb（1881）・F. Benford（1938）の法則と実例（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Benford%27s_law"
+   },
+   {
+    "t": "N. Gauvrit & J.-P. Delahaye「Scatter and regularity imply Benford's law... and more」2009（arXiv）",
+    "u": "https://arxiv.org/abs/0910.1359"
+   }
+  ],
+  "g": "A",
+  "gn": "多くの実データで確認され、ばらつきの大きい数値で成り立つ理由の数理的説明もある。適用外のデータもある"
+ },
+ "L1-17": {
+  "src": [
+   {
+    "t": "J. Sprenger & N. Weinberger「Simpson's Paradox」Stanford Encyclopedia of Philosophy, 2021",
+    "u": "https://plato.stanford.edu/entries/paradox-simpson/"
+   }
+  ],
+  "g": "S",
+  "gn": "集計の仕方で関係が逆転しうることは算術として成り立つ"
+ },
+ "L2-01": {
+  "src": [
+   {
+    "t": "H. A. Simon「A Behavioral Model of Rational Choice」Quarterly Journal of Economics, 69(1), 1955",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v69y1955i1p99-118..html"
+   },
+   {
+    "t": "S. DellaVigna「Psychology and Economics: Evidence from the Field」Journal of Economic Literature, 47(2), 2009",
+    "u": "https://ideas.repec.org/a/aea/jeclit/v47y2009i2p315-72.html"
+   },
+   {
+    "t": "G. Wheeler「Bounded Rationality」Stanford Encyclopedia of Philosophy, 2018",
+    "u": "https://plato.stanford.edu/entries/bounded-rationality/"
+   }
+  ],
+  "g": "A",
+  "gn": "合理性の限界は実験・実地の多数の研究で支持され、行動経済学の基礎になっている"
+ },
+ "L2-02": {
+  "src": [
+   {
+    "t": "D. Kahneman & A. Tversky「Prospect Theory: An Analysis of Decision under Risk」Econometrica, 47(2), 1979",
+    "u": "https://ideas.repec.org/a/ecm/emetrp/v47y1979i2p263-91.html"
+   },
+   {
+    "t": "A. L. Brown ほか「Meta-analysis of Empirical Estimates of Loss Aversion」Journal of Economic Literature, 62(2), 2024",
+    "u": "https://ideas.repec.org/a/aea/jeclit/v62y2024i2p485-516.html"
+   },
+   {
+    "t": "K. Ruggeri ほか「Replicating patterns of prospect theory for decision under risk」Nature Human Behaviour, 4, 2020",
+    "u": "https://www.nature.com/articles/s41562-020-0886-x"
+   }
+  ],
+  "g": "A",
+  "gn": "150論文607推定のメタ分析で損失回避係数は平均約2。19か国の追試でもプロスペクト理論を概ね再現"
+ },
+ "L2-03": {
+  "src": [
+   {
+    "t": "W. Hart ほか「Feeling Validated Versus Being Correct」Psychological Bulletin, 135(4), 2009",
+    "u": "https://www.asc.upenn.edu/sites/default/files/2021-07/e3eff4_83d489cddb27426987a06414c6a8ebfb.pdf"
+   },
+   {
+    "t": "P. Wason（1960）の実験と確証バイアス（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Confirmation_bias"
+   }
+  ],
+  "g": "A",
+  "gn": "選択的接触のメタ分析（91研究）で、自分に合う情報を好む傾向が中程度（d=0.36）確認されている"
+ },
+ "L2-04": {
+  "src": [
+   {
+    "t": "A. Tversky & D. Kahneman（1974）のアンカリング（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Anchoring_effect"
+   },
+   {
+    "t": "L. Li, Z. Maniadis & C. Sedikides「Anchoring in Economics: A Meta-Analysis」Journal of Behavioral and Experimental Economics, 90, 2021",
+    "u": "https://www.southampton.ac.uk/~crsi/Li,%20Maniadis,%20&%20Sedikides,%202021,%20JEBE.pdf"
+   }
+  ],
+  "g": "A",
+  "gn": "多くの追試があり、支払意思額の53研究のメタ分析でも中程度の効果。初期の研究より効果は小さい"
+ },
+ "L2-05": {
+  "src": [
+   {
+    "t": "H. R. Arkes & C. Blumer「The psychology of sunk cost」Organizational Behavior and Human Decision Processes, 35(1), 1985",
+    "u": "https://ideas.repec.org/a/eee/jobhdp/v35y1985i1p124-140.html"
+   },
+   {
+    "t": "S. Roth, T. Robbert & L. Straus「On the sunk-cost effect in economic decision-making: a meta-analytic review」Business Research, 8, 2015",
+    "u": "https://link.springer.com/article/10.1007/s40685-014-0014-8"
+   }
+  ],
+  "g": "B",
+  "gn": "98効果量のメタ分析で効果はあるが、大きさは意思決定の種類などの条件で変わる"
+ },
+ "L2-06": {
+  "src": [
+   {
+    "t": "W. Samuelson & R. Zeckhauser「Status quo bias in decision making」Journal of Risk and Uncertainty, 1, 1988",
+    "u": "https://link.springer.com/article/10.1007/BF00055564"
+   },
+   {
+    "t": "Q. Xiao ほか「Revisiting status quo bias: Replication of Samuelson and Zeckhauser (1988)」Meta-Psychology, 5, 2021",
+    "u": "https://open.lnu.se/index.php/metapsychology/article/view/2470"
+   }
+  ],
+  "g": "A",
+  "gn": "原典の実験に加え、事前登録の追試で4場面中3場面が再現。場面により差がある"
+ },
+ "L2-07": {
+  "src": [
+   {
+    "t": "D. Laibson「Golden Eggs and Hyperbolic Discounting」Quarterly Journal of Economics, 112(2), 1997",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v112y1997i2p443-478..html"
+   },
+   {
+    "t": "T. Imai, T. A. Rutter & C. F. Camerer「Meta-Analysis of Present-Bias Estimation using Convex Time Budgets」Economic Journal, 131(636), 2021",
+    "u": "https://ideas.repec.org/a/oup/econjl/v131y2021i636p1788-1814..html"
+   },
+   {
+    "t": "G. Ainslie（1975）以来の双曲割引（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Hyperbolic_discounting"
+   }
+  ],
+  "g": "B",
+  "gn": "220推定のメタ分析で平均的な現在バイアスはあるが、研究間の差が大きく選択的報告も示唆される"
+ },
+ "L2-08": {
+  "src": [
+   {
+    "t": "R. Buehler, D. Griffin & M. Ross「Exploring the “Planning Fallacy”」Journal of Personality and Social Psychology, 67(3), 1994",
+    "u": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf"
+   },
+   {
+    "t": "D. Kahneman & A. Tversky（1979）が提唱した計画錯誤（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Planning_fallacy"
+   }
+  ],
+  "g": "A"
+ },
+ "L2-09": {
+  "src": [
+   {
+    "t": "A. Waldの軍用機の脆弱性推定（第二次大戦中）（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Survivorship_bias"
+   },
+   {
+    "t": "Abraham Waldの経歴（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Abraham_Wald"
+   }
+  ],
+  "g": "S",
+  "gn": "生き残った対象だけを見ると推定が偏ることは統計の選択バイアスとして数学的に示せる"
+ },
+ "L2-10": {
+  "src": [
+   {
+    "t": "E. Nuhfer ほか「Using Random Numbers to Understand Self-Assessed Competence」（米サウスフロリダ大学リポジトリ, Numeracy 9(1), 2016）",
+    "u": "https://digitalcommons.usf.edu/numeracy/vol9/iss1/art4/"
+   },
+   {
+    "t": "J. Kruger & D. Dunning（1999）と後続の議論（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect"
+   }
+  ],
+  "g": "D",
+  "gn": "能力の低い人ほど過大評価するという典型の図は、統計上の見かけでも生じうると指摘される"
+ },
+ "L2-11": {
+  "src": [
+   {
+    "t": "R. Cialdini『Influence: The Psychology of Persuasion』1984（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Robert_Cialdini"
+   },
+   {
+    "t": "N. J. Goldstein, R. B. Cialdini & V. Griskevicius「A Room with a Viewpoint」Journal of Consumer Research, 35(3), 2008",
+    "u": "https://ideas.repec.org/a/oup/jconrs/v35y2008i3p472-482.html"
+   }
+  ],
+  "g": "B",
+  "gn": "社会的証明などは現場実験で支持されるが、効き方は場面への合わせ方で変わる"
+ },
+ "L2-12": {
+  "src": [
+   {
+    "t": "R. M. Ryan & E. L. Deci「Self-Determination Theory and the Facilitation of Intrinsic Motivation...」American Psychologist, 55(1), 2000",
+    "u": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf"
+   },
+   {
+    "t": "G. R. Slemp ほか「Leader autonomy support in the workplace: A meta-analytic review」Motivation and Emotion, 42, 2018",
+    "u": "https://link.springer.com/article/10.1007/s11031-018-9698-y"
+   }
+  ],
+  "g": "A",
+  "gn": "職場の自律性支援のメタ分析（72研究・約3万人）などで理論の予測が広く支持。主に相関研究"
+ },
+ "L2-13": {
+  "src": [
+   {
+    "t": "G. Romeo & D. Conti「Exploring automation bias in human–AI collaboration」AI & Society, 41, 2026（オンライン公開2025）",
+    "u": "https://link.springer.com/article/10.1007/s00146-025-02422-7"
+   },
+   {
+    "t": "Mosier・Skitkaらの自動化バイアス研究（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Automation_bias"
+   }
+  ],
+  "g": "B",
+  "gn": "35研究の系統的レビューなどで確認されるが、起こる条件は利用者や設計で異なる"
+ },
+ "L2-14": {
+  "src": [
+   {
+    "t": "B. J. Dietvorst, J. P. Simmons & C. Massey「Overcoming Algorithm Aversion」Management Science, 64(3), 2018",
+    "u": "https://ideas.repec.org/a/inm/ormnsc/v64y2018i3p1155-1170.html"
+   },
+   {
+    "t": "H. Mahmud ほか「What influences algorithmic decision-making? A systematic literature review on algorithm aversion」Technological Forecasting and Social Change, 175, 2022",
+    "u": "https://ideas.repec.org/a/eee/tefoso/v175y2022ics0040162521008210.html"
+   }
+  ],
+  "g": "B",
+  "gn": "実験と80研究のレビューがあるが、起こりやすさはアルゴリズム・個人・課題の要因で変わる"
+ },
+ "L2-15": {
+  "src": [
+   {
+    "t": "M. Norton, D. Mochon & D. Ariely「The “IKEA Effect”: When Labor Leads to Love」HBS Working Paper 11-091, 2011（2012年に学術誌掲載）",
+    "u": "https://www.hbs.edu/ris/Publication%20Files/11-091.pdf"
+   },
+   {
+    "t": "後続の概念的追試を含む解説（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/IKEA_effect"
+   }
+  ],
+  "g": "B",
+  "gn": "原著者の実験と概念的追試があるが、作業を完成できないと弱まるなど条件つき"
+ },
+ "L2-16": {
+  "src": [
+   {
+    "t": "A. Kühberger「The Influence of Framing on Risky Decisions: A Meta-analysis」Organizational Behavior and Human Decision Processes, 75(1), 1998",
+    "u": "https://ideas.repec.org/a/eee/jobhdp/v75y1998i1p23-55.html"
+   },
+   {
+    "t": "A. Tversky & D. Kahneman（1981）のフレーミング効果（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)"
+   }
+  ],
+  "g": "A",
+  "gn": "メタ分析がある代表的な現象。大きさは条件で変わる（今回はメタ分析の書誌まで確認）"
+ },
+ "L2-17": {
+  "src": [
+   {
+    "t": "J. Sweller, J. J. G. van Merriënboer & F. Paas「Cognitive Architecture and Instructional Design: 20 Years Later」Educational Psychology Review, 31, 2019",
+    "u": "https://link.springer.com/article/10.1007/s10648-019-09465-5"
+   }
+  ],
+  "g": "B",
+  "gn": "教授設計の実験研究は多いが、負荷の測り方や適用範囲に議論がある"
+ },
+ "L2-18": {
+  "src": [
+   {
+    "t": "B. Alaybek ほか「All’s well that ends (and peaks) well? A meta-analysis of the peak-end rule and duration neglect」Organizational Behavior and Human Decision Processes, 170, 2022",
+    "u": "https://ideas.repec.org/a/eee/jobhdp/v170y2022ics0749597822000334.html"
+   }
+  ],
+  "by": "B.フレドリクソン & D.カーネマン",
+  "g": "A",
+  "gn": "174効果量のメタ分析でピークと終了時の影響が大きく、条件をまたいで頑健"
+ },
+ "L2-19": {
+  "src": [
+   {
+    "t": "D. Kahneman, J. Knetsch & R. Thaler「Experimental Tests of the Endowment Effect and the Coase Theorem」Journal of Political Economy, 98(6), 1990",
+    "u": "https://ideas.repec.org/a/ucp/jpolec/v98y1990i6p1325-48.html"
+   },
+   {
+    "t": "T. Tunçel & J. K. Hammitt「A new meta-analysis on the WTP/WTA disparity」Journal of Environmental Economics and Management, 68(1), 2014",
+    "u": "https://ideas.repec.org/a/eee/jeeman/v68y2014i1p175-187.html"
+   },
+   {
+    "t": "R. Thaler「Toward a positive theory of consumer choice」Journal of Economic Behavior & Organization, 1(1), 1980",
+    "u": "https://ideas.repec.org/a/eee/jeborg/v1y1980i1p39-60.html"
+   }
+  ],
+  "g": "B",
+  "gn": "実験で繰り返し観察されるが、WTAとWTPの差は財の種類や市場経験で大きく変わる"
+ },
+ "L3-01": {
+  "src": [
+   {
+    "t": "C. N. Parkinson「Parkinson's Law」The Economist, 1955年11月19日（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Parkinson%27s_law"
+   }
+  ],
+  "g": "C",
+  "gn": "風刺を交えた観察から生まれた経験則で、定量的な検証は限られる"
+ },
+ "L3-02": {
+  "src": [
+   {
+    "t": "A. Benson, D. Li & K. Shue「Promotions and the Peter Principle」Quarterly Journal of Economics, 134(4), 2019",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v134y2019i4p2085-2134..html"
+   }
+  ],
+  "g": "B",
+  "gn": "131社の営業職データで整合する結果があるが、対象職種が限られる"
+ },
+ "L3-03": {
+  "src": [
+   {
+    "t": "F. Brooks『The Mythical Man-Month』Addison-Wesley, 1975（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Brooks%27s_law"
+   }
+  ],
+  "g": "C",
+  "gn": "開発現場の経験に基づく法則で、著者自身も単純化だと述べている"
+ },
+ "L3-04": {
+  "src": [
+   {
+    "t": "M. Conway「How Do Committees Invent?」1968（著者の公式ページ）",
+    "u": "https://www.melconway.com/Home/Committees_Paper.html"
+   },
+   {
+    "t": "A. MacCormack, J. Rusnak & C. Baldwin「Exploring the Duality between Product and Organizational Architectures」HBS Working Paper 08-039（2012年にResearch Policy掲載）",
+    "u": "https://www.hbs.edu/ris/Publication%20Files/08-039_1861e507-1dc1-4602-85b8-90d71559d85b.pdf"
+   }
+  ],
+  "g": "B",
+  "gn": "同機能のソフトウェア製品の対比較で支持されたが、主にソフト開発での検証"
+ },
+ "L3-05": {
+  "src": [
+   {
+    "t": "R. Dunbar「Neocortex size as a constraint on group size in primates」Journal of Human Evolution, 22(6), 1992（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Dunbar%27s_number"
+   },
+   {
+    "t": "B. Gonçalves, N. Perra & A. Vespignani「Validation of Dunbar's number in Twitter conversations」2011（arXiv）",
+    "u": "https://arxiv.org/abs/1105.5170"
+   }
+  ],
+  "g": "B",
+  "gn": "Twitterの会話で100〜200人の上限を支持する分析がある一方、推定方法への批判もある"
+ },
+ "L3-06": {
+  "src": [
+   {
+    "t": "S. J. Karau & K. D. Williams「Social Loafing: A Meta-Analytic Review and Theoretical Integration」Journal of Personality and Social Psychology, 65(4), 1993",
+    "u": "https://scispace.com/pdf/social-loafing-a-meta-analytic-review-and-theoretical-22g4ic0jro.pdf"
+   },
+   {
+    "t": "M. Ringelmann（1913）の綱引き研究（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Ringelmann_effect"
+   }
+  ],
+  "g": "A",
+  "gn": "78研究のメタ分析で社会的手抜きは課題や対象をまたいで頑健と確認されている"
+ },
+ "L3-07": {
+  "src": [
+   {
+    "t": "C. Goodhart（1975）とM. Strathern（1997）の定式化（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+   }
+  ],
+  "g": "C",
+  "gn": "政策や評価制度の観察に基づく経験則で、一般的な定量検証は限られる"
+ },
+ "L3-08": {
+  "src": [
+   {
+    "t": "M. L. Frazier ほか「Psychological Safety: A Meta-Analytic Review and Extension」Personnel Psychology, 70(1), 2017",
+    "u": "https://digitalcommons.odu.edu/management_fac_pubs/13/"
+   }
+  ],
+  "g": "A",
+  "gn": "136の独立サンプル・2.2万人超のメタ分析で、先行要因と成果との関連が支持。主に相関研究"
+ },
+ "L3-09": {
+  "src": [
+   {
+    "t": "I. Janis『Victims of Groupthink』1972と実証研究の評価（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Groupthink"
+   }
+  ],
+  "g": "C",
+  "gn": "事例研究に基づく理論で、実証研究の支持は部分的にとどまると指摘されている"
+ },
+ "L3-10": {
+  "src": [
+   {
+    "t": "A. D. Chandler『Strategy and Structure』MIT Press, 1962（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Alfred_D._Chandler_Jr."
+   }
+  ],
+  "g": "C",
+  "gn": "4社を中心とする経営史の事例研究から導かれた命題で、定量的な検証は限られる"
+ },
+ "L3-11": {
+  "src": [
+   {
+    "t": "E. Hasegawa ほか「Lazy workers are necessary for long-term sustainability in insect societies」Scientific Reports, 6, 2016",
+    "u": "https://www.nature.com/articles/srep20846"
+   }
+  ],
+  "g": "D",
+  "gn": "アリの研究は怠け者が集団の長期存続に役立つというもので、人の組織の2:6:2を示すものではない"
+ },
+ "L3-12": {
+  "src": [
+   {
+    "t": "D. Kahneman ほか「Noise: How to Overcome the High, Hidden Cost of Inconsistent Decision Making」Harvard Business Review, 2016",
+    "u": "https://hbr.org/2016/10/noise"
+   },
+   {
+    "t": "J. M. Anderson, J. R. Kling & K. Stith「Measuring Interjudge Sentencing Disparity」Journal of Law and Economics, 42, 1999",
+    "u": "https://ideas.repec.org/a/ucp/jlawec/v42y1999i1p271-307.html"
+   },
+   {
+    "t": "D. Kahneman, O. Sibony & C. Sunstein『Noise』2021（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Noise:_A_Flaw_in_Human_Judgment"
+   }
+  ],
+  "g": "B",
+  "gn": "裁判官の量刑差などで判断のばらつきは実証。対策の効果や一般化は分野ごとの検証が要る"
+ },
+ "L3-13": {
+  "src": [
+   {
+    "t": "M. Hannan & J. Freemanらの組織生態学と構造的慣性（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Organizational_ecology"
+   },
+   {
+    "t": "M. T. Hannan の研究紹介ページ（J. Freemanとの「Structural inertia and organizational change」Am. Soc. Rev. 1984 に言及, スタンフォード大学）",
+    "u": "https://web.stanford.edu/~hannan/research.html"
+   }
+  ],
+  "g": "B"
+ },
+ "L3-14": {
+  "src": [
+   {
+    "t": "G. Ahuja「Competency Trap」The Palgrave Encyclopedia of Strategic Management, Palgrave Macmillan, 2016",
+    "u": "https://link.springer.com/rwe/10.1057/978-1-349-94848-2_385-1"
+   }
+  ],
+  "g": "B"
+ },
+ "L3-15": {
+  "src": [
+   {
+    "t": "M. C. Jensen & W. H. Meckling「Theory of the firm: Managerial behavior, agency costs and ownership structure」Journal of Financial Economics, 3(4), 1976",
+    "u": "https://ideas.repec.org/a/eee/jfinec/v3y1976i4p305-360.html"
+   },
+   {
+    "t": "E. P. Lazear「Performance Pay and Productivity」American Economic Review, 90(5), 2000",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v90y2000i5p1346-1361.html"
+   }
+  ],
+  "g": "A"
+ },
+ "L4-01": {
+  "src": [
+   {
+    "t": "A. Marshall『Principles of Economics』Macmillan, 1890（Econlib全文）",
+    "u": "https://www.econlib.org/library/Marshall/marP.html"
+   },
+   {
+    "t": "P.-H. Lin, C. F. Camerer ほか「Evidence of general economic principles of bargaining and trade from 2,000 classroom experiments」Nature Human Behaviour, 4, 2020",
+    "u": "https://www.nature.com/articles/s41562-020-0916-8"
+   },
+   {
+    "t": "V. L. Smith「An Experimental Study of Competitive Market Behavior」Journal of Political Economy, 70(2), 1962",
+    "u": "https://ideas.repec.org/a/ucp/jpolec/v70y1962p111.html"
+   }
+  ],
+  "g": "A",
+  "gn": "約2万件の教室実験で、ダブルオークションの価格と数量が需給均衡の予測に近く再現された"
+ },
+ "L4-02": {
+  "src": [
+   {
+    "t": "Econlib「Anne-Robert-Jacques Turgot」（The Concise Encyclopedia of Economics）",
+    "u": "https://www.econlib.org/library/Enc/bios/Turgot.html"
+   },
+   {
+    "t": "D. Ricardo『On the Principles of Political Economy and Taxation』1817（Econlib全文）",
+    "u": "https://www.econlib.org/library/Ricardo/ricP.html"
+   }
+  ],
+  "g": "A",
+  "gn": "生産理論の基本性質として広く受け入れられている。ただし本項で確認したのは原典と解説のみ"
+ },
+ "L4-03": {
+  "src": [
+   {
+    "t": "A. Smith『An Inquiry into the Nature and Causes of the Wealth of Nations』1776（Econlib全文）",
+    "u": "https://www.econlib.org/library/Smith/smWN.html"
+   },
+   {
+    "t": "J. C. Panzar & R. D. Willig「Economies of Scope」American Economic Review, 71(2), 1981",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v71y1981i2p268-72.html"
+   },
+   {
+    "t": "W. Antweiler & D. Trefler「Increasing Returns and All That: A View from Trade」American Economic Review, 92(1), 2002",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v92y2002i1p93-119.html"
+   }
+  ],
+  "g": "B",
+  "gn": "貿易データの分析では規模の経済が確認されたのは財産業の約3分の1で、産業により異なる"
+ },
+ "L4-04": {
+  "src": [
+   {
+    "t": "B. D. Henderson「The Experience Curve」BCG, 1968",
+    "u": "https://www.bcg.com/publications/1968/business-unit-strategy-growth-experience-curve"
+   },
+   {
+    "t": "E. H. Grosse, C. H. Glock & S. Müller「Production economics and the learning curve: A meta-analysis」International Journal of Production Economics, 170, 2015",
+    "u": "https://ideas.repec.org/a/eee/proeco/v170y2015ipbp401-412.html"
+   }
+  ],
+  "g": "B",
+  "gn": "学習曲線はメタ分析でも扱われる実証的現象だが、当てはまる曲線の形はデータや作業の特性で変わる"
+ },
+ "L4-05": {
+  "src": [
+   {
+    "t": "B. Briscoe, A. Odlyzko & B. Tilly「Metcalfe's Law is Wrong」IEEE Spectrum, 2006",
+    "u": "https://spectrum.ieee.org/metcalfes-law-is-wrong"
+   },
+   {
+    "t": "X.-Z. Zhang, J.-J. Liu & Z.-W. Xu「Tencent and Facebook Data Validate Metcalfe's Law」Journal of Computer Science and Technology, 30, 2015",
+    "u": "https://link.springer.com/article/10.1007/s11390-015-1518-1"
+   },
+   {
+    "t": "M. L. Katz & C. Shapiro「Network Externalities, Competition, and Compatibility」American Economic Review, 75(3), 1985",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v75y1985i3p424-40.html"
+   }
+  ],
+  "g": "B",
+  "gn": "ネットワーク外部性は確立した概念だが、価値が利用者数の2乗になるかは支持と批判が分かれる"
+ },
+ "L4-06": {
+  "src": [
+   {
+    "t": "D. Ricardo『On the Principles of Political Economy and Taxation』1817（Econlib全文）",
+    "u": "https://www.econlib.org/library/Ricardo/ricP.html"
+   },
+   {
+    "t": "D. M. Bernhofen & J. C. Brown「A Direct Test of the Theory of Comparative Advantage: The Case of Japan」Journal of Political Economy, 112(1), 2004",
+    "u": "https://ideas.repec.org/a/ucp/jpolec/v112y2004i1p48-67.html"
+   }
+  ],
+  "g": "S",
+  "gn": "モデルの前提の下では数学的に導かれる。開国期日本のデータによる直接検定もある"
+ },
+ "L4-07": {
+  "src": [
+   {
+    "t": "G. A. Akerlof「The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism」Quarterly Journal of Economics, 84(3), 1970",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v84y1970i3p488-500..html"
+   },
+   {
+    "t": "E. W. Bond「A Direct Test of the \"Lemons\" Model: The Market for Used Pickup Trucks」American Economic Review, 72(4), 1982",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v72y1982i4p836-40.html"
+   },
+   {
+    "t": "Cornell大学の授業ブログ「An Empirical Test of the Lemons Model」2017（Bond論文の解説）",
+    "u": "https://blogs.cornell.edu/info2040/2017/11/29/an-empirical-test-of-the-lemons-model"
+   }
+  ],
+  "g": "B",
+  "gn": "理論は広く使われるが、中古トラックの直接検定では整備頻度に差が出ないなど実証は市場次第"
+ },
+ "L4-08": {
+  "src": [
+   {
+    "t": "Wikipedia「Hotelling's law」（原典：H. Hotelling「Stability in Competition」Economic Journal, 39(153), 1929）",
+    "u": "https://en.wikipedia.org/wiki/Hotelling%27s_law"
+   },
+   {
+    "t": "C. d'Aspremont, J. J. Gabszewicz & J.-F. Thisse「On Hotelling's \"Stability in Competition\"」Econometrica, 47(5), 1979",
+    "u": "https://ideas.repec.org/a/ecm/emetrp/v47y1979i5p1145-50.html"
+   }
+  ],
+  "g": "B",
+  "gn": "価格競争を含めると最小差別化は一般に成り立たないことが後の研究で指摘されている"
+ },
+ "L4-09": {
+  "src": [
+   {
+    "t": "S. Kuhn「Prisoner's Dilemma」Stanford Encyclopedia of Philosophy",
+    "u": "https://plato.stanford.edu/entries/prisoner-dilemma/"
+   }
+  ],
+  "by": "M.フラッド & M.ドレッシャー（1950）／A.タッカー（囚人の物語を付与）",
+  "g": "S",
+  "gn": "ゲーム理論の利得構造から数学的に導かれる。現実の人の行動は予測と異なることがある"
+ },
+ "L4-10": {
+  "src": [
+   {
+    "t": "R. Solé「Revisiting Leigh Van Valen's \"A New Evolutionary Law\" (1973)」Biological Theory, 17, 2022",
+    "u": "https://link.springer.com/article/10.1007/s13752-021-00391-w"
+   },
+   {
+    "t": "W. P. Barnett & M. T. Hansen「The Red Queen in Organizational Evolution」Strategic Management Journal, 17(S1), 1996",
+    "u": "https://www.gsb.stanford.edu/faculty-research/publications/red-queen-organizational-evolution"
+   }
+  ],
+  "g": "B",
+  "gn": "イリノイ州の銀行の分析などで支持されるが、特定の産業・時期に基づく知見である"
+ },
+ "L4-11": {
+  "src": [
+   {
+    "t": "W. S. Jevons『The Coal Question』Macmillan, 1865（Econlib全文）",
+    "u": "https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html"
+   },
+   {
+    "t": "S. Sorrell「Jevons' Paradox revisited: The evidence for backfire from improved energy efficiency」Energy Policy, 37(4), 2009",
+    "u": "https://ideas.repec.org/a/eee/enepol/v37y2009i4p1456-1469.html"
+   }
+  ],
+  "g": "B",
+  "gn": "レビューでは消費増が上回るという証拠は決定的でないが、リバウンドは通念より大きいとされる"
+ },
+ "L4-12": {
+  "src": [
+   {
+    "t": "C. Anderson「The Long Tail」WIRED, 2004",
+    "u": "https://www.wired.com/2004/10/tail/"
+   },
+   {
+    "t": "E. Brynjolfsson, Y. Hu & M. D. Smith「Consumer Surplus in the Digital Economy」Management Science, 49(11), 2003",
+    "u": "https://ideas.repec.org/a/inm/ormnsc/v49y2003i11p1580-1596.html"
+   },
+   {
+    "t": "A. Elberse「Should You Invest in the Long Tail?」Harvard Business Review, 2008",
+    "u": "https://hbr.org/2008/07/should-you-invest-in-the-long-tail"
+   }
+  ],
+  "g": "B",
+  "gn": "品揃え拡大の消費者利益は実証されたが、ニッチで稼ぐ戦略の有効性には議論がある"
+ },
+ "L4-13": {
+  "src": [
+   {
+    "t": "Wikipedia「Smiling curve」（施振榮が1992年頃に提唱）",
+    "u": "https://en.wikipedia.org/wiki/Smiling_curve"
+   }
+  ],
+  "g": "C",
+  "gn": "一企業の経営者の観察から生まれた図式で、特定の学術原典は無く実務で広まった"
+ },
+ "L4-14": {
+  "src": [
+   {
+    "t": "C. M. Christensen & M. E. Raynor『The Innovator's Solution』Harvard Business School Press, 2003",
+    "u": "https://openlibrary.org/works/OL14873643W"
+   },
+   {
+    "t": "S. Rowe「Modularization vs. Integration - Which Is Best?」Microsoft Learn（アーカイブブログ）",
+    "u": "https://learn.microsoft.com/en-us/archive/blogs/steverowe/modularization-vs-integration-which-is-best"
+   },
+   {
+    "t": "B. Thompson「Netflix and the Conservation of Attractive Profits」Stratechery, 2015",
+    "u": "https://stratechery.com/2015/netflix-and-the-conservation-of-attractive-profits/"
+   }
+  ],
+  "g": "C",
+  "gn": "事例に基づく理論的な主張で、法則としての定量的な検証は確認できていない"
+ },
+ "L4-15": {
+  "src": [
+   {
+    "t": "S. Rosen「The Economics of Superstars」American Economic Review, 71(5), 1981",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v71y1981i5p845-58.html"
+   },
+   {
+    "t": "A. B. Krueger「The Economics of Real Superstars: The Market for Rock Concerts in the Material World」Journal of Labor Economics, 23(1), 2005",
+    "u": "https://ideas.repec.org/a/ucp/jlabec/v23y2005i1p1-30.html"
+   }
+  ],
+  "g": "B",
+  "gn": "コンサート市場などの研究はあるが、収入集中の原因には複数の説明があり議論が続く"
+ },
+ "L4-16": {
+  "src": [
+   {
+    "t": "W. J. Baumol & W. G. Bowen『Performing Arts: The Economic Dilemma』Twentieth Century Fund, 1966",
+    "u": "https://openlibrary.org/works/OL72117W"
+   },
+   {
+    "t": "W. D. Nordhaus「Baumol's Diseases: A Macroeconomic Perspective」The B.E. Journal of Macroeconomics, 8(1), 2008",
+    "u": "https://ideas.repec.org/a/bpj/bejmac/v8y2008i1n9.html"
+   }
+  ],
+  "g": "A",
+  "gn": "米国の産業データ(1948〜2001年)で、停滞部門の相対価格上昇が明確に確認された"
+ },
+ "L4-17": {
+  "src": [
+   {
+    "t": "C. Shapiro & H. R. Varian『Information Rules: A Strategic Guide to the Network Economy』Harvard Business School Press, 1998",
+    "u": "https://store.hbr.org/product/information-rules-a-strategic-guide-to-the-network-economy/863X"
+   }
+  ],
+  "g": "A"
+ },
+ "L5-01": {
+  "src": [
+   {
+    "t": "Computer History Museum「1965: \"Moore's Law\" Predicts the Future of Integrated Circuits」",
+    "u": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+   }
+  ],
+  "g": "B",
+  "gn": "長期の傾向として当てはまってきたが、自然法則ではなく予測で、1975年に改訂されている"
+ },
+ "L5-02": {
+  "src": [
+   {
+    "t": "Wikipedia「Roy Amara」",
+    "u": "https://en.wikipedia.org/wiki/Roy_Amara"
+   },
+   {
+    "t": "Quote Investigator「People Tend To Overestimate What Can Be Done In One Year…」2019",
+    "u": "https://quoteinvestigator.com/2019/01/03/estimate/"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった格言で、定量的な検証は確認できない"
+ },
+ "L5-03": {
+  "src": [
+   {
+    "t": "Wikipedia「Gartner hype cycle」（1995年にJ.フェンが導入）",
+    "u": "https://en.wikipedia.org/wiki/Gartner_hype_cycle"
+   },
+   {
+    "t": "O. Dedehayir & M. Steinert「The hype cycle model: A review and future directions」Technological Forecasting and Social Change, 108, 2016",
+    "u": "https://ideas.repec.org/a/eee/tefoso/v108y2016icp28-41.html"
+   }
+  ],
+  "g": "D",
+  "gn": "Gartner自身のデータを使った実証で、同社の報告内容との食い違いが示されている"
+ },
+ "L5-04": {
+  "src": [
+   {
+    "t": "E. M. Rogers『Diffusion of Innovations』第5版（初版1962）",
+    "u": "https://books.google.com/books?id=9U1K5LjUOwEC"
+   },
+   {
+    "t": "J. W. C. Arts, R. T. Frambach & T. H. A. Bijmolt「Generalizations on consumer innovation adoption: A meta-analysis」International Journal of Research in Marketing, 28(2), 2011",
+    "u": "https://ideas.repec.org/a/eee/ijrema/v28y2011i2p134-144.html"
+   },
+   {
+    "t": "F. M. Bass「A New Product Growth for Model Consumer Durables」Management Science, 15(5), 1969",
+    "u": "https://ideas.repec.org/a/inm/ormnsc/v15y1969i5p215-227.html"
+   }
+  ],
+  "g": "A",
+  "gn": "多数の普及研究の蓄積があり、採用を左右する要因はメタ分析でも検討されている"
+ },
+ "L5-05": {
+  "src": [
+   {
+    "t": "R. N. Foster『Innovation: The Attacker's Advantage』Summit Books, 1986",
+    "u": "https://openlibrary.org/works/OL5256281W"
+   },
+   {
+    "t": "A. Sood & G. J. Tellis「Demystifying Disruption」Marketing Science, 30(2), 2011",
+    "u": "https://ideas.repec.org/a/inm/ormksc/v30y2011i2p339-354.html"
+   }
+  ],
+  "g": "B",
+  "gn": "36技術の分析では性能の交差が何度も起き、単純な世代交代の図式は当てはまりにくい"
+ },
+ "L5-06": {
+  "src": [
+   {
+    "t": "Econlib「Creative Destruction」（J. A. Schumpeter『Capitalism, Socialism, and Democracy』1942 の解説）",
+    "u": "https://www.econlib.org/library/Enc/CreativeDestruction.html"
+   },
+   {
+    "t": "P. Aghion & P. Howitt「A Model of Growth through Creative Destruction」Econometrica, 60(2), 1992",
+    "u": "https://ideas.repec.org/a/ecm/emetrp/v60y1992i2p323-51.html"
+   },
+   {
+    "t": "P. Aghion ほか「Competition and Innovation: an Inverted-U Relationship」Quarterly Journal of Economics, 120(2), 2005",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v120y2005i2p701-728..html"
+   }
+  ],
+  "g": "B",
+  "gn": "成長理論として定式化され実証もあるが、競争と革新の関係は一様でなく逆U字とされる"
+ },
+ "L5-07": {
+  "src": [
+   {
+    "t": "P. A. David「Clio and the Economics of QWERTY」American Economic Review, 75(2), 1985",
+    "u": "https://ideas.repec.org/a/aea/aecrev/v75y1985i2p332-37.html"
+   },
+   {
+    "t": "W. B. Arthur「Competing Technologies, Increasing Returns, and Lock-In by Historical Events」Economic Journal, 99(394), 1989",
+    "u": "https://ideas.repec.org/a/ecj/econjl/v99y1989i394p116-31.html"
+   },
+   {
+    "t": "S. J. Liebowitz & S. E. Margolis「The Fable of the Keys」Journal of Law and Economics, 33(1), 1990",
+    "u": "https://ideas.repec.org/a/ucp/jlawec/v33y1990i1p1-25.html"
+   }
+  ],
+  "g": "B",
+  "gn": "理論は定式化されているが、代表例のQWERTY配列には反論があり劣った技術の固定は議論がある"
+ },
+ "L5-08": {
+  "src": [
+   {
+    "t": "T. Ord「The Lindy Effect」arXiv:2308.09045, 2023",
+    "u": "https://arxiv.org/abs/2308.09045"
+   },
+   {
+    "t": "Wikipedia「Lindy effect」（A. Goldman「Lindy's Law」The New Republic, 1964）",
+    "u": "https://en.wikipedia.org/wiki/Lindy_effect"
+   }
+  ],
+  "g": "C",
+  "gn": "一部の分野では実験的に確認されるが当てはまらない分野もあり、適用条件は未確定"
+ },
+ "L5-09": {
+  "src": [
+   {
+    "t": "R. M. Solow「We'd Better Watch Out」New York Times Book Review, 1987年7月12日",
+    "u": "https://www.standupeconomist.com/pdf/misc/solow-computer-productivity.pdf"
+   },
+   {
+    "t": "E. Brynjolfsson, D. Rock & C. Syverson「The Productivity J-Curve」American Economic Journal: Macroeconomics, 13(1), 2021",
+    "u": "https://www.aeaweb.org/articles?id=10.1257/mac.20180386"
+   }
+  ],
+  "g": "B",
+  "gn": "Jカーブは無形投資の計測上の仮定に基づく推計で、生産性停滞の原因には解釈の幅がある"
+ },
+ "L5-10": {
+  "src": [
+   {
+    "t": "D. Collingridge『The Social Control of Technology』Frances Pinter, 1980",
+    "u": "https://openlibrary.org/works/OL4114351W"
+   },
+   {
+    "t": "Wikipedia「Collingridge dilemma」",
+    "u": "https://en.wikipedia.org/wiki/Collingridge_dilemma"
+   }
+  ],
+  "g": "C",
+  "gn": "技術の統制についての概念的な指摘で、定量的な検証は限られる"
+ },
+ "L5-11": {
+  "src": [
+   {
+    "t": "F. de Zwart「Unintended but not unanticipated consequences」Theory and Society, 44, 2015（Merton 1936を解説）",
+    "u": "https://link.springer.com/article/10.1007/s11186-015-9247-6"
+   },
+   {
+    "t": "H. Siebert『Der Kobra-Effekt』Deutsche Verlags-Anstalt, 2001（書籍紹介）",
+    "u": "https://perlentaucher.de/buch/horst-siebert/der-kobra-effekt.html"
+   },
+   {
+    "t": "Wikipedia「Perverse incentive（Cobra effect）」",
+    "u": "https://en.wikipedia.org/wiki/Cobra_effect"
+   }
+  ],
+  "g": "C",
+  "gn": "事例に基づく概念で、コブラの逸話は史実性に疑義が指摘されている"
+ },
+ "L5-12": {
+  "src": [
+   {
+    "t": "T. F. Bresnahan & M. Trajtenberg「General purpose technologies 'Engines of growth'?」Journal of Econometrics, 65(1), 1995",
+    "u": "https://ideas.repec.org/a/eee/econom/v65y1995i1p83-108.html"
+   }
+  ],
+  "g": "B",
+  "gn": "成長研究で広く使われる概念だが、どの技術が該当するかや効果の大きさは事例ごとの議論になる"
+ },
+ "L5-13": {
+  "src": [
+   {
+    "t": "D. H. Autor, F. Levy & R. J. Murnane「The Skill Content of Recent Technological Change」Quarterly Journal of Economics, 118(4), 2003",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v118y2003i4p1279-1333..html"
+   },
+   {
+    "t": "M. Goos, A. Manning & A. Salomons「Explaining Job Polarization: Routine-Biased Technological Change and Offshoring」American Economic Review, 104(8), 2014",
+    "u": "https://www.aeaweb.org/articles?id=10.1257/aer.104.8.2509"
+   }
+  ],
+  "g": "A",
+  "gn": "定型業務を代替する技術変化が雇用の二極化を説明することが欧州各国のデータでも示された"
+ },
+ "L5-14": {
+  "src": [
+   {
+    "t": "M. Polanyi『The Tacit Dimension』1966（University of Chicago Press 版の紹介）",
+    "u": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html"
+   },
+   {
+    "t": "D. Autor「Polanyi's Paradox and the Shape of Employment Growth」NBER Working Paper 20485, 2014",
+    "u": "https://ideas.repec.org/p/nbr/nberwo/20485.html"
+   }
+  ],
+  "g": "C",
+  "gn": "暗黙知に基づく洞察で、機械学習の進展により適用範囲は変わりつつある"
+ },
+ "L5-15": {
+  "src": [
+   {
+    "t": "Wikipedia「Ironies of Automation」（L. Bainbridge, Automatica, 19(6), 1983）",
+    "u": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
+   },
+   {
+    "t": "Flight Safety Foundation「Use It or Lose It」（S. M. Casner ほか, Human Factors, 56, 2014 の解説）",
+    "u": "https://flightsafety.org/asw-article/use-it-or-lose-it/"
+   },
+   {
+    "t": "ScienceDaily「Can cockpit automation cause pilots to lose critical thinking skills?」2014",
+    "u": "https://www.sciencedaily.com/releases/2014/12/141201125035.htm"
+   }
+  ],
+  "g": "B",
+  "gn": "操縦士16人の実験では手動操縦の技能は概ね保たれ、認知的な技能に低下がみられた"
+ },
+ "L5-16": {
+  "src": [
+   {
+    "t": "Wikipedia「Melvin Kranzberg」（原典：「Technology and History: \"Kranzberg's Laws\"」Technology and Culture, 27(3), 1986）",
+    "u": "https://en.wikipedia.org/wiki/Melvin_Kranzberg"
+   },
+   {
+    "t": "Technology's Stories「Kranzberg's First and Second Laws」",
+    "u": "https://www.technologystories.org/first-and-second-laws/"
+   }
+  ],
+  "g": "C",
+  "gn": "技術史家の経験に基づく警句で、定量的に検証する性質のものではない"
+ },
+ "L5-17": {
+  "src": [
+   {
+    "t": "C. Perez「Technological revolutions and techno-economic paradigms」Cambridge Journal of Economics, 34(1), 2010",
+    "u": "https://ideas.repec.org/a/oup/cambje/v34y2010i1p185-202.html"
+   },
+   {
+    "t": "Wikipedia「Technological Revolutions and Financial Capital」（C. Perez, Edward Elgar, 2002）",
+    "u": "https://en.wikipedia.org/wiki/Technological_Revolutions_and_Financial_Capital"
+   }
+  ],
+  "g": "C",
+  "gn": "少数の歴史的な技術革命の比較に基づく解釈で、定量的な検証は限られる"
+ },
+ "L6-01": {
+  "src": [
+   {
+    "t": "H. Moravec『Mind Children: The Future of Robot and Human Intelligence』Harvard University Press, 1988",
+    "u": "https://openlibrary.org/works/OL8003283W"
+   },
+   {
+    "t": "Wikipedia「Moravec's paradox」",
+    "u": "https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+   }
+  ],
+  "g": "C",
+  "gn": "AI研究者の観察に基づく指摘で、定量的な検証は限られる"
+ },
+ "L6-02": {
+  "src": [
+   {
+    "t": "R. Sutton「The Bitter Lesson」2019（原文は著者のサイト incompleteideas.net。リンクはテキサス大学の講義資料にある写し）",
+    "u": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+   }
+  ],
+  "g": "C",
+  "gn": "約70年のAI研究史を振り返った著者の見解で、体系的な検証ではない"
+ },
+ "L6-03": {
+  "src": [
+   {
+    "t": "J. Kaplan ほか「Scaling Laws for Neural Language Models」arXiv:2001.08361, 2020",
+    "u": "https://arxiv.org/abs/2001.08361"
+   },
+   {
+    "t": "J. Hoffmann ほか「Training Compute-Optimal Large Language Models」arXiv:2203.15556, 2022",
+    "u": "https://arxiv.org/abs/2203.15556"
+   }
+  ],
+  "g": "B",
+  "gn": "実験で規則性が示されたが、最適な配分の推定は後の研究で修正され、範囲外への外挿は保証されない"
+ },
+ "L6-04": {
+  "src": [
+   {
+    "t": "OpenAI「Learning to reason with LLMs」2024",
+    "u": "https://openai.com/index/learning-to-reason-with-llms/"
+   },
+   {
+    "t": "C. Snell ほか「Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters」arXiv:2408.03314, 2024",
+    "u": "https://arxiv.org/abs/2408.03314"
+   }
+  ],
+  "g": "B",
+  "gn": "実験で性能向上が示されたが、効果は課題やモデルに依存し、研究はまだ新しい"
+ },
+ "L6-05": {
+  "src": [
+   {
+    "t": "F. Dell'Acqua ほか「Navigating the Jagged Technological Frontier」HBS Working Paper 24-013, 2023",
+    "u": "https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf"
+   }
+  ],
+  "g": "B",
+  "gn": "BCGのコンサルタントを対象にした実地実験に基づくが、特定の職種・時期のモデルでの結果"
+ },
+ "L6-06": {
+  "src": [
+   {
+    "t": "E. Brynjolfsson, D. Li & L. Raymond「Generative AI at Work」Quarterly Journal of Economics, 140(2), 2025",
+    "u": "https://econpapers.repec.org/RePEc:oup:qjecon:v:140:y:2025:i:2:p:889-942."
+   },
+   {
+    "t": "同「Generative AI at Work」arXiv:2304.11771, 2023",
+    "u": "https://arxiv.org/abs/2304.11771"
+   }
+  ],
+  "g": "B",
+  "gn": "顧客対応5,172人の調査で低熟練者ほど改善したが、一企業の一業務の結果である"
+ },
+ "L6-07": {
+  "src": [
+   {
+    "t": "Wikipedia「Garbage in, garbage out」（1957年の新聞記事などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Garbage_in,_garbage_out"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった格言で、定量的な検証を目的とした法則ではない"
+ },
+ "L6-08": {
+  "src": [
+   {
+    "t": "I. Shumailov ほか「AI models collapse when trained on recursively generated data」Nature, 631, 2024",
+    "u": "https://www.nature.com/articles/s41586-024-07566-y"
+   },
+   {
+    "t": "M. Gerstgrasser ほか「Is Model Collapse Inevitable?」arXiv:2404.01413, 2024",
+    "u": "https://arxiv.org/abs/2404.01413"
+   }
+  ],
+  "g": "B",
+  "gn": "合成データで置き換えると崩壊するが、実データに追加して蓄積すれば回避できるとの反証がある"
+ },
+ "L6-09": {
+  "src": [
+   {
+    "t": "D. Amodei ほか「Concrete Problems in AI Safety」arXiv:1606.06565, 2016",
+    "u": "https://arxiv.org/abs/1606.06565"
+   },
+   {
+    "t": "V. Krakovna ほか「Specification gaming: the flip side of AI ingenuity」Google DeepMind, 2020",
+    "u": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+   }
+  ],
+  "g": "B",
+  "gn": "多くの実例が集められているが、発生頻度や条件を定量的に示す法則ではない"
+ },
+ "L6-10": {
+  "src": [
+   {
+    "t": "A. T. Kalai & S. S. Vempala「Calibrated Language Models Must Hallucinate」arXiv:2311.14648, 2023",
+    "u": "https://arxiv.org/abs/2311.14648"
+   }
+  ],
+  "g": "B",
+  "gn": "較正されたモデルと学習データから真偽を判定できない事実という条件の下での理論的な下限"
+ },
+ "L6-11": {
+  "src": [
+   {
+    "t": "H. Wright「Hyrum's Law」",
+    "u": "https://www.hyrumslaw.com/"
+   }
+  ],
+  "g": "C",
+  "gn": "大規模なソフトウェア保守の経験から述べられた観察で、定量的な検証は無い"
+ },
+ "L6-12": {
+  "src": [
+   {
+    "t": "D. Sculley ほか「Hidden Technical Debt in Machine Learning Systems」Advances in Neural Information Processing Systems 28, 2015",
+    "u": "https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+   }
+  ],
+  "g": "C",
+  "gn": "実システムでの経験に基づく論考で、定量的な検証は限られる"
+ },
+ "L6-13": {
+  "src": [
+   {
+    "t": "L. Tesler「Adages and Coinages」（本人の公式ページ）",
+    "u": "https://nomodes.com/larry-tesler-consulting/adages-and-coinages"
+   },
+   {
+    "t": "Quote Investigator「As Soon As It Works, No One Calls It AI Anymore」2024",
+    "u": "https://quoteinvestigator.com/2024/06/20/not-ai/"
+   }
+  ],
+  "g": "C",
+  "gn": "格言であり定量的な検証は無い。本人の表現は「知能とは機械がまだしていないこと」"
+ },
+ "L6-14": {
+  "src": [
+   {
+    "t": "N. F. Liu ほか「Lost in the Middle: How Language Models Use Long Contexts」arXiv:2307.03172, 2023",
+    "u": "https://arxiv.org/abs/2307.03172"
+   }
+  ],
+  "g": "B",
+  "gn": "複数モデルの実験で位置による性能低下が示されたが、調べた課題とモデル世代に限られる"
+ },
+ "L6-15": {
+  "src": [
+   {
+    "t": "G. Appenzeller「Welcome to LLMflation」a16z, 2024",
+    "u": "https://a16z.com/llmflation-llm-inference-cost/"
+   }
+  ],
+  "g": "C",
+  "gn": "投資会社が公開価格と一つのベンチマークから推定した傾向で、査読研究ではない"
+ },
+ "L6-16": {
+  "src": [
+   {
+    "t": "D. Kiela ほか「Dynabench: Rethinking Benchmarking in NLP」arXiv:2104.14337, 2021",
+    "u": "https://arxiv.org/abs/2104.14337"
+   }
+  ],
+  "g": "C",
+  "gn": "ベンチマークが短期間で高得点に達するという問題提起で、法則としての検証は限られる"
+ },
+ "S1-01": {
+  "src": [
+   {
+    "t": "M. E. Porter『Competitive Strategy』Free Press, 1980",
+    "u": "https://books.google.com/books?vid=ISBN9780029253601&hl=en"
+   },
+   {
+    "t": "C. Campbell-Hunt「What have we learned about generic competitive strategy? A meta-analysis」Strategic Management Journal, 21(2), 2000",
+    "u": "https://ideas.repec.org/a/bla/stratm/v21y2000i2p127-154.html"
+   }
+  ],
+  "g": "C",
+  "gn": "メタ分析では類型の区別は一定程度できるが、戦略の型と業績の関係は未確立と結論された"
+ },
+ "S1-02": {
+  "src": [
+   {
+    "t": "W. C. Kim & R. Mauborgne「Blue Ocean Strategy」Harvard Business Review, 2004年10月",
+    "u": "https://hbr.org/2004/10/blue-ocean-strategy"
+   },
+   {
+    "t": "Blue Ocean Strategy 公式サイト「What is Blue Ocean Strategy」(著者らの解説)",
+    "u": "https://www.blueoceanstrategy.com/what-is-blue-ocean-strategy/"
+   }
+  ],
+  "g": "C",
+  "gn": "著者らの事例研究に基づく枠組みで、独立した定量検証は本調査では確認していない"
+ },
+ "S1-03": {
+  "src": [
+   {
+    "t": "NPO法人ランチェスター協会「協会概要・沿革」(田岡信夫による研究開始1962年、5巻本の発表1972年)",
+    "u": "https://lanchester.or.jp/aboutus/"
+   },
+   {
+    "t": "Wikipedia日本語版「ランチェスターの法則」",
+    "u": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%81%E3%82%A7%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E6%B3%95%E5%89%87"
+   }
+  ],
+  "g": "C",
+  "gn": "元は戦闘の数理モデルだが、販売戦略やシェア目標値への応用は経験則にとどまる"
+ },
+ "S1-04": {
+  "src": [
+   {
+    "t": "J. L. Bower & C. M. Christensen「Disruptive Technologies: Catching the Wave」Harvard Business Review, 1995年1月",
+    "u": "https://hbr.org/1995/01/disruptive-technologies-catching-the-wave"
+   },
+   {
+    "t": "C. M. Christensen『The Innovator's Dilemma』Harvard Business School Press, 1997",
+    "u": "https://books.google.com/books?vid=ISBN9780875845852&hl=en"
+   },
+   {
+    "t": "A. A. King & B. Baatartogtokh「How Useful Is the Theory of Disruptive Innovation?」MIT Sloan Management Review, 2015",
+    "u": "https://sloanreview.mit.edu/article/how-useful-is-the-theory-of-disruptive-innovation/"
+   }
+  ],
+  "g": "C",
+  "gn": "77事例の専門家調査では理論の4要素すべてに当てはまるのは7件(9%)で、予測力に議論がある"
+ },
+ "S1-05": {
+  "src": [
+   {
+    "t": "G. A. Moore『Crossing the Chasm: Marketing and Selling Technology Products to Mainstream Customers』HarperBusiness, 1991",
+    "u": "https://books.google.com/books?vid=ISBN9780887305191&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "ハイテク製品の販売経験と観察に基づく枠組みで、定量的な検証は限られる"
+ },
+ "S1-06": {
+  "src": [
+   {
+    "t": "H. Simon「Lessons from Germany's Midsize Giants」Harvard Business Review, 1992年3月",
+    "u": "https://hbr.org/1992/03/lessons-from-germanys-midsize-giants"
+   },
+   {
+    "t": "H. Simon『Hidden Champions: Lessons from 500 of the World's Best Unknown Companies』Harvard Business School Press, 1996",
+    "u": "https://books.google.com/books?vid=ISBN9780875846521&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "成功している中堅企業を集めた事例研究で、比較対照による因果の検証ではない"
+ },
+ "S2-01": {
+  "src": [
+   {
+    "t": "B. Wernerfelt「A resource-based view of the firm」Strategic Management Journal, 5(2), 1984",
+    "u": "https://ideas.repec.org/a/bla/stratm/v5y1984i2p171-180.html"
+   },
+   {
+    "t": "T. R. Crook ほか「Strategic resources and performance: a meta-analysis」Strategic Management Journal, 29(11), 2008",
+    "u": "https://ideas.repec.org/a/bla/stratm/v29y2008i11p1141-1154.html"
+   },
+   {
+    "t": "Wikipedia「Resource-based view」(J. Barney, Firm Resources and Sustained Competitive Advantage, Journal of Management, 17(1), 1991 を紹介)",
+    "u": "https://en.wikipedia.org/wiki/Resource-based_view"
+   }
+  ],
+  "g": "B",
+  "gn": "125研究のメタ分析で戦略的資源と業績に正の関連(補正相関0.22)。効果は中程度で条件に左右される"
+ },
+ "S2-02": {
+  "src": [
+   {
+    "t": "C. K. Prahalad & G. Hamel「The Core Competence of the Corporation」Harvard Business Review, 1990年5月",
+    "u": "https://hbr.org/1990/05/the-core-competence-of-the-corporation"
+   }
+  ],
+  "g": "C",
+  "gn": "NECなどの企業事例に基づく洞察で、定量的な検証は限られる"
+ },
+ "S2-03": {
+  "src": [
+   {
+    "t": "D. J. Teece, G. Pisano & A. Shuen「Dynamic capabilities and strategic management」Strategic Management Journal, 18(7), 1997",
+    "u": "https://ideas.repec.org/a/bla/stratm/v18y1997i7p509-533.html"
+   },
+   {
+    "t": "A. Karna, A. Richter & E. Riesenkampff「Revisiting the role of the environment in the capabilities–financial performance relationship: A meta-analysis」Strategic Management Journal, 37(6), 2016",
+    "u": "https://ideas.repec.org/a/bla/stratm/v37y2016i6p1154-1173.html"
+   }
+  ],
+  "g": "C",
+  "gn": "理論的な枠組みで、概念の測り方が研究ごとに異なる。メタ分析の本文は確認していない"
+ },
+ "S2-04": {
+  "src": [
+   {
+    "t": "J. G. March「Exploration and Exploitation in Organizational Learning」Organization Science, 2(1), 1991",
+    "u": "https://ideas.repec.org/a/inm/ororsc/v2y1991i1p71-87.html"
+   },
+   {
+    "t": "C. A. O'Reilly & M. L. Tushman「The Ambidextrous Organization」Harvard Business Review, 2004年4月",
+    "u": "https://hbr.org/2004/04/the-ambidextrous-organization"
+   },
+   {
+    "t": "S. P. L. Fourné ほか「Structural and contextual approaches to ambidexterity: A meta-analysis」European Management Journal, 37(5), 2019",
+    "u": "https://pure.eur.nl/ws/portalfiles/portal/212471114/Structural_and_contextual_approaches_to_ambidexterity.pdf"
+   }
+  ],
+  "g": "B",
+  "gn": "114研究・33,492組織のメタ分析があるが、有効な実現方法は企業規模や業種などの条件で変わる"
+ },
+ "S2-05": {
+  "src": [
+   {
+    "t": "M. E. Porter「What Is Strategy?」Harvard Business Review, 1996年11月",
+    "u": "https://hbr.org/1996/11/what-is-strategy"
+   }
+  ],
+  "g": "C",
+  "gn": "企業事例をもとにした概念的な議論で、定量的な検証は限られる"
+ },
+ "S2-06": {
+  "src": [
+   {
+    "t": "楠木建『ストーリーとしての競争戦略』東洋経済新報社, 2010(出版社の書籍ページ)",
+    "u": "https://str.toyokeizai.net/books/9784492532706/"
+   },
+   {
+    "t": "楠木建『ストーリーとしての競争戦略』東洋経済新報社, 2010(Google Books書誌)",
+    "u": "https://books.google.com/books?vid=ISBN9784492532706&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "事例の読み解きから導いた思考の枠組みで、定量的な検証は前提にしていない"
+ },
+ "S2-07": {
+  "src": [
+   {
+    "t": "M. Treacy & F. Wiersema「Customer Intimacy and Other Value Disciplines」Harvard Business Review, 1993年1月",
+    "u": "https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines"
+   }
+  ],
+  "g": "C",
+  "gn": "著者らの企業観察に基づく3類型で、定量的な検証は限られる"
+ },
+ "S2-08": {
+  "src": [
+   {
+    "t": "H. Helmer『7 Powers: The Foundations of Business Strategy』Deep Strategy, 2016",
+    "u": "https://books.google.com/books?vid=ISBN9780998116310&hl=en"
+   },
+   {
+    "t": "7 Powers 公式サイト(H. Helmer)",
+    "u": "https://7powers.com/"
+   }
+  ],
+  "g": "C",
+  "gn": "著者の実務経験と事例に基づく分類で、独立した定量検証は本調査では確認していない"
+ },
+ "S2-09": {
+  "src": [
+   {
+    "t": "Jim Collins 公式サイト「The Hedgehog Concept」",
+    "u": "https://www.jimcollins.com/concepts/the-hedgehog-concept.html"
+   },
+   {
+    "t": "J. Collins『Good to Great』HarperCollins, 2001",
+    "u": "https://books.google.com/books?vid=ISBN9780066620992&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "成功企業を後から選んで比較した調査に基づき、将来の業績を予測する検証ではない"
+ },
+ "S2-10": {
+  "src": [
+   {
+    "t": "Jim Collins 公式サイト「The Flywheel Effect」",
+    "u": "https://www.jimcollins.com/concepts/the-flywheel.html"
+   },
+   {
+    "t": "Andrew Ng「AI for Everyone: AI transformation playbook (part 2)」DeepLearning.AI(講義の書き起こし、Virtuous Cycle of AIの説明)",
+    "u": "https://www.deeplearning.ai/courses/ai-for-everyone/lesson/zsnl8/ai-transformation-playbook-(part-2)"
+   }
+  ],
+  "g": "C",
+  "gn": "製品・利用者・データの好循環という説明モデルで、効果の大きさは事業により異なる"
+ },
+ "S2-11": {
+  "src": [
+   {
+    "t": "M. Iansiti & K. R. Lakhani「Competing in the Age of AI」Harvard Business Review, 2020年1月",
+    "u": "https://hbr.org/2020/01/competing-in-the-age-of-ai"
+   }
+  ],
+  "g": "C",
+  "gn": "先進企業の事例に基づく枠組みで、定量的な検証は限られる"
+ },
+ "S3-01": {
+  "src": [
+   {
+    "t": "M. B. Lieberman & D. B. Montgomery「First-mover advantages」Strategic Management Journal, 9(S1), 1988",
+    "u": "https://ideas.repec.org/a/bla/stratm/v9y1988is1p41-58.html"
+   },
+   {
+    "t": "P. A. VanderWerf & J. F. Mahon「Meta-Analysis of the Impact of Research Methods on Findings of First-Mover Advantage」Management Science, 43(11), 1997",
+    "u": "https://ideas.repec.org/a/inm/ormnsc/v43y1997i11p1510-1519.html"
+   }
+  ],
+  "g": "B",
+  "gn": "メタ分析では指標や方法次第で結論が変わり、市場シェアで測ると先行者優位が出やすい"
+ },
+ "S3-02": {
+  "src": [
+   {
+    "t": "Wikipedia「OODA loop」(J. Boydの講義資料 1976・1995 などを出典として解説)",
+    "u": "https://en.wikipedia.org/wiki/OODA_loop"
+   }
+  ],
+  "y": "1970年代〜1990年代",
+  "g": "C",
+  "gn": "空戦などの考察から生まれた意思決定モデルで、定量的な検証は限られる"
+ },
+ "S3-03": {
+  "src": [
+   {
+    "t": "S. Blank「Why the Lean Start-Up Changes Everything」Harvard Business Review, 2013年5月",
+    "u": "https://hbr.org/2013/05/why-the-lean-start-up-changes-everything"
+   },
+   {
+    "t": "E. Ries『The Lean Startup』Crown, 2011",
+    "u": "https://books.google.com/books?vid=ISBN9780307887894&hl=en"
+   },
+   {
+    "t": "A. Camuffo ほか「A scientific approach to entrepreneurial decision making: evidence from a randomized control trial」Management Science, 66(2), 2020",
+    "u": "https://iris.unibocconi.it/handle/11565/4013977"
+   }
+  ],
+  "g": "B",
+  "gn": "仮説検証型の訓練はイタリアの創業企業の無作為化試験で成果向上。手法全体の検証ではない"
+ },
+ "S3-04": {
+  "src": [
+   {
+    "t": "G. Stalk, Jr.「Time—The Next Source of Competitive Advantage」Harvard Business Review, 1988年7月",
+    "u": "https://hbr.org/1988/07/time-the-next-source-of-competitive-advantage"
+   }
+  ],
+  "g": "C",
+  "gn": "日本企業などの事例に基づく洞察で、定量的な検証は限られる"
+ },
+ "S3-05": {
+  "src": [
+   {
+    "t": "H. Mintzberg & J. A. Waters「Of strategies, deliberate and emergent」Strategic Management Journal, 6(3), 1985",
+    "u": "https://ideas.repec.org/a/bla/stratm/v6y1985i3p257-272.html"
+   }
+  ],
+  "g": "C",
+  "gn": "組織の事例研究から戦略の形成過程を類型化した記述的な枠組み"
+ },
+ "S3-06": {
+  "src": [
+   {
+    "t": "「Blitzscaling」(R. Hoffmanへのインタビュー)Harvard Business Review, 2016年4月",
+    "u": "https://hbr.org/2016/04/blitzscaling"
+   },
+   {
+    "t": "『Blitzscaling』公式サイト(R. Hoffman & C. Yeh)",
+    "u": "https://www.blitzscaling.com/"
+   }
+  ],
+  "g": "C",
+  "gn": "急成長した企業の事例に基づく主張で、失敗例を含む定量検証は限られる"
+ },
+ "S3-07": {
+  "src": [
+   {
+    "t": "DealHub「What is Land and Expand?」(用語解説)",
+    "u": "https://dealhub.io/glossary/land-and-expand/"
+   },
+   {
+    "t": "HubSpot Blog「Land and Expand: How to Turn a Small Deal into Big Results」",
+    "u": "https://blog.hubspot.com/sales/land-and-expand"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無くSaaSの営業実務で広まった。定量的な検証は限られる"
+ },
+ "S4-01": {
+  "src": [
+   {
+    "t": "Sunzi『The Art of War』(L. Giles 英訳)Project Gutenberg",
+    "u": "https://www.gutenberg.org/ebooks/132"
+   }
+  ],
+  "g": "C",
+  "gn": "古典の兵法書の洞察であり、経営への当てはめは定量的に検証されていない"
+ },
+ "S4-02": {
+  "src": [
+   {
+    "t": "C. von Clausewitz『On War』Project Gutenberg(英訳)",
+    "u": "https://www.gutenberg.org/ebooks/1946"
+   }
+  ],
+  "g": "C",
+  "gn": "戦争の考察に基づく理論で、経営への当てはめは比喩としての利用にとどまる"
+ },
+ "S4-03": {
+  "src": [
+   {
+    "t": "B. H. Liddell Hart『Strategy』第2改訂版, Penguin(Meridian), 1991",
+    "u": "https://books.google.com/books?vid=ISBN9780452010710&hl=en"
+   },
+   {
+    "t": "Wikipedia「Strategy (Liddell Hart book)」(1929年・1941年の前身版と1954年版の経緯)",
+    "u": "https://en.wikipedia.org/wiki/Strategy_(Liddell_Hart_book)"
+   }
+  ],
+  "g": "C",
+  "gn": "戦史の事例研究に基づく主張で、定量的な検証は限られる"
+ },
+ "S4-04": {
+  "src": [
+   {
+    "t": "R. Axelrod & W. D. Hamilton「The Evolution of Cooperation」Science, 211, 1981(著者の大学サイト)",
+    "u": "https://public.websites.umich.edu/~axe/research/Axelrod%20and%20Hamilton%20EC%201981.pdf"
+   },
+   {
+    "t": "R. Axelrod『The Evolution of Cooperation』1984(Google Books書誌)",
+    "u": "https://books.google.com/books?vid=ISBN9780465021222&hl=en"
+   },
+   {
+    "t": "M. Nowak & K. Sigmund「A strategy of win-stay, lose-shift that outperforms tit-for-tat in the Prisoner's Dilemma game」Nature, 364, 1993",
+    "u": "https://www.nature.com/articles/364056a0"
+   }
+  ],
+  "g": "B",
+  "gn": "繰り返し囚人のジレンマの計算機大会で好成績。ただし誤りがある条件では他の戦略が上回る研究もある"
+ },
+ "S4-05": {
+  "src": [
+   {
+    "t": "T. C. Schelling『The Strategy of Conflict』Harvard University Press, 1960(1980年版の書誌)",
+    "u": "https://books.google.com/books?vid=ISBN9780674840317&hl=en"
+   },
+   {
+    "t": "NobelPrize.org「Thomas C. Schelling – Facts」",
+    "u": "https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/"
+   }
+  ],
+  "g": "C",
+  "gn": "ゲーム理論的な洞察として広く受け入れられるが、経営場面での効果の検証は限られる"
+ },
+ "S4-06": {
+  "src": [
+   {
+    "t": "A. M. Brandenburger & B. J. Nalebuff「The Right Game: Use Game Theory to Shape Strategy」Harvard Business Review, 1995年7月",
+    "u": "https://hbr.org/1995/07/the-right-game-use-game-theory-to-shape-strategy"
+   },
+   {
+    "t": "A. M. Brandenburger & B. J. Nalebuff『Co-opetition』Crown, 1997年版(初版1996)",
+    "u": "https://books.google.com/books?vid=ISBN9780385479509&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "ゲーム理論の考え方を事例で示した枠組みで、定量的な検証は限られる"
+ },
+ "S4-07": {
+  "src": [
+   {
+    "t": "R. Fisher & W. Ury『Getting to Yes』Houghton Mifflin, 1981",
+    "u": "https://books.google.com/books?vid=ISBN9780395317570&hl=en"
+   },
+   {
+    "t": "Harvard Law School Program on Negotiation「Principled Negotiation: Focus on Interests to Create Value」",
+    "u": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/"
+   }
+  ],
+  "g": "C",
+  "gn": "交渉の実務研究から生まれた指針で、手法全体の効果検証は本調査では確認していない"
+ },
+ "S4-08": {
+  "src": [
+   {
+    "t": "M. Spence「Job Market Signaling」Quarterly Journal of Economics, 87(3), 1973",
+    "u": "https://ideas.repec.org/a/oup/qjecon/v87y1973i3p355-374..html"
+   },
+   {
+    "t": "NobelPrize.org「A. Michael Spence – Facts」",
+    "u": "https://www.nobelprize.org/prizes/economic-sciences/2001/spence/facts/"
+   }
+  ],
+  "g": "C",
+  "gn": "経済学で確立した理論モデルだが、本調査では実証研究を確認していない"
+ },
+ "S4-09": {
+  "src": [
+   {
+    "t": "D. P. Baron「Integrated Strategy: Market and Nonmarket Components」California Management Review, 37(2), 1995",
+    "u": "https://cmr.berkeley.edu/1995/02/37-2-integrated-strategy-market-and-nonmarket-components/"
+   }
+  ],
+  "g": "C",
+  "gn": "事例と理論に基づく分析の枠組みで、定量的な検証は限られる"
+ },
+ "S5-01": {
+  "src": [
+   {
+    "t": "J.-C. Rochet & J. Tirole「Platform Competition in Two-Sided Markets」Journal of the European Economic Association, 1(4), 2003",
+    "u": "https://ideas.repec.org/a/tpr/jeurec/v1y2003i4p990-1029.html"
+   },
+   {
+    "t": "G. G. Parker, M. W. Van Alstyne & S. P. Choudary『Platform Revolution』W. W. Norton, 2016",
+    "u": "https://wwnorton.com/books/9780393354355"
+   }
+  ],
+  "g": "C",
+  "gn": "両面市場の経済理論はあるが、戦略の処方箋は事例中心で条件に大きく左右される"
+ },
+ "S5-02": {
+  "src": [
+   {
+    "t": "H. W. Chesbrough「The Era of Open Innovation」MIT Sloan Management Review, 2003",
+    "u": "https://sloanreview.mit.edu/article/the-era-of-open-innovation/"
+   },
+   {
+    "t": "H. W. Chesbrough『Open Innovation』Harvard Business School Press, 2003",
+    "u": "https://books.google.com/books?vid=ISBN9781578518371&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "企業事例に基づき提唱された枠組みで、効果の実証は本調査では確認していない"
+ },
+ "S5-03": {
+  "src": [
+   {
+    "t": "R. Adner「Match Your Innovation Strategy to Your Innovation Ecosystem」Harvard Business Review, 2006年4月",
+    "u": "https://hbr.org/2006/04/match-your-innovation-strategy-to-your-innovation-ecosystem"
+   },
+   {
+    "t": "R. Adner『The Wide Lens』Portfolio/Penguin, 2012",
+    "u": "https://books.google.com/books?vid=ISBN9781591844600&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "事例に基づくリスクの整理の枠組みで、定量的な検証は限られる"
+ },
+ "S5-04": {
+  "src": [
+   {
+    "t": "小川紘一「先進国型製造業としての日本企業の方向性 —オープン＆クローズ戦略思想の展開(1)」東京大学 政策ビジョン研究センター PARI-WP No.16, 2014",
+    "u": "https://ifi.u-tokyo.ac.jp/wp/wp-content/uploads/2025/02/papers_140819ogawa.pdf"
+   },
+   {
+    "t": "CiNii Books検索結果: 小川紘一『オープン&クローズ戦略 日本企業再興の条件』翔泳社, 2014",
+    "u": "https://cir.nii.ac.jp/opensearch/books?title=%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%EF%BC%86%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E6%88%A6%E7%95%A5&format=json"
+   }
+  ],
+  "g": "C",
+  "gn": "製造業の事例研究に基づく戦略論で、定量的な検証は限られる"
+ },
+ "S5-05": {
+  "src": [
+   {
+    "t": "NobelPrize.org「Ronald H. Coase – Facts」",
+    "u": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/"
+   },
+   {
+    "t": "NobelPrize.org「Oliver E. Williamson – Facts」",
+    "u": "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/facts/"
+   },
+   {
+    "t": "R. J. David & S.-K. Han「A systematic assessment of the empirical support for transaction cost economics」Strategic Management Journal, 25(1), 2004",
+    "u": "https://ideas.repec.org/a/bla/stratm/v25y2004i1p39-58.html"
+   }
+  ],
+  "g": "B",
+  "gn": "63論文308検定の評価で、資産特殊性などは支持される一方、不確実性などは支持が弱い"
+ },
+ "S5-06": {
+  "src": [
+   {
+    "t": "B. Thompson「Aggregation Theory」Stratechery, 2015",
+    "u": "https://stratechery.com/2015/aggregation-theory/"
+   }
+  ],
+  "g": "C",
+  "gn": "ネット企業の観察に基づくブログ発の理論で、定量的な検証は限られる"
+ },
+ "S6-01": {
+  "src": [
+   {
+    "t": "「Speed, Simplicity, Self-Confidence: An Interview with Jack Welch」Harvard Business Review, 1989年9月",
+    "u": "https://hbr.org/1989/09/speed-simplicity-self-confidence-an-interview-with-jack-welch"
+   }
+  ],
+  "g": "C",
+  "gn": "GEの経営実践から広まった方針で、特定の原典論文は無く定量的な検証は限られる"
+ },
+ "S6-02": {
+  "src": [
+   {
+    "t": "N. N. Taleb『The Black Swan』Random House, 2007",
+    "u": "https://books.google.com/books?vid=ISBN9781400063512&hl=en"
+   },
+   {
+    "t": "N. N. Taleb『Antifragile』Random House, 2012",
+    "u": "https://books.google.com/books?vid=ISBN9781400067824&hl=en"
+   },
+   {
+    "t": "Wikipedia「Barbell strategy」",
+    "u": "https://en.wikipedia.org/wiki/Barbell_strategy"
+   }
+  ],
+  "g": "C",
+  "gn": "リスク配分の考え方としての提案で、経営戦略での効果の定量検証は限られる"
+ },
+ "S6-03": {
+  "src": [
+   {
+    "t": "S. C. Myers「Determinants of corporate borrowing」Journal of Financial Economics, 5(2), 1977",
+    "u": "https://ideas.repec.org/a/eee/jfinec/v5y1977i2p147-175.html"
+   },
+   {
+    "t": "R. Adner & D. A. Levinthal「What Is Not a Real Option」Academy of Management Review, 29(1), 2004(McGrath 1997・1999を参照)",
+    "u": "https://faculty.wharton.upenn.edu/wp-content/uploads/2012/05/AMR-Real-Options.pdf"
+   }
+  ],
+  "by": "S.マイヤーズ（1977）／R.マグレイス（1997、経営戦略への展開）",
+  "y": "1977／1997",
+  "g": "C",
+  "gn": "金融のオプション理論の応用だが、経営判断への適用には前提が崩れやすいという批判がある"
+ },
+ "S6-04": {
+  "src": [
+   {
+    "t": "R. P. Rumelt『Strategy, Structure, and Economic Performance』Harvard Business School, 1974",
+    "u": "https://books.google.com/books?vid=ISBN9780875841090&hl=en"
+   },
+   {
+    "t": "L. E. Palich, L. B. Cardinal & C. C. Miller「Curvilinearity in the diversification–performance linkage」Strategic Management Journal, 21(2), 2000",
+    "u": "https://ideas.repec.org/a/bla/stratm/v21y2000i2p155-174.html"
+   }
+  ],
+  "g": "B",
+  "gn": "55研究のメタ分析で中程度の関連多角化が高業績。測り方による差も大きい"
+ },
+ "S6-05": {
+  "src": [
+   {
+    "t": "B. Nagji & G. Tuff「Managing Your Innovation Portfolio」Harvard Business Review, 2012年5月",
+    "u": "https://hbr.org/2012/05/managing-your-innovation-portfolio"
+   }
+  ],
+  "g": "C",
+  "gn": "著者らの企業分析に基づく配分の目安で、最適比率は業種や段階で異なる"
+ },
+ "S6-06": {
+  "src": [
+   {
+    "t": "経済産業省 産業組織課「事業再編実務指針のポイント解説」MARR Online, 2020年8月",
+    "u": "https://www.marr.jp/genre/viewpoint/forum/entry/23715"
+   },
+   {
+    "t": "R. N. Farago「Book Review: Valuation」(Koller ほか著の書評、best ownerの考え方を紹介)CFA Institute, 2021",
+    "u": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2021/book-review-valuation"
+   },
+   {
+    "t": "McKinsey & Company, T. Koller ほか『Valuation』第7版, Wiley, 2020",
+    "u": "https://books.google.com/books?vid=ISBN9781119610885&hl=en"
+   }
+  ],
+  "g": "C",
+  "gn": "企業価値評価の考え方に基づく実務上の原則で、効果の定量検証は本調査では確認していない"
+ },
+ "F1-01": {
+  "src": [
+   {
+    "t": "McKinsey Alumni Center「Barbara Minto: “MECE: I invented it, so I get to say how to pronounce it”」",
+    "u": "https://karriere.mckinsey.de/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it"
+   }
+  ],
+  "g": "C",
+  "gn": "漏れと重複を避ける整理の作法。本人の回想が主な典拠で、効果の定量検証は確認していない"
+ },
+ "F1-02": {
+  "src": [
+   {
+    "t": "Wikipedia「Issue tree」（McKinseyの文献やA. Chevallier, Oxford University Press, 2016 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Issue_tree"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無くコンサルティング実務で広まった分解の道具で、定量的な検証は限られる"
+ },
+ "F1-03": {
+  "src": [
+   {
+    "t": "Barbara Minto 公式サイト（The Pyramid Principle の版の説明）",
+    "u": "https://www.barbaraminto.com/"
+   },
+   {
+    "t": "McKinsey Alumni Center によるB. Mintoへのインタビュー",
+    "u": "https://karriere.mckinsey.de/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it"
+   }
+  ],
+  "y": "1960年代後半〜（著書は1985年）",
+  "g": "C",
+  "gn": "結論から階層で伝える文章術。実務の観察に基づき、効果の定量検証は限られる"
+ },
+ "F1-04": {
+  "src": [
+   {
+    "t": "照屋華子・岡田恵子『ロジカル・シンキング』東洋経済新報社, 2001",
+    "u": "https://str.toyokeizai.net/books/9784492531129/"
+   }
+  ],
+  "g": "C",
+  "gn": "論理の確認手順を示す実務書の技法で、定量的な検証は限られる"
+ },
+ "F1-05": {
+  "src": [
+   {
+    "t": "内田和成『仮説思考』東洋経済新報社, 2006",
+    "u": "https://str.toyokeizai.net/books/9784492555552/"
+   },
+   {
+    "t": "安宅和人『イシューからはじめよ［改訂版］』英治出版, 2024（初版2010）",
+    "u": "https://eijipress.co.jp/products/2085"
+   },
+   {
+    "t": "A. Camuffo ほか「A scientific approach to entrepreneurial decision making」Management Science, 2020",
+    "u": "https://iris.unibocconi.it/handle/11565/4013977"
+   }
+  ],
+  "g": "B",
+  "gn": "伊スタートアップ116社の無作為化比較試験で仮説検証型の訓練が成果を改善。起業以外への一般化は未確認"
+ },
+ "F1-06": {
+  "src": [
+   {
+    "t": "Stanford Encyclopedia of Philosophy「Aristotle」",
+    "u": "https://plato.stanford.edu/entries/aristotle/"
+   },
+   {
+    "t": "TED Blog「Transforming transportation: Elon Musk at TED2013」",
+    "u": "https://www.ted.com/blog/transforming-transportation-elon-musk-at-ted2013/"
+   }
+  ],
+  "g": "C",
+  "gn": "哲学の第一原理に由来する考え方で、実務の手法としての効果検証は確認していない"
+ },
+ "F1-07": {
+  "src": [
+   {
+    "t": "Wikipedia「Five Ws」（M. C. Sloan, Classical Philology 105(3), 2010 を紹介）",
+    "u": "https://en.wikipedia.org/wiki/Five_Ws"
+   }
+  ],
+  "g": "C",
+  "gn": "状況を漏れなく問う古典修辞と報道の型で、効果の定量検証は対象になりにくい"
+ },
+ "F1-08": {
+  "src": [
+   {
+    "t": "Wikipedia「Fermi problem」（H. C. von Baeyer, The Fermi Solution, 2001 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Fermi_problem"
+   }
+  ],
+  "g": "C",
+  "gn": "分解して桁を見積もる経験的な手法。誤差の相殺は期待されるが精度は前提次第"
+ },
+ "F1-09": {
+  "src": [
+   {
+    "t": "Wikipedia「Peter Pyhrr」（P. A. Pyhrr「Zero-base Budgeting」HBR, 1970 の書誌）",
+    "u": "https://en.wikipedia.org/wiki/Peter_Pyhrr"
+   },
+   {
+    "t": "Wikipedia「Zero-based budgeting」",
+    "u": "https://en.wikipedia.org/wiki/Zero-based_budgeting"
+   }
+  ],
+  "g": "C",
+  "gn": "予算手法としての効果は事例が中心で、米政府での経験などは評価が分かれる"
+ },
+ "F1-10": {
+  "src": [
+   {
+    "t": "Farnam Street「Inversion」",
+    "u": "https://fs.blog/inversion/"
+   }
+  ],
+  "g": "C",
+  "gn": "失敗条件から逆に考える経験則で、定量的な検証は限られる"
+ },
+ "F1-11": {
+  "src": [
+   {
+    "t": "Wikipedia「Jay Wright Forrester」（J. W. Forrester, Industrial Dynamics, MIT Press, 1961）",
+    "u": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester"
+   },
+   {
+    "t": "Wikipedia「The Fifth Discipline」（P. Senge, 1990）",
+    "u": "https://en.wikipedia.org/wiki/The_Fifth_Discipline"
+   },
+   {
+    "t": "P. M. Senge『The Fifth Discipline』出版社ページ",
+    "u": "https://www.penguinrandomhouse.com/books/163984/the-fifth-discipline-by-peter-m-senge/"
+   }
+  ],
+  "g": "C",
+  "gn": "因果の循環を図で捉える方法。模型化の蓄積はあるが、思考法としての効果検証は限られる"
+ },
+ "F1-12": {
+  "src": [
+   {
+    "t": "Working With McKinsey「McKinsey presentations: ghost decks」2013",
+    "u": "https://workingwithmckinsey.blogspot.com/2013/07/McKinsey-presentations-ghost-decks.html"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった、分析前に資料の骨組みを作る進め方"
+ },
+ "F2-01": {
+  "src": [
+   {
+    "t": "Wikipedia「PEST analysis」（F. J. Aguilar, Scanning the Business Environment, Macmillan, 1967）",
+    "u": "https://en.wikipedia.org/wiki/PEST_analysis"
+   },
+   {
+    "t": "UCLA J. V. Richardson「STEPE モデルの略史」",
+    "u": "https://pages.gseis.ucla.edu/faculty/richardson/STEPE.htm"
+   }
+  ],
+  "by": "F.アギラー（原型はETPS。PESTの名称は後年）",
+  "g": "C",
+  "gn": "外部環境を洗い出す分類枠で、使うことの効果の定量検証は限られる"
+ },
+ "F2-02": {
+  "src": [
+   {
+    "t": "M. E. Porter「How Competitive Forces Shape Strategy」Harvard Business Review, 1979",
+    "u": "https://hbr.org/1979/03/how-competitive-forces-shape-strategy"
+   }
+  ],
+  "g": "C",
+  "gn": "業界の競争構造を整理する枠組みで、枠組み自体の定量的な検証は限られる"
+ },
+ "F2-03": {
+  "src": [
+   {
+    "t": "大前研一『企業参謀』プレジデント社, 1975（国立国会図書館の書誌）",
+    "u": "https://ndlsearch.ndl.go.jp/en/books/R100000001-I25110784802"
+   },
+   {
+    "t": "K. Ohmae「The strategic triangle」European Management Journal, 1(1), 1982",
+    "u": "https://econpapers.repec.org/RePEc:eee:eurman:v:1:y:1982:i:1:p:38-48"
+   }
+  ],
+  "g": "C",
+  "gn": "コンサルティング経験に基づく戦略整理の枠組みで、定量的な検証は限られる"
+ },
+ "F2-04": {
+  "src": [
+   {
+    "t": "P. Wack「Scenarios: Uncharted Waters Ahead」Harvard Business Review, 1985",
+    "u": "https://hbr.org/1985/09/scenarios-uncharted-waters-ahead"
+   }
+  ],
+  "g": "C",
+  "gn": "シェルの実践事例に基づく手法で、業績への効果の定量検証は限られる"
+ },
+ "F2-05": {
+  "src": [
+   {
+    "t": "C. M. Christensen ほか「Know Your Customers' “Jobs to Be Done”」Harvard Business Review, 2016",
+    "u": "https://hbr.org/2016/09/know-your-customers-jobs-to-be-done"
+   }
+  ],
+  "g": "C",
+  "gn": "顧客が片づけたい用事に着目する理論で、主な根拠は事例である"
+ },
+ "F2-06": {
+  "src": [
+   {
+    "t": "Kate Kaplan「Journey Mapping 101」Nielsen Norman Group, 2016",
+    "u": "https://www.nngroup.com/articles/customer-journey-mapping/"
+   },
+   {
+    "t": "G. L. Shostack「Designing Services That Deliver」Harvard Business Review, 1984（先行するサービス設計の図示）",
+    "u": "https://hbr.org/1984/01/designing-services-that-deliver"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無くサービス設計や体験設計の実務で広まった可視化の道具"
+ },
+ "F2-07": {
+  "src": [
+   {
+    "t": "狩野紀昭・瀬楽信彦・高橋文夫・辻新一「魅力的品質と当り前品質」品質, 14(2), 1984",
+    "u": "https://www.jstage.jst.go.jp/article/quality/14/2/14_KJ00002952366/_article/-char/ja"
+   }
+  ],
+  "g": "C",
+  "gn": "原論文はテレビと時計の調査で分類を示した。追試の広がりや妥当性は今回確認していない"
+ },
+ "F2-08": {
+  "src": [
+   {
+    "t": "M. E. Porter「The Competitive Advantage of Nations」Harvard Business Review, 1990",
+    "u": "https://hbr.org/1990/03/the-competitive-advantage-of-nations"
+   }
+  ],
+  "g": "C",
+  "gn": "国の産業競争力を比較事例から説明する枠組みで、定量的な検証は限られる"
+ },
+ "F2-09": {
+  "src": [
+   {
+    "t": "Wikipedia「Wardley map」（S. Wardley のブログ等を紹介）",
+    "u": "https://en.wikipedia.org/wiki/Wardley_map"
+   }
+  ],
+  "g": "C",
+  "gn": "提唱者の実務経験に基づく戦略の地図化で、定量的な検証は限られる"
+ },
+ "F2-10": {
+  "src": [
+   {
+    "t": "Wikipedia「AIDA (marketing)」（Vakratsas & Ambler, Journal of Marketing 63(1), 1999 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/AIDA_(marketing)"
+   },
+   {
+    "t": "大和総研「AISASとは」（AIDMAはS.R.ホール、AISASは電通）",
+    "u": "https://www.dir.co.jp/world/entry/aisas"
+   }
+  ],
+  "g": "D",
+  "gn": "250超の研究の総括で、決まった順に段階が進むという階層効果の実証的支持はほとんど無いとされる"
+ },
+ "F3-01": {
+  "src": [
+   {
+    "t": "Harvard Business School, Institute for Strategy and Competitiveness「The Value Chain」",
+    "u": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx"
+   },
+   {
+    "t": "Wikipedia「Value chain」（M. E. Porter, Competitive Advantage, Free Press, 1985）",
+    "u": "https://en.wikipedia.org/wiki/Value_chain"
+   }
+  ],
+  "g": "C",
+  "gn": "活動に分けて優位の源を探る分析枠で、枠組み自体の定量的な検証は限られる"
+ },
+ "F3-02": {
+  "src": [
+   {
+    "t": "Wikipedia「VRIO」（J. Barney, Journal of Management 17(1), 1991 とVRIO化1995年）",
+    "u": "https://en.wikipedia.org/wiki/VRIO"
+   },
+   {
+    "t": "S. L. Newbert「Empirical research on the resource-based view of the firm」Strategic Management Journal, 28(2), 2007",
+    "u": "https://ideas.repec.org/a/bla/stratm/v28y2007i2p121-146.html"
+   }
+  ],
+  "g": "B",
+  "gn": "基礎の資源ベース理論は実証研究の総括で支持が「控えめ」とされ、変数や手法で結果が異なる"
+ },
+ "F3-03": {
+  "src": [
+   {
+    "t": "Tom Peters「A Brief History of the 7-S (“McKinsey 7-S”) Model」",
+    "u": "https://tompeters.com/a-brief-history-of-the-7-s-mckinsey-7-s-model/"
+   },
+   {
+    "t": "Wikipedia「McKinsey 7S Framework」（Waterman, Peters & Phillips, Business Horizons 23(3), 1980）",
+    "u": "https://en.wikipedia.org/wiki/McKinsey_7S_Framework"
+   }
+  ],
+  "g": "C",
+  "gn": "組織の7要素の整合を見る枠組みで、提唱者の実務経験に基づく"
+ },
+ "F3-04": {
+  "src": [
+   {
+    "t": "R. W. Puyt ほか「From SOFT approach to SWOT analysis, a historical reconstruction」Journal of Management History, 31(2), 2025",
+    "u": "https://www.emerald.com/insight/content/doi/10.1108/JMH-05-2023-0047/full/html"
+   },
+   {
+    "t": "Wikipedia「SWOT analysis」（H. Weihrich「The TOWS matrix」Long Range Planning, 1982 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/SWOT_analysis"
+   }
+  ],
+  "by": "起源は諸説（SRIのSOFT手法〔1965〕が原型とする研究など）／H.ワイリック（1982, TOWS）",
+  "g": "C",
+  "gn": "現状整理の道具で、分析結果が戦略に使われないという調査上の批判もある"
+ },
+ "F3-05": {
+  "src": [
+   {
+    "t": "Hagley Museum and Library「The Father of ROI: Donaldson Brown」",
+    "u": "https://www.hagley.org/librarynews/father-roi-donaldson-brown"
+   }
+  ],
+  "g": "S",
+  "gn": "ROE＝利益率×回転率×レバレッジは定義上の恒等式。改善効果の保証ではない"
+ },
+ "F3-06": {
+  "src": [
+   {
+    "t": "R. C. Camp『Benchmarking』（原著1989。開いたのはProductivity Press 2006年版のページ）",
+    "u": "https://www.routledge.com/Benchmarking-The-Search-for-Industry-Best-Practices-that-Lead-to-Superior-Performance/Camp/p/book/9781563273520"
+   },
+   {
+    "t": "C. A. Voss ほか「Benchmarking and operational performance」IJOPM, 17(10), 1997",
+    "u": "https://www.emerald.com/insight/content/doi/10.1108/01443579710177059/full/html"
+   }
+  ],
+  "g": "B",
+  "gn": "欧州の600超の製造拠点の調査で業務成果との関連が報告されたが、因果や他業種への一般化は限定的"
+ },
+ "F3-07": {
+  "src": [
+   {
+    "t": "David Skok「SaaS Metrics 2.0」For Entrepreneurs",
+    "u": "https://www.forentrepreneurs.com/saas-metrics-2/"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった指標。LTV/CACが3超などは著者も目安とする"
+ },
+ "F3-08": {
+  "src": [
+   {
+    "t": "Brad Feld「The Rule of 40% For a Healthy SaaS Company」2015",
+    "u": "https://feld.com/archives/2015/02/rule-40-healthy-saas-company/"
+   }
+  ],
+  "g": "C",
+  "gn": "投資家の目安として紹介された経験則で、定量的な検証は限られる"
+ },
+ "F3-09": {
+  "src": [
+   {
+    "t": "MIT Sloan「What's your company's AI maturity level?」2025（MIT CISR Weill, Woerner, Sebastian）",
+    "u": "https://mitsloan.mit.edu/node/49177"
+   }
+  ],
+  "g": "C",
+  "gn": "段階モデルは各機関が独自に作成。MIT CISRは調査で業績との関連を示すが相関にとどまる"
+ },
+ "F3-10": {
+  "src": [
+   {
+    "t": "European Commission「AI Act」（Regulation (EU) 2024/1689）",
+    "u": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+   }
+  ],
+  "g": "C",
+  "gn": "法律で定めた規制上の区分であり、効果を実証する性質の枠組みではない"
+ },
+ "F3-11": {
+  "src": [
+   {
+    "t": "OWASP GenAI Security Project「LLM Top 10」",
+    "u": "https://genai.owasp.org/llm-top-10/"
+   }
+  ],
+  "g": "C",
+  "gn": "専門家コミュニティがまとめるリスク一覧で、順位の定量的な裏づけは限られる"
+ },
+ "F4-01": {
+  "src": [
+   {
+    "t": "H. Igor Ansoff「Strategies for Diversification」Harvard Business Review, 35(5), 1957（書誌はWikipedia「Ansoff matrix」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Ansoff_matrix"
+   }
+  ],
+  "g": "C",
+  "gn": "成長の方向を整理する考え方の枠組みで、使った場合の成果を検証した研究は確認していない"
+ },
+ "F4-02": {
+  "src": [
+   {
+    "t": "Bruce Henderson「The Product Portfolio」BCG, 1970",
+    "u": "https://www.bcg.com/publications/1970/strategy-the-product-portfolio"
+   }
+  ],
+  "g": "C",
+  "gn": "市場成長率と相対シェアで資金配分を考える経験的な枠組みで、定量的な検証は限られる"
+ },
+ "F4-03": {
+  "src": [
+   {
+    "t": "M. Baghai, S. Coley, D. White『The Alchemy of Growth』Basic Books（出版社ページは2000年版）",
+    "u": "https://www.hachettebookgroup.com/titles/mehrdad-baghai/the-alchemy-of-growth/9780738203096/"
+   }
+  ],
+  "g": "C",
+  "gn": "企業事例の観察に基づく整理で、枠組み自体の効果を定量的に検証した研究は確認していない"
+ },
+ "F4-04": {
+  "src": [
+   {
+    "t": "Wendell R. Smith「Product Differentiation and Market Segmentation as Alternative Marketing Strategies」Journal of Marketing, 21(1), 1956（書誌はWikipedia「Market segmentation」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Market_segmentation"
+   }
+  ],
+  "g": "C",
+  "gn": "市場を分けて狙いを定める手順の整理で、STPという型そのものの効果検証は確認していない"
+ },
+ "F4-05": {
+  "src": [
+   {
+    "t": "E. J. McCarthy『Basic Marketing: A Managerial Approach』Irwin, 1960／R. Lauterborn「New Marketing Litany」Advertising Age, 1990（書誌はWikipedia「Marketing mix」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Marketing_mix"
+   }
+  ],
+  "g": "C",
+  "gn": "施策を漏れなく点検するための分類で、分類の仕方自体を実証的に検証したものではない"
+ },
+ "F4-06": {
+  "src": [
+   {
+    "t": "A. Osterwalder, Y. Pigneur『Business Model Generation』Wiley, 2010",
+    "u": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/business-model-generation-978-0-470-87641-1"
+   }
+  ],
+  "g": "C",
+  "gn": "事業の構成要素を一枚で整理する道具で、使うと業績が上がるという強い検証は確認していない"
+ },
+ "F4-07": {
+  "src": [
+   {
+    "t": "W. C. Kim, R. Mauborgne「Charting Your Company's Future」Harvard Business Review, 2002年6月",
+    "u": "https://hbr.org/2002/06/charting-your-companys-future"
+   },
+   {
+    "t": "Blue Ocean Strategy公式「Strategy Canvas」",
+    "u": "https://www.blueoceanstrategy.com/tools/strategy-canvas/"
+   }
+  ],
+  "y": "2002／2005",
+  "g": "C",
+  "gn": "成功事例の分析から作られた可視化の道具で、定量的な効果検証は限られる"
+ },
+ "F4-08": {
+  "src": [
+   {
+    "t": "A. G. Lafley, R. L. Martin『Playing to Win』Harvard Business Review Press, 2013（共著者の公式サイト）",
+    "u": "https://rogerlmartin.com/lets-read/playing-to-win"
+   }
+  ],
+  "g": "C",
+  "gn": "著者の経営経験に基づく戦略づくりの型で、型の効果を定量的に検証した研究は確認していない"
+ },
+ "F4-09": {
+  "src": [
+   {
+    "t": "Richard Rumelt『Good Strategy Bad Strategy』Crown Business, 2011（書誌はWikipedia「Richard Rumelt」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Richard_Rumelt"
+   },
+   {
+    "t": "Farnam Street「A Primer on Strategy」（カーネルの3要素の解説）",
+    "u": "https://fs.blog/a-primer-on-strategy/"
+   }
+  ],
+  "g": "C",
+  "gn": "著者の観察と事例に基づく良い戦略の条件で、定量的な検証は限られる"
+ },
+ "F4-10": {
+  "src": [
+   {
+    "t": "Google Cloud「How to build an effective AI strategy」（価値×実現可能性のマトリクス）",
+    "u": "https://cloud.google.com/transform/how-to-build-an-effective-ai-strategy"
+   },
+   {
+    "t": "Microsoft Learn「Business Strategy」（ユースケースの優先順位づけ基準）",
+    "u": "https://learn.microsoft.com/en-us/training/modules/create-business-value/2-business-strategy"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった優先順位づけの型で、効果の定量検証は確認していない"
+ },
+ "F4-11": {
+  "src": [
+   {
+    "t": "Microsoft Learn「Customizing a large language model」（プロンプト・RAG・ファインチューニングの使い分け）",
+    "u": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/customizing-llms"
+   },
+   {
+    "t": "Anthropic「Building effective agents」2024",
+    "u": "https://www.anthropic.com/engineering/building-effective-agents"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった選び方の指針で、提供企業の知見に基づき定量検証は限られる"
+ },
+ "F4-12": {
+  "src": [
+   {
+    "t": "A. Osterwalder, Y. Pigneur, G. Bernarda, A. Smith『Value Proposition Design』Wiley, 2014",
+    "u": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/value-proposition-design-978-1-118-96805-5"
+   }
+  ],
+  "g": "C",
+  "gn": "顧客の課題と提供価値の対応を整理する道具で、効果の定量的な検証は確認していない"
+ },
+ "F4-13": {
+  "src": [
+   {
+    "t": "Geoffrey A. Moore『Crossing the Chasm』HarperBusiness, 1991（Open Library）",
+    "u": "https://openlibrary.org/works/OL30695W/Crossing_the_Chasm"
+   }
+  ],
+  "g": "C",
+  "gn": "ハイテク市場の事例と経験に基づく文章の型で、定量的な検証は限られる"
+ },
+ "F5-01": {
+  "src": [
+   {
+    "t": "What Matters（J. Doerr公式）「What is an OKR?」",
+    "u": "https://www.whatmatters.com/faqs/okr-meaning-definition-example"
+   },
+   {
+    "t": "A. Kleingeld, H. van Mierlo, L. Arends「The effect of goal setting on group performance: A meta-analysis」Journal of Applied Psychology, 2011",
+    "u": "https://repub.eur.nl/pub/71355"
+   }
+  ],
+  "g": "C",
+  "gn": "具体的で難しい目標の効果はメタ分析で支持されるが、OKRという運用法自体の検証は確認していない"
+ },
+ "F5-02": {
+  "src": [
+   {
+    "t": "R. S. Kaplan, D. P. Norton「The Balanced Scorecard—Measures that Drive Performance」Harvard Business Review, 1992年1-2月",
+    "u": "https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2"
+   },
+   {
+    "t": "R. S. Kaplan, D. P. Norton『Strategy Maps』Harvard Business School Press, 2004",
+    "u": "https://store.hbr.org/product/strategy-maps-converting-intangible-assets-into-tangible-outcomes/1342"
+   },
+   {
+    "t": "A. Tawse, P. Tabesh「Thirty years with the balanced scorecard」Business Horizons, 66(1), 2023",
+    "u": "https://econpapers.repec.org/RePEc:eee:bushor:v:66:y:2023:i:1:p:123-132"
+   }
+  ],
+  "g": "B",
+  "gn": "30年分のレビュー（Tawse & Tabesh 2023）で業績への効果は一様でなく、導入の仕方に左右される"
+ },
+ "F5-03": {
+  "src": [
+   {
+    "t": "Hagley Museum「Donaldson Brown」（デュポンROI式、1914年）",
+    "u": "https://www.hagley.org/node/452"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった分解の道具。分解式は恒等式だが指標の選び方は経験的"
+ },
+ "F5-04": {
+  "src": [
+   {
+    "t": "Wikipedia「Responsibility assignment matrix」",
+    "u": "https://en.wikipedia.org/wiki/Responsibility_assignment_matrix"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった役割分担表で、効果の定量的な検証は確認していない"
+ },
+ "F5-05": {
+  "src": [
+   {
+    "t": "EBSCO Research Starters「Theory of constraints (TOC)」（Goldratt『The Goal』1984）",
+    "u": "https://www.ebsco.com/research-starters/business-and-management/theory-constraints-toc"
+   },
+   {
+    "t": "V. J. Mabin, S. J. Balderstone「The performance of the theory of constraints methodology」IJOPM, 23(6), 2003",
+    "u": "https://www.emerald.com/insight/content/doi/10.1108/01443570310476636/full/html"
+   }
+  ],
+  "g": "C",
+  "gn": "80件超の成功事例の集計で改善が示されるが、失敗事例が無く偏りがありうる。研究結果は混在"
+ },
+ "F5-06": {
+  "src": [
+   {
+    "t": "K. Lewin「Frontiers in Group Dynamics」Human Relations, 1, 1947（書誌はWikipedia「Kurt Lewin」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Kurt_Lewin"
+   },
+   {
+    "t": "S. Cummings, T. Bridgman, K. Brown「Unfreezing change as three steps」Human Relations, 2016（大学リポジトリ）",
+    "u": "https://ir.wgtn.ac.nz/handle/123456789/20330"
+   }
+  ],
+  "g": "C",
+  "gn": "解凍・変化・再凍結の型はレヴィンの死後に形づくられたとの批判があり、定量検証は限られる"
+ },
+ "F5-07": {
+  "src": [
+   {
+    "t": "J. P. Kotter「Leading Change: Why Transformation Efforts Fail」Harvard Business Review, 1995年3-4月",
+    "u": "https://hbr.org/1995/05/leading-change-why-transformation-efforts-fail-2"
+   }
+  ],
+  "g": "C",
+  "gn": "著者の企業観察に基づく手順で、8段階全体を通した定量的な検証は限られる"
+ },
+ "F5-08": {
+  "src": [
+   {
+    "t": "EBSCO Research Starters「ADKAR change management model」",
+    "u": "https://www.ebsco.com/research-starters/business-and-management/adkar-change-management-model"
+   },
+   {
+    "t": "Prosci「The Prosci ADKAR Model」",
+    "u": "https://www.prosci.com/methodology/adkar"
+   }
+  ],
+  "g": "C",
+  "gn": "提唱企業の調査と実務経験に基づくモデルで、独立した定量的検証は確認していない"
+ },
+ "F5-09": {
+  "src": [
+   {
+    "t": "Amplitude「Pirate metrics framework」（D. McClureの枠組みの解説）",
+    "u": "https://www.amplitude.com/blog/pirate-metrics-framework"
+   }
+  ],
+  "g": "C",
+  "gn": "起業支援の経験から生まれた指標の整理で、定量的な検証は確認していない"
+ },
+ "F5-10": {
+  "src": [
+   {
+    "t": "MEDDICC「Who created MEDDIC?」（1996年、PTC、D. Dunkel）",
+    "u": "https://meddicc.com/resources/who-created-meddic"
+   }
+  ],
+  "g": "C",
+  "gn": "一社の営業経験から整理した確認項目で、独立した定量的検証は確認していない"
+ },
+ "F5-11": {
+  "src": [
+   {
+    "t": "Neil Rackham『SPIN Selling』McGraw-Hill, 1988（Google Books）",
+    "u": "https://books.google.com/books/about/SPIN_Selling.html?id=eOGwcJ4NYncC"
+   }
+  ],
+  "g": "C",
+  "gn": "提唱者の会社による商談観察に基づくが、独立した追試での検証は確認していない"
+ },
+ "F5-12": {
+  "src": [
+   {
+    "t": "A. L. Mendelow「Environmental Scanning: The Impact of the Stakeholder Concept」ICIS 1981 Proceedings",
+    "u": "https://aisel.aisnet.org/icis1981/20"
+   },
+   {
+    "t": "The Open University OpenLearn「Successful IT systems」4.4（Mendelow, 1991として紹介）",
+    "u": "https://www.open.edu/openlearn/science-maths-technology/computing-ict/successful-it-systems/content-section-4.4"
+   }
+  ],
+  "y": "1981（原型）／1991",
+  "g": "C",
+  "gn": "利害関係者を2軸で整理する考え方の道具で、効果の定量的な検証は確認していない"
+ },
+ "F5-13": {
+  "src": [
+   {
+    "t": "BCG「When Companies Struggle to Adopt AI, CEOs Must Step Up」2025",
+    "u": "https://www.bcg.com/publications/2025/when-companies-struggle-to-adopt-ai-ceos-must-step-up"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった整理。人とプロセス重視の知見はあるが検証は限られる"
+ },
+ "F5-14": {
+  "src": [
+   {
+    "t": "Microsoft Learn「Choose your CoE structure and operating model」（ハブ＆スポーク型）",
+    "u": "https://learn.microsoft.com/en-us/agents/center-of-excellence/operating-models"
+   },
+   {
+    "t": "Microsoft Learn「Establish an AI Center of Excellence」",
+    "u": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/ai/center-of-excellence"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった体制の型で、他の体制との効果比較の検証は確認していない"
+ },
+ "F5-15": {
+  "src": [
+   {
+    "t": "S. Amershi et al.「Guidelines for Human-AI Interaction」CHI 2019（Microsoft Research）",
+    "u": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+   },
+   {
+    "t": "M. Vaccaro, A. Almaatouq, T. Malone「When combinations of humans and AI are useful」Nature Human Behaviour, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/"
+   }
+  ],
+  "g": "B",
+  "gn": "106実験のメタ分析（Vaccaro 2024）では人とAIの併用は常に勝るわけではなく課題による"
+ },
+ "F5-16": {
+  "src": [
+   {
+    "t": "NIST「Artificial Intelligence Risk Management Framework (AI RMF 1.0)」NIST AI 100-1, 2023",
+    "u": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10"
+   }
+  ],
+  "g": "C",
+  "gn": "公的機関が合意形成でまとめた任意の指針で、導入効果を実証したものではない"
+ },
+ "F5-17": {
+  "src": [
+   {
+    "t": "ISO/IEC 42001:2023 Information technology — Artificial intelligence — Management system（IEC Webstore）",
+    "u": "https://webstore.iec.ch/en/publication/90574"
+   }
+  ],
+  "g": "C",
+  "gn": "国際合意に基づく要求事項の規格で、認証取得の効果を実証した研究は確認していない"
+ },
+ "F5-18": {
+  "src": [
+   {
+    "t": "総務省「AI事業者ガイドライン」掲載ページ（第1.0版2024年4月〜第1.2版2026年3月）",
+    "u": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html"
+   }
+  ],
+  "g": "C",
+  "gn": "政府がまとめた指針で、従うことの効果を実証したものではない。版が改訂されている"
+ },
+ "F6-01": {
+  "src": [
+   {
+    "t": "R. D. Moen, C. L. Norman「Circling Back」Quality Progress, 2010年11月",
+    "u": "https://qi.elft.nhs.uk/wp-content/uploads/2026/02/ron-cliff-circling-back.pdf"
+   }
+  ],
+  "by": "W.シューハート（1939, 源流）／W.E.デミング（1950）／日本の品質管理関係者（1951, PDCA化）",
+  "y": "1939／1950／1951",
+  "g": "C",
+  "gn": "品質管理の実務で育った改善の回し方で、サイクル自体の効果の定量検証は限られる"
+ },
+ "F6-02": {
+  "src": [
+   {
+    "t": "Taiichi Ohno『Toyota Production System: Beyond Large-Scale Production』Productivity Press, 1988（英訳。書誌はWikipedia「Five whys」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Five_whys"
+   }
+  ],
+  "g": "C",
+  "gn": "現場の経験則で、掘る深さや人により原因が変わるとの批判があり、定量検証は限られる"
+ },
+ "F6-03": {
+  "src": [
+   {
+    "t": "S. I. Tannenbaum, C. P. Cerasoli「Do Team and Individual Debriefs Enhance Performance? A Meta-Analysis」Human Factors, 55(1), 2013",
+    "u": "https://cebma.org/assets/Uploads/Tannenbaum-Cerasoli.pdf"
+   },
+   {
+    "t": "QIC-WD「After-Action Reviews」研究要約（Keiser & Arthur 2020のメタ分析を紹介）",
+    "u": "https://www.qic-wd.org/sites/default/files/Umbrella%20Summary%20-%20After-Action%20Reviews%20050221.pdf"
+   },
+   {
+    "t": "Wikipedia「After-action review」（米国陸軍起源）",
+    "u": "https://en.wikipedia.org/wiki/After-action_review"
+   }
+  ],
+  "g": "B",
+  "gn": "メタ分析（2013年・46標本でd=.67）が効果を支持するが、進め方や整合性で効果量が変わる"
+ },
+ "F6-04": {
+  "src": [
+   {
+    "t": "Chris Argyris「Double Loop Learning in Organizations」Harvard Business Review, 1977年9月",
+    "u": "https://hbr.org/1977/09/double-loop-learning-in-organizations"
+   }
+  ],
+  "g": "C",
+  "gn": "観察と事例に基づく学習の理論で、効果を定量的に検証した研究は限られる"
+ },
+ "F6-05": {
+  "src": [
+   {
+    "t": "Gary Klein「Performing a Project Premortem」Harvard Business Review, 2007年9月",
+    "u": "https://hbr.org/2007/09/performing-a-project-premortem"
+   },
+   {
+    "t": "M. Peabody「Improving Planning: Quantitative Evaluation of the Premortem Technique」ミシガン工科大学 学位論文, 2017",
+    "u": "https://digitalcommons.mtu.edu/etdr/374"
+   }
+  ],
+  "g": "C",
+  "gn": "実験は少数で結果も指標により異なり、実際の失敗が減るかまでは確かめられていない"
+ },
+ "F6-06": {
+  "src": [
+   {
+    "t": "Howard Raiffa『Decision Analysis: Introductory Lectures on Choices under Uncertainty』1968（Google Books）",
+    "u": "https://books.google.com/books/about/Decision_Analysis.html?id=vQ9PAAAAMAAJ"
+   }
+  ],
+  "g": "C",
+  "gn": "期待値の計算は数学だが、確率や金額の見積もりと使った時の判断改善は検証が限られる"
+ },
+ "F6-07": {
+  "src": [
+   {
+    "t": "D. J. Snowden, M. E. Boone「A Leader's Framework for Decision Making」Harvard Business Review, 2007年11月",
+    "u": "https://hbr.org/2007/11/a-leaders-framework-for-decision-making"
+   },
+   {
+    "t": "Wikipedia「Cynefin framework」（1999年の起源と批判）",
+    "u": "https://en.wikipedia.org/wiki/Cynefin_framework"
+   }
+  ],
+  "g": "C",
+  "gn": "状況を分類して考える枠組みで事例による説明が中心。定義のあいまいさも指摘されている"
+ },
+ "F6-08": {
+  "src": [
+   {
+    "t": "Amazon.com 株主への手紙（2015年分、SEC提出資料）",
+    "u": "https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm"
+   }
+  ],
+  "g": "C",
+  "gn": "経営者の経験に基づく意思決定の区分で、定量的な検証は確認していない"
+ },
+ "F6-09": {
+  "src": [
+   {
+    "t": "Irving Fisher『The Theory of Interest』Macmillan, 1930（Econlib全文）",
+    "u": "https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=1"
+   },
+   {
+    "t": "Joel Dean『Capital Budgeting』Columbia University Press, 1951（書誌はWikipedia「Joel Dean」で確認）",
+    "u": "https://en.wikipedia.org/wiki/Joel_Dean_(economist)"
+   }
+  ],
+  "g": "C",
+  "gn": "割引計算は数学的に定まるが、結果は将来の現金収支と割引率の見積もりに大きく左右される"
+ },
+ "F6-10": {
+  "src": [
+   {
+    "t": "T. G. Eschenbach「Spiderplots versus Tornado Diagrams for Sensitivity Analysis」Interfaces, 22(6), 1992",
+    "u": "https://ideas.repec.org/a/inm/orinte/v22y1992i6p40-46.html"
+   },
+   {
+    "t": "米国会計検査院（GAO）『Cost Estimating and Assessment Guide』GAO-20-195G, 2020",
+    "u": "https://www.gao.gov/products/gao-20-195g"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった図示法。計算は明快だが使う効果の定量検証は限られる"
+ },
+ "F6-11": {
+  "src": [
+   {
+    "t": "P. Rogers, M. Blenko「Who Has the D?」Harvard Business Review, 2006年1月",
+    "u": "https://store.hbr.org/product/who-has-the-d-how-clear-decision-roles-enhance-organizational-performance/R0601D"
+   },
+   {
+    "t": "Bain & Company「Who has the 'D'?」",
+    "u": "https://www.bain.com/insights/who-has-the-d"
+   }
+  ],
+  "g": "C",
+  "gn": "コンサル会社の支援経験に基づく役割分担の型で、独立した定量的検証は確認していない"
+ },
+ "F6-12": {
+  "src": [
+   {
+    "t": "R. G. Cooper「Stage-gate systems: A new tool for managing new products」Business Horizons, 33(3), 1990",
+    "u": "https://ideas.repec.org/a/eee/bushor/v33y1990i3p44-54.html"
+   }
+  ],
+  "g": "C",
+  "gn": "企業の新製品開発の観察に基づく進め方で、本項で効果の実証研究は開いて確認していない"
+ },
+ "F6-13": {
+  "src": [
+   {
+    "t": "B. Flyvbjerg「From Nobel Prize to Project Management: Getting Risks Right」Project Management Journal, 37(3), 2006（arXiv版）",
+    "u": "https://arxiv.org/abs/1302.3642"
+   },
+   {
+    "t": "T. Servranckx, M. Vanhoucke, T. Aouam「Practical application of reference class forecasting」EJOR, 295(3), 2021",
+    "u": "https://econpapers.repec.org/RePEc:eee:ejores:v:295:y:2021:i:3:p:1161-1179"
+   }
+  ],
+  "g": "B",
+  "gn": "52の実プロジェクトでの検証（2021年）などがあるが、類似案件の選び方と件数で精度が変わる"
+ },
+ "F6-14": {
+  "src": [
+   {
+    "t": "英国国防省『Red Teaming Handbook』（GOV.UK、2010年初版）",
+    "u": "https://www.gov.uk/government/publications/a-guide-to-red-teaming"
+   },
+   {
+    "t": "NIST CSRC Glossary「artificial intelligence red-teaming」",
+    "u": "https://csrc.nist.gov/glossary/term/artificial_intelligence_red_teaming"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く軍事などの実務で広まった手法で、効果の定量的な検証は限られる"
+ },
+ "F6-15": {
+  "src": [
+   {
+    "t": "Hamel Husain「Your AI Product Needs Evals」2024（3段階の評価）",
+    "u": "https://hamel.dev/blog/posts/evals/"
+   },
+   {
+    "t": "Anthropic「Demystifying evals for AI agents」2026",
+    "u": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった評価の組み立て方で、定量的な比較検証は限られる"
+ },
+ "F6-16": {
+  "src": [
+   {
+    "t": "Microsoft Learn「LLMOps - Operational management of LLMs」",
+    "u": "https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/mlops-in-openai/"
+   },
+   {
+    "t": "Microsoft Learn Well-Architected「MLOps and GenAIOps for AI Workloads on Azure」",
+    "u": "https://learn.microsoft.com/en-us/azure/well-architected/ai/mlops-genaiops"
+   }
+  ],
+  "g": "C",
+  "gn": "特定の原典は無く実務で広まった運用の型で、効果の定量的な検証は確認していない"
+ }
+}
