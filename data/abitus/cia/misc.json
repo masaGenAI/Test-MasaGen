@@ -1,0 +1,3989 @@
+{
+"scen": [
+{
+"k": "S1",
+"d": "P1D1",
+"q": "【シナリオ】製造業のA社で大規模な企業買収が行われ、取締役の半数も交代した。内部監査基本規程は3年前のままで、監査対象となる事業の範囲も大きく広がった。内部監査部門長がとるべき対応は何か。",
+"qEn": "[Scenario] Company A, a manufacturer, has made a large acquisition, and half of its directors have also been replaced. The internal audit charter has not changed in three years, while the scope of business subject to audit has expanded significantly. What should the chief audit executive do?",
+"a": "マンデートを再協議する必要性を評価し、取締役会・経営管理者と権限、役割、責任を話し合う。",
+"aEn": "Assess the need to renegotiate the mandate and discuss authority, role, and responsibilities with the board and senior management.",
+"e": "大規模な買収や取締役会の大きな交代は、マンデートの協議が必要かを検討すべき重大な変化に当たる。部門長は状況の変化を定期的に評価し、こうした変化は少なくとも年1回は正式に検討する。規程の承認権限は取締役会にある。",
+"eEn": "A large acquisition or a major change in board membership is a significant change that warrants considering whether the mandate needs to be discussed. The chief audit executive regularly assesses changes in circumstances and formally considers such changes at least annually. Authority to approve the charter rests with the board."
+},
+{
+"k": "S2",
+"d": "P1D1",
+"q": "【シナリオ】小売業のB社の物流部長が、新しい在庫システムの導入前に内部監査へ相談した。部長は在庫差異を減らす目的で設計の良し悪しを助言してほしいが、採否は自部門で決めたいと述べている。この業務の扱いはどうあるべきか。",
+"qEn": "[Scenario] The logistics manager of Company B, a retailer, consulted internal audit before introducing a new inventory system. The manager wants advice on whether the design is sound for the purpose of reducing inventory discrepancies, but says the logistics department intends to decide whether to adopt it. How should this engagement be handled?",
+"a": "アドバイザリー業務として範囲を合意し、内部監査は助言にとどめて採否の決定は部門に残す。",
+"aEn": "Agree on the scope as an advisory service, limit internal audit to advice, and leave the adoption decision with the department.",
+"e": "アドバイザリー・サービスはアシュアランスを提供せず、経営の責任も引き受けずに助言するもので、性質と範囲は利害関係者との合意による。システムの採否まで内部監査が決めると、後のアシュアランスで自己レビューの問題が生じる。",
+"eEn": "Advisory services provide advice without providing assurance or taking on management responsibility, and their nature and scope are subject to agreement with stakeholders. If internal audit decides even whether to adopt the system, a self-review problem arises in later assurance work."
+},
+{
+"k": "S3",
+"d": "P1D1",
+"q": "【シナリオ】C社の経営管理者は、承認済みの監査計画にある子会社の監査について、子会社の負担を理由に、記録へのアクセスを本社保管分に限るよう内部監査部門長に求めた。部門長はこの事態をどう扱うべきか。",
+"qEn": "[Scenario] For an audit of a subsidiary included in the approved audit plan, senior management of Company C asked the chief audit executive to limit access to records to those held at head office, citing the burden on the subsidiary. How should the chief audit executive handle this?",
+"a": "独立性を損なうおそれのある制限として扱い、経緯と影響を取締役会に伝える。",
+"aEn": "Treat it as a restriction that may impair independence, and communicate the circumstances and impact to the board.",
+"e": "承認済みの範囲やアクセスを経営管理者が制限しようとすることは、独立性を損なう状況の代表例である。内部監査の権限は取締役会への直接の報告関係に基づき、記録・人員・資産への制限のないアクセスを含むため、部門内で黙って受け入れてはならない。",
+"eEn": "An attempt by senior management to restrict the approved scope or access is a typical example of a situation that impairs independence. Internal audit's authority rests on its direct reporting relationship with the board and includes unrestricted access to records, personnel, and assets, so the restriction must not be quietly accepted within the function."
+},
+{
+"k": "S4",
+"d": "P1D1",
+"q": "【シナリオ】D社の内部監査部門長は、欠員のため6か月間コンプライアンス責任者を兼務し、苦情窓口の手続の整備も指揮することになった。その後コンプライアンス領域のアシュアランスを計画する場合、誰が担うべきか。",
+"qEn": "[Scenario] Because of a vacancy, the chief audit executive of Company D also served as compliance officer for six months and led the development of procedures for the complaint hotline. If assurance over the compliance area is later planned, who should provide it?",
+"a": "兼務期間中とその後12か月は独立した第三者が担い、責任を経営へ移す計画も立てる。",
+"aEn": "An independent third party during the dual role and for 12 months after, with a plan to transfer responsibility to management.",
+"e": "部門長が内部監査以外の役割を一時的に担う場合、その領域のアシュアランスは担当期間中とその後12か月間、独立した第三者が提供しなければならない。兼務が終わった直後に自部門で監査すると、部門長自身の仕事を評価することになる。",
+"eEn": "When the chief audit executive temporarily takes on a role outside internal auditing, assurance over that area must be provided by an independent third party during the assignment and for the following 12 months. Auditing it with the internal audit function immediately after the dual role ends would mean assessing the chief audit executive's own work."
+},
+{
+"k": "S5",
+"d": "P1D2",
+"q": "【シナリオ】E社の内部監査人は、8か月前まで経理部で支払承認の責任者だった。今回、支払プロセスのアシュアランス業務の担当候補に挙がっている。本人は業務の流れに詳しいことを利点として述べている。監督者はどう判断すべきか。",
+"qEn": "[Scenario] An internal auditor at Company E was responsible for approving payments in the accounting department until eight months ago. The auditor is now a candidate for an assurance engagement on the payment process and cites familiarity with the workflow as an advantage. What should the supervisor decide?",
+"a": "客観性が損なわれていると推定されるため、別の担当者を割り当てる。",
+"aEn": "Assign a different auditor, because objectivity is presumed to be impaired.",
+"e": "過去12か月以内に責任を持っていた活動についてアシュアランスを提供する場合、客観性は損なわれていると推定される。本人の能力や誠意の有無は推定を打ち消さない。侵害を避ける管理策には担当者の交代や日程の変更がある。",
+"eEn": "Objectivity is presumed to be impaired when an auditor provides assurance over an activity for which the auditor had responsibility within the previous 12 months. The auditor's competence or good faith does not rebut the presumption. Safeguards to avoid the impairment include changing the auditor or rescheduling."
+},
+{
+"k": "S6",
+"d": "P1D2",
+"q": "【シナリオ】F社の監査対象部門の管理者が、個別業務の実施中に担当の内部監査人へ日頃の協力への謝意だとして高価な観劇券を贈ろうとした。内部監査人は結果に影響しない自信がある。どう行動すべきか。",
+"qEn": "[Scenario] During an engagement, a manager of the department under audit at Company F tried to give the assigned internal auditor expensive theater tickets as thanks for the auditor's ongoing cooperation. The auditor is confident this will not affect the results. How should the auditor act?",
+"a": "受け取りを断り、客観性に影響し得る事柄として部門長か指名された監督者に開示する。",
+"aEn": "Decline the gift and disclose it to the chief audit executive or a designated supervisor as a matter that may affect objectivity.",
+"e": "客観性を損なう、または損なうと推定され得る贈り物や便宜は、有形無形を問わず受け取ってはならない。影響されない自信があっても外観の問題は残る。侵害に気づいた内部監査人は、部門長または指名された監督者に開示する。",
+"eEn": "Gifts or favors, tangible or intangible, that impair or may be presumed to impair objectivity must not be accepted. Even if the auditor is confident of not being influenced, the problem of appearance remains. An internal auditor who becomes aware of an impairment discloses it to the chief audit executive or a designated supervisor."
+},
+{
+"k": "S7",
+"d": "P1D2",
+"q": "【シナリオ】G社の内部監査人は、給与データの監査を終えた後も給与システムの参照権限を持ち続けており、個人別の支給額も閲覧できる状態である。近く別の部門の監査に移る予定である。内部監査部門としてとるべき対応は何か。",
+"qEn": "[Scenario] An internal auditor at Company G still has view access to the payroll system after completing an audit of payroll data and can see individual salary amounts. The auditor will soon move on to an audit of another department. What should the internal audit function do?",
+"a": "不要になった参照権限を取り消し、アクセスの必要性と統制を定期的に確認する。",
+"aEn": "Revoke the view access that is no longer needed, and periodically check the need for access and the related controls.",
+"e": "情報は暗号化やアクセス制限などで保護し、不要になったデジタル権限は取り消すべきである。部門長は内部監査人が情報にアクセスする必要性と、アクセス・コントロールが有効に働いているかを定期的に評価する。不注意による漏えいも管理対象である。",
+"eEn": "Information should be protected through encryption, access restrictions, and similar means, and digital permissions that are no longer needed should be revoked. The chief audit executive periodically assesses internal auditors' need to access information and whether access controls are operating effectively. Inadvertent disclosure is also something to be managed."
+},
+{
+"k": "S8",
+"d": "P1D3",
+"q": "【シナリオ】H社は主要部品の調達を1社に委ねており、供給が止まると生産が停止する。承認された監視手続と代替調達先の確保を実施した後も、供給停止の可能性は残る。内部監査人はこの残った部分をどう呼んで評価すべきか。",
+"qEn": "[Scenario] Company H relies on a single supplier for a key component, and production stops if supply is interrupted. Even after implementing approved monitoring procedures and securing an alternative source, the possibility of a supply disruption remains. What should the internal auditor call this remaining portion when assessing it?",
+"a": "残余リスクであり、措置の前の固有リスクと区別して影響と発生可能性で評価する。",
+"aEn": "Residual risk, assessed by impact and likelihood and distinguished from the inherent risk that exists before management actions.",
+"e": "固有リスクは経営の措置がない状態で存在するリスク要因の組み合わせで、残余リスクは措置を実施した後に残る部分である。監視手続や代替先の確保は措置に当たるため、その後に残る供給停止の可能性は残余リスクとなる。",
+"eEn": "Inherent risk is the combination of risk factors that exists in the absence of management actions, and residual risk is what remains after those actions are implemented. Monitoring procedures and securing an alternative source are such actions, so the remaining possibility of supply disruption is residual risk."
+},
+{
+"k": "S9",
+"d": "P1D3",
+"q": "【シナリオ】I社ではERMが導入されたばかりでリスク管理の担当者も少なく、経営管理者は内部監査に対し、重要リスクへの対応策を選んで実施まで担当してほしいと依頼した。内部監査部門はどう応じるべきか。",
+"qEn": "[Scenario] Company I has only just introduced ERM and has few risk management staff, and senior management asked internal audit to select responses to key risks and also carry out their implementation. How should the internal audit function respond?",
+"a": "ワークショップの進行などの助言は行い、対応策の決定と実施は経営に残す。",
+"aEn": "Provide advice such as facilitating workshops, and leave deciding on and implementing risk responses to management.",
+"e": "内部監査はERMで、リスク対応の決定や所有、選定と実施、フォローアップの所有を行ってはならない。これらは経営の意思決定である。発展途上の組織では助言の比重を高められるので、研修や議論の促進といった支援は適切である。",
+"eEn": "In ERM, internal audit must not decide on or own risk responses, select and implement them, or own the follow-up. These are management decisions. In a developing organization the proportion of advisory work can be increased, so support such as training and facilitating discussion is appropriate."
+},
+{
+"k": "S10",
+"d": "P1D3",
+"q": "【シナリオ】J社の調達部門では、1人の担当者が仕入先の登録、発注、支払の承認まで行っている。個別業務のリスク評価では腐敗のリスクが高いと評価された。内部監査人が提言すべき基本のコントロールは何か。",
+"qEn": "[Scenario] In the procurement department of Company J, one person registers suppliers, places orders, and approves payments. The engagement risk assessment rated corruption risk as high. What basic control should the internal auditor recommend?",
+"a": "登録、発注、支払承認を別の担当者に分ける職務の分離を確立する。",
+"aEn": "Establish segregation of duties by assigning registration, ordering, and payment approval to different people.",
+"e": "調達、買掛金、入札審査、送金のような腐敗リスクの高いプロセスでは、職務の分離がコントロールの代表例である。承認レベルの設定や裏付け書類の保持も併せて有効だが、1人で全工程を完結できる状態を解くことが起点になる。",
+"eEn": "In processes with high corruption risk, such as procurement, accounts payable, bid evaluation, and remittances, segregation of duties is a typical control. Setting approval levels and retaining supporting documents are also effective, but the starting point is to end the situation in which one person can complete the whole process."
+},
+{
+"k": "S11",
+"d": "P1D3",
+"q": "【シナリオ】K社では営業目標の未達者が会議で叱責され、異議を述べる社員がほとんどいない。離職率も高い。目標の達成率は賞与に直接反映される。個別業務の計画で内部監査人はこの状況をどう扱うべきか。",
+"qEn": "[Scenario] At Company K, employees who miss sales targets are reprimanded in meetings, and almost no one voices objections. Employee turnover is also high. Target achievement directly affects bonuses. How should the internal auditor treat this situation in engagement planning?",
+"a": "行動のリスク指標として扱い、インセンティブなどの要因とともに評価する。",
+"aEn": "Treat these as behavioral risk indicators and evaluate them together with factors such as incentives.",
+"e": "有効な異議がないこと、心理的安全性の低さ、高い離職率は、行動のリスク指標の例である。文化は公式の仕組み（インセンティブや目標）と非公式の仕組み（価値観や信念）の両方から生まれるため、双方の要因を確かめる必要がある。",
+"eEn": "A lack of effective challenge, low psychological safety, and high turnover are examples of behavioral risk indicators. Culture arises from both formal mechanisms (incentives and targets) and informal ones (values and beliefs), so factors on both sides need to be examined."
+},
+{
+"k": "S12",
+"d": "P1D4",
+"q": "【シナリオ】L社の購買プロセスの監査中、担当者の一人は収入に見合わない暮らしぶりで、特定の取引先と異常に親密で、休暇を取らず職務を他人に任せない。監査中の内部監査人はどう受け止めるべきか。",
+"qEn": "[Scenario] During an audit of Company L's purchasing process, one employee lives a lifestyle inconsistent with their income, is unusually close to a particular supplier, and takes no leave and will not let others handle their duties. How should the internal auditor conducting the audit view this?",
+"a": "不正の兆候として追加の評価を行い、調査が必要かどうかを判断する。",
+"aEn": "As indicators of fraud: perform additional assessment and determine whether an investigation is needed.",
+"e": "身の丈を超える生活、取引先との親密な関係、職務を分かち合わない態度は、行動上の兆候として挙げられている。兆候だけで不正と断定はできないため、評価して調査の要否を判断する。調査自体は経験のある専門家が行うのが望ましい。",
+"eEn": "Living beyond one's means, a close relationship with a supplier, and unwillingness to share duties are cited as behavioral indicators. Indicators alone do not establish fraud, so the auditor evaluates them and determines whether an investigation is needed. The investigation itself is preferably performed by experienced specialists."
+},
+{
+"k": "S13",
+"d": "P1D4",
+"q": "【シナリオ】M社で経費の架空請求の疑いが内部通報で浮上し、経営管理者は不正調査の経験がない内部監査人に単独で調査するよう指示した。内部監査部門長はどう対応すべきか。",
+"qEn": "[Scenario] At Company M, a whistleblower report raised suspicions of fictitious expense claims, and senior management instructed an internal auditor with no fraud investigation experience to investigate alone. How should the chief audit executive respond?",
+"a": "経験と専門性を持つ者に調査を任せ、内部監査はコントロールの破綻の分析を担う。",
+"aEn": "Have people with experience and expertise investigate, while internal audit analyzes the control breakdown.",
+"e": "内部監査人は特定の経験と専門性がなければ不正を調査すべきではなく、調査は経験のある専門家が行うのが最善である。内部監査は、コントロールがどう機能しなかったかを理解し、改善の機会と組織内の他の箇所での発生可能性を検討できる。",
+"eEn": "Internal auditors should not investigate fraud without specific experience and expertise, and investigations are best performed by experienced specialists. Internal audit can understand how controls failed and consider opportunities for improvement and the likelihood of occurrence elsewhere in the organization."
+},
+{
+"k": "S14",
+"d": "P2D1",
+"q": "【シナリオ】N社の支払監査の開始後、担当部署が情報の機微性を理由に、システムの取引記録へのアクセスを拒んだ。作業プログラムの主要なテストが実施できない。内部監査人はまず何をし、解決しなければどうするか。",
+"qEn": "[Scenario] After an audit of payments began at Company N, the department concerned denied access to system transaction records, citing the sensitivity of the information. Key tests in the work program cannot be performed. What should the internal auditor do first, and what if the matter is not resolved?",
+"a": "範囲の制約として経営管理者と協議し、解決できなければ定めた手法で取締役会へ上申する。",
+"aEn": "Discuss it with management as a scope limitation; if unresolved, escalate to the board using the established methodology.",
+"e": "人員、データ、情報へのアクセス制限で想定の作業ができない状況は、アシュアランス業務の範囲の制約である。特定した時点で解決を目指して協議する。解決しないまま黙って作業を省くと、結論の裏付けが欠ける。",
+"eEn": "When restricted access to people, data, or information prevents the expected work from being done, it is a scope limitation on the assurance engagement. It is discussed with the aim of resolving it as soon as it is identified. If work is silently omitted without resolution, the conclusions lack support."
+},
+{
+"k": "S15",
+"d": "P2D1",
+"q": "【シナリオ】O社の取締役会は債権回収の目標日数を定めているが、監査対象の管理者は現場の実情に合うとして、自部門の慣行の長い日数を規準にしてほしいと述べた。定められた目標は内容として適切である。どの規準を使うべきか。",
+"qEn": "[Scenario] The board of Company O has set a target number of days for collecting receivables, but the manager under audit asked that the longer number of days customary in the department be used as the criterion, saying it better reflects conditions on the ground. The established target is adequate. Which criterion should be used?",
+"a": "取締役会と経営管理者が定めた目標を規準とし、対象部門に知らせて文書化する。",
+"aEn": "Use the target set by the board and senior management, communicate it to the department, and document it.",
+"e": "取締役会と経営管理者が定めた規準が適切であれば、内部監査人はそれを使わなければならない。慣行の方が達成しやすいことは選ぶ理由にならない。使用する規準は対象活動の管理者に知らせ、合意を文書化して後の異議を防ぐ。",
+"eEn": "If the criteria established by the board and senior management are adequate, internal auditors must use them. That a customary practice is easier to achieve is no reason to choose it. The criteria to be used are communicated to the manager of the activity under review, and agreement is documented to prevent later disputes."
+},
+{
+"k": "S16",
+"d": "P2D1",
+"q": "【シナリオ】P社の買掛金の監査でウォークスルーを行ったところ、購買依頼が社外公開のWebフォームから送信され、利用者の認証が弱いことに気づいた。監査の目的は支払の正確性である。どう対応するか。",
+"qEn": "[Scenario] During a walkthrough in an audit of accounts payable at Company P, it was noticed that purchase requests are submitted from a publicly accessible web form with weak user authentication. The engagement objective is the accuracy of payments. How should this be handled?",
+"a": "サイバーセキュリティのトピック別要求事項の適用を検討し、評価の結果を文書化する。",
+"aEn": "Consider applying the Cybersecurity Topical Requirement and document the results of the assessment.",
+"e": "サイバーに焦点のない監査でも、ウォークスルーで関連するリスクを特定すれば、トピック別要求事項の適用を検討しなければならない。各要求事項の適用可否を評価した証拠を保持し、除外する場合はその根拠も残す。",
+"eEn": "Even in an audit not focused on cybersecurity, if a walkthrough identifies a related risk, the applicability of the Topical Requirement must be considered. Evidence that the applicability of each requirement was assessed is retained, and where a requirement is excluded, the rationale is also recorded."
+},
+{
+"k": "S17",
+"d": "P2D1",
+"q": "【シナリオ】Q社の経費精算の監査で、担当者は作業プログラムに申請件数が多いため、承認の有無を確かめる抽出テストを入れた。母集団は1年分の申請で、結果を全体に当てはめて述べたい。プログラムに何を含めるべきか。",
+"qEn": "[Scenario] In an audit of expense reimbursement at Company Q, because of the large number of claims, the auditor included in the work program a sample test to check for approvals. The population is one year of claims, and the auditor wants to state the results as applying to the whole. What should the program include?",
+"a": "抽出方法、母集団、サンプル数、結果を母集団に推定できるかを記載し、部門長の承認を得る。",
+"aEn": "State the sampling method, population, sample size, and whether results can be projected, and obtain the CAE's approval.",
+"e": "サンプリングを使う場合、作業プログラムには抽出方法、母集団、サンプル数、推定の可否を含めるべきである。作業プログラムは実施前に内部監査部門長がレビューして承認し、後で変更した場合も速やかに承認を得る。",
+"eEn": "When sampling is used, the work program should include the sampling method, population, sample size, and whether the results can be projected. The chief audit executive reviews and approves the work program before it is implemented, and promptly approves any later changes."
+},
+{
+"k": "S18",
+"d": "P2D1",
+"q": "【シナリオ】R社で承認済みの監査計画に沿って暗号資産の管理を監査することになったが、部門内に必要な専門性がなく、外部委託の予算も得られていない。内部監査人は最初に何をすべきか。",
+"qEn": "[Scenario] At Company R, an audit of crypto-asset management is to be performed under the approved audit plan, but the function lacks the necessary expertise and has not obtained a budget for outsourcing. What should the internal auditor do first?",
+"a": "部門長と協議して必要な資源の確保を求め、得られなければ範囲の見直しを検討する。",
+"aEn": "Discuss it with the CAE to seek the necessary resources; if they cannot be obtained, consider revising the scope.",
+"e": "資源が不適切または不十分な場合、内部監査人は内部監査部門長と協議しなければならない。部門長が資源を得られなければ範囲の縮小が必要になることがあり、その影響は経営管理者と取締役会と協議する。",
+"eEn": "If resources are inappropriate or insufficient, internal auditors must discuss the matter with the chief audit executive. If the chief audit executive cannot obtain the resources, the scope may need to be reduced, and the impact is discussed with senior management and the board."
+},
+{
+"k": "S19",
+"d": "P2D2",
+"q": "【シナリオ】S社の在庫監査で、担当者は倉庫長から渡された手作業の集計表を唯一の証拠にしている。在庫データは基幹システムにも記録されている。監査人はより信頼性の高い情報を求めたい。どのように入手するのがよいか。",
+"qEn": "[Scenario] In an inventory audit at Company S, the auditor is relying solely on a manually prepared summary sheet handed over by the warehouse manager as evidence. Inventory data are also recorded in the core business system. The auditor wants more reliable information. What is a good way to obtain it?",
+"a": "システムから読み取り専用で直接抽出し、実査などの独立した入手で裏付ける。",
+"aEn": "Extract it directly from the system with read-only access, and corroborate it independently, such as by physical inspection.",
+"e": "監査人が直接または独立した情報源から得た情報や、裏付けのある情報は信頼性が高まる。部門の報告書を受け取るよりデータ源に直接接続する方が、選別されない分だけ独立性が高い。権限は読み取り専用にする。",
+"eEn": "Information that the auditor obtains directly or from an independent source, or that is corroborated, is more reliable. Connecting directly to the data source is more independent than receiving a department's report because nothing has been filtered out. Access should be read-only."
+},
+{
+"k": "S20",
+"d": "P2D2",
+"q": "【シナリオ】T社の監査で、高額の購買の一部が承認前に発注されていた。社内規程は発注前の承認を求めている。担当者は承認システムの通知が届かないことが多いと説明する。内部監査人は次に何をすべきか。",
+"qEn": "[Scenario] In an audit at Company T, some high-value purchases were found to have been ordered before approval. Company policy requires approval before ordering. The person in charge explains that notifications from the approval system often fail to arrive. What should the internal auditor do next?",
+"a": "差異を記録し、なぜ承認前に発注されるのかを経営管理者と繰り返し掘り下げて原因を特定する。",
+"aEn": "Record the difference and identify the cause by working with management to probe repeatedly why orders precede approval.",
+"e": "規準と現状の差異は発見事項の候補であり、記録してさらに評価する。根本原因はなぜ差異があるかを繰り返し問い、経営管理者と協働して突き止める。通知の不達の説明をそのまま原因と扱わず、裏付けを確かめる必要がある。",
+"eEn": "A difference between the criteria and the condition is a potential finding, which is recorded and evaluated further. The root cause is identified by repeatedly asking why the difference exists, in collaboration with management. The explanation that notifications do not arrive should not be accepted as the cause as it stands; it needs to be corroborated."
+},
+{
+"k": "S21",
+"d": "P2D2",
+"q": "【シナリオ】U社の給与費用が前年より15%増えたが、平均従業員数はほぼ変わらない。賃上げや手当の改定の方針もない。予算の超過も報告されていない。内部監査人はこの結果をどう扱うべきか。",
+"qEn": "[Scenario] Company U's salary expense rose 15% from the previous year, while the average number of employees was nearly unchanged. There has been no policy of pay raises or allowance revisions. No budget overrun has been reported either. How should the internal auditor treat this result?",
+"a": "財務と非財務の関係が合わない兆しとして、重大性や費用と便益を考えて追加分析を行う。",
+"aEn": "As a sign that financial and nonfinancial data do not agree; perform further analysis considering significance and cost-benefit.",
+"e": "給与費用と平均従業員数の変化を関係づける分析は、情報間の関係を使う分析手続の例である。食い違いはただちに不正や誤りを意味しないため、リスク評価の結果、重大性、情報の信頼性などを考えて追加の分析の要否を判断する。",
+"eEn": "Relating the change in salary expense to the average number of employees is an example of an analytical procedure that uses relationships among information. A discrepancy does not immediately mean fraud or error, so the need for additional analysis is judged by considering the risk assessment results, significance, the reliability of the information, and so on."
+},
+{
+"k": "S22",
+"d": "P2D2",
+"q": "【シナリオ】V社の内部監査人はテストの結果を口頭で監督者に伝え、調書には結論だけを記した。抽出した取引の一覧も残っていない。監督者はこの調書を承認すべきか。理由と必要な対応は何か。",
+"qEn": "[Scenario] An internal auditor at Company V reported test results to the supervisor orally and recorded only the conclusions in the workpapers. No list of the sampled transactions remains either. Should the supervisor approve these workpapers? Why, and what needs to be done?",
+"a": "承認せず、別の監査人が作業を再実施して同じ結果を導ける情報と証拠を記録させる。",
+"aEn": "Do not approve; have information and evidence recorded so another auditor can reperform the work and reach the same results.",
+"e": "内部監査人は業務結果を裏付ける情報と証拠を文書化し、知識と能力のある慎重な監査人が再実施できる状態にする。調書には範囲、データ源、母集団と抽出方法、実施者とレビューの記録などを含める。",
+"eEn": "Internal auditors document the information and evidence that support engagement results so that a prudent auditor with the knowledge and competence can reperform the work. Workpapers include the scope, data sources, population and sampling method, and records of who performed and reviewed the work."
+},
+{
+"k": "S23",
+"d": "P2D3",
+"q": "【シナリオ】W社の内部監査部門長は、経験の浅い監査人2人の全社のシステム移行を扱う複雑な業務について、監督を上級監査人に委任して自らは関与しないつもりである。この考え方の問題点は何か。",
+"qEn": "[Scenario] The chief audit executive of Company W intends to delegate to a senior auditor the supervision of a complex engagement on a company-wide system migration performed by two inexperienced auditors, and to have no personal involvement. What is the problem with this thinking?",
+"a": "監督は適格な者に委任できるが、最終的な責任は部門長に残る。",
+"aEn": "Supervision may be delegated to a qualified person, but ultimate responsibility remains with the chief audit executive.",
+"e": "個別業務の監督は適格な者に委任できる一方、内部監査部門長が最終責任を負う。監督の程度は部門の成熟度、監査人の習熟度、業務の複雑性で決まるため、経験の浅い担当者の複雑な業務では手厚い指導とレビューが要る。",
+"eEn": "Engagement supervision can be delegated to a qualified person, while the chief audit executive retains ultimate responsibility. The extent of supervision depends on the maturity of the function, the proficiency of the auditors, and the complexity of the engagement, so a complex engagement by inexperienced staff requires close guidance and review."
+},
+{
+"k": "S24",
+"d": "P3D1",
+"q": "【シナリオ】X社は内部監査をすべて外部の会社に委託することにした。経営管理者は、監督と責任も委託先に移るので費用を抑えるため社内に担当は不要だと考えている。部門の運営上、何が必要か。",
+"qEn": "[Scenario] Company X has decided to outsource all of its internal auditing to an external firm. Senior management believes that oversight and responsibility also transfer to the provider, so no one in-house is needed, which will keep costs down. What is needed to run the function?",
+"a": "監督と責任は委託できないため、社内の担当者に内部監査活動の管理責任を割り当てる。",
+"aEn": "Oversight and responsibility cannot be outsourced, so assign an in-house person to manage the internal audit activity.",
+"e": "全面的に外部委託しても監督と責任は委託できない。社内の担当者、できれば指名された内部監査部門長に管理責任を割り当てる必要がある。部分委託やコソーシングでも、使う場合の管理方法を手法に定めておくことが想定される。",
+"eEn": "Even with full outsourcing, oversight and responsibility cannot be outsourced. Management responsibility needs to be assigned to someone in-house, preferably a designated chief audit executive. With partial outsourcing or co-sourcing as well, the methodology is expected to specify how providers are managed when used."
+},
+{
+"k": "S25",
+"d": "P3D1",
+"q": "【シナリオ】Y社の内部監査部門は、今年の監査計画を実施するにはクラウドやデータ分析などのITの技能が足りない。増員の予算はすぐには出ない。部門長が最初に行うべき分析と報告は何か。",
+"qEn": "[Scenario] The internal audit function of Company Y lacks the IT skills, such as cloud and data analytics, needed to carry out this year's audit plan. A budget for additional staff will not be available soon. What analysis and reporting should the chief audit executive do first?",
+"a": "必要な資源と現有資源のギャップを分析し、影響と対処の方針を取締役会に伝える。",
+"aEn": "Analyze the gap between required and existing resources, and communicate the impact and response approach to the board.",
+"e": "資源の十分性は、利用可能な資源とサービスに必要な資源のギャップ分析で調べられる。不足時は研修、社内専門家のゲスト起用、外部提供者の活用などの確保策を立て、不足の影響を取締役会と経営管理者に速やかに伝える。",
+"eEn": "The sufficiency of resources can be examined through a gap analysis between available resources and those required for the services. When there is a shortfall, plans to obtain resources are made, such as training, guest auditors from in-house specialists, and use of external providers, and the impact of the shortfall is communicated promptly to the board and senior management."
+},
+{
+"k": "S26",
+"d": "P3D1",
+"q": "【シナリオ】Z社の内部監査部門長は、直近の3件の監査で、いずれも部門間の引継ぎ手順の欠如が根本原因だと気づいた。各報告書は現場の管理者向けに発行済みである。部門長はさらに何をすべきか。",
+"qEn": "[Scenario] The chief audit executive of Company Z noticed that in all of the last three audits, the root cause was the lack of handover procedures between departments. Each report has already been issued to the operating managers. What else should the chief audit executive do?",
+"a": "共通する主題を洞察や結論とともに取締役会と経営管理者へ適時に伝える。",
+"aEn": "Communicate the common theme, with insights and conclusions, to the board and senior management in a timely manner.",
+"e": "複数の業務の発見事項から根本原因などの主題が特定され、ガバナンス等のプロセスに関係する場合、部門長は洞察や助言、結論とともに伝えなければならない。個別の報告書を出しただけでは、組織全体の傾向は伝わらない。",
+"eEn": "When themes such as root causes are identified from the findings of multiple engagements and relate to processes such as governance, the chief audit executive must communicate them together with insights, advice, and conclusions. Issuing individual reports alone does not convey organization-wide trends."
+},
+{
+"k": "S27",
+"d": "P3D2",
+"q": "【シナリオ】A社では事業環境が急に変わり、年初に承認された監査計画の主要市場の新規制もあって上位リスクが入れ替わった。内部監査部門長は計画を大きく組み替えたい。どのような手順が必要か。",
+"qEn": "[Scenario] At Company A, the business environment changed suddenly, and the top risks in the audit plan approved at the start of the year have been reshuffled, partly because of new regulations in a key market. The chief audit executive wants to restructure the plan substantially. What steps are needed?",
+"a": "リスク評価を更新し、重要な変更を取締役会と経営管理者と協議して取締役会の承認を得る。",
+"aEn": "Update the risk assessment, discuss significant changes with the board and senior management, and obtain board approval.",
+"e": "内部監査計画は動的でなければならず、変化の激しい組織では四半期や月次の更新が必要になることもある。部門長は重要な期中変更を取締役会と経営管理者と協議し、計画と重要な変更は取締役会の承認を得る。",
+"eEn": "The internal audit plan must be dynamic, and in rapidly changing organizations, quarterly or monthly updates may be needed. The chief audit executive discusses significant interim changes with the board and senior management, and the plan and significant changes require board approval."
+},
+{
+"k": "S28",
+"d": "P3D2",
+"q": "【シナリオ】B社の内部監査部門長は、品質保証部が行った製造拠点の点検に依拠して、監査の重複を避けるため、同じ領域の監査を省こうと考えている。依拠する前に何を確かめ、何を残すべきか。",
+"qEn": "[Scenario] The chief audit executive of Company B is thinking of relying on a review of manufacturing sites performed by the quality assurance department and dropping an audit of the same area to avoid duplication. What should be confirmed before relying on it, and what should be kept on record?",
+"a": "独立性、能力、手法、証拠の信頼性を評価し、依拠の根拠を文書化する。",
+"aEn": "Evaluate independence, competence, methodology, and reliability of evidence, and document the basis for reliance.",
+"e": "依拠の判断では、利益相反、報告関係、経験と資格、手法と正当な注意、結論が十分で信頼できる証拠に基づくかを考慮する。依拠しても、内部監査部門が達した結論への責任は部門長に残るため、根拠の文書化が欠かせない。",
+"eEn": "The decision to rely considers conflicts of interest, reporting relationships, experience and qualifications, methodology and due professional care, and whether conclusions are based on sufficient and reliable evidence. Even with reliance, the chief audit executive remains responsible for the conclusions reached by the internal audit function, so documenting the basis is essential."
+},
+{
+"k": "S29",
+"d": "P3D3",
+"q": "【シナリオ】C社の内部監査部門は、前回の外部品質評価から5年近くが経ち、今年中に次の評価が必要である。部門長は姉妹会社の監査部門に評価を依頼して費用を抑えたい。この案は適切か。",
+"qEn": "[Scenario] Nearly five years have passed since the last external quality assessment of Company C's internal audit function, and the next one is needed this year. The chief audit executive wants to save costs by asking the audit department of a sister company to perform it. Is this appropriate?",
+"a": "不適切であり、関係会社の者は独立とみなされないため、適格で独立した評価者を選ぶ。",
+"aEn": "It is not: people from affiliated companies are not considered independent, so select a qualified, independent assessor.",
+"e": "外部品質評価は少なくとも5年に1回、適格で独立した評価者が行う。組織の別部門や関係会社の者は独立とみなされない。評価者の少なくとも1名が有効なCIA資格を持つことも部門長が確保する。",
+"eEn": "An external quality assessment is performed at least once every five years by a qualified, independent assessor. People from another department of the organization or from an affiliate are not considered independent. The chief audit executive also ensures that at least one assessor holds an active CIA credential."
+},
+{
+"k": "S30",
+"d": "P3D3",
+"q": "【シナリオ】D社の内部監査人は、期限の都合で監督者が長期不在となり、監督者のレビューを省いたまま個別業務を終えた。報告書には定型文として基準に適合して実施したと書かれている。どう修正すべきか。",
+"qEn": "[Scenario] An internal auditor at Company D completed an engagement without supervisory review because the supervisor was away for a long period and there was a deadline. The report contains boilerplate stating that the engagement was conducted in conformance with the Standards. How should it be corrected?",
+"a": "適合の表示を外し、適合できなかった標準、理由、結論への影響を開示する。",
+"aEn": "Remove the conformance statement and disclose the standard not conformed with, the reason, and the impact on conclusions.",
+"e": "基準に適合して実施したと示せるのは、業務の監督と品質のアシュアランスと改善のプログラムの結果で裏付けられる場合だけである。適合せずに実施した業務では、該当する標準、不適合の理由、発見事項と結論への影響を開示する。",
+"eEn": "An engagement can be described as conducted in conformance with the Standards only when this is supported by the results of engagement supervision and the quality assurance and improvement program. For an engagement not conducted in conformance, the relevant standard, the reason for nonconformance, and the impact on findings and conclusions are disclosed."
+},
+{
+"k": "S31",
+"d": "P3D4",
+"q": "【シナリオ】E社の内部監査部門が最終報告を配付した後、主要な金額の記載に重大な誤りがあることが分かった。原因は集計の転記ミスで、取締役会もこの金額を前提に議論していた。部門長は何をすべきか。",
+"qEn": "[Scenario] After the internal audit function of Company E distributed a final report, a significant error was found in the statement of a key amount. The cause was a transcription error in compiling the figures, and the board had also been discussing matters on the basis of this amount. What should the chief audit executive do?",
+"a": "元の報告を受け取った全員に、訂正した情報を速やかに伝える。",
+"aEn": "Promptly communicate the corrected information to everyone who received the original report.",
+"e": "最終伝達に重大な誤りや脱漏がある場合、部門長は元の伝達を受けたすべての者に訂正情報を速やかに伝えなければならない。重大かどうかは取締役会と合意した規準で判断する。指摘した者だけへの訂正では足りない。",
+"eEn": "If a final communication contains a significant error or omission, the chief audit executive must promptly communicate corrected information to all parties who received the original communication. Significance is judged using criteria agreed with the board. Sending the correction only to whoever pointed out the error is not enough."
+},
+{
+"k": "S32",
+"d": "P3D4",
+"q": "【シナリオ】F社の監査の終了時の会議で、対象部門の管理者が発見事項への評価に同意せず、現場の負担が大きいとして行動計画も出そうとしない。監査人側にも見解を変える新しい証拠はない。どう進めるか。",
+"qEn": "[Scenario] At the exit conference for an audit at Company F, the manager of the department under review disagrees with the assessment of a finding and will not even submit an action plan, saying the burden on operations is too great. The auditors have no new evidence that would change their view either. How should they proceed?",
+"a": "部門長が経営管理者と解決を図り、合意できなければ双方の意見を最終伝達に示す。",
+"aEn": "The CAE seeks resolution with senior management; if no agreement, both positions are shown in the final communication.",
+"e": "意見が合わない場合、部門長は経営管理者と協力して解決を促す。双方の正式な意見を最終伝達に添付することもできる。正当な理由なしに監査の結果を変える義務はないが、措置を実施する責任は経営にある。",
+"eEn": "When there is disagreement, the chief audit executive works with senior management to facilitate resolution. The formal positions of both sides may also be attached to the final communication. There is no obligation to change engagement results without a valid reason, but responsibility for implementing actions lies with management."
+},
+{
+"k": "S33",
+"d": "P3D4",
+"q": "【シナリオ】G社の経営管理者は、重大な脆弱性の修正を翌年度まで見送ると決めた。理由は販売基盤の更改を優先するためである。内部監査部門長は、組織のリスク許容度を超える受容だと判断した。どのような順で対応するか。",
+"qEn": "[Scenario] Senior management of Company G decided to postpone remediation of a serious vulnerability until the next fiscal year in order to give priority to replacing the sales platform. The chief audit executive judged this to be an acceptance of risk exceeding the organization's risk tolerance. In what order should the matter be handled?",
+"a": "担当管理者、次に経営管理者と協議し、解決しなければ取締役会に上申する。",
+"aEn": "Discuss with the responsible manager, then senior management, and escalate to the board if unresolved.",
+"e": "許容度を超えるリスクの受容は経営管理者と協議しなければならず、解決しなければ取締役会に上申する。事前に担当の管理者と直接協議して見解を理解し、更新した行動計画の合意を目指す。部門長がリスクを解決する責任を負うわけではない。",
+"eEn": "Acceptance of risk exceeding the tolerance must be discussed with senior management and, if unresolved, escalated to the board. Beforehand, the matter is discussed directly with the responsible manager to understand that view, aiming for agreement on an updated action plan. The chief audit executive is not responsible for resolving the risk."
+},
+{
+"k": "S34",
+"d": "P3D4",
+"q": "【シナリオ】H社の経営は、監査で合意したシステム改修の代わりに、毎日の手作業の照合を全件で実施し、記録を残すと通知した。内部監査人は同等以上の効果があると評価した。フォローアップはどうするか。",
+"qEn": "[Scenario] Management of Company H gave notice that, instead of the system modification agreed in the audit, it will perform manual reconciliation of all items daily and keep records. The internal auditor assessed this as at least equally effective. How should follow-up be handled?",
+"a": "代替の行動計画を受け入れ、完了まで進捗を追跡する。",
+"aEn": "Accept the alternative action plan and track progress until completion.",
+"e": "経営が別の行動計画を選び、内部監査人が元の計画と同等以上と認める場合は、代替計画の進捗を完了まで追跡すべきである。フォローアップの程度は発見事項の重大性を考えて決め、追跡の仕組みで未完了や期限超過を示す。",
+"eEn": "When management chooses a different action plan and internal auditors agree it is equal to or better than the original, progress on the alternative plan should be tracked until completion. The extent of follow-up is decided by considering the significance of the finding, and the tracking system shows items that are open or overdue."
+},
+{
+"k": "S35",
+"d": "P3D4",
+"q": "【シナリオ】I社では重要な是正措置が期限を2回過ぎ、対象は利用者権限の管理の不備で、担当者は予算がないと説明する。内部監査人がまず行うべきことと、部門長の判断事項は何か。",
+"qEn": "[Scenario] At Company I, an important corrective action has missed its deadline twice. It concerns deficiencies in user access management, and the person in charge explains there is no budget. What should the internal auditor do first, and what does the chief audit executive have to judge?",
+"a": "説明を入手して文書化し部門長と協議し、部門長はリスク受容に当たるかを判断する。",
+"aEn": "Obtain and document the explanation and consult the CAE, who judges whether this amounts to risk acceptance.",
+"e": "経営が予定どおり進めていない場合、内部監査人は経営の説明を入手して文書化し、部門長と協議する。部門長は遅延や不作為が許容度を超えるリスクの受容となるかを判断し、解決しなければ取締役会と協議する。",
+"eEn": "When management is not progressing as planned, internal auditors obtain and document management's explanation and discuss it with the chief audit executive. The chief audit executive determines whether the delay or inaction amounts to accepting a risk that exceeds the tolerance, and if unresolved, discusses it with the board."
+}
+],
+"figs": [
+{
+"kind": "layers",
+"titleJa": "グローバル内部監査基準の5ドメイン",
+"nodes": [
+{
+"id": "d1",
+"labelJa": "I 内部監査の目的",
+"detailJa": "取締役会と経営管理者にアシュアランス、助言、洞察、先見を提供し、組織の価値を創造・保全・維持する能力を高める。",
+"labelEn": "I Purpose of Internal Auditing",
+"detailEn": "Strengthens the organization's ability to create, protect, and sustain value by providing the board and senior management with assurance, advice, insight, and foresight."
+},
+{
+"id": "d2",
+"labelJa": "II 倫理と専門職気質",
+"detailJa": "誠実性、客観性、能力、専門職としての正当な注意、秘密の保持など、内部監査人個人に求められる事項を扱う。",
+"labelEn": "II Ethics and Professionalism",
+"detailEn": "Covers what is required of individual internal auditors, such as integrity, objectivity, competency, due professional care, and confidentiality."
+},
+{
+"id": "d3",
+"labelJa": "III 部門のガバナンス",
+"detailJa": "マンデート、基本規程、独立性、取締役会への直接の報告関係など、部門を支える統治の仕組みを扱う。",
+"labelEn": "III Governing the Function",
+"detailEn": "Covers the governance arrangements that support the function, such as the mandate, charter, independence, and direct reporting relationship with the board."
+},
+{
+"id": "d4",
+"labelJa": "IV 部門の管理",
+"detailJa": "内部監査戦略、監査計画、資源の管理、手法、品質の向上など、部門長が担う運営を扱う。",
+"labelEn": "IV Managing the Function",
+"detailEn": "Covers the management handled by the chief audit executive, such as internal audit strategy, the audit plan, resource management, methodologies, and quality enhancement."
+},
+{
+"id": "d5",
+"labelJa": "V サービスの実施",
+"detailJa": "個別業務の計画、情報の収集と分析、発見事項と結論、結果の伝達、行動計画の監視を扱う。",
+"labelEn": "V Performing Services",
+"detailEn": "Covers engagement planning, gathering and analyzing information, findings and conclusions, communicating results, and monitoring action plans."
+}
+],
+"titleEn": "The five domains of the Global Internal Audit Standards"
+},
+{
+"kind": "flow",
+"titleJa": "マンデートと基本規程の確立",
+"nodes": [
+{
+"id": "info",
+"labelJa": "情報の提供",
+"detailJa": "部門長は、マンデートの確立に必要な情報を取締役会と経営管理者に提供し、協議の土台をつくる。",
+"labelEn": "Provide information",
+"detailEn": "The chief audit executive provides the board and senior management with information needed to establish the mandate, laying the groundwork for discussion."
+},
+{
+"id": "talk",
+"labelJa": "権限と役割の協議",
+"detailJa": "取締役会は部門長と経営管理者と協議し、経営管理者は取締役会が考慮すべき期待を述べる。",
+"labelEn": "Discuss authority and role",
+"detailEn": "The board discusses with the chief audit executive and senior management, and senior management states the expectations the board should consider."
+},
+{
+"id": "draft",
+"labelJa": "基本規程の起草",
+"detailJa": "目的、基準を遵守する旨、サービスの範囲と種類を含むマンデート、位置づけと報告関係を定める。",
+"labelEn": "Draft the charter",
+"detailEn": "Sets out the purpose, commitment to the Standards, the mandate including scope and types of services, and organizational position and reporting relationships."
+},
+{
+"id": "ok",
+"labelJa": "取締役会の承認",
+"detailJa": "部門長が最終案を取締役会の会議に提示し、協議を経て、取締役会が基本規程を承認する。",
+"labelEn": "Board approval",
+"detailEn": "The chief audit executive presents the final draft at a board meeting, and after discussion the board approves the charter."
+},
+{
+"id": "review",
+"labelJa": "定期的な見直し",
+"detailJa": "大規模な再編や取締役会の大きな交代などの重大な変化を、少なくとも年1回は正式に検討する。",
+"labelEn": "Periodic review",
+"detailEn": "Significant changes, such as a major reorganization or major change in board membership, are formally considered at least annually."
+}
+],
+"edges": [
+[
+"info",
+"talk"
+],
+[
+"talk",
+"draft"
+],
+[
+"draft",
+"ok"
+],
+[
+"ok",
+"review"
+],
+[
+"review",
+"talk"
+]
+],
+"titleEn": "Establishing the mandate and charter"
+},
+{
+"kind": "layers",
+"titleJa": "3ラインモデルと外部の提供者",
+"nodes": [
+{
+"id": "board",
+"labelJa": "取締役会",
+"detailJa": "目的、リスク選好、期待を定めて戦略目標の追求を監督し、経営管理者のリスク管理も監督する。",
+"labelEn": "Board",
+"detailEn": "Sets purpose, risk appetite, and expectations, oversees pursuit of strategic objectives, and also oversees senior management's risk management."
+},
+{
+"id": "l1",
+"labelJa": "第1ライン",
+"detailJa": "経営管理者がリスクと日々のコントロールを所有・管理し、その設計と運用に責任を負う。",
+"labelEn": "First line",
+"detailEn": "Management owns and manages risks and day-to-day controls and is responsible for their design and operation."
+},
+{
+"id": "l2",
+"labelJa": "第2ライン",
+"detailJa": "リスクマネジメントやコンプライアンスを強化する専門知識、支援、モニタリング、異議申立てを担う。",
+"labelEn": "Second line",
+"detailEn": "Provides expertise, support, monitoring, and challenge that strengthen risk management and compliance."
+},
+{
+"id": "l3",
+"labelJa": "第3ライン",
+"detailJa": "内部監査部門が経営の責任を負わずに、独立的で客観的なアシュアランスと助言を提供する。",
+"labelEn": "Third line",
+"detailEn": "The internal audit function provides independent and objective assurance and advice without taking on management responsibility."
+},
+{
+"id": "ext",
+"labelJa": "外部監査と規制当局",
+"detailJa": "3ラインの一部とは扱わない。外部監査は通常、法令が求める開示の信頼性を組織外に保証する。",
+"labelEn": "External auditors and regulators",
+"detailEn": "Not treated as part of the three lines. External audit usually assures parties outside the organization of the reliability of legally required disclosures."
+}
+],
+"titleEn": "The Three Lines Model and external providers"
+},
+{
+"kind": "flow",
+"titleJa": "客観性の侵害への対応",
+"nodes": [
+{
+"id": "find",
+"labelJa": "侵害に気づく",
+"detailJa": "過去12か月以内の担当業務、利益相反、贈り物の受領など、客観性を損ない得る事情を把握する。",
+"labelEn": "Recognize the impairment",
+"detailEn": "Identify circumstances that may impair objectivity, such as duties held within the past 12 months, conflicts of interest, and receipt of gifts."
+},
+{
+"id": "tell",
+"labelJa": "開示",
+"detailJa": "内部監査人は部門長か指名された監督者に開示する。部門長自身の侵害は取締役会に開示する。",
+"labelEn": "Disclose",
+"detailEn": "Internal auditors disclose to the chief audit executive or a designated supervisor. The chief audit executive's own impairments are disclosed to the board."
+},
+{
+"id": "act",
+"labelJa": "管理策の選択",
+"detailJa": "担当者の交代、日程の変更、範囲の調整、実施や監督の外部委託などから、状況に合う策を選ぶ。",
+"labelEn": "Choose safeguards",
+"detailEn": "Choose measures that fit the situation, such as reassigning the auditor, rescheduling, adjusting the scope, or outsourcing performance or supervision."
+},
+{
+"id": "assign",
+"labelJa": "要員の割り当て",
+"detailJa": "助言した対象を後で保証する場合は、助言の性質を確認し、客観性を管理できる要員を充てる。",
+"labelEn": "Assign staff",
+"detailEn": "When later providing assurance on a subject previously advised on, confirm the nature of the advice and assign staff whose objectivity can be managed."
+}
+],
+"edges": [
+[
+"find",
+"tell"
+],
+[
+"tell",
+"act"
+],
+[
+"act",
+"assign"
+]
+],
+"titleEn": "Responding to impairments of objectivity"
+},
+{
+"kind": "flow",
+"titleJa": "リスクマネジメントの流れ",
+"nodes": [
+{
+"id": "appetite",
+"labelJa": "選好と許容度",
+"detailJa": "取締役会がリスク選好と許容度を定め、戦略と目標の追求で受け入れるリスクの幅を示す。",
+"labelEn": "Appetite and tolerance",
+"detailEn": "The board sets risk appetite and tolerance, indicating the range of risk accepted in pursuing strategy and objectives."
+},
+{
+"id": "identify",
+"labelJa": "リスクの識別",
+"detailJa": "目標に影響し得る事象や状況を、脅威と機会の両面から組織全体で識別する。",
+"labelEn": "Risk identification",
+"detailEn": "Identify events and conditions that may affect objectives across the organization, considering both threats and opportunities."
+},
+{
+"id": "assess",
+"labelJa": "リスクの評価",
+"detailJa": "影響と発生可能性で重大性を評価し、措置前の固有リスクと措置後の残余リスクを区別する。",
+"labelEn": "Risk assessment",
+"detailEn": "Assess significance by impact and likelihood, distinguishing inherent risk before actions from residual risk after them."
+},
+{
+"id": "respond",
+"labelJa": "リスク対応",
+"detailJa": "経営管理者が順位に見合う対応を決める。軽減、受容、排除、共有などの選択肢がある。",
+"labelEn": "Risk response",
+"detailEn": "Senior management decides responses that fit the priority. Options include reduction, acceptance, avoidance, and sharing."
+},
+{
+"id": "monitor",
+"labelJa": "監視と報告",
+"detailJa": "静的な登録簿で終わらせず、継続的にモニタリングして重大なリスクを適切に上申・報告する。",
+"labelEn": "Monitoring and reporting",
+"detailEn": "Rather than ending with a static register, monitor continuously and appropriately escalate and report significant risks."
+}
+],
+"edges": [
+[
+"appetite",
+"identify"
+],
+[
+"identify",
+"assess"
+],
+[
+"assess",
+"respond"
+],
+[
+"respond",
+"monitor"
+],
+[
+"monitor",
+"identify"
+]
+],
+"titleEn": "The risk management process"
+},
+{
+"kind": "layers",
+"titleJa": "不正のトライアングルと着眼点",
+"nodes": [
+{
+"id": "opp",
+"labelJa": "機会",
+"detailJa": "コントロールの不備などで実行できる状態。内部監査人が最も直接に影響を与えやすい要素である。",
+"labelEn": "Opportunity",
+"detailEn": "A condition, such as control deficiencies, that makes fraud possible. It is the element internal auditors can most directly influence."
+},
+{
+"id": "pre",
+"labelJa": "動機・プレッシャー",
+"detailJa": "不正に向かわせる事情。金銭的困窮や身の丈を超える生活などが行動上の兆候になり得る。",
+"labelEn": "Motive or pressure",
+"detailEn": "Circumstances that drive a person toward fraud. Financial hardship or living beyond one's means can be behavioral indicators."
+},
+{
+"id": "rat",
+"labelJa": "正当化",
+"detailJa": "不公平に扱われた、会社には余裕がある、といった考えで自分の行為を理由づけることをいう。",
+"labelEn": "Rationalization",
+"detailEn": "Justifying one's own actions with thoughts such as having been treated unfairly or the company being able to afford it."
+},
+{
+"id": "intent",
+"labelJa": "意図の有無",
+"detailJa": "不正と誤りを分ける決定的な要素は意図であり、一度きりか繰り返しかという頻度も考慮する。",
+"labelEn": "Intent",
+"detailEn": "The decisive element separating fraud from error is intent; frequency, whether one-time or repeated, is also considered."
+}
+],
+"titleEn": "The fraud triangle and points of focus"
+},
+{
+"kind": "flow",
+"titleJa": "不正の危険信号への対応",
+"nodes": [
+{
+"id": "brain",
+"labelJa": "ブレインストーミング",
+"detailJa": "計画段階から、虚偽表示、窃取、隠蔽がどう起こり得るかを、他組織の事例も参考に検討する。",
+"labelEn": "Brainstorming",
+"detailEn": "From the planning stage, consider how misstatement, theft, and concealment could occur, also drawing on cases at other organizations."
+},
+{
+"id": "flag",
+"labelJa": "危険信号の識別",
+"detailJa": "長く残る照合の調整項目や、データ分析で見つかる手作業の上書きなどの異常に注目する。",
+"labelEn": "Identify red flags",
+"detailEn": "Watch for anomalies such as long-outstanding reconciling items and manual overrides found through data analytics."
+},
+{
+"id": "judge",
+"labelJa": "調査要否の判断",
+"detailJa": "兆候を評価して正式な調査が必要かを判断する。調査は通常、経験のある専門家が行う。",
+"labelEn": "Decide whether to investigate",
+"detailEn": "Evaluate the indicators and determine whether a formal investigation is needed. Investigations are usually performed by experienced specialists."
+},
+{
+"id": "learn",
+"labelJa": "不備の分析",
+"detailJa": "コントロールがどう機能しなかったかを理解し、組織の他の領域でも起こり得るかを検討する。",
+"labelEn": "Analyze deficiencies",
+"detailEn": "Understand how controls failed and consider whether the same could occur in other areas of the organization."
+}
+],
+"edges": [
+[
+"brain",
+"flag"
+],
+[
+"flag",
+"judge"
+],
+[
+"judge",
+"learn"
+]
+],
+"titleEn": "Responding to fraud red flags"
+},
+{
+"kind": "flow",
+"titleJa": "個別業務の計画の流れ",
+"nodes": [
+{
+"id": "know",
+"labelJa": "対象活動の理解",
+"detailJa": "戦略、目標、リスク、ガバナンス等のプロセス、適用できる枠組みについて情報を収集する。",
+"labelEn": "Understand the activity",
+"detailEn": "Gather information on strategy, objectives, risks, governance and other processes, and applicable frameworks."
+},
+{
+"id": "risk",
+"labelJa": "詳細なリスク評価",
+"detailJa": "活動の目標、影響するリスク、管理するコントロールを整理し、重大性で優先順位をつける。",
+"labelEn": "Detailed risk assessment",
+"detailEn": "Organize the activity's objectives, the risks affecting them, and the controls managing them, and prioritize by significance."
+},
+{
+"id": "scope",
+"labelJa": "目標と範囲",
+"detailJa": "各業務の目標と範囲を文書化し、部門長の承認を受ける。業務中の変更も承認の対象となる。",
+"labelEn": "Objectives and scope",
+"detailEn": "Document the objectives and scope of each engagement and obtain the CAE's approval. Changes during the engagement also require approval."
+},
+{
+"id": "crit",
+"labelJa": "評価規準",
+"detailJa": "目標と範囲に最も関連する規準を特定する。経営の定めた規準が適切であればそれを使う。",
+"labelEn": "Evaluation criteria",
+"detailEn": "Identify the criteria most relevant to the objectives and scope. If management's established criteria are adequate, use them."
+},
+{
+"id": "prog",
+"labelJa": "作業プログラム",
+"detailJa": "規準、作業、手法とツール、担当者を示す。実施前に部門長がレビューして承認する。",
+"labelEn": "Work program",
+"detailEn": "Shows the criteria, tasks, methods and tools, and staff. The chief audit executive reviews and approves it before implementation."
+}
+],
+"edges": [
+[
+"know",
+"risk"
+],
+[
+"risk",
+"scope"
+],
+[
+"scope",
+"crit"
+],
+[
+"crit",
+"prog"
+]
+],
+"titleEn": "The engagement planning process"
+},
+{
+"kind": "flow",
+"titleJa": "情報から結論までの流れ",
+"nodes": [
+{
+"id": "gather",
+"labelJa": "情報の収集",
+"detailJa": "インタビュー、観察、ウォークスルー、文書の実査、データ抽出などで対象の現状を把握する。",
+"labelEn": "Gather information",
+"detailEn": "Understand the current condition of the activity through interviews, observation, walkthroughs, document inspection, data extraction, and so on."
+},
+{
+"id": "test",
+"labelJa": "情報の評価",
+"detailJa": "関連性、信頼性、十分性を確かめる。不足があれば追加の収集が必要かを判断する。",
+"labelEn": "Evaluate information",
+"detailEn": "Check relevance, reliability, and sufficiency. If there are shortfalls, determine whether more needs to be gathered."
+},
+{
+"id": "diff",
+"labelJa": "差異の特定",
+"detailJa": "評価規準と現状を比べる。差異は発見事項の候補であり、記録してさらに評価する。",
+"labelEn": "Identify differences",
+"detailEn": "Compare the evaluation criteria with the condition. A difference is a potential finding, recorded and evaluated further."
+},
+{
+"id": "cause",
+"labelJa": "原因と重大性",
+"detailJa": "なぜ差異があるかを繰り返し問い、発生可能性と影響を考慮して優先順位をつける。",
+"labelEn": "Cause and significance",
+"detailEn": "Repeatedly ask why the difference exists, and prioritize by considering likelihood and impact."
+},
+{
+"id": "concl",
+"labelJa": "結論の形成",
+"detailJa": "目標に照らして結果を要約し、発見事項を集約した全体の重大性について判断を示す。",
+"labelEn": "Form conclusions",
+"detailEn": "Summarize results against the objectives and give a judgment on the aggregate significance of the findings."
+}
+],
+"edges": [
+[
+"gather",
+"test"
+],
+[
+"test",
+"diff"
+],
+[
+"diff",
+"cause"
+],
+[
+"cause",
+"concl"
+]
+],
+"titleEn": "From information to conclusions"
+},
+{
+"kind": "layers",
+"titleJa": "発見事項を構成する要素",
+"nodes": [
+{
+"id": "crit",
+"labelJa": "規準（あるべき姿）",
+"detailJa": "方針、法令、契約上の義務、枠組みなど、現状を比べる基準となる望ましい状態を示す。",
+"labelEn": "Criteria (desired state)",
+"detailEn": "Shows the desired state against which the condition is compared, such as policies, laws, contractual obligations, and frameworks."
+},
+{
+"id": "cond",
+"labelJa": "状況（実際の姿）",
+"detailJa": "情報の収集と分析で確かめた対象活動の現状を示し、規準との差異を明らかにする。",
+"labelEn": "Condition (actual state)",
+"detailEn": "Shows the current state of the activity confirmed by gathering and analyzing information, revealing the difference from the criteria."
+},
+{
+"id": "cause",
+"labelJa": "原因",
+"detailJa": "規準と現状の差異が生じる理由を示す。多くはコントロールの不備に関係している。",
+"labelEn": "Cause",
+"detailEn": "Shows why the difference between criteria and condition arises. It often relates to control deficiencies."
+},
+{
+"id": "effect",
+"labelJa": "影響",
+"detailJa": "現状が規準と一致しないために生じるリスクを示す。発生済みのものと潜在的なものがある。",
+"labelEn": "Effect",
+"detailEn": "Shows the risk arising because the condition does not match the criteria. It may have already occurred or be potential."
+},
+{
+"id": "rate",
+"labelJa": "格付け",
+"detailJa": "発見事項の重大性を伝え、経営が行動計画の優先順位をつける際の助けとなる。",
+"labelEn": "Rating",
+"detailEn": "Conveys the significance of a finding and helps management prioritize action plans."
+}
+],
+"titleEn": "Elements of a finding"
+},
+{
+"kind": "flow",
+"titleJa": "監督と指摘の伝え方",
+"nodes": [
+{
+"id": "guide",
+"labelJa": "業務中の指導",
+"detailJa": "部門長か監督者が内部監査人を指導する。必要な程度は経験や業務の複雑性で変わる。",
+"labelEn": "Guidance during the engagement",
+"detailEn": "The chief audit executive or a supervisor guides internal auditors. The extent needed varies with experience and engagement complexity."
+},
+{
+"id": "check",
+"labelJa": "調書のレビュー",
+"detailJa": "作業プログラムの完了と、調書が発見事項や結論を十分に裏付けることを確認する。",
+"labelEn": "Workpaper review",
+"detailEn": "Confirm that the work program is complete and that the workpapers adequately support the findings and conclusions."
+},
+{
+"id": "early",
+"labelJa": "高リスクの早期協議",
+"detailJa": "高リスクの指摘は書面報告の前に口頭で早めに協議し、必要に応じて中間報告を出す。",
+"labelEn": "Early discussion of high risks",
+"detailEn": "Discuss high-risk observations orally and early, before the written report, and issue an interim report if necessary."
+},
+{
+"id": "exit",
+"labelJa": "終了時の会議",
+"detailJa": "最終伝達の発行前に結果を固め、意見の相違を協議して合意を目指す。",
+"labelEn": "Exit conference",
+"detailEn": "Finalize results before issuing the final communication, discussing differences of opinion and aiming for agreement."
+},
+{
+"id": "issue",
+"labelJa": "最終伝達",
+"detailJa": "部門長がレビューと承認を行い、結果に適切な考慮を払える者に配付する。",
+"labelEn": "Final communication",
+"detailEn": "The chief audit executive reviews and approves it and distributes it to those who can give the results due consideration."
+}
+],
+"edges": [
+[
+"guide",
+"check"
+],
+[
+"check",
+"early"
+],
+[
+"early",
+"exit"
+],
+[
+"exit",
+"issue"
+]
+],
+"titleEn": "Supervision and communicating observations"
+},
+{
+"kind": "flow",
+"titleJa": "リスク・ベースの監査計画",
+"nodes": [
+{
+"id": "univ",
+"labelJa": "監査ユニバース",
+"detailJa": "事業部門、プロセス、プログラム、システムなど、監査対象となり得る単位を整理する。",
+"labelEn": "Audit universe",
+"detailEn": "Organize the units that could be audited, such as business units, processes, programs, and systems."
+},
+{
+"id": "assess",
+"labelJa": "リスク評価",
+"detailJa": "組織の戦略、目標、リスクを文書化して評価し、取締役会と経営管理者の意見も反映する。",
+"labelEn": "Risk assessment",
+"detailEn": "Document and assess the organization's strategies, objectives, and risks, also reflecting input from the board and senior management."
+},
+{
+"id": "map",
+"labelJa": "他の提供者と調整",
+"detailJa": "アシュアランス・マップでカバーの隙間と重複を確かめ、他の提供者への依拠を検討する。",
+"labelEn": "Coordinate with other providers",
+"detailEn": "Use an assurance map to check for coverage gaps and duplication, and consider relying on other providers."
+},
+{
+"id": "draft",
+"labelJa": "計画案の作成",
+"detailJa": "業務の一覧と選定理由、予備的な範囲、予備時間の割合、次に実施する候補を示す。",
+"labelEn": "Draft the plan",
+"detailEn": "Shows the list of engagements and reasons for selection, preliminary scope, the share of contingency time, and candidates to perform next."
+},
+{
+"id": "approve",
+"labelJa": "協議と承認",
+"detailJa": "部門長が取締役会と経営管理者と協議する。計画と重要な変更には取締役会の承認が要る。",
+"labelEn": "Discussion and approval",
+"detailEn": "The chief audit executive discusses it with the board and senior management. The plan and significant changes require board approval."
+}
+],
+"edges": [
+[
+"univ",
+"assess"
+],
+[
+"assess",
+"map"
+],
+[
+"map",
+"draft"
+],
+[
+"draft",
+"approve"
+],
+[
+"approve",
+"assess"
+]
+],
+"titleEn": "Risk-based audit planning"
+},
+{
+"kind": "layers",
+"titleJa": "品質のアシュアランスと改善",
+"nodes": [
+{
+"id": "qaip",
+"labelJa": "全体プログラム",
+"detailJa": "部門長が内部監査部門のすべての側面を対象に策定・実施・維持し、内部と外部の評価を含める。",
+"labelEn": "Overall program",
+"detailEn": "The chief audit executive develops, implements, and maintains it to cover all aspects of the function, including internal and external assessments."
+},
+{
+"id": "mon",
+"labelJa": "継続的モニタリング",
+"detailJa": "日常の監督、レビュー、測定で、主に個別業務の実施に関する標準の適合を確かめる。",
+"labelEn": "Ongoing monitoring",
+"detailEn": "Checks conformance, mainly with standards on performing engagements, through day-to-day supervision, review, and measurement."
+},
+{
+"id": "self",
+"labelJa": "定期的自己評価",
+"detailJa": "すべての標準への適合を扱う包括的なレビューで、結果は少なくとも年1回報告する。",
+"labelEn": "Periodic self-assessment",
+"detailEn": "A comprehensive review of conformance with all standards, with results reported at least annually."
+},
+{
+"id": "ext",
+"labelJa": "外部品質評価",
+"detailJa": "適格で独立した評価者が少なくとも5年に1回実施する。最低1名は有効なCIA資格を持つ。",
+"labelEn": "External quality assessment",
+"detailEn": "Performed at least once every five years by a qualified, independent assessor. At least one holds an active CIA credential."
+},
+{
+"id": "report",
+"labelJa": "取締役会への報告",
+"detailJa": "適合状況、業績目標の達成状況、必要な改善計画を取締役会と経営管理者に伝える。",
+"labelEn": "Reporting to the board",
+"detailEn": "Communicates conformance, achievement of performance objectives, and necessary improvement plans to the board and senior management."
+}
+],
+"titleEn": "Quality assurance and improvement"
+},
+{
+"kind": "flow",
+"titleJa": "リスク受容の上申",
+"nodes": [
+{
+"id": "notice",
+"labelJa": "受容に気づく",
+"detailJa": "発見事項への回答や行動計画の監視を通じて、選好を超えるリスクの受容を把握する。",
+"labelEn": "Recognize the acceptance",
+"detailEn": "Identify acceptance of risk exceeding the appetite through responses to findings or monitoring of action plans."
+},
+{
+"id": "manager",
+"labelJa": "担当管理者と協議",
+"detailJa": "リスク領域を担当する管理者の見解を理解し、更新した行動計画への合意を目指す。",
+"labelEn": "Discuss with responsible manager",
+"detailEn": "Understand the view of the manager responsible for the risk area and aim for agreement on an updated action plan."
+},
+{
+"id": "senior",
+"labelJa": "経営管理者と協議",
+"detailJa": "部門長が、受容できない水準のリスクだと結論づけた場合に、経営管理者と協議する。",
+"labelEn": "Discuss with senior management",
+"detailEn": "The chief audit executive discusses with senior management after concluding that the level of risk is unacceptable."
+},
+{
+"id": "board",
+"labelJa": "取締役会へ上申",
+"detailJa": "経営管理者との協議で解決しないと判断した場合に上申する。解決は部門長の責任ではない。",
+"labelEn": "Escalate to the board",
+"detailEn": "Escalate if discussion with senior management is judged not to resolve it. Resolution is not the chief audit executive's responsibility."
+},
+{
+"id": "decide",
+"labelJa": "取締役会の決定",
+"detailJa": "経営とともに、未解決の懸念にどう対処するかを決定するのは取締役会である。",
+"labelEn": "Board decision",
+"detailEn": "It is the board, together with management, that decides how to address the unresolved concern."
+}
+],
+"edges": [
+[
+"notice",
+"manager"
+],
+[
+"manager",
+"senior"
+],
+[
+"senior",
+"board"
+],
+[
+"board",
+"decide"
+]
+],
+"titleEn": "Escalating risk acceptance"
+},
+{
+"kind": "flow",
+"titleJa": "行動計画のフォローアップ",
+"nodes": [
+{
+"id": "track",
+"labelJa": "追跡の仕組み",
+"detailJa": "表計算やデータベースで、各行動計画が未完了か期限超過かを把握できるようにする。",
+"labelEn": "Tracking system",
+"detailEn": "Use a spreadsheet or database to show whether each action plan is open or overdue."
+},
+{
+"id": "confirm",
+"labelJa": "進捗の確認",
+"detailJa": "進捗の照会やリスク・ベースの評価を行う。手続の程度は重大性に応じて決める。",
+"labelEn": "Check progress",
+"detailEn": "Inquire about progress or perform risk-based assessments. The extent of procedures depends on significance."
+},
+{
+"id": "delay",
+"labelJa": "遅延時の対応",
+"detailJa": "予定どおり進まない場合は経営の説明を入手して文書化し、部門長と協議する。",
+"labelEn": "Handling delays",
+"detailEn": "If progress is not as planned, obtain and document management's explanation and discuss it with the chief audit executive."
+},
+{
+"id": "judge",
+"labelJa": "受容かを判断",
+"detailJa": "部門長は、遅延や不作為が許容度を超えるリスクの受容に当たるかを判断する。",
+"labelEn": "Judge whether risk is accepted",
+"detailEn": "The chief audit executive judges whether the delay or inaction amounts to accepting risk that exceeds the tolerance."
+},
+{
+"id": "verify",
+"labelJa": "有効性の確認",
+"detailJa": "完了した措置は、重大性に応じて選択的に、発見事項に有効だったかを確かめる。",
+"labelEn": "Confirm effectiveness",
+"detailEn": "Selectively, according to significance, check that completed actions were effective for the finding."
+}
+],
+"edges": [
+[
+"track",
+"confirm"
+],
+[
+"confirm",
+"delay"
+],
+[
+"delay",
+"judge"
+],
+[
+"confirm",
+"verify"
+]
+],
+"titleEn": "Following up on action plans"
+}
+],
+"trees": [
+{
+"title": "内部監査の目的とマンデートの全体像",
+"tree": {
+"label": "内部監査",
+"children": [
+{
+"label": "目的",
+"children": [
+{
+"label": "アシュアランス",
+"note": "客観的な評価",
+"labelEn": "Assurance",
+"noteEn": "Objective assessment"
+},
+{
+"label": "助言",
+"note": "合意に基づく",
+"labelEn": "Advice",
+"noteEn": "Based on agreement"
+},
+{
+"label": "洞察と先見",
+"note": "価値の創造と保全",
+"labelEn": "Insight and foresight",
+"noteEn": "Creating and protecting value"
+}
+],
+"labelEn": "Purpose"
+},
+{
+"label": "マンデート",
+"children": [
+{
+"label": "権限",
+"note": "取締役会への報告が源",
+"labelEn": "Authority",
+"noteEn": "Stems from board reporting"
+},
+{
+"label": "役割",
+"labelEn": "Role"
+},
+{
+"label": "責任",
+"labelEn": "Responsibilities"
+}
+],
+"labelEn": "Mandate"
+},
+{
+"label": "基本規程",
+"children": [
+{
+"label": "目的と基準遵守の表明",
+"labelEn": "Purpose and commitment to the Standards"
+},
+{
+"label": "マンデート",
+"note": "範囲と種類を含む",
+"labelEn": "Mandate",
+"noteEn": "Includes scope and types"
+},
+{
+"label": "位置づけと報告関係",
+"labelEn": "Position and reporting relationships"
+},
+{
+"label": "取締役会が承認",
+"note": "部門長と見直す",
+"labelEn": "Board approves",
+"noteEn": "Reviewed with the CAE"
+}
+],
+"labelEn": "Charter"
+}
+],
+"labelEn": "Internal auditing"
+},
+"d": "P1D1",
+"titleEn": "The purpose and mandate of internal auditing at a glance"
+},
+{
+"title": "アシュアランスとアドバイザリーの体系",
+"tree": {
+"label": "内部監査サービス",
+"children": [
+{
+"label": "アシュアランス",
+"note": "独立性を要する",
+"children": [
+{
+"label": "コンプライアンス",
+"labelEn": "Compliance"
+},
+{
+"label": "財務",
+"labelEn": "Financial"
+},
+{
+"label": "業務・パフォーマンス",
+"labelEn": "Operational and performance"
+},
+{
+"label": "テクノロジー",
+"labelEn": "Technology"
+}
+],
+"labelEn": "Assurance",
+"noteEn": "Requires independence"
+},
+{
+"label": "アドバイザリー",
+"note": "より協働的",
+"children": [
+{
+"label": "設計と導入への助言",
+"labelEn": "Design and implementation advice"
+},
+{
+"label": "フォレンジック",
+"labelEn": "Forensics"
+},
+{
+"label": "研修の提供",
+"labelEn": "Training"
+},
+{
+"label": "議論の促進",
+"labelEn": "Facilitating discussion"
+}
+],
+"labelEn": "Advisory",
+"noteEn": "More collaborative"
+},
+{
+"label": "共通の留意点",
+"children": [
+{
+"label": "経営の責任を負わない",
+"labelEn": "No management responsibility"
+},
+{
+"label": "客観性を維持する",
+"labelEn": "Maintain objectivity"
+}
+],
+"labelEn": "Common considerations"
+}
+],
+"labelEn": "Internal audit services"
+},
+"d": "P1D1",
+"titleEn": "The structure of assurance and advisory services"
+},
+{
+"title": "3ラインモデルと独立性の保ち方",
+"tree": {
+"label": "組織の役割分担",
+"children": [
+{
+"label": "第1ライン",
+"note": "経営管理者",
+"children": [
+{
+"label": "リスクの所有",
+"labelEn": "Owning risk"
+},
+{
+"label": "日々のコントロール",
+"labelEn": "Day-to-day controls"
+}
+],
+"labelEn": "First line",
+"noteEn": "Management"
+},
+{
+"label": "第2ライン",
+"note": "支援と監視",
+"children": [
+{
+"label": "コンプライアンス",
+"labelEn": "Compliance"
+},
+{
+"label": "異議申立て",
+"labelEn": "Challenge"
+}
+],
+"labelEn": "Second line",
+"noteEn": "Support and monitoring"
+},
+{
+"label": "第3ライン",
+"note": "内部監査部門",
+"children": [
+{
+"label": "独立的なアシュアランス",
+"labelEn": "Independent assurance"
+},
+{
+"label": "第2ライン兼務は脅威",
+"note": "開示と代替保証",
+"labelEn": "Holding a second-line role is a threat",
+"noteEn": "Disclosure and alternative assurance"
+}
+],
+"labelEn": "Third line",
+"noteEn": "Internal audit function"
+},
+{
+"label": "ラインの外",
+"children": [
+{
+"label": "外部監査人",
+"labelEn": "External auditors"
+},
+{
+"label": "規制当局",
+"labelEn": "Regulators"
+}
+],
+"labelEn": "Outside the lines"
+}
+],
+"labelEn": "Organizational roles"
+},
+"d": "P1D1",
+"titleEn": "The Three Lines Model and preserving independence"
+},
+{
+"title": "客観性を脅かす要因と軽減策",
+"tree": {
+"label": "客観性",
+"children": [
+{
+"label": "脅威",
+"children": [
+{
+"label": "自己レビュー",
+"note": "欠点を見落とす",
+"labelEn": "Self-review",
+"noteEn": "Overlooking flaws"
+},
+{
+"label": "親近性",
+"note": "過去からの思い込み",
+"labelEn": "Familiarity",
+"noteEn": "Assumptions from the past"
+},
+{
+"label": "利益相反",
+"note": "外観だけでも問題",
+"labelEn": "Conflict of interest",
+"noteEn": "Appearance alone is a problem"
+},
+{
+"label": "贈り物や便宜",
+"note": "受け取らない",
+"labelEn": "Gifts and favors",
+"noteEn": "Do not accept"
+}
+],
+"labelEn": "Threats"
+},
+{
+"label": "制度面の要因",
+"children": [
+{
+"label": "活動の管理者による評価",
+"labelEn": "Evaluation by the activity's manager"
+},
+{
+"label": "件数や削減額の成果指標",
+"labelEn": "Metrics on counts or savings"
+}
+],
+"labelEn": "Institutional factors"
+},
+{
+"label": "軽減策",
+"children": [
+{
+"label": "担当者の交代",
+"labelEn": "Reassigning the auditor"
+},
+{
+"label": "日程の変更",
+"labelEn": "Rescheduling"
+},
+{
+"label": "範囲の調整",
+"labelEn": "Adjusting the scope"
+},
+{
+"label": "外部委託",
+"labelEn": "Outsourcing"
+},
+{
+"label": "開示",
+"note": "部門長か監督者へ",
+"labelEn": "Disclosure",
+"noteEn": "To the CAE or a supervisor"
+}
+],
+"labelEn": "Safeguards"
+}
+],
+"labelEn": "Objectivity"
+},
+"d": "P1D2",
+"titleEn": "Threats to objectivity and safeguards"
+},
+{
+"title": "倫理と専門職としての気質の原則",
+"tree": {
+"label": "倫理と専門職としての気質",
+"children": [
+{
+"label": "誠実性",
+"children": [
+{
+"label": "誠実さと勇気",
+"labelEn": "Honesty and courage"
+},
+{
+"label": "違法活動に関与しない",
+"labelEn": "No involvement in illegal acts"
+}
+],
+"labelEn": "Integrity"
+},
+{
+"label": "客観性",
+"children": [
+{
+"label": "偏りのない態度",
+"labelEn": "Unbiased attitude"
+}
+],
+"labelEn": "Objectivity"
+},
+{
+"label": "能力",
+"children": [
+{
+"label": "知識と技能",
+"labelEn": "Knowledge and skills"
+},
+{
+"label": "継続的専門能力開発",
+"labelEn": "Continuing professional development"
+}
+],
+"labelEn": "Competency"
+},
+{
+"label": "正当な注意",
+"children": [
+{
+"label": "勤勉さと判断",
+"labelEn": "Diligence and judgment"
+},
+{
+"label": "懐疑心",
+"note": "追加の証拠を求める",
+"labelEn": "Skepticism",
+"noteEn": "Seek additional evidence"
+},
+{
+"label": "費用と便益の比較",
+"labelEn": "Weighing costs and benefits"
+}
+],
+"labelEn": "Due professional care"
+},
+{
+"label": "秘密の保持",
+"children": [
+{
+"label": "法令と方針の遵守",
+"labelEn": "Compliance with laws and policies"
+},
+{
+"label": "不注意の漏えいも管理",
+"labelEn": "Manage inadvertent disclosure too"
+}
+],
+"labelEn": "Confidentiality"
+}
+],
+"labelEn": "Ethics and professionalism"
+},
+"d": "P1D2",
+"titleEn": "The principles of ethics and professionalism"
+},
+{
+"title": "ガバナンスと組織文化のつながり",
+"tree": {
+"label": "ガバナンス",
+"children": [
+{
+"label": "取締役会",
+"note": "最高位の機関",
+"children": [
+{
+"label": "目的とリスク選好",
+"labelEn": "Purpose and risk appetite"
+},
+{
+"label": "経営の監督",
+"labelEn": "Oversight of management"
+}
+],
+"labelEn": "Board",
+"noteEn": "The highest-level body"
+},
+{
+"label": "経営管理者",
+"children": [
+{
+"label": "リスクの管理",
+"labelEn": "Managing risk"
+},
+{
+"label": "ERMの実施",
+"labelEn": "Implementing ERM"
+}
+],
+"labelEn": "Senior management"
+},
+{
+"label": "監査委員会",
+"children": [
+{
+"label": "監査計画の監督",
+"labelEn": "Oversight of the audit plan"
+},
+{
+"label": "資源の評価",
+"labelEn": "Evaluation of resources"
+}
+],
+"labelEn": "Audit committee"
+},
+{
+"label": "組織文化",
+"children": [
+{
+"label": "公式の仕組み",
+"note": "目標やインセンティブ",
+"labelEn": "Formal mechanisms",
+"noteEn": "Targets and incentives"
+},
+{
+"label": "非公式の仕組み",
+"note": "価値観と信念",
+"labelEn": "Informal mechanisms",
+"noteEn": "Values and beliefs"
+},
+{
+"label": "行動のリスク指標",
+"note": "離職率など",
+"labelEn": "Behavioral risk indicators",
+"noteEn": "Turnover, etc."
+}
+],
+"labelEn": "Organizational culture"
+}
+],
+"labelEn": "Governance"
+},
+"d": "P1D3",
+"titleEn": "How governance and organizational culture connect"
+},
+{
+"title": "リスクマネジメントの基本概念",
+"tree": {
+"label": "リスク",
+"children": [
+{
+"label": "評価の軸",
+"children": [
+{
+"label": "影響",
+"labelEn": "Impact"
+},
+{
+"label": "発生可能性",
+"labelEn": "Likelihood"
+}
+],
+"labelEn": "Assessment dimensions"
+},
+{
+"label": "状態",
+"children": [
+{
+"label": "固有リスク",
+"note": "措置がない状態",
+"labelEn": "Inherent risk",
+"noteEn": "Without management actions"
+},
+{
+"label": "残余リスク",
+"note": "措置の後",
+"labelEn": "Residual risk",
+"noteEn": "After actions"
+}
+],
+"labelEn": "States"
+},
+{
+"label": "意思の水準",
+"children": [
+{
+"label": "リスク選好",
+"note": "種類と量",
+"labelEn": "Risk appetite",
+"noteEn": "Types and amount"
+},
+{
+"label": "リスク許容度",
+"note": "変動の幅",
+"labelEn": "Risk tolerance",
+"noteEn": "Range of variation"
+}
+],
+"labelEn": "Level of intent"
+},
+{
+"label": "対応",
+"children": [
+{
+"label": "軽減",
+"labelEn": "Reduction"
+},
+{
+"label": "受容",
+"labelEn": "Acceptance"
+},
+{
+"label": "排除",
+"labelEn": "Avoidance"
+},
+{
+"label": "共有",
+"labelEn": "Sharing"
+}
+],
+"labelEn": "Responses"
+}
+],
+"labelEn": "Risk"
+},
+"d": "P1D3",
+"titleEn": "Basic concepts of risk management"
+},
+{
+"title": "内部コントロールの種類と評価",
+"tree": {
+"label": "コントロール",
+"children": [
+{
+"label": "類型",
+"children": [
+{
+"label": "予防的",
+"labelEn": "Preventive"
+},
+{
+"label": "発見的",
+"labelEn": "Detective"
+},
+{
+"label": "指示的",
+"labelEn": "Directive"
+},
+{
+"label": "是正的",
+"labelEn": "Corrective"
+}
+],
+"labelEn": "Categories"
+},
+{
+"label": "具体例",
+"children": [
+{
+"label": "職務の分離",
+"labelEn": "Segregation of duties"
+},
+{
+"label": "承認レベルの設定",
+"labelEn": "Setting approval levels"
+},
+{
+"label": "多要素認証",
+"labelEn": "Multifactor authentication"
+},
+{
+"label": "データの暗号化",
+"labelEn": "Data encryption"
+}
+],
+"labelEn": "Examples"
+},
+{
+"label": "評価",
+"children": [
+{
+"label": "設計の適切性",
+"note": "先に確かめる",
+"labelEn": "Design adequacy",
+"noteEn": "Check first"
+},
+{
+"label": "運用の有効性",
+"labelEn": "Operating effectiveness"
+}
+],
+"labelEn": "Evaluation"
+},
+{
+"label": "枠組み",
+"children": [
+{
+"label": "NIST",
+"labelEn": "NIST"
+},
+{
+"label": "COBIT",
+"labelEn": "COBIT"
+}
+],
+"labelEn": "Frameworks"
+}
+],
+"labelEn": "Controls"
+},
+"d": "P1D3",
+"titleEn": "Types and evaluation of internal controls"
+},
+{
+"title": "不正のトライアングルと兆候",
+"tree": {
+"label": "不正",
+"note": "意図的な行為",
+"children": [
+{
+"label": "トライアングル",
+"children": [
+{
+"label": "動機・プレッシャー",
+"labelEn": "Motive or pressure"
+},
+{
+"label": "機会",
+"note": "監査が影響しやすい",
+"labelEn": "Opportunity",
+"noteEn": "Where audit has most influence"
+},
+{
+"label": "正当化",
+"note": "不公平感など",
+"labelEn": "Rationalization",
+"noteEn": "Sense of unfairness, etc."
+}
+],
+"labelEn": "Triangle"
+},
+{
+"label": "行動上の兆候",
+"children": [
+{
+"label": "身の丈を超える生活",
+"labelEn": "Living beyond one's means"
+},
+{
+"label": "金銭的困窮",
+"labelEn": "Financial hardship"
+},
+{
+"label": "取引先との親密な関係",
+"labelEn": "Close relationships with suppliers"
+},
+{
+"label": "仕事を分かち合わない",
+"labelEn": "Not sharing duties"
+}
+],
+"labelEn": "Behavioral indicators"
+},
+{
+"label": "取引上の兆候",
+"children": [
+{
+"label": "長期の未解消項目",
+"labelEn": "Long-outstanding items"
+},
+{
+"label": "日付や摘要の欠落",
+"labelEn": "Missing dates or descriptions"
+}
+],
+"labelEn": "Transaction indicators"
+}
+],
+"labelEn": "Fraud",
+"noteEn": "An intentional act"
+},
+"d": "P1D4",
+"titleEn": "The fraud triangle and indicators"
+},
+{
+"title": "不正への役割分担とコントロール",
+"tree": {
+"label": "不正への対応",
+"children": [
+{
+"label": "経営管理者",
+"note": "第1ライン",
+"children": [
+{
+"label": "防止の直接の責任",
+"labelEn": "Direct responsibility for prevention"
+}
+],
+"labelEn": "Management",
+"noteEn": "First line"
+},
+{
+"label": "内部監査",
+"children": [
+{
+"label": "リスクの考慮",
+"note": "計画と各業務に含める",
+"labelEn": "Consider risk",
+"noteEn": "In the plan and each engagement"
+},
+{
+"label": "危険信号の識別",
+"labelEn": "Identify red flags"
+},
+{
+"label": "調査の要否を判断",
+"labelEn": "Determine whether to investigate"
+},
+{
+"label": "事後の改善点を特定",
+"labelEn": "Identify improvements afterward"
+}
+],
+"labelEn": "Internal audit"
+},
+{
+"label": "予防と発見の手段",
+"children": [
+{
+"label": "職務の分離",
+"labelEn": "Segregation of duties"
+},
+{
+"label": "緊急支払の検証",
+"labelEn": "Verifying urgent payments"
+},
+{
+"label": "内部通報制度",
+"labelEn": "Whistleblower system"
+},
+{
+"label": "データ分析",
+"labelEn": "Data analytics"
+}
+],
+"labelEn": "Means of prevention and detection"
+},
+{
+"label": "調査",
+"children": [
+{
+"label": "経験ある専門家が担う",
+"labelEn": "Done by experienced specialists"
+}
+],
+"labelEn": "Investigation"
+}
+],
+"labelEn": "Addressing fraud"
+},
+"d": "P1D4",
+"titleEn": "Roles and controls in addressing fraud"
+},
+{
+"title": "個別業務の計画の流れ",
+"tree": {
+"label": "個別業務の計画",
+"children": [
+{
+"label": "目標と範囲",
+"children": [
+{
+"label": "文書化する",
+"labelEn": "Document them"
+},
+{
+"label": "部門長が承認",
+"labelEn": "Approved by the CAE"
+}
+],
+"labelEn": "Objectives and scope"
+},
+{
+"label": "評価規準",
+"children": [
+{
+"label": "既存が適切なら使う",
+"labelEn": "Use existing ones if adequate"
+},
+{
+"label": "活動の管理者へ伝える",
+"labelEn": "Communicate to the activity's manager"
+}
+],
+"labelEn": "Evaluation criteria"
+},
+{
+"label": "対象活動の理解",
+"children": [
+{
+"label": "戦略と目標",
+"labelEn": "Strategy and objectives"
+},
+{
+"label": "重大なリスク",
+"labelEn": "Significant risks"
+}
+],
+"labelEn": "Understanding the activity"
+},
+{
+"label": "作業プログラム",
+"children": [
+{
+"label": "作業と手法",
+"labelEn": "Tasks and methods"
+},
+{
+"label": "担当者",
+"labelEn": "Staff"
+},
+{
+"label": "実施前に承認",
+"labelEn": "Approve before implementation"
+}
+],
+"labelEn": "Work program"
+},
+{
+"label": "資源",
+"children": [
+{
+"label": "人・資金・技術",
+"labelEn": "People, funds, technology"
+},
+{
+"label": "不足は部門長と協議",
+"labelEn": "Discuss shortfalls with the CAE"
+}
+],
+"labelEn": "Resources"
+}
+],
+"labelEn": "Engagement planning"
+},
+"d": "P2D1",
+"titleEn": "The engagement planning process"
+},
+{
+"title": "詳細なリスク評価の組み立て",
+"tree": {
+"label": "対象活動のリスク評価",
+"children": [
+{
+"label": "目標",
+"children": [
+{
+"label": "活動が目指すもの",
+"labelEn": "What the activity aims for"
+}
+],
+"labelEn": "Objectives"
+},
+{
+"label": "リスク",
+"children": [
+{
+"label": "影響と発生可能性",
+"labelEn": "Impact and likelihood"
+},
+{
+"label": "不正に関する考慮",
+"labelEn": "Fraud considerations"
+},
+{
+"label": "順位づけ",
+"note": "ヒートマップ",
+"labelEn": "Prioritization",
+"noteEn": "Heat map"
+}
+],
+"labelEn": "Risks"
+},
+{
+"label": "コントロール",
+"children": [
+{
+"label": "設計の評価",
+"labelEn": "Design evaluation"
+},
+{
+"label": "主要な統制をテスト",
+"labelEn": "Test key controls"
+}
+],
+"labelEn": "Controls"
+},
+{
+"label": "文書化",
+"children": [
+{
+"label": "RCM",
+"labelEn": "RCM"
+},
+{
+"label": "プロセス記述",
+"labelEn": "Process narrative"
+}
+],
+"labelEn": "Documentation"
+},
+{
+"label": "助言業務",
+"children": [
+{
+"label": "合意により簡略化",
+"labelEn": "Simplified by agreement"
+}
+],
+"labelEn": "Advisory engagements"
+}
+],
+"labelEn": "Risk assessment of the activity"
+},
+"d": "P2D1",
+"titleEn": "Building a detailed risk assessment"
+},
+{
+"title": "強靭性とIT領域の確認項目",
+"tree": {
+"label": "組織の強靭性",
+"children": [
+{
+"label": "計画",
+"children": [
+{
+"label": "事業継続",
+"note": "重要機能の維持",
+"labelEn": "Business continuity",
+"noteEn": "Keeping critical functions"
+},
+{
+"label": "災害復旧",
+"note": "ITとデータの復元",
+"labelEn": "Disaster recovery",
+"noteEn": "Restoring IT and data"
+}
+],
+"labelEn": "Planning"
+},
+{
+"label": "指標",
+"children": [
+{
+"label": "RPO",
+"labelEn": "RPO"
+},
+{
+"label": "RTO",
+"labelEn": "RTO"
+}
+],
+"labelEn": "Metrics"
+},
+{
+"label": "訓練",
+"children": [
+{
+"label": "机上演習",
+"labelEn": "Tabletop exercises"
+},
+{
+"label": "復元テスト",
+"labelEn": "Restore testing"
+}
+],
+"labelEn": "Exercises"
+},
+{
+"label": "サイバー対応",
+"children": [
+{
+"label": "検知",
+"labelEn": "Detection"
+},
+{
+"label": "封じ込め",
+"labelEn": "Containment"
+},
+{
+"label": "復旧",
+"labelEn": "Recovery"
+},
+{
+"label": "事後分析",
+"labelEn": "Post-incident analysis"
+}
+],
+"labelEn": "Cyber response"
+}
+],
+"labelEn": "Organizational resilience"
+},
+"d": "P2D1",
+"titleEn": "Checkpoints for resilience and IT"
+},
+{
+"title": "第三者のライフサイクルと監査",
+"tree": {
+"label": "第三者との関係",
+"children": [
+{
+"label": "段階",
+"children": [
+{
+"label": "選定",
+"labelEn": "Selection"
+},
+{
+"label": "契約締結",
+"labelEn": "Contracting"
+},
+{
+"label": "オンボーディング",
+"labelEn": "Onboarding"
+},
+{
+"label": "モニタリング",
+"labelEn": "Monitoring"
+},
+{
+"label": "関係終了",
+"labelEn": "Termination"
+}
+],
+"labelEn": "Stages"
+},
+{
+"label": "契約",
+"children": [
+{
+"label": "監査権条項",
+"note": "再委託先も含む",
+"labelEn": "Right-to-audit clause",
+"noteEn": "Including subcontractors"
+}
+],
+"labelEn": "Contracts"
+},
+{
+"label": "リスク評価",
+"children": [
+{
+"label": "固有リスク",
+"labelEn": "Inherent risk"
+},
+{
+"label": "残余リスク",
+"labelEn": "Residual risk"
+},
+{
+"label": "順位の規準",
+"note": "重要性や金額",
+"labelEn": "Ranking criteria",
+"noteEn": "Criticality, amounts, etc."
+}
+],
+"labelEn": "Risk assessment"
+},
+{
+"label": "要求事項",
+"children": [
+{
+"label": "2026年9月15日発効",
+"labelEn": "Effective September 15, 2026"
+}
+],
+"labelEn": "Requirements"
+}
+],
+"labelEn": "Third-party relationships"
+},
+"d": "P2D1",
+"titleEn": "The third-party life cycle and auditing"
+},
+{
+"title": "証拠の質と情報の集め方",
+"tree": {
+"label": "情報と証拠",
+"children": [
+{
+"label": "品質",
+"children": [
+{
+"label": "関連性",
+"note": "目標に整合",
+"labelEn": "Relevance",
+"noteEn": "Aligned with objectives"
+},
+{
+"label": "信頼性",
+"note": "事実に基づき最新",
+"labelEn": "Reliability",
+"noteEn": "Factual and current"
+},
+{
+"label": "十分性",
+"note": "同じ結論に達する",
+"labelEn": "Sufficiency",
+"noteEn": "Leads to the same conclusions"
+}
+],
+"labelEn": "Quality"
+},
+{
+"label": "集め方",
+"children": [
+{
+"label": "インタビュー",
+"labelEn": "Interviews"
+},
+{
+"label": "観察",
+"labelEn": "Observation"
+},
+{
+"label": "外部確認",
+"labelEn": "External confirmation"
+},
+{
+"label": "実査",
+"labelEn": "Physical inspection"
+},
+{
+"label": "データ抽出",
+"labelEn": "Data extraction"
+}
+],
+"labelEn": "Gathering methods"
+},
+{
+"label": "不足のとき",
+"children": [
+{
+"label": "追加の収集を判断",
+"labelEn": "Decide on further gathering"
+},
+{
+"label": "入手不能自体を指摘",
+"labelEn": "Report unavailability as a finding"
+}
+],
+"labelEn": "When insufficient"
+}
+],
+"labelEn": "Information and evidence"
+},
+"d": "P2D2",
+"titleEn": "Evidence quality and gathering information"
+},
+{
+"title": "データ分析と技術の体系",
+"tree": {
+"label": "データと技術",
+"children": [
+{
+"label": "データの形",
+"children": [
+{
+"label": "構造化",
+"labelEn": "Structured"
+},
+{
+"label": "非構造化",
+"labelEn": "Unstructured"
+}
+],
+"labelEn": "Forms of data"
+},
+{
+"label": "分析の段階",
+"children": [
+{
+"label": "記述的",
+"note": "何が起きたか",
+"labelEn": "Descriptive",
+"noteEn": "What happened"
+},
+{
+"label": "診断的",
+"note": "なぜか",
+"labelEn": "Diagnostic",
+"noteEn": "Why"
+},
+{
+"label": "予測的",
+"note": "何が起こるか",
+"labelEn": "Predictive",
+"noteEn": "What will happen"
+},
+{
+"label": "処方的",
+"note": "何をすべきか",
+"labelEn": "Prescriptive",
+"noteEn": "What should be done"
+}
+],
+"labelEn": "Levels of analytics"
+},
+{
+"label": "技術",
+"children": [
+{
+"label": "AI",
+"note": "非構造化も扱う",
+"labelEn": "AI",
+"noteEn": "Handles unstructured data too"
+},
+{
+"label": "RPA",
+"note": "反復作業",
+"labelEn": "RPA",
+"noteEn": "Repetitive tasks"
+},
+{
+"label": "監査管理システム",
+"labelEn": "Audit management systems"
+}
+],
+"labelEn": "Technology"
+}
+],
+"labelEn": "Data and technology"
+},
+"d": "P2D2",
+"titleEn": "The structure of data analytics and technology"
+},
+{
+"title": "発見事項から結論までの要素",
+"tree": {
+"label": "分析と評価",
+"children": [
+{
+"label": "発見事項の要素",
+"children": [
+{
+"label": "規準",
+"note": "あるべき姿",
+"labelEn": "Criteria",
+"noteEn": "Desired state"
+},
+{
+"label": "状況",
+"note": "実際の姿",
+"labelEn": "Condition",
+"noteEn": "Actual state"
+},
+{
+"label": "原因",
+"labelEn": "Cause"
+},
+{
+"label": "影響",
+"note": "既発と潜在",
+"labelEn": "Effect",
+"noteEn": "Actual and potential"
+},
+{
+"label": "格付け",
+"labelEn": "Rating"
+}
+],
+"labelEn": "Elements of a finding"
+},
+{
+"label": "記録",
+"children": [
+{
+"label": "監査調書",
+"note": "再実施できる",
+"labelEn": "Workpapers",
+"noteEn": "Can be reperformed"
+},
+{
+"label": "索引番号と相互参照",
+"labelEn": "Index numbers and cross-references"
+}
+],
+"labelEn": "Records"
+},
+{
+"label": "結論",
+"children": [
+{
+"label": "有効性の判断",
+"labelEn": "Judgment on effectiveness"
+},
+{
+"label": "評定尺度",
+"labelEn": "Rating scale"
+},
+{
+"label": "有効な場合も明記",
+"labelEn": "State effective areas too"
+}
+],
+"labelEn": "Conclusions"
+}
+],
+"labelEn": "Analysis and evaluation"
+},
+"d": "P2D2",
+"titleEn": "Elements from findings to conclusions"
+},
+{
+"title": "監督と伝達の要点",
+"tree": {
+"label": "監督と伝達",
+"children": [
+{
+"label": "監督",
+"children": [
+{
+"label": "指導と確認",
+"labelEn": "Guidance and checking"
+},
+{
+"label": "調書の裏付け",
+"labelEn": "Workpaper support"
+},
+{
+"label": "委任しても部門長に責任",
+"labelEn": "CAE remains responsible if delegated"
+},
+{
+"label": "程度は習熟度と複雑性",
+"labelEn": "Extent: proficiency and complexity"
+}
+],
+"labelEn": "Supervision"
+},
+{
+"label": "業務中の伝達",
+"children": [
+{
+"label": "緊急の問題",
+"labelEn": "Urgent issues"
+},
+{
+"label": "範囲や時期の変更",
+"labelEn": "Changes to scope or timing"
+},
+{
+"label": "高リスクは早く口頭で",
+"labelEn": "High risks early and orally"
+}
+],
+"labelEn": "Communication during engagement"
+},
+{
+"label": "不一致",
+"children": [
+{
+"label": "相互理解を図る",
+"labelEn": "Seek mutual understanding"
+},
+{
+"label": "双方の立場を表明",
+"labelEn": "State both positions"
+}
+],
+"labelEn": "Disagreement"
+}
+],
+"labelEn": "Supervision and communication"
+},
+"d": "P2D3",
+"titleEn": "Key points of supervision and communication"
+},
+{
+"title": "内部監査の運営と資源管理",
+"tree": {
+"label": "部門の運営",
+"children": [
+{
+"label": "手法",
+"children": [
+{
+"label": "マニュアル",
+"labelEn": "Manual"
+},
+{
+"label": "監査管理ソフト",
+"labelEn": "Audit management software"
+},
+{
+"label": "変化に応じて更新",
+"labelEn": "Update as things change"
+}
+],
+"labelEn": "Methodologies"
+},
+{
+"label": "財務資源",
+"children": [
+{
+"label": "予算は取締役会承認",
+"labelEn": "Board approves the budget"
+},
+{
+"label": "予実の比較",
+"labelEn": "Budget-to-actual comparison"
+}
+],
+"labelEn": "Financial resources"
+},
+{
+"label": "人的資源",
+"children": [
+{
+"label": "採用と育成",
+"labelEn": "Recruiting and development"
+},
+{
+"label": "ローテーション",
+"labelEn": "Rotation"
+},
+{
+"label": "外部サービス提供者",
+"labelEn": "External service providers"
+}
+],
+"labelEn": "Human resources"
+},
+{
+"label": "技術資源",
+"children": [
+{
+"label": "定期的な評価",
+"labelEn": "Periodic evaluation"
+},
+{
+"label": "IT部門との協働",
+"labelEn": "Working with the IT function"
+}
+],
+"labelEn": "Technological resources"
+}
+],
+"labelEn": "Running the function"
+},
+"d": "P3D1",
+"titleEn": "Running and resourcing internal audit"
+},
+{
+"title": "戦略と取締役会への伝達",
+"tree": {
+"label": "部門長の仕事",
+"children": [
+{
+"label": "内部監査戦略",
+"children": [
+{
+"label": "ビジョン",
+"note": "3〜5年後の姿",
+"labelEn": "Vision",
+"noteEn": "Desired state in 3-5 years"
+},
+{
+"label": "戦略目標",
+"labelEn": "Strategic objectives"
+},
+{
+"label": "支援の取り組み",
+"labelEn": "Supporting initiatives"
+},
+{
+"label": "定期的なレビュー",
+"labelEn": "Periodic review"
+}
+],
+"labelEn": "Internal audit strategy"
+},
+{
+"label": "報告事項",
+"children": [
+{
+"label": "計画と予算",
+"labelEn": "Plan and budget"
+},
+{
+"label": "独立性の侵害",
+"labelEn": "Impairments of independence"
+},
+{
+"label": "品質プログラムの結果",
+"labelEn": "Quality program results"
+},
+{
+"label": "共通テーマ",
+"labelEn": "Common themes"
+}
+],
+"labelEn": "Matters to report"
+},
+{
+"label": "対話",
+"children": [
+{
+"label": "年1回以上は経営者抜き",
+"labelEn": "Without management at least yearly"
+},
+{
+"label": "委員長と四半期の電話",
+"labelEn": "Quarterly calls with the chair"
+}
+],
+"labelEn": "Dialogue"
+}
+],
+"labelEn": "The CAE's job"
+},
+"d": "P3D1",
+"titleEn": "Strategy and communication with the board"
+},
+{
+"title": "監査計画策定の流れ",
+"tree": {
+"label": "監査計画",
+"children": [
+{
+"label": "監査ユニバース",
+"children": [
+{
+"label": "事業部門",
+"labelEn": "Business units"
+},
+{
+"label": "プロセス",
+"labelEn": "Processes"
+},
+{
+"label": "プログラム",
+"labelEn": "Programs"
+},
+{
+"label": "システム",
+"labelEn": "Systems"
+}
+],
+"labelEn": "Audit universe"
+},
+{
+"label": "リスク評価",
+"children": [
+{
+"label": "年1回以上",
+"labelEn": "At least annually"
+},
+{
+"label": "取締役会と経営の意見",
+"labelEn": "Board and management input"
+}
+],
+"labelEn": "Risk assessment"
+},
+{
+"label": "計画に含むもの",
+"children": [
+{
+"label": "法定の業務",
+"labelEn": "Legally required engagements"
+},
+{
+"label": "高リスク領域",
+"labelEn": "High-risk areas"
+},
+{
+"label": "予備時間",
+"labelEn": "Contingency time"
+}
+],
+"labelEn": "What the plan includes"
+},
+{
+"label": "調整",
+"children": [
+{
+"label": "アシュアランス・マップ",
+"labelEn": "Assurance map"
+},
+{
+"label": "依拠の根拠を文書化",
+"labelEn": "Document the basis for reliance"
+}
+],
+"labelEn": "Coordination"
+}
+],
+"labelEn": "Audit plan"
+},
+"d": "P3D2",
+"titleEn": "The audit planning process"
+},
+{
+"title": "品質プログラムの構成",
+"tree": {
+"label": "品質プログラム",
+"children": [
+{
+"label": "内部評価",
+"children": [
+{
+"label": "継続的モニタリング",
+"labelEn": "Ongoing monitoring"
+},
+{
+"label": "定期的自己評価",
+"labelEn": "Periodic self-assessment"
+}
+],
+"labelEn": "Internal assessment"
+},
+{
+"label": "外部評価",
+"children": [
+{
+"label": "5年に1回以上",
+"labelEn": "At least once every five years"
+},
+{
+"label": "独立した評価者",
+"labelEn": "Independent assessor"
+},
+{
+"label": "CIA保持者が1人以上",
+"labelEn": "At least one CIA holder"
+}
+],
+"labelEn": "External assessment"
+},
+{
+"label": "報告",
+"children": [
+{
+"label": "内部は年1回以上",
+"labelEn": "Internal: at least annually"
+},
+{
+"label": "外部は完了時",
+"labelEn": "External: upon completion"
+}
+],
+"labelEn": "Reporting"
+},
+{
+"label": "業績測定",
+"children": [
+{
+"label": "定量と定性の目標値",
+"labelEn": "Quantitative and qualitative targets"
+},
+{
+"label": "指標の例",
+"note": "計画の完了率",
+"labelEn": "Example metrics",
+"noteEn": "Plan completion rate"
+}
+],
+"labelEn": "Performance measurement"
+}
+],
+"labelEn": "Quality program"
+},
+"d": "P3D3",
+"titleEn": "Composition of the quality program"
+},
+{
+"title": "効果的な伝達の特性と最終報告",
+"tree": {
+"label": "結果の伝達",
+"children": [
+{
+"label": "特性",
+"children": [
+{
+"label": "正確",
+"labelEn": "Accurate"
+},
+{
+"label": "客観的",
+"labelEn": "Objective"
+},
+{
+"label": "明確",
+"labelEn": "Clear"
+},
+{
+"label": "簡潔",
+"labelEn": "Concise"
+},
+{
+"label": "建設的",
+"labelEn": "Constructive"
+},
+{
+"label": "完全",
+"labelEn": "Complete"
+},
+{
+"label": "適時",
+"labelEn": "Timely"
+}
+],
+"labelEn": "Attributes"
+},
+{
+"label": "最終伝達の内容",
+"children": [
+{
+"label": "目標と範囲",
+"labelEn": "Objectives and scope"
+},
+{
+"label": "結論",
+"labelEn": "Conclusions"
+},
+{
+"label": "提言や行動計画",
+"labelEn": "Recommendations or action plans"
+},
+{
+"label": "責任者と完了予定日",
+"labelEn": "Owner and target completion date"
+}
+],
+"labelEn": "Final communication contents"
+}
+],
+"labelEn": "Communicating results"
+},
+"d": "P3D4",
+"titleEn": "Attributes of effective communication and the final report"
+},
+{
+"title": "提言から終了会議までの流れ",
+"tree": {
+"label": "結果をまとめる",
+"children": [
+{
+"label": "残余リスク",
+"children": [
+{
+"label": "影響と発生可能性",
+"labelEn": "Impact and likelihood"
+},
+{
+"label": "リスク許容度",
+"labelEn": "Risk tolerance"
+}
+],
+"labelEn": "Residual risk"
+},
+{
+"label": "措置の決め方",
+"children": [
+{
+"label": "提言を作る",
+"labelEn": "Make recommendations"
+},
+{
+"label": "経営に計画を求める",
+"labelEn": "Request plans from management"
+},
+{
+"label": "共同で合意する",
+"labelEn": "Agree jointly"
+}
+],
+"labelEn": "Deciding on actions"
+},
+{
+"label": "評価",
+"children": [
+{
+"label": "実現可能性",
+"labelEn": "Feasibility"
+},
+{
+"label": "費用便益",
+"labelEn": "Cost-benefit"
+}
+],
+"labelEn": "Evaluation"
+},
+{
+"label": "終了時の会議",
+"children": [
+{
+"label": "相違点の協議",
+"labelEn": "Discuss differences"
+},
+{
+"label": "担当と時期の確定",
+"labelEn": "Confirm owners and timing"
+}
+],
+"labelEn": "Exit conference"
+}
+],
+"labelEn": "Pulling together results"
+},
+"d": "P3D4",
+"titleEn": "From recommendations to the exit conference"
+},
+{
+"title": "行動計画の監視と上申",
+"tree": {
+"label": "実施状況の確認",
+"children": [
+{
+"label": "追跡",
+"children": [
+{
+"label": "進捗の照会",
+"labelEn": "Progress inquiries"
+},
+{
+"label": "リスク・ベースの再評価",
+"labelEn": "Risk-based reassessment"
+},
+{
+"label": "追跡システム",
+"labelEn": "Tracking system"
+}
+],
+"labelEn": "Tracking"
+},
+{
+"label": "遅延のとき",
+"children": [
+{
+"label": "経営の説明を文書化",
+"labelEn": "Document management's explanation"
+},
+{
+"label": "部門長と協議",
+"labelEn": "Discuss with the CAE"
+}
+],
+"labelEn": "When delayed"
+},
+{
+"label": "リスク受容",
+"children": [
+{
+"label": "担当管理者と協議",
+"labelEn": "Discuss with responsible manager"
+},
+{
+"label": "経営管理者と協議",
+"labelEn": "Discuss with senior management"
+},
+{
+"label": "取締役会へ上申",
+"labelEn": "Escalate to the board"
+},
+{
+"label": "解決は部門長の責任でない",
+"labelEn": "CAE not responsible for resolving"
+}
+],
+"labelEn": "Risk acceptance"
+}
+],
+"labelEn": "Checking implementation"
+},
+"d": "P3D4",
+"titleEn": "Monitoring and escalating action plans"
+}
+],
+"cases": [
+{
+"id": "cia-1",
+"title": {
+"ja": "ケース：兼務明けの内部監査部門と購買・出納の監査",
+"en": "Case: Internal audit after a dual role, and an audit of purchasing and cash disbursement"
+},
+"body": {
+"ja": [
+"物流会社のA社では、取締役会が内部監査基本規程を承認し、内部監査部門長（CAE）は職能上は取締役会に、管理上は社長に報告している。CAEは前任のコンプライアンス部長の退職を受け、2025年4月から2026年3月まで同部の責任者を一時的に兼務した。兼務は2026年3月末で終了し、後任の部長が着任している。取締役会は監査委員会を設けて内部監査の監督に当たらせており、基本規程は内部監査部門に記録、人員、システムへの制限のないアクセスを認めている。",
+"2026年10月現在、内部監査部門は年度の監査計画に基づき、コンプライアンス体制のアシュアランス業務と、購買プロセスのアシュアランス業務を同じ時期に始める予定である。部門の監査人はX、Y、Zの3人で、経歴は表のとおりである。過去に担当した仕事を理由に外される者がいても、日程は延ばさない方針である。CAEは着手前に各監査人の経歴と利害関係を確認し、割り当てを決めて作業プログラムに記載することにしている。",
+"購買の予備調査でデータを確認したところ、通常は数日で解消する出納の照合調整項目が何件も数か月残り、一部は日付と摘要が空欄だった。出納担当者は説明の依頼に応じていない。内部監査部門には不正調査の専門的な経験を持つ者はいないが、法務部を通じて外部の専門家を利用できる。出納担当者は3年間交代がなく、入出金の記録と銀行残高との照合を1人で行っている。",
+"さらに、担当役員は予備調査の内容を聞くと、調整項目には触れないようCAEに求め、出納システムの閲覧権限の付与も見送ると通告した。役員は「取締役会に余計な心配をかける必要はない」と述べている。次回の監査委員会は3週間後だが、委員長とは随時連絡が取れる。"
+],
+"en": [
+"At Company A, a logistics company, the board has approved the internal audit charter, and the chief audit executive (CAE) reports functionally to the board and administratively to the president. Following the retirement of the previous compliance manager, the CAE temporarily served as head of that department from April 2025 to March 2026. The dual role ended at the end of March 2026, and a successor manager has taken office. The board has established an audit committee to oversee internal audit, and the charter grants the internal audit function unrestricted access to records, personnel, and systems.",
+"As of October 2026, the internal audit function plans, under the annual audit plan, to begin an assurance engagement on the compliance framework and an assurance engagement on the purchasing process at the same time. The function has three auditors, X, Y, and Z, whose backgrounds are shown in the table. Even if someone is excluded because of past work, the policy is not to extend the schedule. Before starting, the CAE intends to check each auditor's background and interests, decide the assignments, and record them in the work program.",
+"A review of data during the preliminary survey of purchasing showed that several reconciling items in cash disbursement that normally clear within a few days had remained for months, and some had blank dates and descriptions. The cashier has not responded to requests for an explanation. No one in the internal audit function has specialized experience in fraud investigation, but outside specialists are available through the legal department. The cashier has not been rotated for three years and alone records receipts and disbursements and reconciles them with bank balances.",
+"Furthermore, when the responsible executive heard the results of the preliminary survey, the executive asked the CAE not to touch on the reconciling items and announced that view access to the cash disbursement system would not be granted either. The executive said, \"There is no need to cause the board unnecessary concern.\" The next audit committee meeting is in three weeks, but the chair can be contacted at any time."
+]
+},
+"tables": [
+{
+"title": {
+"ja": "監査人の経歴（2026年10月時点）",
+"en": "Auditors' backgrounds (as of October 2026)"
+},
+"headers": {
+"ja": [
+"監査人",
+"直近の経歴",
+"現在の利害関係"
+],
+"en": [
+"Auditor",
+"Recent background",
+"Current interests"
+]
+},
+"rows": {
+"ja": [
+[
+"X",
+"8か月前まで購買課長として発注の承認を担当",
+"なし"
+],
+[
+"Y",
+"6か月前に経費精算システムの設計へ助言を提供（購買には関与なし）",
+"なし"
+],
+[
+"Z",
+"3年前から内部監査に所属",
+"配偶者がコンプライアンス部の課長"
+]
+],
+"en": [
+[
+"X",
+"Approved purchase orders as purchasing section manager until eight months ago",
+"None"
+],
+[
+"Y",
+"Advised on the design of an expense reimbursement system six months ago (not involved in purchasing)",
+"None"
+],
+[
+"Z",
+"In internal audit since three years ago",
+"Spouse is a section manager in compliance"
+]
+]
+}
+}
+],
+"questions": [
+{
+"n": 1,
+"q": {
+"ja": "コンプライアンス体制のアシュアランスの実施方法として、最も適切なものはどれか。",
+"en": "Which is the most appropriate way to provide assurance over the compliance framework?"
+},
+"options": [
+{
+"label": {
+"ja": "CAEの兼務は終了しているため、経歴上の利害がないYを担当に充てて実施する",
+"en": "The CAE's dual role has ended, so assign Y, who has no conflicting background, to perform it"
+},
+"exp": {
+"ja": "兼務した領域のアシュアランスは、担当期間中とその後12か月間、独立した第三者が提供する必要がある。2026年3月の終了から12か月は経過していない。",
+"en": "Assurance over an area covered by the dual role must be provided by an independent third party during the assignment and for 12 months afterward. Twelve months have not passed since it ended in March 2026."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "独立した第三者にアシュアランスを提供してもらい、CAEは関与しない",
+"en": "Have an independent third party provide the assurance, without involvement by the CAE"
+},
+"exp": {
+"ja": "部門長が内部監査以外の役割を一時的に担った領域は、担当期間中とその後12か月間、独立した第三者が保証する。2027年3月まではこの扱いになる。",
+"en": "An area in which the chief audit executive temporarily held a role outside internal auditing is assured by an independent third party during the assignment and for 12 months afterward. This applies until March 2027."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "後任の部長が自己評価を行い、その結果を内部監査の結論とする",
+"en": "The successor manager performs a self-assessment, and its results become internal audit's conclusion"
+},
+"exp": {
+"ja": "後任の部長による自己評価は対象領域の当事者の評価であり、独立した客観的なアシュアランスにはならない。",
+"en": "A self-assessment by the successor manager is an evaluation by a party to the area and does not constitute independent and objective assurance."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経歴上の利害がないXが担当し、CAEが結論を最終的に承認する",
+"en": "X, who has no conflicting background, performs it, and the CAE gives final approval to the conclusion"
+},
+"exp": {
+"ja": "CAEが監督と承認を行う限り、自ら責任者を務めた領域を内部監査部門が保証する形は変わらず、独立した第三者による提供という条件を満たさない。",
+"en": "As long as the CAE supervises and approves, the internal audit function is still assuring an area the CAE headed, which does not meet the condition of provision by an independent third party."
+},
+"ok": false
+}
+]
+},
+{
+"n": 2,
+"q": {
+"ja": "購買プロセスのアシュアランス業務の担当として、最も適切なものはどれか。",
+"en": "Who is the most appropriate to take charge of the assurance engagement on the purchasing process?"
+},
+"options": [
+{
+"label": {
+"ja": "購買の実務に詳しいXを責任者とし、Yが調書をレビューする",
+"en": "Make X, who knows purchasing practice well, the lead, and have Y review the workpapers"
+},
+"exp": {
+"ja": "Xは8か月前まで購買の責任を持っていた。過去12か月以内に担当した活動のアシュアランスは、客観性が損なわれていると推定される。",
+"en": "X was responsible for purchasing until eight months ago. Objectivity is presumed to be impaired in assurance over an activity handled within the past 12 months."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "Xを担当とし、過去の経歴を最終報告書に記載して利用者に知らせる",
+"en": "Assign X and state X's past background in the final report to inform users"
+},
+"exp": {
+"ja": "経歴の開示だけでは推定される侵害は解消しない。担当者の交代などの管理策をとれる状況である。",
+"en": "Disclosing the background alone does not remove the presumed impairment. Safeguards such as changing the auditor are available in this situation."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経費精算に助言したYは全業務から外し、Xに購買を任せる",
+"en": "Exclude Y, who advised on expense reimbursement, from all work, and leave purchasing to X"
+},
+"exp": {
+"ja": "Yの助言は経費精算が対象で購買には関与していない。侵害が推定されるのはXの方である。",
+"en": "Y's advice concerned expense reimbursement and did not involve purchasing. It is X whose objectivity is presumed impaired."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "購買に責任を持たなかったYに割り当て、客観性を確認する",
+"en": "Assign Y, who had no responsibility for purchasing, and confirm objectivity"
+},
+"exp": {
+"ja": "Yは購買の責任を担っておらず、助言の対象も別の仕組みである。割り当て時に客観性を確認するのが妥当である。",
+"en": "Y held no responsibility for purchasing, and the advice concerned a different system. Confirming objectivity at the time of assignment is appropriate."
+},
+"ok": true
+}
+]
+},
+{
+"n": 3,
+"q": {
+"ja": "照合の調整項目について、内部監査部門がとるべき対応はどれか。",
+"en": "How should the internal audit function respond to the reconciling items?"
+},
+"options": [
+{
+"label": {
+"ja": "危険信号として評価し、調査が必要と判断すれば専門家の支援を得る",
+"en": "Evaluate them as red flags and, if an investigation is judged necessary, obtain specialist support"
+},
+"exp": {
+"ja": "長く残る調整項目、空欄の日付や摘要、説明への不対応は危険信号である。内部監査は兆候を評価し、調査は経験のある専門家が行う。",
+"en": "Long-outstanding reconciling items, blank dates and descriptions, and failure to respond to requests are red flags. Internal audit evaluates the indicators, and experienced specialists investigate."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "監査人が出納担当者を単独で尋問し、不正の有無を自分たちで確定させる",
+"en": "Auditors interrogate the cashier on their own and determine for themselves whether fraud occurred"
+},
+"exp": {
+"ja": "特定の経験と専門性がなければ不正を調査すべきではない。部門内に経験者がいないので、この進め方は不適切である。",
+"en": "Fraud should not be investigated without specific experience and expertise. No one in the function has that experience, so this approach is inappropriate."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "不正の防止は経営の責任なので、監査の範囲から照合を外して先へ進む",
+"en": "Preventing fraud is management's responsibility, so drop reconciliation from the audit scope and move on"
+},
+"exp": {
+"ja": "防止の責任が経営にあっても、内部監査は個別業務で不正リスクを考慮し、重大性を評価しなければならない。",
+"en": "Even though responsibility for prevention lies with management, internal audit must consider fraud risk in engagements and assess its significance."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "過去に不正が見つかっていないことを理由に、通常の誤りとして扱う",
+"en": "Treat them as ordinary errors on the grounds that no fraud has been found in the past"
+},
+"exp": {
+"ja": "過去に発見されていないことは、起こり得ないことを意味しない。危険信号を根拠なく誤りと決めることはできない。",
+"en": "That nothing has been found in the past does not mean it cannot happen. Red flags cannot be judged to be errors without grounds."
+},
+"ok": false
+}
+]
+},
+{
+"n": 4,
+"q": {
+"ja": "担当役員の求めに対するCAEの対応として、最も適切なものはどれか。",
+"en": "Which is the most appropriate response by the CAE to the responsible executive's request?"
+},
+"options": [
+{
+"label": {
+"ja": "次回の監査委員会では触れず、閲覧権限が得られる範囲で監査を続ける",
+"en": "Not mention it at the next audit committee and continue the audit within the access that can be obtained"
+},
+"exp": {
+"ja": "発見事項の隠蔽を迫り、アクセスを制限しようとする行為は独立性を損なう状況であり、黙って従うべきではない。",
+"en": "Pressing to conceal findings and trying to restrict access are situations that impair independence and should not be silently obeyed."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "役員は経営管理者なので指示に従い、年次の独立性確認でも触れずに済ませる",
+"en": "Follow the instruction since the executive is senior management, and omit it from the annual independence confirmation"
+},
+"exp": {
+"ja": "管理上の報告は職能上の報告に代わらない。独立性を損なう可能性のある事案は取締役会に伝える必要がある。",
+"en": "Administrative reporting does not replace functional reporting. A matter that may impair independence needs to be communicated to the board."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "監査委員長に事実を速やかに伝え、アクセス制限と圧力への対応を求める",
+"en": "Promptly inform the audit committee chair of the facts and seek action on the access restriction and pressure"
+},
+"exp": {
+"ja": "CAEは取締役会に直接の報告関係を持つ。隠蔽の要求とアクセス制限は、独立性を損なう事案として取締役会に伝えるべきである。",
+"en": "The CAE has a direct reporting relationship with the board. The demand for concealment and the access restriction should be communicated to the board as matters impairing independence."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "権限の付与を待つため業務を無期限に停止し、理由は記録に残さない",
+"en": "Suspend the engagement indefinitely to wait for access to be granted, and keep no record of the reason"
+},
+"exp": {
+"ja": "停止して記録も残さなければ、範囲の制約も圧力も取締役会に伝わらず、監督の機会が失われる。",
+"en": "If the engagement is suspended with no record, neither the scope limitation nor the pressure reaches the board, and the opportunity for oversight is lost."
+},
+"ok": false
+}
+]
+}
+]
+},
+{
+"id": "cia-2",
+"title": {
+"ja": "ケース：買掛金プロセスの監査における計画と証拠",
+"en": "Case: Planning and evidence in an audit of the accounts payable process"
+},
+"body": {
+"ja": [
+"製造業のB社の内部監査部門は、買掛金プロセスのアシュアランス業務を進めている。業務の目標は、支払が承認された取引に対してのみ行われるかを評価することである。経営管理者が承認した支払規程は、支払の前に発注書、検収記録、請求書の3点を照合し、不一致の場合は購買部長の承認を得ることを求めている。この規程は業務の目標に照らして適切である。内部監査部門は対象活動の管理者にもこの規準を伝え、合意した内容を文書化している。",
+"当初の計画はサイバーセキュリティを対象にしていなかった。しかしウォークスルーを行うと、現場の担当者が購買依頼を社外からもアクセスできるウェブ画面で送信しており、利用者IDを複数人で共有していることが分かった。部門内にはサイバーセキュリティの専門知識を持つ監査人がいない。画面の利用状況の記録も定期的には確認されておらず、退職者の利用者IDが残っている可能性がある。",
+"経理部は「監査に必要なデータは当部で抽出して整えた表を渡す」と申し出ている。支払データは会計システムに保存され、内部監査部門が読み取り専用の権限を申請すれば直接接続できる。対象期間の支払は約4万件で、データ分析ソフトは利用可能である。過去の監査では経理部が作成した一覧を使っていたが、抽出の条件は記録されておらず、一覧に含まれない支払があったかを確かめられなかった。",
+"分析とテストの結果は表のとおりである。経理部長は、照合できない支払が生じたのは期末の繁忙が理由だと説明した。追加の聞き取りでは、会計システムは不一致があっても支払を実行できる設定で、例外を確認する担当も定められていなかった。監査チームは発見事項をまとめる段階に入っている。部門の手法では、発見事項ごとに規準、状況、原因、影響を記載し、重大性を格付けすることになっている。"
+],
+"en": [
+"The internal audit function of Company B, a manufacturer, is conducting an assurance engagement on the accounts payable process. The engagement objective is to evaluate whether payments are made only for approved transactions. The payment policy approved by senior management requires three-way matching of the purchase order, receiving record, and invoice before payment, and approval by the purchasing manager when they do not match. This policy is adequate in light of the engagement objective. The internal audit function has also communicated this criterion to the manager of the activity under review and documented the agreement.",
+"The original plan did not cover cybersecurity. However, a walkthrough revealed that operating staff submit purchase requests through a web screen that is also accessible from outside the company, and that several people share user IDs. No auditor in the function has cybersecurity expertise. Usage logs for the screen are not reviewed regularly either, and user IDs of former employees may remain.",
+"The accounting department has offered, \"We will extract the data needed for the audit and hand you a prepared table.\" Payment data are stored in the accounting system, and the internal audit function can connect directly if it applies for read-only access. There were about 40,000 payments in the period, and data analytics software is available. Past audits used lists prepared by the accounting department, but the extraction criteria were not recorded, and it could not be confirmed whether there were payments missing from the lists.",
+"The results of the analysis and testing are shown in the table. The accounting manager explained that the unmatched payments occurred because of the busy period at the end of the term. Additional interviews showed that the accounting system was set to allow payment even when there was a mismatch, and that no one had been designated to check exceptions. The audit team is now at the stage of compiling findings. Under the function's methodology, each finding states the criteria, condition, cause, and effect and is rated for significance."
+]
+},
+"tables": [
+{
+"title": {
+"ja": "支払テストの主な結果（対象期間の全件分析）",
+"en": "Main results of payment testing (analysis of all items in the period)"
+},
+"headers": {
+"ja": [
+"項目",
+"結果"
+],
+"en": [
+"Item",
+"Result"
+]
+},
+"rows": {
+"ja": [
+[
+"支払件数",
+"40,212件"
+],
+[
+"3点照合なしで支払われた件数",
+"1,140件"
+],
+[
+"上記のうち購買部長の承認がある件数",
+"85件"
+],
+[
+"同一請求書の二重払い",
+"7件"
+]
+],
+"en": [
+[
+"Number of payments",
+"40,212"
+],
+[
+"Payments made without three-way matching",
+"1,140"
+],
+[
+"Of the above, those with the purchasing manager's approval",
+"85"
+],
+[
+"Duplicate payments of the same invoice",
+"7"
+]
+]
+}
+}
+],
+"questions": [
+{
+"n": 1,
+"q": {
+"ja": "支払データの入手方法として、最も適切なものはどれか。",
+"en": "Which is the most appropriate way to obtain the payment data?"
+},
+"options": [
+{
+"label": {
+"ja": "経理部が抽出して整えた表を受け取り、件数の合計だけを確認する",
+"en": "Receive the table extracted and prepared by accounting, and check only the total number of items"
+},
+"exp": {
+"ja": "対象部門が整えた情報は監査人に届く前に選別され得る。合計の確認だけでは信頼性を十分に確かめられない。",
+"en": "Information prepared by the department under review may be filtered before it reaches the auditor. Checking totals alone does not adequately verify reliability."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "会計システムに読み取り専用で接続し、支払データを直接取得して分析する",
+"en": "Connect to the accounting system with read-only access and obtain and analyze the payment data directly"
+},
+"exp": {
+"ja": "データ源に直接接続すれば情報が事前に選別されず独立性が高まる。権限は読み取り専用とし、全件分析も可能になる。",
+"en": "Connecting directly to the data source means the information is not filtered in advance, which increases independence. Access is read-only, and all items can also be analyzed."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "会計システムの管理者権限を取得し、誤った支払データは修正して分析する",
+"en": "Obtain administrator rights to the accounting system and correct erroneous payment data before analysis"
+},
+"exp": {
+"ja": "監査人の権限は読み取り専用とすべきである。データを修正すれば証拠の信頼性を損ない、経営の役割にも踏み込む。",
+"en": "Auditors' access should be read-only. Modifying data undermines the reliability of evidence and also intrudes on management's role."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経理担当者への聞き取りの内容を主な証拠とし、支払データの分析は省略する",
+"en": "Use interviews with accounting staff as the main evidence and skip analysis of the payment data"
+},
+"exp": {
+"ja": "聞き取りだけでは件数や二重払いを裏付けられない。分析ソフトで母集団全体を検査できる状況にある。",
+"en": "Interviews alone cannot substantiate counts or duplicate payments. The analytics software makes it possible to examine the entire population."
+},
+"ok": false
+}
+]
+},
+{
+"n": 2,
+"q": {
+"ja": "ウォークスルーで分かった事項への対応として、最も適切なものはどれか。",
+"en": "Which is the most appropriate response to the matters found in the walkthrough?"
+},
+"options": [
+{
+"label": {
+"ja": "当初の範囲にないため扱わず、次年度の監査計画で初めて検討する",
+"en": "Do not address them since they are outside the original scope; first consider them in next year's audit plan"
+},
+"exp": {
+"ja": "サイバーに焦点のない買掛金の監査でも、業務中に関連リスクを特定すれば、トピック別要求事項の適用を検討しなければならない。",
+"en": "Even in an accounts payable audit not focused on cyber, if a related risk is identified during the work, the applicability of the Topical Requirement must be considered."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "専門知識がないため適用対象外と扱い、判断の記録は残さない",
+"en": "Treat it as not applicable for lack of expertise, and keep no record of the judgment"
+},
+"exp": {
+"ja": "能力がなくてもリスク評価と適用可否の判断の責任は免除されない。除外する場合は根拠の文書化も必要である。",
+"en": "Lack of competence does not excuse responsibility for risk assessment and determining applicability. Exclusions also require the rationale to be documented."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "監査人がウェブ画面の設定を自ら変更し、利用者IDの共有をすぐに解消する",
+"en": "Auditors change the web screen settings themselves and immediately end the sharing of user IDs"
+},
+"exp": {
+"ja": "設定の変更は経営の責任であり、内部監査が行うと客観性を損なう。監査の役割は評価と伝達である。",
+"en": "Changing settings is management's responsibility, and internal audit doing so would impair objectivity. Audit's role is to evaluate and communicate."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "サイバーの要求事項の適用を検討して記録し、必要な専門知識を確保する",
+"en": "Consider and record whether the cyber requirement applies, and secure the necessary expertise"
+},
+"exp": {
+"ja": "業務中に特定したリスクとして適用可否を評価し、証拠を保持する。能力の不足は研修や外部委託などで補う。",
+"en": "Assess applicability as a risk identified during the engagement and retain evidence. Make up for the competency shortfall through training, outsourcing, and so on."
+},
+"ok": true
+}
+]
+},
+{
+"n": 3,
+"q": {
+"ja": "照合なしの支払に関する発見事項で、根本原因の記述として最も適切なものはどれか。",
+"en": "In the finding on unmatched payments, which is the most appropriate statement of the root cause?"
+},
+"options": [
+{
+"label": {
+"ja": "不一致でも支払を実行できる設定で、例外を確認する担当もいない",
+"en": "The setting allows payment despite a mismatch, and no one is assigned to check exceptions"
+},
+"exp": {
+"ja": "差異が生じる理由はコントロールの不備にある。システムが止めず、例外を見る担当もいないことが原因に当たる。",
+"en": "The reason the difference arises lies in control deficiencies. That the system does not stop it and no one looks at exceptions is the cause."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "購買部長の承認なしに、3点照合のない支払が1,000件以上行われた",
+"en": "More than 1,000 payments without three-way matching were made without the purchasing manager's approval"
+},
+"exp": {
+"ja": "これは規準と比べた実際の状況を述べたもので、なぜ差異が生じたかは説明していない。",
+"en": "This describes the actual condition compared with the criteria and does not explain why the difference arose."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "二重払いなどの誤った支払により、会社の資金が失われるおそれがある",
+"en": "The company's funds may be lost through erroneous payments such as duplicate payments"
+},
+"exp": {
+"ja": "これは現状が規準と一致しないことで生じる影響であり、原因ではない。",
+"en": "This is the effect arising because the condition does not match the criteria, not the cause."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "支払規程が3点照合と不一致時の購買部長の承認を求めている",
+"en": "The payment policy requires three-way matching and the purchasing manager's approval for mismatches"
+},
+"exp": {
+"ja": "これはあるべき姿を示す規準である。差異が生じた理由ではない。",
+"en": "This is the criterion showing the desired state. It is not the reason the difference arose."
+},
+"ok": false
+}
+]
+},
+{
+"n": 4,
+"q": {
+"ja": "このテスト結果を受けた監査チームの対応として、最も適切なものはどれか。",
+"en": "Which is the most appropriate response by the audit team to these test results?"
+},
+"options": [
+{
+"label": {
+"ja": "例外のうち85件には承認があるので、支払プロセスの全体は有効と結論づける",
+"en": "Conclude that the payment process is effective overall because 85 of the exceptions have approval"
+},
+"exp": {
+"ja": "承認があるのは一部にすぎず、残る例外は規程に反する。二重払いも生じており、有効とは言えない。",
+"en": "Only some have approval, and the remaining exceptions violate the policy. Duplicate payments have also occurred, so it cannot be called effective."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経理部長の繁忙という説明を原因として受け入れ、評価を終える",
+"en": "Accept the accounting manager's busy-period explanation as the cause and finish the evaluation"
+},
+"exp": {
+"ja": "なぜ差異があるかを繰り返し問う必要がある。聞き取りで設定と担当の不備が判明しており、繁忙は根本原因と言えない。",
+"en": "It is necessary to ask repeatedly why the difference exists. Interviews revealed deficiencies in settings and assignment, so the busy period cannot be called the root cause."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "差異の重大性を評価し、経営と協議して原因に対処する措置を求める",
+"en": "Assess the significance of the difference, discuss with management, and seek actions that address the cause"
+},
+"exp": {
+"ja": "発見事項は発生可能性と影響で重大性を評価する。措置は根本原因への対処を目的とし、実施の責任は経営にある。",
+"en": "A finding's significance is assessed by likelihood and impact. Actions aim to address the root cause, and responsibility for implementation lies with management."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "監査チームが例外の確認を毎月引き受け、発見事項から除外する",
+"en": "The audit team takes over the monthly check of exceptions and removes it from the findings"
+},
+"exp": {
+"ja": "日常の例外確認は第1ラインの仕事である。引き受ければ自己レビューの脅威が生じ、差異の記録も必要である。",
+"en": "Routine exception checking is first-line work. Taking it on creates a self-review threat, and the difference still needs to be recorded."
+},
+"ok": false
+}
+]
+}
+]
+},
+{
+"id": "cia-3",
+"title": {
+"ja": "ケース：監査計画の制約、品質評価、リスク受容",
+"en": "Case: Audit plan constraints, quality assessment, and risk acceptance"
+},
+"body": {
+"ja": [
+"小売業のC社の内部監査部門長（CAE）は、次年度の内部監査計画を取りまとめている。リスク評価では、顧客情報の管理と主要な第三者の物流委託先が高リスクと判定された。ところが監査人2人が退職し、予算の範囲では物流委託先のアシュアランス業務を実施できない見込みである。経営管理者は、代わりに自分たちが希望する助言業務を優先してほしいと述べている。前回の計画は取締役会の承認を受けており、今回の案には業務の一覧と選んだ理由、予備時間の割合を示す予定である。",
+"同部門が直近に外部品質評価を受けたのは6年前である。その後は毎年の定期的自己評価のみを行ってきた。今年度、CAEは外部の評価を受けることにし、表1の3案を比べている。C社にはグループの持株会社があり、そこにも内部監査部がある。取締役の一人は、毎年の自己評価を続けていれば外部の評価は費用の無駄ではないかと疑問を示している。",
+"前年度の監査では、顧客情報へのアクセス権の棚卸しが行われていないことを高い重大性の発見事項とし、経営は期限つきの行動計画を示した。現在の状況は表2のとおりである。担当の管理者は「他の施策を優先するので、当面このままでよい」と述べ、CAEはこの状態がC社のリスク許容度を超えると考えている。CAEはまだ管理者本人と詳しく話し合っておらず、追跡の一覧ではこの計画は期限超過と表示されている。",
+"CAEは監査委員会に対し、計画、品質評価、未完了の行動計画をまとめて報告する予定である。監査委員会は取締役会の一部として内部監査を監督しており、CAEは経営管理者抜きの会合を持つこともできる。報告では、各事項の根拠と影響を示し、委員会に判断や承認を求める点を区別して伝える方針である。"
+],
+"en": [
+"The chief audit executive (CAE) of Company C, a retailer, is compiling next year's internal audit plan. The risk assessment rated customer information management and a key third-party logistics provider as high risk. However, two auditors have left, and the assurance engagement on the logistics provider is unlikely to be performed within the budget. Senior management says it wants priority given instead to advisory engagements that it would like. The previous plan was approved by the board, and the current draft will show the list of engagements, the reasons for selecting them, and the share of contingency time.",
+"The function last had an external quality assessment six years ago. Since then it has performed only annual periodic self-assessments. This year the CAE decided to undergo an external assessment and is comparing the three options in Table 1. Company C has a group holding company, which also has an internal audit department. One director has questioned whether an external assessment is a waste of money if annual self-assessments continue.",
+"The previous year's audit reported as a high-significance finding that access rights to customer information had not been reviewed, and management presented an action plan with a deadline. The current status is shown in Table 2. The responsible manager says, \"Other initiatives take priority, so we will leave it as it is for now,\" and the CAE believes this situation exceeds Company C's risk tolerance. The CAE has not yet discussed it in detail with the manager, and the tracking list shows this plan as overdue.",
+"The CAE plans to report the audit plan, quality assessment, and open action plan together to the audit committee. The audit committee oversees internal audit as part of the board, and the CAE can also hold meetings with it without senior management. The CAE intends to show the basis and impact of each matter in the report and to distinguish clearly the points on which the committee's judgment or approval is sought."
+]
+},
+"tables": [
+{
+"title": {
+"ja": "表1　外部品質評価の候補",
+"en": "Table 1: Candidates for the external quality assessment"
+},
+"headers": {
+"ja": [
+"案",
+"評価者の構成",
+"特徴"
+],
+"en": [
+"Option",
+"Assessor composition",
+"Features"
+]
+},
+"rows": {
+"ja": [
+[
+"案1",
+"持株会社の内部監査部の3人（全員CIA）",
+"費用が最も低い"
+],
+[
+"案2",
+"独立した外部の2人（CIA資格者なし）",
+"小売業に詳しい"
+],
+[
+"案3",
+"独立した外部の2人（うち1人は有効なCIA）",
+"自己評価の独立検証にも対応"
+]
+],
+"en": [
+[
+"Option 1",
+"Three people from the holding company's internal audit department (all CIAs)",
+"Lowest cost"
+],
+[
+"Option 2",
+"Two independent external assessors (no CIA holders)",
+"Well versed in retail"
+],
+[
+"Option 3",
+"Two independent external assessors (one with an active CIA)",
+"Also offers independent validation of self-assessments"
+]
+]
+}
+},
+{
+"title": {
+"ja": "表2　前年度の行動計画",
+"en": "Table 2: Previous year's action plan"
+},
+"headers": {
+"ja": [
+"項目",
+"内容"
+],
+"en": [
+"Item",
+"Details"
+]
+},
+"rows": {
+"ja": [
+[
+"重大性",
+"高"
+],
+[
+"完了期限",
+"4か月前に経過"
+],
+[
+"進捗",
+"棚卸しは未着手"
+],
+[
+"管理者の意向",
+"当面は対応しない"
+]
+],
+"en": [
+[
+"Significance",
+"High"
+],
+[
+"Completion deadline",
+"Passed four months ago"
+],
+[
+"Progress",
+"Access review not started"
+],
+[
+"Manager's intention",
+"No action for now"
+]
+]
+}
+}
+],
+"questions": [
+{
+"n": 1,
+"q": {
+"ja": "次年度の監査計画の扱いとして、最も適切なものはどれか。",
+"en": "Which is the most appropriate way to handle next year's audit plan?"
+},
+"options": [
+{
+"label": {
+"ja": "物流委託先を計画から黙って外し、実施できる業務だけを承認にかける",
+"en": "Quietly remove the logistics provider from the plan and submit only feasible engagements for approval"
+},
+"exp": {
+"ja": "高リスク領域にアシュアランスを計画しない根拠と資源制約の影響は、適時に伝えなければならない。",
+"en": "The rationale for not planning assurance over a high-risk area and the impact of resource constraints must be communicated in a timely manner."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経営が希望する助言業務を優先し、リスク評価の順位を書き換える",
+"en": "Give priority to the advisory engagements management wants and rewrite the risk assessment rankings"
+},
+"exp": {
+"ja": "監査計画は文書化したリスク評価に基づく。経営の意見は反映するが、評価結果を要望に合わせて変えるものではない。",
+"en": "The audit plan is based on a documented risk assessment. Management's input is reflected, but assessment results are not changed to suit requests."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "実施できない理由と影響を示し、取締役会と経営管理者と協議する",
+"en": "Show the reasons and impact of what cannot be done, and discuss with the board and senior management"
+},
+"exp": {
+"ja": "資源の制約と相反する要望を適時に伝えて協議する。計画は取締役会の承認が必要で、追加資源の判断材料にもなる。",
+"en": "Communicate and discuss the resource constraints and conflicting requests in a timely manner. The plan requires board approval, and this also informs decisions on additional resources."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "CAEの判断で計画を確定し、年度末の報告で未実施を初めて伝える",
+"en": "The CAE finalizes the plan alone and first reports the omission in the year-end report"
+},
+"exp": {
+"ja": "計画と重要な変更は取締役会の承認を要する。年度末の事後報告では監督の機会がない。",
+"en": "The plan and significant changes require board approval. An after-the-fact report at year-end gives no opportunity for oversight."
+},
+"ok": false
+}
+]
+},
+{
+"n": 2,
+"q": {
+"ja": "外部品質評価の選び方として、最も適切なものはどれか。",
+"en": "Which is the most appropriate way to select the external quality assessment?"
+},
+"options": [
+{
+"label": {
+"ja": "持株会社の監査部は全員がCIAなので、案1を独立した評価とする",
+"en": "Treat Option 1 as an independent assessment since all in the holding company's audit department are CIAs"
+},
+"exp": {
+"ja": "別の部門や関係会社の者は独立した外部評価者とみなされない。資格があっても独立性の条件を満たさない。",
+"en": "People from another department or an affiliated company are not considered independent external assessors. Holding the credential does not satisfy the independence condition."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "独立性と資格の条件を満たす案3を選び、完了時に結果を報告する",
+"en": "Choose Option 3, which meets the independence and qualification conditions, and report results on completion"
+},
+"exp": {
+"ja": "評価者は適格で独立し、少なくとも1名が有効なCIAを持つ必要がある。結果は完了時に取締役会と経営管理者へ報告する。",
+"en": "Assessors must be qualified and independent, and at least one must hold an active CIA. Results are reported to the board and senior management on completion."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "業界知識を重視して案2を選び、資格の条件は次回から満たす",
+"en": "Choose Option 2 for its industry knowledge and meet the qualification condition from next time"
+},
+"exp": {
+"ja": "少なくとも1名の有効なCIA資格は評価者チームを選ぶ際の条件であり、後回しにはできない。",
+"en": "At least one active CIA credential is a condition when selecting the assessment team and cannot be deferred."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "毎年の自己評価が5年分あるので、外部評価は見送って報告する",
+"en": "Since there are five years of annual self-assessments, skip the external assessment and report that"
+},
+"exp": {
+"ja": "外部品質評価は少なくとも5年に1回必要である。自己評価で満たすには独立した検証を伴わなければならない。",
+"en": "An external quality assessment is required at least once every five years. To meet it with a self-assessment, independent validation must accompany it."
+},
+"ok": false
+}
+]
+},
+{
+"n": 3,
+"q": {
+"ja": "未完了の行動計画について、CAEがまず行うべきことはどれか。",
+"en": "What should the CAE do first about the open action plan?"
+},
+"options": [
+{
+"label": {
+"ja": "担当管理者の見解を理解するため直接協議し、行動計画の更新を目指す",
+"en": "Discuss directly with the responsible manager to understand the view and aim to update the action plan"
+},
+"exp": {
+"ja": "上申の前に、リスク領域を担当する管理者と直接協議し、見解を理解して更新した行動計画への合意を目指す。",
+"en": "Before escalating, discuss directly with the manager responsible for the risk area, understand that view, and aim for agreement on an updated action plan."
+},
+"ok": true
+},
+{
+"label": {
+"ja": "管理者の意向を受け入れ、追跡の一覧から完了扱いにして削除する",
+"en": "Accept the manager's intention, mark it as completed, and delete it from the tracking list"
+},
+"exp": {
+"ja": "棚卸しは未着手であり完了ではない。期限超過を示して追跡し、リスク受容の問題として扱う必要がある。",
+"en": "The access review has not started and is not complete. It needs to be tracked as overdue and treated as a risk acceptance issue."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "内部監査の監査人がアクセス権の棚卸しを代わりに実施して完了させる",
+"en": "Have internal auditors perform the access rights review instead and complete the action"
+},
+"exp": {
+"ja": "措置を実施する責任は経営にある。内部監査が代行すると、後のアシュアランスで自己レビューになる。",
+"en": "Responsibility for implementing actions lies with management. If internal audit does it, later assurance becomes self-review."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "管理者には知らせず、直ちに監督官庁へリスク受容を通報する",
+"en": "Without informing the manager, immediately report the risk acceptance to the regulator"
+},
+"exp": {
+"ja": "この段階で求められるのは内部での協議と上申である。事例には法令上の通報義務を示す事情はない。",
+"en": "What is required at this stage is internal discussion and escalation. The case shows no circumstances indicating a legal reporting obligation."
+},
+"ok": false
+}
+]
+},
+{
+"n": 4,
+"q": {
+"ja": "協議しても解決しない場合の進め方として、最も適切なものはどれか。",
+"en": "Which is the most appropriate way to proceed if discussion does not resolve the matter?"
+},
+"options": [
+{
+"label": {
+"ja": "CAEが自らの権限で棚卸しを命じ、担当者の評価にも反映させる",
+"en": "The CAE orders the access review on their own authority and also reflects it in the manager's appraisal"
+},
+"exp": {
+"ja": "リスクを解決するのは部門長の責任ではない。命令や人事評価は経営の権限に踏み込む。",
+"en": "Resolving the risk is not the chief audit executive's responsibility. Issuing orders and appraising staff intrude on management's authority."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "次の定期監査まで記録に留め、そのときに改めて発見事項にする",
+"en": "Just keep it on record until the next periodic audit and raise it as a finding again then"
+},
+"exp": {
+"ja": "許容度を超えるリスクの受容を放置することになる。定められた順に協議と上申を行う必要がある。",
+"en": "This would leave an acceptance of risk exceeding the tolerance unaddressed. Discussion and escalation need to proceed in the prescribed order."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "担当管理者の回答を報告書に添付して終了し、以後は追跡しない",
+"en": "Attach the responsible manager's reply to the report, close the matter, and stop tracking"
+},
+"exp": {
+"ja": "意見の併記だけでは上申にならない。行動計画の監視も続ける必要がある。",
+"en": "Merely recording both views is not escalation. Monitoring of the action plan also needs to continue."
+},
+"ok": false
+},
+{
+"label": {
+"ja": "経営管理者と協議し、解決しなければ監査委員会を通じて上申する",
+"en": "Discuss with senior management and, if unresolved, escalate through the audit committee"
+},
+"exp": {
+"ja": "まず経営管理者と協議し、解決しないと判断した場合に取締役会へ上申する。対処を決めるのは取締役会である。",
+"en": "First discuss with senior management, and escalate to the board if it is judged unresolved. It is the board that decides how to address it."
+},
+"ok": true
+}
+]
+}
+]
+}
+]
+}

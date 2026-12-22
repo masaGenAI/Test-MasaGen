@@ -1,0 +1,2648 @@
+{
+ "scen": [
+  {
+   "k": "S1",
+   "d": "D1",
+   "q": "【シナリオ】ある企業は公平性と透明性の原則を公表した。しかし各部門は独自の判断でAIを配備し、承認の手順も所有者も決まっていない。監査人はまず何を勧告すべきか。",
+   "qEn": "[Scenario] A company has published fairness and transparency principles, but each department deploys AI at its own discretion, with no approval process or designated owner. What should the IS auditor recommend first?",
+   "a": "経営陣の関与の下で所有者を明確にし、原則を承認手順を含む方針と統制に落とし込む。",
+   "aEn": "Assign clear ownership with senior management commitment and translate the principles into policies and controls, including an approval process.",
+   "e": "原則の掲示だけでは日常の配備を律せず、方針・手順・統制への落とし込みで止まった所にリスクがたまる。所有者が不明なままでは監督が分断する。部門ごとの個別対応は分断を固定する。",
+   "eEn": "Published principles alone do not govern day-to-day deployment, and risk accumulates where they are not turned into policies, procedures and controls. Without ownership, oversight fragments. Department-by-department fixes only entrench that fragmentation.",
+   "f": [
+    "F007",
+    "F014",
+    "F016"
+   ]
+  },
+  {
+   "k": "S2",
+   "d": "D1",
+   "q": "【シナリオ】経営者は機密情報の流出を恐れ、社外のAIツールをすべて禁止すると決めた。監査人は従業員の私用端末での利用が続いている兆候を把握した。どう助言すべきか。",
+   "qEn": "[Scenario] Fearing leakage of confidential information, management has banned all external AI tools. The IS auditor finds signs that employees keep using them on personal devices. What advice should the auditor give?",
+   "a": "利用状況を継続的に調査してシャドーAIを把握し、承認手順と技術的統制を備えた利用の道を整える。",
+   "aEn": "Continuously discover shadow AI usage and provide a sanctioned route with an approval process and technical controls.",
+   "e": "全面禁止は利用を私用端末や私用アカウントへ移し、見えない状態を深める。調査はネットワークログ、端末スキャン、開発者への調査を組み合わせ、一回で終わらせない。罰則の強化だけでは可視性が戻らない。",
+   "eEn": "A blanket ban pushes use to personal devices and accounts and deepens the visibility gap. Discovery should combine network logs, endpoint scans and developer surveys, and be ongoing. Tougher sanctions alone do not restore visibility.",
+   "f": [
+    "F017",
+    "F018",
+    "F108"
+   ]
+  },
+  {
+   "k": "S3",
+   "d": "D1",
+   "q": "【シナリオ】不正検知AIの導入審査で、担当者は「精度99%だから十分である」と説明した。見逃しの損害は大きい。現行の人手審査の成績は測っていない。監査人はどう指摘すべきか。",
+   "qEn": "[Scenario] In an approval review of a fraud detection AI, the project team argues that 99% accuracy is sufficient. Missed frauds are costly, and the performance of the current manual review has never been measured. What should the auditor point out?",
+   "a": "誤りの影響から必要な精度を定め、現行業務のベースライン指標を取って比較するよう求める。",
+   "aEn": "Require the accuracy threshold to be derived from the cost of errors and baseline metrics of the current process to be measured for comparison.",
+   "e": "必要な精度は誤りのコストで決まり、99%でも不足する用途がある。人の活動を置き換えるAIは、比較の基準がなければ改善か悪化かを判断できない。他社の数値を基準に流用しても自社の影響は反映されない。",
+   "eEn": "The required accuracy depends on the cost of errors, and 99% can be inadequate. When AI replaces human activity, without a baseline nobody can tell whether it improves or worsens outcomes. Borrowing another firm's figures does not reflect the organization's own impact.",
+   "f": [
+    "F004",
+    "F006"
+   ]
+  },
+  {
+   "k": "S4",
+   "d": "D1",
+   "q": "【シナリオ】与信AIの高優先リスクについて、担当部門は低減策を実施した。残るリスクは「小さいので記録しない」とし、システムを他部門に引き渡そうとしている。監査人はどう対応するか。",
+   "qEn": "[Scenario] For a high-priority risk in a credit AI, the team has applied mitigations. It plans to hand the system to another department without recording the remaining risk because it is considered small. How should the auditor respond?",
+   "a": "残留リスクを利用部門向けに文書化させ、組織のリスク許容度に照らした受容判断を確認する。",
+   "aEn": "Require the residual risk to be documented for the receiving users and verify that its acceptance is judged against the organization's risk tolerance.",
+   "e": "低減後に残るリスクは取得者と利用者のために文書化する。NIST AI RMFは許容度を定めないため、用途と文脈に応じて組織が決める。「小さい」という担当部門の感覚は受容の根拠にならない。",
+   "eEn": "Risk remaining after mitigation must be documented for acquirers and end users. The NIST AI RMF does not prescribe risk tolerance, so the organization sets it according to use and context. The team's impression that it is small is not a basis for acceptance.",
+   "f": [
+    "F022",
+    "F023",
+    "F024"
+   ]
+  },
+  {
+   "k": "S5",
+   "d": "D1",
+   "q": "【シナリオ】業務の中核となる生成AIを外部事業者から調達する。契約案は価格と納期だけを定め、事業者の停止時の手順はない。事前学習モデルの出所も確認していない。監査人は何を求めるか。",
+   "qEn": "[Scenario] A generative AI service central to operations is being procured from a vendor. The draft contract covers only price and delivery, there is no procedure for vendor outages, and the origin of the pre-trained model has not been checked. What should the auditor require?",
+   "a": "調達段階で第三者部品を審査し、高リスクの依存先には代替と緊急時の手順を整える。",
+   "aEn": "Vet third-party components at procurement and establish contingency and fallback procedures for high-risk dependencies.",
+   "e": "調達は最初の防衛線となる統制点である。生成AIは事前学習モデルやライブラリなど多くの第三者部品に依存し、未審査では透明性と説明責任が下がる。配備後の監視だけに頼ると、停止時に業務を続けられない。",
+   "eEn": "Procurement is a first-line strategic control point. Generative AI depends on many third-party components such as pre-trained models and libraries, and unvetted ones erode transparency and accountability. Relying only on post-deployment monitoring leaves no way to continue during an outage.",
+   "f": [
+    "F027",
+    "F028",
+    "F029"
+   ]
+  },
+  {
+   "k": "S6",
+   "d": "D1",
+   "q": "【シナリオ】EUで公共サービスを担う配備者が、申請の優先順位を決める高リスクAIを来月稼働させる。個人データの影響評価は「稼働後に行う」とされている。監査人の指摘はどうあるべきか。",
+   "qEn": "[Scenario] A deployer providing a public service in the EU will go live next month with a high-risk AI that prioritizes applications. The data protection impact assessment is scheduled for after go-live. What should the auditor's finding be?",
+   "a": "稼働前にデータ保護影響評価を行い、対象の配備者に当たるなら基本権影響評価も配備前に求める。",
+   "aEn": "Require the data protection impact assessment before go-live and, if the organization is a covered deployer, a fundamental rights impact assessment before deployment.",
+   "e": "基本権影響評価は対象の配備者が配備前に行い、影響を受ける人の区分、危害リスク、人の監督などを記述する。影響評価は早い段階で行うほどリスクを特定しやすい。稼働後の実施は手遅れになりうる。",
+   "eEn": "A fundamental rights impact assessment is performed by covered deployers before deployment and describes affected groups, risks of harm, human oversight and more. Early assessment identifies risks better, and doing it after go-live may be too late.",
+   "f": [
+    "F035",
+    "F036",
+    "F037"
+   ]
+  },
+  {
+   "k": "S7",
+   "d": "D1",
+   "q": "【シナリオ】社内文書で追加学習した生成AIを全社に公開する計画がある。担当者は「個人情報を含む文書はごく少数なので問題ない」と説明する。監査人はどう判断するか。",
+   "qEn": "[Scenario] A generative AI fine-tuned on internal documents is to be released company-wide. The owner says there is no issue because very few documents contain personal information. How should the auditor assess this?",
+   "a": "少数でも記憶や推論で漏れうるため、学習データの個人情報を除くか統制し、出力の漏えいを試験させる。",
+   "aEn": "Since even rare data can leak through memorization or inference, require personal data to be removed or controlled and outputs tested for disclosure.",
+   "e": "生成AIは学習データを記憶して出力することがあり、少数の情報でもリスクになる。別々の情報源をつないで開示されていない個人情報を推論することもある。件数の少なさは安全の根拠にならない。",
+   "eEn": "Generative models can memorize and reproduce training data, so even rare items are at risk. They can also infer undisclosed personal information by linking separate sources. A small count is not evidence of safety.",
+   "f": [
+    "F032",
+    "F033"
+   ]
+  },
+  {
+   "k": "S8",
+   "d": "D1",
+   "q": "【シナリオ】会員の利用履歴で推薦モデルを学習している。会員から学習データからの削除と除外の申出があったが、対応する手順がない。監査人は何を勧告するか。",
+   "qEn": "[Scenario] A recommendation model is trained on members' usage history. A member asks to be removed and excluded from the training data, but no procedure exists. What should the auditor recommend?",
+   "a": "開示、同意、削除と保持、組入れと除外の統制を学習データに対して定め、申出の処理を追跡する。",
+   "aEn": "Define disclosure, consent, deletion and retention, and inclusion and opt-out controls for training data, and track how requests are handled.",
+   "e": "学習データの個人情報には、適切な開示と同意に加え、削除・保持、データセットへの組入れと除外の統制を考慮する。画面上の会員情報を消すだけでは、学習データセットに記録が残る。",
+   "eEn": "Personal data used for training calls for disclosure and consent as well as controls over deletion, retention, and inclusion in or exclusion from datasets. Deleting the member profile alone leaves the records in the training dataset.",
+   "f": [
+    "F030"
+   ]
+  },
+  {
+   "k": "S9",
+   "d": "D1",
+   "q": "【シナリオ】人事部門が、面接と勤務中の表情から従業員の感情を推定して評価に使うAIをEUの拠点に導入したいと相談してきた。目的は意欲の把握である。監査人はどう助言するか。",
+   "qEn": "[Scenario] HR wants to introduce, at an EU site, an AI that infers employees' emotions from facial expressions in interviews and at work to gauge motivation for appraisals. What should the auditor advise?",
+   "a": "医療や安全の理由がなければEU AI法の禁止に当たるため、導入を止めて法務と確認する。",
+   "aEn": "Stop the initiative and confirm with legal, because absent medical or safety reasons it falls under an EU AI Act prohibition.",
+   "e": "職場と教育機関で人の感情を推定するAIは、医療や安全の理由を除き禁止される。同意の取得や精度の向上、人による確認を加えても、禁止された用途が許されるわけではない。",
+   "eEn": "AI that infers emotions in workplaces and educational institutions is prohibited except for medical or safety reasons. Consent, higher accuracy or human review does not make a prohibited use permissible.",
+   "f": [
+    "F042",
+    "F043"
+   ]
+  },
+  {
+   "k": "S10",
+   "d": "D1",
+   "q": "【シナリオ】EUの提供者が、附属書IIIの用途に当たる、応募者の適性をプロファイリングするAIを「補助的な手続作業だから高リスクではない」と分類した。監査人はどう評価するか。",
+   "qEn": "[Scenario] An EU provider classifies an AI in an Annex III use that profiles applicants' suitability as not high-risk because it performs only a supporting procedural task. How should the auditor evaluate this?",
+   "a": "附属書IIIの用途で自然人のプロファイリングを行うため、高リスクとして扱うよう是正を求める。",
+   "aEn": "Require it to be treated as high-risk, since an Annex III system that profiles natural persons is always high-risk.",
+   "e": "附属書IIIのAIは限定的な手続作業などで重大なリスクがなければ高リスクとされないことがある。ただし自然人のプロファイリングを行うものは常に高リスクである。補助的という説明はこの扱いを変えない。",
+   "eEn": "An Annex III system may escape the high-risk category for narrow procedural tasks without significant risk, but one that profiles natural persons is always high-risk. Describing it as supportive does not change that.",
+   "f": [
+    "F044"
+   ]
+  },
+  {
+   "k": "S11",
+   "d": "D1",
+   "q": "【シナリオ】審査部門は、より精度の高い複雑なモデルへの置き換えを提案した。否決理由を申込者に説明する必要があるが、新モデルは判断の根拠を示しにくい。監査人は何を確かめるか。",
+   "qEn": "[Scenario] A review department proposes replacing its model with a more accurate, complex one. Rejection reasons must be explained to applicants, but the new model makes its reasoning hard to show. What should the auditor verify?",
+   "a": "精度と解釈可能性のトレードオフが評価・文書化され、説明の要件を満たす形で承認されたかを確かめる。",
+   "aEn": "Verify that the accuracy-interpretability trade-off was assessed, documented and approved in a way that still meets the explanation requirement.",
+   "e": "信頼性の特性は個別に満たすだけでは足りず、精度と解釈可能性などは両立が難しいことがある。解釈可能性は「なぜその判断か」と利用者にとっての意味に答える。精度の向上だけで採否を決めてはならない。",
+   "eEn": "Meeting trustworthiness characteristics individually is not enough, and accuracy and interpretability can conflict. Interpretability answers why a decision was made and what it means to the user. Higher accuracy alone should not decide adoption.",
+   "f": [
+    "F039",
+    "F040"
+   ]
+  },
+  {
+   "k": "S12",
+   "d": "D1",
+   "q": "【シナリオ】監査の結果、全社のAIの台帳がなく、担当者の異動で使われなくなったモデルが本番で稼働し続けていた。監査人は何を勧告するか。",
+   "qEn": "[Scenario] The audit finds no enterprise AI inventory, and a model abandoned after its owner moved is still running in production. What should the auditor recommend?",
+   "a": "AIの台帳を整備して所有者を記録し、安全な廃止と段階停止の手順を定める。",
+   "aEn": "Establish an AI inventory with recorded owners and define procedures for safely decommissioning and phasing out AI systems.",
+   "e": "NIST AI RMFは台帳の仕組みと、安全な廃止・段階停止の手順を求める。台帳の整備の資源はリスクの優先度に応じて配分する。当該モデルを止めるだけでは、同じ放置が再び起こる。",
+   "eEn": "The NIST AI RMF calls for inventory mechanisms and for safe decommissioning procedures, with inventory resources allocated by risk priority. Shutting down this one model does not prevent the same neglect from recurring.",
+   "f": [
+    "F010",
+    "F011"
+   ]
+  },
+  {
+   "k": "S13",
+   "d": "D2",
+   "q": "【シナリオ】顔認証AIの学習データは欠損も誤記もないが、利用者の一部の年齢層がほとんど含まれていない。担当者は品質に問題はないと述べる。監査人はどう指摘するか。",
+   "qEn": "[Scenario] Training data for a face authentication AI has no missing or erroneous values, but some user age groups are barely represented. The owner says quality is fine. What should the auditor point out?",
+   "a": "品質には代表性も含まれるため、利用者層の偏りを検査して補い、区分別の性能を確認させる。",
+   "aEn": "Point out that quality includes representativeness, and require the gap to be tested and remedied and per-group performance checked.",
+   "e": "学習データの品質は正確性と完全性だけでなく、利用者層を代表する多様性を含む。標本が母集団を代表しなければ、差別の意図がなくても系統的な誤りが生じる。全体の精度だけでは見逃す。",
+   "eEn": "Training data quality covers not only accuracy and completeness but also diversity representative of users. An unrepresentative sample produces systematic error even without discriminatory intent. Overall accuracy alone can hide it.",
+   "f": [
+    "F051",
+    "F055",
+    "F058"
+   ]
+  },
+  {
+   "k": "S14",
+   "d": "D2",
+   "q": "【シナリオ】モデルの出力に異常が出た。学習データは複数の担当者が加工しており、出所と変更の履歴が残っていない。監査人は根本の統制上の欠陥として何を指摘するか。",
+   "qEn": "[Scenario] A model produces anomalous output. Several staff have processed the training data, and no record of its origin or changes exists. What fundamental control deficiency should the auditor report?",
+   "a": "来歴とリネージの管理がなく、無断の改変を検知できず法令遵守も証明できないことを指摘する。",
+   "aEn": "Report the lack of provenance and lineage management, so unauthorized changes cannot be detected and compliance cannot be demonstrated.",
+   "e": "データの来歴とリネージは、法令遵守の証明、完全性の確保、無断の改変の検知に欠かせない。出力の監視を強めても、どのデータがいつ誰により変わったかは分からない。",
+   "eEn": "Data provenance and lineage are essential to demonstrate compliance, preserve integrity and detect unauthorized modification. Stronger output monitoring cannot reveal which data changed, when, or by whom.",
+   "f": [
+    "F053",
+    "F056"
+   ]
+  },
+  {
+   "k": "S15",
+   "d": "D2",
+   "q": "【シナリオ】需要予測モデルは導入時に高精度だったが、市場の変化後は外れが目立つ。性能の監視はなく、再学習の予定もない。監査人は何を勧告するか。",
+   "qEn": "[Scenario] A demand forecasting model was accurate at launch but now misses often after market changes. There is no performance monitoring and no retraining schedule. What should the auditor recommend?",
+   "a": "ドリフトを捉える性能監視を設け、基準と責任者を定めた再学習と更新の計画を整える。",
+   "aEn": "Implement performance monitoring that detects drift and a retraining and update plan with defined thresholds and owners.",
+   "e": "モデルは実世界の新しいデータに直面して劣化しうる。学習データは配備の文脈に対して古くなる。年1回の手直しや利用者の苦情を待つ運用では、劣化に気付くのが遅れる。",
+   "eEn": "Models can degrade when they meet new real-world data, and training data can become stale for the deployment context. Waiting for annual tweaks or user complaints detects degradation too late.",
+   "f": [
+    "F057",
+    "F063"
+   ]
+  },
+  {
+   "k": "S16",
+   "d": "D2",
+   "q": "【シナリオ】過去の履歴だけで学習した審査モデルは、学習時の成績が極めて高いが新規の案件で成績が落ちる。開発者は同じ履歴を増やして学習すると言う。監査人の見方はどうか。",
+   "qEn": "[Scenario] A screening model trained only on historical records scores extremely well in training but poorly on new cases. The developer plans to add more of the same history. What is the auditor's view?",
+   "a": "過学習を疑い、データ管理の強化や正則化、説明可能性ツールによる評価を求める。",
+   "aEn": "Suspect overfitting and require stronger data management, regularization and evaluation with explainability tools.",
+   "e": "過去データへの依存は過学習を招きうる。同じ傾向の履歴を足すだけでは偏った学びが残る。学習時の成績ではなく、想定利用条件での性能と判断の根拠を確かめる。",
+   "eEn": "Reliance on historical data can lead to overfitting. Adding more of the same history leaves the skewed learning in place. Performance under expected use and the basis for decisions matter more than training scores.",
+   "f": [
+    "F067",
+    "F089"
+   ]
+  },
+  {
+   "k": "S17",
+   "d": "D2",
+   "q": "【シナリオ】毎晩自動で再学習する価格決定モデルが、承認も記録もなく本番に反映されている。ある朝、値付けの傾向が突然変わった。監査人は何を勧告するか。",
+   "qEn": "[Scenario] A pricing model retrains nightly and goes to production without approval or records. One morning its pricing behavior changes abruptly. What should the auditor recommend?",
+   "a": "承認された再学習と変更だけを本番に反映し、変更内容を文書化する変更管理を適用する。",
+   "aEn": "Apply change management so that only approved, documented retraining and logic changes reach production.",
+   "e": "再学習で説明なく振る舞いが変わるサイレントなロジック変化は、変更管理で抑える。AIの変更管理は学習とロジックのガバナンスであり、従来のアプリと同等以上に厳格に扱う。",
+   "eEn": "Silent logic changes, where behavior shifts after retraining without clear documentation, must be controlled by change management. AI change management governs training and logic and demands at least the rigor applied to conventional applications.",
+   "f": [
+    "F068",
+    "F071",
+    "F073"
+   ]
+  },
+  {
+   "k": "S18",
+   "d": "D2",
+   "q": "【シナリオ】モデル更新の翌日に誤判定が急増した。旧版は上書きされ、どの版がどの入力で何を出力したかも追えない。監査人が求める統制はどれか。",
+   "qEn": "[Scenario] Misclassifications surge the day after a model update. The old version was overwritten, and no one can trace which version produced which output from which input. What controls should the auditor require?",
+   "a": "版・入力・出力の追跡、配備前の退行テスト、正常な版へ戻すロールバックを整える。",
+   "aEn": "Require traceability of versions, inputs and outputs, pre-deployment regression testing, and rollback to a known good version.",
+   "e": "追跡できれば根本原因分析が可能になる。既知のデータとシナリオでの事前試験は性能悪化を捉え、ロールバックは完全性を回復する。原因の特定前に再学習を重ねるのは状況を複雑にする。",
+   "eEn": "Traceability enables root cause analysis, testing with known data and scenarios catches regressions, and rollback restores integrity. Retraining repeatedly before the cause is known only complicates matters.",
+   "f": [
+    "F069",
+    "F070",
+    "F074"
+   ]
+  },
+  {
+   "k": "S19",
+   "d": "D2",
+   "q": "【シナリオ】給付の可否を判定するAIの出力を、担当者はほぼ全件そのまま承認している。上書きの機能はあるが、使われた記録がない。監査人は何を勧告するか。",
+   "qEn": "[Scenario] Staff approve nearly every output of an AI that decides benefit eligibility. An override function exists but has no record of ever being used. What should the auditor recommend?",
+   "a": "自動化バイアスを認識させる訓練を行い、覆す権限と根拠確認の手順を実効化して運用を監視する。",
+   "aEn": "Train reviewers on automation bias, make override authority and evidence checks effective in practice, and monitor how oversight operates.",
+   "e": "監督者は出力に頼りすぎる傾向を認識し、出力を無視・覆すと決められる必要がある。上書き機能があるだけでは監督は機能しない。全件の承認を自動化すれば監督がなくなる。",
+   "eEn": "Overseers must recognize the tendency to over-rely on output and be able to disregard or override it. The mere existence of an override button does not make oversight work, and automating approval would remove it entirely.",
+   "f": [
+    "F075",
+    "F077",
+    "F078"
+   ]
+  },
+  {
+   "k": "S20",
+   "d": "D2",
+   "q": "【シナリオ】EUの配備者が高リスクAIの監視を、訓練も権限もない臨時職員に任せている。自動生成ログは容量の都合で1か月で消している。監査人はどう指摘するか。",
+   "qEn": "[Scenario] An EU deployer assigns monitoring of a high-risk AI to temporary staff with no training or authority, and deletes automatically generated logs after one month to save space. What should the auditor report?",
+   "a": "能力と権限のある人に監督を割り当て、ログを少なくとも6か月保存するよう是正を求める。",
+   "aEn": "Require oversight to be assigned to competent, authorized persons and logs to be retained for at least six months.",
+   "e": "配備者は必要な能力、訓練、権限を持つ人に監督を割り当てる。管理下の自動生成ログは、他の法令に別の定めがない限り少なくとも6か月保存する。容量の都合は短縮の理由にならない。",
+   "eEn": "Deployers assign oversight to people with the necessary competence, training and authority. Automatically generated logs under their control are kept for at least six months unless other law provides otherwise. Storage limits do not justify a shorter period.",
+   "f": [
+    "F079",
+    "F080"
+   ]
+  },
+  {
+   "k": "S21",
+   "d": "D2",
+   "q": "【シナリオ】法務部門が生成AIの要約をそのまま顧客への回答に使っていたところ、存在しない条項が断定的に書かれていた。監査人は何を勧告するか。",
+   "qEn": "[Scenario] The legal team used generative AI summaries directly in customer replies, and one confidently cited a clause that does not exist. What should the auditor recommend?",
+   "a": "作話を想定し、原文との照合と人の確認を送付前の必須手順にして利用者に周知する。",
+   "aEn": "Assume confabulation can occur, make verification against source text and human review mandatory before sending, and train users.",
+   "e": "作話は誤った内容を自信をもって示す現象で、信じて拡散するとリスクになる。過信を抑える統制が要る。利用の全面停止は忌避を招き、有用な利用まで失わせる。",
+   "eEn": "Confabulation presents false content with confidence, and acting on or spreading it creates risk, so controls against over-reliance are needed. Banning use outright breeds aversion and loses legitimate benefits.",
+   "f": [
+    "F085",
+    "F086"
+   ]
+  },
+  {
+   "k": "S22",
+   "d": "D2",
+   "q": "【シナリオ】顧客対応の生成AIを公開する直前である。試験は開発者自身による正常系の確認だけで、今後の再試験の予定もない。監査人は何を求めるか。",
+   "qEn": "[Scenario] A customer-facing generative AI is about to launch. Testing consists only of happy-path checks by its own developers, with no plans to retest. What should the auditor require?",
+   "a": "敵対的テストやレッドチームを含め、独立した評価者を交えて配備前と運用中に定期的に試験する。",
+   "aEn": "Require testing before launch and regularly in operation, including adversarial testing and red teaming with independent assessors.",
+   "e": "AIの検証にはプロンプトインジェクションや公平性、堅牢性などの固有の手法を含める。定期評価には開発の最前線にいなかった専門家や独立した評価者を関与させる。公開時の一回だけでは不足する。",
+   "eEn": "AI validation includes techniques specific to AI such as prompt injection, fairness and robustness testing. Regular assessments involve experts who were not front-line developers or independent assessors. A single test at launch is insufficient.",
+   "f": [
+    "F088",
+    "F090",
+    "F091"
+   ]
+  },
+  {
+   "k": "S23",
+   "d": "D2",
+   "q": "【シナリオ】画像検査AIは通常の製品では正しく判定するが、特定の小さな印がある製品だけを必ず合格とする。学習データは外部から集めた。監査人は何を疑うか。",
+   "qEn": "[Scenario] An image inspection AI judges normal products correctly but always passes products bearing a particular small mark. Its training data was gathered externally. What should the auditor suspect?",
+   "a": "バックドアポイズニングを疑い、学習データの出所と完全性を調べてモデルを再検証する。",
+   "aEn": "Suspect backdoor poisoning, investigate the origin and integrity of the training data, and revalidate the model.",
+   "e": "バックドアポイズニングは、特定のトリガーを含む入力だけを誤分類させる。通常の精度試験では現れにくい。回避攻撃は配備時の入力を改変するもので、常に同じ印に反応する仕込みとは段階が違う。",
+   "eEn": "Backdoor poisoning misclassifies only inputs containing a specific trigger, so ordinary accuracy tests rarely reveal it. Evasion attacks modify inputs at deployment, which differs from a trigger planted during training.",
+   "f": [
+    "F097",
+    "F098"
+   ]
+  },
+  {
+   "k": "S24",
+   "d": "D2",
+   "q": "【シナリオ】開発者がAIコーディング支援に外部パッケージの文書を読み込ませたところ、隠れた指示に従い秘密情報を外部へ送るコードが生成された。監査人は何を勧告するか。",
+   "qEn": "[Scenario] A developer fed external package documentation to an AI coding assistant, which then followed hidden instructions and generated code sending secrets outside. What should the auditor recommend?",
+   "a": "指示の混入を前提に権限を分離し、遮断、ログ監視、認証情報の自動ローテーションを組み合わせる。",
+   "aEn": "Design on the assumption of injection with separated privileges, combined with blocking, log monitoring and automatic credential rotation.",
+   "e": "現在の対策は完全でないため、信頼できない入力に触れるモデルは注入されうる前提で設計する。遮断は予防、ログと異常検知は発見、ローテーションは是正の統制である。一つの対策に頼らない。",
+   "eEn": "Current defenses are incomplete, so models exposed to untrusted input should be designed assuming injection can happen. Blocking is preventive, logging and anomaly detection detective, and rotation corrective. No single measure suffices.",
+   "f": [
+    "F102",
+    "F103",
+    "F104"
+   ]
+  },
+  {
+   "k": "S25",
+   "d": "D2",
+   "q": "【シナリオ】経費処理を行う自律型AIエージェントが、担当者の個人アカウントと部署共通のAPIキーで基幹システムを操作している。監査人は何を勧告するか。",
+   "qEn": "[Scenario] An autonomous AI agent processing expenses operates core systems using an employee's personal account and a departmental shared API key. What should the auditor recommend?",
+   "a": "エージェント専用のIDを人と分けて発行し、権限を最小にして操作を個別に追跡できるようにする。",
+   "aEn": "Issue the agent its own identity separate from humans, grant least privilege, and make its actions individually traceable.",
+   "e": "AIエージェントには人の認証情報と別のID境界を設ける。共有APIキーでは誰の操作かが分からず説明責任が欠ける。エージェントはツールの悪用や目的の乗っ取りのリスクも持つ。",
+   "eEn": "AI agents need an identity boundary distinct from human credentials. Shared API keys leave actions unattributable and create an accountability gap. Agents also carry risks of tool misuse and goal hijacking.",
+   "f": [
+    "F105",
+    "F106"
+   ]
+  },
+  {
+   "k": "S26",
+   "d": "D2",
+   "q": "【シナリオ】AIによる自動発注には停止手順の文書があるが、一度も試したことがなく、誰が停止を決めるかも曖昧である。監査人は何を勧告するか。",
+   "qEn": "[Scenario] Automated AI ordering has a documented shutdown procedure that has never been exercised, and it is unclear who decides to stop it. What should the auditor recommend?",
+   "a": "停止の判断権限とエスカレーション経路を定め、代替手段を含めて定期的に訓練で試す。",
+   "aEn": "Define decision authority and escalation paths for shutdown and exercise the procedure, including fallbacks, on a regular basis.",
+   "e": "停止と上書きの手順は、時間的圧力の中で実行できるかが問題である。文書があるだけでは確かめられない。所有者、経路、権限、代替手段、試験済みの手順がそろって機能する。",
+   "eEn": "What matters is whether shutdown and override can be executed under time pressure, which a document alone cannot show. Response works only with an owner, escalation path, decision authority, fallback and tested procedures.",
+   "f": [
+    "F109",
+    "F110"
+   ]
+  },
+  {
+   "k": "S27",
+   "d": "D2",
+   "q": "【シナリオ】EUの提供者の高リスクAIで重大インシデントが起きた。技術者は当局への報告の前にモデルを修正して原因を調べたいと言う。監査人はどう助言するか。",
+   "qEn": "[Scenario] A serious incident occurs with an EU provider's high-risk AI. Engineers want to modify the model to investigate the cause before notifying authorities. What should the auditor advise?",
+   "a": "原因評価に影響する改変を伴う調査は当局への通知前に行わず、期限内の報告を進めさせる。",
+   "aEn": "Do not perform investigations that alter the system in ways affecting later causal evaluation before informing authorities, and report within the deadline.",
+   "e": "提供者は当局に知らせる前に、後の原因評価に影響しうる改変を伴う調査をしてはならない。報告は原則15日以内で、死亡は10日、広範な侵害などは2日以内である。修正完了を待って報告しない。",
+   "eEn": "Before informing authorities, providers must not investigate in ways that alter the system and could affect later evaluation of causes. Reporting is generally within 15 days, 10 for death and 2 for widespread infringement and the like, not after the fix.",
+   "f": [
+    "F118",
+    "F119"
+   ]
+  },
+  {
+   "k": "S28",
+   "d": "D2",
+   "q": "【シナリオ】AIの推論基盤が侵害され、運用を任せた外部事業者は指示を待っている。契約に代理権限の定めがない。復旧担当はすぐバックアップを戻そうとしている。監査人は何を重視するか。",
+   "qEn": "[Scenario] An AI inference platform is compromised. The outsourced operator is waiting for instructions because the contract grants no authority to act, and the recovery team wants to restore backups immediately. What should the auditor emphasize?",
+   "a": "委託先の権限と責任を契約で定め、復旧の前にバックアップの完全性を確かめる。",
+   "aEn": "Define the provider's responsibilities and authority to act by contract, and verify backup integrity before restoration.",
+   "e": "対応を第三者に委ねる場合は、責任分担、情報の流れ、代理権限を契約で明確にする。復旧用の資産は侵害や破損の有無を確かめてから使う。封じ込めと根絶なしに戻せば再発しうる。",
+   "eEn": "When response is delegated, the contract should set out responsibilities, information flows and authority to act. Recovery assets are checked for compromise or corruption before use. Restoring without containment and eradication invites recurrence.",
+   "f": [
+    "F113",
+    "F114",
+    "F115"
+   ]
+  },
+  {
+   "k": "S29",
+   "d": "D3",
+   "q": "【シナリオ】初めてAI監査を行う監査人が、主要モデルのアルゴリズムのコードを一行ずつ調べる計画を立てた。どのAIがどこにあるかは把握していない。どう見直すべきか。",
+   "qEn": "[Scenario] An auditor planning a first AI audit intends to review the main model's algorithm code line by line, without knowing which AI is deployed where. How should the plan be revised?",
+   "a": "まず配備場所、影響する意思決定、学習方法を把握し、ガバナンスとシステム間の統合に焦点を当てる。",
+   "aEn": "First establish where AI is deployed, which decisions it influences and how it was trained, then focus on governance and system integration.",
+   "e": "AI監査の第一歩は配備と影響の把握である。ISACAの白書は、監査人がアルゴリズム自体を監査する必要があるとはせず、ガバナンスと統合に焦点を当てるべきだとする。",
+   "eEn": "The first step in an AI audit is understanding deployment and impact. An ISACA white paper holds that auditors need not audit the algorithms themselves and should focus on governance and system integration.",
+   "f": [
+    "F121",
+    "F120"
+   ]
+  },
+  {
+   "k": "S30",
+   "d": "D3",
+   "q": "【シナリオ】監査人はAIで取引の全件を分析した。異常が出なかったので、監査報告に「リスクは一切ない」と書こうとしている。どう考えるべきか。",
+   "qEn": "[Scenario] An auditor analyzed the entire transaction population with AI. Finding no anomalies, the auditor wants to report that there is no risk at all. How should this be viewed?",
+   "a": "全件でも手続の不適合や見落としのリスクは残るため、手続の目的適合性を確かめて結論を限定する。",
+   "aEn": "Even with full coverage, procedure and oversight risk remains, so confirm the procedure fits the objective and limit the conclusion accordingly.",
+   "e": "全件に手続を適用すればサンプリングリスクはなくなるが、目的に合わない手続や誤りの見落としによる非サンプリングリスクは残る。異常なしは、調べた観点の範囲の結果である。",
+   "eEn": "Testing every item removes sampling risk, but non-sampling risk from unsuitable procedures or missed errors remains. No anomalies means only none within the aspects examined.",
+   "f": [
+    "F127",
+    "F129",
+    "F130"
+   ]
+  },
+  {
+   "k": "S31",
+   "d": "D3",
+   "q": "【シナリオ】監査人は金額の大きい取引だけを選んで承認を確かめ、逸脱がなかったので母集団全体の統制は有効と結論した。どこを直すべきか。",
+   "qEn": "[Scenario] An auditor selected only high-value transactions to test approvals and, finding no deviations, concluded the control is effective for the whole population. What should be corrected?",
+   "a": "特定項目の抽出は推定できないため、全項目に抽出機会のある標本を取って逸脱率を評価する。",
+   "aEn": "Since targeted selection cannot be projected, draw a sample giving every item a chance of selection and evaluate the deviation rate.",
+   "e": "特定の特徴で選ぶのは監査サンプリングではなく、結果を母集団に推定できない。代表標本の逸脱率を許容逸脱率と比べ、逸脱の質も考える。件数を増やしても選び方の偏りは直らない。",
+   "eEn": "Selecting items by a characteristic is not audit sampling and cannot be projected to the population. Compare the deviation rate of a representative sample with the tolerable rate and consider the nature of deviations. More items do not fix biased selection.",
+   "f": [
+    "F133",
+    "F131",
+    "F132"
+   ]
+  },
+  {
+   "k": "S32",
+   "d": "D3",
+   "q": "【シナリオ】モデル変更の承認統制を評価する。担当者は「必ず承認している」と述べ、監査人は1回の承認作業も見学した。これで有効と結論してよいか。",
+   "qEn": "[Scenario] In evaluating approval controls over model changes, the owner says every change is approved and the auditor has observed one approval. May the auditor conclude the control is effective?",
+   "a": "結論せず、期間中の変更記録を抽出して承認を点検し、必要に応じて再実施する。",
+   "aEn": "No. Sample change records across the period, inspect approvals and reperform where appropriate.",
+   "e": "質問だけでは有効性の十分な証拠にならない。観察は観察した時点に限られ、見られることで行動が変わりうる。再実施は監査人が独立に手続や統制を実行するもので、より強い裏付けになる。",
+   "eEn": "Inquiry alone is not sufficient evidence of effectiveness. Observation covers only that moment and being watched can change behavior. Reperformance, where the auditor independently executes the control, provides stronger support.",
+   "f": [
+    "F137",
+    "F139",
+    "F138"
+   ]
+  },
+  {
+   "k": "S33",
+   "d": "D3",
+   "q": "【シナリオ】監査対象部門が抽出したモデルの判定ログを受け取った。件数は膨大だが、監査人は抽出条件も欠落の有無も確かめていない。分析の前に何をすべきか。",
+   "qEn": "[Scenario] The auditee department provides a model decision log it extracted. The volume is huge, but the auditor has not checked the extraction criteria or for missing records. What should be done before analysis?",
+   "a": "正確性と完全性を試験するか生成の統制を試験し、目的に足りる精度と詳細さかを評価する。",
+   "aEn": "Test accuracy and completeness, or the controls over them, and evaluate whether precision and detail suffice for the purpose.",
+   "e": "会社が作成した情報を証拠に使うには、正確性と完全性の確認が要る。欠落や破損があれば監査の妥当性が損なわれる。量の多さは質の低さを補えない。",
+   "eEn": "Company-produced information used as evidence must be checked for accuracy and completeness. Missing or corrupted data undermines the audit, and sheer quantity cannot compensate for poor quality.",
+   "f": [
+    "F142",
+    "F143",
+    "F135"
+   ]
+  },
+  {
+   "k": "S34",
+   "d": "D3",
+   "q": "【シナリオ】監査チームは時短のため、人事の機微データを含む全資料を外部のLLMに渡し、出た所見をそのまま調書にする案を出した。監査マネージャーはどう判断するか。",
+   "qEn": "[Scenario] To save time, the audit team proposes giving an external LLM all materials, including sensitive HR data, and using its findings as workpapers unchanged. What should the audit manager decide?",
+   "a": "機微データのアクセスを統制・最小化し、出力は人が検証して調書をレビューする条件を付ける。",
+   "aEn": "Restrict and control access to sensitive data, and require humans to verify the output and review workpapers.",
+   "e": "LLMに機微データを与えると漏えいや規制違反のリスクがある。学習に含まれる偏りや不正確さは所見に影響しうる。生成AIは法的責任を負えず、最終責任は人が負う。",
+   "eEn": "Giving an LLM sensitive data risks leakage and regulatory breach, and bias or inaccuracy in its training can affect findings. Generative AI cannot be legally accountable, so final responsibility rests with people.",
+   "f": [
+    "F141",
+    "F145",
+    "F147"
+   ]
+  },
+  {
+   "k": "S35",
+   "d": "D3",
+   "q": "【シナリオ】監査人は公平性の問題を見つけた。報告書の案は技術指標の羅列で、経営陣は何をすべきか分からないと言う。どう直すべきか。",
+   "qEn": "[Scenario] The auditor found a fairness issue. The draft report lists technical metrics, and management says it does not know what to do. How should the report be revised?",
+   "a": "判断の要因を非技術者に分かる形で示し、公平性の目標との差と実行可能な改善策を述べる。",
+   "aEn": "Explain the decision drivers in non-technical terms, state the gap against fairness objectives, and give actionable remediation.",
+   "e": "監査は欠陥の指摘にとどまらず、経営陣が統制環境を理解できる実行可能な洞察を示す。SHAPやLIMEは判断を解きほぐして説明する助けになる。指標の追加だけでは行動につながらない。",
+   "eEn": "An audit goes beyond listing flaws and gives actionable insight into the control environment. Tools such as SHAP and LIME help unpack AI decisions for stakeholders. Adding more metrics does not drive action.",
+   "f": [
+    "F148",
+    "F150",
+    "F149"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "aaia-1",
+   "title": {
+    "ja": "ケース：融資審査AIのガバナンス監査",
+    "en": "Case: Governance audit of a lending AI"
+   },
+   "body": {
+    "ja": [
+     "消費者金融のA社はEU向けに個人融資を行う。取締役会は半年前に「公平・透明・説明可能」というAI原則を承認した。原則を日常の手順に落とし込む文書はまだない。",
+     "融資部門は外部事業者の事前学習モデルを使い、申込者の信用度を採点するAIを導入した。自然人のプロファイリングを行う。事業者との契約は利用料と稼働率だけを定め、障害時の手順はない。",
+     "モデルは過去5年の自社の審査結果で追加学習した。開発担当は全体の精度が高いことを理由に、申込者の区分別の評価を省いた。削除を求める顧客への対応手順もない。",
+     "社内にはAIの台帳がなく、営業部門では担当者が私用アカウントの生成AIに顧客情報を入力しているという内部通報がある。あなたは内部監査人としてこの状況を評価する。"
+    ],
+    "en": [
+     "Company A, a consumer lender, offers personal loans in the EU. Six months ago its board approved AI principles of fairness, transparency and explainability. No document yet translates them into day-to-day procedures.",
+     "The lending department deployed an AI that scores applicants' creditworthiness using a vendor's pre-trained model. It profiles natural persons. The vendor contract covers only fees and availability, with no outage procedure.",
+     "The model was further trained on the company's own lending decisions from the past five years. The developer skipped evaluation by applicant segment because overall accuracy was high. There is also no procedure for customers who request deletion.",
+     "There is no AI inventory, and a whistleblower reports that sales staff enter customer data into generative AI under personal accounts. You assess the situation as an internal auditor."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "監査で把握した状況",
+      "en": "Facts gathered by the audit"
+     },
+     "headers": {
+      "ja": [
+       "項目",
+       "現状"
+      ],
+      "en": [
+       "Item",
+       "Current state"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "AIの所有者",
+        "指定なし（融資部門とIT部門が互いに相手と認識）"
+       ],
+       [
+        "申込者区分別の性能",
+        "未評価"
+       ],
+       [
+        "残留リスク",
+        "記録なし"
+       ],
+       [
+        "影響評価",
+        "稼働後に実施予定（稼働は来月）"
+       ],
+       [
+        "事業者停止時の代替手段",
+        "なし"
+       ]
+      ],
+      "en": [
+       [
+        "AI owner",
+        "None named (lending and IT each assume the other)"
+       ],
+       [
+        "Performance by applicant segment",
+        "Not evaluated"
+       ],
+       [
+        "Residual risk",
+        "Not recorded"
+       ],
+       [
+        "Impact assessment",
+        "Planned after go-live (go-live is next month)"
+       ],
+       [
+        "Fallback if vendor fails",
+        "None"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "ガバナンス上、最初に是正を勧告すべき事項はどれか。",
+      "en": "Which governance matter should be recommended for correction first?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "取締役会にAI原則の文言をより詳しく改訂してもらう",
+        "en": "Ask the board to revise the AI principles with more detailed wording"
+       },
+       "exp": {
+        "ja": "原則の文言を詳しくしても、誰が実行するかが決まらず運用の統制は生まれない。",
+        "en": "More detailed wording still leaves no one to execute it and creates no operational control."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "経営陣の下でAIの所有者を指定し、原則を方針・手順・統制に落とし込む",
+        "en": "Name an AI owner under senior management and turn the principles into policies, procedures and controls"
+       },
+       "exp": {
+        "ja": "所有者の不在は監督を分断する。原則と運用の間の空白にリスクがたまるため、ここが起点になる。",
+        "en": "Missing ownership fragments oversight, and risk accumulates in the gap between principles and operations, so this is the starting point."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "IT部門を所有者とみなし、監視ツールの導入だけを求める",
+        "en": "Treat IT as the owner and require only a monitoring tool"
+       },
+       "exp": {
+        "ja": "監査人が所有者を推定してはならない。ツールだけでは方針や承認の欠如が残る。",
+        "en": "The auditor should not assume ownership, and a tool alone leaves policies and approvals missing."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "AIの利用を全社で停止し、原則の周知研修を先に行う",
+        "en": "Suspend all AI use company-wide and first train staff on the principles"
+       },
+       "exp": {
+        "ja": "全面停止は回避利用を招く。研修では所有者も手順も決まらない。",
+        "en": "A blanket suspension invites workarounds, and training assigns neither ownership nor procedures."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "この採点AIのEU AI法上の扱いとして、監査人の判断はどれか。",
+      "en": "How should the auditor view the scoring AI under the EU AI Act?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "外部事業者のモデルを使うため、A社には配備者としての義務はない",
+        "en": "Because it uses a vendor model, Company A has no deployer obligations"
+       },
+       "exp": {
+        "ja": "事業者のモデルでも、業務で使うA社には配備者の義務が生じうる。",
+        "en": "Using a vendor model does not remove the obligations of the organization that deploys it."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "最終決定を人が行うなら、最小・無リスクに分類できる",
+        "en": "If a human makes the final decision, it can be classed as minimal or no risk"
+       },
+       "exp": {
+        "ja": "人の関与は監督措置であり、リスク区分を最小に変えるものではない。",
+        "en": "Human involvement is an oversight measure and does not move the system into the minimal-risk category."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "信用度の採点は限定的な手続作業なので高リスクではない",
+        "en": "Credit scoring is a narrow procedural task and therefore not high-risk"
+       },
+       "exp": {
+        "ja": "本文はプロファイリングを行うと述べている。その場合、手続作業という例外は使えない。",
+        "en": "The case states that it profiles persons, so the narrow-task exception is unavailable."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "附属書IIIの用途に当たる場合、プロファイリングを行うため常に高リスクとして扱う",
+        "en": "If it falls within an Annex III use, it is always high-risk because it profiles persons"
+       },
+       "exp": {
+        "ja": "附属書IIIのAIで自然人のプロファイリングを行うものは、常に高リスクである。",
+        "en": "An Annex III system that profiles natural persons is always high-risk."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "学習データと性能の評価について、最も適切な指摘はどれか。",
+      "en": "What is the most appropriate finding on training data and evaluation?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "過去の審査結果の偏りを引き継ぐおそれがあり、代表性の検査と区分別の評価が必要である",
+        "en": "Past decisions may carry bias forward, so representativeness testing and segment-level evaluation are needed"
+       },
+       "exp": {
+        "ja": "過去データには偏りが含まれうる。全体の精度が高くても区分ごとの不利は隠れる。",
+        "en": "Historical data can embed bias, and high overall accuracy can hide disadvantage to particular segments."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "自社の実績データは出所が明確なので、偏りの検査は省ける",
+        "en": "The company's own records have a clear origin, so bias testing can be skipped"
+       },
+       "exp": {
+        "ja": "出所が分かることと代表性があることは別である。",
+        "en": "Knowing the origin of data is not the same as its being representative."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "区分の属性を学習項目から外せば、区分別の評価は不要になる",
+        "en": "Removing segment attributes from the features makes segment evaluation unnecessary"
+       },
+       "exp": {
+        "ja": "属性を外しても偏りが消えた証明にはならない。出力の評価が必要である。",
+        "en": "Removing attributes does not prove the bias is gone; outputs still need evaluation."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "学習データを2倍に増やせば、全体精度の確認だけで足りる",
+        "en": "Doubling the training data makes checking overall accuracy sufficient"
+       },
+       "exp": {
+        "ja": "同じ傾向のデータを増やしても偏りは残り、全体精度では分からない。",
+        "en": "More data with the same tendencies keeps the bias, which overall accuracy will not reveal."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "来月の稼働を前に、影響評価と残留リスクについて求めるべきことはどれか。",
+      "en": "Before next month's go-live, what should be required on impact assessment and residual risk?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "稼働後3か月の実績を集めてから影響評価を行う",
+        "en": "Perform the impact assessment after collecting three months of live results"
+       },
+       "exp": {
+        "ja": "稼働後では影響を受ける人への措置が間に合わない。評価は配備前に行う。",
+        "en": "After go-live it is too late to protect affected people; assessment belongs before deployment."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "事業者の製品説明書を影響評価の代わりに保管する",
+        "en": "File the vendor's product manual in place of an impact assessment"
+       },
+       "exp": {
+        "ja": "使用説明は評価の入力になるが、配備者の評価そのものにはならない。",
+        "en": "Instructions for use are input to the assessment, not a substitute for the deployer's own."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "稼働前に影響評価を行い、残留リスクを文書化して受容の判断を記録する",
+        "en": "Assess impact before go-live, document residual risk and record the acceptance decision"
+       },
+       "exp": {
+        "ja": "データ保護影響評価は早い段階ほど有効で、残留リスクは利用者向けに文書化する。",
+        "en": "Early assessment is more effective, and residual risk is to be documented for users."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "残留リスクが許容範囲かはNIST AI RMFの定める値で判定する",
+        "en": "Judge whether residual risk is acceptable using the value set by the NIST AI RMF"
+       },
+       "exp": {
+        "ja": "NIST AI RMFは許容度を定めていない。組織が文脈に応じて決める。",
+        "en": "The NIST AI RMF sets no tolerance value; the organization decides according to context."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "外部事業者への依存に対する勧告として最も適切なものはどれか。",
+      "en": "What is the most appropriate recommendation on the dependency on the vendor?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "稼働率の目標値を引き上げる条項を追加すれば十分である",
+        "en": "Adding a higher availability target is sufficient"
+       },
+       "exp": {
+        "ja": "目標値を上げても停止は起こりうる。業務を続ける手段にはならない。",
+        "en": "A higher target does not prevent outages or keep the business running."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "障害時の代替手順と対応の責任分担を定め、事前学習モデルを審査する",
+        "en": "Define contingency procedures and responsibilities for failures and vet the pre-trained model"
+       },
+       "exp": {
+        "ja": "高リスクの第三者依存には緊急時の手順が要る。未審査の部品は透明性と説明責任を下げる。",
+        "en": "High-risk third-party dependencies need contingency procedures, and unvetted components erode transparency and accountability."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "事業者が認証を持つことを確認し、モデルの審査は省略する",
+        "en": "Confirm the vendor holds a certification and skip vetting the model"
+       },
+       "exp": {
+        "ja": "認証の有無だけでは、このモデルの出所や適合性は分からない。",
+        "en": "A certification alone says nothing about the origin or suitability of this model."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "事業者停止時は審査を自動で全件承認する設定にする",
+        "en": "Configure automatic approval of all applications when the vendor is down"
+       },
+       "exp": {
+        "ja": "代替手段がリスクを広げる。高リスクの判断を無審査にしてはならない。",
+        "en": "The fallback would magnify risk; high-risk decisions must not go unreviewed."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "q": {
+      "ja": "営業部門の生成AI利用への対応として適切なものはどれか。",
+      "en": "What is the appropriate response to generative AI use in sales?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "通報者の挙げた担当者だけを処分して調査を終える",
+        "en": "Discipline only the individuals named and close the inquiry"
+       },
+       "exp": {
+        "ja": "個人の処分では利用の全体像も原因も分からない。",
+        "en": "Disciplining individuals reveals neither the extent nor the cause."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "社外AIを一律に遮断し、遮断後の調査は行わない",
+        "en": "Block all external AI and do no further discovery"
+       },
+       "exp": {
+        "ja": "私用端末や私用アカウントへの回避で、かえって見えなくなる。",
+        "en": "Users shift to personal devices and accounts, reducing visibility."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "利用状況を継続的に把握し、承認手順と技術的統制のある利用手段を用意する",
+        "en": "Continuously discover usage and provide a sanctioned option with approval and technical controls"
+       },
+       "exp": {
+        "ja": "調査でシャドーAIを洗い出し、台帳と方針と統制につなげるのが実効的である。",
+        "en": "Discovering shadow AI and linking it to inventory, policy and controls is what works."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "顧客情報を入力する前に各自が匿名化する注意喚起だけを出す",
+        "en": "Merely remind staff to anonymize customer data before entry"
+       },
+       "exp": {
+        "ja": "注意喚起は実行を確かめられず、技術的統制も台帳もない。",
+        "en": "A reminder cannot be verified and provides no technical control or inventory."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aaia-2",
+   "title": {
+    "ja": "ケース：需要予測モデルの更新とインシデント",
+    "en": "Case: A forecasting model update and incident"
+   },
+   "body": {
+    "ja": [
+     "小売業のB社は、需要予測モデルの出力から各店舗の発注を自動で決めている。モデルは毎週自動で再学習し、担当者の承認なしに本番へ反映される。版の記録は最新の1版だけを残す。",
+     "ある週の更新後、一部の店舗で通常の数倍の発注が出た。停止手順書はあるが試したことがなく、当直の担当者は停止を決める権限があるか分からず、半日待った。",
+     "調査すると、学習データの取込み元である外部の販売統計に不自然な値が混じっていた。取込み時の検証はなく、誰がいつ加工したかの履歴もない。",
+     "経営陣は「精度が戻るまで早く再学習を回したい」と考えている。復旧担当はバックアップのデータをそのまま戻す予定である。"
+    ],
+    "en": [
+     "Company B, a retailer, sets each store's orders automatically from a demand forecasting model. The model retrains weekly and goes to production without human approval. Only the latest version is kept.",
+     "After one weekly update, some stores ordered several times the usual quantity. A shutdown procedure exists but has never been exercised, and the on-call employee waited half a day, unsure of having authority to stop it.",
+     "Investigation found unnatural values in external sales statistics fed into training. There is no validation at ingestion and no history of who processed the data or when.",
+     "Management wants to rerun training quickly until accuracy returns. The recovery team plans to restore backup data as it is."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "直近の更新の記録",
+      "en": "Record of recent updates"
+     },
+     "headers": {
+      "ja": [
+       "週",
+       "承認",
+       "配備前試験",
+       "発注量（平常比）"
+      ],
+      "en": [
+       "Week",
+       "Approval",
+       "Pre-deployment test",
+       "Order volume (vs. normal)"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "第1週",
+        "なし",
+        "なし",
+        "1.0倍"
+       ],
+       [
+        "第2週",
+        "なし",
+        "なし",
+        "1.1倍"
+       ],
+       [
+        "第3週",
+        "なし",
+        "なし",
+        "3.8倍"
+       ]
+      ],
+      "en": [
+       [
+        "Week 1",
+        "None",
+        "None",
+        "1.0x"
+       ],
+       [
+        "Week 2",
+        "None",
+        "None",
+        "1.1x"
+       ],
+       [
+        "Week 3",
+        "None",
+        "None",
+        "3.8x"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "第3週の異常に対し、直ちに取るべき措置はどれか。",
+      "en": "What action should be taken immediately on the week 3 anomaly?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "異常値を含んだまま再学習を追加で実行する",
+        "en": "Run extra retraining with the anomalous values still included"
+       },
+       "exp": {
+        "ja": "汚染が残ったまま学習すると被害が広がる。",
+        "en": "Training on contaminated data would spread the harm."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "翌週の定期再学習で自然に直るかを様子見する",
+        "en": "Wait to see whether next week's scheduled retraining fixes it"
+       },
+       "exp": {
+        "ja": "様子見の間も自動発注が続き、拡大を防げない。",
+        "en": "Automated ordering continues while waiting, so nothing is contained."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "自動発注を止めて代替の発注手段に切り替え、拡大を封じ込める",
+        "en": "Stop automated ordering, switch to a fallback ordering method and contain the spread"
+       },
+       "exp": {
+        "ja": "封じ込めが先である。停止と代替手段で被害の拡大を防ぐ。",
+        "en": "Containment comes first; stopping and using a fallback prevents further damage."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "学習データの加工担当を特定するまで措置を保留する",
+        "en": "Hold action until the person who processed the data is identified"
+       },
+       "exp": {
+        "ja": "原因の特定を待つ間に損害が増える。",
+        "en": "Damage grows while waiting for attribution."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "半日の遅れの原因に対する勧告はどれか。",
+      "en": "Which recommendation addresses the half-day delay?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "停止の判断権限とエスカレーション経路を定め、手順を定期的に訓練する",
+        "en": "Define shutdown authority and escalation paths and exercise the procedure regularly"
+       },
+       "exp": {
+        "ja": "権限と経路が明確で訓練済みなら、時間的圧力の中でも実行できる。",
+        "en": "With clear, exercised authority and paths, the procedure can be executed under time pressure."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "停止手順書をより詳しくして共有フォルダに置く",
+        "en": "Expand the shutdown document and put it on a shared drive"
+       },
+       "exp": {
+        "ja": "文書の充実だけでは権限の曖昧さも未訓練も解消しない。",
+        "en": "A longer document resolves neither unclear authority nor lack of practice."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "停止は経営会議の開催後に限ると規定する",
+        "en": "Allow shutdown only after a management committee meets"
+       },
+       "exp": {
+        "ja": "影響の大きい決定を経営層が持つことはあるが、緊急時に動けない仕組みは遅れを固定する。",
+        "en": "Management may hold authority for major actions, but a rule that cannot act in emergencies locks in delay."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "当直者には状況の記録だけを任せる",
+        "en": "Limit on-call staff to recording the situation"
+       },
+       "exp": {
+        "ja": "停止できる人が不在になり、同じ遅れが起こる。",
+        "en": "No one on hand could stop it, so the delay would recur."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "変更管理の欠陥に対する勧告として最も適切なものはどれか。",
+      "en": "What is the most appropriate recommendation on change management?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "再学習を年1回にして、承認と試験は現状のままにする",
+        "en": "Retrain once a year and leave approval and testing unchanged"
+       },
+       "exp": {
+        "ja": "頻度を下げるとドリフトが増え、承認と試験の欠如は残る。",
+        "en": "Lower frequency increases drift and leaves approval and testing absent."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "反映後に発注量の月次レビューを追加する",
+        "en": "Add a monthly review of order volumes after deployment"
+       },
+       "exp": {
+        "ja": "事後の月次確認では、週次の異常な反映を防げない。",
+        "en": "An after-the-fact monthly review cannot block a bad weekly release."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "最新版を毎週上書き保存し、保存容量を節約する",
+        "en": "Keep overwriting the latest version to save storage"
+       },
+       "exp": {
+        "ja": "旧版がなければ戻せず、原因も追えない。",
+        "en": "Without earlier versions there is no rollback and no traceability."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "試験の合格基準を定め、承認された版だけを反映し、版と入力と出力を追跡して戻せるようにする",
+        "en": "Set test acceptance criteria, release only approved versions, and keep versions, inputs and outputs traceable and reversible"
+       },
+       "exp": {
+        "ja": "退行を配備前に捉え、根本原因分析とロールバックが可能になる。",
+        "en": "This catches regressions before release and enables root cause analysis and rollback."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "学習データの問題の根本原因として、監査人が指摘すべきものはどれか。",
+      "en": "Which root cause of the data problem should the auditor report?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "モデルの構造が単純で、外れ値に弱いこと",
+        "en": "The model architecture is too simple to cope with outliers"
+       },
+       "exp": {
+        "ja": "構造を変えても、不正な値が検証なしで入る状態は残る。",
+        "en": "A new architecture would still admit unvalidated values."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "取込み時の品質検証と、来歴・リネージの管理がないこと",
+        "en": "No quality validation at ingestion and no provenance or lineage management"
+       },
+       "exp": {
+        "ja": "検証がなければ異常値が入り、履歴がなければ改変を検知も追跡もできない。",
+        "en": "Without validation bad values enter, and without lineage changes can be neither detected nor traced."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "外部の統計を使ったこと自体",
+        "en": "The mere use of external statistics"
+       },
+       "exp": {
+        "ja": "外部データは管理すれば使える。問題は妥当性を確かめる統制の欠如である。",
+        "en": "External data can be used if controlled; the issue is the lack of validation."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "当直者が統計の中身を毎回確認しなかったこと",
+        "en": "The on-call employee did not read the statistics each time"
+       },
+       "exp": {
+        "ja": "個人の目視に頼る前提で、仕組みの欠陥を見誤っている。",
+        "en": "This relies on manual eyeballing and misses the control design gap."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "復旧にあたり監査人が確認を求めるべきことはどれか。",
+      "en": "What should the auditor ask to be confirmed before recovery?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "バックアップに侵害の痕跡や破損がないかを確かめてから戻す",
+        "en": "Check backups for signs of compromise or corruption before restoring"
+       },
+       "exp": {
+        "ja": "復旧用の資産は完全性を確認してから使う。",
+        "en": "Recovery assets are verified for integrity before use."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "最も新しいバックアップを優先し、検査は復旧後に行う",
+        "en": "Prefer the newest backup and inspect it after restoration"
+       },
+       "exp": {
+        "ja": "最新版ほど汚染を含むおそれがある。戻した後の検査では再発する。",
+        "en": "The newest copy may well be contaminated; checking afterwards invites recurrence."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "経営陣の希望する期日に合わせて検査を省く",
+        "en": "Skip inspection to meet management's desired date"
+       },
+       "exp": {
+        "ja": "期日は完全性の確認を省く根拠にならない。",
+        "en": "A deadline does not justify skipping integrity verification."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "教訓の共有は復旧がすべて終わるまで控える",
+        "en": "Withhold lessons learned until recovery is fully complete"
+       },
+       "exp": {
+        "ja": "教訓は特定した時点で共有することが多くの場合望ましく、復旧の確認にもならない。",
+        "en": "Lessons are usually best shared when identified, and this verifies nothing about recovery."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aaia-3",
+   "title": {
+    "ja": "ケース：保険金査定AIの監査手続",
+    "en": "Case: Audit procedures for a claims assessment AI"
+   },
+   "body": {
+    "ja": [
+     "C保険は、保険金の請求をAIが「自動支払」か「人の査定」に振り分けている。内部監査部門はこのAIの監査を始めた。監査委員会は公平性と統制の有効性に関心を持つ。",
+     "監査チームは会計とIT監査の経験者だけで構成される。予備調査では、AIの判定が他の支払システムや顧客管理システムとどう連携するかを整理していない。",
+     "査定部門は「高額の上書きはすべて上長が承認している」と説明した。監査人は1日だけ承認作業を見学した。部門が抽出した判定ログの一覧も受け取った。",
+     "監査チームは時間が足りないため、個人の医療情報を含むログを外部のLLMに入力して分析し、その出力をそのまま監査調書にすることを検討している。"
+    ],
+    "en": [
+     "C Insurance uses AI to route claims to either automatic payment or human assessment. Internal audit has started an audit of this AI. The audit committee cares about fairness and control effectiveness.",
+     "The audit team consists only of people with financial and IT audit experience. The preliminary survey has not mapped how the AI's decisions link to the payment and customer systems.",
+     "The claims department states that supervisors approve every high-value override. The auditor observed approval work for one day and also received a decision log extracted by the department.",
+     "Short of time, the team is considering feeding logs containing personal medical information to an external LLM and using its output directly as workpapers."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "収集済みの情報",
+      "en": "Information collected"
+     },
+     "headers": {
+      "ja": [
+       "情報",
+       "入手方法",
+       "確認状況"
+      ],
+      "en": [
+       "Information",
+       "How obtained",
+       "Status"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "承認しているとの説明",
+        "担当者への質問",
+        "裏付けなし"
+       ],
+       [
+        "承認作業の様子",
+        "監査人の観察（1日）",
+        "記録なし"
+       ],
+       [
+        "判定ログの一覧",
+        "査定部門が抽出",
+        "抽出条件・欠落は未確認"
+       ],
+       [
+        "支払実績",
+        "監査人がシステムから直接取得",
+        "件数を照合済み"
+       ]
+      ],
+      "en": [
+       [
+        "Statement that approvals occur",
+        "Inquiry of staff",
+        "Not corroborated"
+       ],
+       [
+        "Approval activity",
+        "Auditor observation (one day)",
+        "No record"
+       ],
+       [
+        "Decision log list",
+        "Extracted by claims department",
+        "Criteria and completeness unchecked"
+       ],
+       [
+        "Payment records",
+        "Obtained directly from system by auditor",
+        "Counts reconciled"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "監査計画の段階で、最も優先して行うべきことはどれか。",
+      "en": "What should take priority at the planning stage?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "AIのアルゴリズムのコードを全行読んで正しさを確かめる",
+        "en": "Read every line of the algorithm code to verify correctness"
+       },
+       "exp": {
+        "ja": "範囲の把握前にコードへ集中すると、影響や連携の領域が漏れる。",
+        "en": "Diving into code before scoping misses impact and integration areas."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "他社の監査手続書をそのまま採用する",
+        "en": "Adopt another company's audit program as it is"
+       },
+       "exp": {
+        "ja": "自社の配備状況や影響が反映されない。",
+        "en": "It does not reflect the organization's own deployment and impact."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "支払実績の金額集計から着手する",
+        "en": "Start by totaling payment amounts"
+       },
+       "exp": {
+        "ja": "集計は手続の一部で、監査範囲を定める前提にならない。",
+        "en": "Totals are one procedure and do not establish scope."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "配備と影響する意思決定と学習方法を把握し、システム間の依存を含めて範囲を定める",
+        "en": "Understand deployment, affected decisions and training, and scope the audit including system dependencies"
+       },
+       "exp": {
+        "ja": "配備と影響の把握が第一歩で、連携部分が監査範囲から漏れないようにする。",
+        "en": "Understanding deployment and impact comes first, ensuring interactions are not left out of scope."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "監査チームの構成に対する対応として適切なものはどれか。",
+      "en": "How should the team composition be addressed?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "経験年数の長い監査人を1人追加する",
+        "en": "Add one more long-tenured auditor"
+       },
+       "exp": {
+        "ja": "同じ専門の増員では、不足する知識は補えない。",
+        "en": "More of the same expertise does not fill the gap."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "データサイエンス、法務、セキュリティなどの知識を組み合わせる",
+        "en": "Combine knowledge in data science, legal, security and other fields"
+       },
+       "exp": {
+        "ja": "学際的なチームは公平性や説明可能性のリスクを特定しやすい。",
+        "en": "A multidisciplinary team identifies fairness and explainability risks more effectively."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "査定部門のモデル開発者を監査チームの責任者にする",
+        "en": "Make the claims model developer the audit lead"
+       },
+       "exp": {
+        "ja": "自分の仕事を評価することになり、独立性を損なう。",
+        "en": "Evaluating one's own work impairs independence."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "公平性は監査範囲から外す",
+        "en": "Exclude fairness from the scope"
+       },
+       "exp": {
+        "ja": "監査委員会の関心事項を落とすことになる。",
+        "en": "This drops a matter the audit committee cares about."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "高額の上書き承認の有効性を結論するために、次に行うべき手続はどれか。",
+      "en": "Which procedure should come next to conclude on override approvals?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "期間中の上書きを母集団として標本を抽出し、承認の記録を点検する",
+        "en": "Sample overrides from the period as the population and inspect approval records"
+       },
+       "exp": {
+        "ja": "質問と1日の観察では足りない。期間を代表する標本で逸脱率を評価する。",
+        "en": "Inquiry and one day's observation are insufficient; a sample covering the period allows the deviation rate to be evaluated."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "担当者全員から承認している旨の確認書を集める",
+        "en": "Collect written confirmations from all staff that they approve"
+       },
+       "exp": {
+        "ja": "文書にしても内容は質問への回答で、有効性の裏付けにならない。",
+        "en": "Written confirmations are still inquiry and do not corroborate effectiveness."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "見学の日数を1日から2日に増やして結論する",
+        "en": "Extend observation from one day to two and conclude"
+       },
+       "exp": {
+        "ja": "観察は見た時点に限られ、行動も変わりうる。",
+        "en": "Observation is limited to the moments seen and can alter behavior."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "金額が最大の5件を調べ、全体に推定する",
+        "en": "Examine the five largest items and project to the whole"
+       },
+       "exp": {
+        "ja": "特定項目の抽出は母集団に推定できない。",
+        "en": "Targeted selection cannot be projected to the population."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "受け取った判定ログと支払実績の扱いとして適切なものはどれか。",
+      "en": "How should the decision log and payment records be treated?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "件数が多いので、ログはそのまま分析に使う",
+        "en": "Use the log as is because it is large"
+       },
+       "exp": {
+        "ja": "量は質の低さを補えない。欠落があれば結論を誤る。",
+        "en": "Quantity cannot offset poor quality; gaps would mislead."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "部門が抽出したログの方が詳しいので、直接取得した支払実績より信頼する",
+        "en": "Trust the department's log over directly obtained records because it is more detailed"
+       },
+       "exp": {
+        "ja": "詳しさは信頼性と別である。監査人が直接入手した証拠の方が一般に信頼性が高い。",
+        "en": "Detail is not reliability; directly obtained evidence is generally more reliable."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "抽出条件と欠落を試験し、支払実績との照合で正確性と完全性を確かめる",
+        "en": "Test the extraction criteria and completeness and reconcile with payment records"
+       },
+       "exp": {
+        "ja": "会社作成の情報は正確性と完全性を確かめてから証拠にする。",
+        "en": "Company-produced information is verified for accuracy and completeness before use as evidence."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "査定部門長の署名があれば正確性の確認を省く",
+        "en": "Skip accuracy testing if the department head signs the list"
+       },
+       "exp": {
+        "ja": "署名は抽出内容の完全性を証明しない。",
+        "en": "A signature does not prove the extract is complete."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "外部LLMの利用案に対する監査責任者の判断はどれか。",
+      "en": "What should the audit lead decide about the external LLM proposal?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "時間短縮のため、案のとおり進める",
+        "en": "Proceed as proposed to save time"
+       },
+       "exp": {
+        "ja": "医療情報の漏えいと未検証の調書の二つの問題がある。",
+        "en": "This creates both a leakage risk and unverified workpapers."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "データの持出しを統制・最小化し、出力は監査人が検証して調書をレビューする",
+        "en": "Control and minimize data exposure, have auditors verify the output and review the workpapers"
+       },
+       "exp": {
+        "ja": "機微データには強い統制が要り、結論の責任は人が負う。",
+        "en": "Sensitive data needs strong control, and people remain responsible for conclusions."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "氏名だけを消せば、出力はレビューなしで調書にできる",
+        "en": "Delete names only and use the output as workpapers without review"
+       },
+       "exp": {
+        "ja": "氏名以外から個人が分かることがあり、人のレビューも欠ける。",
+        "en": "Individuals may still be identifiable, and human review is still missing."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "LLMを責任者として調書に記載する",
+        "en": "Record the LLM as the responsible preparer"
+       },
+       "exp": {
+        "ja": "生成AIは法的な説明責任を負えない。",
+        "en": "Generative AI cannot be legally accountable."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "q": {
+      "ja": "公平性の問題が見つかった場合の報告として最も適切なものはどれか。",
+      "en": "If a fairness issue is found, which reporting approach is best?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "技術指標の一覧を付録なしで本文に並べる",
+        "en": "List technical metrics in the body with no explanation"
+       },
+       "exp": {
+        "ja": "経営陣が判断や行動に使えない。",
+        "en": "Management cannot decide or act on it."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "問題があるとだけ述べ、改善策は査定部門に任せて記載しない",
+        "en": "State only that a problem exists and omit remediation"
+       },
+       "exp": {
+        "ja": "実行可能な洞察がなく、監査の価値が下がる。",
+        "en": "Without actionable insight the audit adds little."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "公平性の目標との差と判断要因を分かる形で示し、実行可能な改善策とトレードオフを述べる",
+        "en": "Explain the gap from fairness objectives and decision drivers clearly, with actionable remediation and trade-offs"
+       },
+       "exp": {
+        "ja": "出力が表明した目標に沿うかを検証し、非技術者が理解できる形で伝える。",
+        "en": "It tests outputs against stated objectives and communicates so non-technical stakeholders understand."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "モデルの精度が高ければ、公平性の所見は省く",
+        "en": "Drop the fairness finding if model accuracy is high"
+       },
+       "exp": {
+        "ja": "精度と公平性は別の特性で、高精度でも偏りは残る。",
+        "en": "Accuracy and fairness are distinct; bias can persist with high accuracy."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "d": "D1",
+   "title": "AIガバナンスの全体像",
+   "titleEn": "Overview of AI governance",
+   "tree": {
+    "label": "AIガバナンス",
+    "labelEn": "AI governance",
+    "children": [
+     {
+      "label": "経営の関与",
+      "labelEn": "Leadership commitment",
+      "children": [
+       {
+        "label": "取締役会が目的と利用原則を定める",
+        "labelEn": "The board sets AI objectives and usage principles"
+       },
+       {
+        "label": "経営層がリスク判断に責任を負う",
+        "labelEn": "Executive leadership is accountable for risk decisions"
+       }
+      ]
+     },
+     {
+      "label": "体制",
+      "labelEn": "Structure",
+      "children": [
+       {
+        "label": "取組みごとの所有者",
+        "labelEn": "An owner for each AI initiative"
+       },
+       {
+        "label": "法務・プライバシー・人事・倫理・経営の委員会",
+        "labelEn": "Committee with legal, privacy, HR, ethics and business members"
+       },
+       {
+        "label": "人とAIの監視の役割分担",
+        "labelEn": "Defined roles for human oversight of AI"
+       }
+      ]
+     },
+     {
+      "label": "運用への落とし込み",
+      "labelEn": "Operationalization",
+      "children": [
+       {
+        "label": "方針・手順・承認",
+        "labelEn": "Policies, procedures and approvals"
+       },
+       {
+        "label": "技術的統制",
+        "labelEn": "Technical controls"
+       },
+       {
+        "label": "シャドーAIの把握",
+        "labelEn": "Shadow AI discovery"
+       }
+      ]
+     },
+     {
+      "label": "台帳と廃止",
+      "labelEn": "Inventory and decommissioning",
+      "children": [
+       {
+        "label": "AIインベントリ",
+        "labelEn": "AI inventory"
+       },
+       {
+        "label": "安全な廃止・段階停止",
+        "labelEn": "Safe decommissioning and phase-out"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "AIリスク管理の全体像",
+   "titleEn": "Overview of AI risk management",
+   "tree": {
+    "label": "AIリスク管理",
+    "labelEn": "AI risk management",
+    "children": [
+     {
+      "label": "評価の2階層",
+      "labelEn": "Two assessment levels",
+      "children": [
+       {
+        "label": "組織レベル：全体の準備状況",
+        "labelEn": "Organization level: overall readiness"
+       },
+       {
+        "label": "システムレベル：モデル・用途ごと",
+        "labelEn": "System level: each model or use case"
+       }
+      ]
+     },
+     {
+      "label": "NIST AI RMFの中核",
+      "labelEn": "NIST AI RMF Core",
+      "children": [
+       {
+        "label": "GOVERN",
+        "labelEn": "GOVERN"
+       },
+       {
+        "label": "MAP",
+        "labelEn": "MAP",
+        "note": "文脈を把握しgo/no-goを判断",
+        "noteEn": "Establish context and inform go/no-go"
+       },
+       {
+        "label": "MEASURE",
+        "labelEn": "MEASURE"
+       },
+       {
+        "label": "MANAGE",
+        "labelEn": "MANAGE"
+       }
+      ]
+     },
+     {
+      "label": "高優先リスクへの対応",
+      "labelEn": "Responses to high-priority risk",
+      "children": [
+       {
+        "label": "低減",
+        "labelEn": "Mitigate"
+       },
+       {
+        "label": "移転",
+        "labelEn": "Transfer"
+       },
+       {
+        "label": "回避",
+        "labelEn": "Avoid"
+       },
+       {
+        "label": "受容",
+        "labelEn": "Accept"
+       }
+      ]
+     },
+     {
+      "label": "対応後",
+      "labelEn": "After treatment",
+      "children": [
+       {
+        "label": "残留リスクの文書化",
+        "labelEn": "Document residual risk"
+       },
+       {
+        "label": "許容度は組織が文脈で決める",
+        "labelEn": "Tolerance is set by the organization in context"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "第三者AIのリスクの全体像",
+   "titleEn": "Overview of third-party AI risk",
+   "tree": {
+    "label": "第三者のAI・データ",
+    "labelEn": "Third-party AI and data",
+    "children": [
+     {
+      "label": "調達",
+      "labelEn": "Procurement",
+      "children": [
+       {
+        "label": "最初の防衛線の一つ",
+        "labelEn": "One of the first lines of defense"
+       }
+      ]
+     },
+     {
+      "label": "依存する部品",
+      "labelEn": "Components depended on",
+      "children": [
+       {
+        "label": "調達データ",
+        "labelEn": "Procured data"
+       },
+       {
+        "label": "事前学習モデル",
+        "labelEn": "Pre-trained models"
+       },
+       {
+        "label": "ライブラリ",
+        "labelEn": "Libraries"
+       }
+      ]
+     },
+     {
+      "label": "継続管理",
+      "labelEn": "Ongoing management",
+      "children": [
+       {
+        "label": "高リスク依存先の緊急時手順",
+        "labelEn": "Contingency procedures for high-risk dependencies"
+       },
+       {
+        "label": "事前学習モデルの監視",
+        "labelEn": "Monitoring of pre-trained models"
+       },
+       {
+        "label": "対応の委託は契約で権限を明確化",
+        "labelEn": "Contracts define authority for delegated response"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "プライバシーとデータガバナンスの全体像",
+   "titleEn": "Overview of privacy and data governance",
+   "tree": {
+    "label": "AIのプライバシー",
+    "labelEn": "Privacy in AI",
+    "children": [
+     {
+      "label": "固有のリスク",
+      "labelEn": "Specific risks",
+      "children": [
+       {
+        "label": "学習データの記憶と出力",
+        "labelEn": "Memorization and disclosure of training data"
+       },
+       {
+        "label": "情報の結合による推論",
+        "labelEn": "Inference by linking sources"
+       }
+      ]
+     },
+     {
+      "label": "統制",
+      "labelEn": "Controls",
+      "children": [
+       {
+        "label": "開示と同意",
+        "labelEn": "Disclosure and consent"
+       },
+       {
+        "label": "削除と保持",
+        "labelEn": "Deletion and retention"
+       },
+       {
+        "label": "組入れと除外",
+        "labelEn": "Inclusion and opt-out"
+       },
+       {
+        "label": "最小権限と暗号化",
+        "labelEn": "Least privilege and encryption"
+       }
+      ]
+     },
+     {
+      "label": "影響評価",
+      "labelEn": "Impact assessments",
+      "children": [
+       {
+        "label": "PIAは早い段階で",
+        "labelEn": "PIA early in the lifecycle"
+       },
+       {
+        "label": "データ保護影響評価",
+        "labelEn": "Data protection impact assessment"
+       },
+       {
+        "label": "基本権影響評価",
+        "labelEn": "Fundamental rights impact assessment",
+        "note": "対象の配備者が配備前に実施",
+        "noteEn": "Performed by covered deployers before deployment"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "信頼できるAIと規制の全体像",
+   "titleEn": "Overview of trustworthy AI and regulation",
+   "tree": {
+    "label": "倫理・規制・標準",
+    "labelEn": "Ethics, regulation and standards",
+    "children": [
+     {
+      "label": "信頼できるAIの特性",
+      "labelEn": "Trustworthy AI characteristics",
+      "children": [
+       {
+        "label": "妥当性と信頼性",
+        "labelEn": "Valid and reliable"
+       },
+       {
+        "label": "安全",
+        "labelEn": "Safe"
+       },
+       {
+        "label": "セキュアと回復力",
+        "labelEn": "Secure and resilient"
+       },
+       {
+        "label": "説明責任と透明性",
+        "labelEn": "Accountable and transparent"
+       },
+       {
+        "label": "説明可能と解釈可能",
+        "labelEn": "Explainable and interpretable"
+       },
+       {
+        "label": "プライバシー強化",
+        "labelEn": "Privacy-enhanced"
+       },
+       {
+        "label": "有害なバイアスを管理した公平",
+        "labelEn": "Fair with harmful bias managed"
+       }
+      ]
+     },
+     {
+      "label": "EU AI法の4段階",
+      "labelEn": "EU AI Act risk tiers",
+      "children": [
+       {
+        "label": "禁止（許容できないリスク）",
+        "labelEn": "Prohibited (unacceptable risk)"
+       },
+       {
+        "label": "高リスク",
+        "labelEn": "High risk"
+       },
+       {
+        "label": "透明性リスク",
+        "labelEn": "Transparency risk"
+       },
+       {
+        "label": "最小・無リスク",
+        "labelEn": "Minimal or no risk"
+       }
+      ]
+     },
+     {
+      "label": "標準と原則",
+      "labelEn": "Standards and principles",
+      "children": [
+       {
+        "label": "ISO/IEC 42001：マネジメントシステム",
+        "labelEn": "ISO/IEC 42001: management system"
+       },
+       {
+        "label": "NIST AI RMF：リスク管理の方法論",
+        "labelEn": "NIST AI RMF: risk management approach"
+       },
+       {
+        "label": "OECD AI原則",
+        "labelEn": "OECD AI Principles"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "AI固有のデータ管理の全体像",
+   "titleEn": "Overview of AI data management",
+   "tree": {
+    "label": "学習データの統制",
+    "labelEn": "Controls over training data",
+    "children": [
+     {
+      "label": "品質",
+      "labelEn": "Quality",
+      "children": [
+       {
+        "label": "正確性と完全性",
+        "labelEn": "Accuracy and completeness"
+       },
+       {
+        "label": "関連性と適切性",
+        "labelEn": "Relevance and appropriateness"
+       },
+       {
+        "label": "代表性（多様性）",
+        "labelEn": "Representativeness and diversity"
+       }
+      ]
+     },
+     {
+      "label": "追跡",
+      "labelEn": "Traceability",
+      "children": [
+       {
+        "label": "来歴",
+        "labelEn": "Provenance"
+       },
+       {
+        "label": "リネージ",
+        "labelEn": "Lineage"
+       },
+       {
+        "label": "無断改変の検知",
+        "labelEn": "Detection of unauthorized changes"
+       }
+      ]
+     },
+     {
+      "label": "注意点",
+      "labelEn": "Pitfalls",
+      "children": [
+       {
+        "label": "標本の偏りによる系統誤差",
+        "labelEn": "Systematic error from unrepresentative samples"
+       },
+       {
+        "label": "文脈の喪失と陳腐化",
+        "labelEn": "Loss of context and staleness"
+       },
+       {
+        "label": "ラベル付けの精査",
+        "labelEn": "Scrutiny of labeling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "ライフサイクルと変更管理の全体像",
+   "titleEn": "Overview of the lifecycle and change management",
+   "tree": {
+    "label": "AIライフサイクル",
+    "labelEn": "AI lifecycle",
+    "children": [
+     {
+      "label": "開発",
+      "labelEn": "Development",
+      "children": [
+       {
+        "label": "データ取得",
+        "labelEn": "Data acquisition"
+       },
+       {
+        "label": "モデル開発",
+        "labelEn": "Model development"
+       },
+       {
+        "label": "妥当性確認と試験",
+        "labelEn": "Validation and testing"
+       }
+      ]
+     },
+     {
+      "label": "配備と運用",
+      "labelEn": "Deployment and operation",
+      "children": [
+       {
+        "label": "合格指標を満たして配備",
+        "labelEn": "Deploy when acceptance metrics are met"
+       },
+       {
+        "label": "監視と保守",
+        "labelEn": "Monitoring and maintenance"
+       },
+       {
+        "label": "ドリフトと再学習",
+        "labelEn": "Drift and retraining"
+       }
+      ]
+     },
+     {
+      "label": "変更管理",
+      "labelEn": "Change management",
+      "children": [
+       {
+        "label": "承認された変更だけを反映",
+        "labelEn": "Release only approved changes"
+       },
+       {
+        "label": "退行テスト",
+        "labelEn": "Regression testing"
+       },
+       {
+        "label": "版・入力・出力の追跡",
+        "labelEn": "Traceability of versions, inputs and outputs"
+       },
+       {
+        "label": "ロールバック",
+        "labelEn": "Rollback"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "人の監督と試験の全体像",
+   "titleEn": "Overview of human oversight and testing",
+   "tree": {
+    "label": "監督と試験",
+    "labelEn": "Supervision and testing",
+    "children": [
+     {
+      "label": "人の監督",
+      "labelEn": "Human oversight",
+      "children": [
+       {
+        "label": "能力・訓練・権限のある担当",
+        "labelEn": "Competent, trained and authorized overseers"
+       },
+       {
+        "label": "出力の無視・上書き・停止",
+        "labelEn": "Disregard, override or stop"
+       },
+       {
+        "label": "自動化バイアスと忌避",
+        "labelEn": "Automation bias and aversion"
+       }
+      ]
+     },
+     {
+      "label": "運用の監視",
+      "labelEn": "Operational monitoring",
+      "children": [
+       {
+        "label": "ログの保存",
+        "labelEn": "Log retention"
+       },
+       {
+        "label": "市販後監視",
+        "labelEn": "Post-market monitoring"
+       },
+       {
+        "label": "意図と異なる挙動は切離し・停止",
+        "labelEn": "Disengage or deactivate off-purpose behavior"
+       }
+      ]
+     },
+     {
+      "label": "試験",
+      "labelEn": "Testing",
+      "children": [
+       {
+        "label": "敵対的テストとレッドチーム",
+        "labelEn": "Adversarial testing and red teaming"
+       },
+       {
+        "label": "公平性と堅牢性",
+        "labelEn": "Fairness and robustness"
+       },
+       {
+        "label": "配備前と運用中の定期試験",
+        "labelEn": "Testing before deployment and regularly in operation"
+       },
+       {
+        "label": "独立した評価者",
+        "labelEn": "Independent assessors"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "AI固有の脅威の全体像",
+   "titleEn": "Overview of AI-specific threats",
+   "tree": {
+    "label": "AIへの脅威",
+    "labelEn": "Threats to AI",
+    "children": [
+     {
+      "label": "学習段階",
+      "labelEn": "Training stage",
+      "children": [
+       {
+        "label": "データポイズニング",
+        "labelEn": "Data poisoning"
+       },
+       {
+        "label": "バックドアポイズニング",
+        "labelEn": "Backdoor poisoning"
+       }
+      ]
+     },
+     {
+      "label": "配備段階",
+      "labelEn": "Deployment stage",
+      "children": [
+       {
+        "label": "回避攻撃",
+        "labelEn": "Evasion attacks"
+       },
+       {
+        "label": "プロンプトインジェクション",
+        "labelEn": "Prompt injection"
+       }
+      ]
+     },
+     {
+      "label": "プライバシーと盗用",
+      "labelEn": "Privacy and theft",
+      "children": [
+       {
+        "label": "メンバーシップ推論",
+        "labelEn": "Membership inference"
+       },
+       {
+        "label": "モデル抽出",
+        "labelEn": "Model extraction"
+       }
+      ]
+     },
+     {
+      "label": "エージェント",
+      "labelEn": "Agents",
+      "children": [
+       {
+        "label": "目的の乗っ取り",
+        "labelEn": "Goal hijacking"
+       },
+       {
+        "label": "ツールの悪用",
+        "labelEn": "Tool misuse"
+       },
+       {
+        "label": "記憶の汚染",
+        "labelEn": "Memory poisoning"
+       },
+       {
+        "label": "専用のIDが必要",
+        "labelEn": "Need for a dedicated identity"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "AIインシデント対応の全体像",
+   "titleEn": "Overview of AI incident response",
+   "tree": {
+    "label": "インシデント対応",
+    "labelEn": "Incident response",
+    "children": [
+     {
+      "label": "準備",
+      "labelEn": "Preparation",
+      "children": [
+       {
+        "label": "所有者と判断権限",
+        "labelEn": "Owner and decision authority"
+       },
+       {
+        "label": "エスカレーション経路",
+        "labelEn": "Escalation path"
+       },
+       {
+        "label": "代替手段",
+        "labelEn": "Fallback"
+       },
+       {
+        "label": "停止手順の定期試験",
+        "labelEn": "Regular exercise of shutdown procedures"
+       }
+      ]
+     },
+     {
+      "label": "対応と復旧",
+      "labelEn": "Response and recovery",
+      "children": [
+       {
+        "label": "封じ込め",
+        "labelEn": "Containment"
+       },
+       {
+        "label": "根絶",
+        "labelEn": "Eradication"
+       },
+       {
+        "label": "バックアップの完全性確認",
+        "labelEn": "Verify backup integrity"
+       },
+       {
+        "label": "教訓の早期共有",
+        "labelEn": "Share lessons early"
+       }
+      ]
+     },
+     {
+      "label": "EU AI法の報告期限",
+      "labelEn": "EU AI Act reporting deadlines",
+      "children": [
+       {
+        "label": "原則15日以内",
+        "labelEn": "Generally within 15 days"
+       },
+       {
+        "label": "死亡は10日以内",
+        "labelEn": "Within 10 days for death"
+       },
+       {
+        "label": "広範な侵害などは2日以内",
+        "labelEn": "Within 2 days for widespread infringement and similar"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "AI監査の計画の全体像",
+   "titleEn": "Overview of AI audit planning",
+   "tree": {
+    "label": "監査の計画と設計",
+    "labelEn": "Audit planning and design",
+    "children": [
+     {
+      "label": "把握",
+      "labelEn": "Understanding",
+      "children": [
+       {
+        "label": "AIの配備場所",
+        "labelEn": "Where AI is deployed"
+       },
+       {
+        "label": "影響する意思決定",
+        "labelEn": "Decisions influenced"
+       },
+       {
+        "label": "学習方法",
+        "labelEn": "How it was trained"
+       }
+      ]
+     },
+     {
+      "label": "焦点",
+      "labelEn": "Focus",
+      "children": [
+       {
+        "label": "ガバナンス",
+        "labelEn": "Governance"
+       },
+       {
+        "label": "システム間の統合",
+        "labelEn": "System integration"
+       }
+      ]
+     },
+     {
+      "label": "体制と枠組み",
+      "labelEn": "Team and frameworks",
+      "children": [
+       {
+        "label": "学際的なチーム",
+        "labelEn": "Multidisciplinary team"
+       },
+       {
+        "label": "IIAのAI監査フレームワーク",
+        "labelEn": "IIA AI Auditing Framework"
+       }
+      ]
+     },
+     {
+      "label": "AIによる計画支援",
+      "labelEn": "AI support for planning",
+      "children": [
+       {
+        "label": "高リスク領域の優先付け",
+        "labelEn": "Prioritizing high-risk areas"
+       },
+       {
+        "label": "依存関係の可視化",
+        "labelEn": "Visualizing dependencies"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "試験とサンプリングの全体像",
+   "titleEn": "Overview of testing and sampling",
+   "tree": {
+    "label": "監査の試験",
+    "labelEn": "Audit testing",
+    "children": [
+     {
+      "label": "サンプリング",
+      "labelEn": "Sampling",
+      "children": [
+       {
+        "label": "全項目に抽出の機会",
+        "labelEn": "Every item has a chance of selection"
+       },
+       {
+        "label": "逸脱率と許容逸脱率",
+        "labelEn": "Deviation rate versus tolerable rate"
+       },
+       {
+        "label": "逸脱の質的側面",
+        "labelEn": "Qualitative aspects of deviations"
+       }
+      ]
+     },
+     {
+      "label": "リスク",
+      "labelEn": "Risks",
+      "children": [
+       {
+        "label": "サンプリングリスク",
+        "labelEn": "Sampling risk"
+       },
+       {
+        "label": "非サンプリングリスク",
+        "labelEn": "Non-sampling risk"
+       }
+      ]
+     },
+     {
+      "label": "他の方法",
+      "labelEn": "Other approaches",
+      "children": [
+       {
+        "label": "特定項目の抽出は推定不可",
+        "labelEn": "Targeted selection cannot be projected"
+       },
+       {
+        "label": "AIによる全件分析",
+        "labelEn": "AI analysis of the full population"
+       },
+       {
+        "label": "継続的な自動検査",
+        "labelEn": "Continuous automated testing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "監査証拠とデータ品質の全体像",
+   "titleEn": "Overview of audit evidence and data quality",
+   "tree": {
+    "label": "監査証拠",
+    "labelEn": "Audit evidence",
+    "children": [
+     {
+      "label": "評価の尺度",
+      "labelEn": "Measures",
+      "children": [
+       {
+        "label": "十分性：量",
+        "labelEn": "Sufficiency: quantity"
+       },
+       {
+        "label": "適切性：関連性と信頼性",
+        "labelEn": "Appropriateness: relevance and reliability"
+       }
+      ]
+     },
+     {
+      "label": "収集技法",
+      "labelEn": "Techniques",
+      "children": [
+       {
+        "label": "質問（単独では不十分）",
+        "labelEn": "Inquiry (not sufficient alone)"
+       },
+       {
+        "label": "観察（その時点に限る）",
+        "labelEn": "Observation (limited to that moment)"
+       },
+       {
+        "label": "再実施（監査人が独立に実行）",
+        "labelEn": "Reperformance (independently executed)"
+       }
+      ]
+     },
+     {
+      "label": "会社作成の情報",
+      "labelEn": "Company-produced information",
+      "children": [
+       {
+        "label": "正確性と完全性",
+        "labelEn": "Accuracy and completeness"
+       },
+       {
+        "label": "精度と詳細さ",
+        "labelEn": "Precision and detail"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "AI監査の報告の全体像",
+   "titleEn": "Overview of AI audit reporting",
+   "tree": {
+    "label": "成果物と報告",
+    "labelEn": "Outputs and reports",
+    "children": [
+     {
+      "label": "人の責任",
+      "labelEn": "Human responsibility",
+      "children": [
+       {
+        "label": "AIの結果をレビュー",
+        "labelEn": "Review AI-generated results"
+       },
+       {
+        "label": "異常を調査し文脈を加える",
+        "labelEn": "Investigate anomalies and add context"
+       },
+       {
+        "label": "最終責任は人",
+        "labelEn": "Final accountability rests with people"
+       }
+      ]
+     },
+     {
+      "label": "内容",
+      "labelEn": "Content",
+      "children": [
+       {
+        "label": "実行可能な洞察",
+        "labelEn": "Actionable insight"
+       },
+       {
+        "label": "公平性の目標との整合",
+        "labelEn": "Alignment with fairness objectives"
+       },
+       {
+        "label": "トレードオフの透明性",
+        "labelEn": "Transparency of trade-offs"
+       }
+      ]
+     },
+     {
+      "label": "伝え方",
+      "labelEn": "Communication",
+      "children": [
+       {
+        "label": "SHAP・LIMEで判断を説明",
+        "labelEn": "Explain decisions with SHAP and LIME"
+       },
+       {
+        "label": "非技術者に分かる表現",
+        "labelEn": "Plain language for non-technical readers"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

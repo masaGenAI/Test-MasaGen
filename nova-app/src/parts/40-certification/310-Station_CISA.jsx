@@ -5,11 +5,13 @@ const Station_CISA = makeSecGovStation({
   EXAM_PLAN: { D1:8, D2:8, D3:6, D4:13, D5:13 }, // 模擬試験1セットの分野別の問題数（5セットが重ならないよう、難問プールは各分野この5倍以上）
   C: { primary:"#2C5282", deep:"#1A365D", light:"#E7EEF6", mid:"#AFC4DD", ink:"#0E1B2A", ok:"#1F8A70", ng:"#C0392B", accent:"#3E6DA8" },
   PASS: 70, STORE_KEY: "cisa_hub_study_v1",
-  noteJa: "CISA（ISACA）の非公式学習補助です。ISACAとの提携・公式認定ではありません。最新の試験要項（Exam Content Outline・2024年8月改定）は公式で確認してください。",
-  noteEn: "Unofficial study aid for CISA (ISACA). Not affiliated with or endorsed by ISACA. Verify the current Exam Content Outline (Aug 2024 update) officially.",
+  // 記述式・シナリオ・本試験形式ケース・展開ツリー（日英）は CISA_EXTRA（data/abitus/build_extra.py が生成）
+  WRITTEN: CISA_EXTRA.WRITTEN, SCEN: CISA_EXTRA.SCEN, CASES: CISA_EXTRA.CASES, TREES: CISA_EXTRA.TREES,
+  noteJa: "CISA（ISACA）の非公式学習補助です。ISACAとの提携・公式認定ではありません。最新の試験要項（Exam Content Outline・2024年8月改定）は公式で確認してください。記述式・シナリオ・本試験形式ケースは理解を深める練習用です（本番は選択式のみ）。",
+  noteEn: "Unofficial study aid for CISA (ISACA). Not affiliated with or endorsed by ISACA. Verify the current Exam Content Outline (Aug 2024 update) officially. Written items, scenarios and exam-style cases are practice for understanding (the real exam is multiple choice only).",
   T: {
-    ja: { appTitle:"CISA", appSub:"公認情報システム監査人・ISACA", tabHome:"進捗", tabQuiz:"クイズ", tabExam:"模擬試験", tabReview:"復習", tabDiagram:"図解", tabCompare:"比較表", tabConfuse:"混同", tabGlossary:"用語集", loading:"読み込み中..." },
-    en: { appTitle:"CISA", appSub:"Certified Information Systems Auditor · ISACA", tabHome:"Progress", tabQuiz:"Quiz", tabExam:"Mock exam", tabReview:"Review", tabDiagram:"Diagrams", tabCompare:"Compare", tabConfuse:"Confusables", tabGlossary:"Glossary", loading:"Loading..." },
+    ja: { appTitle:"CISA", appSub:"公認情報システム監査人・ISACA", tabHome:"進捗", tabQuiz:"クイズ", tabExam:"模擬試験", tabCases:"本試験形式ケース", tabReview:"復習", tabDiagram:"図解", tabCompare:"比較表", tabConfuse:"混同", tabGlossary:"用語集", loading:"読み込み中..." },
+    en: { appTitle:"CISA", appSub:"Certified Information Systems Auditor · ISACA", tabHome:"Progress", tabQuiz:"Quiz", tabExam:"Mock exam", tabCases:"Exam-style cases", tabReview:"Review", tabDiagram:"Diagrams", tabCompare:"Compare", tabConfuse:"Confusables", tabGlossary:"Glossary", loading:"Loading..." },
   },
   DOMAINS: [
     { id:"D1", name:"情報システム監査プロセス", nameEn:"IS auditing process", pct:18, range:"約18%", hue:"#1A365D" },

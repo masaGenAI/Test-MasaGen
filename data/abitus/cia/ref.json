@@ -1,0 +1,3940 @@
+{
+"glossary": [
+{
+"d": "P1D1",
+"term": "内部監査の目的",
+"termEn": "Purpose of Internal Auditing",
+"def": "価値の創造・保全・維持を支える",
+"defEn": "Supports the creation, protection, and sustaining of value"
+},
+{
+"d": "P1D1",
+"term": "アシュアランス",
+"termEn": "Assurance",
+"def": "客観的な評価で確からしさを示す",
+"defEn": "Shows the degree of confidence through objective assessment"
+},
+{
+"d": "P1D1",
+"term": "助言",
+"termEn": "Advice",
+"def": "経営の責任を負わず知恵を貸す",
+"defEn": "Lends expertise without taking on management responsibility"
+},
+{
+"d": "P1D1",
+"term": "洞察",
+"termEn": "Insight",
+"def": "目的の記述が挙げる提供価値の一つ",
+"defEn": "One of the values named in the purpose statement"
+},
+{
+"d": "P1D1",
+"term": "先見",
+"termEn": "Foresight",
+"def": "将来を見据えた視点の提供",
+"defEn": "Providing a forward-looking perspective"
+},
+{
+"d": "P1D1",
+"term": "内部監査",
+"termEn": "Internal Auditing",
+"def": "独立・客観的な保証と助言の活動",
+"defEn": "An independent, objective assurance and advisory activity"
+},
+{
+"d": "P1D1",
+"term": "グローバル内部監査基準",
+"termEn": "Global Internal Audit Standards",
+"def": "世界共通の内部監査の準拠規範",
+"defEn": "The globally common standards that internal auditing conforms to"
+},
+{
+"d": "P1D1",
+"term": "5つのドメイン",
+"termEn": "Five Domains",
+"def": "基準を構成する大きな区分",
+"defEn": "The major divisions that make up the Standards"
+},
+{
+"d": "P1D1",
+"term": "内部監査のマンデート",
+"termEn": "Internal Audit Mandate",
+"def": "部門の権限・役割・責任の総称",
+"defEn": "The overall authority, role, and responsibilities of the function"
+},
+{
+"d": "P1D1",
+"term": "内部監査基本規程",
+"termEn": "Internal Audit Charter",
+"def": "マンデートを文書化する基本文書",
+"defEn": "The foundational document that records the mandate"
+},
+{
+"d": "P1D1",
+"term": "取締役会による承認",
+"termEn": "Board Approval",
+"def": "基本規程を発効させる決定",
+"defEn": "The decision that puts the charter into effect"
+},
+{
+"d": "P1D1",
+"term": "基本規程の見直し",
+"termEn": "Charter Review",
+"def": "部門長交代などを機に再点検する",
+"defEn": "Rechecked on occasions such as a change of the chief audit executive"
+},
+{
+"d": "P1D1",
+"term": "内部監査部門長",
+"termEn": "Chief Audit Executive",
+"def": "内部監査部門を率いる責任者",
+"defEn": "The leader responsible for the internal audit function"
+},
+{
+"d": "P1D1",
+"term": "自由で制限のないアクセス",
+"termEn": "Unrestricted Access",
+"def": "記録・人・資産に自由に触れる権限",
+"defEn": "Authority to freely access records, people, and assets"
+},
+{
+"d": "P1D1",
+"term": "取締役会への直接の報告関係",
+"termEn": "Direct Reporting",
+"def": "部門の権限を生む根拠となる線",
+"defEn": "The reporting line that is the source of the function's authority"
+},
+{
+"d": "P1D1",
+"term": "アシュアランス・サービス",
+"termEn": "Assurance Services",
+"def": "規準と現状を比べ結論を示す業務",
+"defEn": "Compares the current state with criteria and gives a conclusion"
+},
+{
+"d": "P1D1",
+"term": "限定的保証",
+"termEn": "Limited Assurance",
+"def": "手続が限られる分低い水準の保証",
+"defEn": "A lower level of assurance because procedures are limited"
+},
+{
+"d": "P1D1",
+"term": "合理的保証",
+"termEn": "Reasonable Assurance",
+"def": "手続を尽くして得る高い水準の保証",
+"defEn": "A high level of assurance obtained through thorough procedures"
+},
+{
+"d": "P1D1",
+"term": "アドバイザリー・サービス",
+"termEn": "Advisory Services",
+"def": "合意した範囲で助言を行う業務",
+"defEn": "An engagement providing advice within an agreed scope"
+},
+{
+"d": "P1D1",
+"term": "コンサルティング・サービス",
+"termEn": "Consulting Services",
+"def": "助言業務の別の呼び方",
+"defEn": "Another name for advisory services"
+},
+{
+"d": "P1D1",
+"term": "コンプライアンス業務",
+"termEn": "Compliance Engagement",
+"def": "法令や方針の遵守を確かめる業務",
+"defEn": "An engagement checking compliance with laws and policies"
+},
+{
+"d": "P1D1",
+"term": "財務業務",
+"termEn": "Financial Engagement",
+"def": "財務を対象とする保証の業務",
+"defEn": "An assurance engagement focused on financial matters"
+},
+{
+"d": "P1D1",
+"term": "業務・パフォーマンス業務",
+"termEn": "Operational Engagement",
+"def": "業務の成果や効率を対象にする",
+"defEn": "Focuses on the results and efficiency of operations"
+},
+{
+"d": "P1D1",
+"term": "トピック別要求事項",
+"termEn": "Topical Requirements",
+"def": "特定テーマの評価の最低限の基準",
+"defEn": "Minimum baseline for assessing specific topics"
+},
+{
+"d": "P1D1",
+"term": "フォレンジック・サービス",
+"termEn": "Forensic Services",
+"def": "不正などの事実を調べる助言業務",
+"defEn": "An advisory service that investigates facts such as fraud"
+},
+{
+"d": "P1D1",
+"term": "ファシリテーション",
+"termEn": "Facilitation",
+"def": "リスクの議論の場を進行する支援",
+"defEn": "Support that leads a forum for discussing risks"
+},
+{
+"d": "P1D1",
+"term": "研修の提供",
+"termEn": "Training",
+"def": "知識を伝える助言業務の一例",
+"defEn": "An example of advisory work that conveys knowledge"
+},
+{
+"d": "P1D1",
+"term": "独立性",
+"termEn": "Independence",
+"def": "偏りなく責任を果たせる状態",
+"defEn": "A state in which responsibilities can be carried out without bias"
+},
+{
+"d": "P1D1",
+"term": "独立性の確認",
+"termEn": "Confirmation of Independence",
+"def": "年1回以上取締役会に表明する",
+"defEn": "Affirmed to the board at least once a year"
+},
+{
+"d": "P1D1",
+"term": "職能上の報告",
+"termEn": "Functional Reporting",
+"def": "取締役会への監督上の報告線",
+"defEn": "The oversight reporting line to the board"
+},
+{
+"d": "P1D1",
+"term": "管理上の報告",
+"termEn": "Administrative Reporting",
+"def": "日常運営を支える経営への報告線",
+"defEn": "The reporting line to management that supports daily operations"
+},
+{
+"d": "P1D1",
+"term": "セーフガード",
+"termEn": "Safeguards",
+"def": "脅威を抑えるために講じる方策",
+"defEn": "Measures taken to reduce threats"
+},
+{
+"d": "P1D1",
+"term": "3ラインモデル",
+"termEn": "Three Lines Model",
+"def": "役割を三つの線で整理する考え方",
+"defEn": "An approach that organizes roles into three lines"
+},
+{
+"d": "P1D1",
+"term": "第1ライン",
+"termEn": "First Line",
+"def": "リスクを所有し日々管理する経営",
+"defEn": "Management that owns and manages risks day to day"
+},
+{
+"d": "P1D1",
+"term": "第2ライン",
+"termEn": "Second Line",
+"def": "専門知識と異議申立てで支える役割",
+"defEn": "The role that supports and challenges with expertise"
+},
+{
+"d": "P1D1",
+"term": "第3ライン",
+"termEn": "Third Line",
+"def": "独立的な保証と助言を担う内部監査",
+"defEn": "Internal audit, providing independent assurance and advice"
+},
+{
+"d": "P1D2",
+"term": "誠実性",
+"termEn": "Integrity",
+"def": "正直さと勇気をもって行動する原則",
+"defEn": "The principle of acting with honesty and courage"
+},
+{
+"d": "P1D2",
+"term": "専門職としての勇気",
+"termEn": "Professional Courage",
+"def": "不都合な事実も率直に伝える姿勢",
+"defEn": "An attitude of frankly communicating even inconvenient facts"
+},
+{
+"d": "P1D2",
+"term": "倫理上の懸念の報告",
+"termEn": "Ethics Escalation",
+"def": "幹部の問題行動は取締役会へ伝える",
+"defEn": "Problem behavior by senior leaders is reported to the board"
+},
+{
+"d": "P1D2",
+"term": "客観性",
+"termEn": "Objectivity",
+"def": "偏りなく判断できる精神的態度",
+"defEn": "A mental attitude that allows unbiased judgment"
+},
+{
+"d": "P1D2",
+"term": "自己レビュー・バイアス",
+"termEn": "Self-review Bias",
+"def": "自分の仕事の欠点を見落とす傾向",
+"defEn": "Tendency to overlook flaws in one's own work"
+},
+{
+"d": "P1D2",
+"term": "親近性バイアス",
+"termEn": "Familiarity Bias",
+"def": "過去の経験から思い込みをする傾向",
+"defEn": "Tendency to make assumptions based on past experience"
+},
+{
+"d": "P1D2",
+"term": "利益相反",
+"termEn": "Conflict of Interest",
+"def": "公平な職務遂行を妨げる競合利害",
+"defEn": "Competing interests that hinder fair performance of duties"
+},
+{
+"d": "P1D2",
+"term": "客観性の侵害",
+"termEn": "Impairment to Objectivity",
+"def": "偏りのない判断が損なわれる事態",
+"defEn": "A situation in which unbiased judgment is compromised"
+},
+{
+"d": "P1D2",
+"term": "12か月ルール",
+"termEn": "12-month Restriction",
+"def": "直近に担当した活動の保証は不可",
+"defEn": "No assurance over activities recently one's responsibility"
+},
+{
+"d": "P1D2",
+"term": "贈答・便宜の辞退",
+"termEn": "Gifts and Favors",
+"def": "客観性を疑わせる利益は受けない",
+"defEn": "Do not accept benefits that cast doubt on objectivity"
+},
+{
+"d": "P1D2",
+"term": "侵害の開示",
+"termEn": "Disclosure of Impairment",
+"def": "部門長や監督者に速やかに申し出る",
+"defEn": "Report promptly to the chief audit executive or supervisor"
+},
+{
+"d": "P1D2",
+"term": "能力",
+"termEn": "Competency",
+"def": "職務に必要な知識・技能・力量",
+"defEn": "The knowledge, skills, and abilities needed for the job"
+},
+{
+"d": "P1D2",
+"term": "継続的専門能力開発",
+"termEn": "Continuing Professional Development",
+"def": "研修などで力量を保ち高める取組",
+"defEn": "Efforts such as training to maintain and improve competencies"
+},
+{
+"d": "P1D2",
+"term": "継続教育要件",
+"termEn": "CPE Requirements",
+"def": "資格保持者が毎期満たす学習条件",
+"defEn": "Learning conditions certification holders meet each period"
+},
+{
+"d": "P1D2",
+"term": "倫理研修",
+"termEn": "Ethics Training",
+"def": "IIA認定保持者に必須の受講科目",
+"defEn": "A course that IIA certification holders are required to take"
+},
+{
+"d": "P1D2",
+"term": "専門職としての正当な注意",
+"termEn": "Due Professional Care",
+"def": "慎重で有能な監査人の水準で行う",
+"defEn": "Performing at the level of a prudent, competent auditor"
+},
+{
+"d": "P1D2",
+"term": "専門職としての懐疑心",
+"termEn": "Professional Skepticism",
+"def": "情報を鵜呑みにせず批判的に問う",
+"defEn": "Questioning information critically rather than accepting it"
+},
+{
+"d": "P1D2",
+"term": "費用対効果",
+"termEn": "Cost versus Benefit",
+"def": "監査の労力と得る価値を比べる視点",
+"defEn": "A view that weighs audit effort against the value gained"
+},
+{
+"d": "P1D2",
+"term": "秘密の保持",
+"termEn": "Confidentiality",
+"def": "権限のない者に情報を漏らさない",
+"defEn": "Not disclosing information to unauthorized persons"
+},
+{
+"d": "P1D2",
+"term": "情報の適切な利用",
+"termEn": "Use of Information",
+"def": "私益に使わず方針と法令に従う",
+"defEn": "No use for personal gain; follow policies and laws"
+},
+{
+"d": "P1D2",
+"term": "情報保護の手段",
+"termEn": "Information Protection",
+"def": "暗号化や権限削除で漏えいを防ぐ",
+"defEn": "Preventing leaks by encryption, access removal, and the like"
+},
+{
+"d": "P1D2",
+"term": "アクセス権の定期確認",
+"termEn": "Access Review",
+"def": "必要性と制御の有効性を点検する",
+"defEn": "Checking the need for access and the effectiveness of controls"
+},
+{
+"d": "P1D3",
+"term": "ガバナンス",
+"termEn": "Governance",
+"def": "目標達成へ指揮・監視する仕組み",
+"defEn": "The system of direction and oversight to achieve objectives"
+},
+{
+"d": "P1D3",
+"term": "取締役会",
+"termEn": "Board",
+"def": "統治を担う最高位の機関の総称",
+"defEn": "General term for the highest body responsible for governance"
+},
+{
+"d": "P1D3",
+"term": "監査委員会",
+"termEn": "Audit Committee",
+"def": "独立取締役が監査を監督する機関",
+"defEn": "A body of independent directors that oversees auditing"
+},
+{
+"d": "P1D3",
+"term": "説明責任",
+"termEn": "Accountability",
+"def": "定めた役割の結果に答える義務",
+"defEn": "The duty to answer for the results of an assigned role"
+},
+{
+"d": "P1D3",
+"term": "組織の行動",
+"termEn": "Organizational Behavior",
+"def": "職務や協働で示す観察可能な選択",
+"defEn": "Observable choices shown in duties and collaboration"
+},
+{
+"d": "P1D3",
+"term": "組織文化",
+"termEn": "Culture",
+"def": "行動の選択とその要因の総体",
+"defEn": "The whole of behavioral choices and their drivers"
+},
+{
+"d": "P1D3",
+"term": "行動のリスク指標",
+"termEn": "Behavior Risk Indicators",
+"def": "離職率や異議の欠如などの兆し",
+"defEn": "Signs such as turnover rates and a lack of dissent"
+},
+{
+"d": "P1D3",
+"term": "心理的安全性",
+"termEn": "Psychological Safety",
+"def": "懸念を安心して口にできる状態",
+"defEn": "A state in which concerns can be voiced without fear"
+},
+{
+"d": "P1D3",
+"term": "コントロール",
+"termEn": "Control",
+"def": "目標達成の可能性を高める行動",
+"defEn": "Actions that raise the likelihood of achieving objectives"
+},
+{
+"d": "P1D3",
+"term": "倫理規程",
+"termEn": "Code of Ethics",
+"def": "組織の倫理上の期待を示す文書",
+"defEn": "A document setting out the organization's ethical expectations"
+},
+{
+"d": "P1D3",
+"term": "行動規範",
+"termEn": "Code of Conduct",
+"def": "職員に求めるふるまいの約束事",
+"defEn": "Rules of conduct required of staff"
+},
+{
+"d": "P1D3",
+"term": "腐敗",
+"termEn": "Corruption",
+"def": "委ねられた権限を私益に濫用する",
+"defEn": "Abusing entrusted power for private gain"
+},
+{
+"d": "P1D3",
+"term": "内部通報制度",
+"termEn": "Whistleblowing",
+"def": "匿名でも不正を知らせられる窓口",
+"defEn": "A channel for reporting wrongdoing, even anonymously"
+},
+{
+"d": "P1D3",
+"term": "第三者リスク",
+"termEn": "Third-party Risk",
+"def": "外部委託先などから生じる脅威",
+"defEn": "Threats arising from outsourced providers and other parties"
+},
+{
+"d": "P1D3",
+"term": "固有リスク",
+"termEn": "Inherent Risk",
+"def": "経営の措置がない状態のリスク",
+"defEn": "Risk in the absence of any management action"
+},
+{
+"d": "P1D3",
+"term": "残余リスク",
+"termEn": "Residual Risk",
+"def": "措置を講じた後に残るリスク",
+"defEn": "Risk remaining after actions have been taken"
+},
+{
+"d": "P1D3",
+"term": "リスク",
+"termEn": "Risk",
+"def": "目標に対する不確実性の影響",
+"defEn": "The effect of uncertainty on objectives"
+},
+{
+"d": "P1D3",
+"term": "組織の強靭性",
+"termEn": "Organizational Resilience",
+"def": "阻害に耐えて中核機能を保つ力",
+"defEn": "The ability to withstand disruption and keep core functions"
+},
+{
+"d": "P1D3",
+"term": "リスクマネジメント",
+"termEn": "Risk Management",
+"def": "事象を識別し評価・管理する過程",
+"defEn": "The process of identifying, assessing, and managing events"
+},
+{
+"d": "P1D3",
+"term": "リスク選好",
+"termEn": "Risk Appetite",
+"def": "受け入れる意思のあるリスクの量",
+"defEn": "The amount of risk one is willing to accept"
+},
+{
+"d": "P1D3",
+"term": "リスク許容度",
+"termEn": "Risk Tolerance",
+"def": "目標に対し許せる業績の変動幅",
+"defEn": "Acceptable variation in performance relative to objectives"
+},
+{
+"d": "P1D3",
+"term": "全社的リスクマネジメント",
+"termEn": "Enterprise Risk Management (ERM)",
+"def": "組織全体で調整するリスク管理",
+"defEn": "Risk management coordinated across the whole organization"
+},
+{
+"d": "P1D3",
+"term": "リスク対応",
+"termEn": "Risk Response",
+"def": "軽減・受容・排除・共有の選択",
+"defEn": "Choosing to mitigate, accept, avoid, or share"
+},
+{
+"d": "P1D3",
+"term": "主要なリスク領域",
+"termEn": "Key Risk Areas",
+"def": "信頼性・効率性・保全・遵守など",
+"defEn": "Reliability, efficiency, safeguarding, compliance, and so on"
+},
+{
+"d": "P1D3",
+"term": "リスク・コントロール・マトリックス",
+"termEn": "Risk and Control Matrix (RCM)",
+"def": "リスクと統制の対応を示す一覧表",
+"defEn": "A table showing how risks correspond to controls"
+},
+{
+"d": "P1D3",
+"term": "予防的コントロール",
+"termEn": "Preventive Control",
+"def": "問題の発生を前もって防ぐ統制",
+"defEn": "A control that prevents problems from occurring"
+},
+{
+"d": "P1D3",
+"term": "発見的コントロール",
+"termEn": "Detective Control",
+"def": "起きた問題を見つけ出す統制",
+"defEn": "A control that finds problems that have occurred"
+},
+{
+"d": "P1D3",
+"term": "指示的コントロール",
+"termEn": "Directive Control",
+"def": "望ましい行動へ導くための統制",
+"defEn": "A control that guides toward desired behavior"
+},
+{
+"d": "P1D3",
+"term": "是正的コントロール",
+"termEn": "Corrective Control",
+"def": "見つかった問題を直すための統制",
+"defEn": "A control that fixes problems that have been found"
+},
+{
+"d": "P1D3",
+"term": "職務の分離",
+"termEn": "Segregation of Duties",
+"def": "一人に権限を集中させない仕組み",
+"defEn": "An arrangement that avoids concentrating authority in one person"
+},
+{
+"d": "P1D3",
+"term": "コントロール・フレームワーク",
+"termEn": "Control Framework",
+"def": "NISTやCOBITなど整備の拠り所",
+"defEn": "A basis for building controls, such as NIST or COBIT"
+},
+{
+"d": "P1D4",
+"term": "不正",
+"termEn": "Fraud",
+"def": "欺瞞や隠蔽を伴う意図的な行為",
+"defEn": "An intentional act involving deception or concealment"
+},
+{
+"d": "P1D4",
+"term": "不正のトライアングル",
+"termEn": "Fraud Triangle",
+"def": "動機・機会・正当化の3要素の型",
+"defEn": "A model of three elements: pressure, opportunity, rationalization"
+},
+{
+"d": "P1D4",
+"term": "動機・プレッシャー",
+"termEn": "Pressure",
+"def": "不正に向かわせる差し迫った事情",
+"defEn": "Pressing circumstances that push someone toward fraud"
+},
+{
+"d": "P1D4",
+"term": "機会",
+"termEn": "Opportunity",
+"def": "不正を実行できる統制の隙",
+"defEn": "A gap in controls that allows fraud to be committed"
+},
+{
+"d": "P1D4",
+"term": "正当化",
+"termEn": "Rationalization",
+"def": "自分の不正を理屈で許す心の動き",
+"defEn": "The thinking that excuses one's own fraud with reasoning"
+},
+{
+"d": "P1D4",
+"term": "意図",
+"termEn": "Intent",
+"def": "不正と誤りを分ける決定的な要素",
+"defEn": "The decisive element that separates fraud from error"
+},
+{
+"d": "P1D4",
+"term": "不正リスク評価",
+"termEn": "Fraud Risk Assessment",
+"def": "起こり得る手口と影響を見積もる",
+"defEn": "Estimating possible schemes and their impact"
+},
+{
+"d": "P1D4",
+"term": "不正のブレインストーミング",
+"termEn": "Brainstorming",
+"def": "手口を計画段階で出し合う検討会",
+"defEn": "A session to surface possible schemes at the planning stage"
+},
+{
+"d": "P1D4",
+"term": "危険信号",
+"termEn": "Red Flags",
+"def": "不正の可能性を示唆する兆し",
+"defEn": "Signs suggesting the possibility of fraud"
+},
+{
+"d": "P1D4",
+"term": "行動上の兆候",
+"termEn": "Behavioral Indicators",
+"def": "分不相応な暮らしなどの前ぶれ",
+"defEn": "Warning signs such as living beyond one's means"
+},
+{
+"d": "P1D4",
+"term": "経営の上書き",
+"termEn": "Management Override",
+"def": "手作業で統制を迂回してしまう行為",
+"defEn": "Bypassing controls through manual intervention"
+},
+{
+"d": "P1D4",
+"term": "データ分析による不正発見",
+"termEn": "Fraud Data Analytics",
+"def": "隠れた異常値を全件から洗い出す",
+"defEn": "Screening the entire population for hidden outliers"
+},
+{
+"d": "P1D4",
+"term": "照合の未解消項目",
+"termEn": "Unreconciled Items",
+"def": "長く残る差異は注意すべき兆し",
+"defEn": "Long-outstanding differences are a warning sign"
+},
+{
+"d": "P1D4",
+"term": "キックバック",
+"termEn": "Kickback",
+"def": "取引の見返りに受け取る不当な金",
+"defEn": "Improper money received in return for business"
+},
+{
+"d": "P1D4",
+"term": "緊急支払の検証",
+"termEn": "Emergency Payment Review",
+"def": "通常承認を経ない支出を後で確認",
+"defEn": "Later checking spending that skipped normal approval"
+},
+{
+"d": "P1D4",
+"term": "不正調査",
+"termEn": "Fraud Investigation",
+"def": "経験ある専門家が担うべき作業",
+"defEn": "Work that experienced specialists should perform"
+},
+{
+"d": "P1D4",
+"term": "根本的な統制の失敗分析",
+"termEn": "Post-fraud Review",
+"def": "不正後に破れた仕組みを振り返る",
+"defEn": "Reviewing the mechanisms that failed, after a fraud"
+},
+{
+"d": "P2D1",
+"term": "個別業務",
+"termEn": "Engagement",
+"def": "目標と範囲を持つ一件の監査作業",
+"defEn": "A single piece of audit work with objectives and scope"
+},
+{
+"d": "P2D1",
+"term": "個別業務の目標",
+"termEn": "Engagement Objectives",
+"def": "その監査で確かめたい到達点",
+"defEn": "The outcomes the audit aims to confirm"
+},
+{
+"d": "P2D1",
+"term": "個別業務の範囲",
+"termEn": "Engagement Scope",
+"def": "対象にする活動や期間の境界線",
+"defEn": "The boundary of activities and periods covered"
+},
+{
+"d": "P2D1",
+"term": "範囲の制約",
+"termEn": "Scope Limitation",
+"def": "アクセス不足などで作業できない",
+"defEn": "Work cannot be done due to lack of access and the like"
+},
+{
+"d": "P2D1",
+"term": "変更の承認",
+"termEn": "Change Approval",
+"def": "目標・範囲の変更は部門長が認める",
+"defEn": "The chief audit executive approves objective and scope changes"
+},
+{
+"d": "P2D1",
+"term": "上申",
+"termEn": "Escalation",
+"def": "解決しない事項を上位に持ち上げる",
+"defEn": "Raising unresolved matters to a higher level"
+},
+{
+"d": "P2D1",
+"term": "適用可否の評価",
+"termEn": "Applicability Assessment",
+"def": "要求事項の当否を判断し記録する",
+"defEn": "Judging and documenting whether a requirement applies"
+},
+{
+"d": "P2D1",
+"term": "評価規準",
+"termEn": "Evaluation Criteria",
+"def": "現状と比べるあるべき姿の物差し",
+"defEn": "The yardstick of the desired state to compare against"
+},
+{
+"d": "P2D1",
+"term": "適切な規準の要件",
+"termEn": "Adequate Criteria",
+"def": "関連性と信頼できる比較ができる",
+"defEn": "Relevant and allows reliable comparison"
+},
+{
+"d": "P2D1",
+"term": "重要業績評価指標",
+"termEn": "Key Performance Indicator (KPI)",
+"def": "目標の達成度を測る内部の指標",
+"defEn": "An internal measure of how far objectives are achieved"
+},
+{
+"d": "P2D1",
+"term": "ベンチマーク",
+"termEn": "Benchmark",
+"def": "他と比べるための参照となる水準",
+"defEn": "A reference level used for comparison with others"
+},
+{
+"d": "P2D1",
+"term": "規準の合意と文書化",
+"termEn": "Agreed Criteria",
+"def": "後の異議を防ぐため書面に残す",
+"defEn": "Put in writing to prevent later objections"
+},
+{
+"d": "P2D1",
+"term": "対象活動の理解",
+"termEn": "Understanding the Activity",
+"def": "戦略やリスクの情報を先に集める",
+"defEn": "Gathering information on strategy and risks first"
+},
+{
+"d": "P2D1",
+"term": "ウォークスルー",
+"termEn": "Walkthrough",
+"def": "一件の流れを実際にたどる手法",
+"defEn": "A technique of actually tracing one item through the flow"
+},
+{
+"d": "P2D1",
+"term": "事業継続計画",
+"termEn": "Business Continuity Plan",
+"def": "災害時も重要機能を保つ手順書",
+"defEn": "Procedures to keep critical functions running in a disaster"
+},
+{
+"d": "P2D1",
+"term": "災害復旧計画",
+"termEn": "Disaster Recovery Plan",
+"def": "混乱後にITやデータを戻す方法",
+"defEn": "How to restore IT and data after a disruption"
+},
+{
+"d": "P2D1",
+"term": "目標復旧時点",
+"termEn": "Recovery Point Objective (RPO)",
+"def": "どの時点のデータまで戻すかの値",
+"defEn": "The point in time up to which data must be restored"
+},
+{
+"d": "P2D1",
+"term": "目標復旧時間",
+"termEn": "Recovery Time Objective (RTO)",
+"def": "業務を戻すまでに許される時間",
+"defEn": "The time allowed to restore operations"
+},
+{
+"d": "P2D1",
+"term": "事業影響度分析",
+"termEn": "Business Impact Analysis",
+"def": "停止の影響を見積もり優先付けする",
+"defEn": "Estimating the effect of outages and setting priorities"
+},
+{
+"d": "P2D1",
+"term": "監査権条項",
+"termEn": "Right-to-audit Clause",
+"def": "委託先を監査できる契約の定め",
+"defEn": "A contract provision allowing audit of the provider"
+},
+{
+"d": "P2D1",
+"term": "第三者のライフサイクル",
+"termEn": "Third-party Lifecycle",
+"def": "選定から関係終了までの一連の段階",
+"defEn": "The series of stages from selection to end of relationship"
+},
+{
+"d": "P2D1",
+"term": "インシデント対応",
+"termEn": "Incident Response",
+"def": "検知・封じ込め・復旧の一連の流れ",
+"defEn": "The flow of detection, containment, and recovery"
+},
+{
+"d": "P2D1",
+"term": "ゼロトラスト",
+"termEn": "Zero Trust",
+"def": "接続を信用せず都度確認する考え方",
+"defEn": "Trusting no connection and verifying every time"
+},
+{
+"d": "P2D1",
+"term": "垂直監査",
+"termEn": "Vertical Auditing",
+"def": "一つの業務を端から端まで追う",
+"defEn": "Following one process from end to end"
+},
+{
+"d": "P2D1",
+"term": "ドメインV",
+"termEn": "Domain V",
+"def": "監査サービス実施の標準の区分",
+"defEn": "The division of standards for performing audit services"
+},
+{
+"d": "P2D1",
+"term": "事前通知",
+"termEn": "Engagement Notification",
+"def": "理由と開始時期を関係者へ知らせる",
+"defEn": "Informing stakeholders of the reason and start date"
+},
+{
+"d": "P2D1",
+"term": "開始会議",
+"termEn": "Opening Conference",
+"def": "リスク評価と範囲を共有する場",
+"defEn": "The forum for sharing the risk assessment and scope"
+},
+{
+"d": "P2D1",
+"term": "データ源への直接接続",
+"termEn": "Direct Data Access",
+"def": "読取専用で選別前の情報を得る",
+"defEn": "Obtaining unfiltered information with read-only access"
+},
+{
+"d": "P2D1",
+"term": "個別業務のリスク評価",
+"termEn": "Engagement Risk Assessment",
+"def": "活動の重大なリスクを順位づけする",
+"defEn": "Ranking the significant risks of the activity"
+},
+{
+"d": "P2D1",
+"term": "影響と発生可能性",
+"termEn": "Impact and Likelihood",
+"def": "リスクの重大性を測る二つの軸",
+"defEn": "The two axes for measuring how significant a risk is"
+},
+{
+"d": "P2D1",
+"term": "ヒートマップ",
+"termEn": "Heat Map",
+"def": "重大性を色と位置で示す図表",
+"defEn": "A chart showing significance by color and position"
+},
+{
+"d": "P2D1",
+"term": "重大性のしきい値",
+"termEn": "Significance Threshold",
+"def": "超えれば重大とみなす判定の線",
+"defEn": "The line beyond which something is deemed significant"
+},
+{
+"d": "P2D1",
+"term": "プロセス記述",
+"termEn": "Process Narrative",
+"def": "業務の流れを文章で書き表した資料",
+"defEn": "A document describing the process flow in words"
+},
+{
+"d": "P2D1",
+"term": "作業プログラム",
+"termEn": "Work Program",
+"def": "作業・手法・担当を定めた実施計画",
+"defEn": "The implementation plan setting tasks, methods, and assignees"
+},
+{
+"d": "P2D1",
+"term": "作業プログラムの承認",
+"termEn": "Work Program Approval",
+"def": "実施前に部門長が確認して認める",
+"defEn": "The chief audit executive reviews and approves it beforehand"
+},
+{
+"d": "P2D1",
+"term": "サンプリング",
+"termEn": "Sampling",
+"def": "一部を抜き出して調べる方法",
+"defEn": "A method of examining a selected portion"
+},
+{
+"d": "P2D1",
+"term": "母集団",
+"termEn": "Population",
+"def": "検査の対象となる項目の全体",
+"defEn": "The entire set of items subject to testing"
+},
+{
+"d": "P2D1",
+"term": "設計の適切性",
+"termEn": "Design Adequacy",
+"def": "統制が狙いに足る作りかの評価",
+"defEn": "Assessing whether a control is built to meet its aim"
+},
+{
+"d": "P2D1",
+"term": "運用の有効性",
+"termEn": "Operating Effectiveness",
+"def": "統制が実際に機能しているか",
+"defEn": "Whether the control actually functions"
+},
+{
+"d": "P2D1",
+"term": "主要コントロール",
+"termEn": "Key Controls",
+"def": "重大なリスクを左右する中心の統制",
+"defEn": "Central controls that determine significant risks"
+},
+{
+"d": "P2D1",
+"term": "監査資源",
+"termEn": "Engagement Resources",
+"def": "業務に要る人・資金・技術の総量",
+"defEn": "The total people, funds, and technology the engagement needs"
+},
+{
+"d": "P2D1",
+"term": "外部委託",
+"termEn": "Outsourcing",
+"def": "足りない専門性を外から調達する",
+"defEn": "Sourcing missing expertise from outside"
+},
+{
+"d": "P2D2",
+"term": "情報収集",
+"termEn": "Information Gathering",
+"def": "分析の材料となる事実を集める",
+"defEn": "Collecting facts that serve as material for analysis"
+},
+{
+"d": "P2D2",
+"term": "インタビュー",
+"termEn": "Interview",
+"def": "関係者に直接たずねて情報を得る",
+"defEn": "Obtaining information by asking the people concerned directly"
+},
+{
+"d": "P2D2",
+"term": "フォーカスグループ",
+"termEn": "Focus Group",
+"def": "少人数の討議で意見を引き出す",
+"defEn": "Drawing out opinions through small-group discussion"
+},
+{
+"d": "P2D2",
+"term": "質問票",
+"termEn": "Questionnaire",
+"def": "書面の設問で広く回答を集める",
+"defEn": "Collecting a wide range of answers through written questions"
+},
+{
+"d": "P2D2",
+"term": "観察",
+"termEn": "Observation",
+"def": "実際の作業の様子を目で確かめる",
+"defEn": "Seeing with one's own eyes how work is actually done"
+},
+{
+"d": "P2D2",
+"term": "外部確認",
+"termEn": "Confirmation",
+"def": "独立した相手から回答を取り付ける",
+"defEn": "Obtaining a reply from an independent party"
+},
+{
+"d": "P2D2",
+"term": "実査",
+"termEn": "Physical Inspection",
+"def": "在庫や設備の現物を直接確かめる",
+"defEn": "Directly checking physical inventory and equipment"
+},
+{
+"d": "P2D2",
+"term": "情報の関連性",
+"termEn": "Relevance",
+"def": "目標と範囲に沿い結果に役立つ",
+"defEn": "Fits objectives and scope and contributes to results"
+},
+{
+"d": "P2D2",
+"term": "情報の信頼性",
+"termEn": "Reliability",
+"def": "事実に基づき最新で裏付けがある",
+"defEn": "Factual, current, and corroborated"
+},
+{
+"d": "P2D2",
+"term": "情報の十分性",
+"termEn": "Sufficiency",
+"def": "他者が同じ結論に達できる量と質",
+"defEn": "Quantity and quality letting others reach the same conclusion"
+},
+{
+"d": "P2D2",
+"term": "裏付け",
+"termEn": "Corroboration",
+"def": "別の情報源で内容を確かめること",
+"defEn": "Checking the content against another source"
+},
+{
+"d": "P2D2",
+"term": "データ検証",
+"termEn": "Data Validation",
+"def": "出所と辻褄を確かめて使う手順",
+"defEn": "Using data after checking its source and consistency"
+},
+{
+"d": "P2D2",
+"term": "確証バイアスの回避",
+"termEn": "Avoiding Preconception",
+"def": "仮説に合わせてデータを読まない",
+"defEn": "Not reading data to fit a hypothesis"
+},
+{
+"d": "P2D2",
+"term": "人工知能",
+"termEn": "Artificial Intelligence",
+"def": "非構造化データも扱う判断の技術",
+"defEn": "Judgment technology that also handles unstructured data"
+},
+{
+"d": "P2D2",
+"term": "RPA",
+"termEn": "Robotic Process Automation",
+"def": "定型の反復作業を自動でこなす",
+"defEn": "Automatically performs routine, repetitive tasks"
+},
+{
+"d": "P2D2",
+"term": "監査管理システム",
+"termEn": "Audit Management System",
+"def": "監査の計画や調書を一元管理する",
+"defEn": "Centrally manages audit plans and workpapers"
+},
+{
+"d": "P2D2",
+"term": "継続的モニタリング",
+"termEn": "Continuous Monitoring",
+"def": "取引や指標を絶えず見張る手法",
+"defEn": "A technique of constantly watching transactions and indicators"
+},
+{
+"d": "P2D2",
+"term": "データフロー図",
+"termEn": "Data Flow Diagram",
+"def": "データが通る経路を示す図",
+"defEn": "A diagram showing the paths data takes"
+},
+{
+"d": "P2D2",
+"term": "構造化データ",
+"termEn": "Structured Data",
+"def": "決まった形式の表に収まるデータ",
+"defEn": "Data that fits into tables with a set format"
+},
+{
+"d": "P2D2",
+"term": "非構造化データ",
+"termEn": "Unstructured Data",
+"def": "投稿文など型にはまらないデータ",
+"defEn": "Data with no fixed form, such as posted text"
+},
+{
+"d": "P2D2",
+"term": "記述的分析",
+"termEn": "Descriptive Analytics",
+"def": "過去に何が起きたかを示す分析",
+"defEn": "Analysis showing what happened in the past"
+},
+{
+"d": "P2D2",
+"term": "診断的分析",
+"termEn": "Diagnostic Analytics",
+"def": "なぜ起きたのかを掘り下げる分析",
+"defEn": "Analysis that digs into why it happened"
+},
+{
+"d": "P2D2",
+"term": "予測的分析",
+"termEn": "Predictive Analytics",
+"def": "これから起こることを見込む分析",
+"defEn": "Analysis that anticipates what will happen"
+},
+{
+"d": "P2D2",
+"term": "処方的分析",
+"termEn": "Prescriptive Analytics",
+"def": "次に取るべき行動を示す分析",
+"defEn": "Analysis that indicates the next action to take"
+},
+{
+"d": "P2D2",
+"term": "分析手続",
+"termEn": "Analytical Procedures",
+"def": "比率や傾向から異常を探る手法",
+"defEn": "Techniques using ratios and trends to probe for anomalies"
+},
+{
+"d": "P2D2",
+"term": "傾向分析",
+"termEn": "Trend Analysis",
+"def": "時系列の推移から変化を読み取る",
+"defEn": "Reading changes from movements over time"
+},
+{
+"d": "P2D2",
+"term": "回帰分析",
+"termEn": "Regression Analysis",
+"def": "変数間の関係を式で推し量る",
+"defEn": "Estimating relationships between variables with formulas"
+},
+{
+"d": "P2D2",
+"term": "外部ベンチマーキング",
+"termEn": "External Benchmarking",
+"def": "類似の他組織の値と比べる",
+"defEn": "Comparing with figures from similar organizations"
+},
+{
+"d": "P2D2",
+"term": "発見事項",
+"termEn": "Finding",
+"def": "規準と現状の間に認めた差異",
+"defEn": "A difference identified between criteria and condition"
+},
+{
+"d": "P2D2",
+"term": "根本原因",
+"termEn": "Root Cause",
+"def": "差異を生んだ中核の理由や背景",
+"defEn": "The core reason or background behind the difference"
+},
+{
+"d": "P2D2",
+"term": "影響",
+"termEn": "Effect",
+"def": "差異が招くリスクや損失の大きさ",
+"defEn": "The size of the risk or loss the difference causes"
+},
+{
+"d": "P2D2",
+"term": "監査調書",
+"termEn": "Workpapers",
+"def": "結果を再現できる形の作業記録",
+"defEn": "A record of work in a form that allows results to be reproduced"
+},
+{
+"d": "P2D2",
+"term": "個別業務の結論",
+"termEn": "Engagement Conclusion",
+"def": "発見事項を総合した専門的判断",
+"defEn": "Professional judgment that brings together the findings"
+},
+{
+"d": "P2D2",
+"term": "評定尺度",
+"termEn": "Rating Scale",
+"def": "満足から不満足まで段階で示す",
+"defEn": "Shows levels from satisfactory to unsatisfactory"
+},
+{
+"d": "P2D3",
+"term": "個別業務の監督",
+"termEn": "Engagement Supervision",
+"def": "作業を指導し調書の裏付けを確認",
+"defEn": "Guiding the work and confirming workpaper support"
+},
+{
+"d": "P2D3",
+"term": "監督の委任",
+"termEn": "Delegation",
+"def": "適格者に任せても責任は部門長に",
+"defEn": "May be delegated; the chief audit executive stays responsible"
+},
+{
+"d": "P2D3",
+"term": "監督の程度",
+"termEn": "Extent of Supervision",
+"def": "習熟度や複雑さに応じて決める",
+"defEn": "Determined by proficiency and complexity"
+},
+{
+"d": "P2D3",
+"term": "レビュー・ノート",
+"termEn": "Review Notes",
+"def": "監督者が調書に付ける指摘の記録",
+"defEn": "Record of comments a supervisor makes on workpapers"
+},
+{
+"d": "P2D3",
+"term": "専門職の判断の相違",
+"termEn": "Differences of Judgment",
+"def": "定めた手段で内部の食違いを解く",
+"defEn": "Resolving internal disagreements by established means"
+},
+{
+"d": "P2D3",
+"term": "中間報告",
+"termEn": "Interim Report",
+"def": "高リスクの指摘を完了前に知らせる",
+"defEn": "Communicating high-risk observations before completion"
+},
+{
+"d": "P2D3",
+"term": "経営との不一致",
+"termEn": "Disagreement",
+"def": "合意できねば双方の立場を示す",
+"defEn": "If no agreement is reached, state both positions"
+},
+{
+"d": "P2D3",
+"term": "進捗の伝達",
+"termEn": "Progress Communication",
+"def": "範囲や時期の変更を適時に知らせる",
+"defEn": "Communicating changes in scope and timing promptly"
+},
+{
+"d": "P2D3",
+"term": "関係構築",
+"termEn": "Relationship Building",
+"def": "利害関係者との信頼を日頃から築く",
+"defEn": "Building trust with stakeholders on a day-to-day basis"
+},
+{
+"d": "P3D1",
+"term": "手法",
+"termEn": "Methodologies",
+"def": "基準適合のため定める方針と手順",
+"defEn": "Policies and procedures set to conform with the Standards"
+},
+{
+"d": "P3D1",
+"term": "内部監査マニュアル",
+"termEn": "Internal Audit Manual",
+"def": "手法や手順をまとめた部門の手引",
+"defEn": "The function's guide compiling methods and procedures"
+},
+{
+"d": "P3D1",
+"term": "コソーシング",
+"termEn": "Co-sourcing",
+"def": "内部の要員と外部が共同で行う",
+"defEn": "Internal staff and outsiders perform the work jointly"
+},
+{
+"d": "P3D1",
+"term": "全面的な外部委託",
+"termEn": "Full Outsourcing",
+"def": "実務を任せても監督責任は残る",
+"defEn": "Work can be handed off but oversight responsibility remains"
+},
+{
+"d": "P3D1",
+"term": "利害関係者満足度調査",
+"termEn": "Stakeholder Survey",
+"def": "受け手の評価を集めて改善に使う",
+"defEn": "Gathering recipients' evaluations to use for improvement"
+},
+{
+"d": "P3D1",
+"term": "内部監査予算",
+"termEn": "Internal Audit Budget",
+"def": "計画達成に要る費用の見積り",
+"defEn": "An estimate of the costs needed to achieve the plan"
+},
+{
+"d": "P3D1",
+"term": "予実差異分析",
+"termEn": "Budget Variance Analysis",
+"def": "予算と実績のずれを調べて調整する",
+"defEn": "Investigating and adjusting gaps between budget and actual"
+},
+{
+"d": "P3D1",
+"term": "人材の採用と定着",
+"termEn": "Recruit and Retain",
+"def": "適格な要員を集めて育て続ける",
+"defEn": "Continually gathering and developing qualified staff"
+},
+{
+"d": "P3D1",
+"term": "ローテーション制度",
+"termEn": "Rotational Staffing",
+"def": "他部門の社員が一時的に加わる",
+"defEn": "Employees from other departments join temporarily"
+},
+{
+"d": "P3D1",
+"term": "ゲスト監査人",
+"termEn": "Guest Auditor",
+"def": "社内の専門家を臨時に起用する",
+"defEn": "Temporarily engaging in-house specialists"
+},
+{
+"d": "P3D1",
+"term": "資源のギャップ分析",
+"termEn": "Resource Gap Analysis",
+"def": "手持ちと必要量の差を明らかにする",
+"defEn": "Making clear the gap between resources held and needed"
+},
+{
+"d": "P3D1",
+"term": "技術資源",
+"termEn": "Technological Resources",
+"def": "監査を支える道具やシステム群",
+"defEn": "The tools and systems that support auditing"
+},
+{
+"d": "P3D1",
+"term": "内部監査戦略",
+"termEn": "Internal Audit Strategy",
+"def": "ビジョンと目標、取組を示す指針",
+"defEn": "A guide setting out vision, objectives, and initiatives"
+},
+{
+"d": "P3D1",
+"term": "ビジョン",
+"termEn": "Vision",
+"def": "数年後の部門の望ましい将来像",
+"defEn": "The desired future state of the function in several years"
+},
+{
+"d": "P3D1",
+"term": "戦略目標",
+"termEn": "Strategic Objectives",
+"def": "ビジョンに近づくための到達目標",
+"defEn": "Targets to be reached to move closer to the vision"
+},
+{
+"d": "P3D1",
+"term": "支援の取り組み",
+"termEn": "Supporting Initiatives",
+"def": "戦略目標を実現する具体の施策",
+"defEn": "Specific measures to achieve the strategic objectives"
+},
+{
+"d": "P3D1",
+"term": "SWOT分析",
+"termEn": "SWOT Analysis",
+"def": "強み弱み機会脅威を整理する手法",
+"defEn": "A technique for sorting strengths, weaknesses, opportunities, threats"
+},
+{
+"d": "P3D1",
+"term": "取締役会への報告事項",
+"termEn": "Board Communications",
+"def": "計画・予算・独立性の侵害など",
+"defEn": "Plan, budget, impairments to independence, and so on"
+},
+{
+"d": "P3D1",
+"term": "共通テーマ",
+"termEn": "Themes",
+"def": "複数の監査に現れる根本の傾向",
+"defEn": "Underlying trends that appear across multiple audits"
+},
+{
+"d": "P3D1",
+"term": "組織レベルの結論",
+"termEn": "Organization-level Conclusion",
+"def": "範囲や規準を示して全体を評する",
+"defEn": "Assessing the whole, stating the scope and criteria"
+},
+{
+"d": "P3D1",
+"term": "経営者抜きの会合",
+"termEn": "Private Session",
+"def": "少なくとも年1回取締役会と行う",
+"defEn": "Held with the board at least once a year"
+},
+{
+"d": "P3D1",
+"term": "監査委員長との対話",
+"termEn": "Audit Chair Calls",
+"def": "四半期ごとの短い面談で情報共有",
+"defEn": "Short quarterly meetings to share information"
+},
+{
+"d": "P3D2",
+"term": "監査ユニバース",
+"termEn": "Audit Universe",
+"def": "監査対象となり得る単位の一覧",
+"defEn": "A list of units that could be subject to audit"
+},
+{
+"d": "P3D2",
+"term": "監査対象単位",
+"termEn": "Auditable Unit",
+"def": "事業部門やプロセスなどの区切り",
+"defEn": "A division such as a business unit or process"
+},
+{
+"d": "P3D2",
+"term": "横断的リスク",
+"termEn": "Cross-cutting Risks",
+"def": "複数の部門にまたがる脅威の総称",
+"defEn": "Threats that span multiple departments"
+},
+{
+"d": "P3D2",
+"term": "内部監査計画",
+"termEn": "Internal Audit Plan",
+"def": "リスク評価に基づく実施業務の計画",
+"defEn": "A plan of engagements based on risk assessment"
+},
+{
+"d": "P3D2",
+"term": "リスク・ベースの計画",
+"termEn": "Risk-based Planning",
+"def": "重大なリスクから順に資源を配る",
+"defEn": "Allocating resources starting with the most significant risks"
+},
+{
+"d": "P3D2",
+"term": "年次リスク評価",
+"termEn": "Annual Risk Assessment",
+"def": "少なくとも年1回行う全体の点検",
+"defEn": "An overall review performed at least once a year"
+},
+{
+"d": "P3D2",
+"term": "動的な計画",
+"termEn": "Dynamic Plan",
+"def": "環境の変化に応じて随時組み直す",
+"defEn": "Reorganized as needed in response to changes in the environment"
+},
+{
+"d": "P3D2",
+"term": "予備時間",
+"termEn": "Contingency Time",
+"def": "臨時の依頼に備えて空けておく枠",
+"defEn": "A slot kept open for ad hoc requests"
+},
+{
+"d": "P3D2",
+"term": "計画の承認",
+"termEn": "Plan Approval",
+"def": "重要な変更も取締役会が認める",
+"defEn": "The board also approves significant changes"
+},
+{
+"d": "P3D2",
+"term": "次点の監査候補",
+"termEn": "Next Candidate Engagements",
+"def": "資源が増えれば実施する業務",
+"defEn": "Engagements to be performed if resources increase"
+},
+{
+"d": "P3D2",
+"term": "アシュアランス提供者",
+"termEn": "Assurance Providers",
+"def": "内外で保証を担う各種の主体",
+"defEn": "Various internal and external parties that provide assurance"
+},
+{
+"d": "P3D2",
+"term": "依拠",
+"termEn": "Reliance",
+"def": "他者の仕事の結果を根拠に使う",
+"defEn": "Using the results of others' work as a basis"
+},
+{
+"d": "P3D2",
+"term": "アシュアランス・マップ",
+"termEn": "Assurance Map",
+"def": "リスクと担い手の対応を示す表",
+"defEn": "A table showing which providers cover which risks"
+},
+{
+"d": "P3D2",
+"term": "統合的アシュアランス",
+"termEn": "Combined Assurance",
+"def": "保証活動を揃えて一貫した見方に",
+"defEn": "Aligning assurance activities into a consistent view"
+},
+{
+"d": "P3D3",
+"term": "品質のアシュアランスと改善のプログラム",
+"termEn": "Quality Assurance and Improvement Program (QAIP)",
+"def": "部門全体の品質を保ち高める仕組み",
+"defEn": "A system to maintain and improve the whole function's quality"
+},
+{
+"d": "P3D3",
+"term": "内部評価",
+"termEn": "Internal Assessment",
+"def": "部門内部で行う品質の自己点検",
+"defEn": "Quality self-checks carried out within the function"
+},
+{
+"d": "P3D3",
+"term": "継続的モニタリング",
+"termEn": "Ongoing Monitoring",
+"def": "日常の監督とレビューで測る評価",
+"defEn": "Evaluation through routine supervision and review"
+},
+{
+"d": "P3D3",
+"term": "定期的自己評価",
+"termEn": "Periodic Self-assessment",
+"def": "全標準への適合を包括的に点検する",
+"defEn": "A comprehensive check of conformance with all standards"
+},
+{
+"d": "P3D3",
+"term": "外部品質評価",
+"termEn": "External Quality Assessment",
+"def": "5年に1回以上、独立者が行う評価",
+"defEn": "Performed by an independent party at least every five years"
+},
+{
+"d": "P3D3",
+"term": "独立した検証を伴う自己評価",
+"termEn": "Self-Assessment with Independent Validation (SAIV)",
+"def": "自己評価を外部者が確かめる方式",
+"defEn": "A method in which outsiders validate the self-assessment"
+},
+{
+"d": "P3D3",
+"term": "ピア評価",
+"termEn": "Peer Review",
+"def": "3組織以上の持回りなら独立扱い",
+"defEn": "Rotation among three or more organizations counts as independent"
+},
+{
+"d": "P3D3",
+"term": "CIA保持者の参加",
+"termEn": "Qualified Assessor",
+"def": "評価チームに1人以上の有資格者",
+"defEn": "At least one qualified person on the assessment team"
+},
+{
+"d": "P3D3",
+"term": "基準への適合",
+"termEn": "Conformance",
+"def": "定められた標準に沿っている状態",
+"defEn": "Being in line with the established standards"
+},
+{
+"d": "P3D3",
+"term": "不適合の開示",
+"termEn": "Disclosure of Nonconformance",
+"def": "従えない点と理由・影響を明かす",
+"defEn": "Disclosing what cannot be followed, the reason, and the impact"
+},
+{
+"d": "P3D3",
+"term": "適合の表明",
+"termEn": "Conformance Statement",
+"def": "品質評価で裏付ける場合のみ可能",
+"defEn": "Allowed only when supported by quality assessment"
+},
+{
+"d": "P3D3",
+"term": "業績目標",
+"termEn": "Performance Objectives",
+"def": "部門の成果として目指す到達点",
+"defEn": "Targets the function aims to reach as its results"
+},
+{
+"d": "P3D3",
+"term": "業績指標",
+"termEn": "Performance Measures",
+"def": "進み具合を数や質で追う物差し",
+"defEn": "Yardsticks that track progress by quantity or quality"
+},
+{
+"d": "P3D3",
+"term": "改善の行動計画",
+"termEn": "Action Plan for Improvement",
+"def": "不足を直すための具体的な予定",
+"defEn": "A concrete schedule for correcting shortfalls"
+},
+{
+"d": "P3D4",
+"term": "伝達の品質特性",
+"termEn": "Qualities of Communications",
+"def": "正確・客観・明確など七つの要件",
+"defEn": "Seven requirements such as accurate, objective, and clear"
+},
+{
+"d": "P3D4",
+"term": "正確",
+"termEn": "Accurate",
+"def": "誤りや歪みがなく事実に忠実",
+"defEn": "Free from errors and distortions and faithful to facts"
+},
+{
+"d": "P3D4",
+"term": "客観的",
+"termEn": "Objective",
+"def": "偏らず均衡の取れた評価である",
+"defEn": "A fair and balanced assessment"
+},
+{
+"d": "P3D4",
+"term": "明確",
+"termEn": "Clear",
+"def": "論理的で専門用語を避けている",
+"defEn": "Logical and avoids technical jargon"
+},
+{
+"d": "P3D4",
+"term": "簡潔",
+"termEn": "Concise",
+"def": "余分な細部や冗長さがないこと",
+"defEn": "No unnecessary detail or redundancy"
+},
+{
+"d": "P3D4",
+"term": "建設的",
+"termEn": "Constructive",
+"def": "役に立ち必要な改善を後押しする",
+"defEn": "Helpful and supports needed improvement"
+},
+{
+"d": "P3D4",
+"term": "完全",
+"termEn": "Complete",
+"def": "同じ結論に至る情報がそろう",
+"defEn": "Has the information needed to reach the same conclusion"
+},
+{
+"d": "P3D4",
+"term": "適時",
+"termEn": "Timely",
+"def": "経営が手を打てる時期に伝える",
+"defEn": "Communicated while management can still act"
+},
+{
+"d": "P3D4",
+"term": "受け手への適合",
+"termEn": "Tailored Communication",
+"def": "相手の必要に合わせて書き分ける",
+"defEn": "Writing differently to suit the needs of each audience"
+},
+{
+"d": "P3D4",
+"term": "最終の個別業務の伝達",
+"termEn": "Final Communication",
+"def": "目標・範囲・結論を示す正式報告",
+"defEn": "The formal report showing objectives, scope, and conclusions"
+},
+{
+"d": "P3D4",
+"term": "エグゼクティブ・サマリー",
+"termEn": "Executive Summary",
+"def": "要点と結論を短くまとめた冒頭部",
+"defEn": "The opening section briefly summing up key points and conclusions"
+},
+{
+"d": "P3D4",
+"term": "責任者と完了予定日",
+"termEn": "Owner and Due Date",
+"def": "指摘ごとに担当と期日を明記する",
+"defEn": "Stating who is responsible and the date for each observation"
+},
+{
+"d": "P3D4",
+"term": "発行前のレビュー",
+"termEn": "Pre-issuance Approval",
+"def": "部門長の承認を経て送り出す",
+"defEn": "Sent out after approval by the chief audit executive"
+},
+{
+"d": "P3D4",
+"term": "配付先一覧",
+"termEn": "Distribution List",
+"def": "報告書を受け取る相手の名簿",
+"defEn": "The list of those who receive the report"
+},
+{
+"d": "P3D4",
+"term": "データの視覚化",
+"termEn": "Data Visualization",
+"def": "図表で指摘を分かりやすく示す",
+"defEn": "Showing observations clearly with charts and figures"
+},
+{
+"d": "P3D4",
+"term": "提言",
+"termEn": "Recommendation",
+"def": "差異を解消するための改善の案",
+"defEn": "A proposed improvement to resolve the difference"
+},
+{
+"d": "P3D4",
+"term": "行動計画",
+"termEn": "Action Plan",
+"def": "経営が実行する是正の手だて",
+"defEn": "The corrective measures management will carry out"
+},
+{
+"d": "P3D4",
+"term": "状況に基づく提言",
+"termEn": "Condition-based Remedy",
+"def": "現状を直すための当面の解決策",
+"defEn": "An immediate solution to fix the current condition"
+},
+{
+"d": "P3D4",
+"term": "原因に基づく提言",
+"termEn": "Cause-based Remedy",
+"def": "再発を防ぐ長めの取組となる策",
+"defEn": "A longer-term measure to prevent recurrence"
+},
+{
+"d": "P3D4",
+"term": "費用便益分析",
+"termEn": "Cost-benefit Analysis",
+"def": "提言の費用と効果を比べて量る",
+"defEn": "Weighing the cost of a recommendation against its effect"
+},
+{
+"d": "P3D4",
+"term": "措置実施の責任",
+"termEn": "Ownership of Actions",
+"def": "是正をやり遂げる責任は経営に",
+"defEn": "Management is responsible for completing corrections"
+},
+{
+"d": "P3D4",
+"term": "終了時の会議",
+"termEn": "Exit Conference",
+"def": "発行前に結果と相違点を話し合う",
+"defEn": "Discussing results and differences before issuance"
+},
+{
+"d": "P3D4",
+"term": "組織外への配付",
+"termEn": "External Distribution",
+"def": "必要に応じ法律顧問等の助言を得る",
+"defEn": "Seek advice from legal counsel and others as needed"
+},
+{
+"d": "P3D4",
+"term": "対応済み措置の認定",
+"termEn": "Acknowledging Actions",
+"def": "発行前の是正は伝達の中で認める",
+"defEn": "Corrections made before issuance are acknowledged"
+},
+{
+"d": "P3D4",
+"term": "訂正の伝達",
+"termEn": "Error Correction",
+"def": "元の受け手全員へ速やかに届ける",
+"defEn": "Deliver promptly to all original recipients"
+},
+{
+"d": "P3D4",
+"term": "格付け",
+"termEn": "Rating",
+"def": "指摘の重大性を段階で伝える手段",
+"defEn": "A means of conveying significance in grades"
+},
+{
+"d": "P3D4",
+"term": "発見事項の順位づけ",
+"termEn": "Prioritization",
+"def": "経営が着手順を決める助けになる",
+"defEn": "Helps management decide the order of action"
+},
+{
+"d": "P3D4",
+"term": "残余リスクの評価",
+"termEn": "Residual Risk Evaluation",
+"def": "統制後に残る水準を見極める作業",
+"defEn": "Determining the level remaining after controls"
+},
+{
+"d": "P3D4",
+"term": "重大なリスクの文書化",
+"termEn": "Significant Risk Reporting",
+"def": "重大な露出は指摘として伝える",
+"defEn": "Significant exposures are communicated as observations"
+},
+{
+"d": "P3D4",
+"term": "リスクの受容",
+"termEn": "Risk Acceptance",
+"def": "対策せず抱えると経営が決めること",
+"defEn": "Management's decision to bear a risk without action"
+},
+{
+"d": "P3D4",
+"term": "受容の上申",
+"termEn": "Escalating Risk Acceptance",
+"def": "解決しなければ取締役会へ伝える",
+"defEn": "If unresolved, communicate it to the board"
+},
+{
+"d": "P3D4",
+"term": "管理者との事前協議",
+"termEn": "Discussion with Owner",
+"def": "上申前に担当者の見解を確かめる",
+"defEn": "Confirming the owner's view before escalating"
+},
+{
+"d": "P3D4",
+"term": "行動計画の監視",
+"termEn": "Monitoring Action Plans",
+"def": "実施状況を手法に沿い確かめる",
+"defEn": "Checking implementation status according to methodologies"
+},
+{
+"d": "P3D4",
+"term": "フォローアップ評価",
+"termEn": "Follow-up Assessment",
+"def": "措置が指摘に効いたかを再点検",
+"defEn": "Rechecking whether actions resolved the observation"
+},
+{
+"d": "P3D4",
+"term": "追跡システム",
+"termEn": "Tracking System",
+"def": "未完了や期限超過を一覧で管理",
+"defEn": "Listing and managing open and overdue items"
+},
+{
+"d": "P3D4",
+"term": "代替の行動計画",
+"termEn": "Alternative Action Plan",
+"def": "同等以上と認めれば完了まで追う",
+"defEn": "If accepted as equal or better, track until completion"
+},
+{
+"d": "P3D4",
+"term": "期限超過",
+"termEn": "Overdue Actions",
+"def": "経営の説明を聞き部門長と協議",
+"defEn": "Hear management's explanation; discuss with the chief audit executive"
+},
+{
+"d": "P3D4",
+"term": "受容できないリスク",
+"termEn": "Unacceptable Risk",
+"def": "選好を超えたまま放置された状態",
+"defEn": "A risk left unaddressed while exceeding the appetite"
+},
+{
+"d": "P3D4",
+"term": "取締役会の決定",
+"termEn": "Board Resolution of Concern",
+"def": "未解決の懸念の扱いを最終判断",
+"defEn": "Making the final call on handling unresolved concerns"
+}
+],
+"confuse": [
+[
+"アシュアランス / アドバイザリー",
+"アシュアランスは客観的な評価で保証を与える / アドバイザリーは保証を与えず、合意した範囲で助言する",
+"保証を出すのか、助言にとどめるのか",
+"Assurance / Advisory",
+"Assurance gives confidence through objective assessment / Advisory gives advice within an agreed scope without providing assurance",
+"Issuing assurance, or only advising"
+],
+[
+"限定的保証 / 合理的保証",
+"限定的保証は手続を絞った場合の水準 / 合理的保証はより十分な性質・時期・範囲の手続に基づく水準",
+"実施した手続の性質・時期・範囲",
+"Limited assurance / Reasonable assurance",
+"Limited assurance is the level when procedures are narrowed / Reasonable assurance is the level based on procedures of more sufficient nature, timing, and extent",
+"Nature, timing, and extent of procedures performed"
+],
+[
+"独立性 / 客観性",
+"独立性は部門が偏りなく責任を果たせる状況 / 客観性は監査人個人の偏りのない精神的態度",
+"部門の位置づけか、個人の態度か",
+"Independence / Objectivity",
+"Independence is the condition that lets the function carry out responsibilities without bias / Objectivity is the individual auditor's unbiased mental attitude",
+"The function's position, or the individual's attitude"
+],
+[
+"内部監査のマンデート / 内部監査基本規程",
+"マンデートは権限、役割、責任そのもの / 基本規程はそれを目的や報告関係と併せて文書化したもの",
+"与えられる内容か、記す文書か",
+"Internal audit mandate / Internal audit charter",
+"The mandate is the authority, role, and responsibilities themselves / The charter documents them together with the purpose and reporting relationships",
+"What is granted, or the document that records it"
+],
+[
+"職能上の報告 / 管理上の報告",
+"職能上は取締役会へ報告して独立性を支える / 管理上は経営管理者の一員、できればCEOへ報告する",
+"監督を受ける相手か、日常の管理の相手か",
+"Functional reporting / Administrative reporting",
+"Functional means reporting to the board, supporting independence / Administrative means reporting to a member of senior management, preferably the CEO",
+"Who provides oversight, or who handles daily management"
+],
+[
+"第1ライン / 第2ライン / 第3ライン",
+"第1はリスクを所有し管理する / 第2は専門知識と異議申立てで支援する / 第3は独立した保証と助言を出す",
+"所有するか、支援するか、独立に評価するか",
+"First line / Second line / Third line",
+"The first owns and manages risk / The second supports with expertise and challenge / The third provides independent assurance and advice",
+"Own, support, or assess independently"
+],
+[
+"内部監査 / 外部監査",
+"内部監査は取締役会と経営にガバナンス等の保証と助言を出す / 外部監査は主に組織外へ開示の信頼性を保証する",
+"保証の受け手と対象",
+"Internal audit / External audit",
+"Internal audit gives the board and management assurance and advice on governance and more / External audit mainly assures outside parties of the reliability of disclosures",
+"Who receives the assurance, and on what"
+],
+[
+"取締役会の責任 / 経営管理者の責任",
+"取締役会は基本規程を承認し部門長の任免を承認する / 経営管理者は期待を述べ、権限を組織に周知する",
+"承認する側か、支持し周知する側か",
+"Board responsibilities / Senior management responsibilities",
+"The board approves the charter and the appointment and removal of the chief audit executive / Senior management states expectations and communicates the authority throughout the organization",
+"The side that approves, or the side that supports and communicates"
+],
+[
+"誠実性 / 客観性",
+"誠実性は正直で勇気をもち事実を隠さないこと / 客観性は偏りなく専門的判断を下す態度",
+"正直さの問題か、偏りの問題か",
+"Integrity / Objectivity",
+"Integrity is being honest and courageous and not hiding facts / Objectivity is the attitude of making unbiased professional judgments",
+"A question of honesty, or of bias"
+],
+[
+"自己レビュー・バイアス / 親近性バイアス",
+"自己レビューは自分の仕事への批判的視点の欠如 / 親近性は過去の経験からの思い込み",
+"自分の成果を見るのか、慣れで決めつけるのか",
+"Self-review bias / Familiarity bias",
+"Self-review is a lack of critical perspective on one's own work / Familiarity is making assumptions from past experience",
+"Looking at one's own output, or assuming out of habit"
+],
+[
+"利益相反 / 客観性の侵害の推定",
+"利益相反は競合する職業上・個人的な利害 / 推定は過去12か月に責任を持った活動を保証する場合に生じる",
+"競合する利害か、直近の担当歴か",
+"Conflict of interest / Presumed impairment of objectivity",
+"A conflict of interest is a competing professional or personal interest / Impairment is presumed when providing assurance over an activity one was responsible for in the past 12 months",
+"Competing interests, or recent responsibility"
+],
+[
+"正当な注意 / 無謬性",
+"正当な注意は慎重で有能な監査人の勤勉さと判断 / 無謬性は誤りが一切ないことで、求められていない",
+"求める水準は注意深さか、完全さか",
+"Due care / Infallibility",
+"Due care is the diligence and judgment of a prudent, competent auditor / Infallibility means no errors at all and is not required",
+"Is the required level carefulness, or perfection"
+],
+[
+"正当な注意 / 専門職としての懐疑心",
+"正当な注意は価値と費用を含め計画し実施する姿勢 / 懐疑心は情報を批判的に評価し追加の証拠を求める姿勢",
+"業務全体の慎重さか、情報への問いか",
+"Due professional care / Professional skepticism",
+"Due care is the attitude of planning and performing with value and cost in mind / Skepticism is the attitude of critically assessing information and seeking more evidence",
+"Prudence over the whole work, or questioning information"
+],
+[
+"能力の保有 / 継続的専門能力開発",
+"能力は今の業務に必要な知識と技能 / 継続的専門能力開発は研修などで維持し高める活動",
+"今できるか、伸ばし続けるか",
+"Having competencies / Continuing professional development",
+"Competency is the knowledge and skills needed for current work / Continuing professional development is activity such as training to maintain and enhance them",
+"Able now, or continuing to grow"
+],
+[
+"秘密の保持 / 情報の適切な利用",
+"秘密の保持は権限のない者へ開示しないこと / 適切な利用は私益や倫理的目標に反する使い方をしないこと",
+"漏らす問題か、使い方の問題か",
+"Confidentiality / Appropriate use of information",
+"Confidentiality means not disclosing to unauthorized persons / Appropriate use means not using it for personal gain or against ethical objectives",
+"A problem of leaking, or of how it is used"
+],
+[
+"ガバナンス / コントロール",
+"ガバナンスは取締役会が指揮し監視する仕組み / コントロールはリスクを管理し目標達成を高めるあらゆる行動",
+"組織を方向づけるのか、行動で抑えるのか",
+"Governance / Control",
+"Governance is the structure by which the board directs and oversees / Control is any action that manages risk and raises the likelihood of achieving objectives",
+"Steering the organization, or containing through action"
+],
+[
+"固有リスク / 残余リスク",
+"固有リスクは経営の措置がない状態のリスク / 残余リスクは措置を実施した後に残る部分",
+"経営の措置の前か後か",
+"Inherent risk / Residual risk",
+"Inherent risk is the risk without management action / Residual risk is what remains after actions are taken",
+"Before or after management action"
+],
+[
+"リスク選好 / リスク許容度",
+"選好は受け入れる意思のあるリスクの種類と量 / 許容度は目標達成の業績で許される変動幅",
+"受け入れの方針か、ぶれの許容幅か",
+"Risk appetite / Risk tolerance",
+"Appetite is the types and amount of risk one is willing to accept / Tolerance is the allowable variation in performance toward objectives",
+"A policy of acceptance, or an allowed range of fluctuation"
+],
+[
+"ERM / リスク登録簿",
+"ERMは意思決定に組み込んだ継続的な一連のプロセス / 登録簿は識別したリスクを記録する一覧で静的になりやすい",
+"動く仕組みか、記録の一覧か",
+"ERM / Risk register",
+"ERM is a continuous set of processes built into decision-making / A register is a list recording identified risks and tends to be static",
+"A working system, or a list of records"
+],
+[
+"軽減 / 受容 / 共有 / 排除",
+"軽減は影響や可能性を下げる / 受容はそのまま抱える / 共有は他者と分かつ / 排除は原因となる活動をやめる",
+"リスクの扱いを変える方法",
+"Mitigate / Accept / Share / Avoid",
+"Mitigate lowers impact or likelihood / Accept keeps it as is / Share divides it with others / Avoid stops the activity that causes it",
+"Ways of changing how risk is handled"
+],
+[
+"行動 / 文化",
+"行動は職務や協働で見える個人の選択 / 文化は選択とそれを駆り立てる要因の総体",
+"観察できる選択か、背景を含む全体か",
+"Behavior / Culture",
+"Behavior is the individual choices visible in duties and collaboration / Culture is the whole of choices and the factors driving them",
+"Observable choices, or the whole including the background"
+],
+[
+"公式の仕組み / 非公式の仕組み",
+"公式はインセンティブや目標設定 / 非公式は共有された価値観や信念で、文書に現れにくい",
+"制度で動かすのか、価値観で動くのか",
+"Formal mechanisms / Informal mechanisms",
+"Formal ones include incentives and goal setting / Informal ones are shared values and beliefs that rarely appear in documents",
+"Driven by systems, or by values"
+],
+[
+"コントロールの設計 / 運用の有効性",
+"設計はリスクに対して適切に作られているか / 運用の有効性は実際に意図どおり働いているか",
+"作りを問うのか、動きを問うのか",
+"Control design / Operating effectiveness",
+"Design is whether it is built appropriately for the risk / Operating effectiveness is whether it actually works as intended",
+"Asking about the construction, or the operation"
+],
+[
+"予防的コントロール / 発見的コントロール",
+"予防的は望ましくない事象の発生を防ぐ / 発見的は起きた事象を見つけ出す",
+"事前に止めるか、事後に見つけるか",
+"Preventive control / Detective control",
+"Preventive stops undesirable events from occurring / Detective finds events that have occurred",
+"Stop beforehand, or find afterward"
+],
+[
+"指示的コントロール / 是正的コントロール",
+"指示的は望ましい行動を方針などで促す / 是正的は見つかった不備や影響を直す",
+"行動を導くのか、起きた問題を直すのか",
+"Directive control / Corrective control",
+"Directive encourages desired behavior through policies and the like / Corrective fixes identified deficiencies and their effects",
+"Guiding behavior, or fixing problems that occurred"
+],
+[
+"不正 / 誤り",
+"不正は欺瞞や隠蔽を伴う意図的な行為 / 誤りは意図のない間違いである",
+"意図があるかどうか",
+"Fraud / Error",
+"Fraud is an intentional act involving deception or concealment / An error is an unintentional mistake",
+"Whether there is intent"
+],
+[
+"動機・プレッシャー / 機会 / 正当化",
+"動機は不正に向かう圧力 / 機会は実行できる弱点 / 正当化は自分を納得させる理由づけ",
+"圧力か、隙か、言い訳か",
+"Pressure / Opportunity / Rationalization",
+"Pressure drives toward fraud / Opportunity is a weakness that allows execution / Rationalization is the reasoning that convinces oneself",
+"Pressure, gap, or excuse"
+],
+[
+"不正の発見 / 不正の調査",
+"発見は兆候を識別して要否を判断する / 調査は事実を解明する作業で専門家が行うのが最善",
+"兆候の評価か、事実の解明か",
+"Fraud detection / Fraud investigation",
+"Detection identifies signs and judges whether action is needed / Investigation establishes the facts and is best done by specialists",
+"Evaluating signs, or establishing facts"
+],
+[
+"腐敗 / 不正",
+"腐敗は委ねられた権限の濫用で賄賂を含む / 不正は欺瞞などで利益を得る広い意図的行為",
+"権限の濫用に焦点があるか",
+"Corruption / Fraud",
+"Corruption is the abuse of entrusted power, including bribery / Fraud is the broader intentional act of gaining benefit by deception and the like",
+"Whether the focus is on abuse of power"
+],
+[
+"目標 / 範囲",
+"目標は業務で何を明らかにするか / 範囲はどの活動、期間、場所を対象にするか",
+"何を知るのか、どこまで見るのか",
+"Objectives / Scope",
+"Objectives are what the engagement is to clarify / Scope is which activities, periods, and locations are covered",
+"What to find out, or how far to look"
+],
+[
+"範囲の制約 / 範囲の変更",
+"制約はアクセス制限などで作業ができない状況 / 変更は監査上の必要から目標や範囲を改めること",
+"阻まれるのか、必要で改めるのか",
+"Scope limitation / Scope change",
+"A limitation is a situation where work cannot be done due to access restrictions and the like / A change revises objectives or scope out of audit necessity",
+"Being blocked, or revising out of need"
+],
+[
+"規準 / 現状",
+"規準はあるべき姿を示す評価の物差し / 現状は実際に観察された姿",
+"あるべき姿か、実際の姿か",
+"Criteria / Condition",
+"Criteria are the yardstick showing the desired state / Condition is the state actually observed",
+"The desired state, or the actual state"
+],
+[
+"原因 / 影響",
+"原因は差異が生じる理由 / 影響は差異によって生じるリスクやエクスポージャー",
+"なぜ起きたか、何を招くか",
+"Cause / Effect",
+"Cause is why the difference arises / Effect is the risk or exposure resulting from the difference",
+"Why it happened, or what it leads to"
+],
+[
+"関連性 / 信頼性 / 十分性",
+"関連性は目標に役立つか / 信頼性は事実で出所が確かか / 十分性は同じ結論に達し得る量か",
+"役立つか、確かか、足りるか",
+"Relevance / Reliability / Sufficiency",
+"Relevance is whether it serves the objectives / Reliability is whether it is factual and from a sound source / Sufficiency is whether the amount can lead to the same conclusion",
+"Useful, sound, or enough"
+],
+[
+"ウォークスルー / 観察",
+"ウォークスルーは特定の取引を追ってコントロールを確かめる / 観察は一定期間の業務の様子を見る",
+"取引を追うのか、作業を眺めるのか",
+"Walkthrough / Observation",
+"A walkthrough follows a specific transaction to check controls / Observation watches how work is done over a period",
+"Following a transaction, or watching work"
+],
+[
+"AI / RPA",
+"AIは非構造化データも扱い問題解決を行う / RPAは構造化データで反復的な低次作業を自動化する",
+"判断に近い作業か、決まった手順の反復か",
+"AI / RPA",
+"AI handles unstructured data as well and solves problems / RPA automates repetitive low-level work with structured data",
+"Work close to judgment, or repetition of set steps"
+],
+[
+"構造化データ / 非構造化データ",
+"構造化は定まった構成と形式で格納される / 非構造化はSNS投稿のように枠組みに収まらない",
+"定まった形式があるか",
+"Structured data / Unstructured data",
+"Structured data is stored in a set structure and format / Unstructured data, such as social media posts, does not fit a framework",
+"Whether there is a set format"
+],
+[
+"記述的分析 / 診断的分析",
+"記述的は過去の実績を示す / 診断的は結果の背後にある要因を調べる",
+"何が起きたか、なぜ起きたか",
+"Descriptive analytics / Diagnostic analytics",
+"Descriptive shows past performance / Diagnostic examines the factors behind results",
+"What happened, or why it happened"
+],
+[
+"予測的分析 / 処方的分析",
+"予測的は将来起こり得ることを予測する / 処方的は次の最善の行動を特定する",
+"見通すのか、打ち手を示すのか",
+"Predictive analytics / Prescriptive analytics",
+"Predictive forecasts what may happen in the future / Prescriptive identifies the next best action",
+"Looking ahead, or indicating what to do"
+],
+[
+"内部ベンチマーキング / 外部ベンチマーキング",
+"内部は組織内の異なる領域を比較する / 外部は類似の組織の情報と比較する",
+"比較の相手が組織の内か外か",
+"Internal benchmarking / External benchmarking",
+"Internal compares different areas within the organization / External compares with information from similar organizations",
+"Whether the comparison is inside or outside the organization"
+],
+[
+"発見事項 / 結論",
+"発見事項は個々の規準と現状の差異 / 結論は集約した重大性を踏まえた業務全体の判断",
+"個別の差異か、全体の判断か",
+"Finding / Conclusion",
+"A finding is an individual difference between criteria and condition / A conclusion is the judgment on the whole engagement based on aggregate significance",
+"An individual difference, or an overall judgment"
+],
+[
+"提言 / 行動計画",
+"提言は内部監査人が示す改善案 / 行動計画は経営が措置、時期、担当者を示すもの",
+"誰が作る改善策か",
+"Recommendation / Action plan",
+"A recommendation is an improvement proposed by the internal auditor / An action plan is management's statement of actions, timing, and owners",
+"Who creates the improvement"
+],
+[
+"状況に基づく提言 / 原因に基づく提言",
+"状況に基づくものは現状を直す暫定策 / 原因に基づくものは再発を防ぐ長期の措置",
+"今を直すか、再発を断つか",
+"Condition-based recommendation / Cause-based recommendation",
+"The condition-based one is an interim fix to the current state / The cause-based one is a long-term action to prevent recurrence",
+"Fix the present, or cut off recurrence"
+],
+[
+"終了時の会議 / 開始時の会議",
+"終了時は発行前に結果を固め相違を協議する / 開始時はリスク評価と目標・範囲への理解を得る",
+"結果の確認か、計画の共有か",
+"Exit conference / Opening conference",
+"The exit conference finalizes results and discusses differences before issuance / The opening conference gains understanding of the risk assessment, objectives, and scope",
+"Confirming results, or sharing the plan"
+],
+[
+"内部品質評価 / 外部品質評価",
+"内部は継続的モニタリングと定期的自己評価 / 外部は独立した評価者が5年に1回以上行う",
+"評価者の独立性と頻度",
+"Internal quality assessment / External quality assessment",
+"Internal consists of ongoing monitoring and periodic self-assessments / External is performed by an independent assessor at least once every five years",
+"Assessor independence and frequency"
+],
+[
+"継続的モニタリング / 定期的自己評価",
+"前者は日常の監督やレビューで業務実施の標準が中心 / 後者は全標準への適合を包括的に見る",
+"日常の確認か、全体の点検か",
+"Ongoing monitoring / Periodic self-assessment",
+"The former is routine supervision and review, centered on engagement performance standards / The latter looks comprehensively at conformance with all standards",
+"Daily checks, or an overall review"
+],
+[
+"監査ユニバース / 内部監査計画",
+"ユニバースは監査対象となり得る単位の一覧 / 計画はリスク評価で選んだ業務を定め承認を受ける",
+"候補の全体か、選んだ実施対象か",
+"Audit universe / Internal audit plan",
+"The universe is a list of units that could be audited / The plan sets engagements selected by risk assessment and is approved",
+"All candidates, or those selected to be done"
+],
+[
+"内部監査戦略 / 内部監査計画",
+"戦略はビジョンと戦略目標と取り組み / 計画は実施する業務と必要な資源",
+"中長期の方向か、実施する業務か",
+"Internal audit strategy / Internal audit plan",
+"The strategy is the vision, strategic objectives, and initiatives / The plan is the engagements to perform and the resources needed",
+"Medium- to long-term direction, or engagements to perform"
+],
+[
+"アシュアランス・マップ / リスク・コントロール・マトリックス",
+"前者は重要リスクと提供者の対応表 / 後者は目標、リスク、コントロールを対応づける表",
+"誰が保証するか、何で抑えるか",
+"Assurance map / Risk and control matrix",
+"The former maps significant risks to providers / The latter maps objectives, risks, and controls",
+"Who provides assurance, or what contains the risk"
+],
+[
+"コソーシング / 全面的な外部委託",
+"コソーシングは社内と外部が共同で業務を行う / 全面委託は業務を外部が担うが監督と責任は残る",
+"社内の監査人が共に実施するか",
+"Co-sourcing / Full outsourcing",
+"In co-sourcing, internal and external people perform work jointly / In full outsourcing, outsiders do the work but oversight and responsibility remain",
+"Whether internal auditors take part"
+]
+],
+"compare": [
+{
+"title": "アシュアランスとアドバイザリーの比較",
+"cols": [
+"アシュアランス",
+"アドバイザリー"
+],
+"rows": [
+[
+"目的",
+"客観的な評価で保証と結論を示す",
+"保証を与えず助言する"
+],
+[
+"目標と範囲",
+"主に内部監査人が決定する",
+"通常は活動の管理者と共同で定める"
+],
+[
+"関与の仕方",
+"独立性を要し、距離を保つ",
+"協働的で、自己レビューに注意する"
+],
+[
+"規準の特定",
+"関連性の高い規準を必ず特定する",
+"合意により不要な場合がある"
+],
+[
+"一言",
+"評価して保証する",
+"相談に応じて支える"
+]
+],
+"titleEn": "Assurance vs. Advisory",
+"colsEn": [
+"Assurance",
+"Advisory"
+],
+"rowsEn": [
+[
+"Purpose",
+"Give assurance and conclusions through objective assessment",
+"Advise without giving assurance"
+],
+[
+"Objectives and scope",
+"Determined mainly by internal auditors",
+"Usually set jointly with the activity's manager"
+],
+[
+"Way of involvement",
+"Requires independence; keep a distance",
+"Collaborative; watch for self-review"
+],
+[
+"Identifying criteria",
+"Relevant criteria must be identified",
+"May be unnecessary by agreement"
+],
+[
+"In short",
+"Assess and assure",
+"Consult and support"
+]
+]
+},
+{
+"title": "3ラインモデルの比較",
+"cols": [
+"第1ライン",
+"第2ライン",
+"第3ライン"
+],
+"rows": [
+[
+"担い手",
+"経営管理者",
+"リスク・コンプライアンス等の機能",
+"内部監査部門"
+],
+[
+"役割",
+"リスクと日々の統制を所有し管理",
+"専門知識、支援、異議申立て",
+"独立した保証と助言"
+],
+[
+"責任の性質",
+"統制の設計と運用に責任",
+"管理を強化する役割",
+"経営の責任を負わない"
+],
+[
+"不正との関係",
+"不正を防ぐ直接の責任",
+"管理の枠組みを支援・監視",
+"管理の有効性を評価"
+],
+[
+"一言",
+"持つ",
+"支える",
+"確かめる"
+]
+],
+"titleEn": "Comparing the Three Lines Model",
+"colsEn": [
+"First line",
+"Second line",
+"Third line"
+],
+"rowsEn": [
+[
+"Who",
+"Management",
+"Risk, compliance, and similar functions",
+"Internal audit function"
+],
+[
+"Role",
+"Own and manage risks and daily controls",
+"Expertise, support, and challenge",
+"Independent assurance and advice"
+],
+[
+"Nature of responsibility",
+"Responsible for control design and operation",
+"A role that strengthens management",
+"Takes no management responsibility"
+],
+[
+"Relation to fraud",
+"Direct responsibility to prevent fraud",
+"Supports and monitors the management framework",
+"Assesses management effectiveness"
+],
+[
+"In short",
+"Own",
+"Support",
+"Verify"
+]
+]
+},
+{
+"title": "取締役会・経営管理者・部門長の役割",
+"cols": [
+"取締役会",
+"経営管理者",
+"内部監査部門長"
+],
+"rows": [
+[
+"マンデート",
+"協議し基本規程を承認",
+"期待を述べ、支持し周知",
+"確立に必要な情報を提供"
+],
+[
+"基本規程",
+"最終案を承認する",
+"内容の協議に参加",
+"案を作り両者と協議"
+],
+[
+"人事",
+"部門長の任免を承認",
+"業績評価の意見交換の相手",
+"部門の要員を採用・育成"
+],
+[
+"独立性",
+"直接の報告関係を確立",
+"範囲やアクセスを制限しない",
+"年1回以上独立性を確認して伝える"
+],
+[
+"一言",
+"承認し監督",
+"支持し協力",
+"確立し報告"
+]
+],
+"titleEn": "Roles of the board, senior management, and chief audit executive",
+"colsEn": [
+"Board",
+"Senior management",
+"Chief audit executive"
+],
+"rowsEn": [
+[
+"Mandate",
+"Discusses it and approves the charter",
+"States expectations, supports, and communicates",
+"Provides information needed to establish it"
+],
+[
+"Charter",
+"Approves the final draft",
+"Takes part in discussing content",
+"Drafts it and discusses with both"
+],
+[
+"Personnel",
+"Approves CAE appointment and removal",
+"Counterpart for input on performance evaluation",
+"Hires and develops the function's staff"
+],
+[
+"Independence",
+"Establishes the direct reporting relationship",
+"Does not restrict scope or access",
+"Confirms and reports independence at least annually"
+],
+[
+"In short",
+"Approve and oversee",
+"Support and cooperate",
+"Establish and report"
+]
+]
+},
+{
+"title": "独立性と客観性の比較",
+"cols": [
+"独立性",
+"客観性"
+],
+"rows": [
+[
+"主体",
+"内部監査部門",
+"個々の内部監査人"
+],
+[
+"内容",
+"偏りなく責任を果たせる状況",
+"偏りのない精神的態度"
+],
+[
+"脅威の例",
+"アクセス制限や予算の大幅削減",
+"利益相反や贈答の受領"
+],
+[
+"対処",
+"取締役会への確認と伝達",
+"開示、担当交代、日程や範囲の調整"
+],
+[
+"一言",
+"立場の問題",
+"心の問題"
+]
+],
+"titleEn": "Independence vs. Objectivity",
+"colsEn": [
+"Independence",
+"Objectivity"
+],
+"rowsEn": [
+[
+"Who",
+"Internal audit function",
+"Individual internal auditors"
+],
+[
+"What",
+"Condition for carrying out duties without bias",
+"An unbiased mental attitude"
+],
+[
+"Example threats",
+"Access restrictions or major budget cuts",
+"Conflicts of interest or accepting gifts"
+],
+[
+"Response",
+"Confirm to and communicate with the board",
+"Disclose, reassign, adjust schedule or scope"
+],
+[
+"In short",
+"A matter of position",
+"A matter of mind"
+]
+]
+},
+{
+"title": "客観性を脅かすバイアスと状況",
+"cols": [
+"自己レビュー",
+"親近性",
+"利益相反"
+],
+"rows": [
+[
+"内容",
+"自分の仕事を批判的に見られない",
+"経験からの思い込み",
+"競合する利害がある"
+],
+[
+"典型例",
+"自分が設計した手続を評価",
+"毎年同じ部門を前提視して監査",
+"取引先に個人的な利害"
+],
+[
+"影響",
+"誤りや欠点を見落とす",
+"懐疑心が弱まる",
+"不適切な外観も生じ得る"
+],
+[
+"対策の例",
+"別の担当者を割り当てる",
+"担当を交代して新しい視点を入れる",
+"開示して担当から外す"
+],
+[
+"一言",
+"身びいき",
+"慣れ",
+"利害の衝突"
+]
+],
+"titleEn": "Biases and situations that threaten objectivity",
+"colsEn": [
+"Self-review",
+"Familiarity",
+"Conflict of interest"
+],
+"rowsEn": [
+[
+"What",
+"Cannot view own work critically",
+"Assumptions from experience",
+"Competing interests exist"
+],
+[
+"Typical example",
+"Assessing procedures one designed",
+"Auditing the same department yearly on assumptions",
+"Personal interest in a business partner"
+],
+[
+"Effect",
+"Overlooks errors and flaws",
+"Skepticism weakens",
+"Appearance of impropriety may also arise"
+],
+[
+"Example countermeasure",
+"Assign a different person",
+"Rotate to bring in a fresh view",
+"Disclose and remove from the assignment"
+],
+[
+"In short",
+"Favoring one's own",
+"Habit",
+"Clash of interests"
+]
+]
+},
+{
+"title": "倫理と専門職の原則の比較",
+"cols": [
+"誠実性",
+"客観性",
+"秘密の保持"
+],
+"rows": [
+[
+"中心",
+"正直さと専門職の勇気",
+"偏りのない判断",
+"情報の保護と適切な利用"
+],
+[
+"求める行動",
+"事実を隠さず省かない",
+"侵害を避け、あれば開示",
+"権限のない者に開示しない"
+],
+[
+"禁じる行為の例",
+"違法な活動への関与",
+"影響し得る贈り物の受領",
+"情報の個人利益への利用"
+],
+[
+"例外や注意",
+"法令違反は適切な者へ報告",
+"12か月以内の担当は侵害と推定",
+"法的・専門職上の責任があれば開示"
+],
+[
+"一言",
+"隠さない",
+"偏らない",
+"漏らさない"
+]
+],
+"titleEn": "Comparing ethics and professionalism principles",
+"colsEn": [
+"Integrity",
+"Objectivity",
+"Confidentiality"
+],
+"rowsEn": [
+[
+"Core",
+"Honesty and professional courage",
+"Unbiased judgment",
+"Protection and proper use of information"
+],
+[
+"Required conduct",
+"Do not hide or omit facts",
+"Avoid impairments; disclose any",
+"Do not disclose to unauthorized persons"
+],
+[
+"Example prohibited acts",
+"Involvement in illegal activity",
+"Accepting gifts that may influence",
+"Using information for personal gain"
+],
+[
+"Exceptions and cautions",
+"Report legal violations to appropriate parties",
+"Duty within 12 months is presumed impairment",
+"Disclose if legally or professionally required"
+],
+[
+"In short",
+"Do not hide",
+"Do not lean",
+"Do not leak"
+]
+]
+},
+{
+"title": "固有リスクと残余リスクの比較",
+"cols": [
+"固有リスク",
+"残余リスク"
+],
+"rows": [
+[
+"時点",
+"経営の措置がない状態",
+"措置を実施した後"
+],
+[
+"構成",
+"内外のリスク要因の組み合わせ",
+"固有リスクのうち残る部分"
+],
+[
+"監査での使い方",
+"重要な領域を見極める",
+"許容度に収まるかを判断する"
+],
+[
+"評価の軸",
+"影響と発生可能性",
+"影響と発生可能性と許容度"
+],
+[
+"一言",
+"手を打つ前",
+"手を打った後"
+]
+],
+"titleEn": "Inherent risk vs. Residual risk",
+"colsEn": [
+"Inherent risk",
+"Residual risk"
+],
+"rowsEn": [
+[
+"Point in time",
+"Without management action",
+"After actions are taken"
+],
+[
+"Composition",
+"Combination of internal and external risk factors",
+"The part of inherent risk that remains"
+],
+[
+"Use in auditing",
+"Identify important areas",
+"Judge whether it is within tolerance"
+],
+[
+"Assessment axes",
+"Impact and likelihood",
+"Impact, likelihood, and tolerance"
+],
+[
+"In short",
+"Before acting",
+"After acting"
+]
+]
+},
+{
+"title": "コントロール類型の比較",
+"cols": [
+"予防的",
+"発見的",
+"指示的",
+"是正的"
+],
+"rows": [
+[
+"働く時点",
+"事象の前",
+"事象の後",
+"行動の前",
+"発見の後"
+],
+[
+"ねらい",
+"発生を防ぐ",
+"起きた事象を見つける",
+"望ましい行動を促す",
+"不備や影響を直す"
+],
+[
+"例",
+"職務の分離",
+"照合と例外の確認",
+"方針や研修",
+"不備の修正と復旧"
+],
+[
+"注意点",
+"回避されると効かない",
+"防止はできない",
+"守られなければ効かない",
+"原因への対処も要る"
+],
+[
+"一言",
+"止める",
+"見つける",
+"導く",
+"直す"
+]
+],
+"titleEn": "Comparing control types",
+"colsEn": [
+"Preventive",
+"Detective",
+"Directive",
+"Corrective"
+],
+"rowsEn": [
+[
+"When it works",
+"Before the event",
+"After the event",
+"Before the action",
+"After detection"
+],
+[
+"Aim",
+"Prevent occurrence",
+"Find events that occurred",
+"Encourage desired behavior",
+"Fix deficiencies and effects"
+],
+[
+"Examples",
+"Segregation of duties",
+"Reconciliation and exception review",
+"Policies and training",
+"Fixing deficiencies and recovery"
+],
+[
+"Caution",
+"Ineffective if circumvented",
+"Cannot prevent",
+"Ineffective if not followed",
+"Causes also need addressing"
+],
+[
+"In short",
+"Stop",
+"Find",
+"Guide",
+"Fix"
+]
+]
+},
+{
+"title": "不正のトライアングルの3要素",
+"cols": [
+"動機・プレッシャー",
+"機会",
+"正当化"
+],
+"rows": [
+[
+"内容",
+"不正に向かう圧力",
+"実行できる状況や弱点",
+"行為を納得させる理由"
+],
+[
+"例",
+"金銭的な困窮",
+"職務分離の欠如",
+"不公平に扱われたという思い"
+],
+[
+"内部監査の影響",
+"限定的",
+"統制の確認で最も及ぼしやすい",
+"限定的"
+],
+[
+"手がかり",
+"身の丈を超える生活",
+"手作業の上書きや例外",
+"不満やいら立ちの表明"
+],
+[
+"一言",
+"圧力",
+"隙",
+"言い訳"
+]
+],
+"titleEn": "The three elements of the fraud triangle",
+"colsEn": [
+"Pressure",
+"Opportunity",
+"Rationalization"
+],
+"rowsEn": [
+[
+"What",
+"Pressure toward fraud",
+"Situation or weakness that allows it",
+"Reason that justifies the act"
+],
+[
+"Example",
+"Financial hardship",
+"Lack of segregation of duties",
+"Feeling of unfair treatment"
+],
+[
+"Internal audit's influence",
+"Limited",
+"Greatest, through control checks",
+"Limited"
+],
+[
+"Clues",
+"Living beyond one's means",
+"Manual overrides and exceptions",
+"Voicing dissatisfaction or frustration"
+],
+[
+"In short",
+"Pressure",
+"Gap",
+"Excuse"
+]
+]
+},
+{
+"title": "情報の3つの特性の比較",
+"cols": [
+"関連性",
+"信頼性",
+"十分性"
+],
+"rows": [
+[
+"問い",
+"目標と範囲に合うか",
+"事実で出所が確かか",
+"結論を導くのに足りるか"
+],
+[
+"高める要素",
+"業務結果の形成に寄与",
+"直接入手、独立の出所、裏付け",
+"同じ結論を再現できる量"
+],
+[
+"弱い例",
+"範囲外の資料",
+"裏付けのない口頭説明",
+"1件だけの事例"
+],
+[
+"不足時",
+"目標との対応を見直す",
+"独立した情報で裏付ける",
+"追加の収集を判断する"
+],
+[
+"一言",
+"役立つ",
+"確か",
+"足りる"
+]
+],
+"titleEn": "Comparing three attributes of information",
+"colsEn": [
+"Relevance",
+"Reliability",
+"Sufficiency"
+],
+"rowsEn": [
+[
+"Question",
+"Does it fit objectives and scope",
+"Is it factual and soundly sourced",
+"Is it enough to draw conclusions"
+],
+[
+"What enhances it",
+"Contributes to shaping results",
+"Direct, independent source, corroboration",
+"Enough to reproduce the same conclusion"
+],
+[
+"Weak example",
+"Out-of-scope material",
+"Uncorroborated verbal explanation",
+"A single case only"
+],
+[
+"If lacking",
+"Review the link to objectives",
+"Corroborate with independent information",
+"Decide on further gathering"
+],
+[
+"In short",
+"Useful",
+"Sound",
+"Enough"
+]
+]
+},
+{
+"title": "分析の4類型の比較",
+"cols": [
+"記述的",
+"診断的",
+"予測的",
+"処方的"
+],
+"rows": [
+[
+"問い",
+"何が起きたか",
+"なぜ起きたか",
+"何が起こり得るか",
+"何をすべきか"
+],
+[
+"対象",
+"過去の実績",
+"結果の背後の要因",
+"将来の事象",
+"次の行動"
+],
+[
+"例",
+"支払件数の月次推移",
+"遅延が多い部署の要因分析",
+"滞留債権の発生見込み",
+"優先して調べる取引の提示"
+],
+[
+"監査での位置",
+"全体像の把握",
+"原因の究明",
+"リスク評価の先取り",
+"対応の選択"
+],
+[
+"一言",
+"現状把握",
+"原因究明",
+"将来予測",
+"打ち手提示"
+]
+],
+"titleEn": "Comparing four types of analytics",
+"colsEn": [
+"Descriptive",
+"Diagnostic",
+"Predictive",
+"Prescriptive"
+],
+"rowsEn": [
+[
+"Question",
+"What happened",
+"Why it happened",
+"What may happen",
+"What to do"
+],
+[
+"Focus",
+"Past performance",
+"Factors behind results",
+"Future events",
+"Next action"
+],
+[
+"Example",
+"Monthly trend in payment count",
+"Factor analysis of departments with delays",
+"Forecast of overdue receivables",
+"Suggesting transactions to check first"
+],
+[
+"Place in audit",
+"Grasping the big picture",
+"Finding causes",
+"Anticipating risk assessment",
+"Choosing a response"
+],
+[
+"In short",
+"Current picture",
+"Cause finding",
+"Forecasting",
+"Suggesting moves"
+]
+]
+},
+{
+"title": "AI・RPA・データ分析の比較",
+"cols": [
+"AI",
+"RPA",
+"データ分析"
+],
+"rows": [
+[
+"扱うデータ",
+"非構造化データも扱う",
+"構造化データ",
+"目的に応じたデータ"
+],
+[
+"得意な作業",
+"人が行うような問題解決",
+"反復的な低次の作業",
+"傾向や異常の把握"
+],
+[
+"仕組み",
+"機械学習などを使う",
+"定型操作を自動化する",
+"比較や統計で調べる"
+],
+[
+"監査の活用例",
+"大量の文章の分類",
+"定型の照合の自動化",
+"不正の発見と継続的監視"
+],
+[
+"一言",
+"考える補助",
+"繰り返す",
+"読み解く"
+]
+],
+"titleEn": "Comparing AI, RPA, and data analytics",
+"colsEn": [
+"AI",
+"RPA",
+"Data analytics"
+],
+"rowsEn": [
+[
+"Data handled",
+"Also unstructured data",
+"Structured data",
+"Data suited to the purpose"
+],
+[
+"Strengths",
+"Human-like problem solving",
+"Repetitive low-level work",
+"Spotting trends and anomalies"
+],
+[
+"How it works",
+"Uses machine learning and more",
+"Automates routine operations",
+"Examines by comparison and statistics"
+],
+[
+"Audit use example",
+"Classifying large volumes of text",
+"Automating routine reconciliations",
+"Fraud detection and continuous monitoring"
+],
+[
+"In short",
+"Aid to thinking",
+"Repeat",
+"Interpret"
+]
+]
+},
+{
+"title": "発見事項の構成要素",
+"cols": [
+"規準",
+"現状",
+"原因",
+"影響"
+],
+"rows": [
+[
+"意味",
+"あるべき姿",
+"実際の姿",
+"差異が生じた理由",
+"生じるリスクやエクスポージャー"
+],
+[
+"確かめ方",
+"方針、法令、目標を特定",
+"観察やテストで把握",
+"なぜを繰り返して掘る",
+"影響と可能性を見積もる"
+],
+[
+"記述の例",
+"支払前に承認する方針",
+"承認前の支払がある",
+"通知の仕組みの不備",
+"不正支払の可能性"
+],
+[
+"提言への効き方",
+"到達点を示す",
+"直す対象を示す",
+"再発防止の的を示す",
+"優先度を決める"
+],
+[
+"一言",
+"物差し",
+"事実",
+"理由",
+"結果"
+]
+],
+"titleEn": "Elements of a finding",
+"colsEn": [
+"Criteria",
+"Condition",
+"Cause",
+"Effect"
+],
+"rowsEn": [
+[
+"Meaning",
+"Desired state",
+"Actual state",
+"Why the difference arose",
+"Resulting risk or exposure"
+],
+[
+"How to verify",
+"Identify policies, laws, objectives",
+"Grasp by observation and testing",
+"Dig by repeatedly asking why",
+"Estimate impact and likelihood"
+],
+[
+"Example wording",
+"Policy to approve before payment",
+"Payments made before approval",
+"Flaw in the notification mechanism",
+"Possibility of fraudulent payments"
+],
+[
+"Effect on recommendations",
+"Shows the target",
+"Shows what to fix",
+"Shows where to prevent recurrence",
+"Determines priority"
+],
+[
+"In short",
+"Yardstick",
+"Fact",
+"Reason",
+"Result"
+]
+]
+},
+{
+"title": "内部品質評価と外部品質評価",
+"cols": [
+"継続的モニタリング",
+"定期的自己評価",
+"外部品質評価"
+],
+"rows": [
+[
+"実施者",
+"監督者など日常の担当",
+"部門内や実務を知る組織内の者",
+"適格で独立した評価者"
+],
+[
+"対象",
+"主に個別業務の実施の標準",
+"すべての標準への適合",
+"部門の基準への適合と実績"
+],
+[
+"頻度",
+"日常的",
+"定期的",
+"少なくとも5年に1回"
+],
+[
+"報告",
+"内部評価の結果として年1回以上",
+"内部評価の結果として年1回以上",
+"完了時に取締役会と経営へ"
+],
+[
+"一言",
+"日々見る",
+"自ら点検",
+"外から確かめる"
+]
+],
+"titleEn": "Internal and external quality assessments",
+"colsEn": [
+"Ongoing monitoring",
+"Periodic self-assessment",
+"External quality assessment"
+],
+"rowsEn": [
+[
+"Performed by",
+"Supervisors and others day to day",
+"People in the function or elsewhere in the organization who know the practice",
+"A qualified, independent assessor"
+],
+[
+"Subject",
+"Mainly engagement performance standards",
+"Conformance with all standards",
+"The function's conformance and performance"
+],
+[
+"Frequency",
+"Routine",
+"Periodic",
+"At least once every five years"
+],
+[
+"Reporting",
+"At least annually as internal assessment results",
+"At least annually as internal assessment results",
+"To the board and management on completion"
+],
+[
+"In short",
+"Watch daily",
+"Check yourself",
+"Verify from outside"
+]
+]
+},
+{
+"title": "戦略・監査計画・監査ユニバース",
+"cols": [
+"内部監査戦略",
+"内部監査計画",
+"監査ユニバース"
+],
+"rows": [
+[
+"内容",
+"ビジョン、戦略目標、取り組み",
+"実施する業務と必要な資源",
+"監査対象となり得る単位"
+],
+[
+"基礎",
+"利害関係者の期待と現状分析",
+"リスクの文書化された評価",
+"組織の目標と構造"
+],
+[
+"見直し",
+"定期的、変化があれば早めに",
+"少なくとも年1回、動的に",
+"組織やリスクの変化に合わせる"
+],
+[
+"関係者",
+"取締役会・経営とレビュー",
+"取締役会の承認が必要",
+"部門長が整理して使う"
+],
+[
+"一言",
+"進む方向",
+"今年やること",
+"候補の地図"
+]
+],
+"titleEn": "Strategy, audit plan, and audit universe",
+"colsEn": [
+"Internal audit strategy",
+"Internal audit plan",
+"Audit universe"
+],
+"rowsEn": [
+[
+"What",
+"Vision, strategic objectives, initiatives",
+"Engagements to perform and resources needed",
+"Units that could be audited"
+],
+[
+"Basis",
+"Stakeholder expectations and current analysis",
+"A documented assessment of risks",
+"The organization's objectives and structure"
+],
+[
+"Review",
+"Periodically; sooner if changes occur",
+"At least annually, dynamically",
+"Adjusted to changes in organization and risk"
+],
+[
+"Stakeholders",
+"Reviewed with the board and management",
+"Requires board approval",
+"Organized and used by the chief audit executive"
+],
+[
+"In short",
+"Direction",
+"This year's work",
+"Map of candidates"
+]
+]
+},
+{
+"title": "内部監査の外部化の形態",
+"cols": [
+"全面的な委託",
+"部分的な委託",
+"コソーシング"
+],
+"rows": [
+[
+"実施者",
+"外部の提供者が全体を担う",
+"一部の機能を外部が担う",
+"社内と外部が共同で実施"
+],
+[
+"監督と責任",
+"社内に残る",
+"社内に残る",
+"社内に残る"
+],
+[
+"利点の例",
+"専門性をまとめて得る",
+"不足分を補える",
+"知識が社内に移りやすい"
+],
+[
+"必要な手当て",
+"社内の管理責任者を指名",
+"範囲と管理方法を定める",
+"役割分担と監督を定める"
+],
+[
+"一言",
+"任せる",
+"補う",
+"一緒に行う"
+]
+],
+"titleEn": "Forms of outsourcing internal audit",
+"colsEn": [
+"Full outsourcing",
+"Partial outsourcing",
+"Co-sourcing"
+],
+"rowsEn": [
+[
+"Performed by",
+"An external provider handles everything",
+"Outsiders handle some functions",
+"Internal and external people work jointly"
+],
+[
+"Oversight and responsibility",
+"Remain inside",
+"Remain inside",
+"Remain inside"
+],
+[
+"Example benefits",
+"Obtain expertise as a package",
+"Fill shortfalls",
+"Knowledge transfers in-house easily"
+],
+[
+"Arrangements needed",
+"Designate an internal manager",
+"Define scope and management method",
+"Define role sharing and supervision"
+],
+[
+"In short",
+"Entrust",
+"Supplement",
+"Do together"
+]
+]
+},
+{
+"title": "業務の監督に関わる要素",
+"cols": [
+"内部監査部門長",
+"監督者",
+"内部監査人"
+],
+"rows": [
+[
+"役割",
+"手法を定め最終責任を負う",
+"指導し完了と裏付けを確かめる",
+"作業を行い調書を作る"
+],
+[
+"委任",
+"監督は適格な者に委任できる",
+"委任された範囲を担う",
+"判断の相違は定めた手段で解決"
+],
+[
+"文書",
+"文書をレビューして承認",
+"レビュー・ノートで指摘する",
+"証拠と結論を記録する"
+],
+[
+"程度を決める要因",
+"部門の成熟度",
+"業務の複雑性",
+"習熟度と経験"
+],
+[
+"一言",
+"責任を持つ",
+"導く",
+"実施する"
+]
+],
+"titleEn": "Elements of engagement supervision",
+"colsEn": [
+"Chief audit executive",
+"Supervisor",
+"Internal auditor"
+],
+"rowsEn": [
+[
+"Role",
+"Sets methodologies; ultimately responsible",
+"Guides; confirms completion and support",
+"Does the work and prepares workpapers"
+],
+[
+"Delegation",
+"May delegate supervision to qualified people",
+"Carries the delegated range",
+"Resolves judgment differences by set means"
+],
+[
+"Documentation",
+"Reviews and approves documents",
+"Comments in review notes",
+"Records evidence and conclusions"
+],
+[
+"What determines extent",
+"Maturity of the function",
+"Complexity of the work",
+"Proficiency and experience"
+],
+[
+"In short",
+"Be responsible",
+"Guide",
+"Perform"
+]
+]
+},
+{
+"title": "伝達の品質特性",
+"cols": [
+"正確",
+"客観的",
+"明確・簡潔",
+"建設的"
+],
+"rows": [
+[
+"意味",
+"誤りや歪みがない",
+"公平で偏りがない",
+"理解しやすく冗長でない",
+"役立ち改善を可能にする"
+],
+[
+"確かめる問い",
+"事実に忠実か",
+"均衡のとれた評価か",
+"専門用語や余分な細部はないか",
+"次の行動につながるか"
+],
+[
+"欠けた例",
+"金額の転記誤り",
+"一方の事情だけを記す",
+"略語だらけの長文",
+"非難だけで終わる"
+],
+[
+"手当て",
+"証拠と突き合わせる",
+"反対の事実も検討する",
+"要点を絞る",
+"原因と対応を示す"
+],
+[
+"一言",
+"事実どおり",
+"偏らず",
+"伝わる",
+"役に立つ"
+]
+],
+"titleEn": "Qualities of communications",
+"colsEn": [
+"Accurate",
+"Objective",
+"Clear and concise",
+"Constructive"
+],
+"rowsEn": [
+[
+"Meaning",
+"Free of errors and distortions",
+"Fair and unbiased",
+"Easy to understand, not redundant",
+"Helpful and enables improvement"
+],
+[
+"Question to ask",
+"Is it faithful to the facts",
+"Is the assessment balanced",
+"Any jargon or excess detail",
+"Does it lead to next action"
+],
+[
+"Example of lacking",
+"Amount copied incorrectly",
+"Only one side's circumstances",
+"Long text full of abbreviations",
+"Ends with blame only"
+],
+[
+"Remedy",
+"Check against evidence",
+"Consider contrary facts too",
+"Narrow to key points",
+"Show cause and response"
+],
+[
+"In short",
+"As the facts are",
+"Without bias",
+"Gets across",
+"Is useful"
+]
+]
+},
+{
+"title": "提言・行動計画・協働の比較",
+"cols": [
+"監査人の提言",
+"経営の行動計画",
+"協働での合意"
+],
+"rows": [
+[
+"作る主体",
+"内部監査人",
+"活動の管理者など経営",
+"監査人と経営"
+],
+[
+"向く場面",
+"改善策を監査側が示せる",
+"現場が解決策に詳しい",
+"複数案を擦り合わせたい"
+],
+[
+"確認事項",
+"実現可能性と費用便益",
+"期限と担当者の明示",
+"合意内容と責任の明確化"
+],
+[
+"実施責任",
+"経営にある",
+"経営にある",
+"経営にある"
+],
+[
+"一言",
+"示す",
+"出してもらう",
+"一緒に決める"
+]
+],
+"titleEn": "Comparing recommendations, action plans, and collaboration",
+"colsEn": [
+"Auditor's recommendation",
+"Management's action plan",
+"Collaborative agreement"
+],
+"rowsEn": [
+[
+"Created by",
+"Internal auditors",
+"Management, such as activity managers",
+"Auditors and management"
+],
+[
+"Suited when",
+"Auditors can show the improvement",
+"The front line knows the solution well",
+"Several options need reconciling"
+],
+[
+"To confirm",
+"Feasibility and cost-benefit",
+"Clear deadlines and owners",
+"Clear agreement and responsibilities"
+],
+[
+"Responsibility to implement",
+"Lies with management",
+"Lies with management",
+"Lies with management"
+],
+[
+"In short",
+"Show",
+"Have them propose",
+"Decide together"
+]
+]
+},
+{
+"title": "フォローアップと上申の段階",
+"cols": [
+"進捗の監視",
+"経営管理者との協議",
+"取締役会への上申"
+],
+"rows": [
+[
+"きっかけ",
+"合意した期限と追跡の状況",
+"遅延や許容度超えの受容",
+"協議で解決しない"
+],
+[
+"行うこと",
+"照会やリスク・ベースの再評価",
+"懸念と対応策を話し合う",
+"懸念と解決策を協議する"
+],
+[
+"記録",
+"追跡の仕組みで状態を示す",
+"経営の説明を文書化",
+"決定内容を記録し追跡する"
+],
+[
+"判断する者",
+"内部監査人と部門長",
+"部門長と経営管理者",
+"対処を決めるのは取締役会"
+],
+[
+"一言",
+"追う",
+"話し合う",
+"判断を仰ぐ"
+]
+],
+"titleEn": "Stages of follow-up and escalation",
+"colsEn": [
+"Progress monitoring",
+"Discussion with management",
+"Escalation to the board"
+],
+"rowsEn": [
+[
+"Trigger",
+"Agreed deadlines and tracking status",
+"Delay or acceptance beyond tolerance",
+"Not resolved through discussion"
+],
+[
+"What to do",
+"Inquiries and risk-based reassessment",
+"Discuss concerns and responses",
+"Discuss concerns and solutions"
+],
+[
+"Record",
+"Show status in the tracking system",
+"Document management's explanation",
+"Record and track the decision"
+],
+[
+"Who decides",
+"Internal auditors and the CAE",
+"CAE and senior management",
+"The board decides the response"
+],
+[
+"In short",
+"Track",
+"Talk",
+"Seek a decision"
+]
+]
+}
+]
+}

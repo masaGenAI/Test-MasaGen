@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "F001",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "3つの学習方式",
+  "fact": "教師あり学習は正解ラベル付きデータで学び、教師なし学習はラベルのないデータからパターンを見つけ、強化学習は報酬と罰による試行錯誤で学ぶ。",
+  "factEn": "Supervised learning uses labeled data, unsupervised learning finds patterns in unlabeled data, and reinforcement learning learns by trial and error through rewards and penalties.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-16/an-auditors-guide-to-ai-models-considerations-and-requirements"
+ },
+ {
+  "id": "F002",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "強化学習の監査着眼点",
+  "fact": "強化学習モデルの監査では、報酬の仕組みが望ましい行動を促し、有害な行動を意図せず助長していないかを分析する。",
+  "factEn": "When auditing a reinforcement learning model, the reward system should be analyzed to confirm it promotes helpful behavior without accidentally encouraging harmful behavior.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-16/an-auditors-guide-to-ai-models-considerations-and-requirements"
+ },
+ {
+  "id": "F003",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "事業上の根拠とリスク選好",
+  "fact": "AI監査では、十分なビジネスケースと投資対効果があるか、リスク水準が会社のリスク選好に合うかを確かめる。",
+  "factEn": "An AI audit should confirm there is a solid business case and return on investment and that the level of risk aligns with the company risk appetite.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-16/an-auditors-guide-to-ai-models-considerations-and-requirements"
+ },
+ {
+  "id": "F004",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "精度要件は用途次第",
+  "fact": "必要な精度は誤りの影響（コスト）で決まり、ある用途では99%でも不足し、別の用途では60%でも十分なことがある。",
+  "factEn": "Required accuracy depends on the cost of errors: 99% may be inadequate in one application while 60% may be satisfactory in another.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2024/volume-3/ai-risk-and-mitigation-tips-and-tricks-for-auditing-in-the-ai-era"
+ },
+ {
+  "id": "F005",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "導入可否の判断",
+  "fact": "NIST AI RMFでは、MAP機能で得た文脈の知識が、AIシステムを設計・開発・配備するかどうかの最初のgo/no-go判断の材料になる。",
+  "factEn": "In the NIST AI RMF, contextual knowledge from the MAP function informs an initial go/no-go decision on whether to design, develop, or deploy an AI system.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F006",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "人のベースライン",
+  "fact": "意思決定など人の活動を置き換えまたは補強するAIのリスク管理には、比較の基準となるベースライン指標が必要である。",
+  "factEn": "Managing risk of AI that augments or replaces human activity, such as decision making, requires baseline metrics for comparison.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F007",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "取締役会の役割",
+  "fact": "AIガバナンスは経営陣のコミットメントとトップの姿勢から始まり、取締役会はAIの目的と利用原則を定め、運用の境界となる方針を承認する。",
+  "factEn": "AI governance starts with tone at the top; the board defines AI objectives and usage principles and approves policies that set boundaries for operations.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F008",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "取締役会の監視",
+  "fact": "取締役会は、監視やコンプライアンスの仕組みから得る指標と結果をレビューし、リスク低減の統制が有効であり続けるかを評価する。",
+  "factEn": "The board should review metrics and results from monitoring and compliance programs to evaluate the continued effectiveness of controls.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F009",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "経営層の責任",
+  "fact": "NIST AI RMFは、AIの開発・配備に伴うリスクの意思決定について経営層が責任を負うことを求めている（GOVERN 2.3）。",
+  "factEn": "The NIST AI RMF expects executive leadership to take responsibility for decisions about risks associated with AI system development and deployment (GOVERN 2.3).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F010",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "AIインベントリ",
+  "fact": "NIST AI RMFは、AIシステムの台帳（インベントリ）を整える仕組みを求め、その資源配分は組織のリスク優先度に従う（GOVERN 1.6）。",
+  "factEn": "The NIST AI RMF calls for mechanisms to inventory AI systems, resourced according to organizational risk priorities (GOVERN 1.6).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F011",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "廃止の手順",
+  "fact": "NIST AI RMFは、AIシステムを安全に廃止・段階停止する手順を整えることを求めている（GOVERN 1.7）。",
+  "factEn": "The NIST AI RMF requires processes for safely decommissioning and phasing out AI systems (GOVERN 1.7).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F012",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "人とAIの役割分担",
+  "fact": "人とAIの組合せと監視について、役割と責任を定義し区別する方針と手順が必要である（GOVERN 3.2）。",
+  "factEn": "Policies and procedures should define and differentiate roles and responsibilities for human-AI configurations and oversight (GOVERN 3.2).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F013",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "COBITの活用：所有者",
+  "fact": "COBITをAIガバナンスに使うと、AIの各取組みに明確な所有者と、事業成果を達成する道筋を持たせることを重視できる。",
+  "factEn": "Using COBIT for AI governance emphasizes that each AI initiative has clear ownership and a roadmap for achieving defined business outcomes.",
+  "src": "https://www.isaca.org/about-us/newsroom/press-releases/2025/six-reasons-to-leverage-cobit-for-ai-systems-governance"
+ },
+ {
+  "id": "F014",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "所有者不明の弊害",
+  "fact": "AIガバナンスの所有者が明確でないと、監督が分断し、AIを事業戦略に合わせることが難しくなる。",
+  "factEn": "Lack of clear ownership of AI governance often results in fragmented oversight and difficulty aligning AI systems with business strategy.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-4/new-isaca-white-paper-highlights-cobits-role-in-ai-governance"
+ },
+ {
+  "id": "F015",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "委員会の構成",
+  "fact": "AIガバナンス委員会には、法務、プライバシー、人事、倫理、経営の各領域の人を参加させる。",
+  "factEn": "AI governance committees should include people from law, privacy, human resources, ethics, and corporate leadership.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/aligning-ai-innovation-with-ethical-and-regulatory-requirements"
+ },
+ {
+  "id": "F016",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "原則から運用へ",
+  "fact": "多くの企業は公平性や透明性などの原則を掲げる一方、日常の配備を律する運用上の方針・手順・統制への落とし込みで停滞し、そこにリスクがたまる。",
+  "factEn": "Many enterprises articulate AI principles but struggle to turn them into operational policies, workflows, and controls, and risk accumulates in that gap.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/four-emerging-ai-risk-areas-for-digital-trust-professionals-in-2026"
+ },
+ {
+  "id": "F017",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "シャドーAIの把握",
+  "fact": "ガバナンスが進んだ企業は、AI利用状況の調査でシャドーAIを洗い出し、原則を具体的な方針と技術的統制に変え、承認の手順を設けている。",
+  "factEn": "Organizations making progress assess AI usage to surface shadow AI, translate principles into specific policies and technical controls, and set structured approval workflows.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/four-emerging-ai-risk-areas-for-digital-trust-professionals-in-2026"
+ },
+ {
+  "id": "F018",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "全面禁止の限界",
+  "fact": "AIツールを全面禁止しても利用者は私用端末や私用アカウントで回避するため、可視性の問題がさらに見えない状態になる。",
+  "factEn": "Total bans on AI tools tend to be circumvented through personal devices and accounts, turning a visibility problem into blindness.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/securing-the-ai-frontier-a-practical-framework-for-assessing-ai-coding-assistant-vulnerabilities"
+ },
+ {
+  "id": "F019",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "2階層のリスク評価",
+  "fact": "AIリスク評価は、経営層が関わり組織全体の準備状況をみる組織レベルと、モデルやユースケースごとにみるシステムレベルの2段階で行う。",
+  "factEn": "AI risk assessment should be done at two levels: an organizational level involving the C-suite and a system level assessed for each model or use case.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F020",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "影響は文脈次第",
+  "fact": "AIシステムの影響は、運用環境と出力の解釈のされ方という実装の文脈によって決まる。",
+  "factEn": "The impact of an AI system depends on its implementation context, including its operating environment and how outputs may be interpreted.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F021",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "4つの機能",
+  "fact": "NIST AI RMFの中核はGOVERN、MAP、MEASURE、MANAGEの4機能で、MAPの結果がMEASUREとMANAGEの土台になる。",
+  "factEn": "The NIST AI RMF core has four functions, GOVERN, MAP, MEASURE, and MANAGE, and MAP outcomes are the basis for MEASURE and MANAGE.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F022",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "対応の選択肢",
+  "fact": "高優先のAIリスクへの対応の選択肢には、低減、移転、回避、受容がある。",
+  "factEn": "Response options for high-priority AI risks include mitigating, transferring, avoiding, or accepting.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F023",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "残留リスクの文書化",
+  "fact": "NIST AI RMFは、低減されずに残る残留リスクを、AIシステムの取得者と利用者のために文書化することを求めている（MANAGE 1.4）。",
+  "factEn": "The NIST AI RMF requires negative residual risks to downstream acquirers and end users to be documented (MANAGE 1.4).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F024",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "リスク許容度",
+  "fact": "NIST AI RMFはリスク許容度を定めておらず、許容度は組織が目的達成のためにリスクを引き受ける用意を示し、用途と文脈に大きく依存する。",
+  "factEn": "The NIST AI RMF does not prescribe risk tolerance, which is the readiness to bear risk to achieve objectives and is highly contextual and use-case specific.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F025",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "測定の難しさ：不透明性",
+  "fact": "限られた説明可能性、文書の不足、固有の不確実性などによるAIの不可解さは、リスクの測定を難しくする。",
+  "factEn": "Inscrutability from limited explainability, lack of documentation, or inherent uncertainty can complicate AI risk measurement.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F026",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "5つのリスク区分",
+  "fact": "ISACAの白書は、AIのリスク区分として倫理的利用、方針・ガバナンス、技術・基盤、運用・組織、新興・戦略の5つを挙げる。",
+  "factEn": "An ISACA white paper identifies five AI risk categories: ethical usage, policy and governance, technology and infrastructure, operational and organizational, and emerging and strategic.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-4/new-isaca-white-paper-highlights-cobits-role-in-ai-governance"
+ },
+ {
+  "id": "F027",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "第三者の緊急時対応",
+  "fact": "高リスクと判断される第三者のデータやAIシステムについては、障害やインシデントに備える代替・緊急時の手順が必要である（GOVERN 6.2）。",
+  "factEn": "Contingency processes should handle failures or incidents in third-party data or AI systems deemed high-risk (GOVERN 6.2).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F028",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "調達は防衛線",
+  "fact": "調達は、組織がAIリスクを管理するうえで最初の防衛線の一つとなる戦略的な統制点である。",
+  "factEn": "Procurement is a strategic control point and one of the first lines of defense for managing AI risk.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/four-emerging-ai-risk-areas-for-digital-trust-professionals-in-2026"
+ },
+ {
+  "id": "F029",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "バリューチェーンのリスク",
+  "fact": "生成AIは調達データ、事前学習モデル、ライブラリなど多くの第三者部品に依存し、不適切な入手や未審査により下流の透明性と説明責任が低下しうる。",
+  "factEn": "Generative AI relies on third-party datasets, pre-trained models, and libraries; improperly obtained or unvetted components can reduce transparency and accountability downstream.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+ },
+ {
+  "id": "F030",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "学習データのプライバシー統制",
+  "fact": "学習データの個人情報については、適切な開示、同意、削除・保持、データセットへの組入れと除外（オプトアウト）の統制を考慮する。",
+  "factEn": "Privacy controls for personal data in training datasets should cover disclosures, consent, deletion and retention, and inclusion or opting out.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F031",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "最小権限と暗号化",
+  "fact": "AIのデータ管理にも、最小権限や暗号化といった従来のサイバーセキュリティ統制を適用する。",
+  "factEn": "Traditional cybersecurity controls such as least privilege and encryption should also be applied to AI data management.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F032",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "記憶による漏えい",
+  "fact": "生成AIモデルは学習データを記憶して機微な情報を出力することがあり、学習データに少数しか含まれない情報でもプライバシーリスクがある。",
+  "factEn": "Generative models can memorize and leak sensitive training data, posing privacy risk even for data present in only a few training samples.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+ },
+ {
+  "id": "F033",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "推論によるプライバシー侵害",
+  "fact": "生成AIは、学習データにもなく利用者も開示していない個人情報を、別々の情報源をつなぎ合わせて推論することがある。",
+  "factEn": "Generative AI may infer personal or sensitive data that was neither in training data nor disclosed by the user by stitching together disparate sources.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+ },
+ {
+  "id": "F034",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "匿名化と精度の関係",
+  "fact": "データが疎な場合などには、プライバシー強化技術によって精度が下がり、公平性などの判断に影響することがある。",
+  "factEn": "Under conditions such as data sparsity, privacy-enhancing techniques can reduce accuracy and affect decisions about fairness.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F035",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "PIAの早期実施",
+  "fact": "プライバシー影響評価（PIA）は、ソフトウェア開発ライフサイクルの早い段階でリスクを特定するのに役立つ。",
+  "factEn": "Privacy impact assessments help identify risk early in the software development life cycle.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F036",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "配備者のDPIA",
+  "fact": "EU AI法では、高リスクAIの配備者は、該当する場合、第13条で提供される情報を使ってGDPR第35条のデータ保護影響評価を行う。",
+  "factEn": "Under the EU AI Act, deployers of high-risk AI use Article 13 information, where applicable, to carry out a data protection impact assessment under Article 35 GDPR.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26"
+ },
+ {
+  "id": "F037",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "基本権影響評価",
+  "fact": "EU AI法の基本権影響評価は、対象となる配備者が高リスクAIを配備する前に行い、影響を受ける人の区分、危害リスク、人の監督、顕在化時の措置などを記述する。",
+  "factEn": "The EU AI Act fundamental rights impact assessment is performed before deployment by covered deployers and describes affected groups, risks of harm, human oversight, and measures if risks materialize.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27"
+ },
+ {
+  "id": "F038",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "信頼できるAIの特性",
+  "fact": "NIST AI RMFの信頼できるAIの特性は、妥当で信頼できる、安全、セキュアで回復力がある、説明責任と透明性、説明可能で解釈可能、プライバシー強化、有害なバイアスを管理した公平の7つである。",
+  "factEn": "NIST AI RMF trustworthiness characteristics are valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F039",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "特性間のトレードオフ",
+  "fact": "信頼性の特性を個別に満たすだけではシステムの信頼性は保証されず、解釈可能性とプライバシー、精度と解釈可能性などのトレードオフが生じる。",
+  "factEn": "Addressing trustworthiness characteristics individually does not ensure trustworthiness; tradeoffs arise, for example between interpretability and privacy or accuracy and interpretability.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F040",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "透明性・説明可能性・解釈可能性",
+  "fact": "透明性は「何が起きたか」、説明可能性は「どのように判断したか」、解釈可能性は「なぜその判断か、利用者にとっての意味」に答える。",
+  "factEn": "Transparency answers what happened, explainability answers how a decision was made, and interpretability answers why and what it means to the user.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F041",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "EU AI法のリスク区分",
+  "fact": "EU AI法は許容できないリスク（禁止）、高リスク、透明性リスク、最小・無リスクの4段階でリスクに応じた規律を定め、最小・無リスクのAIには新たな規則を課さない。",
+  "factEn": "The EU AI Act uses four risk levels (unacceptable and banned, high, transparency, and minimal or no risk) and introduces no rules for minimal or no risk AI.",
+  "src": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "id": "F042",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "禁止行為の例",
+  "fact": "EU AI法は、社会的スコアリングや、インターネット・監視映像から顔画像を無差別に収集して顔認識データベースを作るAIを禁止している。",
+  "factEn": "The EU AI Act prohibits social scoring and AI that builds facial recognition databases through untargeted scraping of facial images from the internet or CCTV.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+ },
+ {
+  "id": "F043",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "職場の感情推定",
+  "fact": "EU AI法は、医療や安全の理由による場合を除き、職場と教育機関で人の感情を推定するAIを禁止している。",
+  "factEn": "The EU AI Act prohibits AI inferring emotions in workplaces and education institutions, except for medical or safety reasons.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+ },
+ {
+  "id": "F044",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "高リスクの例外とプロファイリング",
+  "fact": "EU AI法の附属書IIIのAIは限定的な手続作業などで重大なリスクがなければ高リスクとされないことがあるが、自然人のプロファイリングを行うものは常に高リスクである。",
+  "factEn": "Annex III AI may be exempt from high-risk classification when it poses no significant risk, such as for narrow procedural tasks, but systems that profile natural persons are always high-risk.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+ },
+ {
+  "id": "F045",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "高リスク義務の適用時期",
+  "fact": "欧州委員会の公式ページ（2026年改正後）では、特定分野の高リスクAIの規則は2027年12月2日から、製品に組み込む高リスクAIは2028年8月2日から適用される。",
+  "factEn": "Per the European Commission page after the 2026 amendments, rules for high-risk use cases in certain areas apply from 2 December 2027 and for product-embedded systems from 2 August 2028.",
+  "src": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "id": "F046",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "OECDのAI原則",
+  "fact": "OECDのAI原則は2019年に採択され2024年に改定された、革新的で信頼できるAIのための初の政府間基準である。",
+  "factEn": "The OECD AI Principles, adopted in 2019 and updated in 2024, are the first intergovernmental standard for innovative and trustworthy AI.",
+  "src": "https://oecd.ai/en/ai-principles"
+ },
+ {
+  "id": "F047",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "AIシステムの定義",
+  "fact": "OECDの定義では、AIシステムは入力から予測、コンテンツ、推奨、決定などの出力の出し方を推論する機械ベースのシステムで、自律性と配備後の適応性は様々である。",
+  "factEn": "The OECD defines an AI system as a machine-based system that infers from input how to generate outputs such as predictions, content, recommendations, or decisions, with varying autonomy and adaptiveness.",
+  "src": "https://oecd.ai/en/ai-principles"
+ },
+ {
+  "id": "F048",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "ISO/IEC 42001とAI RMF",
+  "fact": "ISO/IEC 42001は責任あるAIの開発・配備のためのマネジメントシステム規格であり、NIST AI RMFはライフサイクル全体のリスク管理の方法論を示す。",
+  "factEn": "ISO/IEC 42001 is a management system standard for responsible AI development and deployment, while the NIST AI RMF offers a methodology for managing risk across the AI life cycle.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F049",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "最終責任は人",
+  "fact": "AIの判断と誤りの最終責任は人が負わなければならず、規制や専門基準がない場合はなおさらである。",
+  "factEn": "Ultimate responsibility for AI decisions and mistakes must rest with humans, especially in the absence of regulation and professional standards.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2024/volume-3/ai-risk-and-mitigation-tips-and-tricks-for-auditing-in-the-ai-era"
+ },
+ {
+  "id": "F050",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "AIリテラシー",
+  "fact": "EU AI法は提供者と配備者に、AIを扱う職員などのAIリテラシー育成を支える措置を求めるが、各個人の特定の水準を保証する義務ではない。",
+  "factEn": "The EU AI Act requires providers and deployers to take measures supporting AI literacy of staff, without requiring any specific level of literacy to be guaranteed for any individual.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
+ },
+ {
+  "id": "F051",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データ管理の最重要統制",
+  "fact": "AIのデータ管理で最も重要な統制は学習データの品質の検証であり、品質には正確性・完全性だけでなく利用者層を十分に代表する多様性も含まれる。",
+  "factEn": "The most important data management control is verifying training data quality, which includes accuracy, integrity, and diversity that sufficiently represents the user base.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F052",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データ源の統制",
+  "fact": "学習に使うデータ源の妥当性と、データの種類・区分の関連性と適切性を確保する統制を実装する。",
+  "factEn": "Controls should ensure the validity of data sources and the relevance and appropriateness of data types and categories used for training.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F053",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "来歴とリネージ",
+  "fact": "データの来歴（provenance）とリネージは、法令遵守の証明、完全性の確保、無断のデータ改変の検知に欠かせない。",
+  "factEn": "Data provenance and lineage are critical for demonstrating compliance, ensuring data integrity, and detecting unauthorized data manipulation.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F054",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "学習データの出所とラベル",
+  "fact": "配備前の先行的な監査では、偏りを防ぐために学習データの出所とラベル付けを精査する。",
+  "factEn": "Proactive auditing scrutinizes the origins and labeling of training sets to guard against bias.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F055",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データセットの品質基準",
+  "fact": "EU AI法は高リスクAIの学習・検証・テスト用データセットに、関連性があり十分に代表的で、目的に照らして可能な限り誤りがなく完全であることを求める。",
+  "factEn": "The EU AI Act requires training, validation, and testing datasets of high-risk AI to be relevant, sufficiently representative, and as free of errors and complete as possible for the intended purpose.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-10"
+ },
+ {
+  "id": "F056",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データガバナンスの項目",
+  "fact": "EU AI法のデータガバナンスは、収集過程と出所、注釈やクリーニングなどの前処理、前提の明確化、バイアスの検査と低減、データの欠落の特定などを扱う。",
+  "factEn": "EU AI Act data governance covers collection processes and origin, preparation such as annotation and cleaning, assumptions, bias examination and mitigation, and data gaps.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-10"
+ },
+ {
+  "id": "F057",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データの陳腐化",
+  "fact": "AIの学習データは、本来の文脈から切り離されたり、配備の文脈に対して古くなったりするおそれがある。",
+  "factEn": "Datasets used to train AI systems may become detached from their original context or become stale relative to the deployment context.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F058",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "代表性の欠如による偏り",
+  "fact": "統計的・計算上のバイアスは、標本が母集団を代表しないことによる系統的誤りから生じ、偏見や差別の意図がなくても起こる。",
+  "factEn": "Statistical and computational biases stem from systematic errors when samples are not representative and can occur without prejudice or discriminatory intent.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf"
+ },
+ {
+  "id": "F059",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "3つのリスクの束",
+  "fact": "AIライフサイクルの重要リスクは、データ管理、モデル開発ライフサイクル、運用・監視の3つに分けて整理できる。",
+  "factEn": "Critical AI lifecycle risks can be grouped into data management, model development lifecycle, and operational and monitoring risks.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F060",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "AI固有の開発統制",
+  "fact": "AIシステムには、設計承認やCI/CDパイプラインのスキャンといった従来のSDLC統制に加え、モデルの学習と妥当性確認の統制が必要である。",
+  "factEn": "Beyond traditional SDLC controls such as design approval and CI/CD pipeline scans, AI systems require controls around model training and validation.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F061",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "合格基準の事前定義",
+  "fact": "配備に進むためにシステムの検査が満たすべき具体的な指標を定めておく。",
+  "factEn": "Specific metrics that must be met for system checks to pass and proceed to deployment must be defined.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F062",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "ライフサイクルの順序",
+  "fact": "AIのライフサイクルはデータ取得から始まり、モデル開発、妥当性確認と試験、配備、監視と保守へ進み、監査人は各段階で保証を提供する。",
+  "factEn": "The AI life cycle runs from data acquisition to model development, validation and testing, deployment, and monitoring and maintenance, with assurance at every step.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-16/an-auditors-guide-to-ai-models-considerations-and-requirements"
+ },
+ {
+  "id": "F063",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "監視の重要性",
+  "fact": "AIモデルは実世界の新しいデータに直面して性能が劣化しうるため、ドリフトを捉える監視体制と再学習・更新の計画が必要である。",
+  "factEn": "AI models can degrade on new real-world data, so a monitoring system to catch drift and a plan for retraining and updating are needed.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-16/an-auditors-guide-to-ai-models-considerations-and-requirements"
+ },
+ {
+  "id": "F064",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "早期の監査関与",
+  "fact": "監査の仕組みはシステム設計の初期から組み込み、AIの構想、実装前、モデル学習の各段階でリスクを検出できるようにする。",
+  "factEn": "Audit mechanisms should be embedded from the earliest design stages so risk can be detected during ideation, preimplementation, and model training.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F065",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "継続学習とフィードバックループ",
+  "fact": "市場投入後も学習を続ける高リスクAIは、偏った出力が将来の入力に影響するフィードバックループのリスクをできる限り除去・低減する必要がある。",
+  "factEn": "High-risk AI that continues to learn after deployment must eliminate or reduce as far as possible the risk of biased feedback loops and mitigate them.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15"
+ },
+ {
+  "id": "F066",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "事前学習モデルの監視",
+  "fact": "開発に使う事前学習モデルは、AIシステムの定期的な監視と保守の一部として監視する（MANAGE 3.2）。",
+  "factEn": "Pre-trained models used for development are monitored as part of regular AI system monitoring and maintenance (MANAGE 3.2).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F067",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "過学習と正則化",
+  "fact": "過去データへの依存は過学習を招きうるため、データ管理の強化や正則化、説明可能性ツールによる評価を組み合わせる。",
+  "factEn": "Dependence on historical data can lead to overfitting, which can be addressed with robust data management, regularization, and explainability tools.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/best-practices-for-ethical-and-efficient-deployment-of-ai-in-fintech"
+ },
+ {
+  "id": "F068",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "承認された更新のみ",
+  "fact": "承認された再学習やロジック変更だけを本番に反映することで、ドリフトや自動更新モデルのリスクを減らす。",
+  "factEn": "Allowing only approved retraining or logic changes into production reduces the risk of drift and auto-updating models.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F069",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "配備前の回帰試験",
+  "fact": "更新したモデルは、既知のデータとシナリオで配備前に試験し、性能悪化などの退行を捉える。",
+  "factEn": "Updated models should be tested on known data and scenarios before deployment to catch regressions.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F070",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "トレーサビリティの記録項目",
+  "fact": "モデルの版、その時点の入力データ、生成した出力を追跡できるようにすることで、根本原因分析が可能になる。",
+  "factEn": "Tracking model version, input data at the time, and output generated supports root cause analysis.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F071",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "暗黙のロジック変化",
+  "fact": "再学習後に明確な文書なしでモデルの振る舞いが変わる「サイレントなロジック変化」は、変更管理で抑えるべきリスクである。",
+  "factEn": "A model behaving differently after retraining without clear documentation (silent logic shift) is a change management risk.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F072",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "自動更新モデルの監督",
+  "fact": "自動更新する本番モデルには、性能監視などの厳格な人の監督を確保することが重要である。",
+  "factEn": "For production models that update automatically, strict human oversight such as performance monitoring is essential.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F073",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "AI変更管理の厳格さ",
+  "fact": "AIの変更管理は版管理にとどまらず学習とロジックのガバナンスであり、従来のアプリ変更管理と同等以上の厳格さで扱う。",
+  "factEn": "AI change management is governance over learning and logic, not just version control, and needs at least the rigor of traditional application change management.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F074",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "ロールバック",
+  "fact": "AIの配備後に完全性を回復できるよう、正常な状態の版へ戻すロールバックの仕組みを備える。",
+  "factEn": "A rollback mechanism to a clean backup version should be available to restore integrity of a deployed AI system.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/how-tony-stark-would-audit-jaris-before-deployment"
+ },
+ {
+  "id": "F075",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "影響の大きい判断の人手確認",
+  "fact": "影響の大きい判断を行うモデルは、出力が下流に渡る前に人がレビューし、担当者が出力に異議があれば手動で上書きできるようにする。",
+  "factEn": "For models making impactful decisions, a human should review decisions before they feed downstream systems, with manual override when staff disagree.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F076",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "過信の抑制",
+  "fact": "すべての出力を説明できるようにする説明可能性レビューは、AIの判断の品質と公平性の評価に役立ち、盲目的な受入れ（過信）を抑える。",
+  "factEn": "Explainability reviews help evaluate the quality and fairness of AI logic and mitigate over-reliance by encouraging healthy skepticism.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/effective-change-management-to-mitigate-ai-risks"
+ },
+ {
+  "id": "F077",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "自動化バイアスの認識",
+  "fact": "監督を担う人は、AIの出力に自動的に頼りすぎる傾向（自動化バイアス）を認識できるようにしなければならない。",
+  "factEn": "Persons assigned to oversight must be enabled to remain aware of automation bias, the tendency to over-rely on AI output.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+ },
+ {
+  "id": "F078",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "不使用・上書き・停止",
+  "fact": "監督を担う人は、AIを使わない、出力を無視・覆すと決めることができ、安全な状態で停止させる停止ボタン等で介入できる必要がある。",
+  "factEn": "Overseers must be able to decide not to use the system, override or reverse its output, and interrupt it with a stop button or similar procedure that halts it in a safe state.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14"
+ },
+ {
+  "id": "F079",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "監督者の要件",
+  "fact": "配備者は、必要な能力、訓練、権限を持つ人に人の監督を割り当て、必要な支援を与える。",
+  "factEn": "Deployers must assign human oversight to natural persons with the necessary competence, training, authority, and support.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26"
+ },
+ {
+  "id": "F080",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "ログの保存期間",
+  "fact": "高リスクAIの配備者は、自らの管理下にある自動生成ログを、他の法令に別の定めがない限り少なくとも6か月保存する。",
+  "factEn": "Deployers of high-risk AI must keep automatically generated logs under their control for at least six months unless other law provides otherwise.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26"
+ },
+ {
+  "id": "F081",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "使用説明の内容",
+  "fact": "高リスクAIの使用説明には、意図した目的、精度などの水準と指標、性能の限界、人の監督措置などを含める。",
+  "factEn": "Instructions for use of high-risk AI must include intended purpose, accuracy levels and metrics, performance limitations, and human oversight measures.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13"
+ },
+ {
+  "id": "F082",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "市販後監視",
+  "fact": "高リスクAIの提供者は、稼働期間を通じて性能データを能動的・体系的に収集・分析する市販後監視の仕組みを、監視計画に基づいて整える。",
+  "factEn": "Providers of high-risk AI must run a post-market monitoring system, based on a plan, that actively and systematically collects and analyzes performance data throughout the lifetime.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-72"
+ },
+ {
+  "id": "F083",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "停止と無効化の仕組み",
+  "fact": "意図した用途と一致しない性能や結果を示すAIを、置き換え、切り離し、停止する仕組みと責任分担が必要である（MANAGE 2.4）。",
+  "factEn": "Mechanisms and assigned responsibilities are needed to supersede, disengage, or deactivate AI systems whose performance or outcomes are inconsistent with intended use (MANAGE 2.4).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F084",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "生成物の表示",
+  "fact": "合成コンテンツを生成するAIの提供者は出力を機械可読に標示し、ディープフェイクの配備者は人工的な生成・加工であることを開示する。",
+  "factEn": "Providers of generative AI must mark synthetic outputs in machine-readable form, and deployers of deepfakes must disclose that content is artificially generated or manipulated.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+ },
+ {
+  "id": "F085",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "作話（ハルシネーション）",
+  "fact": "生成AIの作話（confabulation）は、誤った内容を自信をもって提示する現象で、利用者が信じて行動・拡散するとリスクになる。",
+  "factEn": "Confabulation is generative AI confidently presenting false content, creating risk when users believe it and act on or spread it.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+ },
+ {
+  "id": "F086",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "人とAIの関係のリスク",
+  "fact": "人とAIの不適切な関わり方は、有用な利用を避ける忌避と、出力を過度に信頼する自動化バイアスの両方を生みうる。",
+  "factEn": "Poor human-AI configuration can cause both algorithmic aversion and automation bias or over-reliance.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+ },
+ {
+  "id": "F087",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "精度測定の示し方",
+  "fact": "精度の測定は、想定利用条件を代表する明確で現実的なテストセットと試験方法を併せて示し、区分ごとの内訳も検討する。",
+  "factEn": "Accuracy measurements should be paired with realistic, representative test sets and methodology details, and may include disaggregated results by data segment.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F088",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "AI固有の試験手法",
+  "fact": "AIのモデル検証には、敵対的テスト、プロンプトインジェクション、公平性テスト、堅牢性、レッドチーム演習などAI固有の手法を含める。",
+  "factEn": "Model verification should include AI-specific techniques such as adversarial testing, prompt injection testing, fairness testing, robustness testing, and red teaming.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/building-ai-governance-by-design"
+ },
+ {
+  "id": "F089",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "公平性と説明可能性の事前試験",
+  "fact": "説明可能性と公平性のベンチマークは、配備前に試験する。",
+  "factEn": "Explainability and fairness benchmarks should be tested before deployment.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F090",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "定期的な試験",
+  "fact": "AIシステムは配備前だけでなく、運用中も定期的に試験する。",
+  "factEn": "AI systems should be tested before deployment and regularly while in operation.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F091",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "独立した評価者",
+  "fact": "定期評価には、開発の最前線にいなかった内部専門家や独立した評価者を関与させる（MEASURE 1.3）。",
+  "factEn": "Internal experts who were not front-line developers or independent assessors should be involved in regular assessments (MEASURE 1.3).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F092",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "汎化の限界の文書化",
+  "fact": "配備するAIは妥当かつ信頼できることを示し、開発条件を超えた汎化の限界を文書化する（MEASURE 2.5）。",
+  "factEn": "The AI system to be deployed should be demonstrated valid and reliable, with limits of generalizability documented (MEASURE 2.5).",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F093",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "妥当性確認と堅牢性",
+  "fact": "妥当性確認は特定の用途の要求が満たされたことを客観的証拠で確認することで、堅牢性は様々な状況下で性能水準を維持する能力である。",
+  "factEn": "Validation is confirmation through objective evidence that requirements for a specific use are fulfilled, and robustness is the ability to maintain performance under a variety of circumstances.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+ },
+ {
+  "id": "F094",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "事前に定めた閾値での試験",
+  "fact": "EU AI法は高リスクAIの試験を、市場投入前を含め開発中に行い、意図した目的に適した事前定義の指標と確率的閾値に照らして実施するよう求める。",
+  "factEn": "The EU AI Act requires testing of high-risk AI during development and before market placement, against prior defined metrics and probabilistic thresholds appropriate to the intended purpose.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9"
+ },
+ {
+  "id": "F095",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "継続的なリスク管理",
+  "fact": "高リスクAIのリスク管理システムは、ライフサイクル全体で計画・実行し、定期的に見直し更新する反復的な過程でなければならない。",
+  "factEn": "The risk management system for high-risk AI must be a continuous iterative process across the lifecycle with regular systematic review and updating.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9"
+ },
+ {
+  "id": "F096",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "攻撃者の目標の3分類",
+  "fact": "予測AIへの攻撃の目標は、可用性の破壊、完全性の侵害、プライバシーの侵害に分類される。",
+  "factEn": "Attacker objectives against predictive AI are classified as availability breakdown, integrity violation, and privacy compromise.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F097",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "回避とポイズニングの違い",
+  "fact": "回避（evasion）攻撃は配備時のテスト入力を改変し、ポイズニング攻撃は学習段階で学習データやモデルを操作する。",
+  "factEn": "Evasion attacks modify test inputs at deployment time, whereas poisoning attacks manipulate training data or the model at training time.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F098",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "バックドア攻撃",
+  "fact": "バックドアポイズニングは、特定のトリガーを含む入力だけをモデルに誤分類させる攻撃である。",
+  "factEn": "Backdoor poisoning causes the model to misclassify samples containing a particular trigger pattern.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F099",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "メンバーシップ推論とモデル抽出",
+  "fact": "メンバーシップ推論はあるデータが学習データに含まれたかを推測する攻撃で、モデル抽出はモデルの情報を盗み取ろうとする攻撃である。",
+  "factEn": "Membership inference infers whether data was in the training set, while model extraction aims to extract information about the model itself.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F100",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "差分プライバシーの限界",
+  "fact": "差分プライバシーはデータ再構築やメンバーシップ推論を緩和するが、学習データを守る技術であるためモデル抽出には保証を与えない。",
+  "factEn": "Differential privacy mitigates data reconstruction and membership inference but gives no guarantee against model extraction because it protects training data, not the model.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F101",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "敵対的学習の代償",
+  "fact": "敵対的学習は回避攻撃への耐性を高めるが、通常データの精度が下がることが多く、計算コストも高い。",
+  "factEn": "Adversarial training improves resilience to evasion attacks but usually reduces accuracy on clean data and is computationally expensive.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F102",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "間接プロンプトインジェクション対策",
+  "fact": "現在の対策は完全ではないため、信頼できない入力に触れるモデルはプロンプトインジェクションが起こり得る前提で、権限の異なる複数モデルや明確なインタフェースで設計する。",
+  "factEn": "Because mitigations are incomplete, systems exposed to untrusted input should be designed assuming prompt injection is possible, using differently permissioned models or well-defined interfaces.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf"
+ },
+ {
+  "id": "F103",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "隠し指示の攻撃",
+  "fact": "コードのコメントやパッケージ文書に隠した指示をAIアシスタントに読ませ、脆弱なコードや秘密情報の出力をさせるのがプロンプトインジェクションの例である。",
+  "factEn": "Hidden instructions in code comments or package documentation can cause an AI assistant to generate vulnerable code or expose secrets, an example of prompt injection.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/securing-the-ai-frontier-a-practical-framework-for-assessing-ai-coding-assistant-vulnerabilities"
+ },
+ {
+  "id": "F104",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "予防・発見・是正の統制",
+  "fact": "AIコーディング支援では、DLPや未承認先の遮断が予防的統制、やり取りのログと異常検知が発見的統制、漏えい時の認証情報の自動ローテーションが是正的統制となる。",
+  "factEn": "For AI coding assistants, DLP and blocking unauthorized endpoints are preventive, interaction logging and anomaly alerts are detective, and automated credential rotation on exposure is corrective.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/securing-the-ai-frontier-a-practical-framework-for-assessing-ai-coding-assistant-vulnerabilities"
+ },
+ {
+  "id": "F105",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "エージェントの脅威",
+  "fact": "自律型AIエージェントには、目的の乗っ取り、人間以外の主体に向かないID管理、ツールの悪用、記憶の汚染といったリスクがある。",
+  "factEn": "Autonomous AI agents face goal hijacking, identity management gaps for non-human actors, tool misuse, and memory poisoning.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/four-emerging-ai-risk-areas-for-digital-trust-professionals-in-2026"
+ },
+ {
+  "id": "F106",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "エージェントのID境界",
+  "fact": "AIエージェントには人の認証情報とは別のID境界を設ける。共有APIキーでの認証は説明責任の欠落を生む。",
+  "factEn": "AI agents need identity boundaries distinct from human credentials; shared API keys for agent authentication create accountability gaps.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/four-emerging-ai-risk-areas-for-digital-trust-professionals-in-2026"
+ },
+ {
+  "id": "F107",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "AI固有の脆弱性対策",
+  "fact": "EU AI法は高リスクAIのセキュリティに、データポイズニング、モデルポイズニング、敵対的サンプル、機密性攻撃などへの防止・検知・対応・解決・統制の措置を必要に応じて含めるよう求める。",
+  "factEn": "The EU AI Act requires, where appropriate, measures to prevent, detect, respond to, resolve, and control data poisoning, model poisoning, adversarial examples, and confidentiality attacks.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15"
+ },
+ {
+  "id": "F108",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "シャドーAIの継続調査",
+  "fact": "AIツールの把握はネットワークログ、端末スキャン、開発者への調査を組み合わせ、一回限りでなく継続して行う。",
+  "factEn": "AI tool discovery should combine network logs, endpoint scans, and developer surveys, and be ongoing rather than one-time.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/securing-the-ai-frontier-a-practical-framework-for-assessing-ai-coding-assistant-vulnerabilities"
+ },
+ {
+  "id": "F109",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "停止・上書き手順の試験",
+  "fact": "AIを停止・上書きする手順は文書化するだけでなく定期的に試験する。時間的圧力の中で実行できるかが問題である。",
+  "factEn": "Processes to shut down or override AI should be documented and regularly tested; what matters is whether the control can be executed under pressure.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/the-ai-security-gap-adoption-is-accelerating-but-response-capability-is-lagging"
+ },
+ {
+  "id": "F110",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "AIインシデントの準備要素",
+  "fact": "実際のAIインシデントには、明確な所有者、エスカレーション経路、判断権限、代替手段、試験済みの手順が必要である。",
+  "factEn": "Real AI incidents require clear ownership, defined escalation paths, decision authority, fallback options, and tested procedures.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/the-ai-security-gap-adoption-is-accelerating-but-response-capability-is-lagging"
+ },
+ {
+  "id": "F111",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "インシデント対応の位置づけ",
+  "fact": "NIST SP 800-61r3はCSF 2.0に基づき、Govern・Identify・Protectを備え、Detect・Respond・Recoverを対応そのものとし、改善を継続する。",
+  "factEn": "NIST SP 800-61r3 treats Govern, Identify, and Protect as preparation, Detect, Respond, and Recover as incident response, with continuous improvement.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F112",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "経営層の権限",
+  "fact": "重要サービスの停止や再構築など影響の大きい対応措置の決定権限は、経営層が持つことがある。",
+  "factEn": "Leadership may hold decision-making authority on high-impact response actions such as shutting down or rebuilding critical services.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F113",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "委託先との責任分担",
+  "fact": "インシデント対応を第三者に委ねる場合は、責任分担、情報の流れ、代理して行動する権限を契約で明確にする。",
+  "factEn": "When third parties take part in incident response, the division of responsibilities, information flows, and authority to act should be clearly defined in contracts.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F114",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "封じ込めと根絶",
+  "fact": "封じ込めはインシデントの拡大を防ぐことで、その後の根絶で侵入経路や持続の仕組みを除去する。",
+  "factEn": "Containment prevents expansion of an incident, after which eradication removes persistence mechanisms and entry points.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F115",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "復旧資産の検証",
+  "fact": "バックアップなどの復旧用資産は、使う前に侵害の痕跡や破損がないか完全性を確認する。",
+  "factEn": "Backups and other restoration assets should be checked for compromise, corruption, and integrity before use in recovery.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F116",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "教訓は随時共有",
+  "fact": "インシデント対応で得た教訓は、復旧完了まで待たず、特定した時点で共有することが多くの場合望ましい。",
+  "factEn": "Lessons learned during incident response should often be shared as soon as identified, not delayed until recovery concludes.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F117",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "対応演習",
+  "fact": "サプライヤーや関連第三者と調整した演習や試験から改善点を特定し、関係者を将来の対応に備えさせる。",
+  "factEn": "Exercises and tests, including with suppliers and third parties, identify improvements and prepare staff and third parties for future incidents.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F118",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "重大インシデントの報告期限",
+  "fact": "EU AI法では高リスクAIの重大インシデントは原則として認識後15日以内、死亡の場合は10日以内、広範な侵害などは2日以内に報告する。",
+  "factEn": "Under the EU AI Act, serious incidents must generally be reported within 15 days, within 10 days for a death, and within 2 days for widespread infringements and certain critical cases.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73"
+ },
+ {
+  "id": "F119",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "調査中の改変の制限",
+  "fact": "重大インシデントの提供者は、当局に知らせる前に、原因の後の評価に影響しうる形でAIシステムを改変する調査をしてはならない。",
+  "factEn": "A provider must not alter the AI system in an investigation in a way that may affect later evaluation of causes before informing the competent authorities.",
+  "src": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73"
+ },
+ {
+  "id": "F120",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "アルゴリズムよりガバナンス",
+  "fact": "ISACAの白書は、監査人はAIのアルゴリズム自体を監査する必要があると考えず、AIのガバナンスとシステム間の統合に焦点を当てるべきだとする。",
+  "factEn": "An ISACA white paper advises auditors to focus on governance of AI and integration among systems rather than auditing AI algorithms themselves.",
+  "src": "https://www.isaca.org/resources/white-papers/auditing-artificial-intelligence"
+ },
+ {
+  "id": "F121",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "まずAIの所在を把握",
+  "fact": "AI監査の第一歩は、どこにAIが配備され、どの意思決定に影響し、どう学習されているかを把握することである。",
+  "factEn": "An effective AI audit starts by mapping where AI is deployed, what decisions it influences, and how it is trained.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-8/proven-strategies-to-uncover-ai-risks-and-strengthen-audits"
+ },
+ {
+  "id": "F122",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "学際的な監査チーム",
+  "fact": "データサイエンス、法務、セキュリティなどの知識を組み合わせた学際的な監査チームは、公平性や説明可能性のリスクをより効果的に特定する。",
+  "factEn": "Interdisciplinary audit teams more effectively identify nuanced AI risks, particularly involving fairness, bias, and explainability.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F123",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "IIAの監査フレームワーク",
+  "fact": "IIAのAI監査フレームワークは、三線モデルと国際基準などを活用し、AIのガバナンス、管理、内部監査の観点からリスクと統制の理解を支える。",
+  "factEn": "The IIA AI Auditing Framework draws on the Three Lines Model and professional standards to assess AI governance, management, and controls.",
+  "src": "https://www.theiia.org/en/content/tools/professional/2023/the-iias-updated-ai-auditing-framework/"
+ },
+ {
+  "id": "F124",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "計画段階のLLM活用",
+  "fact": "LLMは過去の監査やインシデント記録などを分析して、監査対象の選定やリスクの高い領域の特定を支援できる。",
+  "factEn": "LLMs can analyze past audits and incident logs to help select audit subjects and identify high-risk areas.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/refreshing-it-audit-with-llms"
+ },
+ {
+  "id": "F125",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "依存関係の把握",
+  "fact": "LLMはITアーキテクチャのシステム間の相互依存を可視化し、監査範囲が相互作用で重要となる領域を漏らさないよう支援できる。",
+  "factEn": "LLMs can map interdependencies in IT architecture so audit scope covers areas that are critical because of system interactions.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/refreshing-it-audit-with-llms"
+ },
+ {
+  "id": "F126",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "リスクベース計画",
+  "fact": "AIは過去の監査データや脅威動向を評価して高リスク領域を動的に優先付けし、監査計画と資源配分を支援できる。",
+  "factEn": "AI can assess past audit data and threat trends to dynamically prioritize high-risk areas for audit planning and resource allocation.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/embracing-ai-in-information-systems-audit-a-new-era-of-assurance"
+ },
+ {
+  "id": "F127",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "全件分析",
+  "fact": "従来の監査は標本に頼るが、AIを使えば母集団全体を分析して異常や兆候を見つけられる。",
+  "factEn": "Traditional auditing relies on sampling, while AI allows the entire data set to be examined to spot anomalies and red flags.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/no-looking-back-transforming-audit-with-artificial-intelligence"
+ },
+ {
+  "id": "F128",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "監査サンプリングの定義",
+  "fact": "PCAOB監査基準では、監査サンプリングは勘定残高や取引種類の100%未満の項目に監査手続を適用して、その特性を評価することである。",
+  "factEn": "Under PCAOB standards, audit sampling is applying an audit procedure to less than 100 percent of items in a balance or class to evaluate some characteristic.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315"
+ },
+ {
+  "id": "F129",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "サンプリングリスクと標本数",
+  "fact": "サンプリングリスクは標本の結論が全件を調べた場合と異なる可能性で、標本が小さいほど大きくなる。",
+  "factEn": "Sampling risk is the possibility that a sample conclusion differs from testing all items, and it varies inversely with sample size.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315"
+ },
+ {
+  "id": "F130",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "非サンプリングリスク",
+  "fact": "全件に手続を適用しても、目的に合わない手続の選択や誤りの見落としによる非サンプリングリスクは残る。",
+  "factEn": "Even applying a procedure to all items, nonsampling risk remains, such as choosing inappropriate procedures or failing to recognize errors.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315"
+ },
+ {
+  "id": "F131",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "全項目に抽出機会",
+  "fact": "代表的な標本とするには、母集団のすべての項目に抽出される機会を与える。",
+  "factEn": "For a representative sample, all items in the population should have an opportunity to be selected.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315"
+ },
+ {
+  "id": "F132",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "許容逸脱率と推定逸脱率",
+  "fact": "統制テストでは、標本の逸脱率が母集団の逸脱率の最善の推定値であり、許容逸脱率と比べて結論を出し、逸脱の質的側面も考慮する。",
+  "factEn": "In tests of controls, the sample deviation rate is the best estimate of the population rate, compared with the tolerable rate, with qualitative aspects of deviations also considered.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315"
+ },
+ {
+  "id": "F133",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "特定項目抽出は投影不可",
+  "fact": "特定の特徴を持つ項目を選んで調べるのは監査サンプリングではなく、その結果を母集団全体に推定できない。",
+  "factEn": "Testing specifically selected items is not audit sampling, and results cannot be projected to the whole population.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F134",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "継続的な統制テスト",
+  "fact": "AIは、利用者の権限、構成変更、職務分離違反などを定期レビューではなく継続的に自動で検査できる。",
+  "factEn": "AI enables continuous testing of user access rights, configuration changes, and segregation of duties violations instead of periodic reviews.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/embracing-ai-in-information-systems-audit-a-new-era-of-assurance"
+ },
+ {
+  "id": "F135",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "十分性と適切性",
+  "fact": "PCAOB監査基準では、十分性は監査証拠の量の尺度、適切性は質（関連性と信頼性）の尺度であり、量を増やしても質の低さは補えない。",
+  "factEn": "Under PCAOB standards, sufficiency measures quantity and appropriateness measures quality (relevance and reliability); more of the same evidence cannot compensate for poor quality.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F136",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "信頼性の一般原則",
+  "fact": "一般に、会社から独立した知識ある情報源の証拠、監査人が直接入手した証拠、原本は、内部のみ、間接入手、写しより信頼性が高い。",
+  "factEn": "Generally, evidence from knowledgeable independent sources, obtained directly by the auditor, or from original documents is more reliable than internal, indirect, or copied evidence.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F137",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "質問だけでは不十分",
+  "fact": "会社の担当者への質問だけでは、統制の有効性の結論を裏付ける十分な監査証拠にならない。",
+  "factEn": "Inquiry of company personnel alone does not provide sufficient audit evidence to support a conclusion on the effectiveness of a control.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F138",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "観察の限界",
+  "fact": "観察の証拠は観察した時点に限られ、観察されること自体が手続の実施方法に影響しうる。",
+  "factEn": "Observation evidence is limited to the point in time observed, and being observed may affect how the process is performed.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F139",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "再実施",
+  "fact": "再実施は、会社の担当者が行った手続や統制を監査人が独立して実行することである。",
+  "factEn": "Reperformance is the auditor independently executing procedures or controls originally performed by company personnel.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F140",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "説明可能性と職業的懐疑心",
+  "fact": "AIを使う監査でも、ISACAの保証基準は監査証拠における職業的懐疑心、正当な注意、説明可能性の重要性を裏付ける。",
+  "factEn": "Even with AI, ISACA assurance standards reinforce professional skepticism, due care, and explainability in audit evidence.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/embracing-ai-in-information-systems-audit-a-new-era-of-assurance"
+ },
+ {
+  "id": "F141",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "LLMにデータを渡すリスク",
+  "fact": "監査データの収集のためにLLMに機微データへのアクセスを与えると、不正アクセス、漏えい、規制違反のリスクがあり、強い監督と統制が必要である。",
+  "factEn": "Granting LLMs access to sensitive audit data risks unauthorized access, leakage, and regulatory violations and requires strong oversight and controls.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/refreshing-it-audit-with-llms"
+ },
+ {
+  "id": "F142",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "会社作成情報の検証",
+  "fact": "会社が作成した情報を監査証拠に使うときは、正確性と完全性を試験するか統制を試験し、精度と詳細さが目的に足りるかを評価する。",
+  "factEn": "When using company-produced information as evidence, the auditor tests its accuracy and completeness or related controls and evaluates whether it is sufficiently precise and detailed.",
+  "src": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105"
+ },
+ {
+  "id": "F143",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "データの完全性確認",
+  "fact": "監査データの取得では、欠落や破損がないかを確かめないと監査の妥当性が損なわれ、LLMはその確認を支援できる。",
+  "factEn": "Acquired audit data must be checked for missing or corrupt records that could compromise audit validity, which LLMs can help verify.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/refreshing-it-audit-with-llms"
+ },
+ {
+  "id": "F144",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "ログの異常検知",
+  "fact": "AIは大量のログを機械学習で処理し、不正なログイン試行や異常なデータ転送などの異常パターンを検出できる。",
+  "factEn": "AI can process large-scale logs with machine learning to detect unusual patterns such as unauthorized login attempts and unusual data transfers.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/embracing-ai-in-information-systems-audit-a-new-era-of-assurance"
+ },
+ {
+  "id": "F145",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "監査ツール出力の偏り",
+  "fact": "LLMは過去のデータから学ぶため、含まれる偏りや不正確さが監査所見の結果と信頼性に影響しうる。",
+  "factEn": "Because LLMs learn from historical data, embedded biases or inaccuracies can affect the results and reliability of audit findings.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-1/refreshing-it-audit-with-llms"
+ },
+ {
+  "id": "F146",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "人の判断は不可欠",
+  "fact": "AIは職業的判断を置き換えず補助する道具であり、監査人はAIが生成した結果をレビューし、異常を調査し、文脈を加える。",
+  "factEn": "AI assists rather than replaces professional judgment; auditors must review AI-generated results, investigate anomalies, and add context to findings.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/embracing-ai-in-information-systems-audit-a-new-era-of-assurance"
+ },
+ {
+  "id": "F147",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "最終責任は監査人",
+  "fact": "生成AIは法的に説明責任を負えないため、監査調書は人がレビューし、IS監査の最終責任は人が負うべきである。",
+  "factEn": "Because generative AI cannot be held legally accountable, humans should review working papers and assume ultimate responsibility for the IS audit.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/the-synergy-between-generative-ai-and-is-audit"
+ },
+ {
+  "id": "F148",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "実行可能な洞察",
+  "fact": "監査は欠陥の指摘にとどまらず、経営陣が統制環境の有効性を理解できる実行可能な洞察を提供する。",
+  "factEn": "Audits should provide actionable insights that help management understand control effectiveness, not merely identify deficiencies.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F149",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "リスクのトレードオフの透明化",
+  "fact": "AIの監査では、アルゴリズムの出力が表明した公平性の目標に沿うか、リスクのトレードオフが文書化され透明かを検証できる。",
+  "factEn": "For AI, audit can validate that algorithmic outputs align with declared fairness objectives and that risk trade-offs are documented and transparent.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2025/volume-6/innovating-audit-for-an-innovative-world"
+ },
+ {
+  "id": "F150",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "非技術者への説明",
+  "fact": "SHAPやLIMEなどの説明可能性ツールは、監査人がAIの判断を解きほぐし、技術者でない利害関係者に分かる形にするのを助ける。",
+  "factEn": "Explainability tools such as SHAP and LIME help auditors demystify AI logic and make it accessible to non-technical stakeholders.",
+  "src": "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2025/volume-8/proven-strategies-to-uncover-ai-risks-and-strengthen-audits"
+ }
+]

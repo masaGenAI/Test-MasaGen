@@ -1,0 +1,2628 @@
+[
+ {
+  "d": "D1",
+  "k": "1",
+  "q": "ISACAの職業倫理規程は、会員と資格保持者にどのような姿勢で職務を行うことを求めているか。",
+  "qEn": "What manner of performance does the ISACA Code of Professional Ethics require of members and certification holders?",
+  "a": "専門職の基準に従い、公平な立場で、勤勉かつ正当な注意をもって職務を行うことである。",
+  "aEn": "To perform duties impartially, with diligence and due care, in line with professional standards.",
+  "e": "倫理規程は結果の正しさだけでなく職務の進め方も問う。依頼者や被監査側に有利に扱うことは公平さに反し、基準を省いて急ぐことは正当な注意を欠く。",
+  "eEn": "The code addresses how work is done, not only whether the result is right. Favoring the client or auditee breaches impartiality, and skipping standards to save time lacks due care.",
+  "f": [
+   "F001"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "2",
+  "q": "監査で入手した機密情報を、監査人が開示してよいのはどのような場合か。扱いの原則とともに述べよ。",
+  "qEn": "When may an auditor disclose confidential information obtained during an audit? State the governing principle.",
+  "a": "法律が開示を求める場合を除いて機密性とプライバシーを守る。個人の利益に使わず、不適切な相手に渡さない。",
+  "aEn": "Privacy and confidentiality must be maintained unless the law requires disclosure. The information is not used for personal benefit or released to inappropriate parties.",
+  "e": "例外は法律上の要求である。相手が社内の人であるというだけでは開示の理由にならず、不適切な相手であれば渡してはならない。私的な利用も認められない。",
+  "eEn": "The stated exception is a legal requirement. Being inside the organization does not by itself justify disclosure to someone inappropriate, and personal use is never acceptable.",
+  "f": [
+   "F002"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "3",
+  "q": "監査で重要な事実を把握したが、経営者は報告書から外すよう求めた。監査人は倫理規程上どう考えるか。",
+  "qEn": "Management asks the auditor to leave a significant fact out of the report. How should the auditor view this under the Code of Professional Ethics?",
+  "a": "伏せると結果をゆがめるおそれのある重要な事実はすべて含め、適切な相手に報告する。経営者の要望だけで省かない。",
+  "aEn": "All significant facts whose omission could distort the results must be included and reported to appropriate parties. A management request alone does not justify leaving one out.",
+  "e": "判断の基準は、省くことで結果の理解がゆがむかどうかである。軽微な事項の整理とは異なり、重要な事実の削除は報告を受ける側の判断を誤らせる。",
+  "eEn": "The test is whether omission would distort the reader's understanding. Trimming trivial detail is different from deleting a significant fact, which misleads those who rely on the report.",
+  "f": [
+   "F003"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "4",
+  "q": "ITAFの基準を構成する3つの分類を挙げ、それぞれの番号帯を示せ。",
+  "qEn": "Name the three categories of ITAF standards and give the number series of each.",
+  "a": "一般基準（1000番台）、実施基準（1200番台）、報告基準（1400番台）の3分類である。",
+  "aEn": "General standards (1000 series), performance standards (1200 series) and reporting standards (1400 series).",
+  "e": "2020年のISACA Journalの整理による。番号帯を見れば基準がどの局面に関するものか分かる。実施基準と報告基準の番号を入れ違えないことが要点である。",
+  "eEn": "This follows a 2020 ISACA Journal summary. The number series shows which stage a standard addresses. A common error is swapping the performance and reporting series.",
+  "f": [
+   "F004"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "5",
+  "q": "IT監査でいう独立性とは何か。誰からの影響を受けないことが問題になるかを含めて述べよ。",
+  "qEn": "What is independence in IT auditing? Include whose influence is at issue.",
+  "a": "利益相反や不当な影響を受けず、被監査組織やその管理者・従業員に左右されずに監査人が判断できることである。",
+  "aEn": "Freedom from conflicts of interest and undue influence, so that the IT auditor can make judgments without being swayed by the audited organization, its managers or employees.",
+  "e": "ISACA用語集の定義である。独立性は被監査側と一切話さないことではない。情報は被監査側から得るが、判断そのものはそこに支配されないことが求められる。",
+  "eEn": "This reflects the ISACA Glossary. Independence does not mean avoiding contact with the auditee: information comes from them, but the judgment must not be controlled by them.",
+  "f": [
+   "F005"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "6",
+  "q": "監査人が被監査部門に代わってシステムの管理業務を引き受けると、どのような脅威が生じるか。",
+  "qEn": "What threat arises if an auditor takes over system administration work on behalf of the audited department?",
+  "a": "経営参加の脅威が生じる。経営者の役割や管理機能を担うことで、客観的でない立場をとるおそれがある。",
+  "aEn": "A management participation threat: by assuming management's role or functions, the auditor may take a position that is not objective.",
+  "e": "監査人は助言や評価を行う側であり、決定して実行する側ではない。自分の業務を後で自分が評価する自己レビューの脅威と近いが、こちらは経営者の立場に立つこと自体が問題である。",
+  "eEn": "The auditor advises and evaluates rather than decides and operates. It is close to the self-review threat, but here the problem is stepping into management's position itself.",
+  "f": [
+   "F006"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "7",
+  "q": "自己レビューの脅威とは何かを、非監査業務との関係に触れて説明せよ。",
+  "qEn": "Explain the self-review threat with reference to non-audit services.",
+  "a": "非監査業務を提供した監査人が、その中で下した判断や業務の結果を、監査で適切に評価しないおそれである。",
+  "aEn": "The risk that an auditor who provided non-audit services will not properly evaluate, during an audit, the judgments made or results produced in that service.",
+  "e": "自分の成果物は欠陥を認めにくい。たとえば設計を手伝った統制を自分で監査する場合が当てはまる。経営者の役割を担う経営参加の脅威とは、生じる理由が異なる。",
+  "eEn": "People tend not to see flaws in their own work, for example when auditing a control they helped design. Its source differs from the management participation threat, which comes from acting as management.",
+  "f": [
+   "F007"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "8",
+  "q": "監査人の独立性を構成する精神的独立性と外観的独立性は、どのように違うか。",
+  "qEn": "How do independence of mind and independence in appearance differ?",
+  "a": "前者は専門的判断を損なう影響を受けずに業務を行えることで、後者は事情を知る合理的な第三者が独立性を疑う状況がないことである。",
+  "aEn": "Independence of mind means working without influences that compromise professional judgment; independence in appearance means no circumstances would lead a reasonable, informed third party to doubt it.",
+  "e": "監査人が内心で公平だと考えていても、第三者から見て疑わしい関係があれば外観的独立性は損なわれる。両方を満たす必要があり、一方で他方を代替できない。",
+  "eEn": "Even an auditor who feels unbiased lacks independence in appearance if an observer would reasonably doubt a relationship. Both are needed; one cannot substitute for the other.",
+  "f": [
+   "F008"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "9",
+  "q": "監査憲章とはどのような内容を定める文書であり、誰の承認を受ける必要があるか。",
+  "qEn": "What does an audit charter establish, and who approves it?",
+  "a": "内部監査活動の目的、権限、責任を定める文書であり、ガバナンスを担う者が承認する。",
+  "aEn": "It establishes the purpose, authority and responsibility of the internal audit activity, and is approved by those charged with governance.",
+  "e": "被監査部門の管理者の承認では監査の権限が相手次第になってしまう。個々の監査の手順を書く監査計画とは異なり、憲章は監査活動全体の根拠となる。",
+  "eEn": "Approval by auditee managers would leave audit authority at their discretion. Unlike an engagement plan covering procedures for one audit, the charter underpins the whole activity.",
+  "f": [
+   "F009"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "10",
+  "q": "新任の監査部門長が、監査の権限が明文化されていないことに気づいた。まず整えるべき文書と承認者は何か。",
+  "qEn": "A new audit head finds that audit authority is not documented. Which document should be established first, and who should approve it?",
+  "a": "監査憲章を整える。監査活動の目的、権限、責任を定め、ガバナンスを担う者の承認を得る。",
+  "aEn": "An audit charter that defines purpose, authority and responsibility, approved by those charged with governance.",
+  "e": "年次計画や調書の様式を先に作っても、監査を行う根拠は定まらない。承認者が経営の管理者ではなくガバナンスを担う者である点が、監査の独立した立場を支える。",
+  "eEn": "Drafting annual plans or workpaper templates first does not establish the mandate to audit. Approval by those charged with governance, not operational managers, supports the audit function's standing.",
+  "f": [
+   "F009",
+   "F006"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "11",
+  "q": "GAGASでは、実施する業務の種類と適用する基準は何によって決まるか。扱う業務の例も挙げよ。",
+  "qEn": "Under GAGAS, what determines the type of engagement and the applicable standards? Give the engagement types covered.",
+  "a": "業務の目的によって決まる。財務監査、証明業務、財務諸表のレビュー、業績監査を扱う。",
+  "aEn": "The engagement objective determines them. GAGAS covers financial audits, attestation engagements, reviews of financial statements and performance audits.",
+  "e": "監査人の得意分野や使う道具ではなく、何を明らかにするための業務かが出発点である。目的を取り違えると、適用すべき基準も誤ることになる。",
+  "eEn": "The starting point is what the work must establish, not the auditor's specialty or tools. Mistaking the objective leads to applying the wrong standards.",
+  "f": [
+   "F010"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "12",
+  "q": "監査リスクはどのように定義されるか。それを構成する3つの要素も併せて述べよ。",
+  "qEn": "Define audit risk and name its three components.",
+  "a": "監査所見に基づいて誤った結論に至るリスクであり、固有リスク、統制リスク、発見リスクからなる。",
+  "aEn": "The risk of reaching an incorrect conclusion based on audit findings, made up of inherent risk, control risk and detection risk.",
+  "e": "事業上の損失が起きるリスクそのものではなく、監査の結論が誤るリスクである点が要点である。サンプリングリスクなど個別の要因と混同しないようにする。",
+  "eEn": "The key point is that it concerns a wrong audit conclusion, not business loss itself. It should not be confused with narrower factors such as sampling risk.",
+  "f": [
+   "F011"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "13",
+  "q": "監査人は監査リスクをどの水準に抑えるよう計画するか。また、その計画はいつ行うものか。",
+  "qEn": "To what level should the auditor plan to reduce audit risk, and when does that planning occur?",
+  "a": "許容できる低い水準に抑えるように計画する。計画は開始時だけでなく監査期間を通じて続くプロセスである。",
+  "aEn": "To an acceptably low level. Planning is not a one-time step at the start but continues throughout the engagement.",
+  "e": "監査リスクをゼロにすることが目標ではない。監査中に新しい事実が分かれば、当初の計画を見直して手続を調整する必要がある。監査リスクは許容できる低い水準に抑えることを目指す。",
+  "eEn": "The goal is not zero audit risk. When new facts emerge during fieldwork, the original plan has to be revisited and procedures adjusted. The aim is to reduce audit risk to an acceptably low level.",
+  "f": [
+   "F011",
+   "F015"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "14",
+  "q": "監査を真にリスクベースにするには、監査ユニバースの性質を踏まえて何に注意すべきか。",
+  "qEn": "Given the nature of the audit universe, what must be done to keep auditing truly risk-based?",
+  "a": "監査ユニバースは変化し拡大し続けるため、組織にとって重要なものに焦点を保ち続ける必要がある。",
+  "aEn": "Because the audit universe keeps changing and expanding, attention must stay focused on what matters most.",
+  "e": "対象が増えるたびに一律に監査先を足すと、資源が薄く広がる。IS/ITは組織全体の監査ユニバースの一部であり、全体の中で重要性を比べて扱う。",
+  "eEn": "Simply adding every new item spreads resources thin. IS/IT is one part of the organization-wide audit universe and its importance should be weighed within the whole.",
+  "f": [
+   "F012"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "15",
+  "q": "監査の優先順位を決定するときに考慮すべき要素を、少なくとも3つ以上挙げよ。",
+  "qEn": "List at least three factors to consider when prioritizing audits.",
+  "a": "重大な影響を及ぼしうる事業活動、それを支えるIS/ITの役割、前回監査の時期、過去の勧告の実施状況などである。",
+  "aEn": "Business activities with potentially significant impact, the role of IS/IT supporting them, when they were last audited, and the implementation status of past recommendations.",
+  "e": "被監査側の都合や監査のしやすさは中心の基準ではない。事業への影響から出発し、ITの役割と過去の監査の状況を重ねて判断する。",
+  "eEn": "Auditee convenience or ease of auditing is not the central criterion. Start from business impact and then consider the role of IT and audit history.",
+  "f": [
+   "F013"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "16",
+  "q": "年次監査計画には、監査対象のほかにどのような情報を含めるか。その理由も述べよ。",
+  "qEn": "Besides the audit subjects, what information should an annual audit plan contain, and why?",
+  "a": "被監査側が準備できる程度の実施時期と資源の情報を含める。何をいつ監査するかを事前に示すためである。",
+  "aEn": "Enough timing and resource information for auditees to prepare, so that they know in advance what will be audited and when.",
+  "e": "年次監査計画は翌年の監査の全体像を示す成果物である。個々の監査の詳細な手続を書く監査ごとの計画書とは粒度が異なる。年次計画は被監査側の準備にも使われる。",
+  "eEn": "The annual plan is a deliverable showing the coming year's audits. Its granularity differs from the written plan for each engagement, which details the procedures. The annual plan is also used by auditees to prepare.",
+  "f": [
+   "F014"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "17",
+  "q": "「監査計画は着手前に確定させれば以後は変えないものだ」という考えは、どこが誤りか。",
+  "qEn": "What is wrong with the view that an audit plan is fixed before fieldwork and never changes afterwards?",
+  "a": "計画は監査期間を通じて続くプロセスであり、監査リスクを許容できる低い水準に保つため見直しが必要になる。",
+  "aEn": "Planning continues throughout the audit, and revisions are needed to keep audit risk at an acceptably low level.",
+  "e": "着手前に分からなかった統制の弱点や範囲の変化は途中で現れる。計画を固定すると、手続が実際のリスクに合わず、誤った結論に至るおそれが高まる。",
+  "eEn": "Control weaknesses or scope changes often surface midway. A frozen plan leaves procedures mismatched to actual risk and raises the chance of a wrong conclusion.",
+  "f": [
+   "F015"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "18",
+  "q": "予防的統制とはどのような内部統制か。そのねらいを示しながら定義を述べよ。",
+  "qEn": "Define a preventive control, including its aim.",
+  "a": "プロセスや最終成果物に重大な害を与えうる望ましくない事象や誤りが起こるのを回避する内部統制である。",
+  "aEn": "An internal control that avoids undesirable events or errors that could significantly harm a process or end product.",
+  "e": "要点は害が生じる前に止めることである。起きた後に見つけたり直したりする働きとは区別する。判断するときは統制がどの時点で作用するかを見る。",
+  "eEn": "The point is stopping harm before it occurs, as opposed to finding or fixing it afterwards. When classifying a control, look at when it acts.",
+  "f": [
+   "F016"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "19",
+  "q": "IS統制を、ユーザー統制、アプリケーション統制、全般統制の3つに分けて説明せよ。",
+  "qEn": "Explain the three types of IS controls: user, application and general controls.",
+  "a": "ユーザー統制は人が行う統制、アプリケーション統制は入力・処理・出力を統制する組込みの統制、全般統制はシステムの全体か大部分に適用される統制である。",
+  "aEn": "User controls are performed by people who interact with systems; application controls are built into applications over input, processing and output; general controls apply to all or much of the system.",
+  "e": "区別の軸は誰が行うかと適用範囲である。特定の業務アプリの入力検査はアプリケーション統制で、多数のシステムに共通して効くものは全般統制に当たる。",
+  "eEn": "The distinction rests on who performs the control and how widely it applies. Input validation in one application is an application control; something affecting many systems is a general control.",
+  "f": [
+   "F017"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "20",
+  "q": "アプリケーション統制が設計どおりでも、全般統制が有効でない場合に問題になるのはなぜか。",
+  "qEn": "Why is it a problem when general controls are ineffective, even if application controls are designed properly?",
+  "a": "アプリケーション統制は全般統制に依存しており、依存関係の程度に応じて無効になりうるからである。",
+  "aEn": "Application controls depend on general controls and may be rendered ineffective to the extent of that dependency.",
+  "e": "組込みの検査が正しくても、それを支える全般統制が弱ければ信頼の前提が崩れる。全般統制が有効でなさそうな場合、監査人は依存する統制の追加テストを省くことがある。",
+  "eEn": "Correct built-in checks cannot be relied on if the supporting general controls are weak. Where they appear ineffective, the auditor may skip further testing of the dependent controls.",
+  "f": [
+   "F018"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "21",
+  "q": "内部統制の「設計」「適用」「運用有効性」は、それぞれ何を評価するか。",
+  "qEn": "What do the assessments of control design, implementation and operating effectiveness each evaluate?",
+  "a": "設計は目的を達成できる能力、適用は統制が存在し実際に運用に入っていること、運用有効性は対象期間を通じた一貫した適用を評価する。",
+  "aEn": "Design: whether it can achieve the objective. Implementation: whether it exists and is in use. Operating effectiveness: whether it was applied consistently at relevant points in the period.",
+  "e": "順に段階が深くなる。手順書があっても使われていなければ適用されておらず、ある日だけ動いていても期間を通じた運用有効性は示せない。",
+  "eEn": "Each level goes further. A documented procedure nobody uses is not implemented, and operation on a single day does not show effectiveness across the period.",
+  "f": [
+   "F019"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "22",
+  "q": "監査人が1回の立会いで統制の実施を確認した。対象期間の運用有効性はこれで結論できるか。",
+  "qEn": "An auditor observes a control being performed once. Can operating effectiveness for the whole period be concluded from this?",
+  "a": "できない。観察はその時点の実施を示すだけで、対象期間の該当時点で一貫して適用されたかは別のテストで確かめる。",
+  "aEn": "No. Observation shows performance only at that moment; consistent application at relevant points in the period must be tested separately.",
+  "e": "運用有効性の評価は期間を対象とする。観察はその場の実施については信頼性が高いが、他の時点の証拠にはならないため、記録の調査などを組み合わせる。",
+  "eEn": "Operating effectiveness covers a period. Observation is reliable for that moment but not for other times, so it should be combined with tests such as record inspection.",
+  "f": [
+   "F019",
+   "F030"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "23",
+  "q": "監査の途中で対象範囲に重要な変更が必要になった。監査計画はどう扱うべきか。",
+  "qEn": "A significant change to audit scope becomes necessary midway. How should the audit plan be handled?",
+  "a": "監査ごとに作成した書面の監査計画を更新し、範囲の重要な変更とそれに伴う手続の見直しを反映する。",
+  "aEn": "The written plan prepared for the engagement should be updated to reflect the significant change.",
+  "e": "口頭の合意だけで進めると、なぜ手続が変わったかを後で追えない。計画は監査ごとに書面で作り、実際の進め方と一致させておく。",
+  "eEn": "Proceeding on verbal agreement leaves no trace of why procedures changed. The plan is written for each audit and should stay consistent with the work actually performed.",
+  "f": [
+   "F020"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "24",
+  "q": "統制テストで統計的サンプリングを使う場合、どのサンプリング方法と抽出方法を用いるか。",
+  "qEn": "Which sampling approach and selection methods are used for statistical sampling in tests of controls?",
+  "a": "属性サンプリングを用い、単純無作為抽出か系統的無作為抽出の方法でテストする項目を選ぶ。",
+  "aEn": "Attribute sampling, with items selected by simple random selection or systematic random selection.",
+  "e": "統制テストの関心は、各項目で統制が行われたかどうかという属性である。監査人が目についた項目を選ぶ方法は、無作為抽出ではないため統計的サンプリングにならない。",
+  "eEn": "Tests of controls ask whether the control was performed for each item, which is an attribute. Picking items that catch the eye is not random and therefore not statistical sampling.",
+  "f": [
+   "F021"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "25",
+  "q": "監査のテストにおけるサンプリングリスクとは、どのような可能性のことか。",
+  "qEn": "What is sampling risk?",
+  "a": "抽出した項目が、テスト対象となる母集団の姿を正確には代表していないという可能性のことである。",
+  "aEn": "The possibility that the items selected are not an accurate representation of the population being tested.",
+  "e": "代表性が欠けると、抽出分の結果から母集団を誤って判断する。監査人の手続の見落としや、母集団データそのものの不完全さとは区別して考える。",
+  "eEn": "Without representativeness, sample results can mislead about the population. It is distinct from an auditor overlooking something in a procedure or from incomplete population data.",
+  "f": [
+   "F022"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "26",
+  "q": "実証性テストは、監査対象期間の取引の何について監査証拠を集めるテストか。",
+  "qEn": "What does substantive testing gather audit evidence about?",
+  "a": "監査対象期間の活動や取引について、網羅性、正確性、実在性を裏付ける監査証拠を集める。",
+  "aEn": "The completeness, accuracy and existence of activities or transactions during the audit period.",
+  "e": "統制が行われたかを見るテストと異なり、取引や活動そのものを確かめる。承認印の有無を調べるのは統制テスト寄りで、金額の再計算などは実証性テストに当たる。",
+  "eEn": "Unlike tests of whether controls were performed, it examines the transactions themselves. Checking for approval leans toward control testing; recalculating amounts is substantive.",
+  "f": [
+   "F023"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "27",
+  "q": "監査で行う統制テストと実証性テストは、確かめる対象の点でどのように違うか。",
+  "qEn": "How do tests of controls and substantive tests differ in what they examine?",
+  "a": "統制テストは統制が行われたかという属性を確かめ、実証性テストは取引や活動の網羅性、正確性、実在性を確かめる。",
+  "aEn": "Tests of controls check the attribute of whether a control was performed; substantive tests check completeness, accuracy and existence of transactions and activities.",
+  "e": "統制が行われていても、取引データが正しいことを直接示すわけではない。何を結論したいかに応じて、テストとサンプリングの方法を選ぶ。",
+  "eEn": "Performance of a control does not directly prove the transaction data are correct. The test and sampling approach depend on the conclusion sought.",
+  "f": [
+   "F023",
+   "F021"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "28",
+  "q": "経営者から受け取った母集団一覧から抽出する前に、監査人は何を確かめるべきか。",
+  "qEn": "Before sampling from a population listing supplied by management, what should the auditor verify?",
+  "a": "母集団が完全・正確・正当であることを、抽出条件の検証などのデータ信頼性テストで確かめる。",
+  "aEn": "That the population is complete, accurate and valid, through data reliability tests such as verifying the extraction criteria.",
+  "e": "一覧に漏れがあれば、漏れた項目は抽出される機会がない。抽出方法が無作為でも、母集団が不正確なら結論は信頼できない。提供者の説明だけに頼らない。",
+  "eEn": "Items missing from the listing can never be selected. Even random selection yields unreliable conclusions from a flawed population, so the provider's word is not enough.",
+  "f": [
+   "F024"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "29",
+  "q": "同じ統制を複数の拠点が実施している場合、サンプリングの前に何を判断する必要があるか。",
+  "qEn": "When several locations perform the same control, what must the auditor decide before sampling?",
+  "a": "サンプリングの前に、母集団を拠点や組織単位などで層別する必要があるかどうかを判断する。",
+  "aEn": "Whether the population needs to be stratified, for example by location or organizational unit.",
+  "e": "全拠点を一つにまとめて抽出すると、項目の少ない拠点が全く選ばれないことがある。同じ名前の統制でも実施状況が同じとは限らない点を考える。",
+  "eEn": "Pooling all locations may leave small sites entirely unselected. A control with the same name is not necessarily performed the same way everywhere.",
+  "f": [
+   "F025"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "30",
+  "q": "毎日実施する統制と年1回の統制では、テストする件数の考え方はどう違うか。",
+  "qEn": "How does the approach to test sizes differ between a daily control and an annual one?",
+  "a": "頻度の高い統制ほど一般に多くのテストが必要になる。年1、2回の統制は全件をテストする場合がある。",
+  "aEn": "More frequent controls generally require more testing, while controls performed once or twice a year may be tested in full.",
+  "e": "実施回数が少なければ母集団が小さく、全件の確認も現実的である。年次のアクセス再認定は代表例で、少数だから省いてよいという意味ではない。",
+  "eEn": "A rarely performed control has a small population, so testing all of it is practical; annual access recertification is an example. Low frequency does not mean it can be skipped.",
+  "f": [
+   "F026"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "31",
+  "q": "監査証拠について問われる十分性と適切性という2つの尺度は、どのように違うか。",
+  "qEn": "How do sufficiency and appropriateness of audit evidence differ?",
+  "a": "十分性は証拠の量の尺度であり、適切性は関連性、妥当性、信頼性を含む質の尺度である。",
+  "aEn": "Sufficiency measures the quantity of evidence; appropriateness measures its quality, including relevance, validity and reliability.",
+  "e": "量を増やしても質の不足は補えない。目的と無関係な記録をいくら集めても結論の裏付けにはならないため、両方を別々に評価する。",
+  "eEn": "More quantity cannot make up for poor quality. Piles of irrelevant records do not support a conclusion, so the two are assessed separately.",
+  "f": [
+   "F027"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "32",
+  "q": "担当者が用意した写しと、監査人が自ら閲覧した原本では、どちらが信頼性の高い証拠になりやすいか。理由も述べよ。",
+  "qEn": "Which tends to be more reliable: a copy prepared by staff or an original the auditor inspects directly? Why?",
+  "a": "原本を監査人が直接閲覧した証拠である。直接得た証拠は間接的な証拠より、原本は写しより一般に信頼性が高い。",
+  "aEn": "The original inspected by the auditor: directly obtained evidence is generally more reliable than indirect evidence, and originals more reliable than copies.",
+  "e": "間に人や加工が入るほど、誤りや差替えの余地が増える。実査、観察、計算、閲覧で監査人自身が得ることが信頼性を高める。原本が重視される理由もここにある。",
+  "eEn": "Each intermediary or transformation adds room for error or substitution. Evidence the auditor obtains through examination, observation, computation or inspection is stronger. This is also why original documents carry more weight.",
+  "f": [
+   "F028"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "33",
+  "q": "管理者が「承認は必ず行っている」と説明した。監査人はこの説明だけで結論できるか。",
+  "qEn": "A manager states that approvals are always performed. Can the auditor conclude on this statement alone?",
+  "a": "できない。質問だけの証言的証拠は十分でないため、観察や、再実施を含む閲覧などのテストで補う。",
+  "aEn": "No. Inquiry alone is not sufficient; it must be corroborated by observation or by inspection, including reperformance.",
+  "e": "説明は手がかりになるが、実際の運用を示すものではない。同じ説明を別の担当者から重ねて聞いても、証言的証拠であることは変わらない。",
+  "eEn": "The explanation is a lead but does not demonstrate actual operation. Hearing the same account from another person is still testimonial evidence.",
+  "f": [
+   "F029"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "34",
+  "q": "観察という技法で得た監査証拠には、どのような強みと限界があるかを述べよ。",
+  "qEn": "State the strength and limitation of evidence obtained by observation.",
+  "a": "その場で統制が適切に行われていることには高い信頼性を与えるが、他の時点で運用されていた証拠にはならない。",
+  "aEn": "It is highly reliable that the control is performed properly at that moment, but provides no evidence about its operation at other times.",
+  "e": "見られていると普段より丁寧になることも考えられ、期間全体の結論には使えない。過去の記録の閲覧や再実施と組み合わせて補う。",
+  "eEn": "Observation covers only the moment watched, so it cannot support a conclusion for the whole period. Combine it with inspection of past records or reperformance.",
+  "f": [
+   "F030"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "35",
+  "q": "再実施と呼ばれる監査技法は、監査人が何をするものかを説明せよ。",
+  "qEn": "What does the audit technique of reperformance involve?",
+  "a": "もともと内部統制の一部として行われた手続や統制を、監査人が独立して実行することである。",
+  "aEn": "The auditor independently executes procedures or controls that were originally performed as part of internal control.",
+  "e": "担当者がやって見せるのを見るのは観察であり、再実施ではない。手作業でもコンピュータ支援監査技法でも行える。誰が実行するかが見分ける点である。",
+  "eEn": "Watching staff carry out the task is observation, not reperformance. The auditor may do it manually or with computer-assisted audit techniques. Who performs the procedure is what distinguishes the two.",
+  "f": [
+   "F031"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "36",
+  "q": "照合の統制が正しく働いたかを、担当者の説明より強い証拠で確かめたい。どの技法が考えられ、どう行うか。",
+  "qEn": "You want stronger evidence than staff explanations that a reconciliation control works. Which technique applies, and how?",
+  "a": "再実施が使える。監査人が独立して同じ照合を手作業やコンピュータ支援監査技法で実行し、結果を確かめる。",
+  "aEn": "Reperformance: the auditor independently carries out the same reconciliation, manually or with computer-assisted audit techniques, and checks the results.",
+  "e": "質問だけでは証言的証拠にとどまる。監査人自身が実行すれば、担当者の処理に誤りがあった場合も差として現れる。再実施は観察よりも直接的な裏付けになる。",
+  "eEn": "Inquiry yields only testimonial evidence. When the auditor performs the step, errors in the original processing show up as differences. Reperformance provides more direct support than observation.",
+  "f": [
+   "F031",
+   "F029"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "1",
+  "q": "IT統制の評価でいう「規準」とは何を示すものか。よく使われる出所の一例も挙げよ。",
+  "qEn": "In evaluating IT controls, what do \"criteria\" represent? Give one common source.",
+  "a": "対象の業務やプログラムに求められる状態や期待を示すものである。法令はよく使われる出所の一つである。",
+  "aEn": "They state the required or desired condition or expectation for the activity or program. Laws and regulations are one common source.",
+  "e": "規準は実際の状況と比べる物差しである。規準が定まらなければ差異を指摘できない。法令は出所の一つにすぎず、唯一のものではない。",
+  "eEn": "Criteria are the yardstick against which the actual condition is compared. Without them no gap can be reported. Law is one source, not the only one.",
+  "f": [
+   "F038"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "2",
+  "q": "監査で「現状の設定はこうだ」と事実を確認した。指摘事項にする前に、何を明らかにする必要があるか。",
+  "qEn": "The auditor has confirmed how a setting is currently configured. What must be established before reporting it as a finding?",
+  "a": "求められる状態を示す規準を明らかにする。法令などを出所とする期待と比べて、初めて差異が分かる。",
+  "aEn": "The criteria showing the required condition. Only by comparison with an expectation, drawn for example from law, can a gap be identified.",
+  "e": "現状の記述だけでは良し悪しを判断できない。監査人個人の好みではなく、対象に求められる状態を根拠にする。指摘事項は規準と状況の差から組み立てる。",
+  "eEn": "A description of the current state alone does not show whether it is acceptable. The basis is what is required of the subject, not the auditor's personal preference. A finding is built from the gap between the criteria and the condition.",
+  "f": [
+   "F038"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "3",
+  "q": "データ保護法の代表例を3つ挙げ、それぞれがどの国・地域のものかを示せ。",
+  "qEn": "Give three examples of data protection laws and the jurisdiction of each.",
+  "a": "EUのGDPR、中国のPIPL、ブラジルのLGPDである。いずれも個人データの保護に関する法律の例である。",
+  "aEn": "GDPR in the EU, PIPL in China and LGPD in Brazil, all examples of data protection laws.",
+  "e": "名称と地域を取り違えないことが要点である。監査対象が扱うデータに応じ、適用される法域の要件を規準として確認する。PIPLは中国、LGPDはブラジルの法律である。",
+  "eEn": "Match each name to its jurisdiction correctly. Depending on the data the audited entity handles, the applicable jurisdiction's requirements serve as criteria. PIPL is China's law and LGPD is Brazil's.",
+  "f": [
+   "F039"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "4",
+  "q": "データ転送を管理する仕組みは、どのような規制への準拠を支援する必要があるか。例を挙げよ。",
+  "qEn": "Which compliance obligations should mechanisms for managing data transfers support? Give examples.",
+  "a": "PCI DSS、HIPAA、SOX、GLBAなどの規制に準拠できるよう支援することが求められる。",
+  "aEn": "They are expected to support compliance with requirements such as PCI DSS, HIPAA, SOX and GLBA.",
+  "e": "データは移動するときにも規制の対象となる。転送の仕組みを技術的な配送だけで評価すると、準拠の観点が抜け落ちる。規制ごとの要件を仕組みが支えるかを評価する。",
+  "eEn": "Data remains subject to regulation while it moves. Evaluating transfer mechanisms only as technical delivery misses the compliance dimension. Evaluate whether the mechanism supports the requirements of each regulation.",
+  "f": [
+   "F040"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "5",
+  "q": "ITガバナンスの責任を負うのは誰か。最終的な責任の所在も述べよ。",
+  "qEn": "Who is responsible for IT governance, and where does ultimate accountability lie?",
+  "a": "経営幹部と取締役会の責任であり、組織ガバナンス全体の一部として取締役会が最終的な責任を負う。",
+  "aEn": "Senior executives and the board are responsible, with the board ultimately accountable as part of overall enterprise governance.",
+  "e": "IT部門だけの仕事ではない。IT部門が実務を担っていても、最終的な責任はIT部門長に移らない。監査では取締役会の関与の状況を確かめる。",
+  "eEn": "It is not solely the IT department's job. Even though IT performs the work, ultimate accountability does not shift to the head of IT. In an audit, confirm the extent of board involvement.",
+  "f": [
+   "F041"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "6",
+  "q": "IT部門長が「ITガバナンスはIT部門内で完結する」と主張した。監査人はどう考えるべきか。",
+  "qEn": "The head of IT claims that IT governance is handled entirely within the IT department. How should the auditor view this?",
+  "a": "誤りである。ITガバナンスは経営幹部と取締役会の責任で、取締役会が最終的な責任を負う。",
+  "aEn": "The claim is wrong. IT governance is the responsibility of senior executives and the board, and the board is ultimately accountable.",
+  "e": "IT運営委員会のような場があっても、それは戦略の実行を助けるものである。ガバナンスは組織全体のガバナンスの一部として扱う。",
+  "eEn": "Even bodies such as an IT steering committee help execute strategy. Governance is treated as part of the governance of the whole enterprise.",
+  "f": [
+   "F041",
+   "F042"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "7",
+  "q": "IT運営委員会はどの階層に置かれる委員会で、主にどのような役割を担うか。",
+  "qEn": "At what level does an IT steering committee operate, and what does it mainly do?",
+  "a": "経営層レベルの委員会で、IT戦略の実行を助け、日々のITサービス提供とプロジェクトを監督する。",
+  "aEn": "It is an executive-level committee that assists in executing the IT strategy and oversees day-to-day IT service delivery and projects.",
+  "e": "重点は実行にある。最終的な責任を負う取締役会とは役割が異なり、委員会を置いても取締役会の責任はなくならない。監査では日々の監督が実際に行われているかを見る。",
+  "eEn": "Its focus is execution. Its role differs from that of the ultimately accountable board, whose responsibility remains even when the committee exists. The auditor checks whether day-to-day oversight is actually taking place.",
+  "f": [
+   "F042"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "8",
+  "q": "事業とITの整合を図るために、事業目標とIT目標はどのような順序で導くか。",
+  "qEn": "In what order are business goals and IT goals derived to align IT with the business?",
+  "a": "ステークホルダーのニーズから事業目標を導き、次にその事業目標からIT目標を導くという順序である。",
+  "aEn": "Business goals are derived from stakeholder needs, and IT goals are then derived from the business goals.",
+  "e": "IT目標を技術の流行から先に決めると、事業に役立つ根拠を示せない。順序が整合の仕組みそのものである。IT目標は必ず事業目標にさかのぼれる必要がある。",
+  "eEn": "Setting IT goals first from technology trends leaves no basis for business value. The order of derivation is what creates alignment. Every IT goal should be traceable back to a business goal.",
+  "f": [
+   "F043"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "9",
+  "q": "IT戦略計画は、プロジェクトや投資をどう扱うことで事業に貢献するか。",
+  "qEn": "How should the IT strategic plan treat projects and investments so that it serves the business?",
+  "a": "プロジェクトや投資を事業計画に合わせる。事業目標から導いたIT目標に沿わせて整合を図る。",
+  "aEn": "It aligns projects and investments with the business plans, consistent with IT goals derived from business goals.",
+  "e": "個々の案件が技術的に優れていても、事業計画と結び付かなければ整合しているとはいえない。監査では案件と事業計画の対応を確かめる。",
+  "eEn": "A technically strong project is not aligned unless it links to business plans. The auditor checks how each initiative maps to them.",
+  "f": [
+   "F043"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "10",
+  "q": "ISACAのCOBITのページ（COBIT 7）は、ガバナンスシステムを何で構成すると示しているか。",
+  "qEn": "According to ISACA's COBIT page (COBIT 7), what makes up the governance system?",
+  "a": "5つのドメインと40の目標からなるものがガバナンスシステムであると、同ページは示している。",
+  "aEn": "It presents a governance system made up of five domains and 40 objectives.",
+  "e": "ドメインと目標の数を取り違えないようにする。COBITはITのガバナンスを扱う枠組みで、サイバーセキュリティに絞ったNIST CSFとは対象が異なる。",
+  "eEn": "Keep the two numbers straight. COBIT addresses governance of IT, whereas NIST CSF focuses on cybersecurity risk.",
+  "f": [
+   "F044"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "11",
+  "q": "NIST CSF 2.0のGOVERN機能では、何がどのように扱われるか。",
+  "qEn": "What is addressed, and how, in the GOVERN function of NIST CSF 2.0?",
+  "a": "サイバーセキュリティリスクマネジメントの戦略、期待、方針が策定され、伝達され、監視される。",
+  "aEn": "The cybersecurity risk management strategy, expectations and policy are established, communicated and monitored.",
+  "e": "方針は作るだけでは足りず、伝えて監視するところまでが含まれる。検知や対応などの活動そのものではなく、それらを方向付ける働きである。",
+  "eEn": "Creating policy is not enough; it must be communicated and monitored. GOVERN directs activities such as detection and response rather than being those activities.",
+  "f": [
+   "F045"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "12",
+  "q": "組織が方針と手続をわざわざ定めて整備するのは、どのような目的を果たすためか。",
+  "qEn": "What is the purpose of an organization's policies and procedures?",
+  "a": "組織の目的の達成に向けた経営者の指示を徹底するためである。指示が実際に実行される仕組みになる。",
+  "aEn": "To ensure that management directives aimed at achieving organizational objectives are carried out.",
+  "e": "文書を備えること自体が目的ではない。経営者の指示と結び付かない手続や、守られていない方針は目的を果たしていない。監査では指示との対応と遵守の状況の両面を見る。",
+  "eEn": "Having documents is not the goal. Procedures unconnected to management directives, or policies no one follows, fail to serve the purpose. The auditor looks at both the link to management directives and the level of compliance.",
+  "f": [
+   "F046"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "13",
+  "q": "手順書や設計書などの文書は、何の証拠になり、何の証拠にはならないか。",
+  "qEn": "What can documents such as procedure manuals and design documents evidence, and what can they not?",
+  "a": "統制の設計の証拠にはなりうるが、統制が適用され有効に運用されている証拠にはならない。",
+  "aEn": "They can evidence control design, but not that the control has been implemented or is operating effectively.",
+  "e": "書かれていることと行われていることは別である。適用や運用有効性を確かめるには、実行の記録の調査や観察、再実施などが要る。",
+  "eEn": "What is written and what is done are different matters. Implementation and effectiveness require inspection of execution records, observation or reperformance.",
+  "f": [
+   "F047"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "14",
+  "q": "被監査部門が、アクセス権の手順書を提出して「統制は有効だ」と述べた。監査人は次に何をすべきか。",
+  "qEn": "The auditee submits an access procedure manual and says the control is effective. What should the auditor do next?",
+  "a": "手順書は設計の証拠にとどまるため、統制が実際に適用され有効に運用されているかを別にテストする。",
+  "aEn": "Treat the manual as evidence of design only, and separately test whether the control is implemented and operating effectively.",
+  "e": "整った文書があると運用も整っていると思い込みやすい。実際の処理記録などを調べ、手順どおりかを確かめる。両者を照らし合わせて差を確かめる。",
+  "eEn": "Well-written documents invite the assumption that operation is equally sound. Examine actual processing records to confirm the procedure is followed. Compare the two to identify any differences.",
+  "f": [
+   "F047"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "15",
+  "q": "セキュリティ管理の管理目標として、情報セキュリティとプライバシーの方針と手続はどう扱われる必要があるか。",
+  "qEn": "As a security management control objective, how must information security and privacy policies and procedures be treated?",
+  "a": "方針と手続を策定するだけでなく、実際に守らせること（執行）までが管理目標の一つとなる。",
+  "aEn": "Beyond being written, they must be enforced, and enforcement is itself one of the control objectives.",
+  "e": "監査では文書の有無に加え、違反が見つかったときにどう扱われるかなど、守らせる仕組みが働いているかを見る。書かれた方針と守られている方針は別である。",
+  "eEn": "The auditor looks beyond existence of documents to whether there is a working mechanism that makes people comply, including how violations are handled. A written policy and an enforced policy are not the same thing.",
+  "f": [
+   "F048"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "16",
+  "q": "エンタープライズアーキテクチャとは、組織の何についてどのように記述したものか。",
+  "qEn": "What does an enterprise architecture describe?",
+  "a": "事業システムの構成要素の基本設計、要素間の関係、それが組織の目標をどう支えるかである。",
+  "aEn": "The fundamental design of the components of the business system, the relationships among them and how they support the organization's objectives.",
+  "e": "機器やソフトの一覧にとどまらない。要素同士の関係と目標への貢献まで示す点が、単なる資産目録との違いである。要素間の関係の記述があって全体が把握できる。",
+  "eEn": "It is more than a list of hardware and software. Showing relationships and contribution to objectives distinguishes it from an asset inventory. The description of relationships among components is what gives a view of the whole.",
+  "f": [
+   "F049"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "17",
+  "q": "エンタープライズアーキテクチャと資産の一覧を比べると、アーキテクチャが事業との整合に役立つのはなぜか。",
+  "qEn": "Compared with an asset list, why does enterprise architecture help align IT with the business?",
+  "a": "構成要素の関係と、それらが組織の目標をどう支えるかまで記述するため、目標と要素の結び付きが分かる。",
+  "aEn": "It describes relationships among components and how they support organizational objectives, making the link between objectives and components visible.",
+  "e": "一覧は何があるかを示すにすぎない。目標との関係が分かれば、投資やプロジェクトが事業に沿うかを検討する材料になる。目標からのつながりをたどれることが利点である。",
+  "eEn": "A list only shows what exists. Knowing the link to objectives helps judge whether investments and projects serve the business. Its advantage is that the line of connection from the objectives can be traced.",
+  "f": [
+   "F049",
+   "F043"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "18",
+  "q": "リスク選好とリスク許容度という2つの概念は、どのような点で違うか。",
+  "qEn": "How do risk appetite and risk tolerance differ?",
+  "a": "リスク選好は使命の追求で受け入れるリスクの大まかな量で、許容度は特定のリスクについて認める変動幅である。",
+  "aEn": "Risk appetite is the broad amount of risk accepted in pursuit of the mission; tolerance is the acceptable variation for a specific risk.",
+  "e": "選好は組織全体の大枠、許容度は目標ごとの具体的な幅である。両者を同じ意味で使うと、監視の基準が曖昧になる。監視の指標は許容度に対応させて定める。",
+  "eEn": "Appetite sets the overall frame, tolerance the concrete range around particular objectives. Using them interchangeably blurs monitoring thresholds. Monitoring indicators are set to correspond to risk tolerance.",
+  "f": [
+   "F050"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "19",
+  "q": "残余リスクとはどのようなリスクか。リスク対応との関係を示して述べよ。",
+  "qEn": "What is residual risk? Explain its relationship to risk response.",
+  "a": "経営者がリスク対応を適用した後に、なお残るリスクである。対応してもすべてが消えるわけではない。",
+  "aEn": "The risk that remains after management has applied a risk response; responding does not necessarily eliminate it.",
+  "e": "対応前の段階のリスクと区別する。統制を導入した事実だけで安心せず、残ったリスクが受け入れられる範囲かを確かめる必要がある。",
+  "eEn": "Distinguish it from risk before any response. Installing a control is not enough; whether what remains is acceptable still needs to be assessed.",
+  "f": [
+   "F051"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "20",
+  "q": "ある業務に統制を導入した後、残るリスクが受け入れられるかを判断するには、何と比べればよいか。",
+  "qEn": "After a control is introduced, against what should the remaining risk be compared to decide whether it is acceptable?",
+  "a": "残余リスクを、組織のリスク選好や、特定のリスクについて経営者が認めるリスク許容度と比べる。",
+  "aEn": "Compare the residual risk with the organization's risk appetite and the tolerance management has set for that risk.",
+  "e": "統制があるという事実は受容の根拠にならない。判断の基準は監査人の感覚ではなく、組織が受け入れると決めた水準である。残余リスクと許容水準を照らし合わせる。",
+  "eEn": "The mere existence of a control does not justify acceptance. The benchmark is the level the organization has chosen to accept, not the auditor's intuition. Compare the residual risk with the acceptable level.",
+  "f": [
+   "F051",
+   "F050"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "21",
+  "q": "一般にリスクの大きさは、どのような2つの要素の関数とされているか。",
+  "qEn": "Risk is generally treated as a function of which two elements?",
+  "a": "事象が起きた場合に生じる悪影響の大きさと、その事象が起こる可能性という2つの要素である。",
+  "aEn": "The magnitude of the adverse impact if the event occurs, and the likelihood of its occurrence.",
+  "e": "一方だけでは評価できない。起きやすくても影響が小さいものと、まれでも影響が大きいものは、両方の要素を合わせて比べる。対応の優先順位付けにも両方の要素を使う。",
+  "eEn": "Neither suffices alone. A frequent minor event and a rare severe one must be compared using both elements. Both elements are also used to prioritize risk responses.",
+  "f": [
+   "F052"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "22",
+  "q": "情報システムのリスクで使う脆弱性と脅威という2つの用語は、どう違うか。",
+  "qEn": "How do a vulnerability and a threat differ?",
+  "a": "脆弱性は脅威源に悪用されうる弱点で、脅威はシステムを通じて組織や個人に悪影響を与えうる状況や事象である。",
+  "aEn": "A vulnerability is a weakness a threat source could exploit; a threat is a circumstance or event with potential to adversely affect the organization or individuals through a system.",
+  "e": "脆弱性は自分の側にある弱さ、脅威は害をもたらしうる側の要因である。脆弱性は情報システムだけでなく手続や内部統制にもありうる。",
+  "eEn": "A vulnerability is a weakness on your side; a threat is what could cause harm. Weaknesses can exist in procedures and internal controls, not just systems.",
+  "f": [
+   "F053"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "23",
+  "q": "「承認手順に抜けがある」という状態は、脆弱性と脅威のどちらに当たるか。理由も述べよ。",
+  "qEn": "Is a gap in an approval procedure a vulnerability or a threat? Explain why.",
+  "a": "脆弱性である。承認の手続に存在する弱点であり、脅威源に悪用されうるものに当たるからである。",
+  "aEn": "A vulnerability, because it is a weakness in a procedure that a threat source could exploit.",
+  "e": "脆弱性は技術的な欠陥に限らず、手続、内部統制、実装の弱点も含む。抜けを突く行為や事象の側が脅威に当たる。両者がそろって初めて悪影響が現実のものになりうる。",
+  "eEn": "Vulnerabilities are not limited to technical flaws; weaknesses in procedures, controls and implementation count. The act or event exploiting the gap is the threat. Adverse impact can materialize only when a threat and a vulnerability coincide.",
+  "f": [
+   "F053"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "24",
+  "q": "リスクアセスメントのプロセスは、どの4つの活動からなるか。順に述べよ。",
+  "qEn": "What four activities make up the risk assessment process? List them in order.",
+  "a": "準備、実施、結果の伝達、維持の4つである。評価して終わりではなく、維持まで続ける。",
+  "aEn": "Prepare, conduct, communicate the results and maintain. The process does not end once the assessment is performed.",
+  "e": "結果を伝えなければ意思決定に使われず、維持しなければ内容が古くなる。実施の部分だけをリスクアセスメントと考えるのは不十分である。",
+  "eEn": "Uncommunicated results cannot inform decisions, and unmaintained ones become outdated. Treating only the conduct step as risk assessment is inadequate.",
+  "f": [
+   "F054"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "25",
+  "q": "CSF 2.0の現状プロファイルと目標プロファイルは、それぞれ何を示すか。",
+  "qEn": "What do the Current Profile and Target Profile in CSF 2.0 each show?",
+  "a": "現状プロファイルは現在達成している成果を、目標プロファイルは組織が選び優先付けした望ましい成果を示す。",
+  "aEn": "The Current Profile shows outcomes currently achieved; the Target Profile shows desired outcomes the organization has selected and prioritized.",
+  "e": "二つを比べれば、どこを改善すべきかの差が見える。目標は全項目を一律に満たすことではなく、選んで優先付けするものである。差を埋める改善の順序を決める材料になる。",
+  "eEn": "Comparing the two reveals where improvement is needed. A target is selected and prioritized, not a blanket attainment of everything. The gap informs the order in which improvements are made.",
+  "f": [
+   "F055"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "26",
+  "q": "個人情報に影響するシステムについて、監査人はプライバシーの考慮をどの範囲で確かめるか。",
+  "qEn": "For systems affecting personal information, over what span does the auditor check that privacy is considered?",
+  "a": "構想の段階から廃止に至るまでのすべての段階で、プライバシーが考慮されているかを確かめる。",
+  "aEn": "Whether privacy is considered at every stage, from conception through retirement.",
+  "e": "稼働前の審査だけでは足りない。設計で配慮しても、廃止時のデータの扱いが抜ければ保護は完結しない。全期間を対象にして確認することが求められる。",
+  "eEn": "A pre-launch review alone is not enough. Even a privacy-aware design falls short if handling of data at retirement is overlooked. The check is required to cover the entire life cycle.",
+  "f": [
+   "F056"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "27",
+  "q": "個人が自分の個人データに関して持つ場合がある権利を挙げ、監査人が確かめる点を述べよ。",
+  "qEn": "List rights individuals may have over their personal data and what the auditor verifies.",
+  "a": "アクセス、訂正、削除、処理制限を求める権利であり、監査人は請求を扱う手続と定期評価の仕組みを確かめる。",
+  "aEn": "Rights to access, correction, deletion and restriction of processing; the auditor verifies request-handling procedures and periodic evaluation of them.",
+  "e": "権利の存在を方針に書くだけでは不十分である。請求が実際に処理され、その有効性が定期的に評価されているかを見る。監査人は請求の処理記録を調べて裏付ける。",
+  "eEn": "Stating the rights in a policy is not enough. Requests must actually be processed, and the effectiveness of that handling periodically evaluated. The auditor corroborates this by examining records of how requests were processed.",
+  "f": [
+   "F057"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "28",
+  "q": "データを扱う業者との契約について、一部の法域ではどのような対応が求められるか。",
+  "qEn": "What may certain jurisdictions require in contracts with processors or vendors that handle data?",
+  "a": "特定の条項を契約に含める必要があり、通常はデータ処理の追加契約で義務とセキュリティ対策を定める。",
+  "aEn": "Specific clauses are required, usually set out in a data processing addendum defining obligations and security measures.",
+  "e": "業務を委ねても、取り扱いの条件を定めなければ保護は相手任せになる。監査では追加契約の有無と内容を確かめる。義務とセキュリティ対策の条項の有無が確認点である。",
+  "eEn": "Outsourcing without defined handling terms leaves protection to the vendor's discretion. The auditor checks that an addendum exists and what it covers. The auditor checks for clauses on obligations and security measures.",
+  "f": [
+   "F058"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "29",
+  "q": "データオーナーとデータカストディアンは、それぞれ何に責任を持つか。",
+  "qEn": "What are the data owner and the data custodian each responsible for?",
+  "a": "オーナーは組織内のデータの完全性、正確性、利用に、カストディアンは電子データの保管と保護に責任を持つ。",
+  "aEn": "The owner is responsible for the integrity, accuracy and use of data; the custodian for storing and safeguarding electronic data.",
+  "e": "管理を担当するIT部門をオーナーと取り違えるのが典型的な誤りである。保管や保護を任されても、利用を決める責任は移らない。",
+  "eEn": "A common error is treating the IT department that manages data as its owner. Entrusting storage and protection does not transfer responsibility for use.",
+  "f": [
+   "F059"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "30",
+  "q": "顧客データの正確性に問題が見つかった。サーバーを運用する担当とデータの利用を担う責任者のどちらが第一の責任者か。",
+  "qEn": "Customer data is found to be inaccurate. Who is primarily responsible: the server operator or the person accountable for the data's use?",
+  "a": "データの完全性、正確性、利用に責任を持つデータオーナーである。運用担当はカストディアンに当たる。",
+  "aEn": "The data owner, who is responsible for integrity, accuracy and use. The server operator acts as custodian.",
+  "e": "カストディアンの役割は保管と保護である。サーバーに置かれているという理由で、内容の正確性の責任が運用担当に移るわけではない。",
+  "eEn": "The custodian stores and safeguards. Hosting the data does not shift accountability for the correctness of its content to operations.",
+  "f": [
+   "F059"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "31",
+  "q": "データ分類とは何をすることか。分類の水準は何を左右し、何を反映するか。",
+  "qEn": "What is data classification, and what do the levels determine and reflect?",
+  "a": "データに機密度の水準を割り当てることで、水準が適用する統制を決め、組織にとっての価値や重要性を反映する。",
+  "aEn": "Assigning sensitivity levels to data; the level determines the controls applied and reflects the data's value and importance to the organization.",
+  "e": "すべてのデータを同じ強さで守ると、費用が過大になるか重要なものの保護が不足する。分類は統制の強さを選ぶ根拠である。分類の水準が定まらなければ統制の強さも決められない。",
+  "eEn": "Protecting everything equally either costs too much or under-protects what matters. Classification is the basis for choosing control strength. Unless classification levels are defined, the strength of controls cannot be decided.",
+  "f": [
+   "F060"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "32",
+  "q": "FIPS 199では、機密性などの喪失の影響度をどのように低・中・高へ分けるか。",
+  "qEn": "How does FIPS 199 assign low, moderate and high impact to a loss of confidentiality, integrity or availability?",
+  "a": "悪影響が限定的なら低、重大な悪影響なら中、深刻または壊滅的な悪影響なら高と分類する。",
+  "aEn": "Limited adverse effect is low, serious adverse effect is moderate, and severe or catastrophic adverse effect is high.",
+  "e": "判断は喪失が起きた場合の悪影響の大きさによる。起こる可能性の高さで区分するのではない点に注意する。可能性の評価とは別の作業である。",
+  "eEn": "The judgment rests on the magnitude of the adverse effect of a loss, not on how likely the loss is. This is a separate exercise from assessing likelihood.",
+  "f": [
+   "F061"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "33",
+  "q": "ある情報システムが複数の種類の情報を扱う場合、FIPS 199ではシステムの区分をどう決めるか。",
+  "qEn": "When a system holds several information types, how does FIPS 199 categorize the system?",
+  "a": "機密性などの目的ごとに、搭載する情報の区分のうち最も高い値を採る（ハイウォーターマーク）。",
+  "aEn": "For each security objective it takes the highest value among the information types on the system (the high water mark).",
+  "e": "平均や件数の多い区分を採るのではない。高い影響度の情報がわずかでもあれば、その目的の区分は高になる。一つの高い値がシステム全体のその目的の区分を決める。",
+  "eEn": "It is neither an average nor the most common value. Even a small amount of high-impact information raises that objective to high. A single high value determines the system's rating for that security objective.",
+  "f": [
+   "F062"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "34",
+  "q": "機密性が「低」と「中」の情報を1つのシステムで扱う。機密性の区分はどうなるか。理由も述べよ。",
+  "qEn": "A system holds information rated low and moderate for confidentiality. What is its confidentiality rating, and why?",
+  "a": "区分は「中」になる。システムの区分は、搭載する情報の区分のうち最も高い値を採るからである。",
+  "aEn": "Moderate, because the system categorization takes the highest value among the information types it holds.",
+  "e": "低の情報が大半でも結論は変わらない。区分は目的ごとに決めるため、完全性や可用性は別に同じ考え方で判断する。機密性、完全性、可用性の区分はそれぞれ異なりうる。",
+  "eEn": "The result stands even if most data are low. Each objective is rated separately, so integrity and availability are determined by the same rule. The ratings for confidentiality, integrity and availability may each differ.",
+  "f": [
+   "F062",
+   "F061"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "35",
+  "q": "小規模な組織が監査などの資源を確保するとき、自前のチーム以外にどのような選択肢があるか。",
+  "qEn": "What options besides an in-house team may a small organization use to obtain resources such as audit capability?",
+  "a": "本部、委託業者、巡回監査人の利用ができ、外部委託のほうが費用対効果が高い場合がある。",
+  "aEn": "Headquarters staff, contractors or traveling auditors; outsourcing may be more cost-effective than building a team.",
+  "e": "規模が小さいことは監査を省く理由にはならない。必要な能力をどう調達するかを、費用対効果で比べて決める。本部や巡回監査人の活用も選択肢になる。",
+  "eEn": "Small size is no reason to skip auditing. The question is how to obtain the needed capability, weighing cost-effectiveness. Using headquarters staff or traveling auditors is also an option.",
+  "f": [
+   "F063"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "36",
+  "q": "IT資源の管理で、情報セキュリティの人材について経営者のどのようなコミットメントを評価するか。",
+  "qEn": "In evaluating IT resource management, what management commitment regarding security personnel is assessed?",
+  "a": "情報セキュリティの責任に見合う能力と適性を持つ人材の採用、育成、定着への取組である。",
+  "aEn": "Commitment to recruiting, developing and retaining people whose competence and suitability match information security responsibilities.",
+  "e": "採用だけでは不十分で、育成と定着まで見る。人数が足りていても、責任に見合う能力がなければ統制は機能しない。経営者の継続的な取組が評価の対象である。",
+  "eEn": "Hiring alone is not enough; development and retention matter. Adequate headcount without matching competence does not make controls work. Management's ongoing commitment is what is being evaluated.",
+  "f": [
+   "F064"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "1",
+  "q": "プログラムとプロジェクトはどう違うか。それぞれが何を提供するかに触れて説明せよ。",
+  "qEn": "How does a program differ from a project? Refer to what each delivers.",
+  "a": "プログラムは相互に依存するプロジェクトをまとめて事業成果と価値を生み、プロジェクトは定めた期間と予算で特定の能力を提供する。",
+  "aEn": "A program groups interdependent projects to produce business outcomes and value; a project delivers a specific capability within a defined time and budget.",
+  "e": "個々のプロジェクトが予定どおり終わっても、事業成果が自動的に出るわけではない。成果と価値はプロジェクト群をまとめて捉えて評価する。",
+  "eEn": "Projects finishing on schedule do not automatically yield business outcomes. Outcomes and value are assessed across the interdependent set.",
+  "f": [
+   "F073"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "2",
+  "q": "プロジェクトに関わる監査人は、主にどのような点を確かめるか。",
+  "qEn": "What does an auditor involved in a project mainly verify?",
+  "a": "プロジェクトが組織の戦略目標を支えているか、費用・日程・品質の管理が保たれているかを確かめる。",
+  "aEn": "Whether the project supports the organization's strategic objectives and whether control over cost, schedule and quality is maintained.",
+  "e": "予算と納期だけを見ると、戦略に役立たないものを順調に作っていても気づけない。目的の整合と管理の状態の両方を見る。戦略との整合と日常の管理状態の両方を質問する。",
+  "eEn": "Watching only budget and deadline can miss a well-run project that serves no strategy. Both alignment and management discipline are examined. Ask about both strategic alignment and day-to-day management control.",
+  "f": [
+   "F074"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "3",
+  "q": "ある開発案件は日程も予算も計画どおりだが、戦略目標との関係が説明できない。監査人はどう評価するか。",
+  "qEn": "A development project is on schedule and budget, but its link to strategic objectives cannot be explained. How should the auditor assess this?",
+  "a": "問題として扱う。費用・日程の管理に加え、組織の戦略目標を支えているかを確かめる必要があるからである。",
+  "aEn": "Treat it as an issue, because besides cost and schedule control the auditor must verify that the project supports strategic objectives.",
+  "e": "進捗が良いことは価値があることを意味しない。目標との結び付きが示せなければ、投資の理由を事業計画書などで確認する。順調な進捗は目的の妥当性を裏付けない。",
+  "eEn": "Good progress does not mean value. If the link cannot be shown, review the justification for the investment, such as the business case. Smooth progress does not demonstrate that the objective is sound.",
+  "f": [
+   "F074",
+   "F073"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "4",
+  "q": "ビジネスケース（事業計画書）とはどのような文書か。果たす役割も含めて述べよ。",
+  "qEn": "What is a business case? Include its roles.",
+  "a": "投資の理由を文書化したもので、実行の判断を支え、ライフサイクルを通じた投資の管理の指針となる。",
+  "aEn": "Documented justification for an investment that supports the decision to proceed and guides management of the investment throughout its life cycle.",
+  "e": "承認を得るためだけの書類ではない。開始後も、当初の理由が保たれているかを判断する基準として使う。投資判断を継続して支える文書である。",
+  "eEn": "It is not merely paperwork to obtain approval. After launch it remains the reference for judging whether the original justification still holds. It is a document that continues to support investment decisions.",
+  "f": [
+   "F075"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "5",
+  "q": "プロジェクトの実現可能性は、どのような観点から検討し、調達についてどのような判断を行うか。",
+  "qEn": "From what perspectives is a project's feasibility considered, and what sourcing decision is made?",
+  "a": "収益の可能性、技術・開発の実現可能性、運用の管理可能性から検討し、外部から購入するか内製するかを決める。",
+  "aEn": "Potential return, technical and development feasibility, and operational manageability; then decide whether to buy externally or build internally.",
+  "e": "作れることと使い続けられることは別である。技術的に可能でも、運用で管理できなければ実現可能とは言い切れない。収益の可能性も含めて三つの観点がそろう必要がある。",
+  "eEn": "Being able to build is not the same as being able to run. A technically possible solution that cannot be managed in operation is not truly feasible. All three perspectives, including potential return, need to be satisfied.",
+  "f": [
+   "F076"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "6",
+  "q": "購入か内製かを、価格の比較だけで決めようとしている。何が足りないか。",
+  "qEn": "A team intends to decide between buying and building on price alone. What is missing?",
+  "a": "収益の可能性、技術・開発の実現可能性、運用の管理可能性の観点からの検討が足りない。",
+  "aEn": "Consideration of potential return, technical and development feasibility and operational manageability is missing.",
+  "e": "安い選択肢でも運用で扱えなければ投資の理由が成り立たない。判断の根拠はビジネスケースに残す。価格は判断材料の一部にすぎない。",
+  "eEn": "A cheaper option that cannot be operated undermines the justification. The basis for the decision should be recorded in the business case. Price is only one of the factors in the decision.",
+  "f": [
+   "F076",
+   "F075"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "7",
+  "q": "プロジェクトの開始前の段階が、リスクの専門家にとって重要とされるのはなぜか。",
+  "qEn": "Why is the pre-initiation stage important for risk professionals?",
+  "a": "想定外の事態や運用性、準拠性を問う最良の時点であり、早い指摘は後の開発の手戻りを減らすからである。",
+  "aEn": "It is the best time to ask about unexpected scenarios, operability and compliance, and early input reduces rework in later development.",
+  "e": "設計が固まった後の指摘は直す範囲が広くなる。問うのは妨害のためではなく、後の手直しを防ぐためである。早い段階の指摘ほど少ない費用で反映できる。",
+  "eEn": "Issues raised after design is fixed require broader changes. The questions are not obstruction but a way to prevent later rework. The earlier an issue is raised, the less it costs to address.",
+  "f": [
+   "F077"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "8",
+  "q": "開発者が「統制の検討はテストの段階で行えばよい」と述べた。監査人はどう助言するか。",
+  "qEn": "A developer says controls can be considered at the testing stage. What should the auditor advise?",
+  "a": "開始前や開発中の早い段階で検討すべきである。不足は早いほど安く直せ、後の手戻りも減る。",
+  "aEn": "Consider them early, before initiation and during development: deficiencies are cheaper to fix the earlier they are found, and rework is reduced.",
+  "e": "後の段階で追加すると費用対効果が下がる。テストは確認の場であり、統制を初めて考える場ではない。早い段階ほど直す負担は小さく済む。",
+  "eEn": "Adding controls late is less cost-effective. Testing is for verification, not for first thinking about controls. The earlier the stage, the smaller the burden of correction.",
+  "f": [
+   "F077",
+   "F081"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "9",
+  "q": "NISTのSSDF（SP 800-218）は、安全な開発の実践をどの4つの群に分けるか。",
+  "qEn": "Into what four groups does NIST's SSDF (SP 800-218) organize secure development practices?",
+  "a": "組織の準備、ソフトウェアの保護、安全なソフトウェアの作成、脆弱性への対応の4群である。",
+  "aEn": "Prepare the organization, protect the software, produce well-secured software, and respond to vulnerabilities.",
+  "e": "コードを書く場面だけが対象ではない。作る前の組織の準備と、作った後の脆弱性への対応まで含む。4群を一体で実践することが求められる。",
+  "eEn": "It is not limited to writing code; it spans preparing the organization beforehand and responding to vulnerabilities afterwards. The four groups are expected to be practiced as an integrated whole.",
+  "f": [
+   "F078"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "10",
+  "q": "安全な開発の実践を、各SDLCモデルに追加する必要があるのはなぜか。",
+  "qEn": "Why must secure development practices be added to each SDLC model?",
+  "a": "多くのSDLCモデルは、ソフトウェアセキュリティについて詳しくは扱っていないからである。",
+  "aEn": "Because many SDLC models do not address software security in detail.",
+  "e": "モデルに従っていることだけでは安全性を保証できない。開発手法の種類を問わず、実践を組み込んでいるかを確かめる。追加する実践は開発の各段階に組み込む必要がある。",
+  "eEn": "Following a model alone does not ensure security. Whatever the development method, check that secure practices are built into it. The added practices need to be built into each stage of development.",
+  "f": [
+   "F079"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "11",
+  "q": "セキュリティ状態を確認済みのモジュールを再利用すると、どのような利点があるか。特に重要な領域も挙げよ。",
+  "qEn": "What are the benefits of reusing modules whose security posture has been checked, and where is this especially important?",
+  "a": "費用を下げ、新たな脆弱性を持ち込む可能性を減らせる。暗号などのセキュリティ機能で特に重要である。",
+  "aEn": "It lowers cost and reduces the chance of introducing new vulnerabilities, which matters especially for security functions such as cryptography.",
+  "e": "条件はセキュリティ状態が確認済みであることである。出所が不明な部品の流用は同じ利点をもたらさない。再利用の前に確認の記録を調べる。",
+  "eEn": "The condition is that the security posture has been checked. Reusing components of unknown quality does not bring the same benefit. Review the verification records before reusing a component.",
+  "f": [
+   "F080"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "12",
+  "q": "開発チームが暗号化の機能を独自に作ろうとしている。監査人はどのような選択肢の検討を促すか。",
+  "qEn": "A team plans to write its own encryption function. What alternative should the auditor encourage them to consider?",
+  "a": "可能な場合は、セキュリティ状態を確認済みの既存のモジュールやサービスを再利用することである。",
+  "aEn": "Where possible, reusing an existing module or service whose security posture has been verified.",
+  "e": "自作は新たな脆弱性を持ち込みやすく、費用もかさむ。再利用の場合も、状態が確認済みであることを確かめる。独自に実装する前に既存の部品を検討する。",
+  "eEn": "Home-grown code tends to introduce new vulnerabilities and costs more. When reusing, confirm the posture really has been checked. Consider existing components before building your own.",
+  "f": [
+   "F080"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "13",
+  "q": "開発中に監査人が統制の構築や改善を助言する利点を、費用の面から説明せよ。",
+  "qEn": "Explain, in cost terms, the benefit of auditors advising on controls during development.",
+  "a": "不足は早く直すほど安く済むため、導入時になって後から統制を追加するより費用対効果が高い。",
+  "aEn": "Deficiencies are cheaper to remedy the earlier they are found, so it is more cost-effective than adding controls at implementation.",
+  "e": "助言の目的は早期の改善である。監査人が自ら統制を実装すると経営の役割に踏み込むため、助言の立場を保つ。実装の責任は開発側にとどまる。",
+  "eEn": "The aim of the advice is early improvement. The auditor keeps an advisory stance, since implementing controls would step into management's role. Responsibility for implementation remains with the development side.",
+  "f": [
+   "F081"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "14",
+  "q": "データ入力に関する管理目標には、どのような内容のものが含まれるかを述べよ。",
+  "qEn": "What do control objectives for data input include?",
+  "a": "入力前の準備と承認、処理前に誤った値を検出する入力ルール、入力誤りの適時の調査と解決である。",
+  "aEn": "Preparation and authorization before input, input rules that detect erroneous values before processing, and timely investigation and resolution of input errors.",
+  "e": "誤りを検出するだけでは終わらず、調査と解決まで含む。検出した誤りを放置すると管理目標は達成されない。準備と承認から誤りの解決までが一続きの目標である。",
+  "eEn": "Detection is not the end; investigation and resolution are included. Leaving detected errors unaddressed fails the objective. Everything from preparation and authorization to error resolution forms one continuous objective.",
+  "f": [
+   "F082"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "15",
+  "q": "誤った値が処理に流れ込むのを防ぐには、どの時点で何を働かせるべきか。",
+  "qEn": "To keep erroneous values out of processing, what should operate and at what point?",
+  "a": "処理を始める前の時点で、入力ルールや編集統制によって誤りを検出し、利用者が直せるようにする。",
+  "aEn": "Input rules and edit controls should detect errors before processing so that users can correct them.",
+  "e": "処理後の帳票で見つけると、誤りがすでに後続へ広がっていることがある。入力の時点で止めるほうが手戻りが小さい。誤りは発生源に近い時点で直すのがよい。",
+  "eEn": "Errors found in post-processing reports may already have spread. Catching them at input minimizes rework. Errors are best corrected as close to their source as possible.",
+  "f": [
+   "F082",
+   "F083"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "16",
+  "q": "入力の場面で使う編集統制とチェックディジットは、それぞれ何をするものか。",
+  "qEn": "What do edit controls and check digits each do?",
+  "a": "編集統制は処理前に入力誤りを検出して直せるようにし、チェックディジットは転置や転記の誤りを検出する。",
+  "aEn": "Edit controls detect input errors before processing so users can fix them; check digits, computed from the data, detect transposition and transcription errors.",
+  "e": "チェックディジットはデータから計算して付加する値である。桁の入れ替えや写し間違いには有効だが、入力内容の承認の有無は確かめられない。",
+  "eEn": "A check digit is computed from the data and appended. It catches swapped or miscopied characters but says nothing about whether the entry was authorized.",
+  "f": [
+   "F083"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "17",
+  "q": "口座番号の2桁を入れ替えて入力する誤りを防ぎたい。どのような統制が適しているか。",
+  "qEn": "Which control suits preventing errors where two digits of an account number are swapped during entry?",
+  "a": "チェックディジットである。データから計算した値を付加し、転置や転記の誤りを検出する。",
+  "aEn": "A check digit: a value calculated from the data and appended, which detects transposition and transcription errors.",
+  "e": "件数や合計の照合では、番号の中の入れ替えに気づきにくい。誤りの型に合った統制を選ぶ。番号やコードのように桁の並びが意味を持つ項目で役立つ。",
+  "eEn": "Record counts or amount totals are unlikely to reveal digits swapped within a number. Choose the control that matches the error type. It is useful for items such as numbers or codes, where the sequence of digits matters.",
+  "f": [
+   "F083"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "18",
+  "q": "システムインターフェースの設計では、情報の交換について何を合理的に保証する必要があるか。",
+  "qEn": "In designing system interfaces, what must be reasonably assured about information exchange?",
+  "a": "交換の網羅性、正確性、正当性を合理的に保証し、エラーは適時に特定して調査・解決する。",
+  "aEn": "The completeness, accuracy and validity of the exchange, with errors identified, investigated and resolved in a timely manner.",
+  "e": "送れたことだけでは不十分である。漏れなく、正しく、正当なデータであるかと、エラーの処理までを設計に含める。受け手側で照合して初めて網羅性を確かめられる。",
+  "eEn": "Successful transmission is not enough. The design covers whether data are complete, accurate and valid and how errors are handled. Completeness can be confirmed only by reconciling on the receiving side.",
+  "f": [
+   "F084"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "19",
+  "q": "単体テストとシステムテストは、それぞれ確かめる対象がどのように違うか。",
+  "qEn": "How do unit testing and system testing differ in what they verify?",
+  "a": "単体テストは個々のプログラムやモジュールの論理を、システムテストは統合した完全なシステムが要件を満たすかを確かめる。",
+  "aEn": "Unit testing checks the logic of individual programs or modules; system testing checks whether the integrated, complete system meets specified requirements.",
+  "e": "部品がそれぞれ正しくても、つなげると要件を満たさないことがある。単体テストの合格はシステムテストの代わりにならない。統合した状態のテストが別に必要である。",
+  "eEn": "Correct parts may still fail requirements once connected, so passing unit tests does not replace system testing. Testing of the integrated system is needed separately.",
+  "f": [
+   "F085"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "20",
+  "q": "ユーザー受入テストは誰が実施し、その結果として何を記録すべきか。",
+  "qEn": "Who performs user acceptance testing, and what is recorded?",
+  "a": "プロジェクトや運用の代表ではなく、実際の利用者が実施し、権限を持つ者の承認を記録する。",
+  "aEn": "Actual users, not project or operational representatives, perform it, and authorized sign-off is recorded.",
+  "e": "開発側が代わりに実施すると、現場の使い方に合うかを確かめられない。承認の記録がなければ受け入れた事実を示せない。利用者自身の確認と承認が受入の根拠になる。",
+  "eEn": "If the development side tests instead, fitness for real use goes unverified. Without recorded sign-off, acceptance cannot be demonstrated. Verification and sign-off by the users themselves form the basis of acceptance.",
+  "f": [
+   "F086"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "21",
+  "q": "システムテストに合格したので、プロジェクト担当者が受入テストを代行すると提案した。どう判断するか。",
+  "qEn": "Because system testing passed, project staff propose performing acceptance testing themselves. How do you judge this?",
+  "a": "認めない。受入テストは実際の利用者が行い、権限を持つ者による承認を記録する必要がある。",
+  "aEn": "Reject it: acceptance testing must be performed by actual users, with authorized sign-off recorded.",
+  "e": "システムテストは要件を満たすかの確認で、受入の判断とは別である。担当者の代行では利用者の受入の証拠にならない。担当者は利用者の受入を支援する立場にとどまる。",
+  "eEn": "System testing checks requirements, which is separate from user acceptance. Testing by project staff is no evidence that users accept the system. Project staff remain in the role of supporting user acceptance.",
+  "f": [
+   "F086",
+   "F085"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "22",
+  "q": "テスト結果と不合格への対応について、何を確かめ、誰の承認を受けるか。",
+  "qEn": "What must be verified about test results and remediation of failures, and whose approval is needed?",
+  "a": "結果が完全で正確であることを確かめ、不合格への対応計画は事業部門と運用部門の承認を受ける。",
+  "aEn": "Results must be verified as complete and accurate, and the plan for failed tests approved by the business and operations.",
+  "e": "開発部門の判断だけで不具合を先送りすると、影響を受ける側が知らないまま稼働する。事業と運用の双方の承認が要る。承認の記録は後の問題解決の根拠にもなる。",
+  "eEn": "If development alone defers defects, those affected may go live unaware. Both business and operations must approve. Approval records also provide a basis for resolving problems later.",
+  "f": [
+   "F087"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "23",
+  "q": "変更とリリースの審査で、切り戻し（バックアウト）計画について何を行うか。",
+  "qEn": "In change and release review, what is done regarding the back-out plan?",
+  "a": "変更の審査とあわせて切り戻し計画の検証も行い、問題が起きた場合に元へ戻せるかを事前に確かめる。",
+  "aEn": "The back-out plan is also validated, to confirm in advance that reverting is possible if problems occur.",
+  "e": "計画があるという記載だけでは、実際に戻せるとは限らない。変更内容の審査と合わせて検証しておく。検証は稼働の前に済ませておく必要がある。",
+  "eEn": "A written plan does not guarantee that reversal works. It is validated alongside review of the change itself. Validation needs to be completed before go-live.",
+  "f": [
+   "F088"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "24",
+  "q": "システムのリリースの日程を決めるときには、どのような配慮が必要になるか。",
+  "qEn": "What considerations are needed when scheduling a release?",
+  "a": "関係者全員と日程を合意し、問題が起きても対応できるだけの開発と運用の要員を確保する。",
+  "aEn": "Agree the date with all stakeholders and ensure enough development and operations staff are available to handle problems.",
+  "e": "開発側の都合だけで日程を決めると、不具合が出ても対応者がいないことがある。合意と要員の両方を確認する。要員の確保は問題への対応力そのものである。",
+  "eEn": "A date set only for development's convenience may leave nobody to respond to defects. Both agreement and staffing are confirmed. Securing staff is what gives the ability to respond to problems.",
+  "f": [
+   "F089"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "1",
+  "q": "NISTが挙げているクラウドコンピューティングの本質的な特徴を5つすべて述べよ。",
+  "qEn": "State the five essential characteristics of cloud computing identified by NIST.",
+  "a": "オンデマンドのセルフサービス、幅広いネットワークアクセス、リソースの共用、迅速な伸縮性、計測されるサービスである。",
+  "aEn": "On-demand self-service, broad network access, resource pooling, rapid elasticity and measured service.",
+  "e": "サービスモデル（IaaSやSaaSなど）や配置モデル（プライベートなど）とは別の分類である。特徴を問われたときに両者を混ぜて答えないようにする。",
+  "eEn": "These are distinct from service models such as IaaS or SaaS and deployment models such as private cloud. Do not mix them when asked about characteristics.",
+  "f": [
+   "F097"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "2",
+  "q": "利用者が担当者を介さず必要な時に資源を確保でき、使った量が測られる。これはクラウドのどの特徴に当たるか。",
+  "qEn": "Users obtain resources when needed without going through staff, and usage is metered. Which cloud characteristics are these?",
+  "a": "オンデマンドのセルフサービスと、計測されるサービスの2つの特徴に当たると判断できる。",
+  "aEn": "On-demand self-service and measured service.",
+  "e": "資源の共用は複数の利用者で資源を分け合うこと、迅速な伸縮性は需要に応じて素早く増減できることで、状況の説明とは区別する。",
+  "eEn": "Resource pooling means sharing resources among users, and rapid elasticity means scaling quickly with demand; neither matches this description.",
+  "f": [
+   "F097"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "3",
+  "q": "システムレベルの統制は、多くの場合どの部分に対応して適用されるか。",
+  "qEn": "To which parts are system-level controls usually applied?",
+  "a": "すべての情報システムに内在する、インフラやプラットフォームなどの下位の層に対応して適用される。",
+  "aEn": "To lower layers inherent in all information systems, such as infrastructure and platform.",
+  "e": "個々の業務機能に固有の統制とは適用の位置が違う。下位の層の統制は多くのシステムに関わるため、監査ではその影響の広さを考える。",
+  "eEn": "They sit at a different place from controls specific to a business function. Because lower-layer controls affect many systems, auditors consider their broad reach.",
+  "f": [
+   "F098"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "4",
+  "q": "IT資産管理（ITAM）の仕組みは、何を結び付けることでどのような効果をもたらすか。",
+  "qEn": "What does an IT asset management (ITAM) system link, and what effect does this have?",
+  "a": "物理資産と仮想資産を結び付けて利用の全体像を示し、可視性を高めて利用効率とセキュリティを改善する。",
+  "aEn": "It links physical and virtual assets to show what is used where and how, improving visibility, resource use and security.",
+  "e": "所在の分からない資産は守ることも効率化することも難しい。物理機器だけを管理して仮想資産を外すと、全体像に穴が生じる。仮想資産も台帳の対象に含めることが必要である。",
+  "eEn": "Assets nobody can locate are hard to protect or optimize. Managing only physical equipment and omitting virtual assets leaves gaps in the picture. Virtual assets must also be included in the asset register.",
+  "f": [
+   "F099"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "5",
+  "q": "監査で機器の台帳を確認したところ、仮想サーバーが一件も載っていなかった。何が問題か。",
+  "qEn": "An audit finds no virtual servers in the equipment register. Why is this a problem?",
+  "a": "物理と仮想の資産が結び付かず全体像が欠ける。構成要素の目録を作成して維持する目標も満たさないおそれがある。",
+  "aEn": "Physical and virtual assets are not connected, so the picture is incomplete, and the objective of maintaining a component inventory may not be met.",
+  "e": "目録は作るだけでなく維持が求められる。載っていない資産は、利用状況の把握やセキュリティの改善の対象から漏れる。実物と台帳の突合せで網羅性を確かめる。",
+  "eEn": "An inventory must be maintained, not just created. Unlisted assets fall outside usage monitoring and security improvement. Completeness is checked by reconciling physical items with the inventory.",
+  "f": [
+   "F099",
+   "F100"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "6",
+  "q": "構成管理の管理目標には、情報システムの構成要素について何をすることが含まれるか。",
+  "qEn": "What do configuration management control objectives include regarding information system components?",
+  "a": "情報システムの構成要素の目録を作成し、さらにそれを継続して維持することが含まれる。",
+  "aEn": "Developing and maintaining an inventory of information system components.",
+  "e": "一度作った目録は、機器の追加や廃棄で現状と合わなくなる。監査では作成の有無だけでなく、最新に保たれているかを確かめる。追加や廃棄のたびに目録を更新する手順が要る。",
+  "eEn": "A one-time inventory drifts from reality as equipment is added or retired. The auditor checks that it is kept current, not just that it exists. A procedure is needed to update the inventory with every addition or disposal.",
+  "f": [
+   "F100"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "7",
+  "q": "SP 800-88 Rev.1のClear、Purge、Destroyは、復元を防ぐ強さの点でどう違うか。",
+  "qEn": "How do Clear, Purge and Destroy in SP 800-88 Rev.1 differ in the strength of protection against recovery?",
+  "a": "Clearは単純な非侵襲の復元を防ぎ、Purgeは研究室技術でも復元を不可能にし、Destroyはさらに媒体の再使用もできなくする。",
+  "aEn": "Clear protects against simple non-invasive recovery; Purge makes recovery infeasible even with laboratory techniques; Destroy also leaves the media unusable.",
+  "e": "右に行くほど強い。Clearは読み書きコマンドなど論理的な手法を使う。媒体を再利用するか、どれほどの復元の脅威を想定するかで選ぶ。",
+  "eEn": "Strength increases in that order. Clear uses logical techniques such as read/write commands. Choose according to reuse needs and the recovery threat expected.",
+  "f": [
+   "F101"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "8",
+  "q": "機微な情報を含む媒体を外部に渡すにあたり、研究室の高度な技術でも復元できないようにしたいが再使用はしたい。どの方法を選ぶか。",
+  "qEn": "Media holding sensitive data will be handed over. Recovery must be infeasible even in a laboratory, yet the media should be reusable. Which method?",
+  "a": "Purgeを選ぶ。最先端の研究室技術でも復元を不可能にしつつ、Destroyと違い媒体の再使用を前提にできる。",
+  "aEn": "Purge: it makes recovery infeasible even with state-of-the-art laboratory techniques while, unlike Destroy, not rendering the media unusable.",
+  "e": "Clearは単純な復元を防ぐ水準にとどまり、研究室技術への備えが足りない。Destroyは再使用できなくなるため条件に合わない。",
+  "eEn": "Clear only addresses simple recovery and falls short against laboratory techniques. Destroy fails the reuse requirement.",
+  "f": [
+   "F101"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "9",
+  "q": "業務アプリケーションの出力に関する管理目標は、どのようなものか。",
+  "qEn": "What are the control objectives concerning business application output?",
+  "a": "出力する前に承認を受けることと、出力データの誤りを適時に特定して調査・解決することである。",
+  "aEn": "Output is approved before release, and errors in output data are identified, investigated and resolved in a timely manner.",
+  "e": "処理が正しくても、出力が無断で出たり誤りが放置されたりすれば目的は果たせない。出力の段階にも統制が必要である。出力前の承認と誤りの解決は別々に確かめる。",
+  "eEn": "Even correct processing fails its purpose if output is released without approval or errors go unaddressed. Controls are needed at the output stage too. Approval before output release and resolution of errors are verified separately.",
+  "f": [
+   "F102"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "10",
+  "q": "出力帳票の誤りが翌月になって利用部門から指摘された。どの管理目標が働いていないと考えるか。",
+  "qEn": "A user department reports an error in an output report a month later. Which control objective is not working?",
+  "a": "出力データの誤りを適時に特定し、調査して解決するという出力の管理目標が働いていない。",
+  "aEn": "The output objective that errors in output data be identified, investigated and resolved in a timely manner.",
+  "e": "見つかった誤りを直すだけでは不十分である。なぜ適時に特定できなかったかと、出力前の承認が行われたかも確かめる。発見が遅れた原因も調べる必要がある。",
+  "eEn": "Fixing the error is not enough. Ask why it was not identified in time and whether approval before release took place. The reason for the late detection also needs to be investigated.",
+  "f": [
+   "F102"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "11",
+  "q": "データ処理で発生した誤りについて、管理目標は何を求めているか。",
+  "qEn": "What does the control objective require for errors arising in data processing?",
+  "a": "誤りを適時に特定し、適時に調査して、解決まで行うことが管理目標として求められている。",
+  "aEn": "Processing errors must be identified in a timely manner and investigated and resolved in a timely manner.",
+  "e": "特定と解決の両方に適時性がかかる。誤りの一覧を出すだけで誰も追わない状態では、目標は満たされない。両方の遅れの有無を監査で確かめる。",
+  "eEn": "Timeliness applies to both identification and resolution. An error list nobody follows up does not meet the objective. The audit checks for delays in both identification and resolution.",
+  "f": [
+   "F103"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "12",
+  "q": "同じ処理の誤りが繰り返し発生している。都度の修正に加えて、何をするとよいか。",
+  "qEn": "The same processing error keeps recurring. What should be done beyond correcting each instance?",
+  "a": "不備の原因を判断するための根本原因の分析を行い、その結果に基づく是正措置を勧告する。",
+  "aEn": "Perform root cause analysis of the deficiency and base the corrective action recommendation on it.",
+  "e": "表面の誤りを直すだけでは再発する。根本原因を特定すると、勧告の質が高まる。件数の多い誤りほど分析の価値があり、再発の防止につながるかを確認する。",
+  "eEn": "Fixing only the visible error invites recurrence. Identifying the root cause improves the quality of recommendations. The more frequent the error, the more valuable the analysis; confirm that it leads to prevention of recurrence.",
+  "f": [
+   "F103",
+   "F113"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "13",
+  "q": "システムインターフェースの運用管理では、どのようなことを整える必要があるか。",
+  "qEn": "What needs to be put in place to manage the operation of system interfaces?",
+  "a": "適切な要員への役割と責任の割当て、管理の方針と手続の整備、データへのアクセスと変更の統制である。",
+  "aEn": "Assigning roles and responsibilities to appropriate staff, establishing management policies and procedures, and controlling access to and changes of data.",
+  "e": "接続して動けば終わりではない。担当が決まっていないインターフェースは、障害や不正な変更に気づく人がいなくなる。役割と責任の割当ての有無を最初に確かめる。",
+  "eEn": "Connecting systems is not the end. An interface without an owner has nobody to notice failures or unauthorized changes. First confirm whether roles and responsibilities have been assigned.",
+  "f": [
+   "F104"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "14",
+  "q": "データ転送の監査証跡には、どのような項目を記録しておく必要があるか。",
+  "qEn": "What items should the audit trail of a data transfer record?",
+  "a": "送信者、送信時刻、受信時刻、データの構造、伝送媒体、受信者という各項目を記録する。",
+  "aEn": "Sender, time sent, time received, data structure, transmission medium and recipient.",
+  "e": "送る側の記録だけでは届いたかを示せない。送信と受信の両方の時刻と相手があることで、後から転送を追跡できる。両端の記録がそろって初めて転送を再現できる。",
+  "eEn": "Sending records alone do not show arrival. Having times and parties for both ends makes the transfer traceable afterwards. A transfer can be reconstructed only when records exist for both ends.",
+  "f": [
+   "F105"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "15",
+  "q": "ある転送の記録に送信者と送信時刻しか残っていない。監査上、何が確かめられないか。",
+  "qEn": "A transfer log holds only the sender and time sent. What cannot be verified in an audit?",
+  "a": "いつ誰が受け取ったか、どのような構造のデータをどの媒体で送ったかが確かめられない。",
+  "aEn": "When and by whom it was received, and what data structure was sent over which medium.",
+  "e": "受信時刻と受信者がなければ、到達も宛先の正しさも示せない。証跡の項目は転送の全体を再現できるように定める。監査では欠けた項目の追加を勧告することになる。",
+  "eEn": "Without receipt time and recipient, neither arrival nor correct destination can be shown. Trail fields should allow the whole transfer to be reconstructed. The auditor would recommend adding the missing fields.",
+  "f": [
+   "F105"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "16",
+  "q": "臨時の転送を含むデータ転送は、どのように管理することが望ましいか。",
+  "qEn": "How should data transfers, including ad hoc ones, preferably be managed?",
+  "a": "集中管理する仕組みですべて追跡・管理し、定期的な転送はスケジュールを自動化することが望ましい。",
+  "aEn": "All transfers should be tracked and managed through a centralized mechanism, with recurring transfers automatically scheduled.",
+  "e": "臨時の転送を対象外にすると、管理の外で機微なデータが動く。自動スケジュール化は定期転送のリスクを大きく下げる。追跡の漏れと手作業の両方をなくすことがねらいである。",
+  "eEn": "Excluding ad hoc transfers lets sensitive data move outside control. Automating recurring schedules substantially reduces transfer risk. The aim is to eliminate both gaps in tracking and manual handling.",
+  "f": [
+   "F106"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "17",
+  "q": "毎月の定型の転送を担当者が手作業で実行している。どのような改善を勧告するか。",
+  "qEn": "Staff manually run a monthly routine transfer. What improvement would you recommend?",
+  "a": "集中管理する仕組みに載せて追跡の対象とし、定期転送として自動でスケジュールすることを勧告する。",
+  "aEn": "Bring it under the centralized mechanism and schedule it automatically as a recurring transfer.",
+  "e": "手作業は実行忘れや誤った操作が起こりうる。自動化と集中管理により、実施状況を追跡できるようになる。勧告の根拠は転送リスクの低減にある。",
+  "eEn": "Manual runs can be forgotten or mishandled. Automation and central management make execution traceable. The basis for the recommendation is the reduction of transfer risk.",
+  "f": [
+   "F106"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "18",
+  "q": "シャドーITのアカウント管理では、退職者についてどのようなリスクがあるか。理由も述べよ。",
+  "qEn": "What risk does shadow IT account management pose regarding departed employees, and why?",
+  "a": "シングルサインオンでなくローカルアカウントを使うことが多く、退職時にアクセスが取り消されないおそれがある。",
+  "aEn": "Shadow IT often uses local accounts rather than single sign-on, so access may not be revoked when people leave.",
+  "e": "中央の認証を止めてもローカルアカウントは残る。監査では、公式の認証の外にあるサービスとアカウントを洗い出す。見つけたアカウントは在籍者の一覧と突き合わせる。",
+  "eEn": "Disabling central authentication leaves local accounts alive. Auditors identify services and accounts outside official authentication. Accounts found are reconciled against the list of current staff.",
+  "f": [
+   "F107"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "19",
+  "q": "シャドーITは、事前審査と非機能面の統制の点でどのような問題を持つか。",
+  "qEn": "What problems does shadow IT pose with respect to prior vetting and non-functional controls?",
+  "a": "第三者リスク管理などの事前審査を迂回し、バックアップ、暗号化、監査ログなどの必要な統制を欠くことが多い。",
+  "aEn": "It bypasses vetting such as third-party risk management and often lacks necessary controls such as backup, encryption and audit logs.",
+  "e": "復旧目標や保持規則も定められないことが多い。業務の機能が動いていても、守るための仕組みがない点が問題である。個々の統制の有無を一つずつ確かめる必要がある。",
+  "eEn": "Recovery objectives and retention rules are often missing too. The functions may work while the protective arrangements are absent. The presence of each individual control needs to be checked one by one.",
+  "f": [
+   "F108"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "20",
+  "q": "部門が独自に契約したクラウドサービスに業務データを置いている。監査人はまず何を確かめるか。",
+  "qEn": "A department stores business data in a cloud service it contracted itself. What should the auditor check first?",
+  "a": "第三者リスク管理などの事前審査を受けたか、バックアップや暗号化、監査ログなどの統制があるかを確かめる。",
+  "aEn": "Whether it passed vetting such as third-party risk management, and whether controls such as backup, encryption and audit logs are in place.",
+  "e": "便利に使えていることは安全の根拠にならない。復旧目標や保持規則が満たされるかも確認の対象になる。まず審査と統制の有無という事実を確かめる。",
+  "eEn": "Convenient operation is no proof of safety. Whether recovery objectives and retention rules are met is also checked. First establish the facts: whether it was vetted and whether controls exist.",
+  "f": [
+   "F108"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "21",
+  "q": "シャドーITへの対策として、利用をただ禁止する以外に何が有効か。",
+  "qEn": "Besides simply banning it, what is an effective response to shadow IT?",
+  "a": "費用、使いやすさ、提供時間などの原因を特定し、承認済みの手続を速く簡単にすることである。",
+  "aEn": "Identify causes such as cost, usability and delivery time, and make the approved process faster and easier.",
+  "e": "原因が残れば、禁止しても別の形で使われる。利用者が公式の手段を選びたくなる状態をつくるのが対策の要点である。費用が原因か提供時間が原因かで打ち手は変わる。",
+  "eEn": "If causes remain, bans merely push use elsewhere. The point is to make the official route the one users prefer. The remedy differs depending on whether the cause is cost or delivery time.",
+  "f": [
+   "F109"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "22",
+  "q": "UPSとはどのような目的の装置か。監査人が確認すべき点も併せて述べよ。",
+  "qEn": "What is a UPS for, and what should the auditor check?",
+  "a": "主電源が失われて代替電源が起動するまでの一時的な電力を確保する装置で、直近のテスト結果を確認する。",
+  "aEn": "It supplies temporary power from loss of primary power until alternate power starts; the auditor checks the latest test results.",
+  "e": "UPSは長時間の停電をしのぐ代替電源そのものではなく、つなぎの役割である。設置されているだけでは、必要なときに働く証拠にならない。",
+  "eEn": "A UPS is a bridge, not the long-term alternate supply. Its mere presence is no evidence it will work when needed.",
+  "f": [
+   "F110"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "23",
+  "q": "UPSが設置されていることを目視で確認した。これで停電時に機能すると結論してよいか。",
+  "qEn": "You have visually confirmed a UPS is installed. Can you conclude it will work during a power failure?",
+  "a": "よくない。目視はその時点の存在を示すだけで、直近のテスト結果を確認して機能を裏付ける必要がある。",
+  "aEn": "No. Sighting shows only that it exists now; the latest test results must be reviewed to support that it functions.",
+  "e": "観察は他の時点の運用の証拠にならない。主電源喪失から代替電源の起動までをつなげるかは、テストの記録で確かめる。テストの実施日が古くないかにも注意する。",
+  "eEn": "Observation is not evidence of operation at other times. Test records show whether it can bridge until alternate power starts. Also note whether the date of the last test is out of date.",
+  "f": [
+   "F110",
+   "F030"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "24",
+  "q": "システムの開発時に容量管理の観点で行う確認には、何が含まれるか。",
+  "qEn": "From a capacity management viewpoint, what is included among checks during development?",
+  "a": "容量管理のためのインフラテストが含まれ、開発の段階で基盤の能力を確かめておくことになる。",
+  "aEn": "Infrastructure testing for capacity management.",
+  "e": "稼働後に容量不足が分かると可用性に響く。機能が正しく動くテストだけでは、必要な処理量に耐えるかは分からない。基盤の能力は開発の段階で確かめておく。",
+  "eEn": "Discovering a capacity shortfall after go-live affects availability. Functional tests alone do not show whether the required load can be handled. Infrastructure capability is confirmed during the development stage.",
+  "f": [
+   "F111"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "25",
+  "q": "機能面のテストはすべて合格したが、容量の確認はしていない。何を追加するよう助言するか。",
+  "qEn": "All functional tests passed but capacity has not been checked. What would you advise adding?",
+  "a": "容量管理のためのインフラテストを追加し、基盤が必要な能力を持つかを確かめるよう助言する。",
+  "aEn": "Add infrastructure testing for capacity management to confirm the platform can meet the required demand.",
+  "e": "単体テストやシステムテストの合格は、主に要件どおりの動作を示す。可用性の確保には容量の観点の確認も必要である。機能の正しさと処理能力は別の観点である。",
+  "eEn": "Passing unit and system tests mainly shows correct behavior. Ensuring availability also requires a capacity check. Functional correctness and processing capacity are separate perspectives.",
+  "f": [
+   "F111",
+   "F085"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "26",
+  "q": "ISACA用語集でいうITの「問題」とは何か。インシデントとの関係を述べよ。",
+  "qEn": "In the ISACA Glossary, what is a \"problem\" in IT? Describe its relationship to incidents.",
+  "a": "1つ以上のインシデントの、まだ分かっていない根本原因を指し、インシデントとは区別される。",
+  "aEn": "The unknown underlying root cause of one or more incidents, distinct from the incidents themselves.",
+  "e": "インシデントは起きた事象、問題はその背後の原因である。複数のインシデントが1つの問題から生じることがある。インシデントの復旧だけでは問題は解消しない。",
+  "eEn": "An incident is the event; the problem is the cause behind it. Several incidents may stem from one problem. Restoring service after an incident does not by itself resolve the problem.",
+  "f": [
+   "F112"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "27",
+  "q": "障害対応でサービスは復旧したが、原因は分かっていない。ISACAの用語では何が残っているか。",
+  "qEn": "Service has been restored after a failure, but the cause is unknown. In ISACA terms, what remains?",
+  "a": "まだ分かっていない根本原因、すなわち「問題」が残っており、インシデントの解消とは別に扱う。",
+  "aEn": "A problem, that is, the as-yet unknown root cause, which is handled separately from resolving the incident.",
+  "e": "サービスが戻ったことは原因がなくなったことを意味しない。原因を放置すると、同じインシデントが繰り返されるおそれがある。復旧後は原因の調査を続ける必要がある。",
+  "eEn": "Restored service does not mean the cause is gone. Leaving it unaddressed risks the same incident recurring. Investigation of the cause must continue after recovery.",
+  "f": [
+   "F112"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "28",
+  "q": "不備の原因を判断する際に根本原因分析を行うと、どのような効果があるか。",
+  "qEn": "What is the benefit of performing root cause analysis when determining the cause of a deficiency?",
+  "a": "表面の現象ではなく原因に対処できるため、是正措置の勧告の質が高まるという効果がある。",
+  "aEn": "It improves the quality of corrective action recommendations, because they can address the cause rather than the symptom.",
+  "e": "原因を取り違えた勧告は、実行しても不備が再発する。指摘事項では規準と状況の差がなぜ生じたかを掘り下げる。原因の分析がなければ勧告は対症療法にとどまる。",
+  "eEn": "A recommendation aimed at the wrong cause leaves the deficiency to recur. In a finding, dig into why the gap between criteria and condition arose. Without root cause analysis, a recommendation only treats the symptoms.",
+  "f": [
+   "F113"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "29",
+  "q": "構成変更管理とはどのようなプロセスか。扱う活動と対象を述べよ。",
+  "qEn": "What is configuration change control? Describe the activities and changes it covers.",
+  "a": "変更を体系的に提案、正当化、実装、テスト・評価、レビュー、処分する文書化されたプロセスで、緊急や予定外の変更も含む。",
+  "aEn": "A documented process for systematically proposing, justifying, implementing, testing, reviewing and disposing of changes, including urgent and unscheduled ones.",
+  "e": "計画的な変更だけが対象ではない。緊急だからと管理の外に置くと、無許可の変更と区別できなくなる。処分に至るまでの全活動が文書化の対象である。",
+  "eEn": "It is not limited to planned changes. Leaving urgent changes outside control makes them indistinguishable from unauthorized ones. All activities up to disposition are subject to documentation.",
+  "f": [
+   "F114"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "30",
+  "q": "セキュリティ影響分析とは何か。誰が行い、どこに組み込むかも述べよ。",
+  "qEn": "What is a security impact analysis? Say who performs it and where it belongs.",
+  "a": "変更がセキュリティ態勢に与える影響の程度を資格ある要員が判断する分析で、構成変更管理に組み込む。",
+  "aEn": "An analysis by qualified staff of the extent to which changes affect the system's security posture, built into configuration change control.",
+  "e": "機能が動くかのテストとは目的が違う。機能上問題のない変更でも、セキュリティを弱めることがあるため、実装の判断に反映する。",
+  "eEn": "Its purpose differs from functional testing. A change that works correctly may still weaken security, so the result informs the decision to implement.",
+  "f": [
+   "F115"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "31",
+  "q": "構成管理委員会（CCB）はどのような集まりで、何に責任を持つか。",
+  "qEn": "What is a configuration control board (CCB), and what is it responsible for?",
+  "a": "有資格者の集まりで、開発と運用のライフサイクルを通じて変更を管理し、承認する責任を持つ。",
+  "aEn": "A group of qualified people responsible for controlling and approving changes throughout the development and operational life cycle.",
+  "e": "開発段階だけの組織ではなく、運用に入った後の変更も扱う。変更を実装する担当者一人の判断で承認を代えることはできない。委員会として管理し承認する点が特徴である。",
+  "eEn": "It does not act only during development; it also covers changes in operation. A single implementer's judgment cannot substitute for its approval. Its distinguishing feature is that changes are controlled and approved by it as a board.",
+  "f": [
+   "F116"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "32",
+  "q": "最小機能の原則とはどのような考え方か。具体的な実施例を挙げて説明せよ。",
+  "qEn": "What is the principle of least functionality? Explain with concrete measures.",
+  "a": "不要なOS機能、プロトコル、ポート、サービスの無効化や削除と導入ソフトウェアの制限で、脆弱性の持込みを減らすことである。",
+  "aEn": "Disabling or removing unnecessary OS functions, protocols, ports and services and restricting installable software, to reduce potential vulnerabilities.",
+  "e": "利用者の権限を必要最小限にする最小権限とは対象が違う。こちらはシステムが持つ機能そのものを絞る考え方である。対象が利用者の権限か、システムの機能かで区別する。",
+  "eEn": "It differs from least privilege, which limits user rights. Least functionality narrows what the system itself can do. Distinguish them by whether the target is user privileges or system functions.",
+  "f": [
+   "F117"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "33",
+  "q": "業務で使わない通信サービスがサーバーで動いたままになっていた。どの原則に照らして指摘するか。",
+  "qEn": "An unused network service is still running on a server. Against which principle would you report it?",
+  "a": "最小機能の原則である。不要なサービスやポートは無効化または削除して、脆弱性の持込みを減らす。",
+  "aEn": "The principle of least functionality: unnecessary services and ports should be disabled or removed to reduce vulnerability exposure.",
+  "e": "実害が出ていないことは残す理由にならない。使っていない機能にも脆弱性はありうるため、要否を確かめて止める。稼働中のサービスを必要な一覧と照らして点検する。",
+  "eEn": "Absence of harm so far is no reason to keep it. Unused functions can still carry vulnerabilities, so confirm need and disable them. Check running services against the list of those required.",
+  "f": [
+   "F117"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "34",
+  "q": "構成項目への計画された変更と緊急変更は、それぞれどう扱うか。",
+  "qEn": "How are planned changes and emergency changes to configuration items each handled?",
+  "a": "計画された変更は実装前に正式に承認、分析、テストし、緊急変更は文書化して分析し、レビューする。",
+  "aEn": "Planned changes are formally approved, analyzed and tested before implementation; emergency changes are documented, analyzed and reviewed.",
+  "e": "緊急変更は手続が不要という意味ではない。急いで実施する分、文書化とレビューを確実に行う。記録がなければ後から妥当性を検証することもできない。",
+  "eEn": "Emergency does not mean no procedure. Because it is done in haste, documentation and review must be carried out reliably. Without records, the appropriateness of the change cannot be verified afterwards.",
+  "f": [
+   "F118"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "35",
+  "q": "深夜の障害で緊急の修正を適用し、記録が何も残っていない。監査人は何を指摘するか。",
+  "qEn": "An emergency fix was applied during a night-time outage and nothing was recorded. What would the auditor report?",
+  "a": "緊急変更であるにもかかわらず文書化されておらず、分析とレビューがされていないことを指摘する。",
+  "aEn": "That the emergency change was not documented and therefore not analyzed or reviewed as required.",
+  "e": "障害の対応として適切な修正でも、記録がなければ何を変えたか追えない。事後であっても文書化、分析、レビューが必要である。文書化は事後の分析とレビューの前提である。",
+  "eEn": "Even an appropriate fix cannot be traced without a record. Documentation, analysis and review are required even after the fact. Documentation is a prerequisite for the subsequent analysis and review.",
+  "f": [
+   "F118"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "36",
+  "q": "システムの構成については、設定した後にどのような監視を行うか。",
+  "qEn": "What monitoring applies to system configurations after they are set?",
+  "a": "定めた構成設定からの逸脱や、許可されていない変更がないかを、定期的に監視することを行う。",
+  "aEn": "Periodic monitoring for deviations from the established configuration settings and for unauthorized changes.",
+  "e": "導入時に正しく設定しても、後の変更で崩れることがある。一度の確認ではなく継続した比較が必要である。監査では監視の実施記録と逸脱への対応を確かめる。",
+  "eEn": "Settings correct at deployment can drift later. Ongoing comparison is needed rather than a single check. The auditor examines records of monitoring performed and the response to deviations.",
+  "f": [
+   "F119"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "37",
+  "q": "構成の逸脱や無許可の変更を見つけるには、何を基準にして現状と比べればよいか。",
+  "qEn": "To detect configuration drift or unauthorized change, what should the current state be compared against?",
+  "a": "正式にレビューされ合意されたベースライン構成などの、定めた構成設定と定期的に比べる。",
+  "aEn": "The established settings, such as the formally reviewed and agreed baseline configuration, compared periodically.",
+  "e": "ベースラインは変更管理手続を通じてのみ変更できる。承認された変更の記録にない差異は、無許可の変更を疑う手がかりになる。比較の基準がなければ逸脱そのものを判定できない。",
+  "eEn": "A baseline changes only through change control. A difference with no approved change record suggests an unauthorized change. Without a baseline for comparison, a deviation itself cannot be determined.",
+  "f": [
+   "F119",
+   "F090"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "38",
+  "q": "監査期間中に該当する変更が1件もなかった場合、変更管理統制の運用有効性テストはどう扱うか。",
+  "qEn": "If no relevant changes occurred in the audit period, how is operating effectiveness testing of change control treated?",
+  "a": "テストは不要な場合があるが、監査人は適用対象がなかったことを裏付ける必要がある。",
+  "aEn": "Testing may be unnecessary, but the auditor must corroborate that there was nothing to which the control applied.",
+  "e": "「変更はなかった」という担当者の説明だけで済ませない。裏付けがなければ、記録されていない変更を見逃すおそれがある。システムの記録など独立した情報で裏付ける。",
+  "eEn": "A statement that nothing changed is not enough. Without corroboration, unrecorded changes could be missed. Corroborate with independent information such as system records.",
+  "f": [
+   "F120"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "39",
+  "q": "脆弱性へのリスク対応の4つを挙げ、パッチ適用とソフトウェアの削除がどれに当たるか述べよ。",
+  "qEn": "Name the four risk responses to a vulnerability and classify patching and uninstalling software.",
+  "a": "受容、低減、移転、回避の4つで、パッチ適用は低減、ソフトウェアのアンインストールは回避の例である。",
+  "aEn": "Accept, mitigate, transfer and avoid. Patching is an example of mitigation; uninstalling the software is avoidance.",
+  "e": "低減は使い続けながらリスクを下げ、回避はリスクの元そのものをなくす。両者を取り違えないようにする。選んだ対応は理由とともに記録する。",
+  "eEn": "Mitigation lowers risk while keeping the software; avoidance removes the source of risk. Do not confuse the two. Record the chosen response together with the reason for it.",
+  "f": [
+   "F121"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "40",
+  "q": "サポートが終了した不要なソフトウェアに脆弱性が見つかった。どの対応が考えられ、その理由は何か。",
+  "qEn": "A vulnerability is found in unneeded, end-of-support software. Which response is available, and why?",
+  "a": "アンインストールして回避する対応が考えられる。不要であれば、パッチを待たずにリスクの元を除ける。",
+  "aEn": "Avoid the risk by uninstalling it: since it is unneeded, the source of risk can be removed without waiting for a patch.",
+  "e": "サポート終了の製品はパッチで直ちに低減できないことがある。受容を選ぶ前に、除去できるかを検討する。不要かどうかの確認が判断の出発点になる。",
+  "eEn": "End-of-support products may not be patchable. Consider removal before settling for acceptance. Confirming whether the software is needed is the starting point for the decision.",
+  "f": [
+   "F121",
+   "F123"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "41",
+  "q": "パッチを適用した後には何を確かめ、その後は何を続ける必要があるか。",
+  "qEn": "After applying a patch, what is verified and what continues afterwards?",
+  "a": "パッチが導入され効力を持っていることを確かめ、その後も外されていないかを継続して監視する。",
+  "aEn": "Verify that the patch is installed and in effect, then continue monitoring that it has not been removed.",
+  "e": "配布の操作をしたことは適用の証拠にならない。再構築などで元に戻ることもありうるため、継続した監視が要る。監査では適用後の確認記録を調べる。",
+  "eEn": "Having pushed a patch is not proof it applied. Rebuilds and the like may revert it, so monitoring continues. The auditor examines the records of post-deployment verification.",
+  "f": [
+   "F122"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "42",
+  "q": "パッチをすぐには適用できない理由として、どのようなものがあるかを述べよ。",
+  "qEn": "What reasons can prevent a patch from being applied immediately?",
+  "a": "パッチが未提供であること、製品のサポート終了、停止時間帯の待機や事前テストが必要なことなどである。",
+  "aEn": "No patch is yet available, the product is out of support, or a maintenance window or prior testing is required.",
+  "e": "適用できないことはリスクがないという意味ではない。その間の対応を、受容、低減、移転、回避の中から検討する。適用できない理由と暫定の対応は記録に残す。",
+  "eEn": "Inability to patch does not mean there is no risk. Consider accepting, mitigating, transferring or avoiding it in the meantime. Record the reason the patch cannot be applied and the interim response.",
+  "f": [
+   "F123"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "43",
+  "q": "パッチ適用というリスク対応の準備には、どのような作業が含まれるか。",
+  "qEn": "What work is included in preparing a patching risk response?",
+  "a": "パッチの入手、検証、テストと、企業の変更管理や事業部門との展開計画の調整が含まれる。",
+  "aEn": "Acquiring, validating and testing the patch, and coordinating deployment plans with enterprise change management and business units.",
+  "e": "入手してすぐに本番へ入れると、不具合で業務が止まるおそれがある。技術の確認と関係者との調整の両方を行う。事業部門の停止時間の都合も調整の対象になる。",
+  "eEn": "Deploying straight to production risks disrupting operations. Both technical validation and stakeholder coordination are needed. Business units' constraints on downtime are also part of the coordination.",
+  "f": [
+   "F124"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "44",
+  "q": "ログにはどのような理由で保護が必要か。確保すべき性質も述べよ。",
+  "qEn": "Why must logs be protected, and which properties should be ensured?",
+  "a": "パスワードなどの機微情報を含むことがあるため、機密性と完全性を保護し、可用性も確保する。",
+  "aEn": "They may contain sensitive data such as passwords, so confidentiality and integrity must be protected and availability ensured.",
+  "e": "ログは調査の手がかりであると同時に漏えいの対象にもなる。改ざんできる状態では記録として信頼できない。監査ではログを閲覧や変更できる者を確かめる。",
+  "eEn": "Logs are both investigative evidence and a possible leak target. Records that can be altered cannot be trusted. The auditor checks who is able to view or modify the logs.",
+  "f": [
+   "F125"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "45",
+  "q": "複数の機器のログを突き合わせるとき、何に注意し、どの技術を使うべきか。",
+  "qEn": "When correlating logs from several devices, what needs attention and which technique should be used?",
+  "a": "時刻帯の違いや時計のずれに対応する必要があり、組織は時刻同期の技術を使うべきである。",
+  "aEn": "Differences in time zones and clock drift must be handled, and the organization should use time synchronization.",
+  "e": "時刻がずれていると、事象の前後関係を取り違える。分析の段階で直すより、記録する時点で揃える備えが重要である。監査では時刻同期の設定の有無を確かめる。",
+  "eEn": "Skewed clocks distort the sequence of events. Aligning time when records are created matters more than correcting during analysis. The auditor checks whether time synchronization is configured.",
+  "f": [
+   "F126"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "46",
+  "q": "ログローテーションとはどのような操作であり、何のために行うのかを述べよ。",
+  "qEn": "What is log rotation, and what is it for?",
+  "a": "定期的または一定の大きさでログファイルを閉じて新しいファイルを開くことで、保全と大きさの管理に役立つ。",
+  "aEn": "Closing a log file and opening a new one on a schedule or at a given size, which helps preserve entries and manage file size.",
+  "e": "古いログを削除することそのものではない。ファイルが大きくなり続けると扱いにくくなるため、区切って管理する。区切ることで必要な記録の保全にも役立つ。",
+  "eEn": "It is not the same as deleting old logs. Dividing files keeps them manageable instead of growing without limit. Dividing the files also helps preserve the records that are needed.",
+  "f": [
+   "F127"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "47",
+  "q": "イベント相関とはどのようなことか。最も一般的な方式も併せて挙げよ。",
+  "qEn": "What is event correlation, and what is its most common form?",
+  "a": "複数のログ項目の間の関係を見つけることで、最も一般的なのは規則に基づく相関である。",
+  "aEn": "Finding relationships between two or more log entries; the most common form is rule-based correlation.",
+  "e": "1件ずつでは意味が分からない事象も、関係を見ると攻撃などの兆しになりうる。時刻が揃っていることが前提になる。相関の規則が適切かどうかも確認の対象になる。",
+  "eEn": "Events meaningless on their own may signal an attack when related. Consistent timestamps are a prerequisite. Whether the correlation rules are appropriate is also subject to review.",
+  "f": [
+   "F128"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "48",
+  "q": "サービスレベルアグリーメントは何を定め、何を記述するものか。",
+  "qEn": "What does a service level agreement define and describe?",
+  "a": "提供者と顧客の合意として最低の性能目標と測定方法を定め、提供方法ではなく顧客が受けるものを記述する。",
+  "aEn": "An agreement between provider and customer that sets minimum performance targets and measurement, describing what the customer receives rather than how it is provided.",
+  "e": "提供者の内部の手順書ではない。目標があっても測定方法がなければ、達成したかを判断できない。監査では合意の内容と測定の記録の両方を確かめる。",
+  "eEn": "It is not the provider's internal procedure. Targets without a measurement method cannot show whether they were met. The auditor checks both the content of the agreement and the measurement records.",
+  "f": [
+   "F129"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "49",
+  "q": "ある合意書に「高品質なサービスを提供する」とだけ書かれている。何が欠けているか。",
+  "qEn": "An agreement says only that \"high-quality service will be provided.\" What is missing?",
+  "a": "最低の性能目標と、それを測定する方法が欠けており、顧客が受けるものが特定されていない。",
+  "aEn": "Minimum performance targets and the method of measuring them; what the customer receives is not specified.",
+  "e": "抽象的な約束では達成の判定も不足の追及もできない。監査では測定結果が報告されているかも確かめる。合意の見直しを勧告する根拠になる。",
+  "eEn": "A vague promise allows neither judging achievement nor pursuing shortfalls. The auditor also checks that measurements are reported. This provides grounds for recommending that the agreement be revised.",
+  "f": [
+   "F129"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "50",
+  "q": "データベースなどのデータ管理システムは、何を目的に設計し、何を定期的に評価するか。",
+  "qEn": "What should data management systems such as databases be designed to do, and what is periodically evaluated?",
+  "a": "アプリケーションデータを整理、維持し、アクセスを統制するよう設計し、網羅性・正確性・正当性を定期的に評価する。",
+  "aEn": "To organize, maintain and control access to application data, with completeness, accuracy and validity evaluated periodically.",
+  "e": "稼働していることとデータが正しいことは別である。性能だけを監視していると、データの欠落や不正な値に気づけない。正当性などの評価は定期的に繰り返す必要がある。",
+  "eEn": "Running is not the same as holding correct data. Monitoring only performance misses missing or invalid values. Evaluations of validity and the other attributes need to be repeated periodically.",
+  "f": [
+   "F130"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "51",
+  "q": "データベースなどのデータ管理システムで、適切に統制すべき対象は何か。",
+  "qEn": "For data management systems, what must be appropriately controlled?",
+  "a": "システムへのアクセスと、システムおよびそのデータに対する変更の両方を適切に統制する。",
+  "aEn": "Access to the system, and changes to both the system and its data.",
+  "e": "アクセス権の管理だけでは足りない。権限のある者が行う構造やデータの変更も、統制の対象になる。監査ではアクセスと変更の両方の記録を確かめる。",
+  "eEn": "Managing access rights alone is not enough. Changes to structure or data by authorized people are also subject to control. The auditor examines records of both access and changes.",
+  "f": [
+   "F131"
+  ]
+ },
+ {
+  "d": "D4",
+  "k": "52",
+  "q": "事業影響分析（BIA）は何を評価し、その結果として何を定めるものか。",
+  "qEn": "What does a business impact analysis (BIA) evaluate and determine?",
+  "a": "資源を失った影響から情報資産の重要度と機微度を評価し、損失の拡大の様子、最小資源、復旧の優先順位を定める。",
+  "aEn": "It evaluates asset criticality and sensitivity from the impact of loss and determines how losses escalate over time, the minimum resources and recovery priorities.",
+  "e": "災害の起こりやすさを並べるだけではBIAにならない。失った場合の影響と時間の経過を起点に、何を先に戻すかを決める。復旧の優先順位は影響の分析から導く。",
+  "eEn": "Listing how likely disasters are is not a BIA. It starts from the impact of loss over time and decides what to restore first. Recovery priorities are derived from the analysis of impact.",
+  "f": [
+   "F132"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "1",
+  "q": "NIST CSF 2.0を構成する6つの機能をすべて挙げ、それぞれの名称を示せ。",
+  "qEn": "Name all six functions that make up NIST CSF 2.0.",
+  "a": "統治、識別、防御、検知、対応、そして復旧という、合わせて6つの機能で構成されている。",
+  "aEn": "Govern, Identify, Protect, Detect, Respond and Recover.",
+  "e": "統治（GOVERN）を含めて6つである点が要点になる。5つと答えるのはよくある誤りである。統治は戦略、期待、方針を扱い、他の活動を方向付ける。",
+  "eEn": "The key point is that there are six, including Govern. Answering five is a common mistake. Govern addresses strategy, expectations and policy that direct the other activities.",
+  "f": [
+   "F149"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "2",
+  "q": "FISCAMは、情報システムの統制をどのような区分に整理しているか。例を3つ以上挙げよ。",
+  "qEn": "Into what categories does FISCAM organize information system controls? Give at least three.",
+  "a": "セキュリティ管理、アクセス統制、職務分掌、構成管理、緊急時対応計画などの区分で整理している。",
+  "aEn": "Categories such as security management, access controls, segregation of duties, configuration management and contingency planning.",
+  "e": "区分は監査の確認漏れを防ぐ枠として使える。技術的なアクセス統制だけに目を向け、職務分掌や緊急時対応を落とさないようにする。",
+  "eEn": "The categories provide a frame against omissions. Do not focus only on technical access control and overlook segregation of duties or contingency planning.",
+  "f": [
+   "F150"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "3",
+  "q": "情報の機密性、完全性、可用性は、それぞれ何を確保することをいうか。",
+  "qEn": "What do confidentiality, integrity and availability of information each ensure?",
+  "a": "機密性はアクセスと開示の制限の維持、完全性は不適切な変更や破壊の防止、可用性は適時で信頼できる利用の確保である。",
+  "aEn": "Confidentiality preserves authorized restrictions on access and disclosure; integrity guards against improper modification or destruction; availability ensures timely and reliable access and use.",
+  "e": "事象がどれを損なうかを見分けることが大切である。漏えいは機密性、改ざんは完全性、停止は可用性の問題である。監査の指摘を整理する軸にもなる。",
+  "eEn": "It matters to identify which property an event harms: leakage affects confidentiality, tampering integrity, and outage availability. It also serves as a basis for organizing audit findings.",
+  "f": [
+   "F151"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "4",
+  "q": "利用者がシステムに接続できない障害と、残高が不正に書き換えられた事故は、それぞれ何を損なうか。",
+  "qEn": "A system becomes unreachable, and separately a balance is altered without authorization. Which security property does each harm?",
+  "a": "接続できない障害は可用性を、残高の不正な書換えは完全性を損なうものと判断できる。",
+  "aEn": "The outage harms availability; the unauthorized alteration of the balance harms integrity.",
+  "e": "どちらも情報の開示が起きたわけではないため、機密性の問題とは区別する。損なわれた性質に応じて必要な統制が変わる。停止には復旧の備え、改ざんには変更の統制が効く。",
+  "eEn": "Neither involves disclosure, so they are not confidentiality issues. The controls needed differ according to the property harmed. Recovery arrangements address outages, while change controls address tampering.",
+  "f": [
+   "F151"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "5",
+  "q": "煙感知器、火災報知器、消火器、無停電電源装置は、何の例であり、どんな役割を持つか。",
+  "qEn": "What are smoke detectors, fire alarms, extinguishers and UPS examples of, and what role do they play?",
+  "a": "環境統制の例であり、施設の損傷やサービスの中断を防ぐ、または軽減する役割を持つ。",
+  "aEn": "Environmental controls, which prevent or mitigate damage to facilities and interruption of services.",
+  "e": "人の立入りを制限する物理的なアクセス統制とは守る対象が違う。火や停電のように人の意図によらない事象への備えである。監査では二つの統制を分けて点検する。",
+  "eEn": "They differ from physical access controls that restrict people's entry. They guard against events such as fire and power loss that need no human intent. The audit examines the two types of control separately.",
+  "f": [
+   "F152"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "6",
+  "q": "サーバー室の監査で、入退室管理は厳格だが火災と停電への備えがない。どう評価するか。",
+  "qEn": "A server room has strict entry control but no provision for fire or power loss. How do you assess it?",
+  "a": "環境統制が欠けている。施設の損傷やサービス中断を防ぐ感知器、消火器、UPSなどが必要である。",
+  "aEn": "Environmental controls are missing; detectors, extinguishers, UPS and the like are needed to prevent damage and service interruption.",
+  "e": "侵入を防げても、火災や停電による停止は防げない。物理的統制と環境統制の両方を確認する。監査では感知器や電源の備えと点検の状況も確かめる。",
+  "eEn": "Keeping intruders out does nothing against fire or outage. Both physical and environmental controls are examined. The audit also checks the provision and inspection status of detectors and power supply.",
+  "f": [
+   "F152"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "7",
+  "q": "退職や異動の手続には、情報資産を守るためにどのような措置を含めるか。",
+  "qEn": "What measures should termination and transfer procedures include to protect information assets?",
+  "a": "アカウントの適時の無効化や削除と、退職者を施設外へ付き添って退出させることを含める。",
+  "aEn": "Timely disabling or deletion of accounts, and escorting terminated personnel out of the facility.",
+  "e": "論理的な入口と物理的な入口の両方を閉じる。人事の手続が終わってもアカウントが残れば、不正なアクセスに使われうる。監査ではアカウントと入退館の両方の記録を確かめる。",
+  "eEn": "Both logical and physical entry points are closed. An account that survives the HR process can be used for unauthorized access. The audit checks both account records and facility entry and exit records.",
+  "f": [
+   "F153"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "8",
+  "q": "退職から1か月後も元社員のアカウントが有効だった。監査人は何を問題とするか。",
+  "qEn": "A former employee's account is still active a month after departure. What issue does the auditor raise?",
+  "a": "アカウントの無効化や削除が適時に行われておらず、退職手続の統制が機能していないことである。",
+  "aEn": "That the account was not disabled or deleted in a timely manner, so the termination procedure control is not working.",
+  "e": "当該アカウントを消すだけでは終わらない。同じ手続で処理された他の退職者や異動者にも残存がないかを確かめる。無効化が遅れた原因となる手続の見直しも勧告する。",
+  "eEn": "Removing that one account is not enough. Check whether other leavers and transferees handled by the same procedure still have access. Also recommend reviewing the procedure that caused the delay in disabling access.",
+  "f": [
+   "F153"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "9",
+  "q": "強制アクセス制御（MAC）の特徴を、誰が設定を変更できるかに触れて述べよ。",
+  "qEn": "Describe mandatory access control (MAC), including who can change it.",
+  "a": "資格情報を検証する論理アクセス制御で、一般利用者やデータ所有者は制御や変更ができない。",
+  "aEn": "A logical access control that validates credentials and cannot be controlled or modified by ordinary users or data owners.",
+  "e": "データ所有者の裁量で権限を与えられる方式とは異なる。個人の判断で制限が緩められないことが強みである。誰が変更できるかが手がかりになる。",
+  "eEn": "It differs from schemes where the data owner grants access at discretion. Its strength is that individuals cannot relax the restrictions. Who is able to change the settings is the clue.",
+  "f": [
+   "F154"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "10",
+  "q": "ファイルの作成者が自分の判断で閲覧者を追加できる仕組みは、強制アクセス制御といえるか。",
+  "qEn": "If a file's creator can add readers at their own discretion, is this mandatory access control?",
+  "a": "いえない。強制アクセス制御では、一般利用者やデータ所有者は制御の内容を変更できない。",
+  "aEn": "No. Under mandatory access control, ordinary users and data owners cannot modify the controls.",
+  "e": "所有者が権限を左右できるなら裁量による制御である。機密性の高い情報で一律の制限が必要な場合は、この違いが重要になる。監査では誰が権限を変更できるかを確かめる。",
+  "eEn": "If the owner decides access, the control is discretionary. The difference matters when uniform restriction of sensitive information is required. The auditor checks who can change access rights.",
+  "f": [
+   "F154"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "11",
+  "q": "二要素認証とはどのような本人確認か。認証要素の種類も挙げて述べよ。",
+  "qEn": "What is two-factor authentication? Name the factor types.",
+  "a": "知識、生体、所持の中から通常は組み合わせた、独立した2つの仕組みで本人確認することである。",
+  "aEn": "Verifying identity with two independent mechanisms, usually combining factors from knowledge, biometrics and possession.",
+  "e": "手順が2回あることではなく、独立した2つの仕組みであることが要点である。同じ種類の秘密を2つ求めても要素は増えない。所持と知識のように種類が違えば独立性が高い。",
+  "eEn": "The point is two independent mechanisms, not two steps. Asking for two secrets of the same type adds no factor. Different types, such as possession and knowledge, give greater independence.",
+  "f": [
+   "F155"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "12",
+  "q": "パスワードの入力後に秘密の質問へ答えさせる方式は、二要素認証といえるか。理由も述べよ。",
+  "qEn": "Is a password followed by a secret question two-factor authentication? Explain.",
+  "a": "いえない。どちらも知識による確認であり、独立した2つの要素の組み合わせになっていない。",
+  "aEn": "No. Both rely on knowledge, so they do not combine two independent factors.",
+  "e": "画面が2つあっても要素は1種類である。所持物や生体情報のように、種類の異なる手段を組み合わせる必要がある。監査では実際に使う要素の種類を確かめる。",
+  "eEn": "Two screens still involve one factor type. A different kind, such as something possessed or a biometric, must be added. The auditor confirms the types of factors actually used.",
+  "f": [
+   "F155"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "13",
+  "q": "共有やグループの認証子を使う場合、どのような条件と対応が必要か。",
+  "qEn": "What conditions and actions apply when shared or group authenticators are used?",
+  "a": "特別に承認した場合に限って使い、構成員が変わったら認証子を変更して元の構成員のアクセスを残さない。",
+  "aEn": "Use them only when specifically authorized, and change the authenticator when group membership changes so former members lose access.",
+  "e": "共有では個人の特定が難しく、抜けた人も値を知っている。個別のアカウントを削除するだけではアクセスは止まらない。監査では承認の記録と認証子の変更履歴を確かめる。",
+  "eEn": "Sharing makes individuals hard to identify, and departed members still know the value. Deleting an individual account does not stop their access. The auditor examines approval records and the history of authenticator changes.",
+  "f": [
+   "F156"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "14",
+  "q": "運用チームの1人が異動したが、チーム共用のパスワードは同じままである。何が問題か。",
+  "qEn": "One member of an operations team transfers, but the team's shared password is unchanged. What is the problem?",
+  "a": "構成員の変更後も認証子を変えていないため、元の構成員のアクセスが残ったままになる。",
+  "aEn": "The authenticator was not changed after membership changed, so the former member retains access.",
+  "e": "本人の善意に頼る状態は統制とはいえない。共用が特別に承認されたものかも合わせて確かめる。異動の日付と認証子の変更日を照らし合わせて確かめる。",
+  "eEn": "Relying on the person's good faith is not a control. Also check whether the shared use was specifically authorized. Compare the transfer date with the date the authenticator was changed.",
+  "f": [
+   "F156"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "15",
+  "q": "ベンダー設定の初期パスワードは、いつどう扱うか。監査人の確認方法も述べよ。",
+  "qEn": "How and when should vendor default passwords be handled, and how does the auditor verify it?",
+  "a": "ハードウェアやソフトウェアの導入時に交換し、監査人は監査ソフトウェアでパスワードファイルを検査して確かめる。",
+  "aEn": "Change them when hardware or software is installed; the auditor verifies by examining password files with audit software.",
+  "e": "初期値は広く知られうるため、残っていれば認証が意味を失う。変更したという担当者の説明だけではなく、実際の状態を検査する。",
+  "eEn": "Defaults may be widely known, so leaving them defeats authentication. Examine the actual state rather than relying on staff assurances.",
+  "f": [
+   "F157"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "16",
+  "q": "担当者は「初期パスワードはすべて変えた」と述べた。監査人はどのように裏付けを取るか。",
+  "qEn": "Staff state that all default passwords have been changed. How does the auditor corroborate this?",
+  "a": "説明だけで済ませず、監査ソフトウェアを使ってパスワードファイルを実際に検査して確かめる。",
+  "aEn": "Rather than accept the statement, examine the password files with audit software.",
+  "e": "質問で得た証言は十分な証拠ではない。監査人が直接調べた結果のほうが信頼性が高い。導入時の手順に交換を組み込み、漏れがないかを点検することが望ましい。",
+  "eEn": "Testimony obtained by inquiry is not sufficient evidence. Results of the auditor's direct examination are more reliable. It is advisable to build the change into installation procedures and check that none have been missed.",
+  "f": [
+   "F157",
+   "F029"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "17",
+  "q": "職務分掌の伝統的なモデルでは、どのような4つの職務を互いに分離するか。",
+  "qEn": "Which four duties does the traditional segregation of duties model separate?",
+  "a": "取引などの承認、資産の保管、記録、そして検証という4つの職務を、互いに分離する。",
+  "aEn": "Authorization, custody of assets, recording and verification.",
+  "e": "1人が取引を承認し、資産を持ち、記録もできると、不正や誤りを隠せる。分けることで互いに点検が働く。監査では一人が複数の職務を兼ねていないかを確かめる。",
+  "eEn": "One person who authorizes, holds assets and records can conceal fraud or error. Separation makes the duties check one another. The auditor checks whether any one person holds more than one of these duties.",
+  "f": [
+   "F158"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "18",
+  "q": "倉庫の担当者が在庫の現物を管理しつつ、帳簿の数量も修正できる。どの職務が分離されていないか。",
+  "qEn": "A warehouse clerk holds the stock and can also adjust the recorded quantities. Which duties are not segregated?",
+  "a": "資産の保管と記録の職務が分離されておらず、持ち出しを帳簿の修正で隠せる状態である。",
+  "aEn": "Custody of assets and recording are not segregated, so removal of stock could be hidden by adjusting the records.",
+  "e": "信頼できる担当者かどうかは別の問題である。分離できない事情があれば、独立した検証などの補完統制を置く。監査では付与された権限と実際の業務の両方を確かめる。",
+  "eEn": "The clerk's trustworthiness is a separate matter. If separation is impractical, add compensating controls such as independent verification. The auditor examines both the access rights granted and the work actually performed.",
+  "f": [
+   "F158"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "19",
+  "q": "職務を適切に分離することができない場合には、どのように対応するか。",
+  "qEn": "What is done when duties cannot be adequately segregated?",
+  "a": "独立した承認や検証などの補完統制を置いたうえで、それでも残るリスクを管理していく。",
+  "aEn": "Put compensating controls such as independent approval or verification in place and manage the remaining risk.",
+  "e": "分離できないことをそのまま放置しない。補完統制は兼務者本人ではなく独立した者が行うことで意味を持つ。監査では補完統制が実施された記録を確かめる。",
+  "eEn": "The conflict is not simply left alone. A compensating control is meaningful only when performed by someone independent of the combined duties. The auditor examines records showing that the compensating controls were performed.",
+  "f": [
+   "F159"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "20",
+  "q": "少人数の部署で、1人が支払データの入力と実行を兼ねざるを得ない。何を提案するか。",
+  "qEn": "In a small unit, one person must both enter and release payment data. What would you propose?",
+  "a": "別の者による独立した承認や検証を補完統制として置き、残るリスクを管理することを提案する。",
+  "aEn": "Propose independent approval or verification by another person as a compensating control, and management of the residual risk.",
+  "e": "人数が少ないことは統制を省く理由にならない。本人による自己点検は独立していないため、補完にならない。別の者が行うという独立性が補完の条件である。",
+  "eEn": "Small headcount does not justify omitting controls. Self-checking by the same person is not independent and does not compensate. Independence, meaning performance by another person, is the condition for compensation.",
+  "f": [
+   "F159",
+   "F063"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "21",
+  "q": "職務の競合はどのような場面で生じることが多く、何で検出できるか。",
+  "qEn": "When do segregation of duties conflicts often arise, and what can detect them?",
+  "a": "アカウントの作成や変更で1人に競合する役割を割り当てたときに生じやすく、ID管理ツールで検出できる。",
+  "aEn": "They often arise when accounts are created or changed and conflicting roles go to one person; identity management tools can detect them.",
+  "e": "導入時に役割設計が正しくても、異動で権限が積み重なると競合が生じる。付与の時点と定期の点検の両方で確かめる。検出された競合は解消するところまで対応する。",
+  "eEn": "Even well-designed roles conflict when access accumulates through transfers. Check both at provisioning and periodically. Detected conflicts are followed through until they are resolved.",
+  "f": [
+   "F160"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "22",
+  "q": "異動を重ねた社員が、申請と承認の両方の権限を持っていた。再発を防ぐには何が有効か。",
+  "qEn": "After several transfers an employee holds both request and approval rights. What helps prevent recurrence?",
+  "a": "アカウントの変更時に、ID管理ツールで競合する役割の割当てを検出して防ぐことが有効である。",
+  "aEn": "Using identity management tools to detect conflicting role assignments whenever accounts are changed.",
+  "e": "個別の権限を外すだけでは、次の異動で同じことが起こる。付与の手続に検出を組み込むことが要点である。付与の時点で止められれば再発の防止につながる。",
+  "eEn": "Removing the one right leaves the next transfer to repeat it. Build detection into the provisioning process. Stopping conflicts at the point of provisioning helps prevent recurrence.",
+  "f": [
+   "F160"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "23",
+  "q": "SP 800-63B（2017年版）のAAL2では、何を証明することが必要か。",
+  "qEn": "What must be proven at AAL2 under SP 800-63B (2017 edition)?",
+  "a": "安全な認証プロトコルを通じて、2つの異なる認証要素の所持と管理を証明する必要がある。",
+  "aEn": "Possession and control of two different authentication factors, through a secure authentication protocol.",
+  "e": "要素が1つでは足りず、2つでも同じ種類では要件を満たさない。安全なプロトコルを使うことも条件に含まれる。監査では使われている要素の組合せを確かめる。",
+  "eEn": "One factor is insufficient, and two of the same type do not qualify. Use of a secure protocol is also part of the requirement. The auditor confirms the combination of factors in use.",
+  "f": [
+   "F161"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "24",
+  "q": "SP 800-63B（2017年版）は、パスワードなどの認証情報の変更についてどのような立場か。",
+  "qEn": "What is the position of SP 800-63B (2017 edition) on changing authentication secrets?",
+  "a": "恣意的な定期変更は求めるべきでないが、侵害の証拠があれば変更を強制することを求める。",
+  "aEn": "Arbitrary periodic changes should not be required, but a change must be forced if there is evidence of compromise.",
+  "e": "変更が一切不要という意味ではない。きっかけは期間の経過ではなく、侵害の証拠であるという整理である。監査ではパスワード方針の内容を確かめる。",
+  "eEn": "It does not mean changes are never needed. The trigger is evidence of compromise rather than the passage of time. The auditor checks the content of the password policy.",
+  "f": [
+   "F162"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "25",
+  "q": "利用者の認証情報が外部に流出した証拠が見つかった。定期変更の時期でなくても何をすべきか。",
+  "qEn": "Evidence shows users' credentials have leaked, though no periodic change is due. What should be done?",
+  "a": "定期変更の時期を待つことなく、侵害された認証情報の変更をただちに強制する必要がある。",
+  "aEn": "Force a change of the affected credentials immediately, without waiting.",
+  "e": "定期変更を求めない方針は、侵害時の対応を免除するものではない。流出した値はすでに他者が使える状態にある。侵害への対応の記録も残しておく。",
+  "eEn": "Not requiring periodic change does not excuse action on compromise. A leaked secret is already usable by others. Also keep a record of the response to the compromise.",
+  "f": [
+   "F162"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "26",
+  "q": "ゼロトラストでは、ネットワーク上の場所と通信の保護をどう考えるか。",
+  "qEn": "How does zero trust treat network location and protection of communications?",
+  "a": "ネットワーク上の場所だけを理由に信頼せず、場所にかかわらずすべての通信を保護する。",
+  "aEn": "Location alone confers no trust, and all communication is secured regardless of network location.",
+  "e": "社内ネットワークは安全という前提を置かない点が、境界で守る考え方との違いである。内部の通信も暗号化などで保護する。監査では内部通信の保護の有無が着眼点になる。",
+  "eEn": "Unlike a perimeter approach, it does not presume the internal network is safe; internal communications are protected too. For the auditor, a key point is whether internal communications are protected.",
+  "f": [
+   "F163"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "27",
+  "q": "ゼロトラストで、リソースへのアクセスを許可するときの原則を述べよ。",
+  "qEn": "State the principles for granting access to resources under zero trust.",
+  "a": "セッションごとに、タスクに必要な最小権限で許可し、ある認証が別のリソースへのアクセスを自動的に認めない。",
+  "aEn": "Access is granted per session with the least privilege needed for the task, and authentication to one resource does not automatically grant another.",
+  "e": "一度の認証で以後すべてを通すやり方とは異なる。侵入された場合に広がる範囲を小さくできる考え方である。監査では認可の単位と有効な期間を確かめる。",
+  "eEn": "It differs from letting one login open everything afterwards, and it limits how far a compromise can spread. The auditor checks the unit of authorization and how long it remains valid.",
+  "f": [
+   "F164"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "28",
+  "q": "社内LANに接続すれば追加の認証なしで全サーバーを使える。ゼロトラストの観点で何が問題か。",
+  "qEn": "Anyone on the internal LAN can use every server without further authentication. What is wrong from a zero trust view?",
+  "a": "場所を理由に信頼しており、セッションごとの最小権限による許可もされていない点が問題である。",
+  "aEn": "Trust is based on location, and access is not granted per session with least privilege.",
+  "e": "LANに入った者は誰でも広く到達できる。リソースごとに許可を判断し、通信も場所にかかわらず保護する。認可はリソースごと、セッションごとに行う。",
+  "eEn": "Anyone who reaches the LAN can reach widely. Decide access per resource and protect traffic wherever it originates. Authorization is performed per resource and per session.",
+  "f": [
+   "F163",
+   "F164"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "29",
+  "q": "ファイアウォールの既定の動作として、安全なのはどのような方針か。",
+  "qEn": "Which default behavior is the safer policy for a firewall?",
+  "a": "明示的に許可した通信以外を既定で拒否する方針が、許可を基本とするより安全である。",
+  "aEn": "Default deny, permitting only explicitly allowed traffic, is safer than permitting everything not explicitly forbidden.",
+  "e": "禁止を列挙する方式では、想定していなかった通信が通ってしまう。必要な通信を特定して許可することで、抜けを減らせる。監査では許可ルールの必要性を一つずつ確かめる。",
+  "eEn": "Listing prohibitions lets unanticipated traffic through. Identifying and allowing only necessary traffic reduces gaps. The auditor checks the necessity of each permit rule one by one.",
+  "f": [
+   "F165"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "30",
+  "q": "ステートフルインスペクションは、単純なパケットフィルタより何が優れているか。",
+  "qEn": "In what way is stateful inspection better than simple packet filtering?",
+  "a": "接続の状態を状態表で追跡し、想定される状態から外れるパケットを遮断できる点が優れる。",
+  "aEn": "It tracks connection states in a state table and blocks packets that deviate from the expected state.",
+  "e": "パケットを1つずつ孤立して見るだけでは、接続の流れに合わない通信を見分けにくい。状態を覚えることで判断の材料が増える。状態表による判定がこの方式の要点である。",
+  "eEn": "Judging packets in isolation makes it hard to spot traffic inconsistent with a connection. Remembering state gives more basis for decisions. Making decisions based on the state table is the essence of this method.",
+  "f": [
+   "F166"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "31",
+  "q": "アプリケーションプロキシゲートウェイは、2つのホストの通信をどのように扱うか。",
+  "qEn": "How does an application-proxy gateway handle communication between two hosts?",
+  "a": "仲介役となって直接の接続を許さず、1つの接続ごとに2つの別々の接続を作って扱う。",
+  "aEn": "It acts as an intermediary that never permits direct connection, so each session involves two separate connections.",
+  "e": "通すか止めるかだけを判断する仕組みと違い、自らが間に立つ。内部のホストが相手と直接つながらないことが特徴である。仲介によって内部の構成が直接さらされにくくなる。",
+  "eEn": "Unlike a device that only passes or blocks packets, it stands in the middle, so the internal host never connects directly. Mediation makes the internal configuration less directly exposed.",
+  "f": [
+   "F167"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "32",
+  "q": "内部の端末を外部と直接接続させたくない。どの型のファイアウォールが適し、なぜか。",
+  "qEn": "Internal hosts must never connect directly to external ones. Which firewall type fits, and why?",
+  "a": "アプリケーションプロキシゲートウェイである。仲介して直接接続を許さず、接続を2つに分ける。",
+  "aEn": "An application-proxy gateway, because it mediates and splits each session into two connections without direct contact.",
+  "e": "ステートフルインスペクションは状態を追跡して遮断するが、仲介して接続を分けることが要点の仕組みではない。直接接続の有無が二つの方式を見分ける手がかりになる。",
+  "eEn": "Stateful inspection tracks state and blocks deviations, but splitting the connection through mediation is not its defining feature. Whether a direct connection exists is a clue for telling the two methods apart.",
+  "f": [
+   "F165",
+   "F166",
+   "F167"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "33",
+  "q": "ファイアウォールのルールセットは、どのように管理し点検するか。",
+  "qEn": "How should a firewall ruleset be managed and checked?",
+  "a": "変更管理の対象としたうえで、方針への準拠を確かめるために定期的にレビューやテストを行う。",
+  "aEn": "Place it under change management and review or test it periodically for compliance with policy.",
+  "e": "一度設定したルールは、例外の追加が積み重なると方針から離れる。変更の承認と定期の点検の両方が必要である。監査ではレビューの実施記録も確かめる。",
+  "eEn": "Rules drift from policy as exceptions accumulate. Both approval of changes and periodic review are needed. The auditor also checks the records showing that reviews were performed.",
+  "f": [
+   "F168"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "34",
+  "q": "ファイアウォールに、承認記録のない許可ルールが見つかった。監査人はどう対応するか。",
+  "qEn": "The auditor finds a permit rule with no approval record. What should be done?",
+  "a": "変更管理を経ていない変更として指摘し、方針に準拠するかのレビューがされているかも確かめる。",
+  "aEn": "Report it as a change outside change management and check whether the ruleset is reviewed for policy compliance.",
+  "e": "通信に支障がないことは正当性の根拠にならない。無許可の穴は、既定で拒否する方針の効果も損なう。監査では承認の記録をさかのぼって確かめる。",
+  "eEn": "Absence of problems does not justify the rule. An unauthorized opening undermines the default-deny posture. The auditor traces back through the approval records.",
+  "f": [
+   "F168",
+   "F118"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "35",
+  "q": "情報漏えい防止（DLP）は、データのどのような状態を対象に保護するか。",
+  "qEn": "Which states of data does data loss prevention (DLP) protect?",
+  "a": "保存中、移動中、使用中という3つの状態にあるすべてのデータを対象として保護する。",
+  "aEn": "Data at rest, data in motion and data in use.",
+  "e": "通信の出口だけを監視すると、保存場所や利用中の端末からの流出を見落とす。3つの状態すべてで対策を考える。利用中の端末の操作も対象に含める必要がある。",
+  "eEn": "Monitoring only network exits misses leakage from storage or endpoints in use. All three states need coverage. Operations performed on endpoints in use also need to be covered.",
+  "f": [
+   "F169"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "36",
+  "q": "外部への送信だけを監視するDLPを導入した。監査の視点から何が不足しているか。",
+  "qEn": "A DLP deployment monitors only outbound transmissions. What is missing from an audit viewpoint?",
+  "a": "保存中と使用中のデータの保護が不足しており、移動中の一部しか対象になっていない。",
+  "aEn": "Protection of data at rest and in use is missing; only part of data in motion is covered.",
+  "e": "保存された機微データの持ち出しや、端末上の操作による漏えいは別の場面で起こる。対象の状態を漏れなく確認する。移動中だけの対策では三つの状態を満たさない。",
+  "eEn": "Stored sensitive data can be taken, and leakage can occur through endpoint actions. Check that every state is covered. Measures covering only data in motion do not satisfy all three states.",
+  "f": [
+   "F169"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "37",
+  "q": "DLPを計画するときは、まず何を整えるべきか。順を追って述べよ。",
+  "qEn": "What should be established when planning DLP? Describe the steps.",
+  "a": "経営者と関係部門の支持を得て、機微データとその重大度を定義し、ギャップとリスクを分析する。",
+  "aEn": "Obtain support from management and stakeholders, define sensitive data and its severity, and analyze gaps and risks.",
+  "e": "製品を先に入れても、守る対象が定まらなければ規則を作れない。定義と分析が対策の土台になる。監査では機微データの定義と分析の記録を確かめる。",
+  "eEn": "Installing a product first leaves no basis for rules if the protected data are undefined. Definition and analysis are the foundation. The auditor examines the records of sensitive data definition and analysis.",
+  "f": [
+   "F170"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "38",
+  "q": "DLPの製品を導入したが誤った遮断が多く、現場が反発している。計画段階の何が足りなかったと考えるか。",
+  "qEn": "A DLP tool blocks legitimate work and users resist. What may have been lacking in planning?",
+  "a": "経営者と関係部門の支持の獲得や、機微データと重大度の定義、ギャップとリスクの分析が不足していた可能性がある。",
+  "aEn": "Possibly support from management and stakeholders, definition of sensitive data and severity, or gap and risk analysis.",
+  "e": "何をどの重大度で守るかが曖昧だと、規則が広すぎたり狭すぎたりする。関係部門を巻き込まないと業務の実態が反映されない。規則の調整の前に、定義と分析を見直すのが筋である。",
+  "eEn": "Unclear definitions make rules too broad or too narrow. Without stakeholders, business reality is not reflected. The sound approach is to revisit the definitions and analysis before tuning the rules.",
+  "f": [
+   "F170"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "39",
+  "q": "データ共有を新しく作るときに、なぜ最小権限を適用する必要があるのか。",
+  "qEn": "Why must least privilege be applied when creating data shares?",
+  "a": "適用せずに共有を作ると、誰でもアクセスして悪用できるため、すべての共有に適用する。",
+  "aEn": "Without it anyone may access and exploit a share, so least privilege applies to every share.",
+  "e": "一時的な共有や社内向けの共有も例外にしない。必要な人だけに必要な操作を認めることが漏えい防止につながる。監査では共有ごとの権限の設定を確かめる。",
+  "eEn": "Temporary or internal shares are no exception. Granting only necessary people necessary rights helps prevent data loss. The auditor checks the permission settings of each share.",
+  "f": [
+   "F171"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "40",
+  "q": "部門の共有フォルダが全社員から書き込める設定になっていた。何を勧告するか。",
+  "qEn": "A departmental shared folder is writable by all employees. What do you recommend?",
+  "a": "最小権限を適用し、業務上必要な者に必要な範囲だけのアクセスを認めるよう勧告する。",
+  "aEn": "Apply least privilege, granting only those with a business need the access they require.",
+  "e": "社内の者だけが使えるから安全とは限らない。このフォルダに限らず、すべての共有を同じ観点で点検する。全社員の書込みは必要な範囲を超えていると考える。",
+  "eEn": "Being limited to employees does not make it safe. Review all shares, not just this folder, from the same viewpoint. Write access for all employees should be regarded as exceeding what is necessary.",
+  "f": [
+   "F171"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "41",
+  "q": "対称鍵アルゴリズムと呼ばれる方式では、鍵の使い方にどのような特徴があるか。",
+  "qEn": "What characterizes key use in symmetric-key algorithms?",
+  "a": "暗号化と復号のように、ある処理とその逆の処理の両方に、同じ一つの鍵を使うという特徴がある。",
+  "aEn": "The same key is used for an operation and its inverse, such as encryption and decryption.",
+  "e": "公開鍵と秘密鍵の組を使う方式とは異なる。同じ鍵を双方が持つため、鍵の配り方と守り方が重要になる。監査では鍵の配布と保管の方法を確かめる。",
+  "eEn": "It differs from schemes using a public and private key pair. Since both sides hold the same key, distribution and protection matter. The auditor checks how keys are distributed and stored.",
+  "f": [
+   "F172"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "42",
+  "q": "暗号の鍵について定める暗号期間とは何か。適切に定める利点も述べよ。",
+  "qEn": "What is a cryptoperiod, and why is setting it properly beneficial?",
+  "a": "特定の鍵の使用が許される期間で、漏えい時の影響や解読に使える情報量を限定できる。",
+  "aEn": "The time span during which a specific key may be used; it limits the impact of compromise and the material available for cryptanalysis.",
+  "e": "同じ鍵を使い続けるほど、漏れた場合に影響を受けるデータが増える。期間は鍵を区切って使うための仕組みである。期間を区切ることで漏えい時の影響を限定できる。",
+  "eEn": "The longer a key is used, the more data a compromise affects. The cryptoperiod bounds each key's use. Limiting the period restricts the impact if the key is compromised.",
+  "f": [
+   "F173"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "43",
+  "q": "ある鍵が何年も交換されずに使われ続けている。どのようなリスクを指摘するか。",
+  "qEn": "A key has been used for years without replacement. What risks would you report?",
+  "a": "鍵が漏れた場合の影響が広がり、暗号解読に使える情報も増えるリスクを指摘し、暗号期間の設定を勧告する。",
+  "aEn": "Wider impact if the key is compromised and more material for cryptanalysis; recommend defining a cryptoperiod.",
+  "e": "問題が起きていないことは安全の証拠にならない。鍵の使用期間を定め、交換が行われているかを確かめる。監査では鍵の交換の記録を確かめる。",
+  "eEn": "No incident so far is no proof of safety. Define how long the key may be used and check that replacement occurs. The auditor checks the records of key replacement.",
+  "f": [
+   "F173"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "44",
+  "q": "トンネリングと呼ばれる技術は何をするものか。よく使われる目的も述べよ。",
+  "qEn": "What is tunneling, and what is it commonly used for?",
+  "a": "あるプロトコルを別のプロトコル内にカプセル化することで、非互換システムの接続や暗号化の追加に使う。",
+  "aEn": "Encapsulating one network protocol within another, often to connect incompatible systems or add encryption.",
+  "e": "トンネル化と暗号化は同じではない。カプセル化しただけで内容が秘匿されるとは限らないため、暗号化の有無を確かめる。秘匿が必要なら暗号化を備えた方式かを確認する。",
+  "eEn": "Tunneling is not the same as encryption. Encapsulation alone may not conceal content, so check whether encryption is applied. If confidentiality is required, confirm that the method includes encryption.",
+  "f": [
+   "F174"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "45",
+  "q": "SP 800-57では、署名に使う秘密鍵はどのように扱うとされているか。",
+  "qEn": "How should a private signature key be handled under SP 800-57?",
+  "a": "バックアップやアーカイブをせず、紛失や改変の際は新しい鍵に置き換え、暗号期間の終了時に破棄する。",
+  "aEn": "It is not backed up or archived; if lost or modified it is replaced with a new key, and it is destroyed at the end of its cryptoperiod.",
+  "e": "署名鍵の写しが増えると、本人以外が署名できる余地が生じる。失った鍵は復元するのではなく置き換える点が特徴である。通常の暗号鍵と同じ扱いにしないことが要点である。",
+  "eEn": "Extra copies of a signing key create room for someone else to sign. A lost key is replaced rather than recovered. The key point is not to handle it the same way as an ordinary cryptographic key.",
+  "f": [
+   "F175"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "46",
+  "q": "否認防止とはどのようなサービスであり、何を使って実現するものか。",
+  "qEn": "What is the non-repudiation service, and what does it use?",
+  "a": "デジタル署名を使い、メッセージが特定の主体により署名されたかを第三者が判断できるようにするものである。",
+  "aEn": "A service using digital signatures that lets a third party determine whether a message was signed by a particular entity.",
+  "e": "当事者だけが納得すればよいのではなく、第三者が判定できることが要点である。内容を秘匿する暗号化とは目的が違う。署名した主体を第三者が特定できる点が肝心である。",
+  "eEn": "The point is that a third party can judge, not only the parties themselves. Its purpose differs from encryption, which conceals content. What matters is that a third party can identify the entity that signed.",
+  "f": [
+   "F176"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "47",
+  "q": "認証局（CA）と失効リスト（CRL）の役割を述べ、CRLにあるリスクも示せ。",
+  "qEn": "Describe the roles of a certificate authority (CA) and a certificate revocation list (CRL), including a risk of CRLs.",
+  "a": "CAは主体を登録して証明書を発行する信頼できる第三者で、CRLは無効な証明書の一覧だが、更新間隔の間はリスクがある。",
+  "aEn": "A CA is a trusted third party that registers entities and issues certificates; a CRL lists invalid certificates, with risk between updates.",
+  "e": "失効が決まっても次の一覧に載るまでは、利用者が有効と判断するおそれがある。一覧の更新間隔を確かめることが監査の着眼点になる。",
+  "eEn": "A revoked certificate may still be trusted until the next list is issued. The update interval is therefore an audit focus.",
+  "f": [
+   "F177"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "48",
+  "q": "IaaSとSaaSでは、利用者が管理しない範囲と管理する範囲はどう違うか。",
+  "qEn": "How do IaaS and SaaS differ in what the customer does and does not manage?",
+  "a": "IaaSでは基盤は管理しないがOS、ストレージ、アプリを管理し、SaaSではネットワーク、サーバー、OS、ストレージを管理しない。",
+  "aEn": "In IaaS the customer manages OS, storage and deployed applications but not the infrastructure; in SaaS it manages none of network, servers, OS or storage.",
+  "e": "モデルによって利用者が点検すべき統制が変わる。IaaSでOSのパッチを事業者任せと思い込むのはよくある誤りである。監査では契約上の分担と実際の運用を確かめる。",
+  "eEn": "Customer control responsibilities depend on the model. Assuming the provider patches the OS in IaaS is a common error. The auditor checks the contractual division of responsibilities and how it operates in practice.",
+  "f": [
+   "F178"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "49",
+  "q": "ジェイルブレイクやroot化とは何か。組織はモバイル機器をどう想定すべきか。",
+  "qEn": "What are jailbreaking and rooting, and what should an organization assume about mobile devices?",
+  "a": "組み込みのセキュリティ制限を回避する行為で、適切に保護し継続監視していない機器は信頼できないと想定する。",
+  "aEn": "They bypass built-in security restrictions; devices not properly secured and continuously monitored should be assumed untrusted.",
+  "e": "会社の支給かどうかだけで信頼を決めない。保護と継続的な監視が行われているかが判断の条件になる。監査では監視の実施状況を確かめることになる。",
+  "eEn": "Trust is not decided merely by who issued the device. The conditions are proper protection and continuous monitoring. The auditor will check how monitoring is being carried out.",
+  "f": [
+   "F180"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "50",
+  "q": "モバイルアプリ管理（MAM）は、MDMと比べてどのような特徴があるか。",
+  "qEn": "How does mobile application management (MAM) compare with MDM?",
+  "a": "端末上の個々のアプリを細かく制御でき、MDMと違って端末を企業の管理に登録する必要がない。",
+  "aEn": "It gives granular control over individual apps and, unlike MDM, does not require enrolling the device in enterprise management.",
+  "e": "管理の単位がアプリか端末かの違いである。端末の登録を避けたい場面では、アプリ側の制御が選択肢になる。監査では採用した方式を確かめる。",
+  "eEn": "The difference is whether the unit managed is the app or the device. Where enrollment is undesirable, app-level control is an option. The auditor confirms which approach has been adopted.",
+  "f": [
+   "F181"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "51",
+  "q": "証拠保全の連鎖（chain of custody）は何を文書化し、何を示すものか。",
+  "qEn": "What does chain of custody document, and what does it show?",
+  "a": "収集から提示までの証拠の取扱いを文書化し、改ざんされず常に厳格に管理されたことを示すものである。",
+  "aEn": "It documents handling of evidence from collection to presentation, showing it was not tampered with and was under strict control at all times.",
+  "e": "途中に記録の空白があると、誰かが手を加えた可能性を否定できない。内容の同一性の確認と、取扱いの記録は両方必要である。監査では受渡しの記録と同一性の確認結果の両方を見る。",
+  "eEn": "A gap in the record leaves tampering possible. Both verification of content integrity and a record of handling are needed. The auditor looks at both the handover records and the results of integrity verification.",
+  "f": [
+   "F198"
+  ]
+ },
+ {
+  "d": "D5",
+  "k": "52",
+  "q": "媒体を複製して証拠を扱う際、原本を保護し同一性を確かめるにはどうするか。",
+  "qEn": "When duplicating media as evidence, how is the original protected and identity verified?",
+  "a": "ライトブロッカーで原本への書込みを防ぎ、原本と写しのメッセージダイジェストを計算して比較する。",
+  "aEn": "Use a write blocker to prevent writing to the original, then compute and compare message digests of the original and the copy.",
+  "e": "ファイル名や容量が同じでも内容の同一性は示せない。書込みの防止と値の比較を組み合わせることで裏付けになる。使った手順と算出した値も記録に残しておく。",
+  "eEn": "Matching names or sizes do not prove identical content. Write protection combined with digest comparison provides the support. Also record the procedure used and the values calculated.",
+  "f": [
+   "F199"
+  ]
+ }
+]

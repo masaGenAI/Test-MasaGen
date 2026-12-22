@@ -1,0 +1,2825 @@
+{
+ "scen": [
+  {
+   "k": "S1",
+   "d": "D1",
+   "q": "【シナリオ】IS監査部門の担当者が、半年前に助言業務として販売システムの権限設計を作成した。今年の監査計画でこの権限設計の監査が予定され、同じ担当者が割り当てられた。監査部門長はどう対応すべきか。",
+   "qEn": "[Scenario] Six months ago, an IS audit staff member designed the authorization scheme of the sales system as an advisory engagement. This year's audit plan includes that design, and the same person has been assigned. How should the head of audit respond?",
+   "a": "担当者をこの監査から外して別の監査人を割り当て、外せない場合は独立した立場の者のレビューを加え、制約を関係者に開示する。",
+   "aEn": "Reassign the audit to another auditor; if that is impossible, add a review by an independent person and disclose the limitation to stakeholders.",
+   "e": "自分が下した判断を自分で評価すると、適切に評価しない自己レビューの脅威が生じる。誠実に行う意思があっても、事情を知る第三者から独立性を疑われるため外観的独立性も損なわれる。",
+   "eEn": "Evaluating one's own earlier judgments creates a self-review threat. Even with honest intentions, an informed third party could doubt independence, so independence in appearance is also impaired.",
+   "f": [
+    "F006",
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "k": "S2",
+   "d": "D1",
+   "q": "【シナリオ】財務アプリケーションの自動統制を監査する予定だが、予備調査で、本番環境の変更とアクセスを管理する全般統制が有効に機能していないおそれが強いとわかった。監査人はどう対応すべきか。",
+   "qEn": "[Scenario] You plan to audit automated controls in a financial application, but a preliminary survey shows that the general controls over production changes and access are very likely not operating effectively. How should the auditor proceed?",
+   "a": "全般統制への依存度を評価し、自動統制に依拠する追加テストは省くことも検討して、全般統制の不備を指摘し、実証的な手続で必要な証拠を得る。",
+   "aEn": "Assess how far the automated controls depend on the general controls, consider omitting further tests that would rely on them, report the general control deficiency, and obtain evidence through substantive procedures.",
+   "e": "有効な全般統制がなければ、依存するアプリケーション統制は無効になりうる。画面上で自動統制が動いて見えても、不正な変更が可能なら期間を通じた有効性は保証できない。",
+   "eEn": "Without effective general controls, dependent application controls may be ineffective. An automated control that appears to work gives no assurance over the period if unauthorized changes are possible.",
+   "f": [
+    "F018",
+    "F017"
+   ]
+  },
+  {
+   "k": "S3",
+   "d": "D1",
+   "q": "【シナリオ】特権IDの月次レビューの監査で、システム管理の責任者は「毎月必ず確認している」と説明した。レビュー結果の記録はまだ提示されていない。監査人はこの説明をどう扱い、次に何をすべきか。",
+   "qEn": "[Scenario] In an audit of the monthly review of privileged IDs, the system administration manager states that the review is performed every month without fail. No review records have been provided yet. How should the auditor treat this statement, and what should be done next?",
+   "a": "説明だけでは結論を出さず、対象月のレビュー記録と権限一覧を閲覧し、必要に応じて監査人がレビューを再実施して裏付ける。",
+   "aEn": "Do not conclude from the statement alone; inspect the review records and entitlement lists for the selected months and, as needed, reperform the review to corroborate it.",
+   "e": "質問で得た証言的証拠だけでは十分でない。閲覧や再実施で裏付ける必要があり、監査人が直接得た証拠は間接的な説明より信頼性が高い。責任者の地位が高くても代わりにはならない。",
+   "eEn": "Testimonial evidence obtained by inquiry alone is not sufficient. It must be corroborated by inspection or reperformance, and evidence obtained directly by the auditor is more reliable. The manager's seniority is no substitute.",
+   "f": [
+    "F029",
+    "F028",
+    "F031"
+   ]
+  },
+  {
+   "k": "S4",
+   "d": "D1",
+   "q": "【シナリオ】経営者から年間の変更チケット一覧が提供された。監査人はこの一覧から標本を抽出して、変更承認の統制をテストする予定である。抽出の前に何をすべきか。",
+   "qEn": "[Scenario] Management has provided a list of the year's change tickets. The auditor plans to sample from it to test the change approval control. What should be done before sampling?",
+   "a": "一覧の抽出条件を検証し、本番への反映記録などと照合して、母集団が完全・正確で正当であることを確かめてから標本を抽出する。",
+   "aEn": "Validate the extraction criteria and reconcile the list with records such as production deployment logs to confirm that the population is complete, accurate and valid before sampling.",
+   "e": "母集団から漏れた変更は、どれだけ多く抽出しても選ばれない。無承認の変更ほどチケット一覧に載らないおそれがあるため、経営者が作った一覧をそのまま信頼してはならない。",
+   "eEn": "A change missing from the population can never be selected, however large the sample. Unapproved changes are especially likely to be absent from a ticket list, so a management-produced list must not be taken at face value.",
+   "f": [
+    "F024",
+    "F022"
+   ]
+  },
+  {
+   "k": "S5",
+   "d": "D1",
+   "q": "【シナリオ】利用停止されていない退職者アカウントが複数見つかった。報告書案には「退職者のアカウントが残っている。削除すべきである」とだけ書かれている。監査人は指摘事項をどう整えるべきか。",
+   "qEn": "[Scenario] Several accounts of former employees were found still active. The draft report says only: Accounts of former employees remain; they should be deleted. How should the auditor improve the finding?",
+   "a": "求められる状態（規準）、実際の状況、差の原因、影響を示し、根本原因の分析に基づいて再発を防ぐ勧告を記載する。",
+   "aEn": "State the criteria, the condition, the cause of the gap and its effect, and base the recommendation on root cause analysis so that recurrence is prevented.",
+   "e": "指摘事項は規準・状況・原因・影響で構成する。残ったアカウントを消すだけでは、人事からの通知漏れなどの原因が残り、同じ事態が繰り返される。原因を特定すると勧告の質が高まる。",
+   "eEn": "A finding consists of criteria, condition, cause and effect. Merely deleting the accounts leaves causes such as missing notifications from HR in place, so the problem recurs. Identifying the cause improves the recommendation.",
+   "f": [
+    "F035",
+    "F113"
+   ]
+  },
+  {
+   "k": "S6",
+   "d": "D1",
+   "q": "【シナリオ】監査で、重要システムの復旧手段に重大な不備が指摘された。部門長は「当面は受容する」と回答したが、監査人はこのリスクが組織のリスク選好を超えていると判断した。どう対応すべきか。",
+   "qEn": "[Scenario] An audit identified a serious deficiency in the recovery capability of a critical system. The department head responds that the risk will be accepted for now, but the auditor judges that it exceeds the organization's risk appetite. What should the auditor do?",
+   "a": "上級経営者と協議し、解決しない場合は監査委員会または取締役会に報告する。監査人が自ら是正を実施することはしない。",
+   "aEn": "Discuss the matter with senior management and, if unresolved, report it to the audit committee or board. The auditor should not implement the remediation personally.",
+   "e": "受容されたリスクがリスク選好を超える場合、ITAF 1402は上級経営者との協議と、特に未解決なら監査委員会などへの報告を求める。部門長の受容で指摘を取り下げるのは誤りである。",
+   "eEn": "When accepted risk exceeds the risk appetite, ITAF 1402 calls for discussion with senior management and, particularly if unresolved, reporting to the audit committee or board. Dropping the finding because a department head accepts it is wrong.",
+   "f": [
+    "F036"
+   ]
+  },
+  {
+   "k": "S7",
+   "d": "D2",
+   "q": "【シナリオ】全社の基幹システム刷新が部門間の優先順位の対立で停滞している。IT部門は「ITの問題なのでIT部門で決める」とし、取締役会には報告されていない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] A company-wide core system renewal has stalled over priority conflicts between departments. The IT department says that it is an IT matter for IT to decide, and nothing has been reported to the board. What should the auditor recommend?",
+   "a": "取締役会と経営幹部がITガバナンスの責任を負うことを明確にし、経営層のIT運営委員会で優先順位を調整して、状況を取締役会に報告する仕組みを設ける。",
+   "aEn": "Make clear that the board and executives are responsible for IT governance, resolve priorities in an executive-level IT steering committee, and establish reporting to the board.",
+   "e": "ITガバナンスはIT部門だけの責任ではなく、取締役会が最終責任を負う。IT運営委員会は経営層の立場でIT戦略の実行を助け、プロジェクトを監督する場となる。",
+   "eEn": "IT governance is not the responsibility of the IT department alone; the board is ultimately accountable. The IT steering committee is the executive-level forum that helps execute the IT strategy and oversees projects.",
+   "f": [
+    "F041",
+    "F042"
+   ]
+  },
+  {
+   "k": "S8",
+   "d": "D2",
+   "q": "【シナリオ】IT部門が最新技術の導入を並べたIT戦略計画を作成したが、各投資がどの事業目標に役立つかは示されていない。監査人はこの計画をどう評価し、何を求めるべきか。",
+   "qEn": "[Scenario] The IT department has produced an IT strategic plan listing new technologies to adopt, without showing which business objectives each investment supports. How should the auditor assess the plan, and what should be required?",
+   "a": "事業とITの整合が不十分と評価し、事業目標からIT目標を導き、各プロジェクトと投資を事業計画に対応づけて見直すよう求める。",
+   "aEn": "Assess business-IT alignment as inadequate and require that IT goals be derived from business objectives and that each project and investment be mapped to the business plan.",
+   "e": "ステークホルダーのニーズから事業目標を、事業目標からIT目標を導くことで整合を図る。技術の新しさは投資の根拠にならず、対応関係がなければ優先順位も効果も評価できない。",
+   "eEn": "Alignment comes from deriving business goals from stakeholder needs and IT goals from business goals. Novelty of technology does not justify investment, and without the mapping neither priority nor benefit can be assessed.",
+   "f": [
+    "F043",
+    "F049"
+   ]
+  },
+  {
+   "k": "S9",
+   "d": "D2",
+   "q": "【シナリオ】顧客データベースへの分析部門のアクセス要求を、データベース管理者が単独で承認して権限を付与していた。分類の水準も定められていない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] A database administrator has been solely approving and granting the analytics department's requests for access to the customer database. No classification level has been defined. What should the auditor recommend?",
+   "a": "データオーナーを定めて分類と利用の承認を担わせ、データベース管理者はカストディアンとして承認に基づく保管と権限設定を行うようにする。",
+   "aEn": "Designate a data owner responsible for classification and approval of use; the database administrator, as custodian, should store the data and set access based on that approval.",
+   "e": "データオーナーは完全性・正確性・利用に責任を持ち、カストディアンは保管と保護を担う。管理者が利用の可否まで決めると責任が混ざる。分類がなければ適用すべき統制も決まらない。",
+   "eEn": "The data owner is accountable for integrity, accuracy and use; the custodian stores and protects. Letting the administrator decide on use blurs accountability, and without classification the required controls cannot be determined.",
+   "f": [
+    "F059",
+    "F060"
+   ]
+  },
+  {
+   "k": "S10",
+   "d": "D2",
+   "q": "【シナリオ】給与計算を外部の事業者に委託し、重要な統制の一部は事業者が実施している。事業者はさらに一部を下請に出している。契約にはサービス料金と納期しか書かれていない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] Payroll processing is outsourced, and some key controls are performed by the provider, which in turn subcontracts part of the work. The contract states only fees and delivery dates. What should the auditor recommend?",
+   "a": "事業者が担う重要な統制を特定し、セキュリティとプライバシーの統制責任と説明責任を契約に定め、下請にも引き継がせて遵守を監視する。",
+   "aEn": "Identify the key controls performed by the provider, set out security and privacy control responsibilities and accountability in the contract, require flow-down to subcontractors and monitor compliance.",
+   "e": "業務を委託しても組織の責任はなくならない。外部の当事者にも割り当てた統制責任を果たす説明責任を負わせ、要件は下請まで引き継ぐことで共通の期待を持たせる。",
+   "eEn": "Outsourcing does not remove the organization's responsibility. External parties must be held accountable for their assigned control responsibilities, and requirements should flow down to subcontractors.",
+   "f": [
+    "F067",
+    "F068",
+    "F066"
+   ]
+  },
+  {
+   "k": "S11",
+   "d": "D2",
+   "q": "【シナリオ】IT部門の月次報告は指標が百件を超え、経営層は重大なリスクの兆しを読み取れない。実績の値は過去の結果ばかりである。監査人は報告の改善をどう提案すべきか。",
+   "qEn": "[Scenario] The IT department's monthly report contains more than a hundred metrics, and executives cannot see signs of major risks. The figures show only past results. How should the auditor propose improving the report?",
+   "a": "重要なリスクを予測・警告する可能性が高い指標をKRIとして絞り、価値を測る遅行指標と管理の良否を測る先行指標を区別して示す。",
+   "aEn": "Select as KRIs the metrics most likely to predict or signal significant risk, and present lagging indicators of value separately from leading indicators of management quality.",
+   "e": "KRIはリスク指標のうち重要で関連性の高い一部である。指標を増やすと重要な兆しが埋もれる。遅行指標だけでは手を打つ時期を逃すため、先行指標を組み合わせる。",
+   "eEn": "KRIs are the highly relevant subset of risk indicators. Adding more metrics buries important signals, and lagging indicators alone are too late for action, so leading indicators are needed.",
+   "f": [
+    "F069",
+    "F070"
+   ]
+  },
+  {
+   "k": "S12",
+   "d": "D2",
+   "q": "【シナリオ】新しい会員サービスの開発で、個人情報の扱いは稼働直前に法務が確認する予定になっている。データの処理は外部業者に任せる。監査人はいま何を指摘し勧告すべきか。",
+   "qEn": "[Scenario] In developing a new membership service, legal is scheduled to check the handling of personal data only just before go-live, and processing will be done by an external vendor. What should the auditor point out and recommend now?",
+   "a": "構想段階から廃止までの各段階でプライバシーを考慮し、本人の請求への対応手続を組み込み、業者とは必要な条項を含むデータ処理契約を結ぶよう勧告する。",
+   "aEn": "Recommend addressing privacy at every stage from concept to retirement, building in procedures for data subject requests, and signing a data processing agreement with the required clauses with the vendor.",
+   "e": "監査人はライフサイクル全体でのプライバシー考慮を確かめる。稼働直前の確認では設計の変更が難しい。法域によっては処理者との契約に特定の条項が必要である。",
+   "eEn": "The auditor verifies that privacy is considered throughout the life cycle. A check just before go-live leaves little room to change the design. Some jurisdictions require specific clauses in contracts with processors.",
+   "f": [
+    "F056",
+    "F057",
+    "F058"
+   ]
+  },
+  {
+   "k": "S13",
+   "d": "D3",
+   "q": "【シナリオ】ある事業部が、特定の製品を導入すると決めた後で事業計画書の作成を始めた。内製との比較や運用の管理可能性は検討されていない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] A business unit started writing the business case after already deciding to introduce a specific product. In-house development was not compared, and operational manageability was not examined. What should the auditor recommend?",
+   "a": "収益の可能性、技術の実現可能性、運用の管理可能性を検討して購入か内製かを比較し、事業計画書で投資の理由を示して実行の判断を仰ぎ直す。",
+   "aEn": "Examine profitability, technical feasibility and operational manageability, compare buy versus build, document the investment rationale in the business case and resubmit it for a go/no-go decision.",
+   "e": "事業計画書は実行の判断を支え、ライフサイクルを通じた投資管理の指針となる。結論の後付けでは判断の役に立たず、稼働後に効果を検証する基準にもならない。",
+   "eEn": "A business case supports the go/no-go decision and guides investment management throughout the life cycle. Written after the fact, it neither supports the decision nor provides a baseline for verifying benefits.",
+   "f": [
+    "F075",
+    "F076"
+   ]
+  },
+  {
+   "k": "S14",
+   "d": "D3",
+   "q": "【シナリオ】納期が迫るなか、プロジェクトの担当者が利用者の代わりに受入テストを行い、不合格の項目を残したまま合格と記録しようとしている。監査人はどう対応すべきか。",
+   "qEn": "[Scenario] With the deadline approaching, project staff intend to perform user acceptance testing on behalf of users and record a pass despite remaining failed items. How should the auditor respond?",
+   "a": "実際の利用者がテストして権限者の承認を記録し、不合格項目の対応計画について事業部門と運用部門の承認を得てから稼働を判断するよう求める。",
+   "aEn": "Require that actual users perform the test and an authorized approval be recorded, and that business and operations approve the remediation plan for failures before the go-live decision.",
+   "e": "受入テストは代表者ではなく実際の利用者が行う。テスト結果は完全で正確でなければならず、不合格を合格と記録すると経営者は残るリスクを知らずに稼働を決めることになる。",
+   "eEn": "User acceptance testing is performed by actual users, not by project or operations representatives. Results must be complete and accurate; recording failures as passes leads management to go live unaware of the remaining risk.",
+   "f": [
+    "F086",
+    "F087"
+   ]
+  },
+  {
+   "k": "S15",
+   "d": "D3",
+   "q": "【シナリオ】基幹システムの移行で、担当者は移行後の画面を数件目視して問題がなければ完了とする計画である。監査人はデータ変換の確認方法として何を勧告すべきか。",
+   "qEn": "[Scenario] For a core system migration, the team plans to declare completion after visually checking a few records on screen. What should the auditor recommend for verifying the data conversion?",
+   "a": "抽出時の件数や金額の管理合計を受信側で自動照合し、両システムで同じ報告を実行して比較し、重要な差異は有資格者がレビューする。",
+   "aEn": "Automatically reconcile control totals of counts and amounts taken at extraction with those at the receiving side, run the same reports on both systems, and have qualified staff review significant differences.",
+   "e": "移行の主な目的は受信側のデータが抽出したデータと正確に一致することで、管理合計の自動照合が手作業より望ましい。数件の目視では欠落や重複を見つけられない。",
+   "eEn": "The main objective is that received data exactly match extracted data, and automated reconciliation of control totals is preferable to manual checks. Looking at a few records cannot reveal omissions or duplicates.",
+   "f": [
+    "F091",
+    "F092"
+   ]
+  },
+  {
+   "k": "S16",
+   "d": "D3",
+   "q": "【シナリオ】開発中のシステムに入力チェックが不足していると監査人が気づいた。プロジェクト側は監査人に、チェックの仕様を決めて承認してほしいと依頼した。どう対応すべきか。",
+   "qEn": "[Scenario] The auditor notices missing input checks in a system under development. The project team asks the auditor to decide on and approve the check specifications. How should the auditor respond?",
+   "a": "不足と改善の考え方は早期に助言するが、仕様の決定と承認は経営者とプロジェクトの責任として残し、後の監査の独立性を守る。",
+   "aEn": "Advise early on the gap and possible improvements, but leave the decision on and approval of the specifications to management and the project, preserving independence for later audits.",
+   "e": "開発中の助言は、導入後に直すより費用対効果が高い。ただし監査人が経営者の役割を担うと経営参加の脅威が生じる。助言をしないことも、仕様を承認することも適切でない。",
+   "eEn": "Advice during development is more cost-effective than fixing after implementation. However, assuming a management role creates a management participation threat. Neither staying silent nor approving the specifications is appropriate.",
+   "f": [
+    "F081",
+    "F006"
+   ]
+  },
+  {
+   "k": "S17",
+   "d": "D3",
+   "q": "【シナリオ】新システムは稼働して半年になる。プロジェクトは期限と予算を守ったとして成功と報告されたが、事業計画書の効果は測られていない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] A new system has been live for six months. The project was reported as a success because it met schedule and budget, but the benefits in the business case have not been measured. What should the auditor recommend?",
+   "a": "導入後レビューを実施して実際の効果を定量化し費用と比べ、未解決の課題と教訓を記録して、利用部門の承認を得る。",
+   "aEn": "Conduct a post-implementation review that quantifies actual benefits against costs, records open issues and lessons learned, and obtains business sign-off.",
+   "e": "期限と予算の順守は管理の良否を示すが、投資の成果を示さない。導入後レビューは効果が費用を上回るかを確かめ、次の事業計画の材料にもなる。",
+   "eEn": "Meeting schedule and budget shows how the project was managed, not what the investment achieved. A post-implementation review checks whether benefits outweigh costs and informs future business cases.",
+   "f": [
+    "F094",
+    "F095",
+    "F096"
+   ]
+  },
+  {
+   "k": "S18",
+   "d": "D4",
+   "q": "【シナリオ】同じ夜間バッチの異常終了が毎週起きている。運用担当者は再実行して復旧させ、インシデントとして完了している。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] The same nightly batch job fails every week. Operators rerun it to recover and close it as an incident. What should the auditor recommend?",
+   "a": "繰り返すインシデントを問題として登録し、根本原因を分析して恒久対策を変更管理を通じて実施し、効果を確認する。",
+   "aEn": "Register the recurring incidents as a problem, analyze the root cause, implement a permanent fix through change management and confirm its effect.",
+   "e": "問題とは、インシデントのまだ分かっていない根本原因である。再実行はサービスを戻すだけで原因は残る。完了件数が多くても安定性が高いことを意味しない。",
+   "eEn": "A problem is the as-yet-unknown root cause of one or more incidents. Rerunning restores service but leaves the cause. A high closure count does not mean the system is stable.",
+   "f": [
+    "F112",
+    "F113"
+   ]
+  },
+  {
+   "k": "S19",
+   "d": "D4",
+   "q": "【シナリオ】営業部がIT部門を通さずにクラウドの顧客管理サービスを使っていた。部内専用のアカウントで利用し、退職者も登録されたままである。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] The sales department has been using a cloud customer management service without involving IT, with department-specific accounts that still include former employees. What should the auditor recommend?",
+   "a": "不要なアカウントを直ちに止め、第三者審査とバックアップなどの統制を適用し、利用に至った原因を調べて承認手続を速く簡単にする。",
+   "aEn": "Disable unnecessary accounts at once, apply third-party due diligence and controls such as backup, and investigate why the service was adopted so that the approval process can be made faster and simpler.",
+   "e": "シャドーITはローカルアカウントで退職者の権限が残りやすく、非機能統制も欠きやすい。禁止だけでは別の非公認サービスに移るため、原因への対策が必要である。",
+   "eEn": "Shadow IT often relies on local accounts, leaving leavers with access, and lacks non-functional controls. A ban alone pushes users to another unapproved service, so the cause must be addressed.",
+   "f": [
+    "F107",
+    "F108",
+    "F109"
+   ]
+  },
+  {
+   "k": "S20",
+   "d": "D4",
+   "q": "【シナリオ】深夜の障害対応で、担当者が承認を得ずに本番の設定を変更して復旧させた。事後の記録は残っていない。監査人は緊急変更の手続として何を求めるべきか。",
+   "qEn": "[Scenario] During a late-night outage, an engineer restored service by changing the production configuration without approval, and no record was made afterward. What should the auditor require for emergency changes?",
+   "a": "緊急変更であっても文書化し、セキュリティへの影響を分析して事後にレビューと承認を行う手続を定め、順守させる。",
+   "aEn": "Establish and enforce a procedure under which even emergency changes are documented, analyzed for security impact and reviewed and approved after the fact.",
+   "e": "構成変更管理は緊急や予定外の変更も対象とする。緊急時に事前承認を省くことはありうるが、記録と事後レビューがなければ不正な変更と区別できない。緊急対応の禁止は現実的でない。",
+   "eEn": "Configuration change control covers emergency and unscheduled changes. Prior approval may be bypassed in an emergency, but without records and post-review the change cannot be distinguished from an unauthorized one. Banning emergency fixes is unrealistic.",
+   "f": [
+    "F118",
+    "F115",
+    "F114"
+   ]
+  },
+  {
+   "k": "S21",
+   "d": "D4",
+   "q": "【シナリオ】重大な脆弱性のパッチが公開されたが、対象の生産管理システムは製造の繁忙期で二か月間停止できない。運用部門はそのまま放置している。監査人は何を求めるべきか。",
+   "qEn": "[Scenario] A patch for a serious vulnerability has been released, but the production management system cannot be stopped for two months because of the manufacturing peak. Operations has taken no action. What should the auditor require?",
+   "a": "当面の低減策などのリスク対応を権限者の判断で定め、パッチの入手と検証を進めて、事業部門と展開時期を調整する。",
+   "aEn": "Require an authorized risk response decision with interim mitigation, obtain and test the patch in the meantime, and agree the deployment timing with the business.",
+   "e": "停止時間帯を待つためにすぐ適用できないことはある。しかし放置は判断のない受容である。対応には受容・低減・移転・回避があり、適用の準備と調整は先に進められる。",
+   "eEn": "A patch may not be deployable immediately while waiting for a maintenance window, but doing nothing is acceptance without a decision. Responses are accept, mitigate, transfer or avoid, and preparation and coordination can proceed now.",
+   "f": [
+    "F123",
+    "F121",
+    "F124"
+   ]
+  },
+  {
+   "k": "S22",
+   "d": "D4",
+   "q": "【シナリオ】不正アクセスの調査で複数のサーバーのログを突き合わせたところ、時刻がずれて操作の順序を特定できなかった。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] When logs from several servers were correlated during an unauthorized access investigation, the clocks disagreed and the sequence of actions could not be determined. What should the auditor recommend?",
+   "a": "時刻同期の技術を導入して時刻帯の扱いをそろえ、あわせてログの機密性・完全性・可用性を保護し、同期状況を監視する。",
+   "aEn": "Introduce time synchronization, handle time zones consistently, protect the confidentiality, integrity and availability of logs, and monitor synchronization status.",
+   "e": "ログの突き合わせには時刻帯と時計のずれへの対応が欠かせない。ログの保存期間を延ばしたり取得項目を増やしたりしても、時刻がずれたままでは順序を再現できない。",
+   "eEn": "Correlating logs requires dealing with time zones and clock drift. Longer retention or more log fields will not allow the sequence to be reconstructed while the clocks remain out of step.",
+   "f": [
+    "F126",
+    "F125",
+    "F127"
+   ]
+  },
+  {
+   "k": "S23",
+   "d": "D4",
+   "q": "【シナリオ】受注業務の最大許容停止時間は8時間である。IT部門はシステムの目標復旧時間を12時間に設定し、根拠は現在の復旧手順の所要時間である。監査人は何を指摘すべきか。",
+   "qEn": "[Scenario] The maximum tolerable downtime of the order processing function is 8 hours. IT has set the system's recovery time objective at 12 hours, based on how long the current recovery procedure takes. What should the auditor point out?",
+   "a": "RTOがMTDを超え、業務の許容を満たさないと指摘し、BIAに基づいてRTOを8時間より短く設定し直して復旧手段を見直すよう勧告する。",
+   "aEn": "Point out that the RTO exceeds the MTD and fails the business requirement; recommend resetting the RTO below 8 hours based on the BIA and revising the recovery arrangements.",
+   "e": "RTOは通常MTDより短くする。現行の手順の実力に目標を合わせると順序が逆になる。事業影響分析で業務の要求を定め、それに合う手段を選ぶ。",
+   "eEn": "The RTO normally has to be shorter than the MTD. Fitting the objective to what the current procedure can do reverses the logic: the BIA defines the business requirement and the recovery means are chosen to meet it.",
+   "f": [
+    "F134",
+    "F133",
+    "F132"
+   ]
+  },
+  {
+   "k": "S24",
+   "d": "D4",
+   "q": "【シナリオ】注文データは失ってよいのが直近1時間分までと事業部門が定めた。実際のバックアップは毎晩1回の差分と週1回のフルだけである。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] The business has stated that at most the last hour of order data may be lost. In practice there is only a nightly differential backup and a weekly full backup. What should the auditor recommend?",
+   "a": "現状では最大で約1日分を失いRPOを満たさないと指摘し、1時間以内の時点に復旧できる頻度のデータ保全に改めて復元を検証するよう勧告する。",
+   "aEn": "Point out that up to about a day of data could be lost, breaching the RPO, and recommend data protection frequent enough to recover to within one hour, with restoration verified.",
+   "e": "RPOは耐えられるデータ損失で決まり、保全の頻度を左右する。差分かどうかは復元の手間と媒体量の違いで、毎晩1回のままでは損失の幅は縮まらない。",
+   "eEn": "The RPO is set by tolerable data loss and drives backup frequency. Differential versus incremental affects restore effort and media, not the exposure window of a once-a-night schedule.",
+   "f": [
+    "F135",
+    "F139"
+   ]
+  },
+  {
+   "k": "S25",
+   "d": "D4",
+   "q": "【シナリオ】災害復旧計画の訓練は毎年、会議室で手順書を読み合わせるだけで、代替サイトの機器を動かしたことがない。重要システムの復旧時間は短い。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] Disaster recovery training consists each year of reading through the procedures in a meeting room; the alternate site equipment has never been operated, and critical systems have short recovery times. What should the auditor recommend?",
+   "a": "机上演習に加えて、模擬の運用環境で担当者が実際に役割を果たす機能演習を定期的に行い、復旧時間と手順の不備を確認して計画を直す。",
+   "aEn": "In addition to tabletop exercises, conduct periodic functional exercises in which staff actually perform their roles in a simulated operational environment, and update the plan for gaps in procedures and recovery time.",
+   "e": "机上演習は議論中心で機器を動かさないため、手順が実際に通るか、目標時間内に終わるかは確かめられない。計画は定期的なテストで実行の準備状況を確認する。",
+   "eEn": "Tabletop exercises are discussion-based and do not deploy equipment, so they cannot show whether procedures work or finish in time. Plans should be tested regularly to confirm readiness.",
+   "f": [
+    "F147",
+    "F144"
+   ]
+  },
+  {
+   "k": "S26",
+   "d": "D4",
+   "q": "【シナリオ】経営者は費用削減のため、待機中の代替拠点をホットサイトからコールドサイトに変える方針である。対象業務の復旧目標は数時間である。監査人は何を伝えるべきか。",
+   "qEn": "[Scenario] To cut costs, management plans to change the alternate site from a hot site to a cold site, although the recovery objective of the business function is a few hours. What should the auditor communicate?",
+   "a": "コールドサイトは機器がなく数時間での復旧は難しいことを示し、BIAの復旧要件と費用を比べて、要件を満たす方式を選ぶかリスクを正式に判断するよう促す。",
+   "aEn": "Explain that a cold site has no equipment and is unlikely to meet a recovery of a few hours, and urge management to weigh cost against BIA requirements and either choose a suitable option or make a formal risk decision.",
+   "e": "コールドサイトは電源や空調などの基盤のみで、機器の調達と設定が必要になる。安さは利点だが、復旧要件を満たすかが先である。監査人は判断を代行せず影響を伝える。",
+   "eEn": "A cold site provides only infrastructure such as power and cooling, so equipment must be procured and configured. Low cost is an advantage, but meeting recovery requirements comes first. The auditor conveys the impact without deciding for management.",
+   "f": [
+    "F136",
+    "F137",
+    "F132"
+   ]
+  },
+  {
+   "k": "S27",
+   "d": "D5",
+   "q": "【シナリオ】小規模な子会社で、経理担当者1人が仕入先の登録、支払の入力、支払の承認を行っている。増員はできない。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] At a small subsidiary, one accounting clerk registers vendors, enters payments and approves them. No additional staff can be hired. What should the auditor recommend?",
+   "a": "独立した者が仕入先の登録と支払を定期的に承認・検証する補完統制を置き、残るリスクを経営者が把握して管理する。",
+   "aEn": "Introduce compensating controls such as periodic approval and verification of vendor registrations and payments by an independent person, and have management understand and manage the residual risk.",
+   "e": "承認・保管・記録・検証は分離するのが原則である。分離できない場合は独立した承認や検証で補う。本人による自己点検は独立していないため補完統制にならない。",
+   "eEn": "Authorization, custody, recording and verification should be segregated. Where this is not possible, independent approval or review compensates. Self-checking by the same person is not independent and does not compensate.",
+   "f": [
+    "F158",
+    "F159"
+   ]
+  },
+  {
+   "k": "S28",
+   "d": "D5",
+   "q": "【シナリオ】保守作業で、5人の担当者が同じ管理者IDを共有し、パスワードは機器の導入時の初期値のままである。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] For maintenance work, five engineers share one administrator ID, and its password is still the vendor default. What should the auditor recommend?",
+   "a": "初期パスワードを直ちに交換し、原則として個人ごとのIDにして、共有が必要な場合は特別に承認し、構成員の変更時に認証子を変える。",
+   "aEn": "Change the default password immediately, use individual IDs as a rule, and where sharing is necessary, approve it specifically and change the authenticator whenever membership changes.",
+   "e": "初期値は導入時に交換する。共有の認証子は特別な承認がある場合に限る。構成員が変わっても変更しなければ、離れた人のアクセスが残る。定期変更だけでは初期値の問題も個人の特定も解決しない。",
+   "eEn": "Default passwords must be replaced at installation. Shared authenticators are used only when specifically approved, and must change when membership changes, or former members retain access. Periodic changes alone do not identify individuals.",
+   "f": [
+    "F156",
+    "F157"
+   ]
+  },
+  {
+   "k": "S29",
+   "d": "D5",
+   "q": "【シナリオ】社内ネットワークに接続した端末は信頼し、主要な業務システムに追加の確認なしでアクセスできる。在宅勤務が増えた。監査人は設計の方向をどう勧告すべきか。",
+   "qEn": "[Scenario] Devices connected to the internal network are trusted and can reach major business systems without further checks, and remote work has increased. What design direction should the auditor recommend?",
+   "a": "ネットワーク上の場所を信頼の根拠にせず、すべての通信を保護し、資源ごとにセッション単位で必要最小限の権限を与える構成へ移す。",
+   "aEn": "Stop treating network location as a basis for trust, secure all communication, and grant least-privilege access to each resource on a per-session basis.",
+   "e": "ゼロトラストでは場所だけでは信頼せず、ある資源の認証で別の資源へのアクセスを自動的に認めない。境界の防御を強めるだけでは、侵入後の横展開を防げない。",
+   "eEn": "Zero trust does not trust location alone, and authentication to one resource does not automatically grant access to another. Strengthening the perimeter alone does not stop lateral movement after a breach.",
+   "f": [
+    "F163",
+    "F164"
+   ]
+  },
+  {
+   "k": "S30",
+   "d": "D5",
+   "q": "【シナリオ】機密資料の漏えい対策として、IT部門はメール送信の監視製品を導入するだけの計画である。共有フォルダーは全社員が閲覧できる。監査人は何を勧告すべきか。",
+   "qEn": "[Scenario] To prevent leakage of confidential documents, IT plans only to deploy an email monitoring product, while shared folders can be read by all employees. What should the auditor recommend?",
+   "a": "経営者と関係部門の支持のもとで機微データと重大度を定義し、保存中・移動中・使用中を対象に分析して、共有には最小権限を適用する。",
+   "aEn": "With management and business support, define sensitive data and severity, analyze gaps across data at rest, in motion and in use, and apply least privilege to all shares.",
+   "e": "メールの監視は移動中のデータの一部しか守らない。保存中の共有フォルダーが開いていれば持ち出しの経路は残る。製品の導入より先に、守る対象の定義とリスク分析が要る。",
+   "eEn": "Email monitoring protects only part of data in motion. Open shared folders leave data at rest exposed to other exfiltration routes. Defining what to protect and analyzing risk must precede product deployment.",
+   "f": [
+    "F169",
+    "F170",
+    "F171"
+   ]
+  },
+  {
+   "k": "S31",
+   "d": "D5",
+   "q": "【シナリオ】電子契約の署名用秘密鍵を、担当者が紛失に備えて複数の場所にバックアップしている。監査人は何を指摘し勧告すべきか。",
+   "qEn": "[Scenario] The person responsible for electronic contracts keeps backups of the private signing key in several places in case it is lost. What should the auditor point out and recommend?",
+   "a": "署名用秘密鍵はバックアップやアーカイブをせず、写しを管理下で廃棄し、紛失や漏えいのおそれがあれば失効して新しい鍵に置き換えるよう勧告する。",
+   "aEn": "Recommend that private signing keys not be backed up or archived: destroy the copies under control, and revoke and replace the key if loss or compromise is suspected.",
+   "e": "写しが増えると本人以外が署名できる可能性が生まれ、否認防止の根拠が弱まる。署名用の鍵は失われたら新しく作ればよい。復号に使う鍵の扱いと混同しない。",
+   "eEn": "Copies make it possible for others to sign, weakening non-repudiation. A lost signing key can simply be replaced. This must not be confused with the handling of keys used for decryption.",
+   "f": [
+    "F175",
+    "F176",
+    "F177"
+   ]
+  },
+  {
+   "k": "S32",
+   "d": "D5",
+   "q": "【シナリオ】IaaSに業務システムを移した部門が、OSのパッチ適用はクラウド事業者の役割だと考え、実施していない。監査人は何を伝えるべきか。",
+   "qEn": "[Scenario] A department that moved its business system to IaaS believes that OS patching is the cloud provider's job and has not done it. What should the auditor communicate?",
+   "a": "IaaSではOS、ストレージ、アプリケーションは利用者の管理であることを示し、責任分担を文書化してパッチ管理の担当と手続を定めるよう勧告する。",
+   "aEn": "Explain that in IaaS the OS, storage and applications are managed by the customer, and recommend documenting the division of responsibility and assigning patch management.",
+   "e": "利用者が管理しないのは下位の基盤である。SaaSならOSは管理対象外だが、IaaSでは違う。サービスの型による責任の違いを理解しないと、統制の空白が生じる。",
+   "eEn": "What the customer does not manage is the underlying infrastructure. In SaaS the OS is outside the customer's control, but not in IaaS. Misunderstanding the service model leaves control gaps.",
+   "f": [
+    "F178"
+   ]
+  },
+  {
+   "k": "S33",
+   "d": "D5",
+   "q": "【シナリオ】私物のスマートフォンで社内メールを使いたいという要望が多い。社員は端末全体を会社に管理されることに抵抗している。監査人はどんな対応を勧めるべきか。",
+   "qEn": "[Scenario] Many employees want to use company email on personal smartphones but resist having the company manage the whole device. What approach should the auditor suggest?",
+   "a": "端末全体を登録せずに業務アプリを細かく制御するMAMを検討し、改造端末の利用を禁じて、適切に保護・監視できない端末は信頼しない。",
+   "aEn": "Consider MAM, which controls individual business apps without enrolling the whole device, prohibit jailbroken or rooted devices, and do not trust devices that cannot be adequately protected and monitored.",
+   "e": "MAMはMDMと違い端末の登録が不要で、私物端末の業務部分を守れる。ジェイルブレイクやroot化は組み込みの制限を回避する。無条件の許可も全面禁止も、リスクに見合う対応とは限らない。",
+   "eEn": "Unlike MDM, MAM does not require device enrollment and protects the business part of a personal device. Jailbreaking and rooting bypass built-in restrictions. Neither unconditional permission nor a total ban is necessarily proportionate.",
+   "f": [
+    "F181",
+    "F180"
+   ]
+  },
+  {
+   "k": "S34",
+   "d": "D5",
+   "q": "【シナリオ】社員による情報持ち出しが疑われる。IT担当者は該当のPCを起動してファイルを開き、内容を確認しようとしている。懲戒や訴訟の可能性がある。監査人は何を助言すべきか。",
+   "qEn": "[Scenario] An employee is suspected of taking information. An IT staff member is about to start the PC and open files to check them, and discipline or litigation is possible. What should the auditor advise?",
+   "a": "原本に触れず、書込みを防いでビットストリームイメージを取得し、ダイジェストで同一性を確かめて写しを分析し、取扱いをすべて記録する。",
+   "aEn": "Do not work on the original: acquire a bit-stream image with write protection, verify it with message digests, analyze the copy and document every handling of the evidence.",
+   "e": "起動やファイルを開く操作は原本を変化させ、証拠の信頼性を損なう。ビットストリームイメージは空き領域も含む。取扱いの記録がなければ、改ざんがないことを示せない。",
+   "eEn": "Starting the PC and opening files alters the original and undermines the evidence. A bit-stream image includes free and slack space. Without a chain of custody, freedom from tampering cannot be shown.",
+   "f": [
+    "F198",
+    "F199",
+    "F200"
+   ]
+  },
+  {
+   "k": "S35",
+   "d": "D5",
+   "q": "【シナリオ】ペネトレーションテストを外部と内部の両方で行う。依頼先は同じ評価者を使い、効率のためまず内部から実施すると提案した。監査人はどう助言すべきか。",
+   "qEn": "[Scenario] Penetration testing will be performed both externally and internally. The provider proposes using the same testers and starting with the internal test for efficiency. What should the auditor advise?",
+   "a": "同じ評価者なら外部テストを先に行い、内部の情報を先に得ないようにする。秘匿型にするかは目的と費用・リスクを踏まえて承認する。",
+   "aEn": "With the same testers, perform the external test first so that they do not gain inside information beforehand; approve any covert approach in light of objectives, cost and risk.",
+   "e": "内部を先に調べると、外部の攻撃者が知らない情報を使うことになり、外部テストの現実性が失われる。秘匿型は日常の状態をよく示すが、費用とリスクが大きい。",
+   "eEn": "Testing internally first gives the testers knowledge an outside attacker would lack, reducing the realism of the external test. Covert testing better reflects daily security but costs more and carries more risk.",
+   "f": [
+    "F190",
+    "F189",
+    "F191"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "cisa-1",
+   "title": {
+    "ja": "ケース：販売システムの変更とアクセスの統制監査",
+    "en": "Case: Audit of change and access controls in a sales system"
+   },
+   "body": {
+    "ja": [
+     "あなたは中堅卸売会社のIS監査人である。今回の監査対象は販売システムで、対象期間は直近の12か月である。監査の目的は、本番環境の変更管理とアクセス管理の統制が期間を通じて有効に運用されたかを評価することである。",
+     "システム管理部門の説明では、本番への変更はすべて変更チケットで申請し、部門長の承認後に反映する。緊急の変更は事後に承認する。監査人が受け取った変更チケットの一覧は、同部門の担当者が作成した。一方、本番サーバーは反映の履歴を自動で記録している。",
+     "アクセス権限は、四半期ごとに各業務部門の管理者が再認定することになっている。開発担当者のうち2名は、本番の管理者権限も持っている。部門の人数が少なく、権限を分けるのは難しいという。",
+     "監査人は前任の担当者から、昨年この部門向けに変更管理手順書の作成を手伝った者がいると聞いた。その者は今回の監査チームの一員に予定されている。",
+     "予備調査の結果は表のとおりである。監査手続、評価、報告の進め方を判断してほしい。"
+    ],
+    "en": [
+     "You are an IS auditor at a mid-sized wholesaler. The audit covers the sales system for the last 12 months. The objective is to evaluate whether change management and access controls over the production environment operated effectively throughout the period.",
+     "According to the system administration department, every production change is requested by change ticket and deployed after the department head's approval; emergency changes are approved afterward. The list of change tickets given to the auditor was prepared by a member of that department, while the production server automatically records the deployment history.",
+     "Access rights are to be recertified quarterly by the managers of each business department. Two developers also hold administrator rights in production. The department says it is too small to separate these rights.",
+     "A predecessor told the auditor that one person helped this department write its change management procedure last year. That person is scheduled to be a member of the current audit team.",
+     "The results of the preliminary survey are shown in the table. Decide how to proceed with the audit procedures, evaluation and reporting."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "予備調査の結果",
+      "en": "Preliminary survey results"
+     },
+     "headers": {
+      "ja": [
+       "項目",
+       "件数・状況"
+      ],
+      "en": [
+       "Item",
+       "Count or status"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "変更チケット一覧の件数",
+        "240件（うち緊急18件）"
+       ],
+       [
+        "本番サーバーの反映履歴の件数",
+        "263件"
+       ],
+       [
+        "アクセス再認定の記録",
+        "第1・第2四半期のみ提示"
+       ],
+       [
+        "本番の管理者権限を持つ開発担当者",
+        "2名"
+       ]
+      ],
+      "en": [
+       [
+        "Change tickets on the list",
+        "240 (18 emergency)"
+       ],
+       [
+        "Deployments in the server history",
+        "263"
+       ],
+       [
+        "Access recertification records",
+        "Provided for Q1 and Q2 only"
+       ],
+       [
+        "Developers with production admin rights",
+        "2"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "変更承認の統制をテストする標本の抽出で、最初に行うべきことはどれか。",
+      "en": "What should be done first when sampling to test the change approval control?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "一覧の240件から系統的無作為抽出を行い、承認の有無を確かめる。",
+        "en": "Select a systematic random sample from the 240 listed tickets and check approval."
+       },
+       "exp": {
+        "ja": "抽出方法は適切だが、母集団から漏れた23件分は決して選ばれない。母集団の確認が先である。",
+        "en": "The selection method is sound, but changes missing from the list can never be selected. The population must be verified first."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "緊急変更18件を全件テストし、結果を全体の結論とする。",
+        "en": "Test all 18 emergency changes and apply the result to all changes."
+       },
+       "exp": {
+        "ja": "緊急変更は別の性質の部分母集団で、全体を代表しない。通常の変更について何もいえない。",
+        "en": "Emergency changes are a distinct subpopulation that does not represent the whole, so nothing can be concluded about normal changes."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "本番サーバーの反映履歴と一覧を照合し、差の内容を確かめて母集団を確定する。",
+        "en": "Reconcile the server's deployment history with the list, investigate the difference and establish the population."
+       },
+       "exp": {
+        "ja": "反映履歴263件と一覧240件の差があり、一覧だけでは母集団が完全といえない。抽出前に信頼性を確かめる。",
+        "en": "The history shows 263 deployments but the list 240, so the list cannot be assumed complete. Data reliability must be tested before sampling."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "システム管理部門に、差の23件は軽微な変更である旨の確認書を求める。",
+        "en": "Ask the department to certify that the 23 differing items were minor changes."
+       },
+       "exp": {
+        "ja": "質問や確認書による証言的証拠だけでは十分でない。内容は記録で裏付ける必要がある。",
+        "en": "A written representation is testimonial evidence and is not sufficient alone; the items must be corroborated with records."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "照合の結果、差の23件にはチケットがなかった。変更管理統制の評価として適切なものはどれか。",
+      "en": "Reconciliation shows that the 23 differing items have no ticket. Which evaluation of the change management control is appropriate?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "期間を通じた一貫した適用がなく、運用有効性に不備があると評価し、原因を分析する。",
+        "en": "Conclude that the control was not consistently applied during the period, so operating effectiveness is deficient, and analyze the cause."
+       },
+       "exp": {
+        "ja": "運用有効性は対象期間の該当時点で一貫して適用されたかで評価する。承認を経ない反映があれば一貫していない。",
+        "en": "Operating effectiveness depends on consistent application throughout the period; deployments bypassing approval show it was not."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "手順書に承認の定めがあるため、設計も運用も有効と評価する。",
+        "en": "Conclude that design and operation are effective because the procedure requires approval."
+       },
+       "exp": {
+        "ja": "手順書は設計の証拠にはなりうるが、適用と運用の証拠にはならない。",
+        "en": "A procedure may evidence design, but not implementation or operation."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "240件のチケットに承認があれば、差の23件は評価の対象外とする。",
+        "en": "If the 240 tickets are approved, exclude the 23 items from the evaluation."
+       },
+       "exp": {
+        "ja": "統制を迂回した取引こそ不備である。除外すると結果をゆがめる。",
+        "en": "Items that bypassed the control are precisely the deficiency; excluding them distorts the result."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "サンプリングリスクによるものとみなし、標本数を増やして再テストする。",
+        "en": "Treat this as sampling risk and retest with a larger sample."
+       },
+       "exp": {
+        "ja": "照合で全件の差が判明している。標本が母集団を代表しないという問題ではない。",
+        "en": "The reconciliation identified the gap across all items; it is not a matter of a sample misrepresenting the population."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "第3・第4四半期の再認定について、部門は「実施したが記録を残していない」と述べた。適切な対応はどれか。",
+      "en": "For Q3 and Q4 recertification, the department says it was performed but not recorded. What is the appropriate response?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "現時点で各管理者が再認定するのを観察し、第3・第4四半期の運用の証拠とする。",
+        "en": "Observe the managers recertifying now and treat this as evidence for Q3 and Q4."
+       },
+       "exp": {
+        "ja": "観察はその時点の実施には有力な証拠だが、過去の時点の運用は示さない。",
+        "en": "Observation is reliable evidence for that moment only; it does not show operation at earlier times."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "第1・第2四半期の記録が適切なら、年間を通じて有効と推定する。",
+        "en": "If the Q1 and Q2 records are adequate, presume effectiveness for the whole year."
+       },
+       "exp": {
+        "ja": "一部の期間の結果は、残りの期間の一貫した適用を示さない。",
+        "en": "Results for part of the period do not show consistent application during the rest."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "監査人が第3・第4四半期の再認定を代わりに実施して記録を補う。",
+        "en": "Have the auditor perform the Q3 and Q4 recertification to fill the records."
+       },
+       "exp": {
+        "ja": "監査人が経営者の管理機能を代行すると客観性を損なう。過去の運用の証拠にもならない。",
+        "en": "Performing a management function impairs objectivity and still provides no evidence of past operation."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "説明だけでは運用の証拠とせず、他の裏付けがなければ2四半期は有効性を立証できないと扱う。",
+        "en": "Do not accept the statement as evidence of operation; without corroboration, effectiveness for those two quarters cannot be demonstrated."
+       },
+       "exp": {
+        "ja": "質問だけの証拠は十分でない。期間を通じた運用を裏付けられない以上、有効とは結論できない。",
+        "en": "Inquiry alone is not sufficient. Without corroboration of operation throughout the period, the control cannot be concluded effective."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "開発担当者2名の本番管理者権限について、部門の事情を踏まえた勧告はどれか。",
+      "en": "Which recommendation about the two developers' production admin rights fits the department's circumstances?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "開発担当者2名が、自分の反映内容を毎月互いに記録せず口頭で確認する。",
+        "en": "Have the two developers verbally check their own deployments each month without records."
+       },
+       "exp": {
+        "ja": "当事者どうしの確認は独立した検証ではなく、記録がなければ実施も示せない。",
+        "en": "Checks among the parties involved are not independent, and without records performance cannot be shown."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "権限の使用を記録し、開発に関与しない者が反映内容と承認を定期的に検証する補完統制を置く。",
+        "en": "Log use of the rights and have someone not involved in development periodically verify deployments against approvals as a compensating control."
+       },
+       "exp": {
+        "ja": "分離が難しい場合は独立した検証で補い、残るリスクを管理する。反映履歴という検証の材料もある。",
+        "en": "Where segregation is impractical, independent verification compensates and residual risk is managed; the deployment history supports such verification."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "部門長の説明どおり分離は不可能なので、指摘事項にはしない。",
+        "en": "Accept that separation is impossible and raise no finding."
+       },
+       "exp": {
+        "ja": "分離できない事情はリスクをなくさない。補完統制と残余リスクの管理が必要である。",
+        "en": "Inability to segregate does not remove the risk; compensating controls and residual risk management are needed."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "四半期の再認定で2名の権限を確認すれば、職務分掌の問題は解消する。",
+        "en": "Confirming the two users' rights in quarterly recertification resolves the segregation issue."
+       },
+       "exp": {
+        "ja": "再認定は権限の必要性の確認で、権限を使った無承認の反映は検出しない。",
+        "en": "Recertification confirms the need for access; it does not detect unapproved deployments made with that access."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "手順書の作成を手伝った者の扱いとして最も適切なものはどれか。",
+      "en": "What is the most appropriate treatment of the person who helped write the procedure?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "手順書の内容を最もよく知るので、変更管理の主担当にする。",
+        "en": "Make the person lead on change management because they know the procedure best."
+       },
+       "exp": {
+        "ja": "知識はあっても自分の仕事を評価することになり、客観性が保てない。",
+        "en": "Despite the knowledge, the person would be assessing their own work and could not remain objective."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "本人が公平に評価すると誓約すれば、担当を変えなくてよい。",
+        "en": "Keep the assignment if the person pledges to be impartial."
+       },
+       "exp": {
+        "ja": "精神的な姿勢だけでは外観的独立性を満たさない。第三者が疑う状況が残る。",
+        "en": "A state of mind alone does not satisfy independence in appearance; an informed third party could still doubt it."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "変更管理の評価から外し、関与していない監査人に担当させる。",
+        "en": "Remove the person from evaluating change management and assign an auditor who was not involved."
+       },
+       "exp": {
+        "ja": "自分が作成に関与した手順を評価すると自己レビューの脅威が生じ、外観的独立性も疑われる。",
+        "en": "Evaluating a procedure one helped create poses a self-review threat and casts doubt on independence in appearance."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "担当は変えず、監査報告書に本人の関与を記載しないことにする。",
+        "en": "Keep the assignment and omit the involvement from the report."
+       },
+       "exp": {
+        "ja": "独立性への影響を伏せるのは不適切で、脅威への対処にもならない。",
+        "en": "Concealing a matter affecting independence is inappropriate and does not address the threat."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cisa-2",
+   "title": {
+    "ja": "ケース：会計システム移行の稼働判定",
+    "en": "Case: Go-live decision for an accounting system migration"
+   },
+   "body": {
+    "ja": [
+     "あなたは製造会社の内部監査部門に属するIS監査人で、会計システムの刷新プロジェクトを監査している。旧システムから新システムへ残高と取引データを移し、月初に切り替える計画である。",
+     "プロジェクトの方針では、稼働の条件を三つ定めている。第一に、移行データが送信元と一致すること。第二に、実際の利用者による受入テストが権限者に承認されること。第三に、切り戻し計画が検証されていることである。",
+     "データ移行の担当者は、抽出時に件数と金額の管理合計を作成した。新システムへの取込み後の照合結果は表1のとおりである。受入テストと切り戻し計画の状況は表2にまとめた。",
+     "プロジェクトマネージャーは、経理の繁忙期を避けるため予定日の稼働を強く希望している。差異は稼働後に直せると述べ、監査人に稼働してよいかの判断を求めた。",
+     "また、新システムは周辺の販売システムから売上データを毎日受け取る。このインターフェースの運用担当はまだ決まっていない。"
+    ],
+    "en": [
+     "You are an IS auditor in the internal audit department of a manufacturer, auditing the project to replace the accounting system. Balances and transaction data are to be moved from the old to the new system, with cutover at the start of a month.",
+     "Project policy sets three conditions for go-live. First, migrated data must match the source. Second, user acceptance testing by actual users must be approved by an authorized person. Third, the backout plan must have been verified.",
+     "The data migration team created control totals of counts and amounts at extraction. The reconciliation after loading into the new system is shown in Table 1. The status of acceptance testing and the backout plan is summarized in Table 2.",
+     "The project manager strongly wants to go live on schedule to avoid the accounting peak season. The manager says differences can be fixed after go-live and asks the auditor to decide whether the system may go live.",
+     "The new system also receives sales data daily from a peripheral sales system. No one has yet been assigned to operate this interface."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "表1 移行後の照合結果",
+      "en": "Table 1: Post-migration reconciliation"
+     },
+     "headers": {
+      "ja": [
+       "データ",
+       "抽出時の管理合計",
+       "取込み後"
+      ],
+      "en": [
+       "Data",
+       "Control total at extraction",
+       "After loading"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "売掛金明細の件数",
+        "12,480件",
+        "12,480件"
+       ],
+       [
+        "売掛金の金額合計",
+        "842百万円",
+        "839百万円"
+       ],
+       [
+        "固定資産の件数",
+        "1,305件",
+        "1,305件"
+       ]
+      ],
+      "en": [
+       [
+        "Receivable items (count)",
+        "12,480",
+        "12,480"
+       ],
+       [
+        "Receivables (total amount)",
+        "JPY 842 million",
+        "JPY 839 million"
+       ],
+       [
+        "Fixed assets (count)",
+        "1,305",
+        "1,305"
+       ]
+      ]
+     }
+    },
+    {
+     "title": {
+      "ja": "表2 テストと計画の状況",
+      "en": "Table 2: Status of testing and plans"
+     },
+     "headers": {
+      "ja": [
+       "項目",
+       "状況"
+      ],
+      "en": [
+       "Item",
+       "Status"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "受入テスト",
+        "経理の利用者が実施。不合格2件、承認は未取得"
+       ],
+       [
+        "切り戻し計画",
+        "文書は作成済み。検証は未実施"
+       ],
+       [
+        "不合格の対応計画",
+        "プロジェクト内で作成。事業・運用部門の承認なし"
+       ]
+      ],
+      "en": [
+       [
+        "User acceptance testing",
+        "Performed by accounting users; 2 failures; not yet approved"
+       ],
+       [
+        "Backout plan",
+        "Documented; not verified"
+       ],
+       [
+        "Remediation plan for failures",
+        "Drafted within the project; no business or operations approval"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "表1の結果の評価として適切なものはどれか。",
+      "en": "Which assessment of the results in Table 1 is appropriate?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "件数がすべて一致するため、移行は完全で正確である。",
+        "en": "All counts agree, so the migration is complete and accurate."
+       },
+       "exp": {
+        "ja": "件数の一致は正確性を示さない。金額は3百万円少ない。",
+        "en": "Matching counts do not show accuracy; the amount is short by JPY 3 million."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "差は金額合計の1%未満なので、移行の確認は完了としてよい。",
+        "en": "The difference is under 1% of the total, so verification can be considered complete."
+       },
+       "exp": {
+        "ja": "方針は一致を求めており、許容差は定めていない。原因が不明のまま受け入れられない。",
+        "en": "The policy requires a match and sets no tolerance; an unexplained difference cannot be accepted."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "固定資産が一致しているので、売掛金も同じ方法で正しく変換されたと推定できる。",
+        "en": "Because fixed assets agree, receivables can be presumed converted correctly."
+       },
+       "exp": {
+        "ja": "別のデータの結果は、差がある項目の正確性を示さない。",
+        "en": "Results for other data say nothing about the accuracy of the item that differs."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "件数は一致するが金額に差があるため、移行データは一致しておらず、原因の調査が必要である。",
+        "en": "Counts agree but amounts differ, so the migrated data do not match and the cause must be investigated."
+       },
+       "exp": {
+        "ja": "稼働条件は送信元との一致である。件数が同じでも値の欠落や変換の誤りはありうる。",
+        "en": "The go-live condition is agreement with the source. Equal counts do not rule out lost values or conversion errors."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "売掛金の差異を調査するための手続として最も適切なものはどれか。",
+      "en": "Which procedure is most appropriate to investigate the receivables difference?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "新システムの画面で無作為に数件を目視し、表示が崩れていないことを確かめる。",
+        "en": "Visually check a few random records on the new system to confirm they display properly."
+       },
+       "exp": {
+        "ja": "表示の確認は送信元との一致を検証しない。差の原因も特定できない。",
+        "en": "Checking the display does not verify agreement with the source or identify the cause."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "両システムで得意先別の残高報告を実行して比較し、差のある明細を有資格者がレビューする。",
+        "en": "Run customer balance reports on both systems, compare them and have qualified staff review the differing items."
+       },
+       "exp": {
+        "ja": "同じ報告の比較で差の所在を絞れる。重要な差異は有資格者がレビューする。",
+        "en": "Comparing the same report on both systems localizes the difference, and significant differences are reviewed by qualified staff."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "新システム単独で単体テストを再実行し、合格すれば差異を解消とする。",
+        "en": "Rerun unit tests in the new system alone and regard the difference as resolved if they pass."
+       },
+       "exp": {
+        "ja": "単体テストはモジュールの論理の確認で、移行した実データの一致は確かめない。",
+        "en": "Unit tests check module logic, not whether the migrated data agree."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "新システムの残高に3百万円の調整仕訳を入れて、合計を一致させる。",
+        "en": "Post a JPY 3 million adjusting entry in the new system so the totals agree."
+       },
+       "exp": {
+        "ja": "合計を合わせても誤った明細は残る。原因を隠して監査証跡を損なう。",
+        "en": "Forcing the total leaves wrong items in place, hides the cause and damages the audit trail."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "受入テストの状況について、稼働前に求めるべきことはどれか。",
+      "en": "What should be required before go-live regarding acceptance testing?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "不合格への対応計画に事業部門と運用部門の承認を得て、受入の権限者の承認を記録する。",
+        "en": "Obtain business and operations approval of the remediation plan for failures and record the authorized acceptance."
+       },
+       "exp": {
+        "ja": "テストは実際の利用者が行っているが、承認と対応計画の承認が欠けている。",
+        "en": "Actual users performed the test, but the acceptance approval and approval of the remediation plan are missing."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "プロジェクトの担当者が利用者に代わって再テストし、合格を記録する。",
+        "en": "Have project staff retest on behalf of users and record a pass."
+       },
+       "exp": {
+        "ja": "受入テストは代表者ではなく実際の利用者が行う。",
+        "en": "Acceptance testing is performed by actual users, not representatives."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "利用者が実施したので条件は満たしており、不合格2件は記録から除く。",
+        "en": "Treat the condition as met because users performed the test, and remove the two failures from the record."
+       },
+       "exp": {
+        "ja": "実施と承認は別である。結果は完全かつ正確でなければならない。",
+        "en": "Performance and approval are different, and results must be complete and accurate."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "システムテストが合格していれば、受入の承認は稼働後でよい。",
+        "en": "If system testing passed, acceptance approval can wait until after go-live."
+       },
+       "exp": {
+        "ja": "システムテストは要件適合の確認で、利用者の受入の代わりにならない。",
+        "en": "System testing checks requirements and does not substitute for user acceptance."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "プロジェクトマネージャーから稼働の可否の判断を求められた。監査人の対応として適切なものはどれか。",
+      "en": "The project manager asks the auditor to decide on go-live. What is the appropriate response?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "監査人の権限で稼働の延期を決定し、新しい日程を指示する。",
+        "en": "Decide on the auditor's authority to postpone and set a new date."
+       },
+       "exp": {
+        "ja": "日程の決定は経営者の役割である。監査人が担うと独立性を損なう。",
+        "en": "Scheduling is a management role; assuming it impairs independence."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "差異は稼働後に直せるとして、稼働を承認する署名をする。",
+        "en": "Sign off the go-live on the basis that differences can be fixed later."
+       },
+       "exp": {
+        "ja": "監査人は稼働を承認する立場にない。条件も満たしていない。",
+        "en": "The auditor is not the go-live approver, and the conditions are not met."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "三条件の未達とリスクを権限者に報告し、稼働の判断は経営者に委ねる。",
+        "en": "Report the three unmet conditions and the risks to those in authority, leaving the go-live decision to management."
+       },
+       "exp": {
+        "ja": "金額の差、未承認の受入、未検証の切り戻しがある。監査人は事実とリスクを伝え、経営判断はしない。",
+        "en": "There is an amount difference, unapproved acceptance and an unverified backout plan. The auditor communicates facts and risks without making the management decision."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "監査は稼働後に行うものなので、現段階では何も伝えない。",
+        "en": "Say nothing now because audits are performed after go-live."
+       },
+       "exp": {
+        "ja": "進行中のプロジェクトでは、早い指摘ほど手戻りを減らせる。",
+        "en": "In an ongoing project, early observations reduce rework."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "販売システムとのインターフェースについて、稼働前の勧告はどれか。",
+      "en": "Which pre-go-live recommendation applies to the sales system interface?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "自動転送なので担当は置かず、月末の決算で差があれば調べる。",
+        "en": "Assign no one because the transfer is automated, and investigate at month-end if differences appear."
+       },
+       "exp": {
+        "ja": "自動でも失敗は起きる。月末まで待つと誤りの適時の解決にならない。",
+        "en": "Automated transfers still fail, and waiting until month-end is not timely resolution."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "運用の役割と責任を割り当て、管理合計などで網羅性と正確性を確かめ、誤りを適時に解決する手続を定める。",
+        "en": "Assign operational roles and responsibilities, verify completeness and accuracy with control totals or similar, and define timely error resolution."
+       },
+       "exp": {
+        "ja": "インターフェースは担当の割当と方針・手続が必要で、網羅性・正確性・正当性を合理的に保証する設計が求められる。",
+        "en": "Interfaces need assigned responsibility and procedures, designed to give reasonable assurance of completeness, accuracy and validity."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "送信側の担当者が必要に応じて手作業でファイルを送り、記録は省く。",
+        "en": "Let the sending side transfer files manually when needed, without records."
+       },
+       "exp": {
+        "ja": "臨時の転送も追跡し、監査証跡を残すべきである。",
+        "en": "All transfers, including ad hoc ones, should be tracked with an audit trail."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "受信データは利用者が自由に修正できるようにして、誤りに備える。",
+        "en": "Allow users to freely edit received data to cope with errors."
+       },
+       "exp": {
+        "ja": "データの変更は統制すべきで、自由な修正は完全性を損なう。",
+        "en": "Changes to data must be controlled; free editing undermines integrity."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cisa-3",
+   "title": {
+    "ja": "ケース：通信販売会社の事業レジリエンス監査",
+    "en": "Case: Business resilience audit of a mail-order company"
+   },
+   "body": {
+    "ja": [
+     "あなたは通信販売会社の事業レジリエンスを監査するIS監査人である。同社は本社のサーバー室で受注、出荷、会計の各システムを運用している。",
+     "昨年、事業影響分析が実施され、業務ごとの最大許容停止時間とデータ損失の許容範囲が経営者に承認された。内容は表1のとおりである。IT部門はその後、表2の復旧の仕組みを整えた。",
+     "受注システムは、今年の春にクラウド上の新しい基盤へ移行した。災害復旧計画書は移行前の構成のままで、連絡先一覧には退職者が含まれる。",
+     "バックアップは本社サーバー室の隣の倉庫に保管している。復元のテストは行っていない。訓練は年1回、会議室で手順を読み合わせる形式である。",
+     "経営者は、代替拠点の費用を抑えたいと考えている。監査人は、承認された復旧要件を満たしているかを評価し、優先すべき改善を報告する。"
+    ],
+    "en": [
+     "You are an IS auditor examining the business resilience of a mail-order company. The company runs its order, shipping and accounting systems in the server room at head office.",
+     "Last year a business impact analysis was performed, and management approved the maximum tolerable downtime and tolerable data loss for each business function, as shown in Table 1. IT then set up the recovery arrangements in Table 2.",
+     "The order system was migrated this spring to a new platform in the cloud. The disaster recovery plan still describes the old configuration, and the contact list includes former employees.",
+     "Backups are kept in a storeroom next to the head office server room. Restoration has never been tested. Training is held once a year by reading through the procedures in a meeting room.",
+     "Management wants to keep the cost of alternate facilities low. The auditor is to assess whether the approved recovery requirements are met and report the priority improvements."
+    ]
+   },
+   "tables": [
+    {
+     "title": {
+      "ja": "表1 承認された復旧要件",
+      "en": "Table 1: Approved recovery requirements"
+     },
+     "headers": {
+      "ja": [
+       "業務",
+       "最大許容停止時間",
+       "許容するデータ損失"
+      ],
+      "en": [
+       "Function",
+       "Maximum tolerable downtime",
+       "Tolerable data loss"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "受注",
+        "4時間",
+        "15分"
+       ],
+       [
+        "出荷",
+        "24時間",
+        "4時間"
+       ],
+       [
+        "会計",
+        "72時間",
+        "24時間"
+       ]
+      ],
+      "en": [
+       [
+        "Order entry",
+        "4 hours",
+        "15 minutes"
+       ],
+       [
+        "Shipping",
+        "24 hours",
+        "4 hours"
+       ],
+       [
+        "Accounting",
+        "72 hours",
+        "24 hours"
+       ]
+      ]
+     }
+    },
+    {
+     "title": {
+      "ja": "表2 現在の復旧の仕組み",
+      "en": "Table 2: Current recovery arrangements"
+     },
+     "headers": {
+      "ja": [
+       "システム",
+       "目標復旧時間",
+       "データ保全"
+      ],
+      "en": [
+       "System",
+       "Recovery time objective",
+       "Data protection"
+      ]
+     },
+     "rows": {
+      "ja": [
+       [
+        "受注",
+        "6時間",
+        "1時間ごとの複製"
+       ],
+       [
+        "出荷",
+        "12時間",
+        "毎晩1回のバックアップ"
+       ],
+       [
+        "会計",
+        "48時間",
+        "毎晩1回のバックアップ"
+       ]
+      ],
+      "en": [
+       [
+        "Order",
+        "6 hours",
+        "Hourly replication"
+       ],
+       [
+        "Shipping",
+        "12 hours",
+        "Nightly backup"
+       ],
+       [
+        "Accounting",
+        "48 hours",
+        "Nightly backup"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "q": {
+      "ja": "表1と表2を比べて、承認された要件を満たしていない組合せはどれか。",
+      "en": "Comparing Tables 1 and 2, which set of items fails to meet the approved requirements?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "受注の復旧時間と出荷の復旧時間",
+        "en": "Order recovery time and shipping recovery time"
+       },
+       "exp": {
+        "ja": "出荷の目標12時間は許容24時間より短く、満たしている。データ損失の未達も漏れている。",
+        "en": "Shipping's 12-hour objective is within 24 hours, and the data loss gaps are missed."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "出荷と会計のデータ損失",
+        "en": "Shipping and accounting data loss"
+       },
+       "exp": {
+        "ja": "会計は許容24時間で毎晩の保全に合う。受注の2つの未達が漏れている。",
+        "en": "Accounting tolerates 24 hours, which nightly backup meets, and both order gaps are missed."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "受注の復旧時間、受注のデータ損失、出荷のデータ損失",
+        "en": "Order recovery time, order data loss and shipping data loss"
+       },
+       "exp": {
+        "ja": "受注は6時間で4時間を超え、1時間ごとの複製は15分を超える。出荷は毎晩のバックアップで4時間を超える。会計は両方満たす。",
+        "en": "Order recovery of 6 hours exceeds 4, hourly replication exceeds 15 minutes, and nightly backup for shipping exceeds 4 hours. Accounting meets both."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "受注の復旧時間のみ",
+        "en": "Order recovery time only"
+       },
+       "exp": {
+        "ja": "受注のデータ損失と出荷のデータ損失も要件を超える。",
+        "en": "Order data loss and shipping data loss also exceed the requirements."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "q": {
+      "ja": "出荷のデータ保全について最も適切な勧告はどれか。",
+      "en": "Which recommendation on shipping data protection is most appropriate?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "4時間以内の時点に戻せる間隔で保全するよう改め、復元を検証する。",
+        "en": "Protect the data at intervals that allow recovery to within 4 hours, and verify restoration."
+       },
+       "exp": {
+        "ja": "RPOはデータ損失の許容で決まる。保全の間隔を要件内にする必要がある。",
+        "en": "The RPO is set by tolerable loss, so the protection interval must be within it."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "目標復旧時間を12時間から8時間に短縮する。",
+        "en": "Shorten the recovery time objective from 12 to 8 hours."
+       },
+       "exp": {
+        "ja": "復旧時間はすでに要件内で、データ損失の幅は変わらない。",
+        "en": "Recovery time already meets the requirement, and the data loss window is unchanged."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "毎晩の差分バックアップを毎晩のフルバックアップに変える。",
+        "en": "Replace the nightly differential backup with a nightly full backup."
+       },
+       "exp": {
+        "ja": "復元は簡単になりうるが、1日1回なら最大約1日分を失う点は同じである。",
+        "en": "Restoration may be simpler, but once a day still risks losing about a day of data."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "許容するデータ損失を24時間に書き換えて、現状に合わせる。",
+        "en": "Rewrite the tolerable data loss to 24 hours to match current practice."
+       },
+       "exp": {
+        "ja": "要件は事業影響分析に基づき経営者が承認したもので、仕組みの都合で変えない。",
+        "en": "The requirement was approved on the basis of the BIA and is not changed to suit existing arrangements."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "q": {
+      "ja": "災害復旧計画書の状態への対応として適切なものはどれか。",
+      "en": "What is the appropriate action on the state of the disaster recovery plan?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "クラウドに移行したので、受注システムは計画の対象から外す。",
+        "en": "Remove the order system from the plan because it is now in the cloud."
+       },
+       "exp": {
+        "ja": "クラウドに移しても業務の復旧要件は残る。復旧の手順は必要である。",
+        "en": "Moving to the cloud does not remove the recovery requirement; procedures are still needed."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "次の年次の見直しまで現行のままにし、発災時に担当者が判断する。",
+        "en": "Leave it until the next annual review and let staff decide at the time of a disaster."
+       },
+       "exp": {
+        "ja": "古い構成と連絡先では発動できない。重要な変更時に見直す必要がある。",
+        "en": "The plan cannot be executed with old configuration and contacts; it must be revised on significant change."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "連絡先一覧だけを直し、手順は移行前のままとする。",
+        "en": "Correct only the contact list and keep the pre-migration procedures."
+       },
+       "exp": {
+        "ja": "手順が現在の構成に合わなければ復旧できない。",
+        "en": "Recovery will fail if the procedures do not match the current configuration."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "移行後の構成と現在の連絡先に更新し、重要な変更のたびに見直す手続を設ける。",
+        "en": "Update it for the post-migration configuration and current contacts, and require review whenever significant changes occur."
+       },
+       "exp": {
+        "ja": "基盤の移行は重要な変更である。定期の見直しに加え、変更時の見直しと連絡先のより頻繁な確認が必要である。",
+        "en": "Migration is a significant change. Plans are reviewed on schedule and on significant change, and contacts more frequently."
+       },
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "q": {
+      "ja": "バックアップの保管と復元について、最優先の改善はどれか。",
+      "en": "Which improvement to backup storage and restoration has top priority?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "倉庫の鍵を増やし、担当者がいつでも取り出せるようにする。",
+        "en": "Issue more storeroom keys so staff can retrieve media at any time."
+       },
+       "exp": {
+        "ja": "アクセスを広げるだけで、同時被災も復元の確認も解決しない。",
+        "en": "This only widens access and solves neither common disaster exposure nor verification."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "本社と同時に被災しないオフサイトに保管し、復元テストを定期的に行う。",
+        "en": "Store backups offsite where the same disaster will not reach them, and test restoration periodically."
+       },
+       "exp": {
+        "ja": "隣の倉庫はサーバー室と同時に被災しうる。復元できることは試さないとわからない。",
+        "en": "A storeroom next door can be hit by the same event, and restorability is unknown until tested."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "バックアップの世代数を増やし、保管場所は変えない。",
+        "en": "Keep more backup generations in the same location."
+       },
+       "exp": {
+        "ja": "同じ場所が被災すれば全世代を失う。",
+        "en": "All generations are lost if that location is damaged."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "バックアップ処理の成功メッセージを毎日確認すれば、復元テストは不要とする。",
+        "en": "Check backup success messages daily and omit restoration testing."
+       },
+       "exp": {
+        "ja": "取得の成功は、復元して使えることを示さない。",
+        "en": "A successful backup job does not show that data can be restored and used."
+       },
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "q": {
+      "ja": "受注の復旧に向けて経営者へ伝える内容として最も適切なものはどれか。",
+      "en": "What is the most appropriate message to management about order system recovery?"
+     },
+     "options": [
+      {
+       "label": {
+        "ja": "費用が最も安いコールドサイトにすれば、4時間の要件を満たせる。",
+        "en": "Choosing the cheapest option, a cold site, will meet the 4-hour requirement."
+       },
+       "exp": {
+        "ja": "コールドサイトは機器がなく、数時間での復旧には向かない。",
+        "en": "A cold site has no equipment and is unsuited to recovery within hours."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "訓練の読み合わせを年2回に増やせば、要件は満たされる。",
+        "en": "Reading through procedures twice a year will satisfy the requirements."
+       },
+       "exp": {
+        "ja": "机上の確認を増やしても、復旧の仕組みの能力は変わらない。",
+        "en": "More discussion-based exercises do not change the capability of the recovery arrangements."
+       },
+       "ok": false
+      },
+      {
+       "label": {
+        "ja": "要件を満たす復旧手段には追加費用が要ることを示し、投資するか要件とリスクを正式に見直すかの判断を求める。",
+        "en": "Show that meeting the requirements needs additional cost, and ask management to decide either to invest or to formally reconsider the requirement and risk."
+       },
+       "exp": {
+        "ja": "費用を抑える希望はあるが、現状は承認済みの4時間と15分を満たさない。判断は経営者が行う。",
+        "en": "Management wants low cost, but the approved 4 hours and 15 minutes are not met. The decision rests with management."
+       },
+       "ok": true
+      },
+      {
+       "label": {
+        "ja": "監査人が目標復旧時間を4時間に書き換えて、指摘を終了する。",
+        "en": "The auditor rewrites the objective to 4 hours and closes the finding."
+       },
+       "exp": {
+        "ja": "数字を直しても能力は変わらず、監査人が経営者の役割を担うことになる。",
+        "en": "Changing the number does not change capability, and the auditor would be assuming a management role."
+       },
+       "ok": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "d": "D1",
+   "title": "倫理と独立性の全体像",
+   "titleEn": "Overview of ethics and independence",
+   "tree": {
+    "label": "倫理と独立性",
+    "labelEn": "Ethics and independence",
+    "children": [
+     {
+      "label": "職業倫理規程",
+      "labelEn": "Code of Professional Ethics",
+      "children": [
+       {
+        "label": "公平・勤勉・正当な注意",
+        "labelEn": "Impartiality, diligence and due care"
+       },
+       {
+        "label": "機密保持",
+        "labelEn": "Confidentiality",
+        "note": "法律が開示を求める場合を除く",
+        "noteEn": "Except where the law requires disclosure"
+       },
+       {
+        "label": "重要な事実をすべて報告",
+        "labelEn": "Report all material facts"
+       }
+      ]
+     },
+     {
+      "label": "独立性",
+      "labelEn": "Independence",
+      "children": [
+       {
+        "label": "精神的独立性",
+        "labelEn": "Independence of mind"
+       },
+       {
+        "label": "外観的独立性",
+        "labelEn": "Independence in appearance"
+       }
+      ]
+     },
+     {
+      "label": "独立性への脅威",
+      "labelEn": "Threats to independence",
+      "children": [
+       {
+        "label": "経営参加の脅威",
+        "labelEn": "Management participation threat",
+        "note": "経営者の役割を担う",
+        "noteEn": "Assuming a management role"
+       },
+       {
+        "label": "自己レビューの脅威",
+        "labelEn": "Self-review threat",
+        "note": "自分の仕事を自分で評価する",
+        "noteEn": "Assessing one's own work"
+       }
+      ]
+     },
+     {
+      "label": "監査憲章",
+      "labelEn": "Audit charter",
+      "note": "目的・権限・責任を定め、ガバナンスを担う者が承認",
+      "noteEn": "Defines purpose, authority and responsibility; approved by those charged with governance"
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "リスクベース監査の全体像",
+   "titleEn": "Overview of risk-based auditing",
+   "tree": {
+    "label": "リスクベース監査",
+    "labelEn": "Risk-based audit",
+    "children": [
+     {
+      "label": "監査リスク",
+      "labelEn": "Audit risk",
+      "note": "誤った結論に至るリスク",
+      "noteEn": "Risk of reaching an incorrect conclusion",
+      "children": [
+       {
+        "label": "固有リスク",
+        "labelEn": "Inherent risk"
+       },
+       {
+        "label": "統制リスク",
+        "labelEn": "Control risk"
+       },
+       {
+        "label": "発見リスク",
+        "labelEn": "Detection risk"
+       }
+      ]
+     },
+     {
+      "label": "計画",
+      "labelEn": "Planning",
+      "children": [
+       {
+        "label": "監査ユニバース",
+        "labelEn": "Audit universe"
+       },
+       {
+        "label": "優先順位",
+        "labelEn": "Prioritization",
+        "note": "事業への影響、前回監査の時期、過去の勧告",
+        "noteEn": "Business impact, time since last audit, past recommendations"
+       },
+       {
+        "label": "年次監査計画",
+        "labelEn": "Annual audit plan"
+       },
+       {
+        "label": "個別の監査計画",
+        "labelEn": "Engagement audit plan",
+        "note": "重要な変更があれば更新",
+        "noteEn": "Updated for significant changes"
+       }
+      ]
+     },
+     {
+      "label": "統制",
+      "labelEn": "Controls",
+      "children": [
+       {
+        "label": "全般統制",
+        "labelEn": "General controls",
+        "note": "他の統制の土台",
+        "noteEn": "Foundation for other controls"
+       },
+       {
+        "label": "アプリケーション統制",
+        "labelEn": "Application controls"
+       },
+       {
+        "label": "ユーザー統制",
+        "labelEn": "User controls"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D1",
+   "title": "監査証拠と報告の全体像",
+   "titleEn": "Overview of audit evidence and reporting",
+   "tree": {
+    "label": "証拠と報告",
+    "labelEn": "Evidence and reporting",
+    "children": [
+     {
+      "label": "証拠の性質",
+      "labelEn": "Qualities of evidence",
+      "children": [
+       {
+        "label": "十分性",
+        "labelEn": "Sufficiency",
+        "note": "量の尺度",
+        "noteEn": "Measure of quantity"
+       },
+       {
+        "label": "適切性",
+        "labelEn": "Appropriateness",
+        "note": "質の尺度",
+        "noteEn": "Measure of quality"
+       }
+      ]
+     },
+     {
+      "label": "収集技法",
+      "labelEn": "Collection techniques",
+      "children": [
+       {
+        "label": "質問",
+        "labelEn": "Inquiry",
+        "note": "単独では不十分",
+        "noteEn": "Not sufficient on its own"
+       },
+       {
+        "label": "観察",
+        "labelEn": "Observation",
+        "note": "その時点の証拠に限る",
+        "noteEn": "Evidence for that moment only"
+       },
+       {
+        "label": "閲覧",
+        "labelEn": "Inspection"
+       },
+       {
+        "label": "再実施",
+        "labelEn": "Reperformance"
+       }
+      ]
+     },
+     {
+      "label": "サンプリング",
+      "labelEn": "Sampling",
+      "children": [
+       {
+        "label": "属性サンプリング",
+        "labelEn": "Attribute sampling",
+        "note": "統制テスト",
+        "noteEn": "Tests of controls"
+       },
+       {
+        "label": "母集団の完全性確認",
+        "labelEn": "Check population completeness"
+       }
+      ]
+     },
+     {
+      "label": "指摘事項",
+      "labelEn": "Finding",
+      "children": [
+       {
+        "label": "規準",
+        "labelEn": "Criteria"
+       },
+       {
+        "label": "状況",
+        "labelEn": "Condition"
+       },
+       {
+        "label": "原因",
+        "labelEn": "Cause"
+       },
+       {
+        "label": "影響",
+        "labelEn": "Effect"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "ITガバナンスの全体像",
+   "titleEn": "Overview of IT governance",
+   "tree": {
+    "label": "ITガバナンス",
+    "labelEn": "IT governance",
+    "children": [
+     {
+      "label": "責任",
+      "labelEn": "Accountability",
+      "children": [
+       {
+        "label": "取締役会",
+        "labelEn": "Board",
+        "note": "最終責任",
+        "noteEn": "Ultimate accountability"
+       },
+       {
+        "label": "経営幹部",
+        "labelEn": "Executive management"
+       },
+       {
+        "label": "IT運営委員会",
+        "labelEn": "IT steering committee",
+        "note": "IT戦略の実行を支援・監督",
+        "noteEn": "Supports and oversees execution of IT strategy"
+       }
+      ]
+     },
+     {
+      "label": "整合",
+      "labelEn": "Alignment",
+      "children": [
+       {
+        "label": "ステークホルダーのニーズ",
+        "labelEn": "Stakeholder needs"
+       },
+       {
+        "label": "事業目標",
+        "labelEn": "Business goals"
+       },
+       {
+        "label": "IT目標とIT戦略計画",
+        "labelEn": "IT goals and IT strategic plan"
+       }
+      ]
+     },
+     {
+      "label": "仕組み",
+      "labelEn": "Structures",
+      "children": [
+       {
+        "label": "方針と手続",
+        "labelEn": "Policies and procedures"
+       },
+       {
+        "label": "エンタープライズアーキテクチャ",
+        "labelEn": "Enterprise architecture"
+       },
+       {
+        "label": "枠組み",
+        "labelEn": "Frameworks",
+        "children": [
+         {
+          "label": "COBIT",
+          "labelEn": "COBIT"
+         },
+         {
+          "label": "NIST CSF 2.0のGOVERN",
+          "labelEn": "GOVERN function of NIST CSF 2.0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "全社的リスクと指標の全体像",
+   "titleEn": "Overview of enterprise risk and indicators",
+   "tree": {
+    "label": "リスクマネジメント",
+    "labelEn": "Risk management",
+    "children": [
+     {
+      "label": "基本の概念",
+      "labelEn": "Core concepts",
+      "children": [
+       {
+        "label": "脅威",
+        "labelEn": "Threat"
+       },
+       {
+        "label": "脆弱性",
+        "labelEn": "Vulnerability"
+       },
+       {
+        "label": "リスク",
+        "labelEn": "Risk",
+        "note": "影響と可能性の関数",
+        "noteEn": "Function of impact and likelihood"
+       },
+       {
+        "label": "残余リスク",
+        "labelEn": "Residual risk"
+       }
+      ]
+     },
+     {
+      "label": "受け入れの基準",
+      "labelEn": "Acceptance criteria",
+      "children": [
+       {
+        "label": "リスク選好",
+        "labelEn": "Risk appetite",
+        "note": "受け入れる大まかな量",
+        "noteEn": "Broad amount accepted"
+       },
+       {
+        "label": "リスク許容度",
+        "labelEn": "Risk tolerance",
+        "note": "認める変動幅",
+        "noteEn": "Acceptable variation"
+       }
+      ]
+     },
+     {
+      "label": "アセスメント",
+      "labelEn": "Assessment",
+      "children": [
+       {
+        "label": "準備",
+        "labelEn": "Prepare"
+       },
+       {
+        "label": "実施",
+        "labelEn": "Conduct"
+       },
+       {
+        "label": "結果の伝達",
+        "labelEn": "Communicate results"
+       },
+       {
+        "label": "維持",
+        "labelEn": "Maintain"
+       }
+      ]
+     },
+     {
+      "label": "監視",
+      "labelEn": "Monitoring",
+      "children": [
+       {
+        "label": "KRI",
+        "labelEn": "Key risk indicator"
+       },
+       {
+        "label": "先行指標と遅行指標",
+        "labelEn": "Leading and lagging indicators"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D2",
+   "title": "データ・プライバシー・ベンダーの全体像",
+   "titleEn": "Overview of data, privacy and vendors",
+   "tree": {
+    "label": "データと外部関係の管理",
+    "labelEn": "Managing data and third parties",
+    "children": [
+     {
+      "label": "データガバナンス",
+      "labelEn": "Data governance",
+      "children": [
+       {
+        "label": "データオーナー",
+        "labelEn": "Data owner",
+        "note": "完全性・正確性・利用に責任",
+        "noteEn": "Accountable for integrity, accuracy and use"
+       },
+       {
+        "label": "データカストディアン",
+        "labelEn": "Data custodian",
+        "note": "保管と保護",
+        "noteEn": "Storage and protection"
+       },
+       {
+        "label": "分類",
+        "labelEn": "Classification",
+        "note": "水準ごとに統制を決める",
+        "noteEn": "Controls set by level"
+       }
+      ]
+     },
+     {
+      "label": "プライバシー",
+      "labelEn": "Privacy",
+      "children": [
+       {
+        "label": "ライフサイクル全体で考慮",
+        "labelEn": "Consider across the whole life cycle"
+       },
+       {
+        "label": "本人の権利への対応",
+        "labelEn": "Handling data subject rights"
+       },
+       {
+        "label": "データ処理契約",
+        "labelEn": "Data processing agreement"
+       }
+      ]
+     },
+     {
+      "label": "ベンダー管理",
+      "labelEn": "Vendor management",
+      "children": [
+       {
+        "label": "供給網のリスク",
+        "labelEn": "Supply chain risk"
+       },
+       {
+        "label": "統制責任と説明責任",
+        "labelEn": "Control responsibility and accountability"
+       },
+       {
+        "label": "下請への引継ぎ",
+        "labelEn": "Flow-down to subcontractors"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "投資判断とプロジェクト管理の全体像",
+   "titleEn": "Overview of investment decisions and project management",
+   "tree": {
+    "label": "取得と開発の管理",
+    "labelEn": "Managing acquisition and development",
+    "children": [
+     {
+      "label": "ガバナンス",
+      "labelEn": "Governance",
+      "children": [
+       {
+        "label": "プログラム",
+        "labelEn": "Program",
+        "note": "相互に依存するプロジェクトの集まり",
+        "noteEn": "Group of interdependent projects"
+       },
+       {
+        "label": "プロジェクト",
+        "labelEn": "Project",
+        "note": "定めた期間と予算で能力を提供",
+        "noteEn": "Delivers a capability within time and budget"
+       }
+      ]
+     },
+     {
+      "label": "投資判断",
+      "labelEn": "Investment decision",
+      "children": [
+       {
+        "label": "事業計画書",
+        "labelEn": "Business case"
+       },
+       {
+        "label": "実現可能性の検討",
+        "labelEn": "Feasibility analysis"
+       },
+       {
+        "label": "購入か内製か",
+        "labelEn": "Buy or build"
+       }
+      ]
+     },
+     {
+      "label": "開発と統制",
+      "labelEn": "Development and controls",
+      "children": [
+       {
+        "label": "安全な開発の実践",
+        "labelEn": "Secure development practices",
+        "note": "SDLCモデルに追加する",
+        "noteEn": "Added to each SDLC model"
+       },
+       {
+        "label": "入力の統制",
+        "labelEn": "Input controls",
+        "children": [
+         {
+          "label": "編集統制",
+          "labelEn": "Edit controls"
+         },
+         {
+          "label": "チェックディジット",
+          "labelEn": "Check digit"
+         }
+        ]
+       },
+       {
+        "label": "インターフェースの統制",
+        "labelEn": "Interface controls"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D3",
+   "title": "テスト・移行・導入後の全体像",
+   "titleEn": "Overview of testing, migration and post-implementation",
+   "tree": {
+    "label": "導入の流れ",
+    "labelEn": "Implementation flow",
+    "children": [
+     {
+      "label": "テスト",
+      "labelEn": "Testing",
+      "children": [
+       {
+        "label": "単体テスト",
+        "labelEn": "Unit testing"
+       },
+       {
+        "label": "システムテスト",
+        "labelEn": "System testing"
+       },
+       {
+        "label": "ユーザー受入テスト",
+        "labelEn": "User acceptance testing",
+        "note": "実際の利用者が実施",
+        "noteEn": "Performed by actual users"
+       }
+      ]
+     },
+     {
+      "label": "リリース",
+      "labelEn": "Release",
+      "children": [
+       {
+        "label": "日程の合意と要員確保",
+        "labelEn": "Agreed schedule and staffing"
+       },
+       {
+        "label": "切り戻し計画の検証",
+        "labelEn": "Backout plan verification"
+       },
+       {
+        "label": "ベースライン構成",
+        "labelEn": "Baseline configuration"
+       }
+      ]
+     },
+     {
+      "label": "移行",
+      "labelEn": "Migration",
+      "children": [
+       {
+        "label": "管理合計の照合",
+        "labelEn": "Reconciliation of control totals"
+       },
+       {
+        "label": "同じ報告の比較",
+        "labelEn": "Comparison of identical reports"
+       },
+       {
+        "label": "並行テスト",
+        "labelEn": "Parallel testing"
+       }
+      ]
+     },
+     {
+      "label": "導入後レビュー",
+      "labelEn": "Post-implementation review",
+      "children": [
+       {
+        "label": "効果と費用の比較",
+        "labelEn": "Benefits against costs"
+       },
+       {
+        "label": "教訓と課題の記録",
+        "labelEn": "Lessons learned and open issues"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D4",
+   "title": "運用の管理の全体像",
+   "titleEn": "Overview of IS operations management",
+   "tree": {
+    "label": "運用の管理",
+    "labelEn": "Operations management",
+    "children": [
+     {
+      "label": "資産と構成",
+      "labelEn": "Assets and configuration",
+      "children": [
+       {
+        "label": "IT資産管理",
+        "labelEn": "IT asset management"
+       },
+       {
+        "label": "構成要素の目録",
+        "labelEn": "Component inventory"
+       },
+       {
+        "label": "媒体の消去",
+        "labelEn": "Media sanitization",
+        "children": [
+         {
+          "label": "消去（Clear）",
+          "labelEn": "Clear"
+         },
+         {
+          "label": "除去（Purge）",
+          "labelEn": "Purge"
+         },
+         {
+          "label": "破壊（Destroy）",
+          "labelEn": "Destroy"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "label": "処理と接続",
+      "labelEn": "Processing and connections",
+      "children": [
+       {
+        "label": "ジョブと出力の統制",
+        "labelEn": "Job and output controls"
+       },
+       {
+        "label": "インターフェースの監査証跡",
+        "labelEn": "Interface audit trail"
+       },
+       {
+        "label": "シャドーIT",
+        "labelEn": "Shadow IT"
+       }
+      ]
+     },
+     {
+      "label": "サービス",
+      "labelEn": "Service",
+      "children": [
+       {
+        "label": "SLA",
+        "labelEn": "Service level agreement"
+       },
+       {
+        "label": "インシデント管理",
+        "labelEn": "Incident management"
+       },
+       {
+        "label": "問題管理",
+        "labelEn": "Problem management",
+        "note": "根本原因を扱う",
+        "noteEn": "Addresses root causes"
+       }
+      ]
+     },
+     {
+      "label": "ログ",
+      "labelEn": "Logs",
+      "children": [
+       {
+        "label": "時刻同期",
+        "labelEn": "Time synchronization"
+       },
+       {
+        "label": "ローテーション",
+        "labelEn": "Rotation"
+       },
+       {
+        "label": "イベント相関",
+        "labelEn": "Event correlation"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D4",
+   "title": "変更・構成・パッチ管理の全体像",
+   "titleEn": "Overview of change, configuration and patch management",
+   "tree": {
+    "label": "変更の管理",
+    "labelEn": "Managing change",
+    "children": [
+     {
+      "label": "構成変更管理",
+      "labelEn": "Configuration change control",
+      "children": [
+       {
+        "label": "提案と正当化",
+        "labelEn": "Proposal and justification"
+       },
+       {
+        "label": "セキュリティ影響分析",
+        "labelEn": "Security impact analysis"
+       },
+       {
+        "label": "テストと承認",
+        "labelEn": "Testing and approval"
+       },
+       {
+        "label": "緊急変更",
+        "labelEn": "Emergency changes",
+        "note": "文書化して事後にレビュー",
+        "noteEn": "Documented and reviewed afterward"
+       }
+      ]
+     },
+     {
+      "label": "体制と基準",
+      "labelEn": "Organization and baseline",
+      "children": [
+       {
+        "label": "構成管理委員会",
+        "labelEn": "Configuration control board"
+       },
+       {
+        "label": "ベースライン構成",
+        "labelEn": "Baseline configuration"
+       },
+       {
+        "label": "逸脱の監視",
+        "labelEn": "Monitoring for deviations"
+       }
+      ]
+     },
+     {
+      "label": "パッチ管理",
+      "labelEn": "Patch management",
+      "children": [
+       {
+        "label": "リスク対応",
+        "labelEn": "Risk responses",
+        "children": [
+         {
+          "label": "受容",
+          "labelEn": "Accept"
+         },
+         {
+          "label": "低減",
+          "labelEn": "Mitigate",
+          "note": "パッチ適用はこの例",
+          "noteEn": "Patching is an example"
+         },
+         {
+          "label": "移転",
+          "labelEn": "Transfer"
+         },
+         {
+          "label": "回避",
+          "labelEn": "Avoid"
+         }
+        ]
+       },
+       {
+        "label": "適用後の確認と監視",
+        "labelEn": "Verification and monitoring after patching"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D4",
+   "title": "事業レジリエンスの全体像",
+   "titleEn": "Overview of business resilience",
+   "tree": {
+    "label": "事業レジリエンス",
+    "labelEn": "Business resilience",
+    "children": [
+     {
+      "label": "事業影響分析",
+      "labelEn": "Business impact analysis",
+      "children": [
+       {
+        "label": "MTD",
+        "labelEn": "Maximum tolerable downtime"
+       },
+       {
+        "label": "RTO",
+        "labelEn": "Recovery time objective",
+        "note": "通常はMTDより短い",
+        "noteEn": "Normally shorter than the MTD"
+       },
+       {
+        "label": "RPO",
+        "labelEn": "Recovery point objective",
+        "note": "許容するデータ損失で決まる",
+        "noteEn": "Set by tolerable data loss"
+       }
+      ]
+     },
+     {
+      "label": "計画",
+      "labelEn": "Plans",
+      "children": [
+       {
+        "label": "BCP",
+        "labelEn": "Business continuity plan",
+        "note": "業務の維持",
+        "noteEn": "Sustaining business processes"
+       },
+       {
+        "label": "DRP",
+        "labelEn": "Disaster recovery plan",
+        "note": "代替サイトへ移す",
+        "noteEn": "Move to an alternate site"
+       },
+       {
+        "label": "ISCP",
+        "labelEn": "Information system contingency plan"
+       }
+      ]
+     },
+     {
+      "label": "代替拠点",
+      "labelEn": "Alternate sites",
+      "children": [
+       {
+        "label": "コールド",
+        "labelEn": "Cold site"
+       },
+       {
+        "label": "ウォーム",
+        "labelEn": "Warm site"
+       },
+       {
+        "label": "ホット",
+        "labelEn": "Hot site"
+       },
+       {
+        "label": "ミラー",
+        "labelEn": "Mirrored site"
+       }
+      ]
+     },
+     {
+      "label": "保全と確認",
+      "labelEn": "Protection and verification",
+      "children": [
+       {
+        "label": "オフサイト保管",
+        "labelEn": "Offsite storage"
+       },
+       {
+        "label": "机上演習と機能演習",
+        "labelEn": "Tabletop and functional exercises"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D5",
+   "title": "IDとアクセス管理の全体像",
+   "titleEn": "Overview of identity and access management",
+   "tree": {
+    "label": "IDとアクセス管理",
+    "labelEn": "Identity and access management",
+    "children": [
+     {
+      "label": "認証",
+      "labelEn": "Authentication",
+      "children": [
+       {
+        "label": "知識・所持・生体",
+        "labelEn": "Knowledge, possession and inherence"
+       },
+       {
+        "label": "二要素認証",
+        "labelEn": "Two-factor authentication"
+       },
+       {
+        "label": "初期パスワードの交換",
+        "labelEn": "Replace default passwords"
+       }
+      ]
+     },
+     {
+      "label": "認可",
+      "labelEn": "Authorization",
+      "children": [
+       {
+        "label": "最小権限",
+        "labelEn": "Least privilege"
+       },
+       {
+        "label": "強制アクセス制御",
+        "labelEn": "Mandatory access control"
+       }
+      ]
+     },
+     {
+      "label": "職務分掌",
+      "labelEn": "Segregation of duties",
+      "children": [
+       {
+        "label": "承認",
+        "labelEn": "Authorization of transactions"
+       },
+       {
+        "label": "保管",
+        "labelEn": "Custody"
+       },
+       {
+        "label": "記録",
+        "labelEn": "Recording"
+       },
+       {
+        "label": "検証",
+        "labelEn": "Verification"
+       },
+       {
+        "label": "補完統制",
+        "labelEn": "Compensating controls",
+        "note": "分離できない場合",
+        "noteEn": "When duties cannot be separated"
+       }
+      ]
+     },
+     {
+      "label": "アカウントの管理",
+      "labelEn": "Account management",
+      "children": [
+       {
+        "label": "異動・退職時の適時の無効化",
+        "labelEn": "Timely disabling on transfer or termination"
+       },
+       {
+        "label": "共有IDは特別承認",
+        "labelEn": "Shared IDs only with specific approval"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D5",
+   "title": "ネットワークと暗号の全体像",
+   "titleEn": "Overview of network security and cryptography",
+   "tree": {
+    "label": "通信とデータの保護",
+    "labelEn": "Protecting communication and data",
+    "children": [
+     {
+      "label": "ネットワーク",
+      "labelEn": "Network",
+      "children": [
+       {
+        "label": "ゼロトラスト",
+        "labelEn": "Zero trust"
+       },
+       {
+        "label": "ファイアウォール",
+        "labelEn": "Firewall",
+        "note": "既定で拒否",
+        "noteEn": "Deny by default",
+        "children": [
+         {
+          "label": "ステートフルインスペクション",
+          "labelEn": "Stateful inspection"
+         },
+         {
+          "label": "アプリケーションプロキシ",
+          "labelEn": "Application proxy gateway"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "label": "情報漏えい防止",
+      "labelEn": "Data loss prevention",
+      "children": [
+       {
+        "label": "保存中",
+        "labelEn": "Data at rest"
+       },
+       {
+        "label": "移動中",
+        "labelEn": "Data in motion"
+       },
+       {
+        "label": "使用中",
+        "labelEn": "Data in use"
+       }
+      ]
+     },
+     {
+      "label": "暗号",
+      "labelEn": "Cryptography",
+      "children": [
+       {
+        "label": "対称鍵",
+        "labelEn": "Symmetric keys"
+       },
+       {
+        "label": "暗号期間",
+        "labelEn": "Cryptoperiod"
+       },
+       {
+        "label": "トンネリング",
+        "labelEn": "Tunneling"
+       }
+      ]
+     },
+     {
+      "label": "公開鍵基盤",
+      "labelEn": "Public key infrastructure",
+      "children": [
+       {
+        "label": "認証局と証明書",
+        "labelEn": "Certificate authority and certificates"
+       },
+       {
+        "label": "失効リスト",
+        "labelEn": "Certificate revocation list"
+       },
+       {
+        "label": "デジタル署名と否認防止",
+        "labelEn": "Digital signatures and non-repudiation"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "d": "D5",
+   "title": "テスト・監視・インシデント対応の全体像",
+   "titleEn": "Overview of testing, monitoring and incident response",
+   "tree": {
+    "label": "検知と対応",
+    "labelEn": "Detection and response",
+    "children": [
+     {
+      "label": "セキュリティテスト",
+      "labelEn": "Security testing",
+      "children": [
+       {
+        "label": "検査・面接・テスト",
+        "labelEn": "Examination, interview and testing"
+       },
+       {
+        "label": "脆弱性スキャン",
+        "labelEn": "Vulnerability scanning"
+       },
+       {
+        "label": "ペネトレーションテスト",
+        "labelEn": "Penetration testing"
+       }
+      ]
+     },
+     {
+      "label": "監視",
+      "labelEn": "Monitoring",
+      "children": [
+       {
+        "label": "異常検知",
+        "labelEn": "Anomaly-based detection"
+       },
+       {
+        "label": "IPS",
+        "labelEn": "Intrusion prevention system"
+       },
+       {
+        "label": "誤検知と見逃しの調整",
+        "labelEn": "Tuning false positives and false negatives"
+       }
+      ]
+     },
+     {
+      "label": "インシデント対応",
+      "labelEn": "Incident response",
+      "children": [
+       {
+        "label": "計画と演習",
+        "labelEn": "Plans and exercises"
+       },
+       {
+        "label": "教訓の反映",
+        "labelEn": "Feeding back lessons learned"
+       }
+      ]
+     },
+     {
+      "label": "フォレンジック",
+      "labelEn": "Forensics",
+      "children": [
+       {
+        "label": "収集",
+        "labelEn": "Collection"
+       },
+       {
+        "label": "検査",
+        "labelEn": "Examination"
+       },
+       {
+        "label": "分析",
+        "labelEn": "Analysis"
+       },
+       {
+        "label": "報告",
+        "labelEn": "Reporting"
+       },
+       {
+        "label": "証拠保全の連鎖",
+        "labelEn": "Chain of custody"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

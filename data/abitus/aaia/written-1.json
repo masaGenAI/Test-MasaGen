@@ -1,0 +1,1942 @@
+[
+ {
+  "d": "D1",
+  "k": "1",
+  "q": "教師あり学習と教師なし学習の違いを、学習に使うデータの点から説明せよ。",
+  "qEn": "Explain how supervised and unsupervised learning differ in terms of the data used for training.",
+  "a": "教師あり学習は正解ラベル付きのデータで学ぶ。教師なし学習はラベルのないデータからパターンを見つける。",
+  "aEn": "Supervised learning trains on labelled data, whereas unsupervised learning finds patterns in data that has no labels.",
+  "e": "違いは正解の有無にある。試行錯誤と報酬で学ぶ強化学習はどちらとも別の方式である。監査ではどの方式かを先に確かめると、ラベルの品質と報酬設計のどちらを見るべきかが決まる。",
+  "eEn": "The difference is whether correct answers are provided. Reinforcement learning, which learns by trial and error through rewards, is a third approach. Knowing the approach tells the auditor whether to examine label quality or reward design.",
+  "f": [
+   "F001"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "2",
+  "q": "強化学習を使うモデルを監査することになった。報酬の仕組みについて何を分析すべきか。",
+  "qEn": "You are auditing a model that uses reinforcement learning. What should you analyse about its reward mechanism?",
+  "a": "報酬が望ましい行動を促しているか、有害な行動を意図せず助長していないかを分析する。",
+  "aEn": "Analyse whether the rewards encourage the desired behaviour and do not unintentionally reinforce harmful behaviour.",
+  "e": "強化学習は報酬と罰による試行錯誤で行動を身につける。報酬の定義がずれていると、指標上は高得点でも望まない行動が強まる。精度の数値だけを確認して終えるのは誤りである。",
+  "eEn": "Reinforcement learning acquires behaviour by trial and error with rewards and penalties. A misaligned reward can strengthen unwanted behaviour even while scores look high. Checking only the accuracy figure is a mistake.",
+  "f": [
+   "F001",
+   "F002"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "3",
+  "q": "AIの導入案件を監査する際、投資とリスクの両面から最初に確かめるべき事項は何か。",
+  "qEn": "When auditing an AI initiative, what should you confirm first from both the investment and risk perspectives?",
+  "a": "十分なビジネスケースと投資対効果があること、およびリスク水準が会社のリスク選好に合うことを確かめる。",
+  "aEn": "Confirm that there is a sound business case and return on investment, and that the risk level fits the enterprise's risk appetite.",
+  "e": "技術的に動くことは導入の根拠にならない。効果が投資に見合わない案件や、会社が引き受ける意思のない水準のリスクを負う案件は、性能が高くても問題となる。",
+  "eEn": "Working technology alone does not justify adoption. An initiative whose benefits do not match the investment, or whose risk exceeds what the enterprise is willing to accept, is a problem even if it performs well.",
+  "f": [
+   "F003"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "4",
+  "q": "「精度99%なら合格」という一律の基準が適切でないのはなぜか。",
+  "qEn": "Why is a uniform rule such as \"99% accuracy is a pass\" inappropriate?",
+  "a": "必要な精度は誤りが生む影響やコストで決まる。用途により99%でも不足し、60%でも十分なことがある。",
+  "aEn": "Required accuracy depends on the impact and cost of errors. In some uses 99% is not enough, while in others 60% is sufficient.",
+  "e": "監査人は数値の高低だけでなく、誤りが起きたとき誰にどの損害が生じるかを確かめる。基準値が用途の影響評価から導かれているかが検証点である。",
+  "eEn": "The auditor should look beyond the figure to who is harmed and how when an error occurs. The point to verify is whether the threshold was derived from an assessment of impact for the intended use.",
+  "f": [
+   "F004"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "5",
+  "q": "NIST AI RMFで、AIシステムを開発・配備するかの最初のgo/no-go判断には、どの機能で得た情報を使うか。",
+  "qEn": "In the NIST AI RMF, information from which function informs the initial go/no-go decision on whether to develop or deploy an AI system?",
+  "a": "MAP機能で得た文脈の知識が、設計・開発・配備を進めるかどうかの最初の判断材料となる。",
+  "aEn": "Contextual knowledge gained in the MAP function informs the initial decision on whether to proceed with design, development or deployment.",
+  "e": "MAPは目的や利用環境などの文脈を把握する機能である。測定を行うMEASUREや対応を行うMANAGEは、MAPの結果を土台にする。測定の後に初めて要否を判断するのは順序が逆である。",
+  "eEn": "MAP establishes context such as purpose and operating environment. MEASURE and MANAGE build on its results. Deciding whether to proceed only after measurement reverses the order.",
+  "f": [
+   "F005",
+   "F021"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "6",
+  "q": "人が行っていた意思決定をAIに置き換える際、リスク管理上、事前に何を用意しておく必要があるか。",
+  "qEn": "Before replacing a human decision process with AI, what is needed in advance for risk management purposes?",
+  "a": "置き換え前の状況を示すベースライン指標を用意し、AI導入後の結果を比較できるようにする。",
+  "aEn": "Establish baseline metrics for the current process so that results after AI adoption can be compared against them.",
+  "e": "比較の基準がなければ、AIが人より良いのか悪いのかを判断できない。導入後のAIの数値だけを追っても改善の有無は分からない。人の活動を補強する場合も同じである。",
+  "eEn": "Without a point of comparison there is no way to judge whether the AI is better or worse than people. Tracking only post-deployment figures does not show improvement. The same applies when AI augments human work.",
+  "f": [
+   "F006"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "7",
+  "q": "AIガバナンスにおける取締役会の役割を、方針の面から述べよ。",
+  "qEn": "Describe the board's role in AI governance with respect to direction and policy.",
+  "a": "AIの目的と利用原則を定め、AI運用の境界となる方針を承認する。経営陣のコミットメントと姿勢が出発点となる。",
+  "aEn": "The board defines the purpose of AI and the principles for its use and approves policies that set the boundaries of operation, starting with leadership commitment.",
+  "e": "取締役会は方向と境界を定める側であり、モデルの構築や調整を自ら行う立場ではない。現場任せにして方針の承認がないと、利用の限界が定まらない。",
+  "eEn": "The board sets direction and limits; it does not build or tune models. If it leaves matters to operational teams without approving policy, the boundaries of acceptable use remain undefined.",
+  "f": [
+   "F007"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "8",
+  "q": "取締役会がAIのリスク低減統制を継続して監督するには、何をレビューすべきか。",
+  "qEn": "What should the board review to oversee AI risk mitigation controls on an ongoing basis?",
+  "a": "監視やコンプライアンスの仕組みから得た指標と結果を確認し、統制が有効であり続けるかを評価する。",
+  "aEn": "It should review metrics and results from monitoring and compliance mechanisms and evaluate whether controls remain effective.",
+  "e": "方針を承認して終わりではない。統制は環境やモデルの変化で効かなくなることがある。導入時の一度の承認だけに頼るのはよくある不備である。",
+  "eEn": "Approving a policy is not the end. Controls can stop working as the environment or model changes. Relying solely on a one-time approval at adoption is a common weakness.",
+  "f": [
+   "F008"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "9",
+  "q": "AIの開発・配備に伴うリスクの意思決定に、最終的に責任を負うのは誰か。NIST AI RMFに沿って答えよ。",
+  "qEn": "According to the NIST AI RMF, who takes responsibility for decisions about risks associated with AI development and deployment?",
+  "a": "組織の経営層である。AIの開発と配備に伴うリスクの意思決定に経営層が責任を持つことが求められる。",
+  "aEn": "Executive leadership of the organization takes responsibility for decisions about risks associated with developing and deploying AI.",
+  "e": "GOVERN 2.3の要求である。開発担当者やベンダーに判断を任せきりにすると、責任の所在が曖昧になる。作業を委ねても経営層の責任は残る。",
+  "eEn": "This reflects GOVERN 2.3. Leaving decisions entirely to developers or vendors blurs accountability. Work may be delegated, but leadership responsibility remains.",
+  "f": [
+   "F009"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "10",
+  "q": "AIシステムの台帳（インベントリ）を整えるとき、資源の配分は何に従うべきか。",
+  "qEn": "When maintaining an inventory of AI systems, what should drive the allocation of resources to it?",
+  "a": "組織のリスク優先度に従って資源を配分し、台帳を整える仕組みを維持する。全システムへの均等な配分ではない。",
+  "aEn": "Resources for the inventory mechanism should be allocated according to the organization's risk priorities. It is not spread evenly.",
+  "e": "NIST AI RMFのGOVERN 1.6の考え方である。台帳がなければ管理対象を把握できない。全システムに同じ手間をかけるのではなく、リスクの高いものに厚く配分する。",
+  "eEn": "This follows GOVERN 1.6 of the NIST AI RMF. Without an inventory the organization cannot know what to manage. Effort should be weighted toward higher risk rather than spread equally.",
+  "f": [
+   "F010"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "11",
+  "q": "役目を終えるAIシステムについて、ガバナンス上どのような手順を整えておくべきか。",
+  "qEn": "For an AI system reaching the end of its use, what procedures should governance have in place?",
+  "a": "安全に廃止や段階停止を行うための手順を、あらかじめ整えておく。止め方も管理の対象である。",
+  "aEn": "Procedures for safely decommissioning and phasing out the AI system should be established in advance. Switching off is also managed.",
+  "e": "NIST AI RMFのGOVERN 1.7が求める。導入と運用の手順だけを整え、止め方を決めていないのはよくある欠落である。停止時の混乱や新たなリスクを避ける手順が要る。",
+  "eEn": "GOVERN 1.7 of the NIST AI RMF calls for this. A common gap is to define deployment and operation but not how to switch off. Procedures are needed to avoid disruption and new risks during retirement.",
+  "f": [
+   "F011"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "12",
+  "q": "人とAIを組み合わせた業務で、監督に関して方針と手順に明記すべきことは何か。",
+  "qEn": "In processes combining people and AI, what should policies and procedures specify about oversight?",
+  "a": "人とAIの組合せと監視について、役割と責任を定義し、それぞれを区別して示す。確認者を置くだけでは足りない。",
+  "aEn": "They should define and differentiate roles and responsibilities for human-AI configurations and oversight. Naming a checker is not enough.",
+  "e": "GOVERN 3.2に当たる。単に「人が確認する」と書くだけでは、誰が何を判断し、誰が責任を負うかが分からない。役割が重なったままだと、互いに相手が見ていると思い込む。",
+  "eEn": "This corresponds to GOVERN 3.2. Stating only that a human will check leaves open who decides what and who is accountable. Overlapping roles lead each party to assume the other is watching.",
+  "f": [
+   "F012"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "13",
+  "q": "COBITをAIガバナンスに適用するとき、各AI取組みに何を持たせることを重視できるか。",
+  "qEn": "When applying COBIT to AI governance, what can be emphasised for each AI initiative?",
+  "a": "明確な所有者と、事業成果を達成するための道筋を持たせることを重視できる。成果責任も明確になる。",
+  "aEn": "Each initiative can be given a clear owner and a defined path to achieving business outcomes. Accountability becomes clear.",
+  "e": "技術的な実験として始まり所有者が決まらない取組みは、成果責任を問えない。COBITはAIを事業の目標と結び付けて管理する助けになる。",
+  "eEn": "Initiatives that begin as technical experiments without an owner leave no one accountable for results. COBIT helps manage AI in connection with business objectives.",
+  "f": [
+   "F013"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "14",
+  "q": "AIガバナンスの所有者が定まっていない組織では、どのような問題が生じるか。",
+  "qEn": "What problems arise in an organization where ownership of AI governance is unclear?",
+  "a": "監督が部門ごとに分断し、AIを事業戦略に合わせることが難しくなる。抜けや重複も生じやすい。",
+  "aEn": "Oversight becomes fragmented, and it is difficult to align AI with the business strategy. Gaps and overlaps also arise.",
+  "e": "各部門が独自の判断で進めると、基準がそろわず抜けや重複が出る。委員会を置くだけでは足りず、誰が所有するかを明確にする必要がある。",
+  "eEn": "When each function proceeds on its own judgement, standards diverge and gaps or duplication appear. Forming a committee is not sufficient on its own; ownership must be made explicit.",
+  "f": [
+   "F014"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "15",
+  "q": "AIガバナンス委員会がIT部門の技術者だけで構成されている。どう改善すべきか。",
+  "qEn": "An AI governance committee consists only of IT engineers. How should it be improved?",
+  "a": "法務、プライバシー、人事、倫理、経営の各領域の担当者を参加させる。IT部門だけに任せない。",
+  "aEn": "Add participants from legal, privacy, human resources, ethics and business leadership. Do not leave it to IT alone.",
+  "e": "AIの影響は技術にとどまらず、法令順守、個人情報、雇用、倫理、事業判断に及ぶ。技術面の知見だけでは、これらのリスクを見落としやすい。",
+  "eEn": "AI affects compliance, personal data, employment, ethics and business decisions, not just technology. A purely technical view is likely to miss these risks.",
+  "f": [
+   "F015"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "16",
+  "q": "公平性や透明性の原則を公表しただけのAIガバナンスでは、なぜ不十分か。",
+  "qEn": "Why is AI governance that merely publishes principles of fairness and transparency insufficient?",
+  "a": "日々の配備を律する方針・手順・統制に落とし込まなければ、その空白にリスクがたまるからである。",
+  "aEn": "Unless principles are translated into policies, procedures and controls governing daily deployment, risk accumulates in the gap.",
+  "e": "多くの企業は原則を掲げた後、運用への展開で停滞する。監査では原則の有無より、具体的な手順と統制が実際に働いているかを確かめる。",
+  "eEn": "Many enterprises stall after announcing principles, before operationalising them. Audit should test whether concrete procedures and controls actually work, not merely whether principles exist.",
+  "f": [
+   "F016"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "17",
+  "q": "シャドーAIに対して、ガバナンスが進んだ組織が取る対応を順に述べよ。",
+  "qEn": "Describe the steps a mature organization takes, in order, to address shadow AI.",
+  "a": "利用状況の調査でシャドーAIを洗い出し、原則を具体的な方針と技術的統制に変え、承認手順を設ける。",
+  "aEn": "Discover shadow AI through usage surveys, turn principles into specific policies and technical controls, and establish an approval process.",
+  "e": "まず実態を知らなければ、方針も統制も的を外す。禁止を宣言するだけでは利用は見えなくなる。正式に使うための経路を用意することが重要である。",
+  "eEn": "Without knowing actual use, policies and controls miss the mark. Merely declaring a ban drives use out of sight. It is important to provide a sanctioned route for adoption.",
+  "f": [
+   "F017"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "18",
+  "q": "経営陣が情報漏えいを恐れ、AIツールの全面禁止を提案した。監査人はどんな懸念を示すべきか。",
+  "qEn": "Management, fearing data leakage, proposes banning all AI tools. What concern should the auditor raise?",
+  "a": "利用者が私用端末や私用アカウントで回避し、利用状況がさらに見えなくなるおそれがある。",
+  "aEn": "Users may circumvent the ban with personal devices or accounts, making usage even less visible.",
+  "e": "禁止は問題を解消せず、組織の監視が及ばない場所へ移すだけになりうる。把握し、承認された手段と統制を提供するほうがリスクを管理しやすい。",
+  "eEn": "A ban may not remove the problem but move it beyond the organization's monitoring. Discovering use and providing approved tools with controls makes the risk easier to manage.",
+  "f": [
+   "F018",
+   "F017"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "19",
+  "q": "AIリスク評価の2つの階層を挙げ、それぞれの対象を説明せよ。",
+  "qEn": "Name the two levels of AI risk assessment and explain what each covers.",
+  "a": "経営層が関わり組織全体の準備状況をみる組織レベルと、モデルやユースケースごとにみるシステムレベルである。",
+  "aEn": "The organization level, involving leadership and overall readiness, and the system level, assessing each model or use case.",
+  "e": "どちらか一方では不足する。個別モデルを評価しても組織の体制の弱さは残り、全社評価だけでは用途固有のリスクを捉えられない。",
+  "eEn": "Neither is sufficient alone. Assessing individual models leaves organizational weaknesses unaddressed, and an enterprise-wide review alone misses use-specific risks.",
+  "f": [
+   "F019"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "20",
+  "q": "同じAIモデルでも、配備先が変わると影響評価をやり直す必要があるのはなぜか。",
+  "qEn": "Why must impact be reassessed when the same AI model is deployed in a different setting?",
+  "a": "影響は運用環境と出力の解釈のされ方という実装の文脈で決まるからである。配備先ごとに評価する。",
+  "aEn": "Because impact is determined by the implementation context: the operating environment and how outputs are interpreted. Assess each setting.",
+  "e": "モデルの性能が同じでも、出力を参考情報とする場面と、そのまま決定に使う場面では害の大きさが違う。モデル単体の評価を流用するのはよくある誤りである。",
+  "eEn": "With identical performance, harm differs between treating output as advice and using it directly as a decision. Reusing an assessment of the model in isolation is a common error.",
+  "f": [
+   "F020"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "21",
+  "q": "NIST AI RMFの中核となる4機能を挙げ、MAPの位置付けを述べよ。",
+  "qEn": "List the four core functions of the NIST AI RMF and state the role of MAP.",
+  "a": "GOVERN、MAP、MEASURE、MANAGEである。MAPの結果はMEASUREとMANAGEの土台になる。",
+  "aEn": "GOVERN, MAP, MEASURE and MANAGE. The outcomes of MAP form the basis for MEASURE and MANAGE.",
+  "e": "文脈とリスクの特定がなければ、何を測り何に対応するかを決められない。GOVERNは管理体制の機能であり、測定そのものを担うMEASUREと混同しない。",
+  "eEn": "Without identifying context and risk, one cannot decide what to measure or treat. GOVERN concerns the management structure and should not be confused with MEASURE, which performs assessment.",
+  "f": [
+   "F021"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "22",
+  "q": "高優先のAIリスクに対して取り得る対応の選択肢を4つ挙げよ。",
+  "qEn": "Name the four response options for high-priority AI risks.",
+  "a": "低減、移転、回避、受容の4つである。リスクの内容と組織の許容度に応じて選ぶ。放置は選択肢ではない。",
+  "aEn": "Mitigate, transfer, avoid and accept, chosen according to the nature of the risk and organizational tolerance. Neglect is not one of them.",
+  "e": "低減は統制で可能性や影響を下げ、移転は他者に負担を移し、回避は活動をやめ、受容は承知の上で残す。何もせず放置することは受容の判断とは異なる。",
+  "eEn": "Mitigation lowers likelihood or impact, transfer shifts the burden, avoidance stops the activity, and acceptance knowingly retains the risk. Ignoring a risk is not the same as deciding to accept it.",
+  "f": [
+   "F022"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "23",
+  "q": "低減しきれない残留リスクは、NIST AI RMFでは誰のために何をすべきとされるか。",
+  "qEn": "Under the NIST AI RMF, what should be done about unmitigated residual risk, and for whom?",
+  "a": "AIシステムの取得者と利用者のために、残留リスクを文書化する。社内の受容の記録だけでは足りない。",
+  "aEn": "Document the residual risks for those who acquire and use the AI system. An internal record is not enough.",
+  "e": "MANAGE 1.4の要求である。社内で受容を決めるだけでは、取得者や利用者は注意すべき点を知れない。文書化は利用時の判断を支える。",
+  "eEn": "This is required by MANAGE 1.4. Accepting a risk internally does not tell acquirers or users what to watch for. Documentation supports their decisions when using the system.",
+  "f": [
+   "F023"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "24",
+  "q": "監査対象の部門が「NIST AI RMFの定める許容度に従っている」と説明した。どう指摘すべきか。",
+  "qEn": "An auditee says it follows the risk tolerance prescribed by the NIST AI RMF. How should you respond?",
+  "a": "同フレームワークは許容度を定めていない。組織が用途と文脈に応じて自ら定める必要があると指摘する。",
+  "aEn": "Point out that the framework does not prescribe risk tolerance; the organization must set it according to use and context.",
+  "e": "リスク許容度は、目的達成のためにリスクを引き受ける用意を示す。外部の枠組みから一律の数値を借りられるものではなく、定めた根拠を確認する。",
+  "eEn": "Risk tolerance expresses readiness to bear risk to achieve objectives. It cannot be borrowed as a uniform figure from an external framework, so the auditor should examine how it was set.",
+  "f": [
+   "F024"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "25",
+  "q": "AIのリスクが従来のシステムより測定しにくいとされる主な理由は何か。",
+  "qEn": "What mainly makes AI risk harder to measure than risk in conventional systems?",
+  "a": "説明可能性の限界、文書の不足、固有の不確実性などによる不可解さがあるためである。",
+  "aEn": "Opacity arising from limited explainability, insufficient documentation and inherent uncertainty.",
+  "e": "内部の判断過程が分からないと、失敗の原因や起こりやすさを見積もりにくい。文書の整備や説明手法は助けになるが、不確実性がすべて消えるわけではない。",
+  "eEn": "If the reasoning inside is unclear, causes and likelihood of failure are hard to estimate. Documentation and explanation techniques help, but they do not eliminate all uncertainty.",
+  "f": [
+   "F025"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "26",
+  "q": "ISACAの白書が示している、AIの5つのリスク区分をすべて挙げよ。",
+  "qEn": "List the five categories of AI risk set out in the ISACA white paper.",
+  "a": "倫理的利用、方針・ガバナンス、技術・基盤、運用・組織、新興・戦略の5区分である。",
+  "aEn": "Ethical use; policy and governance; technology and infrastructure; operational and organizational; and emerging and strategic risk.",
+  "e": "区分はリスクの洗い出しの漏れを防ぐ手がかりになる。技術面だけを列挙して、組織や戦略の区分を落とすのがよくある不備である。",
+  "eEn": "Categories help prevent omissions when identifying risks. A common weakness is listing only technical risks and leaving out organizational and strategic ones.",
+  "f": [
+   "F026"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "27",
+  "q": "高リスクと判断した外部のAIサービスに業務が依存している。どのような備えが必要か。",
+  "qEn": "A business process depends on an external AI service judged to be high risk. What provision is needed?",
+  "a": "障害やインシデントに備えた代替手順や緊急時の手順を用意しておく。提供者任せにしない。",
+  "aEn": "Prepare contingency and fallback procedures for failures or incidents involving the service. Do not rely on the provider.",
+  "e": "GOVERN 6.2の要求である。契約で品質を約束させても、停止や不具合はなくならない。提供者任せにせず、利用側が業務を続ける方法を持つ。",
+  "eEn": "This reflects GOVERN 6.2. Contractual commitments do not eliminate outages or faults. The user organization needs its own means of continuing operations rather than relying on the provider.",
+  "f": [
+   "F027"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "28",
+  "q": "AIのリスク管理において、調達の段階が重視されるのはなぜか。",
+  "qEn": "Why is the procurement stage emphasised in AI risk management?",
+  "a": "調達は外部のAIを受け入れる前に条件を課せる戦略的な統制点で、最初の防衛線の一つとなるからである。",
+  "aEn": "Procurement is a strategic control point where conditions can be imposed before external AI enters, serving as one of the first lines of defence.",
+  "e": "導入後に問題を見つけても、契約や構成を変えるのは難しい。調達時の審査を価格と機能だけに限るのは不十分で、AI固有のリスクも評価する。",
+  "eEn": "Changing contracts or architecture after adoption is difficult. Limiting procurement review to price and features is inadequate; AI-specific risks must also be assessed.",
+  "f": [
+   "F028"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "29",
+  "q": "生成AIで第三者部品の審査が不十分な場合、下流にはどんな影響が及びうるか。",
+  "qEn": "What downstream effect can inadequate vetting of third-party components have in generative AI?",
+  "a": "透明性と説明責任が低下しうる。調達データ、事前学習モデル、ライブラリなどの出所を審査する必要がある。",
+  "aEn": "Downstream transparency and accountability can diminish, so the origins of procured data, pre-trained models and libraries need vetting.",
+  "e": "生成AIは多くの第三者部品に依存する。自社で作った部分だけを検査しても、外から持ち込んだ部品の欠陥や不適切な入手は見つからない。",
+  "eEn": "Generative AI relies on many third-party components. Testing only in-house parts will not reveal defects or improper sourcing in what was brought in from outside.",
+  "f": [
+   "F029"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "30",
+  "q": "学習データに個人情報を含む場合、考慮すべき統制を複数挙げよ。",
+  "qEn": "Identify several controls to consider when training data contains personal information.",
+  "a": "適切な開示と同意、削除と保持の管理、データセットへの組入れとオプトアウトの統制を考慮する。",
+  "aEn": "Consider appropriate disclosure and consent, deletion and retention, and controls over inclusion in and opt-out from datasets.",
+  "e": "収集時の同意だけで終わらず、保持期間、削除、除外の申出への対応まで含む。暗号化などの保護策は必要だが、利用の可否を決める統制の代わりにはならない。",
+  "eEn": "Controls extend beyond consent at collection to retention, deletion and handling exclusion requests. Protections such as encryption are necessary but do not replace controls over whether data may be used.",
+  "f": [
+   "F030"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "31",
+  "q": "AIのデータ管理で、従来のサイバーセキュリティ統制はどう扱うべきか。",
+  "qEn": "How should conventional cybersecurity controls be treated in AI data management?",
+  "a": "不要にはならない。最小権限や暗号化などの統制をAIのデータにも適用する。置き換えるものではない。",
+  "aEn": "They remain necessary: controls such as least privilege and encryption should also be applied to AI data. They are not replaced.",
+  "e": "AI固有の手法に注目するあまり、基本の統制を省くのは誤りである。学習データや出力へのアクセス権が広すぎれば、漏えいや改変の危険が高まる。",
+  "eEn": "Focusing on AI-specific techniques while omitting basic controls is a mistake. Excessive access to training data or outputs raises the risk of leakage and tampering.",
+  "f": [
+   "F031"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "32",
+  "q": "「学習データに数件しかない情報は漏れない」という主張の誤りを説明せよ。",
+  "qEn": "Explain what is wrong with the claim that information appearing only a few times in training data cannot leak.",
+  "a": "生成AIは学習データを記憶して出力することがあり、少数しか含まれない情報でもプライバシーリスクとなる。",
+  "aEn": "Generative AI may memorise and output training data, so even information present only a few times poses a privacy risk.",
+  "e": "出現回数が少ないことは安全の保証にならない。件数の少なさを理由に確認を省かず、学習に含める機微な情報を見直し、出力を試験する。",
+  "eEn": "Rarity is no guarantee of safety. The organization should reconsider which sensitive data enters training and test the outputs rather than assume that infrequent data stays hidden.",
+  "f": [
+   "F032"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "33",
+  "q": "利用者が入力せず学習データにもない個人情報を、生成AIが示すことがある。どんな仕組みによるか。",
+  "qEn": "Generative AI can reveal personal information that was neither entered by the user nor in the training data. How does this happen?",
+  "a": "別々の情報源をつなぎ合わせて、個人の情報を推論することがあるためである。入力や記憶がなくても起こる。",
+  "aEn": "It can infer personal information by stitching together pieces from disparate sources. It needs no direct input.",
+  "e": "記憶した内容をそのまま出す場合とは異なる。個々の情報は無害でも、組み合わせると機微な事柄が分かる。学習データの削除だけでは防げないことがある。",
+  "eEn": "This differs from reproducing memorised content. Individually harmless pieces can reveal sensitive matters when combined, so removing data from the training set may not be enough.",
+  "f": [
+   "F033"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "34",
+  "q": "プライバシー強化技術を導入する際、監査人が併せて確かめるべき影響は何か。",
+  "qEn": "When privacy-enhancing technologies are introduced, what side effect should the auditor also examine?",
+  "a": "データが疎な場合などに精度が下がり、公平性などの判断に影響しないかを確かめる。導入後に測定する。",
+  "aEn": "Check whether accuracy declines, for instance with sparse data, in ways that affect fairness and other judgements. Measure after adoption.",
+  "e": "プライバシーの保護は他の特性と引き換えになることがある。技術を入れた事実で安心せず、導入後の精度を属性の区分ごとに確認する。",
+  "eEn": "Privacy protection can trade off against other characteristics. The auditor should not be satisfied by the mere presence of the technology but should check accuracy after adoption, including by group.",
+  "f": [
+   "F034"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "35",
+  "q": "プライバシー影響評価（PIA）は、開発のいつ行うと効果的か。理由も述べよ。",
+  "qEn": "When in development is a privacy impact assessment (PIA) most effective, and why?",
+  "a": "ソフトウェア開発ライフサイクルの早い段階で行う。リスクを早期に特定できるからである。",
+  "aEn": "Early in the software development life cycle, because it identifies risks at an early point.",
+  "e": "配備の直前や事後に行うと、設計の手戻りが大きく、対策も限られる。PIAは形式的な書類ではなく、設計の判断に反映させるものである。",
+  "eEn": "Performing it just before or after deployment causes costly rework and limits remedies. A PIA is not a formality; its findings should shape design decisions.",
+  "f": [
+   "F035"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "36",
+  "q": "EU AI法の高リスクAIの配備者がGDPRのデータ保護影響評価を行う際、どの情報を使うか。",
+  "qEn": "Which information should a deployer of high-risk AI under the EU AI Act use when carrying out a GDPR data protection impact assessment?",
+  "a": "該当する場合、同法第13条に基づき提供される情報を使ってGDPR第35条の評価を行う。",
+  "aEn": "Where applicable, the information provided under Article 13 of the Act is used to carry out the assessment under Article 35 of the GDPR.",
+  "e": "第13条の情報は配備者が仕組みや限界を理解する手がかりになる。提供者の資料を受け取るだけでは、配備者の評価義務を果たしたことにならない。",
+  "eEn": "The Article 13 information helps the deployer understand the system and its limits. Merely receiving the provider's material does not discharge the deployer's assessment obligation.",
+  "f": [
+   "F036"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "37",
+  "q": "EU AI法の基本権影響評価は、いつ実施し、何を記述するものか。",
+  "qEn": "Under the EU AI Act, when is a fundamental rights impact assessment performed and what does it describe?",
+  "a": "対象となる配備者が高リスクAIの配備前に行う。影響を受ける人の区分、危害リスク、人の監督、顕在化時の措置などを記述する。",
+  "aEn": "Covered deployers perform it before deploying high-risk AI, describing affected categories of people, risks of harm, human oversight and measures if risks materialise.",
+  "e": "配備後の振り返りではなく事前の評価である。すべての利用者ではなく対象となる配備者の義務である。リスクを挙げるだけでなく、起きた場合の措置まで示す。",
+  "eEn": "It is a prior assessment, not a post-deployment review, and applies to covered deployers rather than every user. Besides listing risks, it sets out what will be done if they occur.",
+  "f": [
+   "F037"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "38",
+  "q": "NIST AI RMFが示す信頼できるAIの特性を7つ挙げよ。",
+  "qEn": "Name the seven characteristics of trustworthy AI in the NIST AI RMF.",
+  "a": "妥当で信頼できる、安全、セキュアで回復力、説明責任と透明性、説明可能で解釈可能、プライバシー強化、有害バイアスを管理した公平。",
+  "aEn": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; and fair with harmful bias managed.",
+  "e": "性能だけでは信頼できるAIとはいえない。公平は「バイアスが皆無」ではなく、有害なバイアスを管理するという表現である点に注意する。",
+  "eEn": "Performance alone does not make AI trustworthy. Note that fairness is expressed as managing harmful bias, not as achieving a complete absence of bias.",
+  "f": [
+   "F038"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "39",
+  "q": "信頼性の特性をそれぞれ満たせばAIは信頼できる、という考えが誤りである理由を述べよ。",
+  "qEn": "Why is it wrong to assume that meeting each trustworthiness characteristic separately makes an AI system trustworthy?",
+  "a": "特性の間にトレードオフがあり、個別に満たしても全体の信頼性は保証されないからである。",
+  "aEn": "Because characteristics involve trade-offs, satisfying them individually does not guarantee the trustworthiness of the whole system.",
+  "e": "解釈可能性とプライバシー、精度と解釈可能性などは両立が難しい場面がある。どちらを優先したか、その判断と根拠を文書化して確かめる。",
+  "eEn": "Interpretability versus privacy and accuracy versus interpretability can conflict. The auditor should confirm which was prioritised and that the decision and its rationale are documented.",
+  "f": [
+   "F039"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "40",
+  "q": "透明性、説明可能性、解釈可能性は、それぞれどんな問いに答えるものか。",
+  "qEn": "What question does each of transparency, explainability and interpretability answer?",
+  "a": "透明性は何が起きたか、説明可能性はどのように判断したか、解釈可能性はなぜその判断で利用者に何を意味するかに答える。",
+  "aEn": "Transparency answers what happened, explainability how the decision was made, and interpretability why and what it means to the user.",
+  "e": "3つは似ているが対象が違う。利用した事実を開示するだけでは、判断の過程や利用者にとっての意味までは伝わらない。監査では求める水準を区別する。",
+  "eEn": "The three are related but address different things. Disclosing that AI was used does not convey how it decided or what that means for the user. Audit should distinguish which is required.",
+  "f": [
+   "F040"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "41",
+  "q": "EU AI法のリスクに応じた4段階を、規律の厳しい順に挙げよ。",
+  "qEn": "List the four risk tiers of the EU AI Act from the most to the least strictly regulated.",
+  "a": "許容できないリスク（禁止）、高リスク、透明性リスク、最小・無リスクの4段階の順である。",
+  "aEn": "Unacceptable risk (prohibited), high risk, transparency risk, and minimal or no risk.",
+  "e": "すべてのAIに同じ義務がかかるわけではない。最小・無リスクのAIには新たな規則を課さない。まず自社の用途がどの段階かを分類する。",
+  "eEn": "Obligations are not uniform across all AI. No new rules are imposed on minimal or no risk AI. The first step is to classify which tier the organization's use falls into.",
+  "f": [
+   "F041"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "42",
+  "q": "顧客の映像を監視カメラから無差別に集め、顔認識データベースを作る計画がある。どう判断するか。",
+  "qEn": "There is a plan to build a facial recognition database by indiscriminately scraping CCTV footage of customers. How do you assess it?",
+  "a": "EU AI法が禁止する行為に当たるため、同法が適用される場合は実施してはならない。",
+  "aEn": "It falls under a practice prohibited by the EU AI Act and must not be carried out where the Act applies.",
+  "e": "インターネットや監視映像から顔画像を無差別に収集するデータベース作成は禁止対象である。高リスクとして統制を整えれば許される類型ではない。",
+  "eEn": "Creating facial recognition databases through untargeted scraping of internet or CCTV images is banned. It is not a category that becomes permissible by adding high-risk controls.",
+  "f": [
+   "F042"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "43",
+  "q": "職場で従業員の感情をAIで推定したい。EU AI法上の扱いと例外を述べよ。",
+  "qEn": "A company wants to infer employees' emotions at work with AI. State its treatment under the EU AI Act and the exception.",
+  "a": "原則として禁止される。医療や安全の理由による場合は例外となる。教育機関も同様である。",
+  "aEn": "It is prohibited in principle, with an exception for medical or safety reasons. Schools are treated alike.",
+  "e": "禁止の対象は職場と教育機関である。生産性の管理や人事評価を目的にすることは例外に当たらない。本人の同意があるだけで許されると考えない。",
+  "eEn": "The ban covers workplaces and educational institutions. Productivity management or performance appraisal is not an exception, and it should not be assumed that consent alone permits it.",
+  "f": [
+   "F043"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "44",
+  "q": "附属書IIIに当たるAIで個人のプロファイリングを行う。重大なリスクがないとして高リスクから外せるか。",
+  "qEn": "An Annex III AI system profiles natural persons. Can it be excluded from high risk on the grounds that it poses no significant risk?",
+  "a": "外せない。自然人のプロファイリングを行うAIは常に高リスクとされる。例外は適用されない。",
+  "aEn": "No. An AI system that profiles natural persons is always considered high risk. The exception is unavailable.",
+  "e": "限定的な手続作業などで重大なリスクがなければ高リスクとされない場合はあるが、プロファイリングはその扱いを受けられない。例外の適用を主張する前に確かめる。",
+  "eEn": "Some systems performing narrow procedural tasks without significant risk may not be classed as high risk, but profiling cannot benefit from this. Check this before claiming the exception.",
+  "f": [
+   "F044"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "45",
+  "q": "欧州委員会の2026年改正後の情報では、高リスクAIの規則はいつから適用されるか。2種類を区別せよ。",
+  "qEn": "According to the European Commission after the 2026 amendment, from when do the high-risk AI rules apply? Distinguish the two types.",
+  "a": "特定分野の高リスクAIは2027年12月2日、製品に組み込む高リスクAIは2028年8月2日から適用される。",
+  "aEn": "Rules for high-risk AI in specific areas apply from 2 December 2027, and for high-risk AI embedded in products from 2 August 2028.",
+  "e": "2つの類型で適用開始日が違う。旧来の日程を覚えたまま計画を立てると誤る。適用前でも、台帳の整備と分類などの準備は進めておく。",
+  "eEn": "The two types have different application dates, so planning on an outdated timetable causes errors. Preparation such as inventory and classification should proceed before application.",
+  "f": [
+   "F045"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "46",
+  "q": "あるシステムがOECDの定義するAIシステムかを判断するとき、何に着目するか。",
+  "qEn": "What should you look at to decide whether a system meets the OECD definition of an AI system?",
+  "a": "入力から予測、コンテンツ、推奨、決定などの出力の出し方を推論する機械ベースのシステムかに着目する。",
+  "aEn": "Whether it is a machine-based system that infers from input how to generate outputs such as predictions, content, recommendations or decisions.",
+  "e": "自律性や配備後の適応性の程度は様々でよく、配備後に学習し続けることは必須でない。定義を狭くとると台帳から対象が漏れる。注意する。",
+  "eEn": "Levels of autonomy and adaptiveness may vary, and continued learning after deployment is not required. Too narrow a reading leaves systems out of the inventory. Take care here.",
+  "f": [
+   "F047"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "47",
+  "q": "ISO/IEC 42001とNIST AI RMFは何が違うか。",
+  "qEn": "How do ISO/IEC 42001 and the NIST AI RMF differ?",
+  "a": "42001は責任あるAIのマネジメントシステム規格である。AI RMFはライフサイクル全体のリスク管理の方法論を示す。",
+  "aEn": "ISO/IEC 42001 is a management system standard for responsible AI, while the AI RMF sets out a methodology for managing risk across the life cycle.",
+  "e": "前者は組織の仕組みに求める要件、後者はリスクを扱う進め方に重点がある。競合するものではなく、併用できる。一方を採れば他方が不要とは考えない。",
+  "eEn": "The former focuses on requirements for the organization's management system, the latter on how to handle risk. They are complementary, and adopting one does not make the other redundant.",
+  "f": [
+   "F048"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "48",
+  "q": "AIが誤った判断をしたが、当該分野に規制も専門基準もない。責任は誰が負うか。",
+  "qEn": "An AI system makes a wrong decision in a field with no regulation or professional standards. Who is accountable?",
+  "a": "人が最終責任を負う。規制や基準がない場合はなおさら人の責任を明確にする。道具に責任は移らない。",
+  "aEn": "A human bears ultimate accountability, and it is all the more important to make this clear where there are no rules or standards. It never shifts to the tool.",
+  "e": "基準がないことは責任がないことを意味しない。AI自体や道具の提供元に責任を押し付けて終わりにせず、判断と誤りに責任を持つ人を定める。",
+  "eEn": "The absence of standards does not mean the absence of accountability. Rather than pointing at the AI or the tool vendor, designate the people accountable for decisions and errors.",
+  "f": [
+   "F049"
+  ]
+ },
+ {
+  "d": "D1",
+  "k": "49",
+  "q": "EU AI法のAIリテラシーに関する措置は、提供者と配備者に何を求めるか。",
+  "qEn": "What does the EU AI Act require of providers and deployers regarding AI literacy?",
+  "a": "AIを扱う職員などのリテラシー育成を支える措置を求める。各個人の特定の水準の保証までは義務付けない。",
+  "aEn": "They must take measures supporting the AI literacy of staff and others dealing with AI, without being obliged to guarantee a specific level for each individual.",
+  "e": "義務は育成を支える措置であって、全員の試験合格などを保証することではない。提供者だけでなく配備者にも求められる点を見落とさない。",
+  "eEn": "The duty is to take supportive measures, not to guarantee outcomes such as everyone passing a test. Note that it applies to deployers as well as providers.",
+  "f": [
+   "F050"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "1",
+  "q": "AIのデータ管理で最も重要な統制は何か。そこでいう品質の要素も述べよ。",
+  "qEn": "What is the most important control in AI data management, and what does quality include here?",
+  "a": "学習データの品質の検証である。正確性と完全性に加え、利用者層を十分に代表する多様性も含む。",
+  "aEn": "Validating the quality of training data, which covers accuracy, completeness and enough diversity to represent the user population.",
+  "e": "欠損や誤りがなくても、特定の層が少なければ偏った結果になる。形式的な整合性の検査だけで品質を確認したとするのは不十分である。",
+  "eEn": "Even error-free and complete data produces biased results if some groups are under-represented. Format and consistency checks alone do not establish quality.",
+  "f": [
+   "F051"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "2",
+  "q": "学習に使うデータ源について、どのような観点の統制を実装すべきか。",
+  "qEn": "What should controls over training data sources ensure?",
+  "a": "データ源の妥当性と、データの種類や区分の関連性および適切性を確保する。量の多さだけでは足りない。",
+  "aEn": "They should ensure the validity of data sources and the relevance and appropriateness of data types and categories. Volume alone is not enough.",
+  "e": "量が多いことは妥当性の証明にならない。目的と関係の薄い区分のデータや、出所の確かでないデータが混ざれば、結果の信頼性が下がる。",
+  "eEn": "Volume is no proof of validity. Data categories unrelated to the purpose, or from unverified sources, reduce the reliability of results.",
+  "f": [
+   "F052"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "3",
+  "q": "学習データの来歴とリネージを記録しておくことは、何を可能にするか。",
+  "qEn": "What does recording data provenance and lineage make possible?",
+  "a": "法令遵守の証明、完全性の確保、無断のデータ改変の検知を可能にする。出所と加工の経路をたどれる。",
+  "aEn": "Demonstrating regulatory compliance, ensuring integrity and detecting unauthorised data changes. Origin and path can be traced.",
+  "e": "来歴はデータがどこから来たか、リネージはどう加工され流れたかをたどる記録である。現時点のデータだけを保存しても、途中の改変は追えない。",
+  "eEn": "Provenance traces where data came from and lineage how it was transformed and moved. Keeping only the current data does not reveal changes made along the way.",
+  "f": [
+   "F053"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "4",
+  "q": "配備前の監査で偏りを防ぐには、学習データの何を精査すべきか。",
+  "qEn": "In a pre-deployment audit, what about training data should be scrutinised to prevent bias?",
+  "a": "学習データがどこから得られたかという出所と、ラベル付けの方法や内容の両方を精査する。",
+  "aEn": "Scrutinise the sources of the training data and how it was labelled.",
+  "e": "偏りはモデルの仕組みより前の段階で入り込むことがある。配備後に出力の苦情を待つのでは遅い。先行的な監査でデータの段階から確かめる。",
+  "eEn": "Bias can enter before the modelling stage. Waiting for complaints about outputs after deployment is too late; a proactive audit checks from the data stage.",
+  "f": [
+   "F054"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "5",
+  "q": "EU AI法が高リスクAIの学習・検証・テスト用データに求める品質の条件を述べよ。",
+  "qEn": "State the quality criteria the EU AI Act sets for training, validation and testing data of high-risk AI.",
+  "a": "関連性があり十分に代表的で、目的に照らして可能な限り誤りがなく完全であることを求める。",
+  "aEn": "The data must be relevant, sufficiently representative, and to the best extent possible free of errors and complete in view of the purpose.",
+  "e": "学習用だけでなく検証用とテスト用にも及ぶ。無条件の完璧ではなく「可能な限り」であり、目的との関係で判断する点に注意する。",
+  "eEn": "The criteria apply to validation and testing data too, not only training data. They are qualified as far as possible and judged against the intended purpose rather than demanding perfection.",
+  "f": [
+   "F055"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "6",
+  "q": "EU AI法のデータガバナンスが扱う事項を、収集から偏りの対応まで挙げよ。",
+  "qEn": "List matters covered by EU AI Act data governance, from collection to handling bias.",
+  "a": "収集過程と出所、注釈やクリーニングなどの前処理、前提の明確化、バイアスの検査と低減、データの欠落の特定である。",
+  "aEn": "Collection processes and origin; preparation such as annotation and cleaning; formulation of assumptions; examination and mitigation of bias; and identification of data gaps.",
+  "e": "対象はデータの保管場所や暗号化だけではない。どんな前提でデータを選び、何が欠けているかまで把握し、記録していることが監査の確認点となる。",
+  "eEn": "Governance is not limited to storage and encryption. Audit should check that the assumptions behind data selection and the gaps in the data are understood and recorded.",
+  "f": [
+   "F056"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "7",
+  "q": "過去に問題のなかった学習データが、配備後に不適切になることがあるのはなぜか。",
+  "qEn": "Why can training data that once caused no problem become unsuitable after deployment?",
+  "a": "本来の文脈から切り離されて使われたり、配備先の文脈に対して古くなったりするからである。",
+  "aEn": "It may be detached from its original context or become stale relative to the deployment context.",
+  "e": "データの内容が変わらなくても、利用環境が変わればずれが生じる。収集時の品質確認に合格したことは、将来の適合を保証しない。",
+  "eEn": "Even if the data itself does not change, a change in the setting creates a mismatch. Passing a quality check at collection does not guarantee future suitability.",
+  "f": [
+   "F057"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "8",
+  "q": "開発者に差別の意図がなくても、統計的なバイアスが生じる理由を説明せよ。",
+  "qEn": "Explain why statistical bias can arise even when developers have no discriminatory intent.",
+  "a": "標本が母集団を代表しないと系統的な誤りが生じ、偏見の意図がなくても偏った結果になる。",
+  "aEn": "A sample that does not represent the population produces systematic error, leading to biased results without any prejudice.",
+  "e": "意図がないことは偏りがないことの証拠にならない。監査では担当者の説明に頼らず、標本の構成を母集団と比べて確かめる。記録も残す。",
+  "eEn": "Lack of intent is not evidence of lack of bias. Rather than relying on the team's assurance, the auditor compares the composition of the sample with the population. Record it.",
+  "f": [
+   "F058"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "9",
+  "q": "AIライフサイクルの重要リスクは、大きく3つにどう分けて整理できるか。",
+  "qEn": "Into which three groups can the key risks of the AI life cycle be organised?",
+  "a": "データ管理、モデル開発ライフサイクル、運用と監視の3つに分けられる。監査範囲の確認に使える。",
+  "aEn": "Data management, the model development life cycle, and operations and monitoring. This helps check audit scope.",
+  "e": "モデル開発だけに注目すると、入力データの問題や配備後の劣化を見落とす。3つの区分を監査範囲の抜けの確認に使える。順に点検する。",
+  "eEn": "Focusing only on model development misses input data problems and post-deployment degradation. The three groups can be used to check audit scope for gaps. Check each.",
+  "f": [
+   "F059"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "10",
+  "q": "AIシステムの開発では、従来のSDLC統制に何を加える必要があるか。",
+  "qEn": "What must be added to conventional SDLC controls when developing AI systems?",
+  "a": "従来の統制に加えて、モデルの学習と、妥当性確認の工程に対する統制を整える必要がある。",
+  "aEn": "Controls over model training and validation must be added.",
+  "e": "設計承認やCI/CDパイプラインのスキャンは引き続き必要だが、コードの検査だけではデータから学んだ振る舞いは確かめられない。置き換えではなく追加である。",
+  "eEn": "Design approval and pipeline scanning remain necessary, but code checks alone cannot verify behaviour learned from data. The AI controls are additional rather than a replacement.",
+  "f": [
+   "F060"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "11",
+  "q": "AIシステムの配備可否の判定が担当者の感覚に任されている。何を整えるべきか。",
+  "qEn": "Deployment decisions for an AI system rest on the team's impression. What should be put in place?",
+  "a": "配備に進むために検査が満たすべき具体的な指標を、あらかじめ定めておく。結果を見る前に決める。",
+  "aEn": "Define in advance specific metrics that system checks must meet before deployment can proceed. Set them before seeing results.",
+  "e": "基準を結果を見た後で決めると、都合のよい判定になりやすい。事前の指標があれば、判定の根拠を後から検証できる。基準は先に定める。",
+  "eEn": "Setting criteria after seeing results invites convenient judgements. Predefined metrics allow the basis of the decision to be verified later. Set the bar first.",
+  "f": [
+   "F061"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "12",
+  "q": "AIのライフサイクルを、データ取得から順に並べよ。監査人の役割も述べよ。",
+  "qEn": "Order the AI life cycle from data acquisition, and state the auditor's role.",
+  "a": "データ取得、モデル開発、妥当性確認と試験、配備、監視と保守の順で、監査人は各段階で保証を提供する。",
+  "aEn": "Data acquisition, model development, validation and testing, deployment, then monitoring and maintenance, with the auditor providing assurance at each stage.",
+  "e": "監査は配備直前の一度の確認ではない。試験を配備の後に回す順序は誤りである。監視と保守も保証の対象に含める。保証は継続する。",
+  "eEn": "Audit is not a single check just before deployment. Placing testing after deployment is the wrong order, and monitoring and maintenance are also within assurance scope. Assurance is continuing.",
+  "f": [
+   "F062"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "13",
+  "q": "本番投入時に高性能だったAIモデルに、なぜ監視と再学習の計画が必要か。",
+  "qEn": "Why does an AI model that performed well at launch still need monitoring and a retraining plan?",
+  "a": "実世界の新しいデータに直面して性能が劣化しうるため、ドリフトを捉えて更新する必要がある。",
+  "aEn": "Performance can degrade as it meets new real-world data, so drift must be detected and the model updated.",
+  "e": "モデルが変更されていなくても、入力の傾向が変われば精度は落ちる。導入時の試験結果を現在の性能の証拠とするのは誤りである。",
+  "eEn": "Accuracy can fall when input patterns change even if the model is untouched. Treating launch test results as evidence of current performance is a mistake.",
+  "f": [
+   "F063"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "14",
+  "q": "監査の仕組みは、AIシステムのライフサイクルのどの時点から組み込むべきか。",
+  "qEn": "At what point should audit mechanisms be built into an AI system?",
+  "a": "設計の初期から組み込み、構想、実装前、モデル学習の各段階でリスクを検出できるようにする。",
+  "aEn": "From early design, so that risks can be detected during conception, before implementation and during model training.",
+  "e": "完成後に監査の機能を足すと、必要な記録が残っておらず、修正の費用も大きい。後から確認できる形を最初に設計する。後付けは避ける。",
+  "eEn": "Adding audit capability after completion often finds that the needed records do not exist and that fixes are costly. Auditability is designed in from the start. Avoid retrofitting.",
+  "f": [
+   "F064"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "15",
+  "q": "市場投入後も学習し続ける高リスクAIで、特に抑えるべき悪循環は何か。",
+  "qEn": "What vicious cycle must be particularly controlled in high-risk AI that keeps learning after being placed on the market?",
+  "a": "偏った出力が将来の入力に影響するフィードバックループで、できる限り除去または低減する。",
+  "aEn": "A feedback loop in which biased outputs influence future inputs; it must be eliminated or reduced as far as possible.",
+  "e": "偏りが次の学習データになり、時間とともに強まるおそれがある。配備時の公平性試験に合格しても、その後の悪化は防げない。運用中も監視する。",
+  "eEn": "Bias can become the next training data and strengthen over time. Passing a fairness test at deployment does not prevent later deterioration. Monitor in operation.",
+  "f": [
+   "F065"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "16",
+  "q": "外部の事前学習モデルを使う開発で、配備後の扱いとして何が必要か。",
+  "qEn": "When development uses an external pre-trained model, what is needed after deployment?",
+  "a": "AIシステムの定期的な監視と保守の一部として、事前学習モデルも監視する。導入時の評価で終えない。",
+  "aEn": "The pre-trained model must be monitored as part of the regular monitoring and maintenance of the AI system. Adoption review is not the end.",
+  "e": "MANAGE 3.2の考え方である。導入時に一度評価しただけで対象外にしてはならない。自社で作っていない部品もリスクの源となる。",
+  "eEn": "This reflects MANAGE 3.2. The model should not drop out of scope after a one-time evaluation at adoption; components not built in-house are also sources of risk.",
+  "f": [
+   "F066"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "17",
+  "q": "過去データへの依存で過学習が懸念される。どんな対策を組み合わせるか。",
+  "qEn": "Reliance on historical data raises a concern about overfitting. What measures should be combined?",
+  "a": "データ管理の強化や正則化に、説明可能性ツールによる評価を組み合わせる。一つの手法に頼らない。",
+  "aEn": "Combine stronger data management and regularisation with evaluation using explainability tools. Do not rely on one method.",
+  "e": "過学習は学習データには合うが新しいデータで当たらない状態である。学習データ上の精度が高いことだけで安心するのは典型的な誤りである。",
+  "eEn": "Overfitting fits the training data but fails on new data. Being reassured by high accuracy on training data alone is a typical mistake.",
+  "f": [
+   "F067"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "18",
+  "q": "本番のモデルへの反映を、承認された再学習やロジック変更に限るのはなぜか。",
+  "qEn": "Why should only approved retraining or logic changes be promoted to the production model?",
+  "a": "ドリフトや自動更新モデルに伴う意図しない変化のリスクを減らすためである。未承認の反映は認めない。",
+  "aEn": "To reduce the risks of drift and unintended change associated with auto-updating models. Unapproved changes are barred.",
+  "e": "承認を経ない反映を許すと、誰がいつ何を変えたかが分からなくなる。自動化された更新でも承認の関門を設ける。変更の追跡にもつながる。",
+  "eEn": "Allowing unapproved promotion leaves it unclear who changed what and when. Even automated updates should pass through an approval gate. This also aids traceability.",
+  "f": [
+   "F068"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "19",
+  "q": "モデルを更新した後、配備の前に行う試験の目的と方法を述べよ。",
+  "qEn": "State the purpose and method of testing an updated model before deployment.",
+  "a": "既知のデータとシナリオで試験し、性能の悪化などの退行を捉える。配備の前に実施する。",
+  "aEn": "Test it against known data and scenarios to catch regressions such as degraded performance. Do this before deployment.",
+  "e": "新しいデータで改善しても、以前できていたことができなくなる場合がある。全体の平均値だけでなく、基準となる事例で前の版と比べる。",
+  "eEn": "A model may improve on new data yet lose abilities it previously had. Compare against the prior version on reference cases, not only overall averages.",
+  "f": [
+   "F069"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "20",
+  "q": "AIの出力に問題が起きたとき、根本原因分析を可能にするには何を追跡しておくか。",
+  "qEn": "What should be traceable so that root cause analysis is possible when AI output goes wrong?",
+  "a": "モデルの版、その時点の入力データ、生成した出力を追跡できるようにする。これらを結び付けて記録する。",
+  "aEn": "The model version, the input data at the time and the output generated. Record them as linked items.",
+  "e": "最新版のモデルしか残していないと、問題が起きた時点の状況を再現できない。3つを結び付けて記録することが重要である。保存を忘れない。",
+  "eEn": "If only the latest model is retained, the situation at the time of the problem cannot be reproduced. The three items need to be recorded in a linked way. Retain them.",
+  "f": [
+   "F070"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "21",
+  "q": "再学習の後に起こる「サイレントなロジック変化」とは何か。どう扱うべきか。",
+  "qEn": "What is a \"silent logic change\" after retraining, and how should it be treated?",
+  "a": "明確な文書がないままモデルの振る舞いが変わることで、変更管理で抑えるべきリスクである。",
+  "aEn": "A change in model behaviour without clear documentation; it is a risk to be controlled through change management.",
+  "e": "コードに変更がないと変更なしと扱われがちである。再学習そのものを変更として記録し、振る舞いの差を確認して承認する。文書化が欠かせない。",
+  "eEn": "Because the code is unchanged, it tends to be treated as no change. Retraining should itself be recorded as a change, with behavioural differences checked and approved. Documentation is essential.",
+  "f": [
+   "F071"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "22",
+  "q": "自ら更新を続ける本番のモデルに対して、人はどのように関わるべきか。",
+  "qEn": "How should people be involved with a production model that updates itself?",
+  "a": "性能の監視などを通じて、本番で更新されるモデルに対する厳格な人の監督を確保する。",
+  "aEn": "Ensure rigorous human oversight, including performance monitoring.",
+  "e": "自動更新は便利だが、性能の悪化も自動で本番に及ぶ。自動化を理由に監視を減らすのは逆であり、監督の重要性は高まる。担当者も決めておく。",
+  "eEn": "Automatic updating is convenient, but degradation also reaches production automatically. Reducing monitoring because of automation is backwards; oversight matters more. Assign an owner.",
+  "f": [
+   "F072"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "23",
+  "q": "AIの変更管理は版の管理さえできればよい、という主張をどう評価するか。",
+  "qEn": "Evaluate the claim that AI change management only needs version control.",
+  "a": "不十分である。学習とロジックのガバナンスが必要で、従来の変更管理と同等以上の厳格さで扱う。",
+  "aEn": "It is insufficient: training and logic must be governed, with rigour equal to or greater than conventional change management.",
+  "e": "版番号で区別できても、なぜ変えたか、何で学習したか、誰が承認したかは分からない。版管理は土台にすぎない。理由の記録が要る。",
+  "eEn": "Version numbers distinguish releases but do not show why the change was made, what it was trained on or who approved it. Version control is only a foundation. Record the reasons.",
+  "f": [
+   "F073"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "24",
+  "q": "更新したAIに重大な不具合が見つかった。完全性を回復するために備えておくべき仕組みは何か。",
+  "qEn": "An updated AI system shows a serious fault. What mechanism should already exist to restore integrity?",
+  "a": "完全性を回復できるよう、正常な状態であることが分かっている版へ戻すロールバックの仕組みを備える。",
+  "aEn": "A rollback mechanism that returns the system to a known good version.",
+  "e": "問題が起きてから戻し方を考えるのでは遅い。戻せる版と手順を配備の前に確保する。再学習で直す対応は時間がかかり、即時の回復手段にはならない。",
+  "eEn": "Working out how to revert after a problem is too late. The version and procedure should be secured before deployment. Fixing by retraining takes time and is no immediate recovery measure.",
+  "f": [
+   "F074"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "25",
+  "q": "影響の大きい判断を行うモデルの出力には、下流へ渡す前にどんな統制を置くか。",
+  "qEn": "What control should apply to outputs of a high-impact decision model before they pass downstream?",
+  "a": "人がレビューし、担当者が出力に異議があれば手動で上書きできるようにする。閲覧だけでは足りない。",
+  "aEn": "A human reviews them and can manually override an output they disagree with. Viewing alone is not enough.",
+  "e": "事後の抜き取り確認だけでは、誤った判断が既に影響した後になる。閲覧できるだけで覆す権限がないレビューも統制として不十分である。",
+  "eEn": "After-the-fact spot checks come once a wrong decision has already had effect. A review that can view but not override is also an inadequate control.",
+  "f": [
+   "F075"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "26",
+  "q": "出力を説明できるかを点検するレビューは、どんな効果をもたらすか。",
+  "qEn": "What benefits does a review that checks whether outputs can be explained provide?",
+  "a": "判断の品質と公平性の評価に役立ち、盲目的な受入れ、すなわち過信を抑える。品質の確認にもなる。",
+  "aEn": "It helps assess the quality and fairness of decisions and curbs blind acceptance or over-reliance. It also checks quality.",
+  "e": "説明を求めると、担当者は出力を根拠とともに吟味するようになる。精度の指標だけでは、個々の判断が妥当な理由によるかは分からない。",
+  "eEn": "Requiring explanations leads reviewers to examine outputs with their grounds. Accuracy metrics alone do not show whether individual decisions rest on sound reasons.",
+  "f": [
+   "F076"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "27",
+  "q": "監督担当者がAIの推奨をほぼすべて承認している。どの傾向を疑い、何を求めるか。",
+  "qEn": "A reviewer approves almost every AI recommendation. What tendency should be suspected and what is required?",
+  "a": "出力に自動的に頼りすぎる自動化バイアスを疑う。担当者がこの傾向を認識できるようにする。",
+  "aEn": "Suspect automation bias, the tendency to over-rely on output automatically, and enable reviewers to be aware of it.",
+  "e": "承認率が高いだけでは誤りとは言えないが、実質的な吟味があるかを確かめる必要がある。人を置いた事実だけで監督が有効とはみなせない。",
+  "eEn": "A high approval rate is not in itself an error, but whether real scrutiny occurs must be checked. The mere presence of a human does not make oversight effective.",
+  "f": [
+   "F077"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "28",
+  "q": "高リスクAIの監督を担う人に、どんな行動の選択肢と介入手段が必要か。",
+  "qEn": "What options and means of intervention must a person overseeing high-risk AI have?",
+  "a": "AIを使わない、出力を無視や覆すと決められ、停止ボタン等で安全な状態に停止できること。",
+  "aEn": "The ability to decide not to use it, to disregard or reverse its output, and to stop it safely using a stop button or similar.",
+  "e": "監視画面を見るだけでは監督にならない。介入の権限と手段がそろい、停止しても安全な状態が保たれることを確かめる。実際に使えるかを試す。",
+  "eEn": "Watching a dashboard is not oversight. The auditor confirms that authority and means to intervene exist and that stopping leaves the system in a safe state. Test that they work.",
+  "f": [
+   "F078"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "29",
+  "q": "高リスクAIの配備者は、人の監督をどのような人に割り当てるべきか。",
+  "qEn": "To whom should a deployer of high-risk AI assign human oversight?",
+  "a": "必要な能力、訓練、権限を持つ人に割り当て、必要な支援を与える。肩書だけで決めない。",
+  "aEn": "To people with the necessary competence, training and authority, giving them the necessary support. Title alone is not a basis.",
+  "e": "知識があっても出力を覆す権限がなければ監督は働かない。役職だけで指名して訓練や支援を与えないのもよくある不備である。支援の有無も確かめる。",
+  "eEn": "Knowledge without authority to override does not make oversight work. Appointing someone by title without training or support is also a common weakness. Check the support too.",
+  "f": [
+   "F079"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "30",
+  "q": "高リスクAIの配備者は、自動生成ログをどれだけの期間保存する必要があるか。",
+  "qEn": "How long must a deployer of high-risk AI keep the automatically generated logs?",
+  "a": "自らの管理下にあるログを、他の法令に別の定めがない限り少なくとも6か月保存する。",
+  "aEn": "Logs under its control must be kept for at least six months unless other law provides otherwise.",
+  "e": "6か月は最低限の期間で、他の法令でより長い保存が定められる場合はそれに従う。管理下にないログまで対象とするのではない点も区別する。",
+  "eEn": "Six months is a minimum; other law may require otherwise. Note also that the duty concerns logs under the deployer's control, not those outside it.",
+  "f": [
+   "F080"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "31",
+  "q": "高リスクAIの使用説明に含めるべき主な内容を、複数挙げて説明せよ。",
+  "qEn": "List what the instructions for use of a high-risk AI system should include.",
+  "a": "意図した目的、精度などの水準と指標、性能の限界、人の監督措置などである。利点の説明だけでは足りない。",
+  "aEn": "The intended purpose, levels and metrics such as accuracy, performance limitations and human oversight measures. Benefits alone are not enough.",
+  "e": "利点の説明だけでは配備者が安全に使えない。どの条件で性能が落ちるかが分かれば、利用範囲と監督の方法を決められる。監督の設計にも使う。",
+  "eEn": "A description of benefits alone does not let deployers use the system safely. Knowing when performance falls allows them to set the scope of use and oversight. It also informs oversight.",
+  "f": [
+   "F081"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "32",
+  "q": "EU AI法の市販後監視で、高リスクAIの提供者は何をする仕組みを整えるか。",
+  "qEn": "Under EU AI Act post-market monitoring, what system must a high-risk AI provider establish?",
+  "a": "監視計画に基づき、稼働期間を通じて性能データを能動的かつ体系的に収集し分析する仕組みである。",
+  "aEn": "A system that actively and systematically collects and analyses performance data throughout the lifetime, based on a monitoring plan.",
+  "e": "苦情や事故の報告を待つだけの受け身の対応では足りない。監視計画に何をどう集めるかを定め、分析まで行うことが必要である。一度で終わらない。",
+  "eEn": "Passively waiting for complaints or accident reports is not enough. The plan defines what is collected and how, and analysis must follow. It is not one-off.",
+  "f": [
+   "F082"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "33",
+  "q": "AIが意図した用途と一致しない結果を出し続けている。備えておくべき仕組みは何か。",
+  "qEn": "An AI system keeps producing results inconsistent with its intended use. What mechanisms should be in place?",
+  "a": "置き換え、切り離し、停止を行う仕組みと、その責任分担を備えておく。判断する人も決めておく。",
+  "aEn": "Mechanisms to supersede, disengage or deactivate the system, with assigned responsibilities. Name who decides.",
+  "e": "MANAGE 2.4の要求である。仕組みがあっても誰が判断するか決まっていなければ、停止が遅れる。改善を待つ間も使い続ける前提にしない。",
+  "eEn": "This is required by MANAGE 2.4. Without a designated decision-maker, shutdown is delayed even if the mechanism exists. Continued use while awaiting fixes should not be assumed.",
+  "f": [
+   "F083"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "34",
+  "q": "合成コンテンツに関して、生成AIの提供者とディープフェイクの配備者の義務はどう違うか。",
+  "qEn": "For synthetic content, how do the duties of a generative AI provider and a deployer of deepfakes differ?",
+  "a": "提供者は出力を機械可読に標示し、配備者は人工的に生成や加工したものであることを開示する。",
+  "aEn": "The provider marks outputs in a machine-readable way, while the deployer discloses that the content has been artificially generated or manipulated.",
+  "e": "前者は機械が検出するための標示、後者は受け手に知らせる開示である。一方の対応で他方の義務が果たされるとは考えない。両方を確認する。",
+  "eEn": "One is marking for machine detection, the other disclosure to the audience. Fulfilling one should not be assumed to satisfy the other. Check both.",
+  "f": [
+   "F084"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "35",
+  "q": "生成AIの作話（confabulation）とは何か。なぜリスクになるか。",
+  "qEn": "What is confabulation in generative AI, and why is it a risk?",
+  "a": "誤った内容を自信をもって提示する現象で、利用者が信じて行動や拡散をするとリスクになる。",
+  "aEn": "It is the confident presentation of false content, which becomes a risk when users believe it and act on or spread it.",
+  "e": "自信のある表現は正しさの保証ではない。重要な用途では出力を根拠と照合する手順を置く。もっともらしさで正誤を判断するのは誤りである。",
+  "eEn": "A confident tone is no guarantee of correctness. Important uses need a step to check outputs against sources; judging truth by plausibility is a mistake.",
+  "f": [
+   "F085"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "36",
+  "q": "人とAIの不適切な関わり方を、互いに相反する2つの型を使って説明せよ。",
+  "qEn": "Explain inappropriate human-AI interaction through two opposing patterns.",
+  "a": "有用な利用を避ける忌避と、出力を過度に信頼する自動化バイアスの両方がある。どちらも問題である。",
+  "aEn": "Aversion, which avoids useful applications, and automation bias, which over-trusts outputs. Both are problems.",
+  "e": "信頼を下げれば安全になるという単純な話ではない。使うべき場面で使われないことも問題である。適度な信頼を支える訓練と手順が要る。",
+  "eEn": "Lowering trust is not automatically safer; failing to use AI where it helps is also a problem. Training and procedures are needed to support calibrated trust.",
+  "f": [
+   "F086"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "37",
+  "q": "AIの精度を報告するとき、数値に併せて何を示し、何を検討すべきか。",
+  "qEn": "When reporting AI accuracy, what should accompany the figure and what should be considered?",
+  "a": "想定利用条件を代表する現実的なテストセットと試験方法を示し、区分ごとの内訳も検討する。",
+  "aEn": "Show a realistic test set representative of expected use and the test method, and consider results broken down by segment.",
+  "e": "条件を示さない精度の数値は比較も検証もできない。全体の平均が高くても、特定の区分だけ低いことが隠れる場合がある。内訳を確認する。",
+  "eEn": "An accuracy figure without conditions cannot be compared or verified. A high overall average may hide poor performance in a particular segment. Check the breakdown.",
+  "f": [
+   "F087"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "38",
+  "q": "AIのモデル検証に含めるべき、AIに固有の試験手法を複数挙げよ。",
+  "qEn": "Name AI-specific testing techniques that model validation should include.",
+  "a": "敵対的テスト、プロンプトインジェクション、公平性テスト、堅牢性の試験、レッドチーム演習などである。",
+  "aEn": "Adversarial testing, prompt injection testing, fairness testing, robustness testing and red teaming.",
+  "e": "通常の機能試験は想定どおりの入力での動作を確かめるものである。悪意ある入力や偏りは、専用の手法でなければ見つけにくい。専用の試験を計画する。",
+  "eEn": "Ordinary functional testing checks behaviour on expected inputs. Malicious inputs and bias are hard to find without dedicated techniques. Plan dedicated tests.",
+  "f": [
+   "F088"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "39",
+  "q": "AIの説明可能性と公平性のベンチマークは、いつ試験すべきか。",
+  "qEn": "When should explainability and fairness benchmarks be tested?",
+  "a": "システムを配備する前の段階で試験し、定めたベンチマークを満たすことを確かめる。後回しにしない。",
+  "aEn": "Before deployment, confirming that the benchmarks are met. Do not postpone it.",
+  "e": "利用者に影響が出てから試験するのでは、害を防げない。性能の試験だけを済ませて公平性を後回しにする順序は誤りである。順序も確認点である。",
+  "eEn": "Testing after users have been affected cannot prevent harm. Completing only performance tests and leaving fairness for later is the wrong order. Order matters too.",
+  "f": [
+   "F089"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "40",
+  "q": "配備前の試験に合格したAIは、その後の試験を省略してもよいか。",
+  "qEn": "Can further testing be skipped once an AI system has passed pre-deployment tests?",
+  "a": "省くことはできない。AIシステムは配備前だけでなく、運用している間も定期的に試験する。",
+  "aEn": "No. AI systems must also be tested regularly while in operation.",
+  "e": "入力の傾向や利用環境は変わるため、合格はその時点の結果である。運用中の試験がなければ、劣化に気づくのが遅れる。計画して繰り返す。",
+  "eEn": "Inputs and environments change, so a pass reflects only that moment. Without testing in operation, degradation is noticed late. Plan repeat tests.",
+  "f": [
+   "F090"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "41",
+  "q": "AIに対する定期評価の客観性を高めるには、どんな人を関与させるべきか。",
+  "qEn": "Who should be involved in periodic assessments of AI to strengthen objectivity?",
+  "a": "開発の最前線にいなかった内部専門家や、独立した評価者を関与させる。自己評価だけに頼らない。",
+  "aEn": "Internal experts who were not front-line developers, or independent assessors. Do not rely on self-review.",
+  "e": "MEASURE 1.3の考え方である。開発者自身の確認だけでは、前提の誤りに気づきにくい。内部の人でも開発から離れていれば役立つ。",
+  "eEn": "This reflects MEASURE 1.3. Developers checking their own work may miss flawed assumptions. Internal staff can help if they were removed from development.",
+  "f": [
+   "F091"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "42",
+  "q": "開発時の条件で良好だったAIを配備する際、何を示し、何を文書化するか。",
+  "qEn": "When deploying an AI system that performed well under development conditions, what must be shown and documented?",
+  "a": "妥当で信頼できることを示し、開発条件を超えて汎化できる限界を文書化する。限界は利用の管理に使う。",
+  "aEn": "Demonstrate that it is valid and reliable, and document the limits of generalisability beyond the development conditions. The limits guide permitted use.",
+  "e": "MEASURE 2.5の要求である。開発環境の成績がそのまま別の環境でも得られると仮定してはならない。限界が分かれば利用範囲を管理できる。",
+  "eEn": "This is required by MEASURE 2.5. One must not assume development results carry over to other settings. Knowing the limits allows the scope of use to be managed.",
+  "f": [
+   "F092"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "43",
+  "q": "AIの試験でいう妥当性確認と堅牢性は、それぞれ何を指す用語か。",
+  "qEn": "What do validation and robustness each refer to?",
+  "a": "妥当性確認は特定用途の要求の充足を客観的証拠で確認すること、堅牢性は様々な状況で性能を維持する能力である。",
+  "aEn": "Validation confirms by objective evidence that requirements for a specific use are fulfilled; robustness is the ability to maintain performance under varied conditions.",
+  "e": "前者は確認の行為、後者はシステムの能力である。ある用途で妥当と確認できても、条件が乱れたときに性能を保てるかは別に試験する。",
+  "eEn": "One is an activity of confirmation, the other a property of the system. Validity for a use does not show that performance holds under disturbed conditions, which must be tested separately.",
+  "f": [
+   "F093"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "44",
+  "q": "EU AI法は、高リスクAIの試験の時期と判定基準をどう定めているか。",
+  "qEn": "How does the EU AI Act set the timing and criteria for testing high-risk AI?",
+  "a": "市場投入前を含め開発中に行い、意図した目的に適した事前定義の指標と確率的閾値に照らして実施する。",
+  "aEn": "Testing is performed during development, in any event before market placement, against predefined metrics and probabilistic thresholds appropriate to the intended purpose.",
+  "e": "結果を見てから基準を選ぶのでは要求を満たさない。指標と閾値は目的に適したものを先に決めておくことが要点である。後付けは認めない。",
+  "eEn": "Choosing criteria after seeing results does not meet the requirement. The key is that suitable metrics and thresholds are fixed in advance. No after-the-fact criteria.",
+  "f": [
+   "F094"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "45",
+  "q": "高リスクAIのリスク管理システムは、どのような過程でなければならないか。",
+  "qEn": "What kind of process must the risk management system for high-risk AI be?",
+  "a": "ライフサイクル全体で計画して実行し、定期的に見直して更新する反復的な過程である。",
+  "aEn": "A continuous iterative process planned and run throughout the life cycle, with regular review and updating.",
+  "e": "市場投入前に一度作成して保管する文書では足りない。運用で得た情報を反映し、繰り返し更新していることを確かめる。更新の記録を確かめる。",
+  "eEn": "A document written once before market placement and filed away is not enough. Audit should confirm that information from operation is fed back and updates recur. Check update records.",
+  "f": [
+   "F095"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "46",
+  "q": "予測AIに対する攻撃は、攻撃者の目標によって3つにどう分類されるか。",
+  "qEn": "Into which three categories are attacks on predictive AI classified by objective?",
+  "a": "可用性の破壊、完全性の侵害、プライバシーの侵害の3つに分類される。攻撃者の狙いによる区分である。",
+  "aEn": "Availability breakdown, integrity violation and privacy compromise. This is by attacker goal.",
+  "e": "誤った出力を出させる攻撃は完全性、使えなくする攻撃は可用性、学習データや情報を探る攻撃はプライバシーに当たる。目標を分けると対策を選びやすい。",
+  "eEn": "Causing wrong outputs concerns integrity, making the system unusable concerns availability, and extracting data or information concerns privacy. Separating objectives helps select countermeasures.",
+  "f": [
+   "F096"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "47",
+  "q": "回避攻撃とポイズニング攻撃の違いを、攻撃の段階から説明せよ。",
+  "qEn": "Explain the difference between evasion and poisoning attacks in terms of when they occur.",
+  "a": "回避攻撃は配備時のテスト入力を改変し、ポイズニング攻撃は学習段階で学習データやモデルを操作する。",
+  "aEn": "Evasion modifies test inputs at deployment, while poisoning manipulates training data or the model during training.",
+  "e": "段階が違うので統制も違う。入力の監視は回避への備えに、学習データの管理はポイズニングへの備えになる。両者を取り違えると対策が外れる。",
+  "eEn": "The stages differ, so the controls differ. Input monitoring addresses evasion, and control of training data addresses poisoning. Confusing them leads to misdirected measures.",
+  "f": [
+   "F097"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "48",
+  "q": "通常の試験では正常なのに、特定の印がある入力だけ誤分類する。疑うべき攻撃は何か。",
+  "qEn": "A model behaves normally in routine tests but misclassifies only inputs carrying a particular mark. Which attack should be suspected?",
+  "a": "特定のトリガーを含む入力だけを誤分類させるバックドアポイズニングを疑う。全体の精度は保たれる。",
+  "aEn": "Backdoor poisoning, which causes misclassification only for inputs containing a specific trigger. Overall accuracy stays intact.",
+  "e": "全体の精度が保たれるため、通常の評価では見逃しやすい。学習データやモデルの出所と改変の有無を調べる必要がある。トリガーの有無も調べる。",
+  "eEn": "Because overall accuracy is preserved, routine evaluation tends to miss it. The origin of training data and models, and any tampering, need to be examined. Look for triggers too.",
+  "f": [
+   "F098"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "49",
+  "q": "AIへの攻撃のうち、メンバーシップ推論とモデル抽出は何を狙うものか。",
+  "qEn": "What do membership inference and model extraction each target?",
+  "a": "前者はあるデータが学習データに含まれたかを推測し、後者はモデルの情報を盗み取ろうとする。",
+  "aEn": "Membership inference seeks to learn whether a record was in the training data; model extraction seeks to steal information about the model.",
+  "e": "守る対象が学習データかモデル自体かで区別する。出力を返すだけのサービスでも、問い合わせを通じて狙われうる点に注意する。それぞれ対策を考える。",
+  "eEn": "Distinguish by whether the target is the training data or the model itself. Note that even a service that only returns outputs can be targeted through queries. Plan for each.",
+  "f": [
+   "F099"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "50",
+  "q": "差分プライバシーを導入したので、モデル抽出対策も十分だという説明は正しいか。",
+  "qEn": "Is it correct to say that differential privacy, once introduced, also adequately protects against model extraction?",
+  "a": "正しくない。学習データを守る技術で、データ再構築などは緩和するがモデル抽出には保証を与えない。",
+  "aEn": "No. It protects training data, mitigating reconstruction and membership inference, but gives no guarantee against model extraction.",
+  "e": "何を守る技術かを確かめる必要がある。モデルそのものを守るには別の対策を検討する。一つの技術で全攻撃に対応できるという主張は疑う。",
+  "eEn": "One must check what a technique protects. Protecting the model itself requires other measures, and claims that one technique covers all attacks should be questioned.",
+  "f": [
+   "F100"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "51",
+  "q": "回避攻撃への耐性を高めるために敵対的学習を採用する。どんな代償を確認すべきか。",
+  "qEn": "Adversarial training is adopted to resist evasion attacks. What trade-offs should be checked?",
+  "a": "通常データでの精度が下がることが多く、計算コストも高くなる点を確認する。効果と併せて評価する。",
+  "aEn": "Check that accuracy on normal data often falls and that computational cost is high. Weigh them against the gain.",
+  "e": "耐性だけを報告すると判断を誤る。通常時の精度と費用を併せて評価し、用途のリスクに見合うかを確かめる。一面だけで決めない。",
+  "eEn": "Reporting robustness alone misleads decisions. Evaluate clean-data accuracy and cost together and confirm that the trade-off suits the risk of the use. Do not decide on one side.",
+  "f": [
+   "F101"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "52",
+  "q": "信頼できない入力に触れるモデルは、どのような前提で設計すべきか。",
+  "qEn": "On what assumption should a model exposed to untrusted input be designed?",
+  "a": "プロンプトインジェクションは起こり得る前提とし、権限の異なる複数モデルや明確なインタフェースで設計する。",
+  "aEn": "Assume prompt injection can occur, and design with multiple models with different permissions or well-defined interfaces.",
+  "e": "現在の対策は完全ではない。入力の検査だけで防げると考えるのは誤りで、突破されても被害が広がらない構成にする。権限を分けることが有効である。",
+  "eEn": "Current mitigations are incomplete. Believing input filtering alone will stop attacks is a mistake; the design should limit damage even if it is bypassed. Separating permissions helps.",
+  "f": [
+   "F102"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "53",
+  "q": "AIアシスタントが読むパッケージ文書を通じた攻撃は、どのように成立するか。",
+  "qEn": "How does an attack through package documentation read by an AI assistant work?",
+  "a": "文書やコメントに隠した指示をアシスタントに読ませ、脆弱なコードや秘密情報を出力させる。",
+  "aEn": "Instructions hidden in documentation or comments are read by the assistant, causing it to emit vulnerable code or secrets.",
+  "e": "利用者が悪意ある指示を打ち込まなくても成立するプロンプトインジェクションの例である。外部の文章を信頼できない入力として扱う。",
+  "eEn": "It is an example of prompt injection that works even though the user types nothing malicious. External text should be treated as untrusted input.",
+  "f": [
+   "F103"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "54",
+  "q": "AIコーディング支援の情報漏えい対策を、予防、発見、是正の統制に分けて例示せよ。",
+  "qEn": "Give preventive, detective and corrective controls against data leakage from AI coding assistants.",
+  "a": "予防はDLPや未承認先の遮断、発見はやり取りのログと異常検知、是正は認証情報の自動ローテーションである。",
+  "aEn": "Preventive: DLP and blocking unapproved destinations. Detective: interaction logging and anomaly detection. Corrective: automatic rotation of leaked credentials.",
+  "e": "ログは記録して見つける統制で、漏えいそのものは止めない。3種類を組み合わせ、防げなかった場合の回復まで備える。役割の違いを理解する。",
+  "eEn": "Logs help detect but do not stop leakage. Combining the three types covers recovery when prevention fails. Know each role.",
+  "f": [
+   "F104"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "55",
+  "q": "自律的に行動するAIエージェントに特有のリスクを、複数挙げよ。",
+  "qEn": "Identify several risks particular to autonomous AI agents.",
+  "a": "目的の乗っ取り、人間以外の主体に向かないID管理、ツールの悪用、記憶の汚染などである。",
+  "aEn": "Goal hijacking, identity management ill-suited to non-human actors, tool misuse and memory poisoning.",
+  "e": "エージェントは自ら行動するため、誤った出力が実際の操作につながる。応答を返すだけのモデルの評価項目をそのまま使うと不足する。",
+  "eEn": "Because agents act on their own, wrong output can turn into real operations. Reusing the checklist for a model that only replies is insufficient.",
+  "f": [
+   "F105"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "56",
+  "q": "複数のAIエージェントが1つのAPIキーを共有している。問題点と改善策を述べよ。",
+  "qEn": "Several AI agents share one API key. State the problem and the remedy.",
+  "a": "誰の行為かを特定できず説明責任が欠ける。人の認証情報とは別のID境界をエージェントに設ける。",
+  "aEn": "Actions cannot be attributed, creating an accountability gap. Establish identity boundaries for agents, separate from human credentials.",
+  "e": "担当者個人の認証情報を使わせるのも解決にならない。人とエージェントの行為を区別できるようにすることが要点である。共有鍵は避ける。",
+  "eEn": "Letting agents use a person's credentials is no solution either. The point is that actions by people and by agents must be distinguishable. Avoid shared keys.",
+  "f": [
+   "F106"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "57",
+  "q": "EU AI法が高リスクAIのセキュリティで想定するAI固有の脅威と、措置の範囲を述べよ。",
+  "qEn": "State AI-specific threats the EU AI Act anticipates for high-risk AI security, and the scope of measures.",
+  "a": "データやモデルのポイズニング、敵対的サンプル、機密性攻撃などに対し、防止、検知、対応、解決、統制の措置を必要に応じて含める。",
+  "aEn": "Against data and model poisoning, adversarial examples and confidentiality attacks, measures to prevent, detect, respond, resolve and control are included as appropriate.",
+  "e": "防止だけでは要求の範囲を満たさない。攻撃を検知し対応して解決するところまで考える。一般的なIT対策で足りるとは限らない。",
+  "eEn": "Prevention alone does not cover the scope. Detection, response and resolution must be considered, and general IT measures may not be sufficient.",
+  "f": [
+   "F107"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "58",
+  "q": "組織内で使われているAIツールを把握するには、どんな方法をどう行うか。",
+  "qEn": "How should an organization find out which AI tools are in use?",
+  "a": "ネットワークログ、端末スキャン、開発者への調査を組み合わせ、継続して行う。一回限りにしない。",
+  "aEn": "Combine network logs, endpoint scans and developer surveys, and do so continuously. Do not do it only once.",
+  "e": "一つの方法では漏れが出る。一回限りの棚卸しは、直後に新しいツールが入れば古くなる。申告だけに頼るのも不十分である。定期的に繰り返す。",
+  "eEn": "Any single method leaves gaps. A one-off inventory is outdated as soon as new tools arrive, and relying only on self-reporting is insufficient. Repeat regularly.",
+  "f": [
+   "F108"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "59",
+  "q": "AIの停止手順が文書化されている。監査人はさらに何を確かめるべきか。",
+  "qEn": "A procedure for stopping an AI system is documented. What else should the auditor confirm?",
+  "a": "定期的に試験され、時間的圧力の下でも実行できることを確かめる。文書だけでは足りない。",
+  "aEn": "That it is tested regularly and can be carried out under time pressure. A document alone is not enough.",
+  "e": "文書があることは実行できることの証拠にならない。担当者が権限や操作方法を知らなければ、緊急時に止められない。訓練が必要である。",
+  "eEn": "Existence of a document does not prove it can be executed. If staff do not know their authority or the steps, the system cannot be stopped in an emergency. Practice is needed.",
+  "f": [
+   "F109"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "60",
+  "q": "実際のAIインシデントに対応するために、事前に定めておくべき要素を挙げよ。",
+  "qEn": "List what should be defined in advance to handle real AI incidents.",
+  "a": "明確な所有者、エスカレーション経路、判断権限、代替手段、試験済みの手順である。発生前に決めておく。",
+  "aEn": "A clear owner, escalation paths, decision authority, fallback options and tested procedures. Decide these before an incident.",
+  "e": "技術的な復旧手順だけでは、誰が決めるかで時間を失う。代替手段がないと、停止の判断そのものがためらわれる。事前の合意が要る。",
+  "eEn": "With only technical recovery steps, time is lost deciding who decides. Without a fallback, people hesitate to order a shutdown at all. Agree these in advance.",
+  "f": [
+   "F110"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "61",
+  "q": "NIST SP 800-61r3では、CSF 2.0の機能をインシデント対応にどう位置付けるか。",
+  "qEn": "How does NIST SP 800-61r3 position the CSF 2.0 functions for incident response?",
+  "a": "Govern、Identify、Protectが備え、Detect、Respond、Recoverが対応そのもので、改善を継続する。",
+  "aEn": "Govern, Identify and Protect are preparation; Detect, Respond and Recover are the response itself; improvement is continuous.",
+  "e": "対応は検知してから始まる作業だけではなく、備えの活動に支えられる。改善は最後に一度行う段階ではなく継続する。備えも含めて見る。",
+  "eEn": "Response is supported by preparation rather than consisting only of work after detection. Improvement is ongoing, not a single final phase. Include preparation.",
+  "f": [
+   "F111"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "62",
+  "q": "重要サービスの停止を伴う対応措置は、誰が決定権限を持つことがあるか。",
+  "qEn": "Who may hold the authority to decide response actions that involve shutting down critical services?",
+  "a": "重要サービスの停止や再構築は影響が大きいため、経営層が決定権限を持つことがある。",
+  "aEn": "Because of the large impact, leadership may hold the decision authority.",
+  "e": "現場が技術的に実行できることと、決定してよいことは別である。緊急時に迷わないよう、権限の所在を事前に定める。文書にも残す。",
+  "eEn": "Being technically able to act and being authorised to decide are different. Define where authority lies beforehand so there is no hesitation in an emergency. Write it down.",
+  "f": [
+   "F112"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "63",
+  "q": "AIのインシデント対応を外部に委ねる場合、契約で何を明確にするか。",
+  "qEn": "When AI incident response is outsourced, what should the contract make clear?",
+  "a": "責任分担、情報の流れ、委託先が代理して行動できる権限を明確にする。口頭の了解に頼らない。",
+  "aEn": "Division of responsibilities, information flows and the provider's authority to act on the organization's behalf. Do not rely on verbal accord.",
+  "e": "委託しても自社の責任がなくなるわけではない。権限が曖昧だと、緊急時に委託先が措置を取れず対応が遅れる。契約で事前に合意する。",
+  "eEn": "Outsourcing does not remove the organization's own responsibility. Vague authority can leave the provider unable to act in an emergency, delaying response. Agree it in advance.",
+  "f": [
+   "F113"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "64",
+  "q": "インシデント対応の封じ込めと根絶は、それぞれ何を行うか。順序も述べよ。",
+  "qEn": "What do containment and eradication each do, and in what order?",
+  "a": "まず封じ込めでインシデントの拡大を防ぎ、その後の根絶で侵入経路や持続の仕組みを除去する。",
+  "aEn": "Containment first prevents the incident from spreading; eradication then removes entry points and persistence mechanisms.",
+  "e": "拡大を止めただけでは原因が残り、再発しうる。侵入経路や持続の仕組みが残ったまま、根絶を終える前に復旧を完了とみなすのは誤りである。",
+  "eEn": "Stopping the spread leaves the cause in place and recurrence is possible. Treating recovery as complete before eradication is a mistake.",
+  "f": [
+   "F114"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "65",
+  "q": "インシデント後にバックアップから復旧する前に、何を確認する必要があるか。",
+  "qEn": "What must be checked before restoring from backups?",
+  "a": "バックアップなどの復旧用の資産を使う前に、侵害の痕跡や破損がないか完全性を確認する。",
+  "aEn": "The integrity of restoration assets, checking for indicators of compromise and corruption.",
+  "e": "バックアップ自体が汚染されていれば、戻した時点で問題が再び入り込む。取得日が新しいことは安全の根拠にならない。検査してから戻す。",
+  "eEn": "If the backup itself is contaminated, the problem returns on restoration. A recent date is no evidence of safety. Verify, then restore.",
+  "f": [
+   "F115"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "66",
+  "q": "インシデント対応の中で得た教訓は、いつ共有することが望ましいか。",
+  "qEn": "When is it preferable to share lessons learned from incident response?",
+  "a": "復旧の完了を待たず、教訓を特定した時点で共有することが多くの場合望ましい。最後まで抱え込まない。",
+  "aEn": "Often as soon as they are identified, without waiting for recovery to finish. Do not hold them to the end.",
+  "e": "最後の振り返り会議まで保留すると、同じ対応中の改善に使えない。事後の総括は必要だが、共有の唯一の機会ではない。都度共有する。",
+  "eEn": "Holding them until a final review prevents using them during the same incident. A post-incident review is needed but is not the only chance to share. Share as you go.",
+  "f": [
+   "F116"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "67",
+  "q": "サプライヤーなどの第三者と調整した演習や試験は、何に役立つか。",
+  "qEn": "What purpose do exercises and tests coordinated with suppliers serve?",
+  "a": "改善点を特定し、関係者を将来のインシデント対応に備えさせる。関係者の連携も確かめられる。",
+  "aEn": "They identify improvements and prepare the parties involved for future incident response. Coordination is also tested.",
+  "e": "自社だけの演習では、連絡経路や責任の境目の問題が表に出にくい。第三者を含めて確かめることで実際の対応に近づく。改善につなげる。",
+  "eEn": "Internal-only exercises tend not to reveal problems in contact channels or responsibility boundaries. Including third parties brings the test closer to real response. Act on the findings.",
+  "f": [
+   "F117"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "68",
+  "q": "EU AI法の重大インシデント報告の期限を、原則と死亡、広範な侵害などに分けて述べよ。",
+  "qEn": "State the EU AI Act deadlines for reporting serious incidents: the general rule, death, and widespread infringement.",
+  "a": "原則は認識後15日以内、死亡の場合は10日以内、広範な侵害などは2日以内である。",
+  "aEn": "Generally within 15 days of awareness, within 10 days in case of death, and within 2 days for widespread infringements and similar cases.",
+  "e": "いずれも超えてはならない上限であり、事案の性質が重いほど期限は短く定められている。調査がすべて終わるまで報告を待つという理解は誤りである。",
+  "eEn": "These are maximum periods, shorter for graver cases. It is wrong to think reporting waits until the investigation is complete.",
+  "f": [
+   "F118"
+  ]
+ },
+ {
+  "d": "D2",
+  "k": "69",
+  "q": "重大インシデントの原因調査で、提供者が当局への通知前にしてはならないことは何か。",
+  "qEn": "In investigating a serious incident, what must a provider not do before informing the authorities?",
+  "a": "原因の後の評価に影響しうる形で、AIシステムを改変する調査をしてはならない。状態の保全が必要である。",
+  "aEn": "It must not perform an investigation that alters the AI system in a way that could affect later evaluation of the causes. The state must be preserved.",
+  "e": "調査自体を禁じるものではない。修正や再学習を急ぐと、原因を示す状態が失われる。状態を保全しながら進める。調査の記録も残す。",
+  "eEn": "Investigation itself is not forbidden. Rushing to patch or retrain may destroy the state that shows the cause, so preserve it while proceeding. Keep records.",
+  "f": [
+   "F119"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "1",
+  "q": "ISACAの白書は、AIの監査で監査人がどこに焦点を当てるべきだとしているか。",
+  "qEn": "According to the ISACA white paper, where should auditors focus when auditing AI?",
+  "a": "アルゴリズム自体の監査が必要とは考えず、AIのガバナンスとシステム間の統合に焦点を当てる。",
+  "aEn": "Rather than assuming they must audit the algorithms themselves, auditors should focus on AI governance and integration across systems.",
+  "e": "数理の中身をすべて解析できないと監査できない、という考えは誤りである。誰が管理し、他のシステムとどうつながるかから確かめられる。",
+  "eEn": "It is wrong to think audit is impossible without dissecting the mathematics. Auditors can examine who governs the AI and how it connects with other systems.",
+  "f": [
+   "F120"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "2",
+  "q": "AI監査を始めるとき、監査人は最初の一歩として何を把握するか。",
+  "qEn": "What should be established first when starting an AI audit?",
+  "a": "どこにAIが配備され、どの意思決定に影響し、どう学習されているかを把握する。個別の試験はその後である。",
+  "aEn": "Where AI is deployed, which decisions it influences and how it is trained. Detailed testing comes later.",
+  "e": "全体像がないまま個別モデルの試験を始めると、重要な利用が範囲から漏れる。把握は監査範囲とリスク評価の前提である。順序を守る。",
+  "eEn": "Testing individual models without the overall picture leaves important uses out of scope. This understanding precedes scoping and risk assessment. Keep the order.",
+  "f": [
+   "F121"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "3",
+  "q": "AI監査を学際的な構成のチームで実施することには、どんな利点があるか。",
+  "qEn": "What is the benefit of using a multidisciplinary team for AI audits?",
+  "a": "データサイエンス、法務、セキュリティなどの知識を合わせ、公平性や説明可能性のリスクを効果的に特定できる。",
+  "aEn": "Combining data science, legal, security and other knowledge identifies fairness and explainability risks more effectively.",
+  "e": "IT監査の知識だけでは、法的な影響やデータ上の偏りを見落とすことがある。専門家を加えても、監査の結論への責任は監査人が負う。",
+  "eEn": "IT audit knowledge alone may miss legal implications or bias in data. Adding specialists does not remove the auditor's responsibility for conclusions.",
+  "f": [
+   "F122"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "4",
+  "q": "IIAのAI監査フレームワークは、何を活用してどの観点の理解を支えるか。",
+  "qEn": "What does the IIA AI auditing framework draw on, and what understanding does it support?",
+  "a": "三線モデルや国際基準などを活用し、AIのガバナンス、管理、内部監査の観点からリスクと統制の理解を支える。",
+  "aEn": "It draws on the Three Lines Model and international standards to support understanding of risk and control from governance, management and internal audit perspectives.",
+  "e": "内部監査だけの視点ではなく、管理する側の役割も含めて整理する。特定のモデルの作り方を定める開発手順書とは性格が異なる。役割の整理に使える。",
+  "eEn": "It covers management roles, not only the internal audit view. It differs in nature from a development manual prescribing how to build a model. It helps clarify roles.",
+  "f": [
+   "F123"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "5",
+  "q": "監査対象の選定にLLMを使うとすれば、どんな入力をどう役立てるか。",
+  "qEn": "If an LLM is used to select audit targets, what inputs help and how?",
+  "a": "過去の監査やインシデントの記録などを分析させ、監査対象の選定や高リスク領域の特定を支援させる。",
+  "aEn": "Have it analyse past audit and incident records to support target selection and identification of high-risk areas.",
+  "e": "LLMは支援の道具であり、選定を決めるのは監査人である。提案の根拠を確認せずに対象を確定してはならない。根拠を確かめる。",
+  "eEn": "The LLM is a support tool and the auditor makes the selection. Targets should not be finalised without checking the basis of the suggestions. Verify the basis.",
+  "f": [
+   "F124"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "6",
+  "q": "監査範囲の設定で、システム間の依存関係を可視化することが役立つのはなぜか。",
+  "qEn": "Why is visualising dependencies between systems useful when scoping an audit?",
+  "a": "相互作用で重要となる領域を範囲から漏らさないためで、LLMはITアーキテクチャの可視化を支援できる。",
+  "aEn": "It avoids omitting areas that matter because of their interactions, and an LLM can help visualise the IT architecture.",
+  "e": "単体では重要度が低く見えるシステムでも、他に影響を及ぼすことがある。システムごとの個別評価だけで範囲を決めると漏れが出る。",
+  "eEn": "A system that looks minor on its own may affect others. Scoping from isolated assessments of each system leaves gaps.",
+  "f": [
+   "F125"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "7",
+  "q": "年次計画を固定せず、AIで高リスク領域の優先順位を動的に見直す利点を述べよ。",
+  "qEn": "State the benefit of using AI to reprioritise high-risk areas dynamically instead of fixing the annual plan.",
+  "a": "過去の監査データや脅威動向の評価により、監査計画と資源配分をリスクに合わせて調整できる。",
+  "aEn": "Evaluating past audit data and threat trends lets the plan and resource allocation be adjusted to risk.",
+  "e": "脅威は計画期間の途中でも変わる。ただしAIの優先付けは計画を支援するものであり、最終の判断は監査人が行う。判断は記録する。",
+  "eEn": "Threats change within a planning period. AI prioritisation supports planning, but the auditor makes the final judgement. Record the judgement.",
+  "f": [
+   "F126"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "8",
+  "q": "従来の標本による監査と比べ、AIを使う分析は何を可能にするか。",
+  "qEn": "Compared with traditional sample-based audit, what does AI-based analysis make possible?",
+  "a": "標本に限らず母集団全体を分析して、異常や注意すべき兆候を見つけることができる。標本の外の項目も対象になる。",
+  "aEn": "Analysing the whole population to find anomalies and warning signs. Unsampled items are covered.",
+  "e": "標本では選ばれなかった項目の異常は見えない。ただし全件を分析しても、手続の設計や結果の解釈の誤りは残りうる。両面を理解して使う。",
+  "eEn": "Sampling cannot reveal anomalies in items not selected. Even full analysis, however, can suffer from errors in procedure design or interpretation. Understand both sides.",
+  "f": [
+   "F127"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "9",
+  "q": "PCAOB監査基準でいう監査サンプリングとは何か、定義を述べよ。",
+  "qEn": "Define audit sampling as used in PCAOB auditing standards.",
+  "a": "勘定残高や取引種類の100%未満の項目に監査手続を適用し、その特性を評価することである。",
+  "aEn": "Applying audit procedures to less than 100 percent of the items in an account balance or class of transactions to evaluate a characteristic of it.",
+  "e": "全件を調べる手続はサンプリングではない。目的は一部の結果から全体の特性を評価することであり、選んだ項目だけを正すことではない。",
+  "eEn": "Examining every item is not sampling. The aim is to evaluate a characteristic of the whole from a part, not merely to correct the items chosen.",
+  "f": [
+   "F128"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "10",
+  "q": "監査におけるサンプリングリスクとは何か。標本の大きさとの関係も述べよ。",
+  "qEn": "What is sampling risk, and how does it relate to sample size?",
+  "a": "標本の結論が全件を調べた場合と異なる可能性で、標本が小さいほど大きくなる。大きいほど小さくなる。",
+  "aEn": "The possibility that the conclusion from a sample differs from that of examining all items; it increases as the sample gets smaller. Larger samples reduce it.",
+  "e": "標本を増やせばこのリスクは下がるが、手続の選び方の誤りは減らない。非サンプリングリスクと区別して考える。両者を混同しない。",
+  "eEn": "A larger sample lowers this risk but does not reduce errors in choosing procedures. Keep it distinct from non-sampling risk. Do not confuse them.",
+  "f": [
+   "F129"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "11",
+  "q": "AIで全件を検査したので監査リスクはない、という説明の誤りを指摘せよ。",
+  "qEn": "Point out the error in saying there is no audit risk because AI tested every item.",
+  "a": "目的に合わない手続の選択や誤りの見落としによる非サンプリングリスクは残る。全件検査でも消えない。",
+  "aEn": "Non-sampling risk remains, from choosing procedures unsuited to the objective or failing to recognise errors. Full testing does not remove it.",
+  "e": "全件検査でなくせるのは抽出に伴う不確かさである。分析の条件が誤っていれば、全件を誤った見方で調べるだけになる。手続の設計が重要である。",
+  "eEn": "Full testing removes uncertainty due to selection. If the analysis criteria are wrong, every item is simply examined in the wrong way. Design of procedures matters.",
+  "f": [
+   "F130"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "12",
+  "q": "代表性のある標本を得るために、抽出の際に守るべき条件は何か。",
+  "qEn": "What selection condition must be met to obtain a representative sample?",
+  "a": "母集団に含まれるすべての項目に、標本として抽出される機会があるようにする。偏った選び方を避ける。",
+  "aEn": "Every item in the population must have an opportunity to be selected. Avoid skewed selection.",
+  "e": "入手しやすい期間や部署からだけ選ぶと、他の項目には機会がなく代表性を欠く。抽出前に母集団が漏れなくそろっているかも確かめる。",
+  "eEn": "Picking only from convenient periods or departments gives other items no chance, so representativeness is lost. Also confirm the population is complete before selecting.",
+  "f": [
+   "F131"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "13",
+  "q": "統制テストで標本に逸脱が見つかった。母集団についての結論をどう導くか。",
+  "qEn": "Deviations are found in a sample during tests of controls. How is a conclusion about the population reached?",
+  "a": "標本の逸脱率を母集団の逸脱率の最善の推定値とし、許容逸脱率と比べ、逸脱の質的側面も考慮する。",
+  "aEn": "Take the sample deviation rate as the best estimate of the population rate, compare it with the tolerable rate and consider the qualitative aspects.",
+  "e": "率だけで判断すると不十分である。意図的な逸脱のように性質が重いものは、件数が少なくても結論に影響する。逸脱の原因も確かめる。",
+  "eEn": "Judging by the rate alone is insufficient. Deviations serious in nature, such as deliberate ones, affect the conclusion even if few. Check causes too.",
+  "f": [
+   "F132"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "14",
+  "q": "金額の大きい取引だけを選んで調べた。この結果を全体に推定してよいか。",
+  "qEn": "Only large-value transactions were selected and examined. May the result be projected to all transactions?",
+  "a": "推定できない。特定の特徴で項目を選ぶ手続は監査サンプリングではないためである。結論は調べた項目に限る。",
+  "aEn": "No. Selecting items by a specific characteristic is not audit sampling. Conclude only on those items.",
+  "e": "重要な項目を狙う手続としては有効だが、結論は調べた項目に限られる。残りの母集団については別の手続が必要である。区別して報告する。",
+  "eEn": "It is effective for targeting significant items, but the conclusion is limited to those examined. Other procedures are needed for the rest of the population. Report them distinctly.",
+  "f": [
+   "F133"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "15",
+  "q": "利用者権限や職務分離違反の点検にAIを使うと、定期レビューと何が変わるか。",
+  "qEn": "What changes compared with periodic review when AI is used to check user access and segregation of duties violations?",
+  "a": "定期的な確認ではなく、権限や構成変更、職務分離違反を継続的に自動で検査できる。発見が早くなる。",
+  "aEn": "Access rights, configuration changes and segregation of duties violations can be checked continuously and automatically rather than periodically. Detection becomes faster.",
+  "e": "定期レビューでは次の確認まで違反が残る。自動検査でも、検出した事項を誰が確認し対処するかを定める必要がある。対応の責任を明確にする。",
+  "eEn": "Under periodic review a violation persists until the next check. Automated checking still requires defining who reviews and remediates what is detected. Make follow-up accountable.",
+  "f": [
+   "F134"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "16",
+  "q": "監査証拠の「十分性」と「適切性」は何が違うのか、それぞれ説明せよ。",
+  "qEn": "Explain the difference between sufficiency and appropriateness of audit evidence.",
+  "a": "十分性は証拠の量の尺度、適切性は関連性と信頼性という質の尺度である。両者は別の尺度である。",
+  "aEn": "Sufficiency measures the quantity of evidence; appropriateness measures its quality, meaning relevance and reliability. The two are distinct.",
+  "e": "質の低い証拠をいくら増やしても質は補えない。大量のログを集めたことだけで、結論の裏付けが十分とは言えない。質を先に確かめる。",
+  "eEn": "Adding more low-quality evidence does not make up for its quality. Collecting large volumes of logs does not by itself support a conclusion. Check quality first.",
+  "f": [
+   "F135"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "17",
+  "q": "信頼性の高い監査証拠の特徴を、情報源、入手方法、形式から述べよ。",
+  "qEn": "Describe features of more reliable audit evidence in terms of source, how it is obtained and form.",
+  "a": "会社から独立した知識ある情報源、監査人の直接入手、原本の証拠は、内部のみ、間接入手、写しより信頼性が高い。",
+  "aEn": "Evidence from knowledgeable independent sources, obtained directly by the auditor and in original form is generally more reliable than internal, indirect or copied evidence.",
+  "e": "これは一般的な傾向であり、独立した情報源でも知識がなければ信頼性は下がる。AIツールの出力も元の情報源を確かめる。一律には扱わない。",
+  "eEn": "These are general tendencies; an independent source lacking knowledge is less reliable. Outputs of AI tools also require checking the underlying source. Do not treat it as absolute.",
+  "f": [
+   "F136"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "18",
+  "q": "担当者が「毎月モデルを確認している」と述べた。この回答だけで結論を出せないのはなぜか。",
+  "qEn": "Staff say they review the model monthly. Why can no conclusion be drawn from this answer alone?",
+  "a": "質問への回答だけでは、統制の有効性を裏付ける十分な監査証拠にならないからである。",
+  "aEn": "Because inquiry alone does not provide sufficient audit evidence to support a conclusion on control effectiveness.",
+  "e": "記録の閲覧や再実施など他の手続を組み合わせる。説明が詳しく一貫していても、実際に行われた証拠にはならない。裏付けを取る。",
+  "eEn": "Combine it with procedures such as inspecting records or reperformance. A detailed and consistent explanation is still not proof that the work was done. Corroborate it.",
+  "f": [
+   "F137"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "19",
+  "q": "観察という手続で得た監査証拠には、どのような性質の限界があるか。",
+  "qEn": "What limitations does audit evidence obtained by observation have?",
+  "a": "観察した時点の状況に限られ、観察されること自体が実施方法に影響しうる。期間全体の証明にはならない。",
+  "aEn": "It is limited to the point in time observed, and being observed may affect how the procedure is performed. It does not cover a period.",
+  "e": "一度の立会いで、期間全体を通じて統制が働いたとはいえない。記録の検査など期間を対象にした手続で補う。他の証拠も併せて集める。",
+  "eEn": "One observation does not show that a control operated throughout a period. Supplement it with procedures covering the period, such as record inspection. Gather other evidence.",
+  "f": [
+   "F138"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "20",
+  "q": "監査手続の一つである再実施とは、監査人が何をする手続か答えよ。",
+  "qEn": "What does the audit procedure of reperformance involve?",
+  "a": "会社の担当者が行った手続や統制を、監査人が独立して実行することである。結果を元の実施と比べる。",
+  "aEn": "The auditor independently executes procedures or controls that the company's personnel originally performed. Results are then compared.",
+  "e": "担当者の作業を横で見る観察や、結果の説明を聞く質問とは異なる。監査人自身が実行して結果を比べる点に特徴がある。証拠の質が高まる手続である。",
+  "eEn": "It differs from observing staff at work or asking about results. Its distinguishing feature is that the auditor performs it and compares outcomes. It is a direct test.",
+  "f": [
+   "F139"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "21",
+  "q": "AIを活用する監査でも、監査証拠について変わらず重視すべき姿勢は何か。",
+  "qEn": "In AI-assisted audits, what continues to matter with respect to audit evidence?",
+  "a": "職業的懐疑心、正当な注意、説明可能性である。ISACAの保証基準がその重要性を裏付ける。",
+  "aEn": "Professional scepticism, due care and explainability, whose importance ISACA assurance standards support.",
+  "e": "道具が高度でも証拠を批判的に吟味する義務は変わらない。AIがそう示したというだけでは、結論の説明にならない。吟味を怠らない。",
+  "eEn": "Sophisticated tools do not remove the duty to examine evidence critically. Saying the AI indicated it does not explain a conclusion. Keep examining.",
+  "f": [
+   "F140"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "22",
+  "q": "監査データの収集にLLMを使うため、機微データへのアクセス権を与える。何を懸念するか。",
+  "qEn": "An LLM is to be given access to sensitive data for audit data collection. What are the concerns?",
+  "a": "不正アクセス、漏えい、規制違反のリスクがあり、強い監督と統制を置く必要がある。利用範囲の管理も必要である。",
+  "aEn": "Risks of unauthorised access, data leakage and regulatory breach, requiring strong oversight and controls. Scope of use must be managed.",
+  "e": "監査目的であれば自由に与えてよいわけではない。監査の道具自体が新たなリスクの源になるため、範囲と利用を管理する。強い監督が要る。",
+  "eEn": "An audit purpose does not justify unrestricted access. The audit tool itself can become a source of risk, so scope and use must be managed. Strong oversight is needed.",
+  "f": [
+   "F141"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "23",
+  "q": "会社が作成した一覧表を監査証拠に使うとき、事前に何を確かめるか。",
+  "qEn": "Before using a company-produced listing as audit evidence, what should be verified?",
+  "a": "正確性と完全性を試験するか統制を試験し、精度と詳細さが目的に足りるかを評価する。",
+  "aEn": "Test its accuracy and completeness, or the controls over them, and evaluate whether it is precise and detailed enough for the purpose.",
+  "e": "システムから出力した一覧でも、そのまま正しいとはみなせない。抽出条件の誤りで対象が欠けると、後の手続全体に影響する。出所も確認する。",
+  "eEn": "Even a system-generated listing cannot be assumed correct. Missing items due to faulty extraction criteria affect all later procedures. Check the source too.",
+  "f": [
+   "F142"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "24",
+  "q": "監査に使うデータを取得した直後に、監査人が確かめるべきことは何か。",
+  "qEn": "What should be checked immediately after acquiring audit data?",
+  "a": "欠落や破損がないかを確かめる。怠ると監査の妥当性が損なわれる。分析の前に済ませる。",
+  "aEn": "Check for missing or corrupted data; failing to do so undermines the validity of the audit. Do this before analysis.",
+  "e": "不完全なデータで分析すると、異常がないという結果も信用できない。LLMは確認を支援できるが、確認の必要性は変わらない。先に確かめる。",
+  "eEn": "With incomplete data even a finding of no anomalies cannot be trusted. An LLM can assist the check, but the need for it remains. Check first.",
+  "f": [
+   "F143"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "25",
+  "q": "大量のログを機械学習で処理すると、監査でどんな異常を検出できるか。例を挙げよ。",
+  "qEn": "What anomalies can machine learning detect in large volumes of logs during an audit? Give examples.",
+  "a": "不正なログイン試行や異常なデータ転送などの異常なパターンを検出できる。人手では追いにくい量も扱える。",
+  "aEn": "Unusual patterns such as unauthorised login attempts and abnormal data transfers. It handles very large volumes.",
+  "e": "検出されたものは調査の対象であり、直ちに不正と確定するものではない。監査人が文脈を確認して評価する。誤検知の可能性もある。",
+  "eEn": "Detected items are matters to investigate, not confirmed wrongdoing. The auditor evaluates them in context. False positives occur.",
+  "f": [
+   "F144"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "26",
+  "q": "LLMが出した監査所見の信頼性に、学習データはどう影響するか。",
+  "qEn": "How can training data affect the reliability of audit findings produced by an LLM?",
+  "a": "学習した過去データの偏りや不正確さが、所見の結果と信頼性に影響しうる。出力は証拠と照合する。",
+  "aEn": "Bias and inaccuracy in the historical data it learned from can affect the outcomes and reliability of findings. Check output against evidence.",
+  "e": "流暢で整った文章でも偏りを含むことがある。所見は元の証拠と照合し、道具の出力をそのまま結論にしない。最後は人が確認する。",
+  "eEn": "Fluent, well-formed text can still carry bias. Findings should be checked against source evidence, and tool output should not be taken as the conclusion. A human checks.",
+  "f": [
+   "F145"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "27",
+  "q": "AIが抽出した異常の一覧を受け取った監査人は、次に何をするべきか。",
+  "qEn": "An auditor receives a list of anomalies produced by AI. What should the auditor do next?",
+  "a": "結果をレビューし、異常を調査し、文脈を加えて職業的判断を下す。出力をそのまま結論にしない。",
+  "aEn": "Review the results, investigate the anomalies, add context and apply professional judgement. Output is not the conclusion.",
+  "e": "AIは判断を置き換えず補助する道具である。一覧をそのまま指摘事項として報告すると、誤検知や事情の見落としが混じる。調査が欠かせない。",
+  "eEn": "AI supplements rather than replaces judgement. Reporting the list directly as findings would include false positives and overlook circumstances. Investigation is essential.",
+  "f": [
+   "F146"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "28",
+  "q": "生成AIが作成した監査調書について、誰がレビューし責任を負うか。理由も述べよ。",
+  "qEn": "Who reviews and is accountable for audit workpapers drafted by generative AI, and why?",
+  "a": "人がレビューし、最終責任も人が負う。生成AIは法的に説明責任を負えないからである。",
+  "aEn": "Humans review them and bear final accountability, because generative AI cannot be held legally accountable.",
+  "e": "作業時間を減らせても責任は移らない。レビューを省いたりAI任せにしたりすると、誤りの責任を説明できない。責任は人に残る。",
+  "eEn": "Saving time does not transfer responsibility. Skipping review or deferring to the AI leaves errors without an accountable explanation. Accountability stays human.",
+  "f": [
+   "F147"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "29",
+  "q": "監査報告は、欠陥の指摘に加えて、経営陣に何を提供するべきか。",
+  "qEn": "Besides identifying deficiencies, what should an audit report provide?",
+  "a": "経営陣が統制環境の有効性を理解できる、実行可能な洞察を提供する。指摘の列挙で終えない。",
+  "aEn": "Actionable insights that help management understand the effectiveness of the control environment. Listing issues is not the end.",
+  "e": "不備の一覧だけでは、経営陣は何を優先すべきか判断しにくい。原因と影響を踏まえ、行動につながる形で示す。対応の優先順位も示す。",
+  "eEn": "A list of deficiencies alone makes prioritisation difficult. Present causes and effects in a form that leads to action. Show priorities.",
+  "f": [
+   "F148"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "30",
+  "q": "AIの公平性に関して、監査ではどのような点を検証することができるか。",
+  "qEn": "What can an audit verify regarding the fairness of AI?",
+  "a": "出力が表明した公平性の目標に沿うか、リスクのトレードオフが文書化され透明かを検証できる。",
+  "aEn": "Whether outputs match the stated fairness objectives and whether risk trade-offs are documented and transparent.",
+  "e": "公平性の方針があるかを見るだけでは足りない。実際の出力と目標を比べ、何を優先して何を譲ったかの記録を確かめる。透明性も確認する。",
+  "eEn": "Checking that a fairness policy exists is not enough. Compare actual outputs with the objectives and examine records of what was prioritised and conceded. Check transparency too.",
+  "f": [
+   "F149"
+  ]
+ },
+ {
+  "d": "D3",
+  "k": "31",
+  "q": "AIの判断を技術者でない利害関係者に説明するとき、どんなツールが役立つか。",
+  "qEn": "Which tools help explain AI decisions to non-technical stakeholders?",
+  "a": "SHAPやLIMEなどの説明可能性ツールが、判断を解きほぐして分かる形にするのを助ける。",
+  "aEn": "Explainability tools such as SHAP and LIME help break down decisions into an understandable form.",
+  "e": "ツールの結果は説明を助ける材料で、判断の正しさや公平性を保証するものではない。監査人が解釈と限界を添えて伝える。過信しない。",
+  "eEn": "Their results aid explanation but do not guarantee that decisions are correct or fair. The auditor conveys them with interpretation and limitations. Do not over-rely.",
+  "f": [
+   "F150"
+  ]
+ }
+]

@@ -1,0 +1,118 @@
+{
+ "id": "cia",
+ "pfx": "CIA",
+ "seq": 240,
+ "vendor": "IIA",
+ "level": "professional",
+ "code": "CIA",
+ "ja": "公認内部監査人（CIA）",
+ "en": "Certified Internal Auditor",
+ "official": "https://www.theiia.org/en/certifications/cia/",
+ "guide": "https://www.theiia.org/en/certifications/cia/exam-prep-resources/exam-syllabus/",
+ "unit": "分野",
+ "C": "{ primary:\"#7A4E9C\", deep:\"#4B2E63\", light:\"#F3ECF8\", mid:\"#D9C6E8\", ink:\"#202124\", ok:\"#188038\", ng:\"#D93025\", warn:\"#F29900\" }",
+ "domains": [
+  {
+   "id": "P1D1",
+   "name": "第1部A：内部監査の基礎",
+   "nameEn": "P1 Foundations",
+   "pct": 13,
+   "hue": "#4B2E63"
+  },
+  {
+   "id": "P1D2",
+   "name": "第1部B：倫理と専門職としての気質",
+   "nameEn": "P1 Ethics and Professionalism",
+   "pct": 8,
+   "hue": "#54346E"
+  },
+  {
+   "id": "P1D3",
+   "name": "第1部C：ガバナンス、リスクマネジメント、コントロール",
+   "nameEn": "P1 Governance, Risk and Control",
+   "pct": 11,
+   "hue": "#5E3B7A"
+  },
+  {
+   "id": "P1D4",
+   "name": "第1部D：不正リスク",
+   "nameEn": "P1 Fraud Risks",
+   "pct": 6,
+   "hue": "#674185"
+  },
+  {
+   "id": "P2D1",
+   "name": "第2部A：個別業務の計画",
+   "nameEn": "P2 Engagement Planning",
+   "pct": 15,
+   "hue": "#714891"
+  },
+  {
+   "id": "P2D2",
+   "name": "第2部B：情報の収集、分析、評価",
+   "nameEn": "P2 Information and Analysis",
+   "pct": 12,
+   "hue": "#7A4E9C"
+  },
+  {
+   "id": "P2D3",
+   "name": "第2部C：個別業務の監督と伝達",
+   "nameEn": "P2 Supervision and Communication",
+   "pct": 3,
+   "hue": "#855DA4"
+  },
+  {
+   "id": "P3D1",
+   "name": "第3部A：内部監査の運営",
+   "nameEn": "P3 Internal Audit Operations",
+   "pct": 8,
+   "hue": "#906CAD"
+  },
+  {
+   "id": "P3D2",
+   "name": "第3部B：内部監査計画",
+   "nameEn": "P3 Internal Audit Plan",
+   "pct": 5,
+   "hue": "#9C7BB5"
+  },
+  {
+   "id": "P3D3",
+   "name": "第3部C：内部監査部門の品質",
+   "nameEn": "P3 Quality of Internal Audit",
+   "pct": 5,
+   "hue": "#A789BD"
+  },
+  {
+   "id": "P3D4",
+   "name": "第3部D：個別業務の結果とモニタリング",
+   "nameEn": "P3 Results and Monitoring",
+   "pct": 14,
+   "hue": "#B298C6"
+  }
+ ],
+ "exam": {
+  "minutes": 150,
+  "q": 125,
+  "qText": "第1部125問・第2部100問・第3部100問",
+  "timeText": "150分",
+  "passPct": 70,
+  "passText": "600（250〜750のスケールスコア）",
+  "passTextEn": "600",
+  "fee": "会員／非会員（米ドル）：申請 120／240、第1部 310／445、第2部 280／415、第3部 280／415（2027年1月4日から改定予定）",
+  "languages": "英語、日本語、中国語（簡体・繁体）、韓国語、アラビア語、フランス語、ドイツ語、ポーランド語、ポルトガル語、ロシア語、スペイン語、タイ語、トルコ語、ベトナム語"
+ },
+ "renameNoteJa": "このキットの事実は、公式の試験ガイドとIIA（内部監査人協会）の公式資料（試験の出題範囲・グローバル内部監査基準など）で 2026年12月に確かめたもの。サービスの名前・既定値・上限・料金は変わることがあるので、受験前に公式ドキュメントで確かめ直すこと。",
+ "renameNoteEn": "Facts in this kit were checked against the official exam guide and IIA official materials (exam syllabus, Global Internal Audit Standards) in December 2026.",
+ "sourceComment": "事実はすべて公式の試験ガイドとIIA（内部監査人協会）の公式資料（試験の出題範囲・グローバル内部監査基準など）で確かめたもの（2026-12 時点）。",
+ "dataComment": "試験ガイドの各分野について、IIA（内部監査人協会）の公式資料（試験の出題範囲・グローバル内部監査基準など）の本文で確かめた事実カードから作成し、検査スクリプトを通した。2026-12-22",
+ "hubCard": {
+  "vendor": "IIA",
+  "category": "abitus",
+  "accent": "#7A4E9C",
+  "deep": "#4B2E63"
+ },
+ "storeKey": "cia_study_v1",
+ "reviewKey": "cia_review_v1",
+ "notes": "2025年版シラバス（V2.09.2024）。試験時間は第1部150分、第2部・第3部は各120分。受験料は2027年1月4日から改定予定。分野の比率は各部の公式比率×その部の問題数÷全325問を、合計100になるよう端数調整した値。部内の公式比率は第1部 A35/B20/C30/D15%、第2部 A50/B40/C10%、第3部 A25/B15/C15/D45%。",
+ "checked": "2026-12-22"
+}

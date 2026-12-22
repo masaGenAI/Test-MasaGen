@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "F001",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "倫理規程：職務の遂行",
+  "fact": "ISACAの職業倫理規程は、会員と資格保持者に、専門職の基準に従い、公平に、勤勉かつ正当な注意をもって職務を行うことを求めている。",
+  "factEn": "The ISACA Code of Professional Ethics requires members and certification holders to perform duties impartially, with diligence and due care, in line with professional standards.",
+  "src": "https://www.isaca.org/credentialing/code-of-professional-ethics"
+ },
+ {
+  "id": "F002",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "倫理規程：情報の秘密保持",
+  "fact": "ISACAの職業倫理規程では、入手した情報のプライバシーと機密性を、法律が開示を求める場合を除いて守り、個人の利益に使わず不適切な相手に渡さないこととされる。",
+  "factEn": "Under the ISACA Code of Professional Ethics, information obtained must be kept private and confidential unless law requires disclosure, and must not be used for personal gain or shared with inappropriate parties.",
+  "src": "https://www.isaca.org/credentialing/code-of-professional-ethics"
+ },
+ {
+  "id": "F003",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "倫理規程：結果の報告",
+  "fact": "ISACAの職業倫理規程は、業務の結果を適切な相手に報告し、伏せれば結果をゆがめるおそれのある重要な事実をすべて含めることを求めている。",
+  "factEn": "The ISACA Code of Professional Ethics requires reporting results to appropriate parties, including all significant facts that could otherwise distort those results.",
+  "src": "https://www.isaca.org/credentialing/code-of-professional-ethics"
+ },
+ {
+  "id": "F004",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "ITAFの基準の3分類",
+  "fact": "ITAFの基準は、一般基準（1000番台）、実施基準（1200番台）、報告基準（1400番台）の3分類で構成される（2020年のISACA Journalの整理）。",
+  "factEn": "ITAF standards are grouped into general (1000 series), performance (1200 series) and reporting (1400 series) standards, as summarized in a 2020 ISACA Journal article.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2020/volume-1/standards-guidelines-tools-and-techniques"
+ },
+ {
+  "id": "F005",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "監査人の独立性",
+  "fact": "ISACA用語集では、独立性は利益相反や不当な影響を受けないことであり、IT監査人が被監査組織やその管理者・従業員に左右されずに判断できるようにするものである。",
+  "factEn": "The ISACA glossary describes independence as freedom from conflicts of interest and undue influence, allowing an IT auditor to decide without being swayed by the audited organization, its managers or employees.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F006",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "経営者の役割を担う脅威",
+  "fact": "監査人が経営者の役割を担ったり被監査組織に代わって管理機能を行ったりすると、客観的でない立場をとるおそれ（経営参加の脅威）が生じる。",
+  "factEn": "A management participation threat arises when an auditor takes on a management role or performs management functions for the audited entity, which leads to a position that is not objective.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F007",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "自己レビューの脅威",
+  "fact": "非監査業務を提供した監査人が、その中で下した判断や提供した業務の結果を監査で適切に評価しないおそれは、自己レビューの脅威と呼ばれる。",
+  "factEn": "A self-review threat is the threat that an auditor who provided nonaudit services will not appropriately evaluate the results of those earlier judgments or services during an audit.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F008",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "精神的独立性と外観的独立性",
+  "fact": "独立性は、専門的判断を損なう影響を受けずに業務を行える精神的独立性と、合理的で事情を知る第三者が独立性を疑うような状況がないという外観的独立性からなる。",
+  "factEn": "Independence comprises independence of mind, free from influences that compromise professional judgment, and independence in appearance, the absence of circumstances that would lead a reasonable and informed third party to conclude it is compromised.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F009",
+  "d": "D1",
+  "task": "1.1",
+  "topic": "監査憲章",
+  "fact": "監査憲章は、ガバナンスを担う者が承認する文書で、内部監査活動の目的、権限、責任を定める。",
+  "factEn": "An audit charter is a document approved by those charged with governance that defines the purpose, authority and responsibility of the internal audit activity.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F010",
+  "d": "D1",
+  "task": "1.2",
+  "topic": "監査業務の種類",
+  "fact": "GAGASは、目的によって定まる業務の種類として、財務監査、証明業務、財務諸表のレビュー、業績監査を扱い、業務の目的が種類と適用する基準を決める。",
+  "factEn": "GAGAS covers financial audits, attestation engagements, reviews of financial statements and performance audits; the engagement objectives determine the type and the applicable standards.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F011",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "監査リスクの構成",
+  "fact": "ISACA用語集では、監査リスクは監査所見に基づいて誤った結論に至るリスクであり、固有リスク、統制リスク、発見リスクの3要素からなる。",
+  "factEn": "The ISACA glossary defines audit risk as the risk of reaching an incorrect conclusion based on audit findings, made up of inherent risk, control risk and detection risk.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F012",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "監査ユニバースと計画の焦点",
+  "fact": "監査ユニバースは変化し拡大し続けるため、監査を真にリスクベースにするには重要なものに焦点を保つ必要がある。IS/ITは組織全体の監査ユニバースの一部である。",
+  "factEn": "The audit universe keeps changing and expanding, so focus must stay on what is critical for the audit to be truly risk based; IS/IT is one part of the organization's overall audit universe.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-4/is-audit-basics-elements-of-an-isit-audit-strategy-part-1"
+ },
+ {
+  "id": "F013",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "監査の優先順位の判断材料",
+  "fact": "監査の優先順位には、重大な影響を及ぼしうる事業活動、それを支えるIS/ITの役割、前回監査の時期、過去の勧告の実施状況などが関係する。",
+  "factEn": "Inputs to audit priorities include business activities with potentially critical impact, the IS/IT role supporting them, when each was last audited, and whether past recommendations were implemented or need re-audit.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-4/is-audit-basics-elements-of-an-isit-audit-strategy-part-1"
+ },
+ {
+  "id": "F014",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "年次監査計画",
+  "fact": "年次監査計画は、翌年に何を監査するかを示す成果物で、被監査側が準備できる程度の時期と資源の情報を含む。",
+  "factEn": "The annual audit plan states what will be audited in the next year, with enough timing and resource detail for the auditee to prepare.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-4/is-audit-basics-elements-of-an-isit-audit-strategy-part-1"
+ },
+ {
+  "id": "F015",
+  "d": "D1",
+  "task": "1.3",
+  "topic": "監査計画と監査リスク",
+  "fact": "監査人は監査リスクを許容できる低い水準に抑えるように監査を計画する。計画は監査期間を通じて続くプロセスである。",
+  "factEn": "Auditors plan the audit to reduce audit risk to an acceptably low level, and planning is a continuous process throughout the audit.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F016",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "予防的統制",
+  "fact": "予防的統制は、プロセスや最終成果物に重大な害を与えうる望ましくない事象や誤りを回避する内部統制である。",
+  "factEn": "A preventive control is an internal control that avoids undesirable events, errors or other occurrences that could materially harm a process or end product.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F017",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "IT統制の3種類",
+  "fact": "IS統制には、情報システムと関わる人が行うユーザー統制、アプリケーションに組み込まれ入力・処理・出力を統制するアプリケーション統制、システム全体か大部分に適用される全般統制がある。",
+  "factEn": "IS controls include user controls performed by people interacting with systems, application controls built into software over input, processing and output, and general controls applying to all or a large segment of systems.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F018",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "全般統制への依存",
+  "fact": "有効な全般統制がなければ、依存関係の程度に応じてユーザー統制やアプリケーション統制は無効になりうる。依存先の全般統制が有効でなさそうな場合、監査人はその統制の追加テストを省くことがある。",
+  "factEn": "Without effective general controls, user and application controls may be rendered ineffective; if the general controls they depend on are unlikely to be effective, the auditor may forgo further testing of them.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F019",
+  "d": "D1",
+  "task": "1.4",
+  "topic": "設計・適用・運用の有効性",
+  "fact": "内部統制の設計は目的を達成できる能力があるか、適用は統制が存在し実際に運用に入っているか、運用有効性は対象期間の該当時点で一貫して適用されたかで評価する。",
+  "factEn": "Design is assessed by whether controls can achieve the objective, implementation by whether the control exists and is in operation, and operating effectiveness by whether it was applied consistently at relevant times during the period.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F020",
+  "d": "D1",
+  "task": "1.5",
+  "topic": "書面の監査計画",
+  "fact": "監査人は監査ごとに書面の監査計画を作成し、監査中に計画の重要な変更があれば反映して更新する。",
+  "factEn": "Auditors prepare a written audit plan for each audit and update it to reflect significant changes made during the audit.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F021",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "属性サンプリングの使用",
+  "fact": "統制テストで統計的サンプリングを使う場合、監査人は属性サンプリングを用い、単純無作為抽出か系統的無作為抽出で項目を選ぶ。",
+  "factEn": "When using statistical sampling for control tests, the auditor uses attribute sampling with simple random selection or systematic random selection.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F022",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "サンプリングリスク",
+  "fact": "サンプリングリスクは、抽出した項目が、テスト対象の母集団を正確に代表していない可能性である。",
+  "factEn": "Sampling risk is the chance that the items chosen for a sample do not accurately represent the population being tested.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F023",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "実証性テスト",
+  "fact": "実証性テストは、監査対象期間の活動や取引の網羅性、正確性、実在性について監査証拠を集めるテストである。",
+  "factEn": "Substantive testing gathers audit evidence on the completeness, accuracy or existence of activities or transactions during the audit period.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F024",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "母集団の完全性確認",
+  "fact": "統計的サンプリングでは母集団を定義し、経営者が提供した母集団が完全・正確・正当かを、抽出条件の検証などのデータ信頼性テストで確かめる。",
+  "factEn": "In statistical sampling the auditor defines the population and tests data reliability, for example verifying extraction parameters, to check that the population provided by management is complete, accurate and valid.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F025",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "層別の検討",
+  "fact": "複数の組織単位や拠点が同じ統制を実施している場合、監査人はサンプリングの前に母集団を層別する必要があるかを判断する。",
+  "factEn": "If multiple organizational units or locations perform the same controls, the auditor decides whether the population needs to be stratified before sampling.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F026",
+  "d": "D1",
+  "task": "1.6",
+  "topic": "実施頻度とテスト量",
+  "fact": "実施頻度の高い統制は、低い統制より多くのテストが一般に必要になる。年1、2回の定期的なアクセス再認定などは、全件をテストする場合がある。",
+  "factEn": "Controls performed more frequently generally require more testing; for those run only once or twice a year, such as periodic access recertification, the auditor may test all instances.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F027",
+  "d": "D1",
+  "task": "1.7",
+  "topic": "証拠の十分性と適切性",
+  "fact": "十分性は証拠の量の尺度であり、適切性は関連性、妥当性、信頼性を含む証拠の質の尺度である。量が多くても質の欠如は補えない。",
+  "factEn": "Sufficiency measures the quantity of evidence and appropriateness measures its quality (relevance, validity and reliability); a large volume of evidence does not compensate for a lack of quality.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F028",
+  "d": "D1",
+  "task": "1.7",
+  "topic": "証拠の信頼性の比較",
+  "fact": "監査人が直接の実査、観察、計算、閲覧で得た証拠は、間接的に得た証拠より一般に信頼性が高く、原本の調査は写しの調査より信頼性が高い。",
+  "factEn": "Evidence obtained by the auditor's direct examination, observation, computation and inspection is generally more reliable than indirect evidence, and originals are more reliable than copies.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F029",
+  "d": "D1",
+  "task": "1.7",
+  "topic": "質問だけでは不十分",
+  "fact": "質問（ヒアリング）だけで得た証言的証拠は十分でないため、観察、または再実施を含む閲覧などのテストで補う。",
+  "factEn": "Testimonial evidence from inquiry alone is not sufficient, so it is supplemented by observation or inspection, which may include reperformance.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F030",
+  "d": "D1",
+  "task": "1.7",
+  "topic": "観察の限界",
+  "fact": "観察は、その場で統制が適切に行われていることには高い信頼性の証拠を与えるが、他の時点で運用されていた証拠にはならない。",
+  "factEn": "Observation gives highly reliable evidence that a control is properly applied while the auditor is present, but no evidence that it operated at any other time.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F031",
+  "d": "D1",
+  "task": "1.7",
+  "topic": "再実施",
+  "fact": "再実施は、もともと内部統制の一部として行われた手続や統制を監査人が独立して実行することで、手作業でもコンピュータ支援監査技法でも行える。",
+  "factEn": "Reperformance is the auditor's independent execution of procedures or controls originally performed as part of internal control, manually or with computer-assisted audit techniques.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F032",
+  "d": "D1",
+  "task": "1.8",
+  "topic": "組込監査モジュール",
+  "fact": "組込監査モジュール（EAM）は、業務アプリケーションに組み込まれ、あらかじめ定めた基準に基づいて特定の取引や情報をリアルタイムで印付けする部品である。",
+  "factEn": "An embedded audit module is a component built into an application system that flags specified transactions or information in real time based on predetermined criteria.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F033",
+  "d": "D1",
+  "task": "1.8",
+  "topic": "統合テスト機能",
+  "fact": "統合テスト機能（ITF）は、架空の部門や顧客などを表すテストデータを本番システムで処理し、出力を確認して正しい処理かを確かめる手法である。",
+  "factEn": "An integrated test facility processes test data, usually representing fictitious entities, in production systems and checks the output reports for correct processing.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F034",
+  "d": "D1",
+  "task": "1.9",
+  "topic": "監査意見の区分",
+  "fact": "十分かつ適切な監査証拠が得られない場合や、不確実性の累積で意見を形成できない場合は、意見不表明となる。",
+  "factEn": "A disclaimer of opinion is issued when sufficient appropriate evidence cannot be obtained or an opinion cannot be formed due to cumulative uncertainties.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2020/volume-1/is-audit-basics-the-components-of-the-it-audit-report"
+ },
+ {
+  "id": "F035",
+  "d": "D1",
+  "task": "1.9",
+  "topic": "指摘事項の4要素",
+  "fact": "指摘事項は、求められる状態を示す規準、実際の状況、その差の原因、差がもたらす影響という要素で構成する。",
+  "factEn": "A finding is developed from criteria (the required or expected state), condition (the situation that exists), cause (why they differ) and effect (the outcome of the difference).",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F036",
+  "d": "D1",
+  "task": "1.9",
+  "topic": "残余リスク受容のエスカレーション",
+  "fact": "ITAF 1402では、指摘事項のリスクが受容されたがリスク選好を超える場合、上級経営者と協議し、特に未解決なら監査委員会や取締役会に報告することとされる。",
+  "factEn": "Under ITAF 1402, if a finding's risk is accepted but exceeds risk appetite, the acceptance is discussed with senior management and brought to the audit committee and/or board, particularly if unresolved.",
+  "src": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2025/follow-up-audits-and-follow-up-process-the-auditors-impact-litmus-tool"
+ },
+ {
+  "id": "F037",
+  "d": "D1",
+  "task": "1.10",
+  "topic": "監督と監査調書",
+  "fact": "監査報告書の発行前に、所見、結論、勧告を裏付ける証拠を監督者がレビューし、その内容を監査調書に残す。",
+  "factEn": "Before the report is issued, supervisory review of the evidence supporting findings, conclusions and recommendations is performed and documented.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F038",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "規準の役割",
+  "fact": "規準は、対象の業務やプログラムに求められる状態や期待を示すもので、法令はIT統制の評価でよく使われる規準の出所の一つである。",
+  "factEn": "Criteria identify the required or desired state or expectation for the program or operation being assessed, and laws are among the sources commonly applied in IS control assessments.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F039",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データ保護法の例",
+  "fact": "データ保護法の例には、EUのGDPR、中国のPIPL、ブラジルのLGPDがある。",
+  "factEn": "Examples of data protection laws include the EU GDPR, China's PIPL and Brazil's LGPD.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2025/control-considerations-for-a-data-privacy-audit"
+ },
+ {
+  "id": "F040",
+  "d": "D2",
+  "task": "2.1",
+  "topic": "データ転送と法令順守",
+  "fact": "データ転送を管理する仕組みは、PCI DSS、HIPAA、SOX、GLBAなどの規制への準拠を支援することが求められる。",
+  "factEn": "A managed data transfer system should help ensure compliance with regulations such as PCI DSS, HIPAA, SOX and GLBA.",
+  "src": "https://www.isaca.org/resources/isaca-journal/past-issues/2012/testing-controls-associated-with-data-transfers"
+ },
+ {
+  "id": "F041",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "ITガバナンスの責任",
+  "fact": "ITガバナンスは経営幹部と取締役会の責任であり、取締役会は組織ガバナンス全体の一部として最終的な責任を負うとされる。",
+  "factEn": "IT governance is a responsibility of executives and the board, with the board ultimately responsible as part of overall organizational governance.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2022/how-responsible-for-it-governance-is-the-bod"
+ },
+ {
+  "id": "F042",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "IT運営委員会",
+  "fact": "IT運営委員会は経営層レベルの委員会で、IT戦略の実行を助け、日々のITサービス提供とプロジェクトを監督し、実行に重点を置く。",
+  "factEn": "An IT steering committee is an executive-level committee that helps deliver the IT strategy, oversees day-to-day IT service delivery and projects, and focuses on implementation.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F043",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "事業とITの整合",
+  "fact": "事業目標はステークホルダーのニーズから導かれ、IT目標は事業目標から導くことで事業とITの整合を図る。IT戦略計画はプロジェクトや投資を事業計画に合わせる。",
+  "factEn": "Business objectives come from stakeholder needs and IT objectives are derived from them; the IT strategic plan aligns projects, initiatives and investments with the business plan.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2022/how-responsible-for-it-governance-is-the-bod"
+ },
+ {
+  "id": "F044",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "COBITの構成",
+  "fact": "ISACAのCOBITのページ（COBIT 7）は、ガバナンスシステムを構成する5つのドメインと40の目標を示している。",
+  "factEn": "ISACA's COBIT page (COBIT 7) describes five domains and forty objectives that form the governance system.",
+  "src": "https://www.isaca.org/resources/cobit"
+ },
+ {
+  "id": "F045",
+  "d": "D2",
+  "task": "2.2",
+  "topic": "CSFのGOVERN機能",
+  "fact": "NIST CSF 2.0のGOVERN機能では、組織のサイバーセキュリティリスクマネジメントの戦略、期待、方針が策定され、伝達され、監視される。",
+  "factEn": "In the NIST CSF 2.0 GOVERN function, the cybersecurity risk management strategy, expectations and policy are established, communicated and monitored.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+ },
+ {
+  "id": "F046",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "方針と手続の役割",
+  "fact": "方針と手続は、組織の目的の達成に向けた経営者の指示を徹底するためのものである。",
+  "factEn": "Policies and procedures enforce management's directives to achieve the entity's objectives.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F047",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "文書は運用の証拠にならない",
+  "fact": "業務記述書、手順書、設計書などの文書は統制の設計の証拠になりうるが、統制が適用され有効に運用されている証拠にはならない。",
+  "factEn": "Documentation such as narratives, procedures and design documents may evidence control design but not that controls are implemented and operating effectively.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F048",
+  "d": "D2",
+  "task": "2.3",
+  "topic": "方針の徹底",
+  "fact": "セキュリティ管理では、情報セキュリティとプライバシーの方針と手続を実際に守らせること（執行）が管理目標の一つである。",
+  "factEn": "Enforcing information security and privacy policies and procedures is one of the security management control objectives.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F049",
+  "d": "D2",
+  "task": "2.4",
+  "topic": "エンタープライズアーキテクチャ",
+  "fact": "エンタープライズアーキテクチャは、事業システムの構成要素の基本設計、要素間の関係、それが組織の目標をどう支えるかを記述したものである。",
+  "factEn": "Enterprise architecture describes the fundamental design of business system components, how they relate and how they support the enterprise's objectives.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F050",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "リスク選好とリスク許容度",
+  "fact": "リスク選好は使命を追求する中で組織が受け入れるリスクの大まかな量であり、リスク許容度は目標の追求で経営者が認める特定リスクの変動幅である。",
+  "factEn": "Risk appetite is the broad amount of risk an entity will accept in pursuing its mission; risk tolerance is the acceptable variation in a particular risk that management allows in pursuing objectives.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F051",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "残余リスク",
+  "fact": "残余リスクは、経営者がリスク対応を適用した後に残るリスクである。",
+  "factEn": "Residual risk is the risk that remains after management has applied a risk response.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F052",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "リスクの定義",
+  "fact": "リスクは一般に、事象が起きた場合の悪影響の大きさと、起こる可能性の関数である。",
+  "factEn": "Risk is typically a function of the adverse impact if an event occurs and the likelihood of its occurrence.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf"
+ },
+ {
+  "id": "F053",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "脅威と脆弱性",
+  "fact": "脆弱性は、脅威源に悪用されうる情報システム、手続、内部統制、実装の弱点である。脅威は、システムを通じて組織や個人に悪影響を与えうる状況や事象である。",
+  "factEn": "A vulnerability is a weakness in a system, procedures, internal controls or implementation that a threat source could exploit; a threat is a circumstance or event that could adversely affect operations or individuals through a system.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf"
+ },
+ {
+  "id": "F054",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "リスクアセスメントの4段階",
+  "fact": "リスクアセスメントのプロセスは、準備、実施、結果の伝達、維持の4つからなる。",
+  "factEn": "The risk assessment process consists of preparing for, conducting, communicating the results of and maintaining the assessment.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf"
+ },
+ {
+  "id": "F055",
+  "d": "D2",
+  "task": "2.5",
+  "topic": "現状プロファイルと目標プロファイル",
+  "fact": "CSF 2.0の現状プロファイルは現在達成している成果を示し、目標プロファイルは組織が選び優先付けした望ましい成果を示す。",
+  "factEn": "In CSF 2.0 a Current Profile specifies outcomes currently achieved, while a Target Profile specifies desired outcomes the organization has selected and prioritized.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+ },
+ {
+  "id": "F056",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "プライバシー・バイ・デザイン",
+  "fact": "監査人は、個人情報に影響するシステムやプロセスで、構想から廃止までのすべての段階でプライバシーが考慮されているかを確かめる。",
+  "factEn": "Auditors should verify that privacy is considered at every stage, from ideation to retirement, for systems and processes affecting personal information.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2025/control-considerations-for-a-data-privacy-audit"
+ },
+ {
+  "id": "F057",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "データ主体の権利",
+  "fact": "個人は自分の個人データのアクセス、訂正、削除、処理制限を求める権利を持つ場合があり、監査人は請求を扱う手続とその有効性を定期的に評価する仕組みを確かめる。",
+  "factEn": "Individuals may have rights to access, rectify, delete or restrict processing of their data; auditors confirm there are request-handling procedures and regular assessment of their effectiveness.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2025/control-considerations-for-a-data-privacy-audit"
+ },
+ {
+  "id": "F058",
+  "d": "D2",
+  "task": "2.6",
+  "topic": "処理委託先との契約",
+  "fact": "一部の法域では、データを扱う処理者や業者との契約に特定の条項が必要で、通常はデータ処理の追加契約で義務とセキュリティ対策を定める。",
+  "factEn": "Some jurisdictions require specific provisions in contracts with processors or vendors handling data, typically set out in data processing addendums defining obligations and security measures.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2025/control-considerations-for-a-data-privacy-audit"
+ },
+ {
+  "id": "F059",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "データオーナーと管理者",
+  "fact": "データオーナーは組織内のデータの完全性、正確性、利用に責任を持ち、データカストディアンは電子データの保管と保護に責任を持つ。",
+  "factEn": "Data owners are responsible for the integrity, accuracy and use of data, while data custodians are responsible for storing and safeguarding computerized data.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F060",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "データ分類",
+  "fact": "データ分類はデータに機密度の水準を割り当てることで、水準ごとに適用する統制が決まる。水準は組織にとっての価値や重要性を反映する。",
+  "factEn": "Data classification assigns a sensitivity level that determines the controls applied, reflecting the data's value or importance to the enterprise.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F061",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "影響度の3水準",
+  "fact": "FIPS 199は、機密性・完全性・可用性の喪失が、限定的な悪影響なら低、重大な悪影響なら中、深刻または壊滅的な悪影響なら高と分類する。",
+  "factEn": "FIPS 199 rates potential impact as low for a limited adverse effect, moderate for a serious one and high for a severe or catastrophic one from loss of confidentiality, integrity or availability.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf"
+ },
+ {
+  "id": "F062",
+  "d": "D2",
+  "task": "2.7",
+  "topic": "システムの区分はハイウォーターマーク",
+  "fact": "FIPS 199では、システムの区分は、搭載する情報の種類ごとの区分のうち各目的で最も高い値（ハイウォーターマーク）を採る。",
+  "factEn": "Under FIPS 199 a system's categorization takes the high water mark across the categories of the information types resident on it.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf"
+ },
+ {
+  "id": "F063",
+  "d": "D2",
+  "task": "2.8",
+  "topic": "監査要員の確保",
+  "fact": "小規模な組織は本部、委託業者、巡回監査人を利用でき、チームを作るより外部委託のほうが費用対効果が高いことがある。",
+  "factEn": "Small organizations may rely on headquarters, contracted vendors or traveling auditors, and outsourcing may be more cost-effective than building a team.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-4/is-audit-basics-elements-of-an-isit-audit-strategy-part-1"
+ },
+ {
+  "id": "F064",
+  "d": "D2",
+  "task": "2.8",
+  "topic": "能力と適格性",
+  "fact": "セキュリティ管理では、情報セキュリティの責任に見合う能力と適性を持つ人材の採用、育成、定着への経営者のコミットメントを評価する。",
+  "factEn": "Security management assesses management's commitment to recruit, develop and retain people who are competent and suitable for their information security responsibilities.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F065",
+  "d": "D2",
+  "task": "2.9",
+  "topic": "供給網リスク",
+  "fact": "NIST SP 800-161は、取得した技術の開発・統合・配備の過程を組織が見通しにくいことから、悪意ある機能、偽造、粗雑な製造や開発による脆弱性のリスクが生じるとする。",
+  "factEn": "NIST SP 800-161 notes that limited visibility into how acquired technology is developed, integrated and deployed creates risks such as counterfeits and vulnerabilities from poor manufacturing and development practices.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1.pdf"
+ },
+ {
+  "id": "F066",
+  "d": "D2",
+  "task": "2.9",
+  "topic": "下請への要求の引き継ぎ",
+  "fact": "供給網のサイバーリスク管理の統制は、供給網とSDLC全体に適用されるようにし、下請にも引き継ぐことで供給者と再供給者に共通の期待を持たせる。",
+  "factEn": "C-SCRM controls are applied across the supply chain and SDLC and flowed down to subcontractors, setting common expectations for suppliers and sub-suppliers.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1.pdf"
+ },
+ {
+  "id": "F067",
+  "d": "D2",
+  "task": "2.9",
+  "topic": "外部委託先の責任",
+  "fact": "外部の当事者にも、情報セキュリティとプライバシーの目的に関して割り当てた内部統制の責任を果たすよう説明責任を負わせる。",
+  "factEn": "External parties are held accountable for their assigned internal control responsibilities related to security and privacy objectives.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F068",
+  "d": "D2",
+  "task": "2.9",
+  "topic": "外部委託先が行う統制",
+  "fact": "重要な業務プロセス統制が組織に代わって外部の当事者により実施されている場合、監査人はそれを特定する。",
+  "factEn": "The auditor determines whether significant business process controls are performed by external parties on behalf of the entity.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F069",
+  "d": "D2",
+  "task": "2.10",
+  "topic": "KRI",
+  "fact": "主要リスク指標（KRI）は、リスク指標のうち重要なリスクを予測または知らせる可能性が高く、関連性の高い一部の指標である。",
+  "factEn": "A key risk indicator is one of a subset of risk indicators that are highly relevant and likely to predict or signal an important risk.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F070",
+  "d": "D2",
+  "task": "2.10",
+  "topic": "先行指標と遅行指標",
+  "fact": "遅行指標はコスト削減や売上増などプログラムが生んだ価値を測り、先行指標は期限・予算の達成や承認済み事業計画のないプロジェクトの割合など管理の良否を測る。",
+  "factEn": "Lag indicators measure value delivered, such as cost savings or sales increases; lead indicators measure how well the program is managed, such as meeting time and budget or projects started without approved business cases.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/an-appropriate-approach-for-program-and-project-management"
+ },
+ {
+  "id": "F071",
+  "d": "D2",
+  "task": "2.11",
+  "topic": "是正措置の管理",
+  "fact": "情報セキュリティ管理の枠組みには、監視で特定した内部統制の不備を経営者が是正することが含まれる。",
+  "factEn": "The security management framework includes management remediating identified internal control deficiencies.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F072",
+  "d": "D2",
+  "task": "2.11",
+  "topic": "監視活動",
+  "fact": "経営者は、情報セキュリティ管理プログラムの有効性を評価するための監視活動を設け、実施する。",
+  "factEn": "Management establishes and performs monitoring activities to evaluate the effectiveness of the information security management program.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F073",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "プログラムとプロジェクト",
+  "fact": "プログラムは相互に依存するプロジェクトをまとめて事業成果と価値を生むもので、プロジェクトは定めた期間と予算の中で特定の能力を提供する活動である。",
+  "factEn": "A program is a structured grouping of interdependent projects that achieves a business outcome; a project delivers a defined capability within an agreed schedule and budget.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/an-appropriate-approach-for-program-and-project-management"
+ },
+ {
+  "id": "F074",
+  "d": "D3",
+  "task": "3.1",
+  "topic": "監査人の戦略整合の確認",
+  "fact": "プロジェクトに関わる監査人は、プロジェクトが組織の戦略目標を支えているか、費用・日程・品質の管理が保たれているかを確かめる。",
+  "factEn": "An auditor on a project checks that it supports strategic goals and that management oversight of cost, schedule and quality is maintained.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2019/volume-3/innovation-and-the-auditor"
+ },
+ {
+  "id": "F075",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "事業計画書の役割",
+  "fact": "事業計画書（ビジネスケース）は投資の理由を文書化したもので、実行の判断を支え、ライフサイクルを通じた投資の管理の指針となる。",
+  "factEn": "A business case documents the reasons for an investment, supports the decision to proceed and guides management of the investment over its life cycle.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F076",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "実現可能性の検討",
+  "fact": "プロジェクトは、収益の可能性、技術・開発の実現可能性、運用の管理可能性から検討し、外部から購入するか内製するかを決める。",
+  "factEn": "Projects are reviewed for revenue potential, technical and development feasibility and operational manageability, and a buy-versus-build decision is made.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F077",
+  "d": "D3",
+  "task": "3.2",
+  "topic": "早期のリスク指摘",
+  "fact": "開始前の段階は、リスクの専門家が想定外の事態を問い、運用性や準拠性を問う最良の時点で、早い指摘は後の開発の手戻りを減らす。",
+  "factEn": "The pre-launch stage is the best point for risk professionals to question operability and compliance; early critiques reduce later development rework.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F078",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "SSDFの4区分",
+  "fact": "NISTのSSDF（SP 800-218）は、安全な開発の実践を、組織の準備、ソフトウェアの保護、安全なソフトウェアの作成、脆弱性への対応の4群に分ける。",
+  "factEn": "The NIST SSDF (SP 800-218) groups practices into Prepare the Organization, Protect the Software, Produce Well-Secured Software and Respond to Vulnerabilities.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf"
+ },
+ {
+  "id": "F079",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "SDLCへの組み込み",
+  "fact": "多くのSDLCモデルはソフトウェアセキュリティを詳しく扱わないため、安全な開発の実践を各SDLCモデルに追加する必要がある。",
+  "factEn": "Few SDLC models address software security in detail, so secure development practices usually need to be added to each SDLC model.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf"
+ },
+ {
+  "id": "F080",
+  "d": "D3",
+  "task": "3.3",
+  "topic": "既存部品の再利用",
+  "fact": "可能な場合、セキュリティ状態を確認済みのモジュールやサービスを再利用すると、費用を下げ、新たな脆弱性を持ち込む可能性を減らせる。暗号などのセキュリティ機能で特に重要である。",
+  "factEn": "Reusing modules and services whose security posture has been checked lowers cost and the chance of new vulnerabilities, especially for security functions such as cryptography.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf"
+ },
+ {
+  "id": "F081",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "開発中の統制の作り込み",
+  "fact": "開発中に監査人が統制の構築や改善を助言すれば、不足は早いほど安く直せるため、導入時に追加するより費用対効果が高い。",
+  "factEn": "Auditors giving control feedback during development is more cost-effective than adding controls at implementation, since gaps are cheaper to fix early.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2019/volume-3/innovation-and-the-auditor"
+ },
+ {
+  "id": "F082",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "入力統制",
+  "fact": "データ入力の管理目標には、入力前の準備と承認、処理前に誤った値を検出する入力ルール、入力誤りの適時の調査と解決がある。",
+  "factEn": "Input control objectives include preparing and approving data before input, input rules that detect erroneous values before processing, and timely resolution of input errors.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F083",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "編集チェックとチェックディジット",
+  "fact": "編集統制は処理前に入力誤りを検出して利用者が直せるようにし、チェックディジットはデータから計算して付加し、転置や転記の誤りを検出する。",
+  "factEn": "An edit control detects input errors before processing so users can correct them; a check digit computed from data and appended to it detects transposition and transcription errors.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F084",
+  "d": "D3",
+  "task": "3.4",
+  "topic": "インターフェースの統制",
+  "fact": "システムインターフェースは情報の交換の網羅性、正確性、正当性を合理的に保証するように設計し、エラーは適時に特定して調査・解決する。",
+  "factEn": "System interfaces are designed to reasonably assure completeness, accuracy and validity of exchange, with errors identified and resolved on a timely basis.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F085",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "単体テストとシステムテスト",
+  "fact": "単体テストは個々のプログラムやモジュールの論理をテストし、システムテストは統合した完全なシステムが指定の要件を満たすかを確かめる。",
+  "factEn": "Unit testing tests the logic of a single program or module; system testing confirms that a complete, integrated system meets its specified requirements.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F086",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "受入テストの担当者",
+  "fact": "ユーザー受入テストは、プロジェクトや運用の代表ではなく実際の利用者が行い、権限ある承認を記録する。",
+  "factEn": "User acceptance testing is completed by real users, not project or operations representatives, with authorized approvals recorded.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F087",
+  "d": "D3",
+  "task": "3.5",
+  "topic": "テスト結果の承認",
+  "fact": "テスト結果は完全で正確であることを確かめ、不合格への対応計画は事業部門と運用部門の承認を受ける。",
+  "factEn": "Test results are verified as complete and accurate, and fix plans for failures are approved by business and operations.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F088",
+  "d": "D3",
+  "task": "3.6",
+  "topic": "切り戻し計画",
+  "fact": "変更とリリースの審査では、切り戻し（バックアウト）計画の検証も行う。",
+  "factEn": "Change and release scrutiny includes verification of the backout plan.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F089",
+  "d": "D3",
+  "task": "3.6",
+  "topic": "リリースの調整",
+  "fact": "リリースの日程は関係者全員と合意し、問題に対応できるだけの開発と運用の要員を確保する。",
+  "factEn": "Release scheduling is agreed with all parties, with enough developer and operations coverage for difficulties.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F090",
+  "d": "D3",
+  "task": "3.6",
+  "topic": "ベースライン構成",
+  "fact": "ベースライン構成は、ある時点で正式にレビューされ合意された仕様の集合で、変更管理手続を通じてのみ変更でき、今後のビルドやリリースの基礎となる。",
+  "factEn": "A baseline configuration is a formally reviewed and agreed set of specifications, changed only through change control, that serves as the basis for future builds and releases.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf"
+ },
+ {
+  "id": "F091",
+  "d": "D3",
+  "task": "3.7",
+  "topic": "移行データの照合",
+  "fact": "データ転送では、受信側のデータが送信元から抽出したデータと正確に一致することが主な目的で、抽出時の管理合計を受信時に照合する自動統制が手作業より望ましい。",
+  "factEn": "The primary objective of data transfer controls is that received data exactly matches extracted data; automated control totals reconciled on receipt are preferred over manual controls.",
+  "src": "https://www.isaca.org/resources/isaca-journal/past-issues/2012/testing-controls-associated-with-data-transfers"
+ },
+ {
+  "id": "F092",
+  "d": "D3",
+  "task": "3.7",
+  "topic": "手作業の照合",
+  "fact": "手作業の統制には、送信元と受信先の両システムで同じ報告を実行して結果を比べる照合や、有資格者による重要な差異のレビューがある。",
+  "factEn": "Manual controls include running the same report on both systems and comparing results, and review by a qualified person able to detect material differences.",
+  "src": "https://www.isaca.org/resources/isaca-journal/past-issues/2012/testing-controls-associated-with-data-transfers"
+ },
+ {
+  "id": "F093",
+  "d": "D3",
+  "task": "3.7",
+  "topic": "並行テスト",
+  "fact": "並行テストは、変更後のシステムと別のシステム（元のシステムなど）の両方にテストデータを投入し、結果の一貫性を比べる。",
+  "factEn": "Parallel testing feeds test data into both the modified system and an alternative, such as the original, and compares results for consistency.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F094",
+  "d": "D3",
+  "task": "3.8",
+  "topic": "導入後評価の確認事項",
+  "fact": "導入後の評価で監査人は、得られた効果が費用を上回るか、教訓が再利用のために記録されたか、導入後の課題が解決済みか対応中かを確かめる。",
+  "factEn": "In post-implementation assessment the auditor checks whether benefits outweigh costs, lessons learned are recorded, and post-implementation issues are resolved or being addressed.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2019/volume-3/innovation-and-the-auditor"
+ },
+ {
+  "id": "F095",
+  "d": "D3",
+  "task": "3.8",
+  "topic": "導入後レビューの目的",
+  "fact": "導入後レビューは、プログラムが実際にもたらした効果を定量化するために推奨され、次のプログラムの事業計画を作る材料にもなる。",
+  "factEn": "A post-implementation review is usually recommended to quantify the actual benefit delivered and also helps build a business case for a future program.",
+  "src": "https://www.isaca.org/resources/news-and-trends/industry-news/2016/an-appropriate-approach-for-program-and-project-management"
+ },
+ {
+  "id": "F096",
+  "d": "D3",
+  "task": "3.8",
+  "topic": "本番での利用者確認",
+  "fact": "導入後は、利用者が本番環境で期待どおり動くことを確認し、稼働後の事業部門の承認で成果が期待を満たした証拠を残す。",
+  "factEn": "After go-live, end users confirm that everything works in production and post go-live business approval evidences that outcomes met expectations.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F097",
+  "d": "D4",
+  "task": "4.1",
+  "topic": "クラウドの5つの本質的特徴",
+  "fact": "NISTはクラウドの本質的特徴として、オンデマンドのセルフサービス、幅広いネットワークアクセス、リソースの共用、迅速な伸縮性、計測されるサービスを挙げる。",
+  "factEn": "NIST lists on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service as essential characteristics of cloud computing.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+ },
+ {
+  "id": "F098",
+  "d": "D4",
+  "task": "4.1",
+  "topic": "システムの階層",
+  "fact": "システムレベルの統制は、多くの場合、すべての情報システムに内在するインフラやプラットフォームなどの下位の層に対応して適用される。",
+  "factEn": "System-level controls often correspond to sublevels inherent in information systems, beginning with infrastructure and platform.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F099",
+  "d": "D4",
+  "task": "4.2",
+  "topic": "IT資産管理の効果",
+  "fact": "IT資産管理（ITAM）の仕組みは物理資産と仮想資産を結び付け、何がどこでどう使われているかの全体像を示し、可視性を高めて利用効率とセキュリティを改善する。",
+  "factEn": "IT asset management ties together physical and virtual assets, giving a picture of what, where and how assets are used and improving utilization and security.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-5.pdf"
+ },
+ {
+  "id": "F100",
+  "d": "D4",
+  "task": "4.2",
+  "topic": "資産目録",
+  "fact": "構成管理の管理目標には、情報システムの構成要素の目録を作成して維持することが含まれる。",
+  "factEn": "Configuration management control objectives include developing and maintaining an inventory of information system components.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F101",
+  "d": "D4",
+  "task": "4.2",
+  "topic": "媒体のサニタイズの3区分",
+  "fact": "SP 800-88 Rev.1では、ClearはRead/Writeコマンドなど論理的手法で単純な非侵襲の復元を防ぎ、Purgeは最先端の研究室技術でも復元を不可能にし、Destroyはさらに媒体を再使用できなくする。",
+  "factEn": "In SP 800-88 Rev.1, Clear protects against simple non-invasive recovery using logical techniques, Purge makes recovery infeasible even with laboratory techniques, and Destroy additionally leaves the media unusable.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf"
+ },
+ {
+  "id": "F102",
+  "d": "D4",
+  "task": "4.3",
+  "topic": "出力データの統制",
+  "fact": "業務アプリケーションの出力は、出力前の承認を受け、出力データの誤りを適時に特定して調査・解決することが管理目標となる。",
+  "factEn": "Output control objectives are approving data for output and identifying, researching and resolving output errors on a timely basis.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F103",
+  "d": "D4",
+  "task": "4.3",
+  "topic": "処理エラーの対応",
+  "fact": "データ処理の誤りは適時に特定し、適時に調査して解決することが管理目標となる。",
+  "factEn": "Data processing errors are to be identified, researched and resolved on a timely basis.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F104",
+  "d": "D4",
+  "task": "4.4",
+  "topic": "インターフェースの役割と方針",
+  "fact": "インターフェースは、役割と責任を適切な要員に割り当て、管理の方針と手続を整備し、データへのアクセスと変更を統制する。",
+  "factEn": "For system interfaces, roles and responsibilities are assigned, policies and procedures implemented, and access to interface data and modifications controlled.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F105",
+  "d": "D4",
+  "task": "4.4",
+  "topic": "電子的な転送の監査証跡",
+  "fact": "データ転送の監査証跡には、送信者、送信時刻、受信時刻、データの構造、伝送媒体、受信者を記録する。",
+  "factEn": "A data transfer audit trail should capture sender, send time, receipt time, data structure, transmission medium and recipient.",
+  "src": "https://www.isaca.org/resources/isaca-journal/past-issues/2012/testing-controls-associated-with-data-transfers"
+ },
+ {
+  "id": "F106",
+  "d": "D4",
+  "task": "4.4",
+  "topic": "集中管理",
+  "fact": "臨時の転送を含むすべてのデータ転送は、集中管理する仕組みで追跡・管理することが望ましく、定期転送の自動スケジュール化は転送リスクを大きく下げる。",
+  "factEn": "All data transfers, including ad hoc ones, should be tracked through a centralized system, and scheduling regular transfers considerably reduces transfer risk.",
+  "src": "https://www.isaca.org/resources/isaca-journal/past-issues/2012/testing-controls-associated-with-data-transfers"
+ },
+ {
+  "id": "F107",
+  "d": "D4",
+  "task": "4.5",
+  "topic": "シャドーITの退職者リスク",
+  "fact": "シャドーITのシステムはシングルサインオンではなくローカルアカウントを使うことが多く、退職時にアクセスが取り消されないおそれがある。",
+  "factEn": "Shadow systems often use local accounts instead of single sign-on, so access may not be revoked when employees leave.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2024/volume-6/risk-in-the-shadows"
+ },
+ {
+  "id": "F108",
+  "d": "D4",
+  "task": "4.5",
+  "topic": "シャドーITの統制欠如",
+  "fact": "シャドーITは第三者リスク管理などの事前審査を迂回し、バックアップや復旧目標、保持規則、暗号化、監査ログなどの必要な非機能統制を欠くことが多い。",
+  "factEn": "Shadow IT bypasses due diligence and third-party risk management and often lacks required controls such as backup and recovery objectives, retention, encryption and audit logging.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2024/volume-6/risk-in-the-shadows"
+ },
+ {
+  "id": "F109",
+  "d": "D4",
+  "task": "4.5",
+  "topic": "シャドーITへの対応",
+  "fact": "利用者がシャドーITに走る原因（費用、使いやすさ、提供時間）を特定し、承認済みの手続を速く簡単にすることが対策となる。",
+  "factEn": "Addressing shadow IT includes identifying pain points such as cost, ease of use and delivery time and making approved processes faster and easier.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2024/volume-6/risk-in-the-shadows"
+ },
+ {
+  "id": "F110",
+  "d": "D4",
+  "task": "4.6",
+  "topic": "瞬時停電への備え",
+  "fact": "主電源が失われた場合に代替電源が起動するまでの一時的な電力を無停電電源装置（UPS）で確保し、監査人はその直近のテスト結果を確認する。",
+  "factEn": "An uninterruptible power supply provides temporary power while the alternate source starts after loss of primary power, and the auditor inspects results of recent UPS tests.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F111",
+  "d": "D4",
+  "task": "4.6",
+  "topic": "容量管理の確認",
+  "fact": "開発時の確認点には、容量管理のためのインフラテストが含まれる。",
+  "factEn": "Development checkpoints include infrastructure testing for capacity management.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/implementing-emerging-technologies"
+ },
+ {
+  "id": "F112",
+  "d": "D4",
+  "task": "4.7",
+  "topic": "問題とインシデントの違い",
+  "fact": "ISACA用語集で、ITにおける「問題」は1つ以上のインシデントの、まだ分かっていない根本原因を指す。",
+  "factEn": "In the ISACA glossary, a problem in IT is the unknown underlying cause of one or more incidents.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F113",
+  "d": "D4",
+  "task": "4.7",
+  "topic": "根本原因分析",
+  "fact": "不備の原因を判断する際に根本原因を特定する分析を行うと、是正措置の勧告の質が高まる。",
+  "factEn": "Performing root cause analysis when determining the cause of deficiencies can strengthen recommendations for corrective action.",
+  "src": "https://www.gao.gov/assets/gao-24-106786.pdf"
+ },
+ {
+  "id": "F114",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "構成変更管理の流れ",
+  "fact": "構成変更管理は、システムの変更を体系的に提案、正当化、実装、テスト・評価、レビュー、処分する文書化されたプロセスで、緊急や予定外の変更も対象となる。",
+  "factEn": "Configuration change control is a documented process of proposing, justifying, implementing, testing, reviewing and disposing of changes, including emergency and unscheduled changes.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf"
+ },
+ {
+  "id": "F115",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "セキュリティ影響分析",
+  "fact": "セキュリティ影響分析は、資格ある要員が変更がシステムのセキュリティ態勢に与える影響の程度を判断する分析で、構成変更管理のプロセスに組み込む。",
+  "factEn": "Security impact analysis, performed by qualified staff, determines how changes affect the security posture and is incorporated into configuration change control.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf"
+ },
+ {
+  "id": "F116",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "構成管理委員会",
+  "fact": "構成管理委員会（CCB）は、開発と運用のライフサイクルを通じて変更を管理し承認する責任を持つ有資格者の集まりである。",
+  "factEn": "A Configuration Control Board is a group of qualified people responsible for controlling and approving changes throughout the development and operational life cycle.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf"
+ },
+ {
+  "id": "F117",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "最小機能",
+  "fact": "最小機能の原則は、不要なOS機能、プロトコル、ポート、サービスの無効化や削除と、導入できるソフトウェアの制限で、脆弱性が持ち込まれる可能性を減らす。",
+  "factEn": "Least functionality reduces vulnerabilities by disabling unused functions, protocols, ports and services and limiting installable software.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf"
+ },
+ {
+  "id": "F118",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "計画変更の事前承認",
+  "fact": "構成項目への計画された変更は、実装前に正式に承認、分析、テストされる。緊急変更は文書化し、分析し、レビューする。",
+  "factEn": "Planned changes are formally authorized, analyzed, tested and approved before implementation; emergency changes are documented, analyzed and reviewed.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F119",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "無許可変更の監視",
+  "fact": "システムは、定めた構成設定からの逸脱や無許可の変更がないか定期的に監視する。",
+  "factEn": "Systems are routinely monitored for deviations from established configuration settings and unauthorized changes.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F120",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "変更がなければ運用テスト不要の場合",
+  "fact": "監査期間に該当する変更がなければ、変更管理統制の運用有効性テストは不要な場合があるが、監査人は適用対象がなかったことを裏付ける。",
+  "factEn": "If no relevant changes occurred in the period, some change controls need not be tested for operating effectiveness, but the auditor corroborates that they were not applicable.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F121",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "4つのリスク対応",
+  "fact": "脆弱性へのリスク対応は、受容、低減、移転、回避の4つである。パッチ適用は低減の一例で、ソフトウェアのアンインストールは回避の例である。",
+  "factEn": "Risk responses to vulnerabilities are accept, mitigate, transfer and avoid; patching is an example of mitigation and uninstalling vulnerable software is an example of avoidance.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf"
+ },
+ {
+  "id": "F122",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "パッチ適用の確認",
+  "fact": "パッチ適用の後は、パッチが導入され効力を持っていることを確かめ、その後も外されていないかを継続して監視する。",
+  "factEn": "After patching, verify that the patch is installed and has taken effect, then continuously monitor that it remains in place.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf"
+ },
+ {
+  "id": "F123",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "すぐに適用できない理由",
+  "fact": "パッチが未提供、製品のサポート終了、停止時間帯の待機や事前テストの必要などで、直ちに適用できないことがある。",
+  "factEn": "Immediate patching may be impossible because no patch is available, the software is end-of-life, or the organization must wait for an outage window or test first.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf"
+ },
+ {
+  "id": "F124",
+  "d": "D4",
+  "task": "4.8",
+  "topic": "脆弱性対応の準備",
+  "fact": "リスク対応の準備には、パッチの入手、検証、テストと、企業の変更管理や事業部門との展開計画の調整が含まれる。",
+  "factEn": "Preparing the response includes acquiring, validating and testing patches and coordinating deployment with change management and business units.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf"
+ },
+ {
+  "id": "F125",
+  "d": "D4",
+  "task": "4.9",
+  "topic": "ログ管理の機密性・完全性・可用性",
+  "fact": "ログにはパスワードなどの機微情報が含まれることがあるため、ログの機密性と完全性を保護し、可用性も確保する。",
+  "factEn": "Logs may contain sensitive information such as passwords, so their confidentiality and integrity must be protected and availability supported.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
+ },
+ {
+  "id": "F126",
+  "d": "D4",
+  "task": "4.9",
+  "topic": "時刻同期",
+  "fact": "ログを突き合わせるには、時刻帯の違いや時計のずれに対応する必要があり、組織は時刻同期の技術を使うべきである。",
+  "factEn": "Correlating logs requires handling time zones and unsynchronized clocks, so organizations should use time synchronization.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
+ },
+ {
+  "id": "F127",
+  "d": "D4",
+  "task": "4.9",
+  "topic": "ログローテーション",
+  "fact": "ログローテーションは、定期または一定の大きさでログファイルを閉じて新しいファイルを開くことで、記録の保全と大きさの管理に役立つ。",
+  "factEn": "Log rotation closes a log file and opens a new one on a schedule or at a size, preserving entries and keeping files manageable.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
+ },
+ {
+  "id": "F128",
+  "d": "D4",
+  "task": "4.9",
+  "topic": "イベント相関",
+  "fact": "イベント相関は複数のログ項目の関係を見つけることで、最も一般的なのは規則に基づく相関である。",
+  "factEn": "Event correlation finds relationships between two or more log entries, most commonly using rules.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf"
+ },
+ {
+  "id": "F129",
+  "d": "D4",
+  "task": "4.10",
+  "topic": "SLAの内容",
+  "fact": "サービスレベルアグリーメントは、提供者と顧客の間の（できれば文書化された）合意で、最低の性能目標と測定方法を定め、提供の方法ではなく顧客が受けるものを記述する。",
+  "factEn": "An SLA is a preferably documented agreement setting minimum performance targets and their measurement, describing what the customer receives rather than how it is delivered.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F130",
+  "d": "D4",
+  "task": "4.11",
+  "topic": "データ管理システムの統制",
+  "fact": "データベースなどのデータ管理システムは、アプリケーションデータを整理、維持し、アクセスを統制するように設計し、データの網羅性・正確性・正当性を定期的に評価する。",
+  "factEn": "Data management systems organize, maintain and control access to application data, and the completeness, accuracy and validity of the data are periodically assessed.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F131",
+  "d": "D4",
+  "task": "4.11",
+  "topic": "データベースへのアクセスと変更",
+  "fact": "データ管理システムへのアクセス、システムとそのデータの変更は、適切に統制する。",
+  "factEn": "Access to data management systems and modifications to them and their data are appropriately controlled.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F132",
+  "d": "D4",
+  "task": "4.12",
+  "topic": "BIAの内容",
+  "fact": "事業影響分析（BIA）は、資源を失った影響から情報資産の重要度と機微度を評価し、損失が時間とともに拡大する様子、復旧に必要な最小資源、復旧の優先順位を定める。",
+  "factEn": "A business impact analysis evaluates asset criticality and sensitivity, determining how losses escalate over time, minimum recovery resources and recovery priorities.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F133",
+  "d": "D4",
+  "task": "4.12",
+  "topic": "MTD",
+  "fact": "MTD（最大許容停止時間）は、システム所有者や権限者が業務プロセスの停止を受け入れる総時間で、すべての影響を考慮する。",
+  "factEn": "Maximum Tolerable Downtime is the total time the system owner or authorizing official is willing to accept for a business process outage, considering all impacts.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F134",
+  "d": "D4",
+  "task": "4.12",
+  "topic": "RTOとMTDの関係",
+  "fact": "RTOは、他の資源や業務、MTDに許容できない影響が出るまでにシステム資源が使えなくてよい最大時間で、通常はMTDより短くする必要がある。",
+  "factEn": "RTO is the maximum time a resource can be unavailable before unacceptable impact, and it must normally be shorter than the MTD.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F135",
+  "d": "D4",
+  "task": "4.12",
+  "topic": "RPO",
+  "fact": "RPOは、停止前のどの時点のデータまで復旧できるかを示し、業務がどれだけのデータ損失に耐えられるかで決まる。RTOと違いMTDの一部とはされない。",
+  "factEn": "RPO is the point in time before a disruption to which data can be recovered, reflecting tolerable data loss; unlike RTO it is not part of MTD.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F136",
+  "d": "D4",
+  "task": "4.13",
+  "topic": "代替サイトの3種類",
+  "fact": "コールドサイトは電源や空調などの基盤のみで機器がなく、ウォームサイトは一部の機器を備え、ホットサイトは必要な機器と要員を備える。費用はこの順に高くなる。",
+  "factEn": "A cold site has only basic infrastructure, a warm site is partially equipped, and a hot site has the necessary equipment and support personnel; cost increases in that order.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F137",
+  "d": "D4",
+  "task": "4.13",
+  "topic": "ミラーサイト",
+  "fact": "ミラーサイトは自動のリアルタイム情報ミラーリングを備える完全冗長の施設で、最も費用が高いがほぼ100%の可用性を確保する。",
+  "factEn": "A mirrored site is a fully redundant facility with real-time mirroring, the most expensive option with virtually 100 percent availability.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F138",
+  "d": "D4",
+  "task": "4.13",
+  "topic": "相互援助協定の注意",
+  "fact": "相互援助協定では、各拠点が自らの負荷に加えて相手を支えられる必要があり、復旧順序の共同の優先付けと相手拠点でのテストを行う。",
+  "factEn": "Under a reciprocal agreement each site must support the other on top of its own workload, with jointly prioritized recovery and testing at partner sites.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F139",
+  "d": "D4",
+  "task": "4.14",
+  "topic": "差分バックアップと復旧",
+  "fact": "差分バックアップは直近のフル以降の変更を保存し、復旧にはフルと最新の差分があればよいため増分より媒体が少なくて済むが、取得は増分より時間がかかる。",
+  "factEn": "A differential backup stores changes since the last full backup; restoring needs only the full and latest differential media, but it takes longer to take than incrementals.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F140",
+  "d": "D4",
+  "task": "4.14",
+  "topic": "オフサイト保管",
+  "fact": "バックアップしたデータはオフサイトに保管することが望ましく、保管施設は脅威となる要素から媒体を守るように設計される。",
+  "factEn": "It is good practice to store backed-up data offsite in facilities designed to protect media from threats.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F141",
+  "d": "D4",
+  "task": "4.14",
+  "topic": "バックアップの監査手続",
+  "fact": "バックアップがリスクに見合って定期的に実施されているかは、質問と方針・手続やシステムの緊急時対応計画の閲覧で確かめる。",
+  "factEn": "Whether backups are performed regularly according to risk is assessed through inquiry and inspection of policies, procedures and system contingency plans.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F142",
+  "d": "D4",
+  "task": "4.15",
+  "topic": "BCPの焦点",
+  "fact": "事業継続計画（BCP）は、中断の間と後に業務プロセスを維持することに焦点を当てる。BCP担当者は情報システムの所有者と調整し、期待とITの能力を一致させる。",
+  "factEn": "A BCP focuses on sustaining business processes during and after disruption, and the planner coordinates with system owners to match expectations with IT capabilities.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F143",
+  "d": "D4",
+  "task": "4.15",
+  "topic": "計画の見直し",
+  "fact": "緊急時対応計画は、定めた頻度か、計画の要素に重要な変更があったときに、正確性と網羅性を見直す。連絡先はより頻繁に確認する。",
+  "factEn": "Contingency plans are reviewed at a defined frequency or upon significant change, and contact lists need more frequent review.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F144",
+  "d": "D4",
+  "task": "4.15",
+  "topic": "訓練と定期テスト",
+  "fact": "利用者と要員は緊急時対応計画の役割を果たせるよう訓練し、計画は有効性と実行の準備状況を確かめるため定期的にテストする。",
+  "factEn": "Users and staff are trained for their contingency roles, and plans are periodically tested to determine effectiveness and readiness.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F145",
+  "d": "D4",
+  "task": "4.16",
+  "topic": "DRPの適用範囲",
+  "fact": "災害復旧計画（DRP）は、主要施設の利用が長期間できなくなる大規模で主に物理的な中断に適用し、代替サイトでシステムや施設の運用を回復させる。",
+  "factEn": "A disaster recovery plan applies to major, usually physical disruptions denying access to the primary facility for an extended period, restoring operability at an alternate site.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F146",
+  "d": "D4",
+  "task": "4.16",
+  "topic": "DRPとISCPの違い",
+  "fact": "情報システム緊急時対応計画（ISCP）は場所を問わずシステムを復旧する手順で、DRPは被災した場所から代替の場所へ運用を移す、主に拠点固有の計画である。",
+  "factEn": "An information system contingency plan recovers a system regardless of location, whereas a DRP is primarily site-specific, moving operations from a damaged site to an alternate one.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F147",
+  "d": "D4",
+  "task": "4.16",
+  "topic": "机上演習と機能演習",
+  "fact": "机上演習は議論中心で機器を動かさず、機能演習は模擬の運用環境で担当者が実際に役割を果たして準備状況を検証する。",
+  "factEn": "A tabletop exercise is discussion-based without deploying equipment; a functional exercise has personnel perform their duties in a simulated operational environment.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F148",
+  "d": "D4",
+  "task": "4.16",
+  "topic": "復旧の3段階",
+  "fact": "ISCPの復旧は3段階で実施し、最初の起動・通知段階では要員への通知、停止の評価、計画の発動を行う。",
+  "factEn": "ISCP recovery has three phases; the first, activation and notification, includes notifying recovery personnel, assessing the outage and activating the plan.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf"
+ },
+ {
+  "id": "F149",
+  "d": "D5",
+  "task": "5.1",
+  "topic": "CSFの6機能",
+  "fact": "NIST CSF 2.0の機能は、統治、識別、防御、検知、対応、復旧の6つである。",
+  "factEn": "The NIST CSF 2.0 functions are Govern, Identify, Protect, Detect, Respond and Recover.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+ },
+ {
+  "id": "F150",
+  "d": "D5",
+  "task": "5.1",
+  "topic": "IS監査の統制区分",
+  "fact": "FISCAMは、セキュリティ管理、アクセス統制、職務分掌、構成管理、緊急時対応計画などの区分でIS統制を整理する。",
+  "factEn": "FISCAM groups IS controls into categories including security management, access controls, segregation of duties, configuration management and contingency planning.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F151",
+  "d": "D5",
+  "task": "5.1",
+  "topic": "機密性・完全性・可用性",
+  "fact": "機密性は許可されたアクセスと開示の制限の維持、完全性は不適切な変更や破壊の防止、可用性は適時で信頼できるアクセスと利用の確保である。",
+  "factEn": "Confidentiality preserves authorized restrictions on access and disclosure, integrity guards against improper modification or destruction, and availability ensures timely and reliable access.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F152",
+  "d": "D5",
+  "task": "5.2",
+  "topic": "環境統制の例",
+  "fact": "煙感知器、火災報知器、消火器、無停電電源装置は、施設の損傷やサービスの中断を防ぎ、または軽減する環境統制の例である。",
+  "factEn": "Smoke detectors, fire alarms and extinguishers and uninterruptible power supplies are examples of environmental controls preventing or mitigating damage and interruption.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F153",
+  "d": "D5",
+  "task": "5.2",
+  "topic": "退職時の立会い",
+  "fact": "退職や異動の手続には、アカウントの無効化や削除を適時に行うことと、退職者を施設外へ付き添って退出させることが含まれる。",
+  "factEn": "Termination and transfer activities include promptly disabling or removing accounts and escorting terminated employees out of facilities.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F154",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "強制アクセス制御",
+  "fact": "強制アクセス制御（MAC）は、資格情報を検証する論理アクセス制御で、一般利用者やデータ所有者は制御や変更ができない。",
+  "factEn": "Mandatory access control filters validate access credentials, and normal users and data owners cannot control or modify them.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F155",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "二要素認証",
+  "fact": "二要素認証は、通常は知識、生体、所持の中から組み合わせた独立した2つの仕組みで本人確認する。",
+  "factEn": "Two-factor authentication verifies identity with two independent mechanisms, typically combining something you know, are or have.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F156",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "共有認証子",
+  "fact": "共有やグループの認証子は特別に承認した場合にだけ使い、構成員が変わったら認証子を変更して元の構成員のアクセスを残さない。",
+  "factEn": "Shared or group authenticators are used only in specially approved instances and changed when membership changes so former members keep no access.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F157",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "初期パスワードの交換",
+  "fact": "ベンダーが設定した初期パスワードは、ハードウェアやソフトウェアの導入時に交換し、監査人は監査ソフトウェアでパスワードファイルを検査して確かめる。",
+  "factEn": "Vendor-supplied default passwords are replaced at installation, and the auditor can inspect password files with audit software to check.",
+  "src": "https://www.gao.gov/assets/gao-24-107026.pdf"
+ },
+ {
+  "id": "F158",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "職務分掌の伝統的な分離",
+  "fact": "職務分掌の伝統的なモデルは、承認、資産の保管、記録、検証の職務を分離する。",
+  "factEn": "The traditional segregation of duties model separates authorization, custody, recording and verification.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-3/implementing-segregation-of-duties-a-practical-experience-based-on-best-practices"
+ },
+ {
+  "id": "F159",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "補完統制",
+  "fact": "職務を適切に分離できない場合は、独立した承認や検証などの補完統制を置き、残るリスクを管理する。",
+  "factEn": "When duties cannot be properly separated, compensating controls such as independent authorization and verification manage the remaining risk.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-3/implementing-segregation-of-duties-a-practical-experience-based-on-best-practices"
+ },
+ {
+  "id": "F160",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "アカウント作成時の競合",
+  "fact": "職務の競合は、アカウントの作成や変更で1人に競合する役割が割り当てられて生じることが多く、ID管理ツールで検出できる。",
+  "factEn": "Conflicts often arise when conflicting roles are assigned to one person during account creation or modification, which identity management tools can detect.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2016/volume-3/implementing-segregation-of-duties-a-practical-experience-based-on-best-practices"
+ },
+ {
+  "id": "F161",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "AAL2の要件",
+  "fact": "SP 800-63B（2017年版）のAAL2では、安全な認証プロトコルで2つの異なる認証要素の所持と管理を証明する必要がある。",
+  "factEn": "SP 800-63B (2017 edition) AAL2 requires proof of possession and control of two different authentication factors through secure protocols.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf"
+ },
+ {
+  "id": "F162",
+  "d": "D5",
+  "task": "5.3",
+  "topic": "パスワードの定期変更",
+  "fact": "SP 800-63B（2017年版）は、恣意的な定期変更を求めるべきでないとする一方、認証情報が侵害された証拠があれば変更を強制することを求める。",
+  "factEn": "SP 800-63B (2017 edition) says verifiers should not require arbitrary periodic password changes but shall force a change on evidence of compromise.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b.pdf"
+ },
+ {
+  "id": "F163",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "ゼロトラストの通信",
+  "fact": "ゼロトラストでは、ネットワーク上の場所だけでは信頼せず、場所にかかわらずすべての通信を保護する。",
+  "factEn": "In zero trust, network location alone does not imply trust and all communication is secured regardless of location.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf"
+ },
+ {
+  "id": "F164",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "セッションごとの認可",
+  "fact": "ゼロトラストでは、リソースへのアクセスはセッションごとに、タスクに必要な最小権限で許可し、あるリソースの認証は別のリソースへのアクセスを自動的に認めない。",
+  "factEn": "In zero trust, access is granted per session with least privilege, and authorization to one resource does not automatically grant access to another.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf"
+ },
+ {
+  "id": "F165",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "既定拒否",
+  "fact": "ファイアウォールは、明示的に禁止していない通信をすべて許可するより、既定で拒否するほうが安全である。",
+  "factEn": "A firewall policy of deny by default is more secure than permitting all traffic not explicitly forbidden.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf"
+ },
+ {
+  "id": "F166",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "ステートフルインスペクション",
+  "fact": "ステートフルインスペクションは、接続の状態を状態表で追跡し、想定される状態から外れるパケットを遮断する点がパケットフィルタより優れる。",
+  "factEn": "Stateful inspection tracks connections in a state table and blocks packets deviating from the expected state, improving on packet filtering.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf"
+ },
+ {
+  "id": "F167",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "アプリケーションプロキシ",
+  "fact": "アプリケーションプロキシゲートウェイは2つのホストの仲介となり直接接続を許さず、接続ごとに2つの別々の接続ができる。",
+  "factEn": "An application-proxy gateway mediates between hosts and never allows a direct connection, creating two separate connections per session.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf"
+ },
+ {
+  "id": "F168",
+  "d": "D5",
+  "task": "5.4",
+  "topic": "ルールセットの変更管理",
+  "fact": "ファイアウォールのルールセットは変更管理の対象とし、方針への準拠を確かめるため定期的にレビューやテストを行う。",
+  "factEn": "Firewall rulesets are subject to change management and periodically reviewed or tested for continued compliance with policy.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf"
+ },
+ {
+  "id": "F169",
+  "d": "D5",
+  "task": "5.5",
+  "topic": "データの3状態",
+  "fact": "情報漏えい防止（DLP）は、保存中、移動中、使用中の3つの状態のデータを保護する。",
+  "factEn": "Data loss prevention protects data in three states: at rest, in motion and in use.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2018/volume-1/data-loss-preventionnext-steps"
+ },
+ {
+  "id": "F170",
+  "d": "D5",
+  "task": "5.5",
+  "topic": "DLPの導入の前提",
+  "fact": "DLPの計画では、経営者と関係部門の支持を得て、機微データとその重大度を定義し、ギャップとリスクを分析する。",
+  "factEn": "DLP planning secures management and stakeholder approval, defines sensitive data and severity levels, and performs gap and risk analysis.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2018/volume-1/data-loss-preventionnext-steps"
+ },
+ {
+  "id": "F171",
+  "d": "D5",
+  "task": "5.5",
+  "topic": "データ共有の最小権限",
+  "fact": "最小権限を適用せずにデータ共有を作ると誰でもアクセスして悪用できるため、すべての共有に最小権限を適用する。",
+  "factEn": "Data shares created without least privilege let anyone access and misuse data, so least privilege should be applied to every share.",
+  "src": "https://www.isaca.org/resources/isaca-journal/issues/2018/volume-1/data-loss-preventionnext-steps"
+ },
+ {
+  "id": "F172",
+  "d": "D5",
+  "task": "5.6",
+  "topic": "対称鍵暗号",
+  "fact": "対称鍵アルゴリズムは、暗号化と復号のように処理とその逆に同じ鍵を使う。",
+  "factEn": "Symmetric-key algorithms use the same key for an operation and its inverse, such as encryption and decryption.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
+ },
+ {
+  "id": "F173",
+  "d": "D5",
+  "task": "5.6",
+  "topic": "暗号期間",
+  "fact": "暗号期間は特定の鍵の使用が許される期間で、適切に定めると鍵が漏れた場合の影響や暗号解読に使える情報量を限定できる。",
+  "factEn": "A cryptoperiod is the time span a key is authorized for use; a suitable one limits exposure from compromise and the information available for cryptanalysis.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
+ },
+ {
+  "id": "F174",
+  "d": "D5",
+  "task": "5.6",
+  "topic": "トンネリング",
+  "fact": "トンネリングは、あるネットワークプロトコルを別のプロトコル内にカプセル化することで、互換性のないシステムの接続や暗号化の追加によく使う。",
+  "factEn": "Tunneling encapsulates one network protocol within another, often to connect incompatible systems or add encryption.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F175",
+  "d": "D5",
+  "task": "5.7",
+  "topic": "署名秘密鍵の扱い",
+  "fact": "SP 800-57では、署名に使う秘密鍵はバックアップやアーカイブをせず、失われたり改変されたりしたら新しい鍵に置き換え、暗号期間の終了時に破棄する。",
+  "factEn": "Per SP 800-57, a private signature key is not backed up or archived, is replaced if lost or modified, and is destroyed at the end of its cryptoperiod.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
+ },
+ {
+  "id": "F176",
+  "d": "D5",
+  "task": "5.7",
+  "topic": "否認防止",
+  "fact": "否認防止は、デジタル署名を使い、メッセージが特定の主体によって署名されたかを第三者が判断できるようにするサービスである。",
+  "factEn": "Non-repudiation uses a digital signature to support a third party's determination of whether a message was signed by a given entity.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
+ },
+ {
+  "id": "F177",
+  "d": "D5",
+  "task": "5.7",
+  "topic": "認証局と失効リスト",
+  "fact": "認証局（CA）は主体を登録して認証用の証明書を発行する信頼できる第三者で、失効リスト（CRL）は無効な証明書の一覧であり、更新間隔の間はリスクがある。",
+  "factEn": "A certificate authority is a trusted third party issuing certificates; a certificate revocation list lists invalid certificates, and the gap between updates creates verification risk.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F178",
+  "d": "D5",
+  "task": "5.8",
+  "topic": "サービスモデルと管理範囲",
+  "fact": "IaaSでは利用者は基盤を管理しないが、OS、ストレージ、配置したアプリケーションを管理する。SaaSではネットワーク、サーバー、OS、ストレージを管理しない。",
+  "factEn": "In IaaS the consumer controls operating systems, storage and deployed applications but not the underlying infrastructure; in SaaS the consumer does not manage network, servers, operating systems or storage.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+ },
+ {
+  "id": "F179",
+  "d": "D5",
+  "task": "5.8",
+  "topic": "配置モデル",
+  "fact": "プライベートクラウドは単一組織の専用で、組織や第三者が所有・運用し、構内にも構外にも存在しうる。コミュニティクラウドは共通の関心を持つ組織群の専用である。",
+  "factEn": "A private cloud is for exclusive use by one organization, possibly operated by a third party on or off premises; a community cloud serves organizations with shared concerns.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+ },
+ {
+  "id": "F180",
+  "d": "D5",
+  "task": "5.9",
+  "topic": "脱獄・root化",
+  "fact": "ジェイルブレイクやroot化は組み込みのセキュリティ制限を回避する。組織は、適切に保護し継続監視していないモバイル機器はすべて信頼できないと想定するべきである。",
+  "factEn": "Jailbreaking or rooting bypasses built-in security restrictions, and organizations should assume all mobile devices are untrusted unless properly secured and continuously monitored.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf"
+ },
+ {
+  "id": "F181",
+  "d": "D5",
+  "task": "5.9",
+  "topic": "MDMとMAM",
+  "fact": "モバイルアプリ管理（MAM）は端末上の個々のアプリを細かく制御し、MDMと違って端末を企業の管理に登録する必要がない。",
+  "factEn": "Mobile application management gives fine-grained control over apps and, unlike MDM, does not require the device to be enrolled under enterprise management.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf"
+ },
+ {
+  "id": "F182",
+  "d": "D5",
+  "task": "5.9",
+  "topic": "脅威モデリング",
+  "fact": "モバイル機器の導入の前に、資源、脅威、脆弱性、統制を特定し、攻撃の可能性と影響を定量化して、統制の改善点を判断する脅威モデルを作る。",
+  "factEn": "Before deploying mobile solutions, organizations develop threat models identifying resources, threats, vulnerabilities and controls and quantifying likelihood and impact.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf"
+ },
+ {
+  "id": "F183",
+  "d": "D5",
+  "task": "5.10",
+  "topic": "学習プログラムの目的",
+  "fact": "NIST SP 800-50 Rev.1は、意識向上と教育のプログラムはリスクマネジメントの一部として行動の変化を促し、セキュリティとプライバシーの文化を育てるべきとする。",
+  "factEn": "NIST SP 800-50 Rev.1 says awareness and training programs should encourage behavior change as part of risk management and build a security and privacy culture.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-50r1.pdf"
+ },
+ {
+  "id": "F184",
+  "d": "D5",
+  "task": "5.10",
+  "topic": "役割に応じた訓練と測定",
+  "fact": "学習プログラムは意識向上と役割別訓練などを組み合わせ、指標と評価方法で継続的に改善・更新する。",
+  "factEn": "A learning program combines awareness and role-based training and uses metrics and evaluation to improve and update regularly.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-50r1.pdf"
+ },
+ {
+  "id": "F185",
+  "d": "D5",
+  "task": "5.11",
+  "topic": "ゼロデイ攻撃",
+  "fact": "組織が知らない脆弱性が悪用されることをゼロデイ攻撃といい、脆弱性が公知になると攻撃コードが開発されやすくリスクが通常高まる。",
+  "factEn": "Exploitation of previously unknown vulnerabilities is a zero-day attack; once a vulnerability is public, risk usually increases as exploits are more likely to be developed.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf"
+ },
+ {
+  "id": "F186",
+  "d": "D5",
+  "task": "5.11",
+  "topic": "回避技法",
+  "fact": "回避（evasion）は、悪意ある活動の効果を変えずに形式やタイミングを変えて検知を逃れようとする技法で、文字の符号化などがある。",
+  "factEn": "Evasion modifies the format or timing of malicious activity so it looks different with the same effect, for example by encoding characters.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf"
+ },
+ {
+  "id": "F187",
+  "d": "D5",
+  "task": "5.12",
+  "topic": "調査・面接・テスト",
+  "fact": "検査は対象を確認して証拠を得ること、面接は個人や集団との対話、テストは指定条件で対象を動作させ実際と期待の挙動を比較することである。",
+  "factEn": "Examination reviews assessment objects to obtain evidence, interviewing is discussion with people, and testing exercises objects under specified conditions to compare actual and expected behavior.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf"
+ },
+ {
+  "id": "F188",
+  "d": "D5",
+  "task": "5.12",
+  "topic": "脆弱性スキャン",
+  "fact": "脆弱性スキャンは、古いソフトウェア版、欠けたパッチ、誤設定の特定や、セキュリティ方針への準拠と逸脱の確認に役立つ。",
+  "factEn": "Vulnerability scanning helps identify outdated versions, missing patches and misconfigurations and validate compliance with security policy.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf"
+ },
+ {
+  "id": "F189",
+  "d": "D5",
+  "task": "5.12",
+  "topic": "公然型と秘匿型",
+  "fact": "公然型テストは費用とリスクが小さくよく使われるが、秘匿型テストは管理者が警戒を高めていないため、日常のセキュリティをよりよく示す。",
+  "factEn": "Overt testing is cheaper, less risky and more common, but covert testing better indicates everyday security because administrators are not on heightened alert.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf"
+ },
+ {
+  "id": "F190",
+  "d": "D5",
+  "task": "5.12",
+  "topic": "外部テストと内部テストの順序",
+  "fact": "内部と外部の両方を行う場合、同じ評価者が内部情報を先に得ないように、通常は外部テストを先に実施する。",
+  "factEn": "If both are performed, external testing usually takes place first so the same assessors do not acquire insider information beforehand.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf"
+ },
+ {
+  "id": "F191",
+  "d": "D5",
+  "task": "5.12",
+  "topic": "ペネトレーションテスト",
+  "fact": "ペネトレーションテストは、実際の攻撃者の行動を模した、セキュリティ防御の実地テストである。",
+  "factEn": "Penetration testing is a live test of security defenses that mimics the actions of real attackers.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F192",
+  "d": "D5",
+  "task": "5.13",
+  "topic": "誤検知と見逃し",
+  "fact": "誤検知と見逃しは完全にはなくせず、一方を減らすと通常は他方が増える。多くの組織は見逃しを減らすために誤検知の増加を受け入れ、調整で精度を改善する。",
+  "factEn": "False positives and false negatives cannot both be eliminated and reducing one usually increases the other; many organizations accept more false positives to reduce false negatives and improve accuracy by tuning.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf"
+ },
+ {
+  "id": "F193",
+  "d": "D5",
+  "task": "5.13",
+  "topic": "異常検知とシグネチャ",
+  "fact": "異常検知は、一定期間の監視で作った正常な活動のプロファイルと観測事象を比べ、大きな逸脱を見つける。",
+  "factEn": "Anomaly-based detection compares observed events against profiles of normal activity built over time to identify significant deviations.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf"
+ },
+ {
+  "id": "F194",
+  "d": "D5",
+  "task": "5.13",
+  "topic": "IPSとIDS",
+  "fact": "侵入防止システム（IPS）は侵入検知システムの機能に加えてインシデントを止めようとすることができ、インライン配置のセンサーは通信を遮断できる。",
+  "factEn": "An intrusion prevention system has all IDS capabilities and can also attempt to stop incidents, and inline sensors can block network traffic.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf"
+ },
+ {
+  "id": "F195",
+  "d": "D5",
+  "task": "5.14",
+  "topic": "教訓の活用",
+  "fact": "インシデント対応活動と根本原因分析から得た教訓は、分析して優先付けし、サイバーセキュリティリスクマネジメントとガバナンスの改善に反映する。",
+  "factEn": "Lessons learned from incident response and root cause analysis are analyzed, prioritized and used to improve cybersecurity risk management and governance.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F196",
+  "d": "D5",
+  "task": "5.14",
+  "topic": "対応計画の整備",
+  "fact": "インシデント対応計画などは、策定、伝達、維持、改善し、手順は定期的に演習して正確さを確かめる。",
+  "factEn": "Incident response plans are established, communicated, maintained and improved, and procedures are exercised periodically to verify accuracy.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+ },
+ {
+  "id": "F197",
+  "d": "D5",
+  "task": "5.15",
+  "topic": "フォレンジックの4段階",
+  "fact": "デジタルフォレンジックは、収集、検査、分析、報告の段階で進め、収集ではデータの完全性を保つ手順に従う。",
+  "factEn": "Digital forensics proceeds through collection, examination, analysis and reporting, preserving data integrity during collection.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf"
+ },
+ {
+  "id": "F198",
+  "d": "D5",
+  "task": "5.15",
+  "topic": "証拠保全の連鎖",
+  "fact": "証拠保全の連鎖（chain of custody）は、収集から提示までの証拠の取扱いを文書化し、改ざんされず常に厳格に管理されたことを示す。",
+  "factEn": "Chain of custody documents evidence handling from collection to presentation, showing it was not tampered with and was always under strict control.",
+  "src": "https://www.isaca.org/resources/glossary"
+ },
+ {
+  "id": "F199",
+  "d": "D5",
+  "task": "5.15",
+  "topic": "ライトブロッカーとハッシュ",
+  "fact": "媒体の複製ではライトブロッカーで書込みを防ぎ、原本と写しのメッセージダイジェストを計算して比較し、同一性を確かめる。",
+  "factEn": "When imaging media, a write-blocker prevents writing, and message digests of original and copy are compared to verify they match.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf"
+ },
+ {
+  "id": "F200",
+  "d": "D5",
+  "task": "5.15",
+  "topic": "ビットストリームイメージ",
+  "fact": "ビットストリームイメージは空き領域やスラック領域を含む原本の逐ビットの複製で、訴追や懲戒に使う可能性がある場合に取得し、以後の分析は写しで行う。",
+  "factEn": "A bit stream image is a bit-for-bit copy including free and slack space, taken when evidence may be needed for prosecution or discipline, with analysis performed on copies.",
+  "src": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf"
+ }
+]

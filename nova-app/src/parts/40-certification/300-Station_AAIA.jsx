@@ -5,11 +5,13 @@ const Station_AAIA = makeSecGovStation({
   EXAM_PLAN: { D1:16, D2:22, D3:10 }, // 模擬試験1セットの分野別の問題数（5セットが重ならないよう、難問プールは各分野この5倍以上）
   C: { primary:"#455A64", deep:"#2E3B42", light:"#ECF0F2", mid:"#B7C4CB", ink:"#1A2226", ok:"#1F8A70", ng:"#C0392B", accent:"#607D8B" },
   PASS: 70, STORE_KEY: "aaia_hub_study_v1",
-  noteJa: "AAIA（ISACA・Advanced in AI Audit）の非公式学習補助です。ISACAとの提携・公式認定ではありません。最新の試験要項（Exam Content Outline）は公式で確認してください。",
-  noteEn: "Unofficial study aid for AAIA (ISACA Advanced in AI Audit). Not affiliated with or endorsed by ISACA. Verify the current Exam Content Outline officially.",
+  // 記述式・シナリオ・本試験形式ケース・展開ツリー（日英）は AAIA_EXTRA（data/abitus/build_extra.py が生成）
+  WRITTEN: AAIA_EXTRA.WRITTEN, SCEN: AAIA_EXTRA.SCEN, CASES: AAIA_EXTRA.CASES, TREES: AAIA_EXTRA.TREES,
+  noteJa: "AAIA（ISACA・Advanced in AI Audit）の非公式学習補助です。ISACAとの提携・公式認定ではありません。最新の試験要項（Exam Content Outline）は公式で確認してください。記述式・シナリオ・本試験形式ケースは理解を深める練習用です（本番は選択式のみ）。",
+  noteEn: "Unofficial study aid for AAIA (ISACA Advanced in AI Audit). Not affiliated with or endorsed by ISACA. Verify the current Exam Content Outline officially. Written items, scenarios and exam-style cases are practice for understanding (the real exam is multiple choice only).",
   T: {
-    ja: { appTitle:"AAIA", appSub:"AI監査・ISACA", tabHome:"進捗", tabQuiz:"クイズ", tabExam:"模擬試験", tabReview:"復習", tabDiagram:"図解", tabCompare:"比較表", tabConfuse:"混同", tabGlossary:"用語集", loading:"読み込み中..." },
-    en: { appTitle:"AAIA", appSub:"Advanced in AI Audit · ISACA", tabHome:"Progress", tabQuiz:"Quiz", tabExam:"Mock exam", tabReview:"Review", tabDiagram:"Diagrams", tabCompare:"Compare", tabConfuse:"Confusables", tabGlossary:"Glossary", loading:"Loading..." },
+    ja: { appTitle:"AAIA", appSub:"AI監査・ISACA", tabHome:"進捗", tabQuiz:"クイズ", tabExam:"模擬試験", tabCases:"本試験形式ケース", tabReview:"復習", tabDiagram:"図解", tabCompare:"比較表", tabConfuse:"混同", tabGlossary:"用語集", loading:"読み込み中..." },
+    en: { appTitle:"AAIA", appSub:"Advanced in AI Audit · ISACA", tabHome:"Progress", tabQuiz:"Quiz", tabExam:"Mock exam", tabCases:"Exam-style cases", tabReview:"Review", tabDiagram:"Diagrams", tabCompare:"Compare", tabConfuse:"Confusables", tabGlossary:"Glossary", loading:"Loading..." },
   },
   DOMAINS: [
     { id:"D1", name:"AIガバナンスとリスク", nameEn:"AI governance & risk", pct:33, range:"約33%", hue:"#2E3B42" },

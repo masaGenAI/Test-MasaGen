@@ -3,8 +3,12 @@
 // ===== セキュリティ・ガバナンス資格の共通ステーション生成ファクトリ =====
 // データ（C/DOMAINS/T/BANK/CONFUSE/COMPARE/GLOSSARY/DIAGRAMS）を渡すと、AIGP/ISO42001と同一体裁の
 // 自己完結ステーション（進捗・クイズ〈前後/カウンタ/チェック〉・模試・復習・図解・比較・混同・用語集）を返す。
+// 2026-12-22 追加（Abitus の CIA・CISA・AAIA）：WRITTEN（記述式）・SCEN（シナリオ）を渡すとクイズに「記述式」が、
+// CASES（本試験形式ケース。値は {ja, en}）を渡すと「本試験形式ケース」タブが、TREES（展開ツリー）を渡すと図解に木が加わる。
+// どれも日英両対応。渡さないキット（AIGP など）は今までどおり。
 function makeSecGovStation(cfg){
   const { C, DOMAINS, PASS, STORE_KEY, T, BANK, CONFUSE, COMPARE, GLOSSARY, DIAGRAMS, FIGS, HARD } = cfg;
+  const WRITTEN = cfg.WRITTEN || [], SCEN = cfg.SCEN || [], CASES = cfg.CASES || [], TREES = cfg.TREES || [];
   try { SECGOV_REG.push({ code: T.ja.appTitle, hue: C.primary, bank: BANK }); } catch (e) {}
   const DOM_HUE = Object.fromEntries(DOMAINS.map(d=>[d.id,d.hue]));
   const G = "#5c6975";
@@ -85,7 +89,7 @@ function makeSecGovStation(cfg){
     );
   }
 
-  function Quiz({ onAnswer, onWrong, lang }) {
+  function QuizMC({ onAnswer, onWrong, lang }) {
     const en = lang === "en";
     const [filter, setFilter] = useState("ALL");
     const [orderMode, setOrderMode] = useState("seq");
@@ -146,6 +150,183 @@ function makeSecGovStation(cfg){
             <button onClick={goNext} style={{ padding:"10px 30px", borderRadius:9, fontSize:13.5, fontWeight:600, border:`1.5px solid ${C.primary}`, background:"#fff", color:nvInk(C.primary, "#ffffff"), cursor:"pointer" }}>{en?"Next →":"次の問題 →"}</button>
           </div>
         </div>
+      </div>
+    );
+  }
+
+  const chipS = (on) => ({ padding:"6px 13px", borderRadius:18, fontSize:12.5, cursor:"pointer", border:`1.5px solid ${on?C.primary:C.mid}`, background:on?C.primary:"#fff", color:on?nvInk("#ffffff", C.primary):nvInk(C.ink, "#ffffff"), fontWeight:600, fontFamily:"inherit" });
+  function Quiz(props) {
+    const en = props.lang === "en";
+    const [mode, setMode] = useState("mc");
+    if (!WRITTEN.length && !SCEN.length) return <QuizMC {...props} />;
+    return (
+      <div>
+        <div style={{ display:"inline-flex", background:C.light, borderRadius:18, padding:3, marginBottom:12 }}>
+          {[["mc", (en?"Multiple choice ":"選択式 ") + BANK.length + (en?"":"問")], ["written", en ? `Written ${WRITTEN.length} + scenarios ${SCEN.length}` : `記述式 ${WRITTEN.length}問＋シナリオ ${SCEN.length}問`]].map(([k,label])=>(
+            <button key={k} onClick={()=>setMode(k)} style={{ border:"none", cursor:"pointer", borderRadius:15, padding:"6px 14px", fontSize:12.5, fontWeight:700, background:mode===k?"#fff":"transparent", color:mode===k?nvInk(C.deep, "#ffffff"):nvInk(G, C.light), boxShadow:mode===k?"0 1px 3px rgba(0,0,0,.12)":"none" }}>{label}</button>
+          ))}
+        </div>
+        {mode==="mc" ? <QuizMC {...props} /> : <Written lang={props.lang} />}
+      </div>
+    );
+  }
+  // 記述式とシナリオ。本番の試験は選択式だけなので、理解を深める練習として出す（答えを考えてから開く）
+  function Written({ lang }) {
+    const en = lang === "en";
+    const done = useDoneSet(STORE_KEY + ":written");
+    const [dom, setDom] = useState(DOMAINS[0].id);
+    const [open, setOpen] = useState({});
+    const [hideDone, setHideDone] = useState(false);
+    const [all, setAll] = useState(false);
+    const isScen = dom === "SC";
+    const src = isScen ? SCEN.map(r=>({ ...r, key:"S:"+r.k })) : WRITTEN.filter(r=>r.d===dom).map(r=>({ ...r, key:r.d+":"+r.k }));
+    const list = src.filter(x=>!hideDone || !done.has(x.key));
+    const doneN = src.filter(x=>done.has(x.key)).length;
+    const L = (x, k) => (en ? (x[k+"En"] || x[k]) : x[k]);
+    const dn = (DOMAINS.find(d=>d.id===dom)||{});
+    return (
+      <div>
+        <div style={{ fontSize:12, color:G, lineHeight:1.7, marginBottom:10 }}>{en ? "The real exam is multiple choice only. These written and scenario items are practice for understanding: think of your answer first, then open it." : "本番の試験は選択式だけ。記述式とシナリオは理解を深める練習用。答えを考えてから開く。"}</div>
+        <div style={{ display:"flex", flexWrap:"wrap", gap:6, marginBottom:10 }}>
+          {DOMAINS.map(d=><button key={d.id} onClick={()=>setDom(d.id)} style={chipS(dom===d.id)}>{d.id}</button>)}
+          {SCEN.length ? <button onClick={()=>setDom("SC")} style={chipS(isScen)}>{en?"Scenarios":"シナリオ"}</button> : null}
+        </div>
+        <div style={{ fontWeight:800, color:C.deep, margin:"4px 0 6px" }}>{isScen ? (en ? `Scenarios (S1–S${SCEN.length})` : `シナリオ問題（S1〜S${SCEN.length}）`) : `${dom} ${en?dn.nameEn:dn.name}`}</div>
+        <div style={{ display:"flex", gap:12, alignItems:"center", flexWrap:"wrap", fontSize:12.5, marginBottom:10, color:C.ink }}>
+          <span>{en?"Memorised":"覚えた"} {doneN} / {src.length}</span>
+          <label style={{ cursor:"pointer" }}><input type="checkbox" checked={hideDone} onChange={e=>setHideDone(e.target.checked)} /> {en?"Hide memorised":"覚えた問題を隠す"}</label>
+          <label style={{ cursor:"pointer" }}><input type="checkbox" checked={all} onChange={e=>setAll(e.target.checked)} /> {en?"Show all answers":"答えをすべて表示"}</label>
+        </div>
+        {list.map(x=>{ const shown = all || open[x.key]; return (
+          <div key={x.key} style={{ background:"#fff", border:`1px solid ${C.mid}`, borderRadius:10, padding:12, marginBottom:10 }}>
+            <div style={{ fontWeight:700, fontSize:14, lineHeight:1.6, color:C.ink }}>{isScen ? x.k : x.k}. {L(x,"q")}</div>
+            {shown ? (
+              <div style={{ marginTop:8, borderTop:`1px dashed ${C.mid}`, paddingTop:8 }}>
+                <div style={{ fontWeight:700, color:C.deep, fontSize:13.5, lineHeight:1.6 }}>{L(x,"a")}</div>
+                <div style={{ fontSize:13, lineHeight:1.7, marginTop:4, color:C.ink }}>{L(x,"e")}</div>
+              </div>
+            ) : null}
+            <div style={{ display:"flex", gap:8, marginTop:8 }}>
+              {!all && <button onClick={()=>setOpen(o=>({ ...o, [x.key]: !o[x.key] }))} style={chipS(false)}>{shown ? (en?"Hide answer":"答えを隠す") : (en?"Show answer":"答えを見る")}</button>}
+              <button onClick={()=>done.toggle(x.key)} style={chipS(done.has(x.key))}>{done.has(x.key) ? (en?"✓ Memorised":"✓ 覚えた") : (en?"Memorised":"覚えた")}</button>
+            </div>
+          </div>); })}
+        {list.length===0 && <div style={{ textAlign:"center", color:G, padding:20 }}>{en?"All memorised in this section.":"このセクションはすべて覚えた。"}</div>}
+      </div>
+    );
+  }
+  // 本試験形式ケース（資料表つき・4択・全選択肢に根拠解説）。値は {ja, en}
+  function Cases({ lang, backRef }) {
+    const en = lang === "en";
+    const g = (o) => (o == null ? o : (typeof o === "object" && !Array.isArray(o) && ("ja" in o || "en" in o)) ? (en ? (o.en != null ? o.en : o.ja) : o.ja) : o);
+    const caseDone = useDoneSet("case:" + STORE_KEY);
+    const [pick, setPick] = useState(CASES.length === 1 ? 0 : null);
+    const [qi, setQi] = useState(0);
+    const [answers, setAnswers] = useState({});
+    const [finished, setFinished] = useState(false);
+    useEffect(()=>{ if(!backRef) return; backRef.current = ()=>{ if(pick!==null && CASES.length>1){ setPick(null); setQi(0); setAnswers({}); setFinished(false); return true; } return false; }; return ()=>{ if(backRef) backRef.current=null; }; }, [pick, backRef]);
+    const th = { textAlign:"left", padding:"7px 9px", background:C.light, color:C.deep, fontSize:11.5, fontWeight:700, borderBottom:`1px solid ${C.mid}`, whiteSpace:"nowrap" };
+    const td = { padding:"7px 9px", fontSize:12, borderBottom:`1px solid ${C.mid}`, verticalAlign:"top", lineHeight:1.45, color:C.ink };
+    const open1 = (i)=>{ setPick(i); setQi(0); setAnswers({}); setFinished(false); };
+    if (pick === null) return (
+      <div>
+        <div style={{ fontSize:15, fontWeight:800, color:C.deep, marginBottom:4 }}>{en?"Exam-style cases":"本試験形式ケース"}</div>
+        <div style={{ fontSize:12, color:G, marginBottom:12 }}>{en?"Case text with data tables, four close options, and a rationale for every option. Practice for applying the knowledge.":"資料表つきの本文・僅差の4択・全選択肢の根拠解説。知識を当てはめる練習。"}</div>
+        {CASES.map((c,i)=>(
+          <button key={i} onClick={()=>open1(i)} style={{ width:"100%", textAlign:"left", padding:"14px 15px", marginBottom:10, borderRadius:11, border:`1.5px solid ${C.primary}`, background:"#fff", cursor:"pointer", display:"flex", justifyContent:"space-between", alignItems:"center", fontFamily:"inherit" }}>
+            <span style={{ fontWeight:700, fontSize:13.5, color:C.deep, lineHeight:1.45, paddingRight:10 }}><DoneCheck on={caseDone.has(i)} onToggle={(e)=>caseDone.toggle(i, e)} />{g(c.title)}</span>
+            <span style={{ fontSize:11.5, color:G, whiteSpace:"nowrap" }}>{c.questions.length}{en?" Q":"問"}</span>
+          </button>
+        ))}
+      </div>
+    );
+    const data = CASES[pick], qs = data.questions, Q = qs[qi];
+    const sel = answers[qi] != null ? answers[qi] : null;
+    let correct = 0; qs.forEach((q,k)=>{ const a=answers[k]; if(a!=null && q.options[a] && q.options[a].ok) correct++; });
+    const rate = qs.length ? Math.round((correct/qs.length)*100) : 0;
+    const nav = (label, fn, on, pri) => <button onClick={on?fn:undefined} disabled={!on} style={{ flex:1, padding:"11px 12px", borderRadius:9, fontSize:13.5, fontWeight:700, cursor:on?"pointer":"default", border:pri?"none":`1.5px solid ${on?C.primary:C.mid}`, background:pri?(on?C.primary:C.mid):"#fff", color:pri?nvInk("#ffffff", C.primary):(on?nvInk(C.primary, "#ffffff"):"#b9c4d6"), fontFamily:"inherit" }}>{label}</button>;
+    return (
+      <div>
+        <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
+          <button onClick={()=>{ if(CASES.length>1){ setPick(null); } }} style={{ border:"none", background:"none", color:nvInk(C.primary, "#FBFCFE"), cursor:"pointer", fontWeight:700, fontSize:12.5, padding:0, fontFamily:"inherit" }}>{CASES.length>1 ? (en?"← Case list":"← ケース一覧") : ""}</button>
+          {!finished && <span style={{ fontSize:12, color:G }}>{en?`Q ${qi+1} / ${qs.length}`:`問 ${qi+1} / ${qs.length}`}</span>}
+        </div>
+        <div style={{ background:"#fff", border:`1px solid ${C.mid}`, borderRadius:12, padding:16, marginBottom:12 }}>
+          <div style={{ fontSize:15, fontWeight:800, color:C.deep, marginBottom:10 }}>{g(data.title)}</div>
+          <div style={{ fontSize:11, fontWeight:700, color:nvInk(C.primary, "#ffffff"), marginBottom:6 }}>{en?"Case (materials)":"ケース本文（資料）"}</div>
+          {(g(data.body)||[]).map((p,i)=><div key={i} style={{ fontSize:13, lineHeight:1.7, marginBottom:8, color:C.ink }}>{p}</div>)}
+          {(data.tables||[]).map((tb,ti)=>(
+            <div key={ti} style={{ marginTop:12 }}>
+              <div style={{ fontSize:12.5, fontWeight:700, color:C.deep, marginBottom:5 }}>{g(tb.title)}</div>
+              <div style={{ overflowX:"auto", border:`1px solid ${C.mid}`, borderRadius:8 }}>
+                <table style={{ borderCollapse:"collapse", width:"100%", minWidth:320 }}>
+                  <thead><tr>{(g(tb.headers)||[]).map((h,hi)=><th key={hi} style={th}>{h}</th>)}</tr></thead>
+                  <tbody>{(g(tb.rows)||[]).map((r,ri)=><tr key={ri}>{r.map((cell,ci)=><td key={ci} style={td}>{cell}</td>)}</tr>)}</tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+        </div>
+        {finished ? (
+          <div style={{ background:"#fff", border:`1px solid ${C.mid}`, borderRadius:12, padding:16, textAlign:"center" }}>
+            <div style={{ fontSize:13, color:G, fontWeight:600, marginBottom:6 }}>{en?"Case complete":"ケース完了"}</div>
+            <div style={{ fontSize:32, fontWeight:800, color: rate>=PASS ? C.ok : C.ng }}>{rate}%</div>
+            <div style={{ fontSize:12.5, color:G, marginTop:2 }}>{en?`${correct} / ${qs.length} correct`:`正解 ${correct} / ${qs.length} 問`}</div>
+            <div style={{ display:"flex", gap:8, marginTop:14 }}>
+              {nav(en?"Review answers":"解答を見直す", ()=>{ setFinished(false); setQi(0); }, true, false)}
+              {nav(en?"Retry":"もう一度", ()=>{ setQi(0); setAnswers({}); setFinished(false); }, true, true)}
+            </div>
+          </div>
+        ) : (
+          <div style={{ background:"#fff", border:`1px solid ${C.mid}`, borderRadius:12, padding:16 }}>
+            <div style={{ fontSize:14.5, fontWeight:700, marginBottom:12, color:C.deep }}>{en?`Q${Q.n}. `:`問${Q.n}. `}{g(Q.q)}</div>
+            {Q.options.map((opt,i)=>{ let bg="#fff", bd=C.mid, col=C.ink; if(sel!==null){ if(opt.ok){ bg="#E6F4EC"; bd=C.ok; col=C.ok; } else if(i===sel){ bg="#FBEAE8"; bd=C.ng; col=C.ng; } } return (
+              <button key={i} onClick={()=>{ if(sel===null) setAnswers(a=>({ ...a, [qi]: i })); }} disabled={sel!==null} style={{ display:"block", width:"100%", textAlign:"left", marginBottom:8, padding:"11px 13px", borderRadius:9, border:`1.5px solid ${bd}`, background:bg, color:col, cursor:sel===null?"pointer":"default", fontSize:13.5, lineHeight:1.5, fontWeight:sel!==null&&opt.ok?700:500, fontFamily:"inherit" }}>
+                <span style={{ fontWeight:700, marginRight:8 }}>{sel!==null&&opt.ok?"✓":sel!==null&&i===sel?"✗":"ABCD"[i]}</span>{g(opt.label)}
+              </button>); })}
+            {sel!==null && <div style={{ marginTop:12 }}>{Q.options.map((opt,i)=>(
+              <div key={i} style={{ background:opt.ok?"#E6F4EC":(i===sel?"#FBEAE8":C.light), borderRadius:8, padding:"9px 11px", marginBottom:6, fontSize:12.5, lineHeight:1.55, color:C.ink }}>
+                <span style={{ fontWeight:700, marginRight:6, color:opt.ok?C.ok:(i===sel?C.ng:G) }}>{"ABCD"[i]}{opt.ok?(en?" (correct)":"（正解）"):""}</span>{g(opt.exp)}
+              </div>))}</div>}
+            <div style={{ display:"flex", gap:8, marginTop:12 }}>
+              {nav(en?"← Previous":"← 前の問題", ()=>setQi(qi-1), qi>0, false)}
+              {qi<qs.length-1 ? nav(en?"Next →":"次の問題 →", ()=>setQi(qi+1), sel!==null, true) : nav(en?"See result →":"結果を見る →", ()=>setFinished(true), Object.keys(answers).length===qs.length, true)}
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
+  // 展開ツリー（label / labelEn、note / noteEn）
+  function TreeNode({ node, depth, en }) {
+    const [open, setOpen] = useState(depth === 0);
+    const kids = node.children && node.children.length > 0;
+    const lab = en ? (node.labelEn || node.label) : node.label, note = en ? (node.noteEn || node.note) : node.note;
+    return (
+      <div style={{ marginLeft: depth === 0 ? 0 : 14 }}>
+        <div onClick={()=>kids && setOpen(o=>!o)} style={{ display:"flex", alignItems:"center", gap:6, padding:"6px 8px", borderRadius:7, cursor:kids?"pointer":"default", background:depth===0?C.deep:"transparent", color:depth===0?nvInk("#ffffff", C.deep):C.ink, fontSize:13 }}>
+          {kids ? <span style={{ fontWeight:700, fontSize:12 }}>{open?"▼":"▶"}</span> : <span style={{ color:G }}>•</span>}
+          <span style={{ fontWeight: depth===0 ? 700 : 600 }}>{lab}</span>
+        </div>
+        {note && (!kids || open) ? <div style={{ fontSize:12, color:G, marginLeft:22, marginBottom:5, lineHeight:1.4 }}>{note}</div> : null}
+        {kids && open ? <div style={{ borderLeft:`2px solid ${C.light}`, marginLeft:8 }}>{node.children.map((ch,i)=><TreeNode key={i} node={ch} depth={depth+1} en={en} />)}</div> : null}
+      </div>
+    );
+  }
+  function Trees({ lang }) {
+    const en = lang === "en"; const [open, setOpen] = useState(-1);
+    if (!TREES.length) return null;
+    return (
+      <div style={{ marginTop:16 }}>
+        <div style={{ fontSize:13.5, fontWeight:800, color:C.deep, marginBottom:8 }}>{en?"Expandable trees":"展開ツリー"}</div>
+        {TREES.map((tr,i)=>(
+          <div key={i} style={{ background:"#fff", border:`1px solid ${C.mid}`, borderRadius:12, marginBottom:10, overflow:"hidden" }}>
+            <button onClick={()=>setOpen(open===i?-1:i)} style={{ width:"100%", textAlign:"left", padding:"12px 14px", border:"none", background:open===i?C.light:"#fff", color:C.deep, fontWeight:700, fontSize:13.5, cursor:"pointer", display:"flex", justifyContent:"space-between", fontFamily:"inherit" }}>
+              <span>{tr.d ? <span style={{ background:DOM_HUE[tr.d]||C.primary, color:nvInk("#ffffff", DOM_HUE[tr.d]||C.primary), borderRadius:5, fontSize:10, padding:"2px 6px", marginRight:8 }}>{tr.d}</span> : null}{en ? (tr.titleEn || tr.title) : tr.title}</span><span>{open===i?"−":"+"}</span>
+            </button>
+            {open===i && <div style={{ padding:14, borderTop:`1px solid ${C.light}` }}><TreeNode node={tr.tree} depth={0} en={en} /></div>}
+          </div>
+        ))}
       </div>
     );
   }
@@ -230,6 +411,7 @@ function makeSecGovStation(cfg){
     if (FIGS && FIGS.length) return (
       <div>
         <FlowSection flows={FIGS} lang={lang} doneKey={STORE_KEY} terms={typeof GLOSSARY !== "undefined" ? GLOSSARY : null} />
+        <Trees lang={lang} />
       </div>
     );
     return (
@@ -270,7 +452,7 @@ function makeSecGovStation(cfg){
     const record = (domId, correct)=>setState(prev=>{ const next=JSON.parse(JSON.stringify(prev)); if(!next.progress[domId]) next.progress[domId]={correct:0,attempts:0}; next.progress[domId].attempts++; if(correct) next.progress[domId].correct++; const today=todayStr(); if(next.meta.lastDay!==today){ const y=new Date(Date.now()-86400000).toISOString().slice(0,10); next.meta.streak=next.meta.lastDay===y?(next.meta.streak||0)+1:1; next.meta.lastDay=today; } saveState(next); return next; });
     if(!loaded) return <div style={{ padding:40, textAlign:"center", color:C.deep }}>{t.loading}</div>;
     const reviewCount = (state.review||[]).length;
-    const TABS = [["home",t.tabHome],["quiz",t.tabQuiz],["exam",t.tabExam],["review",reviewCount>0?`${t.tabReview} (${reviewCount})`:t.tabReview],["diagram",t.tabDiagram],["compare",t.tabCompare],["confuse",t.tabConfuse],["glossary",t.tabGlossary]];
+    const TABS = [["home",t.tabHome],["quiz",t.tabQuiz],["exam",t.tabExam]].concat(CASES.length ? [["case", t.tabCases || (lang==="en"?"Exam-style cases":"本試験形式ケース")]] : []).concat([["review",reviewCount>0?`${t.tabReview} (${reviewCount})`:t.tabReview],["diagram",t.tabDiagram],["compare",t.tabCompare],["confuse",t.tabConfuse],["glossary",t.tabGlossary]]);
     return (
       <div style={{ fontFamily:"system-ui, sans-serif", color:C.ink, background:"#FBFCFE", minHeight:"100vh" }}>
         <div style={{ background:C.deep, color:nvInk("#ffffff", C.deep), padding:"16px 18px", display:"flex", justifyContent:"space-between", alignItems:"center" }}>
@@ -288,6 +470,7 @@ function makeSecGovStation(cfg){
           {tab==="home" && <Home state={state} lang={lang} />}
           {tab==="quiz" && <Quiz onAnswer={record} onWrong={addReview} lang={lang} />}
           {tab==="exam" && <MSExamShell sets={EXAM_SETS} setKeys={[1,2,3,4,5]} domainSets={DOMAIN_SETS} domains={DOMAINS} lang={lang} C={C} PASS={PASS} onAnswer={record} onWrong={addReview} backRef={backRef} saveKey={STORE_KEY+":msexam"} examId={STORE_KEY.split("_")[0]} />}
+          {tab==="case" && <Cases lang={lang} backRef={backRef} />}
           {tab==="review" && <Review state={state} onAnswer={record} onResolve={removeReview} onClear={clearReview} lang={lang} />}
           {tab==="diagram" && <Diagrams lang={lang} />}
           {tab==="compare" && <Compare lang={lang} />}

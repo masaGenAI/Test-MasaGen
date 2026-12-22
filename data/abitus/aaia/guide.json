@@ -1,0 +1,119 @@
+{
+ "code": "AAIA",
+ "nameEn": "ISACA Advanced in AI Audit",
+ "nameJa": "ISACA 上級AI監査人（AAIA）",
+ "official": "https://www.isaca.org/credentialing/aaia",
+ "outline": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+ "checked": "2026-12-22",
+ "domains": [
+  {
+   "id": "D1",
+   "nameEn": "AI Governance and Risk",
+   "nameJa": "AIのガバナンスとリスク",
+   "pct": 33,
+   "tasks": [
+    {
+     "id": "1.1",
+     "en": "AI Models, Considerations, and Requirements",
+     "ja": "AIモデル・考慮事項・要件"
+    },
+    {
+     "id": "1.2",
+     "en": "AI Governance and Program Management",
+     "ja": "AIガバナンスとプログラム管理"
+    },
+    {
+     "id": "1.3",
+     "en": "AI Risk Management",
+     "ja": "AIリスク管理"
+    },
+    {
+     "id": "1.4",
+     "en": "Privacy and Data Governance Programs",
+     "ja": "プライバシーとデータガバナンスのプログラム"
+    },
+    {
+     "id": "1.5",
+     "en": "Leading Practices, Ethics, Regulations, and Standards for AI",
+     "ja": "AIの先進事例・倫理・規制・標準"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "nameEn": "AI Operations",
+   "nameJa": "AIの運用",
+   "pct": 46,
+   "tasks": [
+    {
+     "id": "2.1",
+     "en": "Data Management specific to AI",
+     "ja": "AI固有のデータ管理"
+    },
+    {
+     "id": "2.2",
+     "en": "AI Solution Development Methodologies and Lifecycle",
+     "ja": "AIソリューションの開発手法とライフサイクル"
+    },
+    {
+     "id": "2.3",
+     "en": "Change Management specific to AI",
+     "ja": "AI固有の変更管理"
+    },
+    {
+     "id": "2.4",
+     "en": "Supervision of AI Solutions (e.g., outputs, impacts, and decisions)",
+     "ja": "AIソリューションの監督（出力・影響・判断など）"
+    },
+    {
+     "id": "2.5",
+     "en": "Testing Techniques for AI Solutions",
+     "ja": "AIソリューションの試験技法"
+    },
+    {
+     "id": "2.6",
+     "en": "Threats and Vulnerabilities specific to AI",
+     "ja": "AI固有の脅威と脆弱性"
+    },
+    {
+     "id": "2.7",
+     "en": "Incident Response Management specific to AI",
+     "ja": "AI固有のインシデント対応管理"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "nameEn": "AI Auditing Tools and Techniques",
+   "nameJa": "AI監査のツールと技法",
+   "pct": 21,
+   "tasks": [
+    {
+     "id": "3.1",
+     "en": "Audit Planning and Design",
+     "ja": "監査の計画と設計"
+    },
+    {
+     "id": "3.2",
+     "en": "Audit Testing and Sampling Methodologies",
+     "ja": "監査の試験とサンプリング手法"
+    },
+    {
+     "id": "3.3",
+     "en": "Audit Evidence Collection Techniques",
+     "ja": "監査証拠の収集技法"
+    },
+    {
+     "id": "3.4",
+     "en": "Audit Data Quality and Data Analytics",
+     "ja": "監査データの品質とデータ分析"
+    },
+    {
+     "id": "3.5",
+     "en": "AI Audit Outputs and Reports",
+     "ja": "AI監査の成果物と報告"
+    }
+   ]
+  }
+ ]
+}
