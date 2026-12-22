@@ -702,159 +702,6 @@
   "last_tried": "2026-11-14"
  },
  {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "実装事例 › 各社エージェント基盤の競争：Amazon AgentCore、Google Agentspace/Vertex、Microsoft Agent Service、Salesforce Agentforce等 ／ 比較表 Google 行：Agentspace / Vertex",
-  "concern": "同じタブの Google カードは「Gemini Enterprise（旧Agentspace）」「Gemini Enterprise Agent Platform（旧Vertex AI）」と書いており、タブ内で名称が食い違う。",
-  "why": "Google は companies-a の担当範囲で置換を衝突させないため案を出さない。Google Cloud 側の本文はこの回で再確認していない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "Oracle カード：OCI Generative AI・OCI Enterprise AI・Autonomous AI Database（旧Autonomous Database）・Fusion AI ／ 比較表 Oracle 行：OCI Gen AI｜Fusion AI",
-  "concern": "カードの最終確認（2026-10-25）の翌日から Oracle AI World 2026 が開かれており、検索結果では Fusion Agentic Applications・Fusion Claw・Oracle AI Workspace（OpenAI との協業）などが出ている。「Fusion AI」は正式な製品名ではなく、エージェント基盤の正式名は Oracle AI Agent Studio for Fusion Applications とみられる。",
-  "why": "oracle.com は 403（AI World 2026 の 2026-10-26 付プレスリリースは検索結果に出るが本文を開けない）。『Fusion AI』が正式名か、Oracle AI Agent Studio for Fusion Applications 等への置換が妥当かを本文で確かめられない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "ServiceNow カード：Now Assist（生成AIアシスト）、AI Agents（自律ワークフロー）、Now LLM/連携モデル… ／ 逆質問例「Now Assist導入で…」／ 比較表：Now LLM｜AI Agents / Now Assist",
-  "concern": "検索結果の要約では、製品内のラベルや文書で Now Assist・Moveworks・AI Experience の表記が ServiceNow Otto に改められたとある。Now Assist の名称が今も製品名として残っているかは不明。",
-  "why": "newsroom.servicenow.com / investor.servicenow.com / docs.servicenow.com は名前解決できない・許可外。Otto 発表（2026年5月）と Now Assist の現況を一次情報の本文で確かめられない。アプリは既に Otto を併記している。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "Salesforce カード：Einstein Trust Layer（ガードレール/マスキング）",
-  "concern": "公式の Trusted AI ページは見出しと本文で「Salesforce Trust Layer」を使い、「Einstein Trust Layer」は FAQ に1回だけ残る。改称された可能性がある。",
-  "why": "salesforce.com/artificial-intelligence/trusted-ai/ を開いた：本文は『Salesforce Trust Layer』が主で『Einstein Trust Layer』が1回残り、『Agentforce Trust Layer』や改称の注記は無い。改称を本文で確認できず、help/trailhead は許可外。直さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "日本市場：漏洩組織の20%がシャドーAI関連、63%はAIガバナンス方針が未整備または策定中（IBM Cost of a Data Breach 2025）。",
-  "concern": "2026年版が出ている（アプリの別の箇所は 2026-07-29 のプレスリリースを既に引用している）。二次情報では、シャドーAI関与は43%、AIガバナンスの欠如は68%に更新されている。担当の定数（COMPANIES・CASES・COMPARE）の外だが、同じタブ内にある。",
-  "why": "www.ibm.com / newsroom.ibm.com は許可外。2026年版（2026-07-29公開）の数字は二次情報（検索要約）だけで、原典を開けていない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "companies-b",
-  "tab": "companies",
-  "current_text": "実装事例 › 業界横断調査（Databricks / Gartner）：エージェント搭載エンタープライズアプリは5%未満→40%へ急拡大予測。9割超の企業がAIスプロールを懸念。",
-  "concern": "Gartner の予測は「2025年の5%未満→2026年末までに40%」で、対象年が目前だが文中に年が無い。「9割超がAIスプロールを懸念」は Databricks・Gartner のどちらの調査か特定できなかった。",
-  "why": "gartner.com は403、AIスプロールの出典も特定できず。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "lexicon",
-  "current_text": "部門ごとに無統制にAIツール・エージェントが増殖する状態。2026年調査では9割超の企業が懸念を表明。",
-  "concern": "古い疑いは低い。検索結果の要約では OutSystems「State of AI Development 2026」（2026年4月公表、94%がAIスプロールを懸念）と合っている。ただし出典名が本文に無い。",
-  "why": "www.outsystems.com と sdtimes.com がこの環境の許可外で開けなかった。検索結果の要約（2026年4月公表・回答者1,900人・94%が懸念）は見たが、本文は開けていないため確認済みにしない",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "lexicon",
-  "current_text": "能力のしきい値に安全策を紐づける段階的枠組み（ASL-1〜4+、生物安全レベルに倣う）。",
-  "concern": "RSP v3.x の本文が今も ASL-1〜4+ の階段をこの形で定義しているかは確かめられていない。改訂の説明記事は ASL-4 以降を「ほぼ未定義」とし、RSP を組み替えたと述べているので、括弧内の説明はさらに直す必要があるかもしれない。",
-  "why": "v3.x の本文PDFは開けなかった。公式の更新履歴ページ（anthropic.com/rsp-updates）と v3 告知は開け、現行が v3.4（2026-07-08）であること、告知が『ASL-4以降はほぼ未定義と意図的にした』と書くことは確認した。ただし v3.x の本文が今も ASL-1〜4+ の階段をこの形で定義するかは告知にも更新履歴にも書かれておらず、括弧内の説明を直す根拠が無い",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "XIII. 横断記事の要点 — 27本（FT_ART の出典リンク https://findy-tools.io/articles/... 27件。表示は archcase タブ）",
-  "concern": "出典リンク切れ・移転の有無。",
-  "why": "findy-tools.io が許可外（名前解決に失敗）で開けない。27件とも未点検",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "FT_STAT・FT_TOOL・FT_FORK・FT_ARCH に出る製品名（Azure OpenAI Service、AWS Chatbot、Looker Studio、Vertex AI、Dataplex Universal Catalog、dbt Cloud など）",
-  "concern": "収集後に改称された製品名が含まれる可能性がある。",
-  "why": "製品名の改称は確認できた（Vertex AI は2026-04-22に Gemini Enterprise Agent Platform へ発展、cloud.google.com の公式ブログ）。ただし FT_STAT 等は『2026年9月収集の引用データ』で名称を書き換えない方針のため、直さず記録だけ残す。他の名称（Azure OpenAI Service、AWS Chatbot、Looker Studio、Dataplex等）は今回開けていない",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "lexicon-frontier",
-  "tab": "frontier",
-  "current_text": "製造ラインへのヒューマノイド導入は…実際のライン投入例はまだ少なく、多くは実証実験の段階にある。",
-  "concern": "2026年に量産・ライン投入の発表が増えており、「萌芽」の評価が今も妥当かは要確認。",
-  "why": "検索結果の要約（BMW×Figure は2026年2月時点で『パイロット』、Agility×Toyota Canada 商用契約、Atlas の量産は2027販売・Hyundai工場展開は2028目標）は『実証段階が中心』と矛盾しなかったが、各社の一次発表は開けていない。『萌芽』評価は確認済みにしない",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "事例中の Azure OpenAI Service 表記（ARCH_AG・ARCH_OFC の個別事例、Azure AI Document Intelligence など）",
-  "concern": "当時の構成の記述なので現行名への書き換えは不要と判断。",
-  "why": "Azure AI Document Intelligence の現行名は未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-12"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_OFC 東芝：MVPは3か月で構築と公表。2026年の製品化を計画",
-  "concern": "出典記事（Microsoft 事例 2025/11/14）は「2026年には商品としてリリースされる計画」と書く。検索結果の要約では東芝が 2026-06-18 に「AIリコメンドサービス」（SMTライン向け、AIエージェントによる原因分析・対策提示）の提供を開始したとあり、製品化が済んでいる可能性が高い。ただし同一の製品かは原文で確かめていない。",
-  "why": "東芝の公式ページ（www.global.toshiba）と報道（monoist.itmedia.co.jp・zaikei.co.jp）がこの環境から開けず、検索要約のみ。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_TOOLS 早見表（モデル層・Azure）：Azure OpenAI Service",
-  "concern": "Microsoft Learn は現在「Azure OpenAI in Microsoft Foundry models」「Foundry Models sold by Azure」と呼ぶ。旧称との対応を示す公式の改称表は見つからず、「旧Azure OpenAI Service」と書けるか未確認。",
-  "why": "改称（旧→新）を明言する一次情報が無く、直すと推測になる。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_TOOLS 早見表（データ層・Azure）：Azure AI Search（ほかケース図にも同名）",
-  "concern": "Microsoft Learn の見出しは「What is Foundry IQ (Azure AI Search)?」。ブランド変更の途中で、旧新どちらを主名称とするか公式に明言がない。",
-  "why": "改称と断定できる記述が無い（両名を併記している）。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_AG の構成図（Orchestrator Claude Sonnet 4.5、Nova 2 Lite など）",
-  "concern": "事例の公開時点のモデル名で歴史的記述として正しい可能性が高い。",
-  "why": "原典（findy-tools.io）はこの環境から開けない。当時の名前のまま残す方針に従い変更しない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "archcase",
-  "tab": "archcase",
-  "current_text": "ARCH_AG KDDI 事例図の「MCPサーバ App Runner」",
-  "concern": "AWS App Runner は新規顧客の受付を終了済み（既存顧客は継続利用可）。事例の当時の構成としては正しいが、新規構築の参考として使う読者向けの注記が無い。",
-  "why": "事例の記述なので書き換えない。注記を足すかは編集判断（事実の誤りではない）。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
   "area": "govdojo",
   "tab": "govdojo",
   "current_text": "us-co-sb26-189 / X.AI v. Weiser の差止め状況",
@@ -1346,6 +1193,150 @@
   "current_text": "BANK 解説「AzureにはData FactoryのWorkflow Orchestration ManagerというAirflow管理サービスがあり」（日英）",
   "concern": "Workflow Orchestration Manager は2026-01-01から新規作成不可で、移行先は Microsoft Fabric の Apache Airflow jobs という案内がある",
   "why": "検算者が受け持ちの外で見つけた点。担当者と検算者の二重確認を経ていないため未適用。出典候補: learn.microsoft.com/azure/data-factory/concepts-workflow-orchestration-manager",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "ServiceNow カード：Now Assist（生成AIアシスト）、AI Agents（自律ワークフロー）、Now LLM/連携モデル… ／ 逆質問例「Now Assist導入で…」／ 比較表：Now LLM｜AI Agents / Now Assist",
+  "concern": "Now Assist が Otto に改められ、製品名として残っていない可能性。Now LLM・ServiceNow AI Platform の現行表記も同様。",
+  "why": "www.servicenow.com は robots.txt を含め 403、newsroom.servicenow.com と investor.servicenow.com はボット確認の403。回避していない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "Salesforce カード：Einstein Trust Layer（ガードレール/マスキング）",
+  "concern": "公式表記が「Salesforce Trust Layer」に移った可能性。",
+  "why": "salesforce.com の Trusted AI ページは本文が Salesforce Trust Layer で、FAQ 等に Einstein Trust Layer も1回残る。改称の告知は見つからない（developer.salesforce.com は403）。直さない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "エージェント搭載エンタープライズアプリは5%未満→40%へ急拡大予測。",
+  "concern": "Gartner の予測は対象年（2025年→2026年末）が本文に書かれていない可能性があり、年を補うべきか。",
+  "why": "gartner.com は403。一次情報の本文を開けないので年を足さない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "companies-b",
+  "tab": "companies",
+  "current_text": "Sierra × Nordstrom：カスタマーエクスペリエンスAIを5週間で導入し、その約1.5週間後にコールの100%をAIが一次対応する体制へ移行。",
+  "concern": "数字の出典を今回照合していない。",
+  "why": "sierra.ai の想定ページは404。別の出典は探していない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "frontier",
+  "current_text": "FT_STAT・FT_TOOL・FT_FORK・FT_ARCH に出る製品名（Azure OpenAI Service、AWS Chatbot、Looker Studio、Vertex AI、Dataplex Universal Catalog、dbt Cloud など）",
+  "concern": "FT_STAT・FT_TOOL・FT_ARCH の引用データに改称前の製品名が残る（AWS Chatbot→Amazon Q Developer in chat applications、Looker Studio→Data Studio、Dataplex Universal Catalog→Knowledge Catalog）。",
+  "why": "改称は公式文書で確認した（docs.aws.amazon.com/chatbot の service-rename、cloud.google.com の Data Studio・Knowledge Catalog の文書）。Azure OpenAI は Microsoft Learn で今も使われる名称。ただし画面は『2026年9月収集の掲載データの集計値』と明記した引用なので直さず、記録だけ残す。dbt Cloud の改称は今回開いていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "lexicon-frontier",
+  "tab": "lexicon",
+  "current_text": "AIの信頼・リスク・セキュリティ管理の枠組み（Gartner提唱）。",
+  "concern": "AI TRiSM の定義が今も同じか（古い疑いは低い）。",
+  "why": "www.gartner.com の用語集が403。回避していない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_TOOLS 早見表（モデル層・Azure）：Azure OpenAI Service",
+  "concern": "Microsoft Learnは現在「Azure OpenAI in Microsoft Foundry models」と呼ぶが、旧新の改称を明言する記述は今回も見つからない。",
+  "why": "改称と断定できる一次情報が無い。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_TOOLS 早見表（データ層・Azure）：Azure AI Search（ほかケース図にも同名）",
+  "concern": "Learnの見出しは今回も「What is Foundry IQ (Azure AI Search)?」で両名併記。",
+  "why": "改称と断定できる記述が無い（https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search）。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG の構成図（Orchestrator Claude Sonnet 4.5、Nova 2 Lite など）",
+  "concern": "事例公開時点のモデル名。",
+  "why": "findy-tools.ioは今回開けたが、該当の構成図は公開の本文・検索で見つからず（構成図は会員限定のページがある。登録はしていない）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG KDDI 事例図の「MCPサーバ App Runner」",
+  "concern": "App Runnerは新規受付終了（AWS文書で今回も確認）。事例の当時の構成の記述で、注記を足すかは編集判断。",
+  "why": "事例の原典構成図を確かめられていない。事実の誤りではないので置換しない。",
+  "first_seen": "2026-12-16",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG の各事例の構成図・特徴（GREE・KINTO・ログラス・NCDC・Sansan・TOKIUM ほか）",
+  "concern": "出典URLが画面に無く、原典との照合ができていない。",
+  "why": "findy-toolsの企業ページは開けるが、構成図は会員限定のものがあり、対象の原典を特定できなかった。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "ARCH_AG LayerX：570時間削減と公表（ベンダー公式事例）mt 実績",
+  "concern": "出典タグの凡例では「実績」は第三者検証を経た数値で、ベンダー公式事例は「公表値」に当たる可能性（鮮度ではなくタグの整合）。ARCH_CASESのLayerXも同じ。",
+  "why": "原典を開いて第三者検証の有無を確かめていない。編集判断。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "finance-pricing",
+  "tab": "sec12（Finance Hub）",
+  "current_text": "Fin for Salesは1 Qualificationあたり$9.99（s12q371/380/394、q901・q905の「Qualificationは$9.99」）",
+  "concern": "今の公式料金ページに Fin for Sales の単価が出ていない",
+  "why": "fin.ai/pricing・fin.ai/about の本文に記載が無い。fin.ai/fin-sales-agent は /customer-agent へ転送、intercom.com のヘルプは401（回避していない）、同ブログは404。検索結果の要約では$9.99だが根拠にしない。時点（2026年10月）は据え置き",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "finance-pricing",
+  "tab": "sec12（Finance Hub）",
+  "current_text": "解決・手順引き継ぎ・不適格が$0.99（s12q901・q905）",
+  "concern": "不適格（disqualification）が$0.99のアウトカムに含まれるか",
+  "why": "fin.ai/pricing の「outcome」の定義は解決確認・追加質問なし・手順完了（引き継ぎ含む）まで。不適格の単価は読めるページに無かった",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "finance-pricing",
+  "tab": "sec12（Finance Hub）",
+  "current_text": "エージェント本番化率16%（Menlo、s12q375/391〜393）",
+  "concern": "2026年版で更新または廃止されていないか",
+  "why": "2026年版PDFを語句検索した範囲では同じ指標が見当たらなかった。2025年版の値として時点つきで残す",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "archcase",
+  "tab": "archcase",
+  "current_text": "BTM の構成図「エンジニア」への点線「難件のみ」",
+  "concern": "AWS ブログ本文に「難件のみエンジニアへ」の裏づけが見当たらない",
+  "why": "検算者が受け持ちの外で気づいた点（本文を grep した範囲）。二重確認を経ていないため未適用。",
   "first_seen": "2026-12-22",
   "last_tried": "2026-12-22"
  }

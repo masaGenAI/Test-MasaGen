@@ -15,48 +15,26 @@
   },
   "companies-b": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
-   "rejected": 0,
-   "unverified": 6,
-   "checked_ok": 10,
+   "rejected": 1,
+   "unverified": 4,
+   "checked_ok": 15,
    "blocked_hosts": [
+    "www.servicenow.com",
     "newsroom.servicenow.com",
     "investor.servicenow.com",
-    "docs.servicenow.com",
-    "trailhead.salesforce.com",
-    "help.salesforce.com",
+    "www.snowflake.com",
+    "investor.salesforce.com",
+    "investor.oracle.com",
     "developer.salesforce.com",
-    "www.oracle.com(403)",
-    "www.ibm.com",
-    "research.ibm.com",
-    "www.palantir.com",
-    "www.sap.com",
-    "news.sap.com",
-    "www.helpnetsecurity.com",
-    "www.marktechpost.com",
-    "www.techtarget.com",
-    "itbrief.com.au",
-    "docs.databricks.com",
-    "www.snowflake.com(403)",
-    "www.gartner.com(403)"
+    "www.gartner.com",
+    "www.sap.com"
    ],
-   "coverage": "companies-b 8社の prod/arch 欄と比較表の製品名を grep し、出典を開けたのは Databricks（Microsoft Learn の Azure Databricks 文書経由）、Salesforce（salesforce.com 2ページ）、Snowflake（docs.snowflake.com 1ページ）のみ。Oracle・ServiceNow・SAP・IBM・Palantir は一次情報の本文を開けず、検索要約だけでは確認済みにしない方針で unverified/見送り。未確認で見ていない：IBM Granite 4.2（2026-08-25）、SAP Business AI Platform（2026年5月）、Snowflake Arctic LLM 提供終了（2026-04-28）、DBRX 提供終了、Palantir 製品名、各社経営陣・買収・業績の記述（本文に数値の記載がほぼ無い）。CASES・COMPARE は COMPARE の製品名のみ照合。指定のリポジトリ R（worktree）は存在せず、読み取りは /home/user/Test-MasaGen の本体を使った。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "newsroom.servicenow.com",
-    "investor.servicenow.com",
-    "docs.servicenow.com",
-    "trailhead.salesforce.com",
-    "help.salesforce.com",
-    "developer.salesforce.com",
-    "www.ibm.com",
-    "research.ibm.com",
-    "www.palantir.com",
-    "www.sap.com",
-    "news.sap.com"
-   ]
+   "coverage": "定数 COMPANIES の8社（Oracle〜IBM）と COMPARE の該当行、CASES を確認。候補2件のうち OpenAI の行は担当外、Granite は修正案。古い語の残りは0件。持ち越し6件は全て処理（findings 2：Oracle・業界横断調査、checked_ok 2：Google名称・IBM侵害コスト、unverified 2：ServiceNow・Trust Layer）。見ていない範囲：ServiceNow カードは公式サイトが403で未照合。CASES の Sierra×Nordstrom は未照合、Shopify・Duolingo・Cursor・Perplexity・Harvey・Glean・GitHub Copilot・BloombergGPT・セキュリティ事故は出典を開いていない。各社の面接ループ・職種の記述は照合していない（Palantir の職種名を除く）。参考（修正案にしていない）：Salesforce は2026年9月に AIforce（操作の層）を発表し Sales/Service の版名が AIforce になったが、カードの製品名（Agentforce・Data 360 等）は現行で誤りではない。追記するかは判断に任せる。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "companies-c": {
    "status": "checked",
@@ -123,28 +101,18 @@
   },
   "lexicon-frontier": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
    "rejected": 0,
-   "unverified": 5,
-   "checked_ok": 8,
+   "unverified": 2,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "www.outsystems.com",
-    "sdtimes.com",
-    "docs.nvidia.com",
-    "developer.nvidia.com",
-    "findy-tools.io"
+    "www.gartner.com"
    ],
-   "coverage": "carry 5件は全て unverified に入れた。LEXICON は具体的なモデル名・製品名・年・版を grep し、DeepSeek-V2/R1、MCP、A2A、Mercury、RSP版、キャッシュ料金、NVIDIA Dynamo、vLLM、Mamba/Jamba を抽出。出典を開いて照合できたのは RSP更新履歴・RSP v3告知・Claude料金表・MCP寄贈の告知・AWS Mercury記事・Google Vertex AI改称ブログの6件で、A2A・ACP/UCP/AP2・ヒューマノイド・Dynamo は検索結果の要約のみ（確認済みにしていない）。LEXICONとFRONTIER_DOMAINSの本文には古いと確かめられた記述は見つからず、findings は0件。候補の『古い時点』5件は FT_ART（記事要約データ・書き換えない方針）内で『最新値は要確認・2026年10月確認』と注記済みのため直さない。『最新』12件は一般語または2026年11月時点と明記済みで、古くなった記述なし。見ていない範囲：LEXICON の各語のうち上記以外（約160語の大半）、LEX_ALIASES、FT_TOOL/FT_STAT/FT_ARCH/FT_ART の個別の製品名・数字（引用データ）、FRONTIER_DOMAINS の個別の技術動向の詳細。照合は15件に届かず（開けたホ…",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "www.outsystems.com",
-    "sdtimes.com",
-    "docs.nvidia.com",
-    "developer.nvidia.com",
-    "findy-tools.io"
-   ]
+   "coverage": "cand の時点依存候補（FT_ART の時点つき数値は『最新値は要確認』と注記済み、FT_ARCH の『最新』は一般語）と carry 5件は全部確認。『古いと確かめた語の残り』は0件。findy-tools.io の出典リンク27件は全部 HTTP 200・題名一致。LEXICON は用語名と説明のうち製品名・年を含むものを grep で抜き出して代表を照合（言い回し・Q&Aの全文は通読していない）。FRONTIER_DOMAINS は年・モデル名・製品名の grep のみで、時点を含む記述はほぼ無かった（全文は通読していない）。FT_TOOL・FT_ART・FT_STAT・FT_ARCH は2026年9月収集の引用データで、個々の数値・事例の本文は照合していない。OpenAI Preparedness Framework と Google FSF は公式ページを開いたが、本文は『同種の枠組み』の範囲の確認のみ。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "foresight-briefs": {
    "status": "checked",
@@ -221,30 +189,16 @@
   },
   "archcase": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 0,
-   "partial": 1,
+   "last_attempt": "2026-12-22",
+   "fixed": 6,
+   "partial": 0,
    "rejected": 0,
-   "unverified": 5,
-   "checked_ok": 13,
-   "blocked_hosts": [
-    "findy-tools.io",
-    "developers.openai.com",
-    "www.neowin.net",
-    "www.zaikei.co.jp",
-    "monoist.itmedia.co.jp",
-    "www.global.toshiba"
-   ],
-   "coverage": "候補は全件確認：近い期限2件（東芝の「2026年の製品化」＝unverified）、「最新」2件（GREE 事例の一般的な文で時点依存なし）。Vertex AI の残り6か所は、ZOZO・GREE の事例図、ARCH_FREQ の横断集計（事例の技術の集計）で、当時の事実として残した（直さない）。ARCH_TOOLS・ARCH_SPECS・ARCH_AG・ARCH_OFC・ARCH_CASES から約25の製品名・事例リンクを見て、うち14件を出典で照合。前回の持ち越し3件は、Document Intelligence＝checked_ok、AgentKit＝finding、findy-tools＝unverified（未開）。見ていない範囲：ARCH_AG・ARCH_OFC の個別事例の数値・構成図（原典は findy-tools.io 等で開けない）、BTM・JAPANNEXT の本文（途中までしか取得できず）、Firebase Hosting・Cloud Build・CodePipeline など早見表の汎用サービス名（改称の兆候は見つからず個別には開いていない）。AgentKit の置換は 4 種（OpenAI 会社紹介の日本語・英語、TH_EN の日本語キーと英語値）。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "findy-tools.io",
-    "developers.openai.com",
-    "www.neowin.net",
-    "www.zaikei.co.jp",
-    "monoist.itmedia.co.jp",
-    "www.global.toshiba"
-   ]
+   "unverified": 6,
+   "checked_ok": 12,
+   "blocked_hosts": [],
+   "coverage": "持ち越し6件：東芝は finding、Document Intelligence は checked_ok、残り4件は unverified。候補の近い期限2件（東芝）は finding、「最新」2件（GREE事例の一般的な文）は時点依存なしで残した。「Vertex AI」6か所（ZOZO事例×2、ARCH_FREQ×2、GREE事例図×2）は事例の当時の構成とその集計なので残した（直し0、残し6）。ARCH_OFC の出典リンク4件は全部開いて本文と照合。ARCH_TOOLS は改称・終了の疑いがある製品を中心に照合し、Lambda・ECS・S3・GKE などの汎用名は個別に開いていない。見ていない：ARCH_AG 9件の構成図と数値の原典照合、ARCH_CASES 8件の原典（画面にURLなし）、ARCH_SPECS（一般名のみで固有名詞なしを目視）。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "architect-sa": {
    "status": "checked",
@@ -457,6 +411,21 @@
     "home.jeita.or.jp/system/seminar/（403/404）"
    ],
    "coverage": "資料95件の全URLを curl で確認（2026-12-22）：89件は200/206でHTMLやPDFを返す（うち v31 は301で移転、v42 は www 付きへ転送）、404が3件（v25・v26・v39、原稿で dead 表示済み）、403が2件（v24・v60）、取得エラー1件（v66）。HTMLの資料はページ題名を原稿と照合。PDFの本文は読み直していない（v21の新旧のみ比較）。定点資料：DORA・IPA DX動向・IPAソフトウェア動向調査は原稿の版が最新。Technology Radar は Vol.35 あり（未確認欄に判断事項として記載）。BCG・Anthropic の新版は検索で見つからず（発行元の一覧ページでは未確認）。JetBrains・Greptile・McKinsey・PwC・CSA・JRIなどの後続版は系統的には調べていない。示唆6観点は refs の実在とリンク切れ非該当を機械確認し、資料の差し替え・削除が無いので文は変えていない。クイズ MCQS の変更なし。",
+   "proxy_blocked": [],
+   "last_checked": "2026-12-22"
+  },
+  "finance-pricing": {
+   "status": "checked",
+   "last_attempt": "2026-12-22",
+   "fixed": 4,
+   "partial": 0,
+   "rejected": 0,
+   "unverified": 3,
+   "checked_ok": 15,
+   "blocked_hosts": [
+    "www.intercom.com（/help の記事が401）"
+   ],
+   "coverage": "sec12の時点注記（「（20xx年…時点：…）」、行1375〜1678・3355〜3371）の料金・プラン・買収を公式ページで照合。候補の「最新と書く」20件は大半が一般論で時点注記以外に直す事実なし。残り語「Intercom Fin」×2（s12q973の設問日英）は投入当時の価格設計史の問いで、解説に社名変更・買収の注記が1回あるため直さず。Cursor改称の注記はs12q368の1回だけに足し、q369・q389は利用枠の記述が今も成り立つため据え置き。GeminiのAPI単価・クイズの仮定の数値（架空の価格表・計算問題）は対象外。sec12以外と、時点注記の無い全クイズ本文の通読はしていない。",
    "proxy_blocked": [],
    "last_checked": "2026-12-22"
   }
@@ -687,6 +656,19 @@
    "partial": 0,
    "rejected": 0,
    "unverified": 17
+  },
+  {
+   "date": "2026-12-22",
+   "areas": [
+    "companies-b",
+    "lexicon-frontier",
+    "archcase",
+    "finance-pricing"
+   ],
+   "fixed": 14,
+   "partial": 0,
+   "rejected": 1,
+   "unverified": 15
   }
  ]
 }
