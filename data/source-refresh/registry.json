@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -508,6 +508,24 @@
    "active": true,
    "cadence_days": 27,
    "last_run": null
+  },
+  "th:aina": {
+   "key": "th:aina",
+   "hub": "techhub",
+   "platform": "web",
+   "corpus": "aina",
+   "title": "AI推進の実務資料（AI Native）",
+   "sub": "AI Native（AIネイティブ）のホワイトペーパー一覧から、サービス資料とAI以外の資料を除いた44件",
+   "count": 44,
+   "latest": "2026-12-17",
+   "period": "2026-01-04〜2026-12-17",
+   "sample_url": "https://www.ai-native.jp/whitepaper/ai-talent-report-2026-11",
+   "url_hint": null,
+   "active": false,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://www.ai-native.jp/whitepaper",
+   "collect": "対象外：サイトの robots.txt が Claude-User を拒否しているので集めない。足すときは利用者が一覧を整理したデータを渡す"
   },
   "th:arch": {
    "key": "th:arch",

@@ -25,7 +25,7 @@ PLATFORM = {"yt": "youtube", "note": "note", "ig": "instagram"}
 
 # TechHub のコーパス → どこから集めたか（NOTE_CORPORA.sub と記事 URL から読み取ったもの。scan 後に人が直してよい）
 TH_PLATFORM = {"sec": "note", "talent": "note", "arch": "note", "future": "note", "follow": "note", "audit": "note",
-               "stabiji": "youtube", "bpr": "youtube", "hayatasu": "youtube", "studymeter": "web", "gartner": "instagram"}
+               "stabiji": "youtube", "bpr": "youtube", "hayatasu": "youtube", "studymeter": "web", "aina": "web", "gartner": "instagram"}
 
 
 def die(msg):
