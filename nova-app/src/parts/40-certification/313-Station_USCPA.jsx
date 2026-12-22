@@ -1,7 +1,7 @@
 // @@nova-part 40-certification/313-Station_USCPA.jsx
 
 // ===== USCPA（米国公認会計士・Uniform CPA Examination）=====
-// 2026-12-22 時点は「枠」だけ。中身（ダッシュボード）は利用者が別に作って共有する予定。
+// 学習の中身は、利用者が作った「USCPA 学習ダッシュボード」（claude.ai のアーティファクト）にある。ここからそこへ開く。
 // 試験の形は NASBA と AICPA & CIMA の公式ページで確かめた（下のリンク）。単位取得の有効期間は州ごとに違うので書かない。
 function Station_USCPA() {
   const en = (typeof window !== "undefined" && window.__novaLang) === "en";
@@ -11,14 +11,20 @@ function Station_USCPA() {
       <b style={{ color: sub, fontSize: 12.5 }}>{k}</b><span>{v}</span>
     </div>
   );
+  const DASH = "https://claude.ai/artifact/S19Pf14k8qukvcysePnRwx";
   const link = (u, t) => <a href={u} target="_blank" rel="noopener noreferrer" style={{ color: acc }}>{t}</a>;
   return (
     <div style={{ maxWidth: 820, margin: "0 auto", padding: "28px 18px 60px", color: ink, fontFamily: '-apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif' }}>
       <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: ".14em", color: acc }}>ABITUS · AICPA / NASBA</div>
       <h1 style={{ fontSize: 26, margin: "6px 0 4px" }}>USCPA {en ? "— U.S. Certified Public Accountant" : "米国公認会計士"}</h1>
-      <p style={{ margin: "0 0 16px", color: sub, fontSize: 14, lineHeight: 1.8 }}>
-        {en ? "A placeholder. The study dashboard will be added later. Below is the exam outline as stated on the official NASBA and AICPA & CIMA pages."
-          : "いまは枠だけ。学習用のダッシュボードはあとで入れる。以下は NASBA と AICPA & CIMA の公式ページに書かれている試験の形。"}
+      <a href={DASH} target="_blank" rel="noopener noreferrer"
+        style={{ display: "block", textDecoration: "none", background: `linear-gradient(135deg, #0B2E59 0%, #14539A 100%)`, color: "#fff", borderRadius: 14, padding: "18px 20px", margin: "6px 0 18px" }}>
+        <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: ".12em", color: "#C3DBF5" }}>{en ? "STUDY DASHBOARD" : "学習ダッシュボード"}</div>
+        <div style={{ fontSize: 20, fontWeight: 800, margin: "4px 0 4px" }}>{en ? "Open the USCPA Study Dashboard →" : "USCPA 学習ダッシュボードを開く →"}</div>
+        <div style={{ fontSize: 13, lineHeight: 1.7, color: "#E8F1FC" }}>{en ? "Key-point tables and diagrams by section, multiple-choice and calculation questions, hard questions, glossary, weak spots, redo and mini mock exams. Opens in a new tab." : "科目ごとの要点表と図解、4択と計算問題、難問、用語集、弱点の確認、解き直し、ミニ模試。新しいタブで開く。"}</div>
+      </a>
+      <p style={{ margin: "0 0 10px", color: sub, fontSize: 13.5, lineHeight: 1.8 }}>
+        {en ? "Exam outline as stated on the official NASBA and AICPA & CIMA pages:" : "試験の形（NASBA と AICPA & CIMA の公式ページに書かれていること）："}
       </p>
       <div style={{ background: "#fff", border: `1px solid ${line}`, borderRadius: 14, padding: "6px 18px 10px" }}>
         {row(en ? "Exam" : "試験", en ? "Uniform CPA Examination (developed by the AICPA; NASBA works with state boards on administration)" : "Uniform CPA Examination（米国統一公認会計士試験。問題は AICPA が作る）")}

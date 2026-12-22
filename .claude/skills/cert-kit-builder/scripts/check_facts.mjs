@@ -8,7 +8,7 @@ if (!dir) { console.error("usage: check_facts.mjs <kitdir>"); process.exit(2); }
 const err = [], warn = [];
 const read = (f) => { try { return JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")); } catch (e) { err.push(`${f} を JSON として読めない（${e.message.slice(0, 80)}）`); return null; } };
 const g = read("guide.json"), facts = read("facts.json");
-const ALLOWED = /^https:\/\/([a-z0-9-]+\.)*(aws\.amazon\.com|docs\.aws\.amazon\.com|d1\.awsstatic\.com|amazon\.com\/ai|cloud\.google\.com|docs\.cloud\.google\.com|services\.google\.com|support\.google\.com|developers\.google\.com|ai\.google\.dev|workspace\.google\.com|blog\.google|skills\.google|grow\.google|firebase\.google\.com|kubernetes\.io)\//;
+const ALLOWED = /^https:\/\/([a-z0-9-]+\.)*(aws\.amazon\.com|docs\.aws\.amazon\.com|d1\.awsstatic\.com|amazon\.com\/ai|cloud\.google\.com|docs\.cloud\.google\.com|services\.google\.com|support\.google\.com|developers\.google\.com|ai\.google\.dev|workspace\.google\.com|blog\.google|skills\.google|grow\.google|firebase\.google\.com|kubernetes\.io|theiia\.org|iiajapan\.com)\//;
 const SIMPLIFIED = /[办类联备络赛长业误统这为对说样么个开无爱经济纪东车马鸟龙风飞书图华际]/;
 if (g) {
   for (const k of ["code", "nameEn", "official", "guide", "exam", "domains"]) if (g[k] == null) err.push(`guide.json に ${k} がない`);
@@ -19,11 +19,12 @@ if (g) {
     if (!(g.exam.questionsMid > 0)) err.push("exam.questionsMid（問題数の中央値）がない");
   }
   const ds = g.domains || [];
-  if (ds.length < 2 || ds.length > 9) err.push(`分野の数が ${ds.length}`);
+  if (ds.length < 2 || ds.length > 12) err.push(`分野の数が ${ds.length}`);
   const sum = ds.reduce((a, d) => a + (Number(d.pct) || 0), 0);
   if (Math.abs(sum - 100) > 1.5) err.push(`分野の比率の合計が ${sum}%`);
   ds.forEach((d, i) => {
-    if (d.id !== "D" + (i + 1)) err.push(`分野の id は D1, D2… の順に: ${d.id}`);
+    // 部が分かれる試験（CIA など）は P1D1・P1D2… でもよい
+    if (d.id !== "D" + (i + 1) && !/^P\d+D\d+$/.test(d.id)) err.push(`分野の id は D1, D2… の順に: ${d.id}`);
     for (const k of ["nameEn", "nameJa", "shortEn", "pct", "tasks"]) if (d[k] == null || d[k] === "") err.push(`${d.id} に ${k} がない`);
     if (d.shortEn && d.shortEn.length > 34) warn.push(`${d.id}.shortEn が長い（${d.shortEn.length}字。34字以内）`);
     if (!Array.isArray(d.tasks) || d.tasks.length < 1) err.push(`${d.id} の tasks（試験ガイドの小項目）がない`);

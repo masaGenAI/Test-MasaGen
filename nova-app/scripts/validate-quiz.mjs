@@ -80,6 +80,7 @@ const STATIONS = [
   { name: 'Station_PDE', arrays: [['PDE_BANK','obj'],['PDE_HARD','obj']] },
   { name: 'Station_PMLE', arrays: [['PMLE_BANK','obj'],['PMLE_HARD','obj']] },
   { name: 'Station_PSOE', arrays: [['PSOE_BANK','obj'],['PSOE_HARD','obj']] },
+  { name: 'Station_CIA', arrays: [['CIA_BANK','obj'],['CIA_HARD','obj']] },
 ];
 
 // 各行を {q, opts:[...], correct:<idx|number[]|null>} に正規化

@@ -35,6 +35,7 @@ const CERT_EXAM_TIME = {
   pde: { min: 120, q: 45, qText: "40〜50" },
   pmle: { min: 120, q: 55, qText: "50〜60" },
   psoe: { min: 120, q: 55, qText: "50〜60" },
+  cia: { min: 150, q: 125, qText: "第1部125問・第2部100問・第3部100問" },
 };
 const certExamSeconds = (id, n) => { const t = CERT_EXAM_TIME[id]; if (!t || !n) return Math.max(600, (n || 0) * 60); return Math.max(300, Math.round((t.min * 60 * n) / t.q)); };
 

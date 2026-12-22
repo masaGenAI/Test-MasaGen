@@ -98,7 +98,7 @@ export function checkJob(dir, name, opts = {}) {
     const items = out.items;
     if (!Array.isArray(items)) return { err: ["items が配列でない"], warn, stat };
     const hard = job.kind === "hard";
-    let ties = 0, neg = 0; const seen = new Map();
+    let ties = 0, longest = 0, neg = 0; const seen = new Map(); const rk = [0, 0, 0, 0];
     items.forEach((it, i) => {
       const at = `[${i}]`;
       if (!Array.isArray(it.o) || it.o.length !== 4) return E(`${at}: 選択肢は4つ`);
@@ -107,7 +107,9 @@ export function checkJob(dir, name, opts = {}) {
       if (t.some((x) => !x.trim())) E(`${at}: 空の選択肢`);
       if (new Set(t.map(norm)).size !== 4) E(`${at}: 同じ選択肢がある`);
       const l = t.map(L), others = l.slice(1), om = Math.max(...others);
-      if (l[0] > om) E(`${at}: 正解が単独で最長（${l.join("/")}）`);
+      // 長さの手がかりは1問ずつではなく仕事全体の割合で見る（quiz-authoring 2：両方向とも潰す）
+      if (l[0] > om) longest++;
+      rk[l.filter((x) => x > l[0]).length]++; // 正解の長さの順位（0=最長 … 3=最短）
       if (l[0] === om) ties++;
       if (t.some((x) => SELF_TAG.test(x))) E(`${at}: 誤りだと自分で言う括弧書き`);
       if (t.some((x) => ALL_OF.test(x))) E(`${at}: 「上記のすべて」型の選択肢`);
@@ -126,7 +128,14 @@ export function checkJob(dir, name, opts = {}) {
     templCheck(job.kind, items);
     const rate = items.length ? ties / items.length : 0;
     stat.tieRate = Math.round(rate * 100) + "%";
-    if (items.length >= 20 && (rate < 0.12 || rate > 0.4)) E(`正解と最長の誤りが同じ文字数の問題が ${stat.tieRate}（15〜35% にする）`);
+    const lrate = items.length ? longest / items.length : 0;
+    stat.longestRate = Math.round(lrate * 100) + "%";
+    // 正解が単独最長の割合は 1/4 の近く（0% も 70% も同じく悪い）。同じ字数の問題は多すぎないこと
+    if (items.length >= 20 && (lrate < 0.15 || lrate > 0.35)) E(`正解が単独で最長の問題が ${stat.longestRate}（15〜35% にする。0% だと「最長を消す」で1択減らせる）`);
+    stat.rank = rk.map((x) => Math.round((x / Math.max(1, items.length)) * 100) + "%").join("/");
+    if (items.length >= 20 && rk.some((x) => x / items.length > 0.4)) W(`正解の長さの順位が偏っている（最長→最短 ${stat.rank}。どれも40%まで）`);
+    if (items.length >= 20 && rk.slice(1, 3).some((x) => x / items.length < 0.12)) W(`正解が2番目・3番目の長さになる問題が少ない（最長→最短 ${stat.rank}。12%以上）`);
+    if (items.length >= 20 && rate > 0.4) E(`正解と最長の誤りが同じ文字数の問題が ${stat.tieRate}（40% まで）`);
     if (neg > items.length * 0.12) W(`否定形の設問が ${neg} 件（1割まで）`);
     if (items.length < 100) E(`${items.length} 件（選択式は1回100問以上）`);
   } else if (job.kind === "written") {

@@ -1013,10 +1013,10 @@ const HUB_STATIONS = [
     id: "cia",
     official: "https://www.theiia.org/en/certifications/cia/",
     code: "CIA",
-    ja: "公認内部監査人（Certified Internal Auditor）",
+    ja: "公認内部監査人（CIA）",
     en: "Certified Internal Auditor",
-    descJa: "IIA（内部監査人協会）が認定する内部監査の国際資格。3科目。いまは枠だけで、問題と対策はまだ無い。",
-    descEn: "The IIA's global internal audit credential, in three parts. Placeholder only — no questions or study material yet.",
+    descJa: "内部監査の基礎、個別業務の実施、部門の管理を問う国際資格。",
+    descEn: "Global internal audit certification: fundamentals, engagements and audit function.",
     accent: "#7A4E9C",
     deep: "#4B2E63",
     vendor: "IIA",
@@ -1029,8 +1029,8 @@ const HUB_STATIONS = [
     code: "USCPA",
     ja: "米国公認会計士（Uniform CPA Examination）",
     en: "U.S. Certified Public Accountant",
-    descJa: "米国の公認会計士試験。必須3科目と選択1科目の計4科目。いまは枠だけで、学習用のダッシュボードはあとで入れる。",
-    descEn: "The U.S. CPA Exam: three Core sections plus one Discipline section. Placeholder only — the study dashboard comes later.",
+    descJa: "米国の公認会計士試験。必須3科目と選択1科目の計4科目。開くと、学習ダッシュボード（要点表・図解・問題・模試）へ進める。",
+    descEn: "The U.S. CPA Exam: three Core sections plus one Discipline section. Opens a link to the study dashboard (key points, diagrams, questions, mock exams).",
     accent: "#7A4E9C",
     deep: "#4B2E63",
     vendor: "AICPA / NASBA",
@@ -1106,7 +1106,7 @@ const CERT_LEVEL = {
   aaism: "professional", // AAISM Advanced in AI Security Management（ISACA）
   aair: "professional", // AAIR Advanced in AI Risk（ISACA）
   aaia: "professional", // AAIA Advanced in AI Audit（ISACA）
-  cia: "professional", // CIA 公認内部監査人（IIA）
+  cia: "professional", // CIA Certified Internal Auditor
   uscpa: "professional", // USCPA 米国公認会計士（AICPA / NASBA）
   cisa: "professional", // CISA Certified Information Systems Auditor（ISACA）
   // Professional / Expert（上級・アーキテクト）
@@ -1340,6 +1340,7 @@ const CERT_CHECK = {
   pde: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・40〜50問・200 USD（税別。更新試験は 100 USD））。公式の注記：試験ガイド（英語PDF）で分野名・小項目名（英語）と比率（約22/25/20/15/18%）を確認。日本語版ガイドでは 4.2 が2つあり（AI と ML のためのデータの準備／データの共有）、ここでは 4.1〜4.3 と振り直した。比率は日本語版ガイドでは「以下」表記。認定ページには更新試験（1時間・20問・100 USD）もあり、廃止や新版の予定の記載は無かった。合格点は非公表。", "Checked against the official exam guide on 2026-11-29 (120 min, 40〜50 questions). See the official notes.", "2026-11-29"],
   pmle: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：セクション比率の合計は 101%（ガイドの「約」付き数字のまま記載）。2026-11 時点の試験ガイドは Vertex AI から Gemini Enterprise Agent Platform への移行を反映した新版。合格ラインは非公表。認定の有効期間は 2 年。公式ページに終了予定の記載なし。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
   psoe: ["changed", "2026-11-29 に公式の試験ガイドで確認（2時間・50〜60問・200 USD（税別））。公式の注記：試験ガイドの小項目（1.1〜6.2）の文言は、公式PDFを要約して取得した英語表記に基づく。日本語名は意味を変えない訳（日本語版の試験ガイドは未確認）。合格ラインは公式ページ・試験ガイドに記載がないため null。受験資格なし、有効期間2年、更新はGoogle Skillsの指定コース・スキルバッジで1年延長。公式ページに試験終了・改定の予定は書かれていない。", "Checked against the official exam guide on 2026-11-29 (120 min, 50〜60 questions). See the official notes.", "2026-11-29"],
+  cia: ["ok", "2026-12-22 に IIA 公式ページで確認。2025年版の出題範囲（3科目・11分野）。第1部125問・150分、第2部・第3部は各100問・120分。合格は600（250〜750のスケールスコア）。受験料は2027年1月4日から改定予定。キットの模擬試験は全範囲から1セット65問（5セット）。", "Checked on the IIA official pages on 2026-12-22: 2025 syllabus (3 parts, 11 domains); Part 1 125 questions/150 min, Parts 2 and 3 100 questions/120 min each; passing score 600 (scale 250-750); fees change on 4 Jan 2027. The kit mock exams draw 65 questions per set (5 sets) from all domains.", "2026-12-22"],
 };
 // 公式の学習コンテンツ（2026-11-03 に Microsoft Learn で確認）。res は試験ガイドの「Study resources」節。
 // doms は分野ごとの学習パス・モジュール等で、公式の Fundamentals 学習パスか、試験ガイド自身が案内しているものがある資格だけに載せる
@@ -1370,7 +1371,7 @@ function CertStudyLinks({ id, lang }) {
 
 
 // 資格ごとの学習記録（端末内）の保存キー。一覧のカードに解答数と正答率を出すために読む
-const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1", ace: "ace_study_v1", cdl: "cdl_study_v1", paa: "paa_study_v1", pca: "pca_study_v1", pcd: "pcd_study_v1", pcdb: "pcdb_study_v1", pcdo: "pcdo_study_v1", pcne: "pcne_study_v1", pcse: "pcse_study_v1", pde: "pde_study_v1", pmle: "pmle_study_v1", psoe: "psoe_study_v1" };
+const CERT_STORE = { clf: "clf_c02_dashboard_v1", saa: "saa_c03_study_v1", ccaf: "cca_f_study_v1", aicx: "aics_study_v2", pl900: "pl900_study_v2", ab620: "ab620_study_v2", sc500: "sc500_study_v1", sc900: "sc900_study_v1", gh600: "gh600_study_v2", ab100: "ab100_study_v2", ab410: "ab410_study_v2", ai300: "ai300_study_v2", ai103: "ai103_study_v1", ai200: "ai200_study_v1", gh900: "gh900_study_v1", gh300: "gh300_study_v1", adp: "adp_study_v3", agwa: "agwa_study_v1", dp900: "dp900_study_v1", aigp: "aigp_hub_study_v1", iso42001f: "iso42001f_hub_study_v1", iso42001li: "iso42001li_hub_study_v1", ccsk: "ccsk_hub_study_v1", cism: "cism_hub_study_v1", cisa: "cisa_hub_study_v1", aaism: "aaism_hub_study_v1", aair: "aair_hub_study_v1", aaia: "aaia_hub_study_v1", aip: "aip_study_v1", gail: "gail_study_v1", aib: "aib_study_v1", aif: "aif_study_v1", dea: "dea_study_v1", dva: "dva_study_v1", mla: "mla_study_v1", dop: "dop_study_v1", scs: "scs_study_v1", soa: "soa_study_v1", sap: "sap_study_v1", ace: "ace_study_v1", cdl: "cdl_study_v1", paa: "paa_study_v1", pca: "pca_study_v1", pcd: "pcd_study_v1", pcdb: "pcdb_study_v1", pcdo: "pcdo_study_v1", pcne: "pcne_study_v1", pcse: "pcse_study_v1", pde: "pde_study_v1", pmle: "pmle_study_v1", psoe: "psoe_study_v1", cia: "cia_study_v1" };
 function certProgress(id) {
   const key = CERT_STORE[id]; if (!key) return null;
   let st = null; try { st = JSON.parse(window.localStorage.getItem(key) || "null"); } catch (e) { return null; }
