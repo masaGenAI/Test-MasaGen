@@ -967,7 +967,7 @@ function VocabPanel({lang,t,voiceURI,onVoiceChange}){
                 </>
               )}
               <div style={{marginTop:18,fontSize:11.5,opacity:.4}}>
-                {UI_EN ? `Tap to show the ${mode==="fw"?"meaning":mode==="rev"?"spelling":"missing word"}` : `タップで${mode==="fw"?"意味":mode==="rev"?"つづり":"空欄の単語"}を表示`}
+                {UI_EN ? `The ${mode==="fw"?"meaning":mode==="rev"?"spelling":"missing word"} is hidden` : `${mode==="fw"?"意味":mode==="rev"?"つづり":"空欄の単語"}は伏せてあります`}
               </div>
             </>
           )}
@@ -1795,7 +1795,7 @@ function QuizPanel({lang,t,voiceURI}){
             {UI_EN ? `${quizType==="vocab"?"Word quiz":"Sentence quiz"} (${t.nameEn})` : `${quizType==="vocab"?"単語クイズ":"文章クイズ"}（${t.name}）`}
           </div>
           <div style={{fontSize:13.5,color:"#555",lineHeight:1.7,marginBottom:22}}>
-            {UI_EN ? (quizType==="vocab" ? (<>Multiple choice on words and meanings, mixing "word → meaning" and "meaning → word"<br/>at random. Covers the whole vocabulary. {Math.min(roundSize,activePool.length)} questions per round.</>) : (<>Questions come from the flashcard example sentences: tap tiles to build the sentence ("ordering"),<br/>or pick the sentence with the same meaning ("multiple choice"). {Math.min(roundSize,activePool.length)} questions per round.</>)) : quizType==="vocab" ? (<>単語と意味を4択で採点。「単語→意味」と「意味→単語」を<br/>ランダムに出題します。全語彙が対象。1ラウンド{Math.min(roundSize,activePool.length)}問です。</>) : (<>単語カードの例文から出題。「並べ替え」でタイルをタップして文を組み立てたり、<br/>「4択」で意味が一致する文を選んだり。1ラウンド{Math.min(roundSize,activePool.length)}問です。</>)}
+            {UI_EN ? (quizType==="vocab" ? (<>Multiple choice on words and meanings, mixing "word → meaning" and "meaning → word"<br/>at random. Covers the whole vocabulary. {Math.min(roundSize,activePool.length)} questions per round.</>) : (<>Questions come from the flashcard example sentences: tap tiles to build the sentence ("ordering"),<br/>or pick the sentence with the same meaning ("multiple choice"). {Math.min(roundSize,activePool.length)} questions per round.</>)) : quizType==="vocab" ? (<>単語と意味を4択で採点。「単語→意味」と「意味→単語」を<br/>ランダムに出題します。全語彙が対象。1ラウンド{Math.min(roundSize,activePool.length)}問です。</>) : (<>単語カードの例文から出題。「並べ替え」でタイルを並べて文を組み立てたり、<br/>「4択」で意味が一致する文を選んだり。1ラウンド{Math.min(roundSize,activePool.length)}問です。</>)}
           </div>
           <button onClick={startRound} disabled={activePool.length===0}
             style={{padding:"14px 40px",borderRadius:99,border:"none",cursor: activePool.length? "pointer":"not-allowed",
@@ -1913,7 +1913,7 @@ function QuizPanel({lang,t,voiceURI}){
             {/* 組み立て中の答え */}
             <div style={{minHeight:52,display:"flex",flexWrap:"wrap",gap:8,marginBottom:16,
               padding:"10px",background:t.soft,borderRadius:12}}>
-              {answer.length===0 && <span style={{fontSize:12.5,opacity:.4}}>{tx("下のタイルをタップして文を組み立ててください","Tap the tiles below to build the sentence")}</span>}
+              {answer.length===0 && <span style={{fontSize:12.5,opacity:.4}}>{tx("下のタイルを並べて文を組み立ててください","Arrange the tiles below to build the sentence")}</span>}
               {answer.map(tile=>(
                 <button key={tile.id} onClick={()=>unpickTile(tile)}
                   disabled={!!checked}
