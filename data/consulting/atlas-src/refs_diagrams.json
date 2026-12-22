@@ -1,0 +1,554 @@
+{
+ "コンサル思考×案件工程マップ": {
+  "own": true,
+  "basis": "このアプリの9つの思考法を案件の工程（初回訪問から合意形成まで）に割り当てた独自の整理",
+  "src": []
+ },
+ "ピラミッド原則": {
+  "atlas": "F1-03"
+ },
+ "空・雨・傘": {
+  "who": "提唱者不明。マッキンゼー東京で1982年には使用",
+  "src": [
+   {
+    "t": "相馬留美「ストーリーシンキング」PRESIDENT Online, 2011年（中川邦夫氏の説明を紹介）",
+    "u": "https://president.jp/articles/-/2425"
+   }
+  ]
+ },
+ "イシューツリー": {
+  "atlas": "F1-02"
+ },
+ "イシューツリー（2段構え）": {
+  "own": true,
+  "basis": "イシューツリーを「打ち手のレベル」で切り直し、重複を除いたアプリ独自の改訂版",
+  "src": [
+   {
+    "t": "Wikipedia「Issue tree」（McKinseyの文献やA. Chevallier, Oxford University Press, 2016 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Issue_tree"
+   }
+  ]
+ },
+ "利益ドライバーツリー": {
+  "who": "",
+  "src": [
+   {
+    "t": "University of Richmond Career Services「The Profitability Case Framework」（利益＝売上−費用の分解と profitability tree）",
+    "u": "https://careerservices.richmond.edu/blog/2025/12/03/the-profitability-case-framework-a-key-to-solving-profitability-cases/"
+   }
+  ]
+ },
+ "デュポン分解(ROE/ROIC)": {
+  "atlas": "F3-05"
+ },
+ "価格ウォーターフォール": {
+  "who": "マッキンゼーのM.マーンら（1992年HBRなど）",
+  "src": [
+   {
+    "t": "M. V. Marn & R. L. Rosiello「Managing Price, Gaining Profit」Harvard Business Review, 1992年9-10月",
+    "u": "https://hbr.org/1992/09/managing-price-gaining-profit"
+   },
+   {
+    "t": "W. L. Baker, M. V. Marn, C. C. Zawada『The Price Advantage』2nd ed., Wiley, 2010（pocket price waterfall を解説）",
+    "u": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/business-management-13ba/management-13ba1/the-price-advantage-978-0-470-48177-6"
+   }
+  ]
+ },
+ "PPMマトリクス": {
+  "atlas": "F4-02"
+ },
+ "5フォース": {
+  "atlas": "F2-02"
+ },
+ "6つの帽子": {
+  "who": "E.デボノ（1985年）",
+  "src": [
+   {
+    "t": "The de Bono Group「Six Thinking Hats」",
+    "u": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/"
+   },
+   {
+    "t": "Wikipedia「Six Thinking Hats」（E. de Bono『Six Thinking Hats』Little, Brown, 1985）",
+    "u": "https://en.wikipedia.org/wiki/Six_Thinking_Hats"
+   }
+  ]
+ },
+ "推論のはしご": {
+  "who": "C.アージリスが考案、R.ロスらが発展",
+  "src": [
+   {
+    "t": "Ed Batista「Racing Up the Ladder of Inference」2014年（Argyris 考案と紹介）",
+    "u": "https://edbatista.com/2014/02/racing-up-the-ladder-of-inference.html"
+   },
+   {
+    "t": "The Systems Thinker「The Ladder of Inference」",
+    "u": "https://thesystemsthinker.com/the-ladder-of-inference/"
+   }
+  ]
+ },
+ "生存者バイアス": {
+  "atlas": "L2-09"
+ },
+ "ダブルダイヤモンド": {
+  "who": "英国デザイン・カウンシル（2000年代前半）",
+  "src": [
+   {
+    "t": "Design Council「The Double Diamond」",
+    "u": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/"
+   }
+  ]
+ },
+ "デザイン思考5段階": {
+  "who": "スタンフォード大学d.schoolの5モード",
+  "src": [
+   {
+    "t": "Stanford d.school「Design Thinking Bootleg」",
+    "u": "https://dschool.stanford.edu/resources/design-thinking-bootleg"
+   },
+   {
+    "t": "R. F. Dam「The 5 Stages in the Design Thinking Process」Interaction Design Foundation",
+    "u": "https://ixdf.org/literature/article/5-stages-in-the-design-thinking-process"
+   }
+  ]
+ },
+ "DX成熟度の階段": {
+  "own": true,
+  "basis": "DXの成熟段階を5段に単純化したアプリ独自の階段図（DX推進指標のレベル0〜5とは区分が異なる）",
+  "src": [
+   {
+    "t": "IPA「DX推進指標のご案内」（成熟度をレベル0〜5で自己診断）",
+    "u": "https://www.ipa.go.jp/digital/dx-suishin/about.html"
+   }
+  ]
+ },
+ "Run / Grow / Transform": {
+  "who": "Gartner（IT投資の3区分）",
+  "src": [
+   {
+    "t": "University of Illinois Chicago PPMO「Portfolio Management」（Gartner の Run-Grow-Transform を解説）",
+    "u": "https://ppmo.uic.edu/portfolio-management"
+   }
+  ]
+ },
+ "RAGの流れ": {
+  "who": "P.ルイスら（2020年）",
+  "src": [
+   {
+    "t": "P. Lewis ほか「Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks」NeurIPS 2020（arXiv:2005.11401）",
+    "u": "https://arxiv.org/abs/2005.11401"
+   }
+  ]
+ },
+ "人とAIの分業": {
+  "own": true,
+  "basis": "影響度と代替可能性の2軸で人とAIの役割を4区分したアプリ独自の整理",
+  "src": [
+   {
+    "t": "S. Amershi et al.「Guidelines for Human-AI Interaction」CHI 2019（Microsoft Research）",
+    "u": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+   },
+   {
+    "t": "M. Vaccaro, A. Almaatouq, T. Malone「When combinations of humans and AI are useful」Nature Human Behaviour, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/"
+   },
+   {
+    "t": "F. Dell'Acqua ほか「Navigating the Jagged Technological Frontier」HBS Working Paper 24-013, 2023",
+    "u": "https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf"
+   }
+  ]
+ },
+ "AIリスク階層": {
+  "atlas": "F3-10"
+ },
+ "MECE": {
+  "atlas": "F1-01"
+ },
+ "演繹と帰納": {
+  "who": "演繹はアリストテレス以来の論理学の区分",
+  "src": [
+   {
+    "t": "T. Shanahan「Deductive and Inductive Arguments」Internet Encyclopedia of Philosophy",
+    "u": "https://iep.utm.edu/deductive-inductive-arguments/"
+   },
+   {
+    "t": "Stanford Encyclopedia of Philosophy「Inductive Logic」",
+    "u": "https://plato.stanford.edu/entries/logic-inductive/"
+   }
+  ]
+ },
+ "So What / Why So": {
+  "atlas": "F1-04"
+ },
+ "なぜなぜ分析": {
+  "atlas": "F6-02"
+ },
+ "仮説検証サイクル": {
+  "atlas": "F1-05"
+ },
+ "フェルミ推定": {
+  "atlas": "F1-08"
+ },
+ "相関と因果": {
+  "who": "共通原因の原理：H.ライヘンバッハ",
+  "src": [
+   {
+    "t": "Stanford Encyclopedia of Philosophy「Probabilistic Causation」（疑似相関と共通原因）",
+    "u": "https://plato.stanford.edu/entries/causation-probabilistic/"
+   }
+  ]
+ },
+ "確証バイアス": {
+  "atlas": "L2-03"
+ },
+ "トゥールミンモデル": {
+  "who": "S.トゥールミン（1958年）",
+  "src": [
+   {
+    "t": "Purdue OWL「Toulmin Argument」",
+    "u": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html"
+   }
+  ]
+ },
+ "事実・解釈・意見": {
+  "own": true,
+  "basis": "事実と意見を分ける作文・論理の基本を「事実・解釈・意見」の3層にまとめたもの",
+  "src": [
+   {
+    "t": "木下是雄『理科系の作文技術（改版）』中公新書, 2002（CiNii書誌）",
+    "u": "https://ci.nii.ac.jp/ncid/BA60858971"
+   }
+  ]
+ },
+ "ベースレートの誤り": {
+  "who": "D.カーネマン／A.トベルスキー（1973年）",
+  "src": [
+   {
+    "t": "D. Kahneman & A. Tversky「On the psychology of prediction」『Judgment under Uncertainty』Cambridge University Press, 1982, pp.48-68（初出1973）",
+    "u": "https://www.cambridge.org/core/books/judgment-under-uncertainty/on-the-psychology-of-prediction/8B2E60F150DA1BBA2BFEB5B3FCDA74C6"
+   },
+   {
+    "t": "M. Bar-Hillel「The Base-Rate Fallacy in Probability Judgments」（Hebrew University Discussion Paper 732。初出 Acta Psychologica, 1980）",
+    "u": "https://ideas.repec.org/p/huj/dispap/dp732.html"
+   }
+  ]
+ },
+ "アンカリング": {
+  "atlas": "L2-04"
+ },
+ "論理的誤謬": {
+  "who": "アリストテレス以来の論理学の分野",
+  "src": [
+   {
+    "t": "Stanford Encyclopedia of Philosophy「Fallacies」",
+    "u": "https://plato.stanford.edu/entries/fallacies/"
+   }
+  ]
+ },
+ "グッドハートの法則": {
+  "atlas": "L3-07"
+ },
+ "利用可能性ヒューリスティック": {
+  "who": "A.トベルスキー／D.カーネマン（1973年）",
+  "src": [
+   {
+    "t": "A. Tversky & D. Kahneman「Availability: A heuristic for judging frequency and probability」『Judgment under Uncertainty』Cambridge University Press, 1982, pp.163-178（初出1973）",
+    "u": "https://www.cambridge.org/core/books/judgment-under-uncertainty/availability-a-heuristic-for-judging-frequency-and-probability/91C188C49E8AF2DCFD730F8047117671"
+   }
+  ]
+ },
+ "SCAMPER": {
+  "who": "B.イバール（オズボーンの問いを再編）",
+  "src": [
+   {
+    "t": "B. Eberle『Scamper: Creative Games and Activities for Imagination Development』Prufrock Press（合本版 2008）",
+    "u": "https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462"
+   },
+   {
+    "t": "University of Cambridge IfM「Osborn's Checklist」（A. F. Osborn『Applied Imagination』Scribner, 1957 を典拠に記載）",
+    "u": "https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/osborns-checklist"
+   }
+  ]
+ },
+ "前提逆転法": {
+  "who": "",
+  "src": [
+   {
+    "t": "V. Govindarajan ほか「Reverse Thinking for Strategic Advantage」California Management Review Insight, 2025年",
+    "u": "https://cmr.berkeley.edu/2025/07/reverse-thinking-for-strategic-advantage"
+   },
+   {
+    "t": "LibreTexts『Developing New Products and Services』6.8 Creativity Techniques",
+    "u": "https://biz.libretexts.org/Bookshelves/Business/Entrepreneurship/Developing_New_Products_and_Services/06%3A_Facilitating_Creativity_and_Innovation/6.08%3A_Creativity_Techniques"
+   }
+  ]
+ },
+ "水平と垂直思考": {
+  "who": "E.デボノ（1967年）",
+  "src": [
+   {
+    "t": "Wikipedia「Lateral thinking」（E. de Bono が1967年に提唱。random entry などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Lateral_thinking"
+   }
+  ]
+ },
+ "アナロジー思考": {
+  "who": "経営戦略への応用：G.ガヴェッティら",
+  "src": [
+   {
+    "t": "G. Gavetti & J. W. Rivkin「How Strategists Really Think: Tapping the Power of Analogy」Harvard Business Review, 2005年4月",
+    "u": "https://hbr.org/2005/04/how-strategists-really-think-tapping-the-power-of-analogy"
+   }
+  ]
+ },
+ "ランダム刺激法": {
+  "who": "E.デボノ（水平思考の技法）",
+  "src": [
+   {
+    "t": "Wikipedia「Lateral thinking」（E. de Bono が1967年に提唱。random entry などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Lateral_thinking"
+   }
+  ]
+ },
+ "逆ブレインストーミング": {
+  "who": "",
+  "src": [
+   {
+    "t": "Miro「Reverse Brainstorming: Solving Problems by Working Backward」（ツール提供企業の解説）",
+    "u": "https://miro.com/brainstorming/what-is-reverse-brainstorming/"
+   }
+  ]
+ },
+ "マンダラート": {
+  "who": "今泉浩晃（1987年の著書）",
+  "src": [
+   {
+    "t": "今泉浩晃『創造性を高めるメモ学入門 : Mandal-art』日本実業出版社, 1987（国立国会図書館の書誌）",
+    "u": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001885166"
+   }
+  ]
+ },
+ "オズボーンのチェックリスト": {
+  "who": "A.オズボーン（1950年代）",
+  "src": [
+   {
+    "t": "University of Cambridge IfM「Osborn's Checklist」（A. F. Osborn『Applied Imagination』Scribner, 1957 を典拠に記載）",
+    "u": "https://www.ifm.eng.cam.ac.uk/research/dmg/tools-and-techniques/osborns-checklist"
+   }
+  ]
+ },
+ "強制連結法": {
+  "who": "",
+  "src": [
+   {
+    "t": "University of Udine『Creativity Handbook』「Forced Association」",
+    "u": "https://create-labgest.uniud.it/Handbook/techniques/List/ForcedAssociation.php"
+   }
+  ]
+ },
+ "発散と収束": {
+  "who": "J.P.ギルフォードの発散的・収束的思考",
+  "src": [
+   {
+    "t": "Wikipedia「Divergent thinking」（J. P. Guilford が1956年に命名と紹介）",
+    "u": "https://en.wikipedia.org/wiki/Divergent_thinking"
+   },
+   {
+    "t": "Design Council「The Double Diamond」",
+    "u": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/"
+   }
+  ]
+ },
+ "ブレスト4原則": {
+  "who": "A.オズボーン（1950年代に体系化）",
+  "src": [
+   {
+    "t": "Wikipedia「Brainstorming」（A. F. Osborn『Applied Imagination』1953 の4原則を紹介）",
+    "u": "https://en.wikipedia.org/wiki/Brainstorming"
+   }
+  ]
+ },
+ "KJ法": {
+  "who": "川喜田二郎（1967年『発想法』）",
+  "src": [
+   {
+    "t": "川喜田二郎『発想法 : 創造性開発のために』中公新書, 1967（国立国会図書館の書誌）",
+    "u": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001091965"
+   }
+  ]
+ },
+ "リーン(構築-計測-学習)": {
+  "atlas": "S3-03"
+ },
+ "MVP": {
+  "who": "E.リース『リーン・スタートアップ』で普及",
+  "src": [
+   {
+    "t": "S. Paul「Minimum Viable Product (MVP): Definition」Nielsen Norman Group, 2026年",
+    "u": "https://www.nngroup.com/articles/mvp-definition"
+   }
+  ]
+ },
+ "JTBD(片付けたい用事)": {
+  "atlas": "F2-05"
+ },
+ "プロトタイプの忠実度": {
+  "who": "",
+  "src": [
+   {
+    "t": "K. Pernice「UX Prototypes: Low Fidelity vs. High Fidelity」Nielsen Norman Group, 2016年",
+    "u": "https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/"
+   }
+  ]
+ },
+ "デザインスプリント": {
+  "who": "J.ナップ（Google→GV、2010年代）",
+  "src": [
+   {
+    "t": "GV「The Design Sprint」",
+    "u": "https://www.gv.com/sprint/"
+   }
+  ]
+ },
+ "3C分析": {
+  "atlas": "F2-03"
+ },
+ "SWOT / TOWS": {
+  "atlas": "F3-04"
+ },
+ "バリューチェーン": {
+  "atlas": "F3-01"
+ },
+ "7Sフレームワーク": {
+  "atlas": "F3-03"
+ },
+ "デジタイゼーション3層": {
+  "who": "経産省DXレポート2（2020年）などの整理",
+  "src": [
+   {
+    "t": "総務省『令和3年版 情報通信白書』「デジタル・トランスフォーメーションの定義」",
+    "u": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r03/html/nd112210.html"
+   }
+  ]
+ },
+ "両利きの経営": {
+  "atlas": "S2-04"
+ },
+ "SoR / SoE / SoI": {
+  "who": "SoR/SoE：G.ムーア（2011年、AIIM）",
+  "src": [
+   {
+    "t": "AIIM「New Geoffrey Moore White Paper on The Future of Enterprise IT」2011年",
+    "u": "https://info.aiim.org/aiim-blog/newaiimo/2011/01/19/new-geoffrey-moore-white-paper-on-future-of-enterprise-it"
+   }
+  ]
+ },
+ "Build / Buy / Partner": {
+  "who": "関連：L.カプロン／W.ミッチェル（2012年）",
+  "src": [
+   {
+    "t": "L. Capron & W. Mitchell『Build, Borrow, or Buy: Solving the Growth Dilemma』Harvard Business Review Press, 2012",
+    "u": "https://store.hbr.org/product/build-borrow-or-buy-solving-the-growth-dilemma/10808"
+   }
+  ]
+ },
+ "People-Process-Technology": {
+  "who": "原型：H.レヴィットのダイヤモンド（1965年）",
+  "src": [
+   {
+    "t": "Penn State World Campus WFED582「Leavitt's diamond model」（task・structure・technology・human の4要素）",
+    "u": "https://courses.worldcampus.psu.edu/welcome/wfed582/001/content/04_lesson/03_page.html"
+   }
+  ]
+ },
+ "データ活用の4段階": {
+  "who": "Gartnerの分析4類型",
+  "src": [
+   {
+    "t": "S. Del Rowe「Gartner Data and Analytics Summit 2017, Day 2: The Evolution of Analytics」destinationCRM, 2017年",
+    "u": "https://www.destinationcrm.com/Articles/ReadArticle.aspx?ArticleID=116832"
+   }
+  ]
+ },
+ "カスタマージャーニー": {
+  "atlas": "F2-06"
+ },
+ "PoCの谷": {
+  "own": true,
+  "basis": "「死の谷」の比喩をAIのPoCから本番化への壁に当てはめたアプリ独自の図",
+  "src": [
+   {
+    "t": "D. Ramel「Gartner Predicts Wave of Abandoned AI Projects」Campus Technology, 2024年（生成AI案件の30%以上がPoC後に中止との予測）",
+    "u": "https://campustechnology.com/articles/2024/08/06/gartner-predicts-wave-of-abandoned-ai-projects.aspx"
+   }
+  ]
+ },
+ "MLライフサイクル": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google Cloud Architecture Center「MLOps: Continuous delivery and automation pipelines in machine learning」",
+    "u": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+   }
+  ]
+ },
+ "RAG/FT/プロンプトの順序": {
+  "atlas": "F4-11"
+ },
+ "混同行列(精度/再現率)": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google Machine Learning Crash Course「Thresholds and the confusion matrix」",
+    "u": "https://developers.google.com/machine-learning/crash-course/classification/thresholding"
+   },
+   {
+    "t": "Google Machine Learning Crash Course「Accuracy, recall, precision, and related metrics」",
+    "u": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+   }
+  ]
+ },
+ "AIエージェントのループ": {
+  "who": "",
+  "src": [
+   {
+    "t": "Anthropic「Building effective agents」2024",
+    "u": "https://www.anthropic.com/engineering/building-effective-agents"
+   },
+   {
+    "t": "S. Yao ほか「ReAct: Synergizing Reasoning and Acting in Language Models」arXiv:2210.03629, 2022",
+    "u": "https://arxiv.org/abs/2210.03629"
+   }
+  ]
+ },
+ "機械学習の3類型": {
+  "who": "",
+  "src": [
+   {
+    "t": "IBM Think「Five machine learning types to know」2023年（教師あり・教師なし・強化学習を含む）",
+    "u": "https://www.ibm.com/think/topics/machine-learning-types"
+   }
+  ]
+ },
+ "MLOps継続ループ": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google Cloud Architecture Center「MLOps: Continuous delivery and automation pipelines in machine learning」",
+    "u": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+   }
+  ]
+ },
+ "ガードレール": {
+  "who": "",
+  "src": [
+   {
+    "t": "T. Rebedea ほか「NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails」arXiv:2310.10501, 2023",
+    "u": "https://arxiv.org/abs/2310.10501"
+   },
+   {
+    "t": "OWASP Gen AI Security Project「Top 10 for LLM Applications 2025」",
+    "u": "https://genai.owasp.org/llm-top-10/"
+   }
+  ]
+ }
+}

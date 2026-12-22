@@ -1,0 +1,1051 @@
+{
+ "MECE": {
+  "atlas": "F1-01"
+ },
+ "ピラミッド原則": {
+  "atlas": "F1-03"
+ },
+ "イシューツリー": {
+  "atlas": "F1-02"
+ },
+ "仮説思考": {
+  "atlas": "F1-05"
+ },
+ "論点思考": {
+  "who": "内田和成（2010年の同名書）",
+  "src": [
+   {
+    "t": "内田和成『論点思考』東洋経済新報社, 2010",
+    "u": "https://str.toyokeizai.net/books/9784492556559/"
+   }
+  ]
+ },
+ "空・雨・傘": {
+  "who": "マッキンゼー日本支社で開発されたとされる",
+  "src": [
+   {
+    "t": "松本利明「マッキンゼーが｢報告･連絡･相談｣よりも｢ソラ･アメ･カサ｣を重視している理由」PRESIDENT Online",
+    "u": "https://president.jp/articles/-/52846"
+   },
+   {
+    "t": "総務省 統計データ利活用センター「EBPMのためのデータ利活用実践ガイドブック分冊版 第6章」（空・雨・傘サイクル, PDF）",
+    "u": "https://www.stat.go.jp/dstart/point/guidebook/pdf/guide2025-6.pdf"
+   }
+  ]
+ },
+ "So What? / Why So?": {
+  "atlas": "F1-04"
+ },
+ "演繹法": {
+  "who": "",
+  "src": [
+   {
+    "t": "T. Shanahan「Deductive and Inductive Arguments」Internet Encyclopedia of Philosophy",
+    "u": "https://iep.utm.edu/deductive-inductive-arguments/"
+   }
+  ]
+ },
+ "帰納法": {
+  "who": "",
+  "src": [
+   {
+    "t": "T. Shanahan「Deductive and Inductive Arguments」Internet Encyclopedia of Philosophy",
+    "u": "https://iep.utm.edu/deductive-inductive-arguments/"
+   }
+  ]
+ },
+ "SCQ": {
+  "who": "B.ミント（SCQ Framework）",
+  "src": [
+   {
+    "t": "Barbara Minto 公式サイト（SCQ Framework の講座説明）",
+    "u": "https://www.barbaraminto.com/"
+   }
+  ]
+ },
+ "Answer First": {
+  "who": "ベインが研修で掲げる手法名",
+  "src": [
+   {
+    "t": "Bain & Company「Bain Academy」案内資料（PDF）",
+    "u": "https://www.bain.com/contentassets/cae9fe88424c4f2d823082094c425b7c/bain-academy-brochure.pdf"
+   }
+  ]
+ },
+ "Day 1仮説": {
+  "who": "コンサルティング実務の慣用語（原典は特定できず）",
+  "src": [
+   {
+    "t": "内田和成『仮説思考』東洋経済新報社, 2006",
+    "u": "https://str.toyokeizai.net/books/9784492555552/"
+   },
+   {
+    "t": "A. Buteau「Lessons from Ethan M. Rasiel」（同書の要点を紹介する個人サイト）",
+    "u": "https://www.antoinebuteau.com/lessons-from-ethan-m-rasiel/"
+   }
+  ]
+ },
+ "80/20ルール": {
+  "atlas": "L1-01"
+ },
+ "エレベーターテスト": {
+  "who": "E.ラジエルの著書（1999年）で紹介",
+  "src": [
+   {
+    "t": "E. M. Rasiel『The McKinsey Way』McGraw-Hill, 1999（出版社の書籍ページ）",
+    "u": "https://www.mheducation.com/highered/mhp/product/mckinsey-way.html?viewOption=student"
+   },
+   {
+    "t": "A. Buteau「Lessons from Ethan M. Rasiel」（同書の要点を紹介する個人サイト）",
+    "u": "https://www.antoinebuteau.com/lessons-from-ethan-m-rasiel/"
+   }
+  ]
+ },
+ "確証バイアス": {
+  "atlas": "L2-03"
+ },
+ "アンカリング": {
+  "atlas": "L2-04"
+ },
+ "サンクコストの誤謬": {
+  "atlas": "L2-05"
+ },
+ "生存者バイアス": {
+  "atlas": "L2-09"
+ },
+ "利用可能性ヒューリスティック": {
+  "who": "A.トベルスキー、D.カーネマン（1973年）",
+  "src": [
+   {
+    "t": "APA Dictionary of Psychology「availability heuristic」",
+    "u": "https://dictionary.apa.org/availability-heuristic"
+   }
+  ]
+ },
+ "基準率の無視": {
+  "who": "",
+  "src": [
+   {
+    "t": "APA Dictionary of Psychology「base-rate fallacy」",
+    "u": "https://dictionary.apa.org/base-rate-fallacy"
+   }
+  ]
+ },
+ "ハロー効果": {
+  "who": "E.L.ソーンダイク（1920年の評定誤差研究）",
+  "src": [
+   {
+    "t": "E. L. Thorndike「A constant error in psychological ratings」Journal of Applied Psychology, 4(1), 1920",
+    "u": "https://zenodo.org/records/1429134"
+   },
+   {
+    "t": "APA Dictionary of Psychology「halo effect」",
+    "u": "https://dictionary.apa.org/halo-effect"
+   }
+  ]
+ },
+ "フレーミング効果": {
+  "atlas": "L2-16"
+ },
+ "集団思考": {
+  "atlas": "L3-09"
+ },
+ "ストローマン": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（Straw Manの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "対人論証": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（Ad Hominemの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "誤った二分法": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（False Dilemmaの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "滑り坂論法": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（Slippery Slopeの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "前後即因果の誤謬": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（Post Hocの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "交絡因子": {
+  "who": "",
+  "src": [
+   {
+    "t": "L. K. Alexander ほか「Confounding Bias, Part I」ERIC Notebook（UNC公衆衛生大学院）",
+    "u": "https://sph.unc.edu/wp-content/uploads/sites/112/2015/07/nciph_ERIC11.pdf"
+   }
+  ]
+ },
+ "外部視点": {
+  "atlas": "F6-13"
+ },
+ "水平思考": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "de Bono Group 公式「Lateral Thinking」",
+    "u": "https://www.debonogroup.com/services/core-programs/lateral-thinking/"
+   }
+  ]
+ },
+ "垂直思考": {
+  "who": "デボノが水平思考と対比して用いた呼び方",
+  "src": [
+   {
+    "t": "de Bono Group 公式「Lateral Thinking」",
+    "u": "https://www.debonogroup.com/services/core-programs/lateral-thinking/"
+   }
+  ]
+ },
+ "6つの帽子": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "de Bono Group 公式「Six Thinking Hats」",
+    "u": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/"
+   }
+  ]
+ },
+ "PO(挑発)": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "E. de Bono「Serious Creativity」（debono.com掲載の著者論考）",
+    "u": "https://www.debono.com/serious-creativity-article"
+   },
+   {
+    "t": "Wikipedia「Po (lateral thinking)」（de Bono『The Mechanism of Mind』1969 などを紹介）",
+    "u": "https://en.wikipedia.org/wiki/Po_(lateral_thinking)"
+   }
+  ]
+ },
+ "ランダム刺激法": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "de Bono Group 公式「Lateral Thinking」",
+    "u": "https://www.debonogroup.com/services/core-programs/lateral-thinking/"
+   },
+   {
+    "t": "E. de Bono「Serious Creativity」（debono.com掲載の著者論考）",
+    "u": "https://www.debono.com/serious-creativity-article"
+   }
+  ]
+ },
+ "概念扇": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "UCSD CSE講義資料「Serious Creativity」要約シート（Concept Fan の項, PDF）",
+    "u": "https://cseweb.ucsd.edu/classes/fa11/cse118-a/creativity.pdf"
+   }
+  ]
+ },
+ "問題の再定義": {
+  "who": "",
+  "src": [
+   {
+    "t": "T. Wedell-Wedellsborg「Are You Solving the Right Problems?」Harvard Business Review, 2017",
+    "u": "https://hbr.org/2017/01/are-you-solving-the-right-problems"
+   }
+  ]
+ },
+ "移動価値": {
+  "who": "E.デボノ",
+  "src": [
+   {
+    "t": "E. de Bono「Serious Creativity」（debono.com掲載の著者論考）",
+    "u": "https://www.debono.com/serious-creativity-article"
+   }
+  ]
+ },
+ "ブレインストーミング": {
+  "who": "A.F.オズボーン（『Applied Imagination』1953）",
+  "src": [
+   {
+    "t": "「The History of Brainstorming: Alex Osborn」Regent University, Journal of Transformative Innovation",
+    "u": "https://www.regent.edu/journal/journal-of-transformative-innovation/the-history-of-brainstorming-alex-osborn/"
+   }
+  ]
+ },
+ "SCAMPER": {
+  "who": "B.エバール（オズボーンの問いを整理）",
+  "src": [
+   {
+    "t": "B. Eberle『Scamper: Creative Games and Activities for Imagination Development』Prufrock Press（Routledge書籍ページ）",
+    "u": "https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462"
+   }
+  ]
+ },
+ "デザイン思考": {
+  "who": "スタンフォード大d.schoolの5段階が代表例",
+  "src": [
+   {
+    "t": "Stanford d.school「Design Thinking Bootleg」",
+    "u": "https://dschool.stanford.edu/resources/design-thinking-bootleg"
+   }
+  ]
+ },
+ "TRIZ": {
+  "who": "G.アルトシュラー（旧ソ連、1946年〜）",
+  "src": [
+   {
+    "t": "MATRIZ Official「Inventive Principles」",
+    "u": "https://wiki.matriz.org/docs/triz/problem-solving-tools-5890/contradictions/inventive-principles-6023/"
+   }
+  ]
+ },
+ "アナロジー思考": {
+  "who": "",
+  "src": [
+   {
+    "t": "G. Gavetti, J. W. Rivkin「How Strategists Really Think: Tapping the Power of Analogy」Harvard Business Review, 2005",
+    "u": "https://hbr.org/2005/04/how-strategists-really-think-tapping-the-power-of-analogy"
+   }
+  ]
+ },
+ "KJ法": {
+  "who": "川喜田二郎（『発想法』1967年）",
+  "src": [
+   {
+    "t": "川喜田二郎『発想法 創造性開発のために』中央公論社（中公新書）, 1967（国立国会図書館サーチ）",
+    "u": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001091965"
+   }
+  ]
+ },
+ "ブレインライティング": {
+  "who": "B.ロールバッハ（1968〜69年）",
+  "src": [
+   {
+    "t": "B. Rohrbach「Kreativ nach Regeln – Methode 635」Absatzwirtschaft, 12, 1969（書誌はWikipedia「6-3-5 Brainwriting」で確認）",
+    "u": "https://en.wikipedia.org/wiki/6-3-5_Brainwriting"
+   }
+  ]
+ },
+ "発散と収束": {
+  "who": "",
+  "src": [
+   {
+    "t": "Design Council「The Double Diamond」",
+    "u": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/"
+   }
+  ]
+ },
+ "HMW": {
+  "who": "",
+  "src": [
+   {
+    "t": "IDEO.org Design Kit「How Might We」",
+    "u": "https://www.designkit.org/methods/how-might-we.html"
+   }
+  ]
+ },
+ "3C": {
+  "atlas": "F2-03"
+ },
+ "4P": {
+  "atlas": "F4-05"
+ },
+ "5フォース": {
+  "atlas": "F2-02"
+ },
+ "SWOT": {
+  "atlas": "F3-04"
+ },
+ "PEST": {
+  "atlas": "F2-01"
+ },
+ "バリューチェーン": {
+  "atlas": "F3-01"
+ },
+ "7S": {
+  "atlas": "F3-03"
+ },
+ "ドライバーツリー": {
+  "atlas": "F5-03"
+ },
+ "TAM/SAM/SOM": {
+  "who": "",
+  "src": [
+   {
+    "t": "TechTarget「TAM SAM SOM」定義",
+    "u": "https://www.techtarget.com/enterprise-software/definition/TAM-SAM-SOM"
+   }
+  ]
+ },
+ "STP": {
+  "atlas": "F4-04"
+ },
+ "損益分岐点": {
+  "who": "",
+  "src": [
+   {
+    "t": "米国中小企業庁（SBA）「Break-even point」",
+    "u": "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point"
+   }
+  ]
+ },
+ "フェルミ推定": {
+  "atlas": "F1-08"
+ },
+ "アブダクション": {
+  "who": "C.S.パースが提示した推論形式",
+  "src": [
+   {
+    "t": "I. Douven「Abduction」Stanford Encyclopedia of Philosophy",
+    "u": "https://plato.stanford.edu/entries/abduction/"
+   }
+  ]
+ },
+ "必要条件と十分条件": {
+  "who": "",
+  "src": [
+   {
+    "t": "A. Brennan「Necessary and Sufficient Conditions」Stanford Encyclopedia of Philosophy",
+    "u": "https://plato.stanford.edu/entries/necessary-sufficient/"
+   }
+  ]
+ },
+ "後件肯定": {
+  "who": "",
+  "src": [
+   {
+    "t": "Internet Encyclopedia of Philosophy「Fallacies」（Affirming the Consequentの項）",
+    "u": "https://iep.utm.edu/fallacy/"
+   }
+  ]
+ },
+ "ガバニングメッセージ": {
+  "who": "B.ミントのピラミッド原則に基づく考え方",
+  "src": [
+   {
+    "t": "Barbara Minto 公式サイト「Concept」（一つの考えで束ねるピラミッド）",
+    "u": "https://barbaraminto.com/concept"
+   }
+  ]
+ },
+ "ゼロベース思考": {
+  "atlas": "F1-09"
+ },
+ "シナリオプランニング": {
+  "atlas": "F2-04"
+ },
+ "なぜなぜ分析(5 Whys)": {
+  "atlas": "F6-02"
+ },
+ "論理の飛躍": {
+  "who": "論拠（warrant）の枠組みはS.トゥールミン",
+  "src": [
+   {
+    "t": "Purdue OWL「Toulmin Argument」",
+    "u": "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html"
+   },
+   {
+    "t": "Wikipedia「Jumping to conclusions」",
+    "u": "https://en.wikipedia.org/wiki/Jumping_to_conclusions"
+   }
+  ]
+ },
+ "シンプソンのパラドックス": {
+  "atlas": "L1-17"
+ },
+ "計画錯誤": {
+  "atlas": "L2-08"
+ },
+ "グッドハートの法則": {
+  "atlas": "L3-07"
+ },
+ "マクナマラの誤謬": {
+  "who": "D.ヤンケロビッチが命名（1971年）",
+  "src": [
+   {
+    "t": "D. Yankelovichが命名（解説：Wikipedia「McNamara fallacy」）",
+    "u": "https://en.wikipedia.org/wiki/McNamara_fallacy"
+   }
+  ]
+ },
+ "認知的不協和": {
+  "who": "L.フェスティンガー（1957年）",
+  "src": [
+   {
+    "t": "L. Festinger『A Theory of Cognitive Dissonance』Stanford University Press, 1957（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Cognitive_dissonance"
+   }
+  ]
+ },
+ "損失回避": {
+  "atlas": "L2-02"
+ },
+ "後知恵バイアス": {
+  "who": "B.フィッシュホフ（1975年）",
+  "src": [
+   {
+    "t": "B. Fischhoff「Hindsight ≠ foresight」Journal of Experimental Psychology: HPP, 1(3), 1975（再録：Qual Saf Health Care, 2003／PMC）",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1743746/"
+   }
+  ]
+ },
+ "平均への回帰": {
+  "atlas": "L1-05"
+ },
+ "反証可能性": {
+  "who": "K.ポパー（1934年『探究の論理』）",
+  "src": [
+   {
+    "t": "Stanford Encyclopedia of Philosophy「Karl Popper」",
+    "u": "https://plato.stanford.edu/entries/popper/"
+   }
+  ]
+ },
+ "SIT(体系的発明思考)": {
+  "who": "イスラエル発（J.ゴールデンバーグら）",
+  "src": [
+   {
+    "t": "SIT公式「The SIT Method」",
+    "u": "https://www.sitsite.com/method/"
+   }
+  ]
+ },
+ "課題統合": {
+  "who": "SIT（体系的発明思考）の型の一つ",
+  "src": [
+   {
+    "t": "SIT公式「Task Unification」",
+    "u": "https://www.sitsite.com/method/task-unification/"
+   }
+  ]
+ },
+ "属性依存": {
+  "who": "SIT（体系的発明思考）の型の一つ",
+  "src": [
+   {
+    "t": "SIT公式「Attribute Dependency」",
+    "u": "https://www.sitsite.com/method/attribute-dependency/"
+   }
+  ]
+ },
+ "PMI": {
+  "who": "E.デボノ（CoRT思考レッスン）",
+  "src": [
+   {
+    "t": "de Bono公式「de Bono Thinking Lessons」",
+    "u": "https://www.debono.com/de-bono-thinking-lessons-1"
+   }
+  ]
+ },
+ "OPV(他者の視点)": {
+  "who": "E.デボノ（CoRT思考レッスン）",
+  "src": [
+   {
+    "t": "de Bono公式「de Bono Thinking Lessons」",
+    "u": "https://www.debono.com/de-bono-thinking-lessons-1"
+   }
+  ]
+ },
+ "エスケープ": {
+  "who": "E.デボノ（水平思考の挑発技法）",
+  "src": [
+   {
+    "t": "E. de Bonoの水平思考（解説：Wikipedia「Lateral thinking」）",
+    "u": "https://en.wikipedia.org/wiki/Lateral_thinking"
+   }
+  ]
+ },
+ "バックキャスティング": {
+  "who": "J.B.ロビンソンらが手法化（1980〜90年）",
+  "src": [
+   {
+    "t": "J. B. Robinsonの手法（解説：Wikipedia「Backcasting」）",
+    "u": "https://en.wikipedia.org/wiki/Backcasting"
+   }
+  ]
+ },
+ "チェスタトンの柵": {
+  "who": "G.K.チェスタトン（1929年）",
+  "src": [
+   {
+    "t": "G. K. Chesterton『The Thing』1929（全文、\"The Drift from Domesticity\"）",
+    "u": "https://www.gkc.org.uk/gkc/books/The_Thing.txt"
+   }
+  ]
+ },
+ "機能的固着": {
+  "who": "K.ドゥンカー（1945年）",
+  "src": [
+   {
+    "t": "K. Duncker「On problem-solving」Psychological Monographs, 1945（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Functional_fixedness"
+   }
+  ]
+ },
+ "デザイン固着": {
+  "who": "D.ジャンソンとS.スミス（1991年）",
+  "src": [
+   {
+    "t": "原典 Jansson & Smith「Design fixation」Design Studies 12(1), 1991 を引く総説（AI EDAM 28巻2号, Cambridge Core）",
+    "u": "https://www.cambridge.org/core/journals/ai-edam/article/design-fixation-classifications-and-modern-methods-of-prevention/A4F74AE59E42615EC7FDF1DAD3553FFC"
+   },
+   {
+    "t": "S. P. Dow ほか「Parallel Prototyping Leads to Better Design Results…」ACM TOCHI, 2010（著者の投稿版）",
+    "u": "https://hci.stanford.edu/publications/2010/parallel-prototyping/ParallelPrototyping2010-submitted.pdf"
+   }
+  ]
+ },
+ "オズの魔法使い型": {
+  "who": "J.ケリーが命名（1983年）",
+  "src": [
+   {
+    "t": "Nielsen Norman Group「The Wizard of Oz Method in UX」",
+    "u": "https://www.nngroup.com/articles/wizard-of-oz/"
+   }
+  ]
+ },
+ "コンシェルジュMVP": {
+  "who": "E.リース『リーン・スタートアップ』で普及",
+  "src": [
+   {
+    "t": "Learning Loop「Concierge MVP」",
+    "u": "https://learningloop.io/plays/concierge"
+   }
+  ]
+ },
+ "逆ブレインストーミング": {
+  "who": "",
+  "src": [
+   {
+    "t": "UNFCCC「Reverse Brainstorming」手順資料",
+    "u": "https://unfccc.int/sites/default/files/resource/Reverse_Brainstorming.pdf"
+   }
+  ]
+ },
+ "リトル・ベッツ": {
+  "who": "P.シムズ（2011年）",
+  "src": [
+   {
+    "t": "P. Sims『Little Bets』Free Press, 2011（解説：Wikipedia）",
+    "u": "https://en.wikipedia.org/wiki/Little_Bets"
+   }
+  ]
+ },
+ "形態分析法": {
+  "who": "F.ツビッキー（1940年代）",
+  "src": [
+   {
+    "t": "T. Ritchey「General Morphological Analysis」Swedish Morphological Society",
+    "u": "https://www.swemorph.com/ma.html"
+   }
+  ]
+ },
+ "ジョブ理論": {
+  "atlas": "F2-05"
+ },
+ "デュポン分解": {
+  "atlas": "F3-05"
+ },
+ "ポケットプライス": {
+  "who": "M.マーンとR.ロシエロ（1992年）",
+  "src": [
+   {
+    "t": "M. V. Marn & R. L. Rosiello「Managing Price, Gaining Profit」Harvard Business Review, 1992",
+    "u": "https://hbr.org/1992/09/managing-price-gaining-profit"
+   },
+   {
+    "t": "M. V. Marn ほか「The power of pricing」McKinsey Quarterly, 2003（大学教員ページの掲載版）",
+    "u": "https://leeds-faculty.colorado.edu/ysun/MKTG4825_files/The%20Power%20of%20Pricing-1.pdf"
+   }
+  ]
+ },
+ "PPM": {
+  "atlas": "F4-02"
+ },
+ "ユニットエコノミクス": {
+  "atlas": "F3-07"
+ },
+ "CCC": {
+  "who": "V.リチャーズとE.ラフリン（1980年）",
+  "src": [
+   {
+    "t": "V. D. Richards & E. J. Laughlin「A Cash Conversion Cycle Approach to Liquidity Analysis」Financial Management, 9(1), 1980（Crossref書誌）",
+    "u": "https://api.crossref.org/works/10.2307/3665310"
+   },
+   {
+    "t": "Wikipedia「Cash conversion cycle」（定義と計算式）",
+    "u": "https://en.wikipedia.org/wiki/Cash_conversion_cycle"
+   }
+  ]
+ },
+ "営業レバレッジ": {
+  "who": "",
+  "src": [
+   {
+    "t": "OpenStax『Principles of Accounting, Vol.2』3.5 Margin of Safety and Operating Leverage",
+    "u": "https://openstax.org/books/principles-managerial-accounting/pages/3-5-calculate-and-interpret-a-companys-margin-of-safety-and-operating-leverage"
+   }
+  ]
+ },
+ "利益プール": {
+  "who": "O.ガディッシュとJ.ギルバート（1998年）",
+  "src": [
+   {
+    "t": "O. Gadiesh & J. L. Gilbert「Profit Pools: A Fresh Look at Strategy」Harvard Business Review, 1998",
+    "u": "https://hbr.org/1998/05/profit-pools-a-fresh-look-at-strategy"
+   }
+  ]
+ },
+ "RFM分析": {
+  "who": "ダイレクトマーケティングの実務で普及",
+  "src": [
+   {
+    "t": "P. Fader, B. Hardie & K. Lee「RFM and CLV: Using Iso-value Curves…」Journal of Marketing Research, 2005（著者版）",
+    "u": "https://brucehardie.com/papers/rfm_clv_2005-02-16.pdf"
+   }
+  ]
+ },
+ "コホート分析": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google アナリティクス ヘルプ「[GA4] Cohort exploration」",
+    "u": "https://support.google.com/analytics/answer/9670133"
+   }
+  ]
+ },
+ "DX(デジタルトランスフォーメーション)": {
+  "who": "",
+  "src": [
+   {
+    "t": "IPA「DX動向2025 データ集」2025年",
+    "u": "https://www.ipa.go.jp/digital/chousa/dx-trend/tbl5kb0000001mn2-att/dx-trend-data-collection-2025.pdf"
+   },
+   {
+    "t": "Wikipedia「Digital transformation」",
+    "u": "https://en.wikipedia.org/wiki/Digital_transformation"
+   }
+  ]
+ },
+ "デジタイゼーション/デジタライゼーション": {
+  "who": "経産省「DXレポート2」(2020年)の3段階",
+  "src": [
+   {
+    "t": "IPA「DX動向2025 データ集」2025年",
+    "u": "https://www.ipa.go.jp/digital/chousa/dx-trend/tbl5kb0000001mn2-att/dx-trend-data-collection-2025.pdf"
+   },
+   {
+    "t": "Wikipedia「Digital transformation」",
+    "u": "https://en.wikipedia.org/wiki/Digital_transformation"
+   }
+  ]
+ },
+ "レガシーシステム": {
+  "who": "",
+  "src": [
+   {
+    "t": "IPA「レガシーシステムモダン化委員会 総括レポート」2025年",
+    "u": "https://www.ipa.go.jp/disc/committee/begoj90000002xuk-att/legacy-system-modernization-committee-20250528-report.pdf"
+   }
+  ]
+ },
+ "2025年の崖": {
+  "who": "経産省「DXレポート」（2018年）",
+  "src": [
+   {
+    "t": "IPA「レガシーシステムモダン化委員会 総括レポート」2025年",
+    "u": "https://www.ipa.go.jp/disc/committee/begoj90000002xuk-att/legacy-system-modernization-committee-20250528-report.pdf"
+   }
+  ]
+ },
+ "PoC(概念実証)": {
+  "who": "",
+  "src": [
+   {
+    "t": "Wikipedia「Proof of concept」",
+    "u": "https://en.wikipedia.org/wiki/Proof_of_concept"
+   }
+  ]
+ },
+ "PoC疲れ/PoC止まり": {
+  "who": "",
+  "src": [
+   {
+    "t": "B. K. Kuguoglu, H. van der Voort & M. Janssen「The Giant Leap for Smart Cities: Scaling Up…AIoT Initiatives」Sustainability, 13(21), 2021",
+    "u": "https://www.mdpi.com/2071-1050/13/21/12295"
+   }
+  ]
+ },
+ "アジャイル開発": {
+  "who": "アジャイル宣言（2001年、17人）",
+  "src": [
+   {
+    "t": "「Principles behind the Agile Manifesto」",
+    "u": "https://agilemanifesto.org/principles.html"
+   }
+  ]
+ },
+ "ノーコード/ローコード": {
+  "who": "「ローコード」はForresterが2014年に命名",
+  "src": [
+   {
+    "t": "Wikipedia「Low-code development platform」",
+    "u": "https://en.wikipedia.org/wiki/Low-code_development_platform"
+   },
+   {
+    "t": "Microsoft Inside Track「Empowering and Securing our Citizen Developers with the Microsoft Power Platform」",
+    "u": "https://www.microsoft.com/insidetrack/blog/empowerment-with-good-governance-how-our-citizen-developers-get-the-most-out-of-the-microsoft-power-platform"
+   }
+  ]
+ },
+ "市民開発": {
+  "who": "",
+  "src": [
+   {
+    "t": "Microsoft Inside Track「Empowering and Securing our Citizen Developers with the Microsoft Power Platform」",
+    "u": "https://www.microsoft.com/insidetrack/blog/empowerment-with-good-governance-how-our-citizen-developers-get-the-most-out-of-the-microsoft-power-platform"
+   }
+  ]
+ },
+ "シャドーIT": {
+  "who": "",
+  "src": [
+   {
+    "t": "英国NCSC「Shadow IT」ガイダンス",
+    "u": "https://www.ncsc.gov.uk/guidance/shadow-it"
+   }
+  ]
+ },
+ "SoR / SoE / SoI": {
+  "who": "SoR/SoEはG.ムーア（2011年）。SoI の提唱者は未確認",
+  "src": [
+   {
+    "t": "AIIM「Systems of Record and Systems of Engagement – Initial Task Force Findings」2010年",
+    "u": "https://info.aiim.org/aiim-blog/newaiimo/2010/10/20/systems-of-record-and-systems-of-engagement"
+   },
+   {
+    "t": "AIIM「Moving from Systems of Record to Systems of Engagement」2011年（IBM掲載資料）",
+    "u": "https://public.dhe.ibm.com/software/uk/pdf/Systems_of_Engagement_-_AIIM.pdf"
+   }
+  ]
+ },
+ "Run / Grow / Transform": {
+  "who": "Gartnerの区分",
+  "src": [
+   {
+    "t": "Journal of Accountancy「A strategic approach to IT budgeting」2012年",
+    "u": "https://www.journalofaccountancy.com/issues/2012/mar/20114439.html"
+   }
+  ]
+ },
+ "Build / Buy / Partner": {
+  "who": "L.キャプロンとW.ミッチェル（2012年）",
+  "src": [
+   {
+    "t": "K. Favaro「Sourcing Growth」strategy+business, 2013（Capron & Mitchell『Build, Borrow, or Buy』HBR Press の書評）",
+    "u": "https://www.strategy-business.com/article/00138"
+   },
+   {
+    "t": "Yale Insights「How Should Companies Evolve?」L. Capron, 2015",
+    "u": "https://insights.som.yale.edu/insights/how-should-companies-evolve"
+   }
+  ]
+ },
+ "DX成熟度モデル": {
+  "who": "経産省「DX推進指標」（2019年）など",
+  "src": [
+   {
+    "t": "IPA「DX推進指標ガイダンス資料」（成熟度レベル）",
+    "u": "https://www.ipa.go.jp/digital/dx-suishin/rcu1hd000001a4xh-att/dx-suishin-guidance.pdf"
+   },
+   {
+    "t": "IPA「DX推進指標のご案内」",
+    "u": "https://www.ipa.go.jp/digital/dx-suishin/about.html"
+   }
+  ]
+ },
+ "カニバリゼーション": {
+  "who": "",
+  "src": [
+   {
+    "t": "Wikipedia「Cannibalization (marketing)」",
+    "u": "https://en.wikipedia.org/wiki/Cannibalization_(marketing)"
+   }
+  ]
+ },
+ "大規模言語モデル(LLM)": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   },
+   {
+    "t": "T. B. Brown ほか「Language Models are Few-Shot Learners」arXiv:2005.14165, 2020",
+    "u": "https://arxiv.org/abs/2005.14165"
+   }
+  ]
+ },
+ "トークン": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   },
+   {
+    "t": "O. Ahia ほか「Do All Languages Cost the Same? Tokenization…」arXiv:2305.13707, 2023",
+    "u": "https://arxiv.org/abs/2305.13707"
+   }
+  ]
+ },
+ "ハルシネーション": {
+  "who": "",
+  "src": [
+   {
+    "t": "NIST AI 600-1「Generative AI Profile」2024年（Confabulation）",
+    "u": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+   },
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ },
+ "RAG(検索拡張生成)": {
+  "who": "P.ルイスら（2020年）",
+  "src": [
+   {
+    "t": "P. Lewis ほか「Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks」arXiv:2005.11401, 2020",
+    "u": "https://arxiv.org/abs/2005.11401"
+   }
+  ]
+ },
+ "ファインチューニング": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ },
+ "埋め込み(エンベディング)": {
+  "who": "",
+  "src": [
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ },
+ "プロンプトインジェクション": {
+  "who": "S.ウィリソンが命名（2022年）",
+  "src": [
+   {
+    "t": "OWASP GenAI Security Project「LLM01:2025 Prompt Injection」",
+    "u": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+   },
+   {
+    "t": "Simon Willison「Prompt injection attacks against GPT-3」2022年",
+    "u": "https://simonwillison.net/2022/Sep/12/prompt-injection/"
+   }
+  ]
+ },
+ "AIエージェント": {
+  "who": "",
+  "src": [
+   {
+    "t": "Anthropic「Building effective agents」2024年",
+    "u": "https://www.anthropic.com/engineering/building-effective-agents"
+   },
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ },
+ "MLOps / LLMOps": {
+  "atlas": "F6-16"
+ },
+ "ドリフト": {
+  "who": "",
+  "src": [
+   {
+    "t": "J. Gama ほか「A Survey on Concept Drift Adaptation」ACM Computing Surveys, 2014（著者版）",
+    "u": "https://www.win.tue.nl/~mpechen/publications/pubs/Gama_ACMCS_AdaptationCD_accepted.pdf"
+   },
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ },
+ "EU AI Act": {
+  "who": "EU規則 2024/1689（2026年に改正）",
+  "src": [
+   {
+    "t": "European Commission「AI Act」（適用日程・AI Omnibusによる改正を掲載）",
+    "u": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+   }
+  ]
+ },
+ "レッドチーミング": {
+  "atlas": "F6-14"
+ },
+ "基盤モデル": {
+  "who": "スタンフォード大CRFM（2021年）が命名",
+  "src": [
+   {
+    "t": "R. Bommasani ほか「On the Opportunities and Risks of Foundation Models」arXiv:2108.07258, 2021",
+    "u": "https://arxiv.org/abs/2108.07258"
+   }
+  ]
+ },
+ "ガードレール": {
+  "who": "",
+  "src": [
+   {
+    "t": "T. Rebedea ほか「NeMo Guardrails…Programmable Rails」arXiv:2310.10501, 2023",
+    "u": "https://arxiv.org/abs/2310.10501"
+   }
+  ]
+ },
+ "コンテキストウィンドウ": {
+  "who": "",
+  "src": [
+   {
+    "t": "Claude Platform Docs「Context windows」",
+    "u": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+   },
+   {
+    "t": "Google for Developers「Machine Learning Glossary」",
+    "u": "https://developers.google.com/machine-learning/glossary"
+   }
+  ]
+ }
+}

@@ -38,7 +38,7 @@ const GLOSSARY = [
   { d: 2, t: "ランダム刺激法", e: "Random Entry", dj: "無関係な単語と課題を強制結合して発想する技法。", de: "Forcing links between a random word and the problem." },
   { d: 2, t: "概念扇", e: "Concept Fan", dj: "具体案を上位概念に戻し、別の具体案へ展開する図法。", de: "Abstract to concepts, then fan out to new alternatives." },
   { d: 2, t: "問題の再定義", e: "Problem Reframing", dj: "問いの枠組み自体を変えて解空間を広げる操作。", de: "Changing the problem frame to expand the solution space." },
-  { d: 2, t: "移動価値", e: "Movement Value", dj: "挑発から実用案へ橋渡しする際の評価基準。", de: "Judging ideas by where they can take you, not truth." },
+  { d: 2, t: "移動価値", e: "Movement Value", dj: "挑発を良し悪しで裁かず、次の案へ進む手がかりとして引き出す考え方（デボノ）。", de: "Using a provocation for where it can move your thinking, instead of judging it right or wrong (de Bono)." },
   { d: 3, t: "ブレインストーミング", e: "Brainstorming", dj: "批判厳禁・質より量で発散するオズボーンの集団発想法。", de: "Osborn's group ideation: no criticism, quantity first." },
   { d: 3, t: "SCAMPER", e: "SCAMPER", dj: "代用・結合・応用・修正・転用・削除・逆転の7つの問い。", de: "Substitute, Combine, Adapt, Modify, Put to other uses, Eliminate, Reverse." },
   { d: 3, t: "デザイン思考", e: "Design Thinking", dj: "共感→定義→発想→試作→検証の人間中心プロセス。", de: "Empathize → Define → Ideate → Prototype → Test." },
@@ -56,7 +56,7 @@ const GLOSSARY = [
   { d: 4, t: "バリューチェーン", e: "Value Chain", dj: "事業活動を主活動・支援活動に分解し価値の源泉を診る。", de: "Decomposing activities to locate value and cost sources." },
   { d: 4, t: "7S", e: "McKinsey 7S", dj: "ハード3S+ソフト4Sで組織の整合性を診断。", de: "Hard 3S + soft 4S organizational alignment model." },
   { d: 4, t: "ドライバーツリー", e: "Driver Tree", dj: "KGIを四則演算で分解し操作可能な変数まで下ろす樹形図。", de: "Arithmetic decomposition of a goal down to actionable levers." },
-  { d: 4, t: "TAM/SAM/SOM", e: "TAM/SAM/SOM", dj: "全体市場/獲得可能市場/現実的獲得市場の3階層。", de: "Total, serviceable, and obtainable market layers." },
+  { d: 4, t: "TAM/SAM/SOM", e: "TAM/SAM/SOM", dj: "全体市場/自社の製品で対応できる市場/現実に獲得できる市場の3階層。", de: "Total, serviceable, and obtainable market layers." },
   { d: 4, t: "STP", e: "STP", dj: "セグメンテーション→ターゲティング→ポジショニング。", de: "Segmentation → Targeting → Positioning." },
   { d: 4, t: "損益分岐点", e: "Break-Even Point", dj: "固定費÷(単価−変動費単価)で求まる採算ライン。", de: "Fixed costs ÷ (price − variable cost per unit)." },
   { d: 4, t: "フェルミ推定", e: "Fermi Estimation", dj: "未知の数量を分解と常識的仮定で概算する技法。", de: "Approximating unknowns via decomposition and sensible assumptions." },
@@ -72,7 +72,7 @@ const GLOSSARY = [
   { d: 1, t: "計画錯誤", e: "Planning Fallacy", dj: "工期・費用を系統的に楽観視する傾向。外部視点で補正する。", de: "Systematic optimism in schedules and costs; corrected by the outside view." },
   { d: 1, t: "グッドハートの法則", e: "Goodhart's Law", dj: "指標が目標になると指標として機能しなくなる(ゲーミングを誘発)。", de: "When a measure becomes a target, it ceases to be a good measure." },
   { d: 1, t: "マクナマラの誤謬", e: "McNamara Fallacy", dj: "測定できるものだけで判断し、測れない価値を存在しない扱いにする誤り。", de: "Deciding only on the measurable, treating the unmeasured as nonexistent." },
-  { d: 1, t: "認知的不協和", e: "Cognitive Dissonance", dj: "決定後、自分の選択を正当化する情報を選好する心理。", de: "Post-decision preference for choice-vindicating information." },
+  { d: 1, t: "認知的不協和", e: "Cognitive Dissonance", dj: "矛盾する認知を抱えたときの不快感と、それを減らそうと考えや行動を変える心理（決定後の自己正当化など）。", de: "The discomfort of holding conflicting cognitions and the urge to change beliefs or behaviour to reduce it (e.g. justifying a choice after deciding)." },
   { d: 1, t: "損失回避", e: "Loss Aversion", dj: "同額でも損失は利得の約2倍重く感じる傾向(プロスペクト理論)。", de: "Losses weigh roughly twice as much as equal gains (prospect theory)." },
   { d: 1, t: "後知恵バイアス", e: "Hindsight Bias", dj: "結果を知った後「最初から分かっていた」と感じる偏り。判断は決定時点の情報で評価する。", de: "'I knew it all along' after the fact; judge decisions on time-of-decision information." },
   { d: 1, t: "平均への回帰", e: "Regression to the Mean", dj: "極端な結果は介入なしでも平均側へ戻りやすい統計的現象。", de: "Extreme results drift back toward the average even without intervention." },
@@ -3593,6 +3593,23 @@ function CasesTab({ lang, tt, t }) {
 }
 
 // ---------- Diagrams Tab ----------
+// 図解・用語集の出典（2026-12-22 追加）。原稿は data/consulting/atlas-src/refs_*.json、apply_refs.py が src/data/cons-refs.json を作る。
+// 体系図と同じ概念は体系図の原典を流用し（atlas に id）、無いものは出典のページを開いて確かめたものだけ載せる。
+function ConsRefs({ r, lang, compact }) {
+  if (!r || (!(r.src && r.src.length) && !r.who && !r.basis)) return null;
+  const en = lang === "en";
+  return (
+    <div style={{ marginTop: compact ? 8 : 14, padding: compact ? "6px 10px" : "10px 12px", borderRadius: 8, background: "#F7F9FC", border: `1px solid ${C.line}`, fontSize: compact ? 12 : 12.5, lineHeight: 1.65, color: C.txt }}>
+      {r.who ? <div><span style={{ color: C.sub, fontWeight: 700 }}>{en ? "Origin: " : "提唱："}</span>{r.who}{r.atlas ? <span style={{ color: C.sub }}>{en ? ` (Atlas ${r.atlas})` : `（体系図 ${r.atlas}）`}</span> : null}</div> : null}
+      {r.own ? <div><span style={{ color: C.sub, fontWeight: 700 }}>{en ? "Note: " : "このアプリのまとめ："}</span>{en ? "compiled for this app" : r.basis}</div> : null}
+      {r.src && r.src.length ? (
+        <div><span style={{ color: C.sub, fontWeight: 700 }}>{en ? "Sources: " : "出典："}</span>
+          {r.src.map((x, i) => <React.Fragment key={x.u}>{i ? "　" : ""}<a href={x.u} target="_blank" rel="noopener noreferrer" style={{ color: C.blue, overflowWrap: "anywhere" }}>{x.t}</a></React.Fragment>)}
+        </div>
+      ) : null}
+    </div>
+  );
+}
 function DiagramsTab({ lang, tt }) {
   const [open, setOpen] = useState(null); // null=一覧, 数値=詳細
   const __opBack = useLocalHistory([[open, setOpen]]);
@@ -3628,6 +3645,7 @@ function DiagramsTab({ lang, tt }) {
           <FigFrame id={"cons:" + D.id} lang={lang} terms={GLOSSARY} topic={tt(D.tj, D.te)}>
             <D.C lang={lang} />
           </FigFrame>
+          <ConsRefs r={CONS_REFS.dg[D.tj]} lang={lang} />
         </Card>
         <div style={{ display: "flex", justifyContent: "space-between", gap: 10, marginTop: 14 }}>
           <button onClick={() => prevIdx != null && setOpen(prevIdx)} disabled={prevIdx == null} style={{
@@ -3718,6 +3736,7 @@ function GlossaryTab({ lang, tt, t }) {
               <span style={{ color: C.sub, fontSize: 12.5 }}>{lang === "ja" ? g.e : g.t}</span>
             </div>
             <p style={{ margin: "6px 0 0", fontSize: 13, color: C.txt, lineHeight: 1.65 }}>{tt(g.dj, g.de)}</p>
+            <ConsRefs r={CONS_REFS.gl[g.t]} lang={lang} compact />
           </Card>
         ))}
       </div>

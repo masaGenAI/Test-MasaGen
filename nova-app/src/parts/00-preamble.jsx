@@ -29,6 +29,8 @@ import AIDD_LIB from "./data/aidd-library.json";
 import DEVBASICS from "./data/devbasics.json";
 // Consulting Hub「構造化・言語化ドリル」（原稿 data/consulting/struct/、python3 data/consulting/struct/build.py が生成）
 import STRUCT_DRILLS from "./data/struct-drills.json";
+// Consulting Hub の図解・用語集の出典（原稿 data/consulting/atlas-src/refs_*.json、apply_refs.py が生成）
+import CONS_REFS from "./data/cons-refs.json";
 
 // =============================================================================
 // QUIZ SAVE SLOT — ゲームのセーブのように、クイズの途中経過を1スロット保存/再開する
