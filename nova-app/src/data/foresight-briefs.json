@@ -604,9 +604,9 @@
     "Send customers a short briefing on the impact on each of them right after each event. Continuous contact creates openings for proposals."
    ],
    "read": {
-    "ja": "AWS re:Invent 2026 は2026年11月30日から12月4日にラスベガスで開催予定で、ページは2,200を超えるセッション（うち70%が対話型）を案内している。Microsoft Ignite は2026年11月17日から20日の開催と案内されている。",
-    "en": "AWS re:Invent 2026 is scheduled for November 30 to December 4 in Las Vegas, and its page advertises over 2,200 sessions, 70% of them interactive. Microsoft Ignite is listed for November 17 to 20, 2026.",
-    "asOf": "2026-11",
+    "ja": "AWS re:Invent 2026 の公式ページは、オープンウェイトのモデル Amazon Ergo や、エージェントを統制する AWS Greenlight などの発表と、基調講演・セッションのオンデマンド公開を掲載し、次回の re:Invent 2027 を11月29日から12月3日と案内している。Microsoft は2026年11月17日の Ignite 2026 の公式ブログで、Chat・Cowork・Code・Autopilot（24時間仕事を進める自律エージェント）を1つにまとめた Copilot と、人とエージェントが共通の目標に向けて働く Copilot Workspaces を紹介した。",
+    "en": "The official AWS re:Invent 2026 page lists announcements such as the open-weight model Amazon Ergo and AWS Greenlight for keeping agents under control, offers keynotes and sessions on demand, and gives November 29 to December 3 as the dates of re:Invent 2027. In its official Ignite 2026 blog post of November 17, 2026, Microsoft presented a Copilot that brings Chat, Cowork, Code and Autopilot (an autonomous agent that keeps work moving 24x7) into one experience, along with Copilot Workspaces, where people and agents work toward a common goal.",
+    "asOf": "2026-12",
     "src": [
      "s103",
      "s105"
@@ -852,9 +852,9 @@
     "Open every proposal by agreeing how impact will be measured. An investment that cannot be measured is unlikely to be sustained."
    ],
    "read": {
-    "ja": "NRIの調査（2025年9月実施、CIO等517社が回答）は、2025年度にIT予算が増加した企業を49.0%（前年度調査59.0%）、生成AIを「導入済み」とした企業を57.7%（2024年度は44.8%）と報告している。生成AIの活用課題は「リテラシーやスキルの不足」が70.3%で最多とする（いずれも設問への有効回答企業に占める割合）。",
-    "en": "NRI's survey (conducted in September 2025; 517 companies, CIOs or equivalent) reports that 49.0% of firms saw IT budgets rise in fiscal 2025 (59.0% in the prior survey) and that 57.7% have adopted generative AI (44.8% in fiscal 2024). Insufficient literacy and skills is the most cited obstacle to using it, at 70.3%. All shares are of valid respondents to each question.",
-    "asOf": "2025-09",
+    "ja": "NRIの調査（2026年9月実施、CIO等566社が回答）は、2026年度のIT予算が前年度より増加した企業を57.5%、生成AIを「導入済み（または導入推進中）」とした企業を73.1%と報告している。生成AI導入の効果指標をいずれも測定していない企業は49.1%にのぼる（いずれも設問への有効回答企業に占める割合）。",
+    "en": "NRI's survey (conducted in September 2026; 566 companies, CIOs or equivalent) reports that 57.5% of firms saw IT budgets rise in fiscal 2026 and that 73.1% have adopted or are rolling out generative AI. As many as 49.1% measure none of the indicators for the effect of generative AI. All shares are of valid respondents to each question.",
+    "asOf": "2026-09",
     "src": [
      "s155"
     ]

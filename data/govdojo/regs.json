@@ -532,8 +532,8 @@
    "APPI 2026 Amendment"
   ],
   "status": [
-   "2026年7月10日成立、7月17日公布。原則として公布から2年を超えない範囲で政令が定める日に施行（具体の施行日は未確認）。罰則関係など一部の規定は公布から6か月を経過した日に施行。2026年10月時点で、個人情報保護委員会が政令・規則・ガイドライン等を検討中",
-   "Enacted 10 July 2026 and promulgated 17 July 2026. In principle in force on a date set by Cabinet order within two years of promulgation (exact date unconfirmed); some provisions, including penalty-related ones, take effect six months after promulgation. As of October 2026 the PPC is still preparing Cabinet orders, rules and guidelines."
+   "2026年7月10日成立、7月17日公布。原則として公布から2年を超えない範囲で政令が定める日に施行（具体の施行日は未確認）。罰則関係など一部の規定は公布から6か月を経過した日に施行。個人情報保護委員会は2026年11月25日〜12月16日に政令・規則の具体的な内容を3回に分けて示し、当面のスケジュールでは2027年1月下旬に政令・規則（案）を示して意見を募集する予定（2026年12月22日時点）",
+   "Enacted 10 July 2026 and promulgated 17 July 2026. In principle in force on a date set by Cabinet order within two years of promulgation (exact date unconfirmed); some provisions, including penalty-related ones, take effect six months after promulgation. The PPC set out the specific content of the Cabinet order and rules in three parts between 25 November and 16 December 2026, and its schedule plans draft texts for public comment from late January 2027 (as of 22 December 2026)."
   ],
   "dates": [
    {
@@ -603,6 +603,12 @@
    "The statistics exception covers not AI development in general but 'AI development etc. that can be classed as statistics creation'; its scope and notice items will be set by rules later. For sourcing or sharing AI training data, design on the basis of current consent and secondary-use rules as of October 2026 (pre-enforcement) and keep tracking the enforcement date and rules. Share internally that surcharges raise the financial risk of improper handling of personal data."
   ],
   "src": [
+   {
+    "name": "個人情報保護委員会 政令・規則・ガイドライン等の整備 当面のスケジュール（令和8年11月25日更新）",
+    "kind": "一次",
+    "url": "https://www.ppc.go.jp/files/pdf/261125_kongonosusumekata.pdf",
+    "quote": "政令・規則・ガイドライン等の整備に関する今後の進め方 当面のスケジュール（令和８年11月25⽇更新）"
+   },
    {
     "name": "個人情報保護委員会「令和８年 改正個人情報保護法について」",
     "kind": "一次",
@@ -1623,8 +1629,8 @@
    "EO 14434 (SI)"
   ],
   "status": [
-   "2026年9月29日に署名、2026年10月2日に連邦官報に掲載。連邦行政機関の公式文書等で「Artificial Intelligence／AI」に代えて「Super Intelligence／SI」を使う方針を定める用語の命令。連邦のSI定義の法案文言はAPSTが署名から60日以内に大統領へ提出するとされる。2026年10月時点ではこの期限前で、提出の有無と内容は未確認。",
-   "Signed on September 29, 2026 and published in the Federal Register on October 2, 2026. A terminology order: executive agencies are to use \"Super Intelligence/SI\" in place of \"Artificial Intelligence/AI\" in official documents. Proposed legislative language for a federal definition is due from the APST within 60 days of signing; as of October 2026 that deadline had not yet passed, and whether it has been submitted is unconfirmed."
+   "2026年9月29日に署名、2026年10月2日に連邦官報に掲載。連邦行政機関の公式文書等で「Artificial Intelligence／AI」に代えて「Super Intelligence／SI」を使う方針を定める用語の命令。連邦のSI定義の法案文言はAPSTが署名から60日以内に大統領へ提出するとされる。期限（2026年11月28日ごろ）は過ぎたが、提出の有無と内容は未確認（2026年12月22日時点）。",
+   "Signed on September 29, 2026 and published in the Federal Register on October 2, 2026. A terminology order: executive agencies are to use \"Super Intelligence/SI\" in place of \"Artificial Intelligence/AI\" in official documents. Proposed legislative language for a federal definition is due from the APST within 60 days of signing; that deadline (around 28 November 2026) has passed, and whether it has been submitted is unconfirmed (as of 22 December 2026)."
   ],
   "dates": [
    {
@@ -2088,8 +2094,8 @@
    "Colorado SB 26-189"
   ],
   "status": [
-   "2026年5月14日に承認（Ch. 131）、2027年1月1日に施行し、同日以降の重大な決定に適用される。SB 24-205の規定を廃止して再制定したもので、SB 24-205は2025年8月の特別会期で施行が2026年6月に延期されていた（当初の施行日は取得本文で未確認）。2026年4月27日に連邦地裁が、州司法長官は規則制定とX.AI LLC v. Weiserの判決まで執行を始めてはならないと命じたと、5月6日付の財政覚書にある。2026年10月時点の現況は未確認。",
-   "Approved on May 14, 2026 (Ch. 131); takes effect January 1, 2027 and applies to consequential decisions made on or after that date. It repeals and reenacts the SB 24-205 provisions; SB 24-205's implementation had been delayed to June 2026 in the August 2025 special session (its original effective date is unconfirmed in the texts retrieved). A May 6, 2026 fiscal note records that on April 27, 2026 a federal district court ordered the Attorney General not to begin enforcement until rulemaking is complete and the court rules in X.AI LLC v. Weiser. The current state as of October 2026 is unconfirmed."
+   "2026年5月14日に承認（Ch. 131）、2027年1月1日に施行し、同日以降の重大な決定に適用される。SB 24-205の規定を廃止して再制定したもので、SB 24-205は2025年8月の特別会期で施行が2026年6月に延期されていた（当初の施行日は取得本文で未確認）。2026年4月27日に連邦地裁が、州司法長官は規則制定とX.AI LLC v. Weiserの判決まで執行を始めてはならないと命じたと、5月6日付の財政覚書にある。執行差し控え命令と訴訟の現況は未確認。司法長官の規則（4 CCR 904-6）は2026年11月19日に採択され、2026年12月25日の Colorado Register 掲載を経て2027年1月14日に発効する予定（州務長官の eDocket、2026年12月22日確認）。",
+   "Approved on May 14, 2026 (Ch. 131); takes effect January 1, 2027 and applies to consequential decisions made on or after that date. It repeals and reenacts the SB 24-205 provisions; SB 24-205's implementation had been delayed to June 2026 in the August 2025 special session (its original effective date is unconfirmed in the texts retrieved). A May 6, 2026 fiscal note records that on April 27, 2026 a federal district court ordered the Attorney General not to begin enforcement until rulemaking is complete and the court rules in X.AI LLC v. Weiser. The current state of that order and the case is unconfirmed. The Attorney General's rules (4 CCR 904-6) were adopted on 19 November 2026 and, after publication in the Colorado Register on 25 December 2026, are due to take effect on 14 January 2027 (Secretary of State eDocket, checked 22 December 2026)."
   ],
   "dates": [
    {
@@ -2107,10 +2113,24 @@
     ]
    },
    {
+    "d": "2026-11-19",
+    "ev": [
+     "司法長官が実施規則（4 CCR 904-6）を採択",
+     "Attorney General adopts implementing rules (4 CCR 904-6)"
+    ]
+   },
+   {
     "d": "2027-01-01",
     "ev": [
      "主要規定の施行（予定）。司法長官の規則採択の期限",
      "Main provisions take effect (scheduled); deadline for Attorney General rules"
+    ]
+   },
+   {
+    "d": "2027-01-14",
+    "ev": [
+     "司法長官の規則（4 CCR 904-6）の発効（予定）",
+     "Attorney General rules (4 CCR 904-6) take effect (scheduled)"
     ]
    }
   ],
@@ -2159,10 +2179,23 @@
    "Enforced only by the Attorney General (no new private right of action). A violation is a deceptive trade practice; the Colorado Consumer Protection Act civil penalty is up to $20,000 per violation (fiscal note). A 60-day cure period after a notice of violation applies, not required for knowing or repeated violations; the cure provision is repealed on January 1, 2030."
   ],
   "jp": [
-   "コロラド州の消費者・従業員・求職者に対する重大な決定にADMTを使う日本企業（または州内企業へそうしたAIを提供するベンダー）は、2027年1月1日以降の決定について、告知・説明・再審査の運用と、開発者による文書提供の体制が必要になる。司法長官の規則（2027年1月1日までに採択するとされる）と、X.AI LLC v. Weiser訴訟の動向を確認する。旧法（SB 24-205）はアルゴリズム差別からの保護を目的とする基準を定めていたが、本法は開示と消費者の権利が中心である点に注意する。",
-   "Japanese companies using ADMT in consequential decisions about Colorado consumers, employees or applicants (or vendors supplying such AI to Colorado businesses) need notice, explanation and review processes, and developer documentation, for decisions on or after January 1, 2027. Watch the Attorney General's rules (due by January 1, 2027) and the X.AI LLC v. Weiser case. Note that SB 24-205 set standards aimed at protecting against algorithmic discrimination, whereas this law centres on disclosures and consumer rights."
+   "コロラド州の消費者・従業員・求職者に対する重大な決定にADMTを使う日本企業（または州内企業へそうしたAIを提供するベンダー）は、2027年1月1日以降の決定について、告知・説明・再審査の運用と、開発者による文書提供の体制が必要になる。司法長官の規則（4 CCR 904-6。2026年11月19日採択、2027年1月14日発効予定）と、X.AI LLC v. Weiser訴訟の動向を確認する。旧法（SB 24-205）はアルゴリズム差別からの保護を目的とする基準を定めていたが、本法は開示と消費者の権利が中心である点に注意する。",
+   "Japanese companies using ADMT in consequential decisions about Colorado consumers, employees or applicants (or vendors supplying such AI to Colorado businesses) need notice, explanation and review processes, and developer documentation, for decisions on or after January 1, 2027. Watch the Attorney General's rules (4 CCR 904-6, adopted 19 November 2026, due to take effect 14 January 2027) and the X.AI LLC v. Weiser case. Note that SB 24-205 set standards aimed at protecting against algorithmic discrimination, whereas this law centres on disclosures and consumer rights."
   ],
   "src": [
+   {
+    "name": "コロラド州務長官 eDocket 2026-00360（4 CCR 904-6）",
+    "kind": "一次",
+    "url": "https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360",
+    "quote": [
+     "Adopted Date",
+     "11/19/2026",
+     "Colorado Register publication date",
+     "12/25/2026",
+     "Effective Date",
+     "01/14/2027"
+    ]
+   },
    {
     "name": "コロラド州議会: 2026年会期法 Ch. 131（SB 26-189）",
     "kind": "一次",
@@ -2204,7 +2237,7 @@
     ]
    }
   ],
-  "note": "leg.colorado.gov の法案ページは取得できなかった（応答406）ため、成立の事実は同サイトの「会期法」本文（Ch. 131、末尾に Approved: May 14, 2026）で確認した。財政覚書は上院第2読会向けの改訂版で、成立版と異なる箇所がありうる（施行日は成立版の本文を採用）。SB 24-205の当初の施行日、X.AI LLC v. Weiser訴訟の2026年10月時点の状況、司法長官の最終規則の採択は未確認。EO 14365（連邦）はアルゴリズム差別を禁じるコロラド州法を批判しているが、法律名は本文になく、本法（成立後）との関係は未確認。us-eo-14365 を参照。"
+  "note": "leg.colorado.gov の法案ページは取得できなかった（応答406）ため、成立の事実は同サイトの「会期法」本文（Ch. 131、末尾に Approved: May 14, 2026）で確認した。財政覚書は上院第2読会向けの改訂版で、成立版と異なる箇所がありうる（施行日は成立版の本文を採用）。SB 24-205の当初の施行日、X.AI LLC v. Weiser訴訟の現況は未確認。司法長官の規則の採択日・発効予定日は州務長官の eDocket で確認したが、規則の内容は本表に反映していない（未精査）。EO 14365（連邦）はアルゴリズム差別を禁じるコロラド州法を批判しているが、法律名は本文になく、本法（成立後）との関係は未確認。us-eo-14365 を参照。"
  },
  {
   "id": "us-tx-traiga",
@@ -2969,8 +3002,8 @@
    "EU Product Liability"
   ],
   "status": [
-   "発効済み（欧州委員会が2024年12月9日付で「新しいルールが発効した」と発表）。国内法化の期限・適用開始日は取得した本文では未確認",
-   "In force (the Commission announced on 9 Dec 2024 that the new rules have entered into force); transposition deadline and application date not confirmed in the retrieved text"
+   "発効済み（欧州委員会が2024年12月9日付で「新しいルールが発効した」と発表）。加盟国の国内法化の期限は2026年12月9日で、2026年12月8日より後に上市・使用開始された製品に適用（指令第2条・第22条と2026年の正誤表）。各国の国内法化の状況は未確認",
+   "In force (the Commission announced on 9 Dec 2024 that the new rules have entered into force); Member States had to transpose it by 9 December 2026; it applies to products placed on the market or put into service after 8 December 2026 (Articles 2 and 22 and the 2026 corrigendum). National transposition status not confirmed"
   ],
   "dates": [
    {
@@ -2985,6 +3018,13 @@
     "ev": [
      "欧州委員会が新ルールの発効を発表",
      "Commission announced the new rules have entered into force"
+    ]
+   },
+   {
+    "d": "2026-12-09",
+    "ev": [
+     "加盟国の国内法化の期限",
+     "Deadline for Member States to transpose"
     ]
    }
   ],
@@ -3025,10 +3065,31 @@
    "No administrative fines in the retrieved text; a civil compensation regime for harm from defective products (amounts and limitation periods not confirmed)"
   ],
   "jp": [
-   "日本のソフトウェア・AI製品をEUに出す企業は、欠陥による損害の賠償請求を受けうる。国内法化の期限と適用開始日は EUR-Lex の指令本文で必ず確認する（本調査では未確認）。",
-   "Japanese firms placing software or AI products on the EU market may face damages claims for defects. Verify the transposition deadline and application date in the directive text on EUR-Lex (unconfirmed here)."
+   "日本のソフトウェア・AI製品をEUに出す企業は、欠陥による損害の賠償請求を受けうる。2026年12月8日より後に上市する製品が対象。国内法化の期限（2026年12月9日）は過ぎたので、販売先の加盟国の国内法を確認する。",
+   "Japanese firms placing software or AI products on the EU market may face damages claims for defects. It covers products placed on the market after 8 December 2026; the transposition deadline (9 December 2026) has passed, so check the national law of each Member State where you sell."
   ],
   "src": [
+   {
+    "name": "欧州委員会「Liability for defective products」",
+    "kind": "一次",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en",
+    "quote": [
+     "By 9 December 2026, EU Member States must have transposed Directive (EU) 2024/2853 on liability for defective products into national law.",
+     "PLD applies to products placed on the market after 8 December 2026."
+    ]
+   },
+   {
+    "name": "指令(EU) 2024/2853 本文（EU出版局）",
+    "kind": "一次",
+    "url": "http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1",
+    "quote": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 9 December 2026."
+   },
+   {
+    "name": "同指令の正誤表（第2条第1項）",
+    "kind": "一次",
+    "url": "http://publications.europa.eu/resource/cellar/fb6c09bb-49ac-11f1-8095-01aa75ed71a1.0006.03/DOC_1",
+    "quote": "This Directive shall apply to products placed on the market or put into service after 8 December 2026."
+   },
    {
     "name": "欧州委員会ニュース「EU adapts product liability rules to digital age and circular economy」",
     "kind": "一次",
@@ -3054,7 +3115,7 @@
     "quote": "In order not to stifle innovation, the rules will not apply to open-source software developed or supplied outside of a commercial activity. Date: 14/12/2023"
    }
   ],
-  "note": "指令本文を載せる EUR-Lex はボット検査で取得できず、single-market-economy.ec.europa.eu（欧州委員会の製造物責任ページ）は接続拒否で取得できなかった。そのため指令番号（取得本文に記載がないため名称から外した）、国内法化の期限、適用開始日、賠償の上限・請求期間、立証責任の緩和などは未確認。OSSの扱いは2023年12月の政治合意時の委員会説明で、最終条文での確認は未了。"
+  "note": "指令番号は (EU) 2024/2853。国内法化の期限と適用対象は、EU出版局が提供する官報本文と正誤表、欧州委員会の製造物責任ページで確認した（2026年12月22日）。賠償の上限・請求期間、立証責任の緩和、各国の国内法化の状況は未確認。OSSの扱いは2023年12月の政治合意時の委員会説明で、本表では最終条文との照合は未了。"
  },
  {
   "id": "eu-cra",
@@ -3379,8 +3440,8 @@
    "UK Data Law & AI"
   ],
   "status": [
-   "UK GDPRとデータ保護法2018がAIの開発・利用に引き続き適用。データ（利用とアクセス）法2025は2025年6月19日に国王裁可を受け、データ保護の改正は国王裁可の2〜12か月後に段階的に施行する計画（各措置の施行日は施行規則で定めるとされ、本調査では未確認）。ICOのAIガイダンス本体は未取得",
-   "UK GDPR and DPA 2018 continue to apply to AI; the Data (Use and Access) Act 2025 received Royal Assent on 19 June 2025, and its data protection changes were planned to commence in stages 2-12 months after Royal Assent (exact dates set by commencement regulations, not confirmed here); the ICO's own AI guidance was not retrieved"
+   "UK GDPRとデータ保護法2018がAIの開発・利用に引き続き適用。データ（利用とアクセス）法2025は2025年6月19日に国王裁可を受け、データ保護の主な改正（自動意思決定の第80条を含む）は2026年2月5日に施行され、苦情対応の第103条は2026年6月19日の施行と定められた。監督機関は2026年9月30日にICOから Information Commission へ移行した（gov.uk の施行計画ページ、2026年12月18日更新）。ICOのAIガイダンス本体は未取得",
+   "UK GDPR and DPA 2018 continue to apply to AI; the Data (Use and Access) Act 2025 received Royal Assent on 19 June 2025, and the main data protection changes (including section 80 on automated decision-making) came into force on 5 February 2026, with section 103 on complaints set for 19 June 2026; the regulator moved from the ICO to the Information Commission on 30 September 2026 (GOV.UK commencement plan, updated 18 December 2026); the ICO's own AI guidance was not retrieved"
   ],
   "dates": [
    {
@@ -3388,6 +3449,20 @@
     "ev": [
      "データ（利用とアクセス）法2025が国王裁可",
      "Data (Use and Access) Act 2025 received Royal Assent"
+    ]
+   },
+   {
+    "d": "2026-02-05",
+    "ev": [
+     "データ保護の主な改正（自動意思決定の第80条を含む）が施行",
+     "Main data protection changes, including section 80 on automated decision-making, come into force"
+    ]
+   },
+   {
+    "d": "2026-09-30",
+    "ev": [
+     "ICOの機能が Information Commission へ移行",
+     "ICO functions transfer to the new Information Commission"
     ]
    }
   ],
@@ -3433,6 +3508,26 @@
   ],
   "src": [
    {
+    "name": "gov.uk: Data Use and Access Act 2025: plans for commencement",
+    "kind": "一次",
+    "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+    "quote": [
+     "bring into force the majority of the data protection and privacy provisions in Part 5 of DUAA on 5 February 2026",
+     "transferring its functions to the new Information Commission from 30 September 2026"
+    ]
+   },
+   {
+    "name": "legislation.gov.uk: SI 2026/82 第2条・第3条",
+    "kind": "一次",
+    "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+    "quote": [
+     "come into force on 5th February 2026",
+     "section 80 (automated decision-making)",
+     "come into force on 19th June 2026",
+     "section 103 (complaints by data subjects)"
+    ]
+   },
+   {
     "name": "英国政府「Data (Use and Access) Act 2025: data protection and privacy changes」",
     "kind": "一次",
     "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes",
@@ -3460,7 +3555,7 @@
     "quote": "The Information Commissioner’s Office (ICO) updated guidance on how data protection laws apply to AI systems to include fairness"
    }
   ],
-  "note": "ICOの公式サイト（ico.org.uk）は接続拒否で取得できず、ICOのAIとデータ保護に関するガイダンス本体は未確認。ICOのガイダンス更新は2024年2月の政府回答による記述で、最新状況は未確認。DUAAの個別規定の施行日（commencement regulations）は未確認。"
+  "note": "ICOの公式サイト（ico.org.uk）は接続拒否で取得できず、ICOのAIとデータ保護に関するガイダンス本体は未確認。ICOのガイダンス更新は2024年2月の政府回答による記述で、最新状況は未確認。主な規定の施行日は施行規則（SI 2026/82）と gov.uk の施行計画ページで確認した（2026年12月22日）。"
  },
  {
   "id": "cn-genai-interim-measures",

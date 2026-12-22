@@ -138,7 +138,7 @@ function SlCasesView({ en }) {
   const L = (p) => p[en ? 1 : 0];
   return (
     <div>
-      <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 10 }}>{en ? "Slalom-published cases and figures (via search summaries, unverified). Read each for the transformation lesson, then the note on translating it to Japan." : "Slalomが公表した事例と数値です（検索要約経由・未検証）。変革の担当として読むべき学びと、日本への翻訳を添えています。"}</div>
+      <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 10 }}>{en ? "Slalom-published cases and figures (compiled from search summaries; some figures checked against the official story pages on 22 December 2026). Read each for the transformation lesson, then the note on translating it to Japan." : "Slalomが公表した事例と数値です（検索要約経由でまとめたもの。数値の一部は2026年12月22日に公式の事例ページで確認）。変革の担当として読むべき学びと、日本への翻訳を添えています。"}</div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,320px),1fr))", gap: 12 }}>
         {SL_CASES.map((c, i) => (
           <Card key={i}>

@@ -3422,8 +3422,8 @@
      }
     ],
     "note": [
-     "未確認：指令の番号、適用開始日、加盟国の国内法化期限は、EUR-Lex（自動取得が遮断）と欧州委員会の担当ページ（取得できず）から確認できなかった。新しい規則の発効は2024年12月9日付の欧州委員会ニュースによる。",
-     "Unconfirmed: The directive number, the date of application and the Member States' transposition deadline could not be confirmed from EUR-Lex (automated retrieval blocked) or the European Commission's page in charge (could not be obtained). The entry into force of the new regulation is per a European Commission news item dated December 9, 2024."
+     "指令(EU) 2024/2853。加盟国の国内法化の期限は2026年12月9日、適用対象は2026年12月8日より後に上市・使用開始された製品（指令本文・正誤表と欧州委員会の製造物責任ページ、2026年12月22日確認）。各国の国内法化の状況は未確認。新しい規則の発効は2024年12月9日付の欧州委員会ニュースによる。",
+     "Directive (EU) 2024/2853. Member States had to transpose it by 9 December 2026, and it applies to products placed on the market or put into service after 8 December 2026 (directive text and corrigendum, checked 22 December 2026). National transposition status is unconfirmed. The entry into force is per a European Commission news item dated 9 December 2024."
     ],
     "themes": [
      "prod"
@@ -5912,8 +5912,8 @@
      }
     ],
     "note": [
-     "同じ法の詳細は規制地図の us-co-sb26-189（監査済み）にある。ここでは雇用に関する点だけを挙げた。連邦地裁の命令の2026年10月時点の状況、司法長官の最終規則、X.AI LLC v. Weiser訴訟の現況は未確認。財政覚書は成立前の版に基づき、成立版と異なる箇所がありうる。",
-     "Details of the same law are in the audited regulation map entry us-co-sb26-189; only the employment-related points are listed here. The status of the federal court order, the Attorney General's final rules and the X.AI LLC v. Weiser case as of October 2026 are unconfirmed. The fiscal note is based on a pre-enactment version and may differ from the enacted text."
+     "同じ法の詳細は規制地図の us-co-sb26-189（監査済み）にある。ここでは雇用に関する点だけを挙げた。連邦地裁の命令の2026年10月時点の状況、X.AI LLC v. Weiser訴訟の現況は未確認（司法長官の規則は2026年11月19日採択、2027年1月14日発効予定。内容は本表に未反映）。財政覚書は成立前の版に基づき、成立版と異なる箇所がありうる。",
+     "Details of the same law are in the audited regulation map entry us-co-sb26-189; only the employment-related points are listed here. The status of the federal court order, and the X.AI LLC v. Weiser case as of October 2026 are unconfirmed (the Attorney General's rules were adopted on 19 November 2026 and are due to take effect on 14 January 2027; their content is not reflected here). The fiscal note is based on a pre-enactment version and may differ from the enacted text."
     ]
    }
   ],
@@ -6739,8 +6739,8 @@
      }
     ],
     "note": [
-     "同じ法の詳細は規制地図の us-co-sb26-189（監査済み）にある。ここでは教育に関する点だけを挙げた。公立・非営利の教育機関への適用、連邦地裁の命令の2026年10月時点の状況、司法長官の最終規則、X.AI LLC v. Weiser訴訟の現況は未確認。財政覚書は成立前の版に基づき、成立版と異なる箇所がありうる。",
-     "Details of the same law are in the audited regulation map entry us-co-sb26-189; only the education-related points are listed here. The application to public and non-profit educational institutions, the status of the federal court order, the Attorney General's final rules and the X.AI LLC v. Weiser case as of October 2026 are unconfirmed. The fiscal note is based on a pre-enactment version and may differ from the enacted text."
+     "同じ法の詳細は規制地図の us-co-sb26-189（監査済み）にある。ここでは教育に関する点だけを挙げた。公立・非営利の教育機関への適用、連邦地裁の命令の2026年10月時点の状況、X.AI LLC v. Weiser訴訟の現況は未確認（司法長官の規則は2026年11月19日採択、2027年1月14日発効予定。内容は本表に未反映）。財政覚書は成立前の版に基づき、成立版と異なる箇所がありうる。",
+     "Details of the same law are in the audited regulation map entry us-co-sb26-189; only the education-related points are listed here. The application to public and non-profit educational institutions, the status of the federal court order, and the X.AI LLC v. Weiser case as of October 2026 are unconfirmed (the Attorney General's rules were adopted on 19 November 2026 and are due to take effect on 14 January 2027; their content is not reflected here). The fiscal note is based on a pre-enactment version and may differ from the enacted text."
     ]
    }
   ],
@@ -8266,8 +8266,8 @@
    },
    {
     "name": [
-     "米国 NERCの大規模負荷（データセンター等の計算負荷）への対応：登録基準と信頼性基準の案（FERCが2026年12月31日までの提出を指示。2026年9月時点で策定中）",
-     "US NERC response to large computational loads such as data centers: proposed registry criteria and Reliability Standards (FERC directive to submit by 31 December 2026; still being developed as of September 2026)"
+     "米国 NERCの大規模負荷（データセンター等の計算負荷）への対応：登録基準と信頼性基準（2026年10〜11月にNERCがFERCへ承認を申請。2026年12月22日時点で承認は未確認）",
+     "US NERC response to large computational loads such as data centers: registry criteria and Reliability Standards (filed by NERC for FERC approval in October-November 2026; approval not confirmed as of 22 December 2026)"
     ],
     "owner": [
      "NERC、連邦エネルギー規制委員会（FERC）",
@@ -8285,8 +8285,8 @@
       "Computational loads such as data centers, including those for AI, are seeking grid interconnection rapidly. NERC is proposing to make owners and operators of computational loads new registered entity types (Computational Load Owner / Operator) subject to Reliability Standards (the registry criteria are to be finalised by the end of 2026). It concerns both utilities supplying or connecting AI data centers and the data-center operators themselves."
      ],
      [
-      "FERCは2026年7月16日、計算負荷の系統接続に伴う信頼性リスクに対処するため、新規または改訂した信頼性基準と登録基準を2026年12月31日までに策定して提出するようNERCに指示した。基準案は2026年8月19日から30日間の最初の正式な意見募集に付され、2026年9月のNERC資料でも登録基準・信頼性基準とも策定中とされている。NERCの採択とFERCの承認は未確認で、2026年10月時点では案の段階として扱う。",
-      "On 16 July 2026 FERC directed NERC to develop and submit new or revised Reliability Standards and registry criteria by 31 December 2026 to address reliability risks from integrating computational loads. The proposed standards went to their first 30-day formal comment period starting 19 August 2026, and NERC’s September 2026 publication still describes both the registry criteria and the standards as being developed. Adoption by NERC and approval by FERC are unconfirmed, so treat them as proposals as of October 2026."
+      "FERCは2026年7月16日、計算負荷の系統接続に伴う信頼性リスクに対処するため、新規または改訂した信頼性基準と登録基準を2026年12月31日までに策定して提出するようNERCに指示した。基準案は2026年8月19日から30日間の最初の正式な意見募集に付され、NERC理事会は登録基準の改定を2026年10月8日に、信頼性基準 CLO-001-1・CLO-002-1・CLO-003-1 を10月26日に採択し、登録基準は10月21日、信頼性基準は11月16日にFERCへ承認を申請した。FERCの承認は2026年12月22日時点で未確認で、承認前の案として扱う。",
+      "On 16 July 2026 FERC directed NERC to develop and submit new or revised Reliability Standards and registry criteria by 31 December 2026 to address reliability risks from integrating computational loads. The proposed standards went to their first 30-day formal comment period starting 19 August 2026. The NERC Board adopted the registry criteria revisions on 8 October 2026 and Reliability Standards CLO-001-1, CLO-002-1 and CLO-003-1 on 26 October; NERC filed them for FERC approval on 21 October and 16 November respectively. FERC approval was not confirmed as of 22 December 2026, so treat them as not yet approved."
      ],
      [
       "NERCは2026年5月、現在の登録事業体向けにレベル3の必須対応アラート（Essential Action Alert）を出し、計算負荷の統合に伴う重大な信頼性リスクに対処する7つの短期的な緩和策を求めた。",
@@ -8294,6 +8294,25 @@
      ]
     ],
     "src": [
+     {
+      "name": "NERC 登録基準の承認申請（2026年10月21日、RR27-1-000）",
+      "kind": "一次",
+      "url": "https://www.nerc.com/globalassets/who-we-are/legal--regulatory/filings--orders/nerc-filings-to-ferc/2026/petition-for-approval-of-nerc-registry-criteria-clo-clop_signed.pdf",
+      "quote": [
+       "October 21, 2026",
+       "NERC respectfully requests Commission approval of proposed Rules of Procedure"
+      ]
+     },
+     {
+      "name": "NERC 信頼性基準 CLO-001-1〜003-1 の承認申請（2026年11月16日、FERC RD27-3-000）",
+      "kind": "一次",
+      "url": "https://www.nerc.com/globalassets/who-we-are/legal--regulatory/filings--orders/nerc-filings-to-ferc/2026/petition-for-approval-of-foundational-large-load-standards_signed.pdf",
+      "quote": [
+       "November 16, 2026",
+       "the NERC Board approved the proposed Reliability",
+       "October 26, 2026"
+      ]
+     },
      {
       "name": "NERC「Reliability Insights」（2026年9月）：計算負荷とAI・策定中の登録基準と信頼性基準",
       "kind": "一次",
@@ -8331,8 +8350,8 @@
      }
     ],
     "note": [
-     "AIそのものではなく、AIを含む「計算負荷」（暗号資産マイニング施設を含む）の系統接続に関する規律。登録基準と信頼性基準は、取得した2026年8〜9月のNERC資料の時点で案・策定中（FERCの期限は2026年12月31日）で、その後の確定・承認は未確認。日本の電力会社にとっては、米国の資産や米国向け事業がある場合に確認する事項。",
-     "Not about AI itself but a regime for grid connection of 'computational loads' (including crypto-mining facilities) that include AI. The registry criteria and Reliability Standards were proposals still being developed in the NERC documents of August-September 2026 (FERC deadline 31 December 2026); their later finalisation and approval are unconfirmed. For Japanese utilities, a point to check if they have US assets or US business."
+     "AIそのものではなく、AIを含む「計算負荷」（暗号資産マイニング施設を含む）の系統接続に関する規律。登録基準と信頼性基準は、NERCの採択を経て2026年10月21日と11月16日にFERCへ申請された（FERCの提出期限は2026年12月31日）。FERCの承認は未確認。日本の電力会社にとっては、米国の資産や米国向け事業がある場合に確認する事項。",
+     "Not about AI itself but a regime for grid connection of 'computational loads' (including crypto-mining facilities) that include AI. NERC adopted the registry criteria and Reliability Standards and filed them with FERC on 21 October and 16 November 2026 (FERC filing deadline 31 December 2026); FERC approval is unconfirmed. For Japanese utilities, a point to check if they have US assets or US business."
     ]
    },
    {
@@ -8523,8 +8542,8 @@
     "For EU-facing business, Annex III and NIS2: AI as a safety component in managing electricity, gas, water and heating supply is high-risk, with obligations due to apply from 2 December 2027 under the AI Omnibus (in force 27 July 2026). NIS2 makes top management accountable (amendments were proposed in January 2026; adoption unconfirmed). Check only if you operate or supply in the EU."
    ],
    [
-    "米国はCIPが強制、AIはガイダンス段階：NERCのCIP基準は強制力があり制裁の根拠になる一方、AI/ML成熟度モデルなどAIの成果物は作業計画上のガイダンス。AIと運用技術（OT）の統合についても、CISAと豪ASDのACSCが共同作成した国際共同ガイダンス（2025年12月3日。自主的で義務を課さない）と、DOE CESERの評価（2024年4月。撤回された大統領令14110に基づく暫定評価で、自律的なAIによる能動制御は近い将来は見込みにくく、人が関与するAI支援が有望とする）が並ぶ段階。AIデータセンターなど計算負荷の接続については、FERCの指示（2026年7月16日）で信頼性基準と登録基準を2026年12月31日までに策定する段階にあり、2026年8〜9月のNERC資料の時点ではいずれも案・策定中（その後の確定は未確認）。",
-    "In the US, CIP is mandatory while AI is at the guidance stage: NERC's CIP standards are enforceable with sanctions, whereas AI outputs such as the AI/ML maturity model are work-plan guidance. The integration of AI with operational technology (OT) is likewise at the guidance stage: the joint international guidance co-authored by CISA and Australia's ASD's ACSC (3 December 2025; voluntary, imposing no requirements) and DOE CESER's assessment (April 2024; an interim assessment under the since-revoked Executive Order 14110, which indicates autonomous AI for active control is unlikely in the near term and that human-in-the-loop AI assistance is promising). For connecting computational loads such as AI data centers, Reliability Standards and registry criteria are to be developed by 31 December 2026 under FERC's directive of 16 July 2026, and in NERC's documents of August-September 2026 both were still proposals being developed (later finalisation unconfirmed)."
+    "米国はCIPが強制、AIはガイダンス段階：NERCのCIP基準は強制力があり制裁の根拠になる一方、AI/ML成熟度モデルなどAIの成果物は作業計画上のガイダンス。AIと運用技術（OT）の統合についても、CISAと豪ASDのACSCが共同作成した国際共同ガイダンス（2025年12月3日。自主的で義務を課さない）と、DOE CESERの評価（2024年4月。撤回された大統領令14110に基づく暫定評価で、自律的なAIによる能動制御は近い将来は見込みにくく、人が関与するAI支援が有望とする）が並ぶ段階。AIデータセンターなど計算負荷の接続については、FERCの指示（2026年7月16日）を受けてNERCが登録基準（2026年10月21日）と信頼性基準（11月16日）をFERCへ承認申請した段階（2026年12月22日時点で承認は未確認）。",
+    "In the US, CIP is mandatory while AI is at the guidance stage: NERC's CIP standards are enforceable with sanctions, whereas AI outputs such as the AI/ML maturity model are work-plan guidance. The integration of AI with operational technology (OT) is likewise at the guidance stage: the joint international guidance co-authored by CISA and Australia's ASD's ACSC (3 December 2025; voluntary, imposing no requirements) and DOE CESER's assessment (April 2024; an interim assessment under the since-revoked Executive Order 14110, which indicates autonomous AI for active control is unlikely in the near term and that human-in-the-loop AI assistance is promising). For connecting computational loads such as AI data centers, under FERC's directive of 16 July 2026, NERC filed the registry criteria (21 October 2026) and Reliability Standards (16 November 2026) for FERC approval; approval was not confirmed as of 22 December 2026."
    ],
    [
     "AI導入の「妥当性の根拠」を先につくる：国のスマート保安の枠組みは、取得データ、分析方法（ベースラインと限界値）、異常検知後の対応の妥当性を整理するとしており、プラント保安分野のAI信頼性評価ガイドラインが参考に挙がる。NERCの作業計画（2026年2月版）にも電力会社向けのAI/ML成熟度モデルの作成が挙がっている（期限2026年6月30日。その後の状況は未確認）。国際共同ガイダンス（2025年12月3日）も、導入前にAIが最適な解かを評価し、非本番環境で十分に試験し、AIの故障状態とAIを迂回・置換する方法を機能安全とインシデント対応の手順に組み込むことを挙げる。社内の導入判断の評価軸に使う。",
@@ -8935,8 +8954,8 @@
       "A 'defect' is a lack of the safety the product ordinarily should have, considering its characteristics, its normally foreseeable use, the time of delivery and so on (Art. 2(2)). The manufacturer is exempt by proving that the defect could not be recognised given scientific and technical knowledge at the time of delivery (Art. 4(1)). Claims expire three years (five years for injury to life or body) after the claimant knows of the damage and the liable party, and ten years after delivery (Art. 5). How post-delivery AI updates or learning that change behaviour are treated is not stated in the text and is unconfirmed."
      ],
      [
-      "EUでは、欧州委員会が2024年12月9日付のニュースで新しい製造物責任のルールが発効したと発表し、ソフトウェアやAIシステムを明示的に対象とすると述べる。国交省の検討会に提出された調査資料（SOMPOリスクマネジメント作成、二次）は、2024年12月8日の発効、加盟国の国内法化の期限を2026年12月9日とし、欠陥の評価で市場投入後に学習し続ける能力やサイバーセキュリティ要件を考慮すること、アップデート等で実質的に改変された製品は改変後の製品が入手可能になった日を起算日とすることを挙げる。国内法化の期限などは欧州委員会の本文では確認できていない。EU向けの車載AI・ソフトは日本法より広く責任が問われうる前提で、契約と更新管理を見直す。",
-      "In the EU, the Commission announced in a news item dated 9 December 2024 that the new product liability rules had entered into force and says they explicitly cover software and AI systems. A survey document submitted to an MLIT study group (prepared by Sompo Risk Management; secondary) gives entry into force on 8 December 2024 and a transposition deadline for Member States of 9 December 2026, and says the defect assessment takes into account the ability to keep learning after market placement and cybersecurity requirements, and that for a product substantially modified by an update the period runs from the date the modified product became available. The transposition deadline and similar points could not be confirmed in the Commission's text. Review contracts and update management on the premise that in-vehicle AI and software sold into the EU may face wider liability than under Japanese law."
+      "EUでは、欧州委員会が2024年12月9日付のニュースで新しい製造物責任のルールが発効したと発表し、ソフトウェアやAIシステムを明示的に対象とすると述べる。国交省の検討会に提出された調査資料（SOMPOリスクマネジメント作成、二次）は、2024年12月8日の発効、加盟国の国内法化の期限を2026年12月9日とし、欠陥の評価で市場投入後に学習し続ける能力やサイバーセキュリティ要件を考慮すること、アップデート等で実質的に改変された製品は改変後の製品が入手可能になった日を起算日とすることを挙げる。国内法化の期限（2026年12月9日）、欠陥評価の考慮事項、改変後の起算日は指令本文でも確認した。適用対象は2026年12月8日より後に上市・使用開始された製品（正誤表）。EU向けの車載AI・ソフトは日本法より広く責任が問われうる前提で、契約と更新管理を見直す。",
+      "In the EU, the Commission announced in a news item dated 9 December 2024 that the new product liability rules had entered into force and says they explicitly cover software and AI systems. A survey document submitted to an MLIT study group (prepared by Sompo Risk Management; secondary) gives entry into force on 8 December 2024 and a transposition deadline for Member States of 9 December 2026, and says the defect assessment takes into account the ability to keep learning after market placement and cybersecurity requirements, and that for a product substantially modified by an update the period runs from the date the modified product became available. The transposition deadline (9 December 2026), the defect-assessment factors and the restarted period were also confirmed in the directive text; the directive applies to products placed on the market or put into service after 8 December 2026 (corrigendum). Review contracts and update management on the premise that in-vehicle AI and software sold into the EU may face wider liability than under Japanese law."
      ]
     ],
     "src": [
@@ -8984,8 +9003,8 @@
      }
     ],
     "note": [
-     "当てはめ：PL法はAIに直接触れず、車載AIへの適用は消費者庁Q&Aの「ソフトウェアを組み込んだ製造物」の整理に基づく解釈。個別の事案の判断は最終的に裁判所による。EU新PL指令の発効日（2024年12月8日）・国内法化の期限・欠陥評価の考慮事項は、民間調査会社が作成した国交省検討会資料（二次）だけに基づく。規制マップの eu-pld は、欧州委員会の発表（2024年12月9日付）による発効のみを記し、期限などは未確認としている。EUR-Lexの指令本文は取得できず未確認。",
-     "Application (当てはめ): the Act does not mention AI directly; its application to in-vehicle AI is an interpretation based on the CAA Q&A on 'products incorporating software'. Individual cases are ultimately decided by the courts. The EU directive's entry-into-force date (8 December 2024), transposition deadline and defect-assessment factors rest only on an MLIT study-group document prepared by a private research firm (secondary). The regulation map entry eu-pld records only the entry into force announced by the Commission (9 December 2024) and treats the deadline and similar points as unconfirmed. The directive's own text on EUR-Lex could not be retrieved and is unconfirmed."
+     "当てはめ：PL法はAIに直接触れず、車載AIへの適用は消費者庁Q&Aの「ソフトウェアを組み込んだ製造物」の整理に基づく解釈。個別の事案の判断は最終的に裁判所による。EU新PL指令の発効日（2024年12月8日）・国内法化の期限・欠陥評価の考慮事項は、民間調査会社が作成した国交省検討会資料（二次）による。国内法化の期限と欠陥評価の考慮事項は、EU出版局の指令本文でも確認した（2026年12月22日）。",
+     "Application (当てはめ): the Act does not mention AI directly; its application to in-vehicle AI is an interpretation based on the CAA Q&A on 'products incorporating software'. Individual cases are ultimately decided by the courts. The EU directive's entry-into-force date (8 December 2024), transposition deadline and defect-assessment factors come from an MLIT study-group document prepared by a private research firm (secondary). The transposition deadline and defect-assessment factors were also confirmed in the directive text provided by the EU Publications Office (22 December 2026)."
     ]
    },
    {
@@ -9450,8 +9469,8 @@
     "For the US, the 'origin' of the supply chain is regulated. The BIS Connected Vehicles Rule (effective 17 March 2025) prohibits, from model year 2027, sales by China- or Russia-linked manufacturers and sales of vehicles using their covered software, and from 2030 (1 January 2029 for components without a model year) imports of VCS hardware from such companies; importers and manufacturers not engaged in prohibited transactions file a Declaration of Conformity at least 60 days before import or sale. 'Covered software' includes software that directly enables the function of automated driving systems (ADS) at the vehicle level (excluding firmware and open-source software, unless the latter has been modified for proprietary purposes and not redistributed or shared). Violations carry civil penalties (per the final rule's preamble, up to $368,136 per violation at the time of publication; adjusted each year, current amount unconfirmed) and, for willful violations, criminal penalties (a fine of up to $1,000,000 and, for a natural person, up to 20 years' imprisonment). General authorizations were amended and added on 18 June 2026. Check the ownership and control of suppliers of automated-driving and AI software, and whether supplier documents can be produced. US federal safety regulation (NHTSA) is unconfirmed."
    ],
    [
-    "責任法制は日本と欧州で差が広がりつつある。日本のPL法はソフトウェア単体を対象外とし、組み込まれた製造物の欠陥として扱う。欧州委員会は、新しい製造物責任のルールがソフトウェアとAIシステムを明示的に対象とすると述べる。国交省の検討会に提出された民間調査会社の資料（二次）は、加盟国の国内法化の期限を2026年12月9日とし、市場投入後の学習能力やサイバーセキュリティ要件も欠陥評価で考慮されるとする（欧州委員会の本文では未確認）。EU向けの車載AIの契約・保証・更新の管理は、日本法より広い責任を前提に見直す。",
-    "Liability regimes are diverging between Japan and Europe. Japan's Product Liability Act excludes software on its own and treats it as a defect of the product in which it is embedded. The Commission says the new product liability rules explicitly cover software and AI systems. A private research firm's document submitted to an MLIT study group (secondary) gives a transposition deadline for Member States of 9 December 2026 and says that learning ability after market placement and cybersecurity requirements are also considered in assessing defects (not confirmed in the Commission's text). Review contracts, warranties and update management for in-vehicle AI sold to the EU on the premise of wider liability than under Japanese law."
+    "責任法制は日本と欧州で差が広がりつつある。日本のPL法はソフトウェア単体を対象外とし、組み込まれた製造物の欠陥として扱う。欧州委員会は、新しい製造物責任のルールがソフトウェアとAIシステムを明示的に対象とすると述べる。国交省の検討会に提出された民間調査会社の資料（二次）は、加盟国の国内法化の期限を2026年12月9日とし、市場投入後の学習能力やサイバーセキュリティ要件も欠陥評価で考慮されるとする（いずれも指令本文でも確認。適用対象は2026年12月8日より後に上市・使用開始された製品。各国の国内法化の状況は未確認）。EU向けの車載AIの契約・保証・更新の管理は、日本法より広い責任を前提に見直す。",
+    "Liability regimes are diverging between Japan and Europe. Japan's Product Liability Act excludes software on its own and treats it as a defect of the product in which it is embedded. The Commission says the new product liability rules explicitly cover software and AI systems. A private research firm's document submitted to an MLIT study group (secondary) gives a transposition deadline for Member States of 9 December 2026 and says that learning ability after market placement and cybersecurity requirements are also considered in assessing defects (both also confirmed in the directive text; the directive applies to products placed on the market or put into service after 8 December 2026, and national transposition status is unconfirmed). Review contracts, warranties and update management for in-vehicle AI sold to the EU on the premise of wider liability than under Japanese law."
    ]
   ]
  },
@@ -12241,8 +12260,8 @@
      "UK ICO Information Commissioner's Opinion \"The use of live facial recognition technology in public places\" (18 June 2021) and its biometric recognition guidance"
     ],
     "owner": [
-     "英国 Information Commissioner's Office（ICO）",
-     "Information Commissioner's Office (ICO), United Kingdom"
+     "英国 Information Commission（2026年9月30日に Information Commissioner's Office（ICO）の機能を承継）",
+     "Information Commission, United Kingdom (took over the functions of the Information Commissioner's Office (ICO) on 30 September 2026)"
     ],
     "kind": "ガイドライン",
     "themes": [

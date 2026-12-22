@@ -72,42 +72,6 @@
   "last_tried": "2026-11-12"
  },
  {
-  "area": "dojo-quiz",
-  "tab": "dojo-quiz",
-  "current_text": "デジタル市場法(DMA)とAIの関係…現時点でAIシステム自体は中核的プラットフォームサービス(CPS)として指定されていない",
-  "concern": "2026年7月に欧州委員会が ChatGPT のゲートキーパー指定の可能性を評価中と報じられた。現時点の指定有無が変わっている可能性。",
-  "why": "2026-07-30にCommission報道官がChatGPT等がDMA閾値超と述べた段階で、正式指定は見当たらない（二次報道）。ChatGPT検索は2026-08-31頃にDSAのVLOSEに指定（DMAではない）。Commission一次ページは開けず、現状の正解文は崩れていないので直さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-quiz",
-  "tab": "dojo-quiz",
-  "current_text": "Googleが2024年末に示した『Project Mariner』は何のプロトタイプか（ブラウザを操作するエージェント）",
-  "concern": "Project Mariner は 2026-05-04 に終了との二次報道。",
-  "why": "deepmind.google・projectmariner.google は名前解決できず一次情報を開けなかった。複数の報道は2026-05-04終了とするが二次情報。設問は『2024年末に示した』と過去形で正しいので置換案は出さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-quiz",
-  "tab": "dojo-quiz",
-  "current_text": "IPA DX動向2025／総務省 令和7年版／総務省2025 の統計問題（49.7%・26.7%・85.1% など）",
-  "concern": "新版が出ている（総務省 令和8年版：個人の生成AI利用経験 日本58.8%、IPA DX動向2026：2026-07-30 公開）。",
-  "why": "新版の本文を開けず（総務省白書・IPA本文）。問題文が版（2025）を明記しているため現状でも正しい。版差し替えは選択肢の組み直しが必要なので置換案を出さない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "dojo-quiz",
-  "tab": "dojo-quiz",
-  "current_text": "OpenAIが Assistants API の後継として打ち出したエージェント向けAPI（Responses API）",
-  "concern": "Assistants API の廃止日（2026年中と案内）が過ぎている可能性。",
-  "why": "platform.openai.com が開けず、openai-python の変更履歴にも記載なし。解説は『段階的廃止を告知した』と過去形で、現状でも誤りではない。",
-  "first_seen": "2026-11-13",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "strategy-xform",
   "tab": "xform",
   "current_text": "G検定：145問前後／100分・13,200円（学生5,500円）、累計合格15万人超、合格率8割前後",
@@ -378,114 +342,6 @@
   "last_tried": "2026-11-12"
  },
  {
-  "area": "foresight-briefs",
-  "tab": "fs_craft",
-  "current_text": "ブリーフ f21「期待と実装の時間差」の直近の読み（\"read\": null、空欄のまま）",
-  "concern": "空欄。情報源は Gartner Hype Cycle（s112, s196）で、更新案を作れていない。",
-  "why": "Gartner のページは取得時に本文が得られなかった（ダウンロードしたファイルに Hype Cycle の記載なし）。ペイウォール・ボット確認は回避しない方針のため、内容を確かめられなかった。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "foresight-briefs",
-  "tab": "fs_macro/fs_client/fs_craft",
-  "current_text": "asOf が古いブリーフ：f17（2025-09、MRI提言・IPA調査）、f15（2025-09、NRI調査）、f04（2026-04）、f05（2026-05）、f06（2026-08）、f07（2026-09）、f14（2026-09）、f18（2026-08）、f19（2026-06）、f20（2026-07）、f24〜f26",
-  "concern": "asOf 以降に情報源が更新されている可能性（IPA DX白書、NRIの次回調査 など）。",
-  "why": "f15 は NRI 2025年版（57.7%・2025年11月）が現時点で最新と確認したが、f17・f04〜f07・f14・f18〜f20・f24〜f26 は情報源ページを個別に開いて最新版かどうかを確かめ切れていない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "foresight-briefs",
-  "tab": "agi",
-  "current_text": "RADAR_ITEMS のうち上の10項目以外の残り項目、AGI_AXES、AGI_SCEN の他のシナリオ",
-  "concern": "年次・数字・「現在」と書かれた記述が残っている可能性。",
-  "why": "RADAR_ITEMS は約3.5万字あり、時点が絡む上記の項目を優先して調べたため、残りは全項目を出典と照合していない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "foresight-briefs",
-  "tab": "fs_library",
-  "current_text": "s106 Google Cloud Next、s195 IFTF Ten-Year Forecast のリンク",
-  "concern": "リンク点検でページが移転と判定された（Google Cloud Next は https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home へ、IFTF は /ten-year-forecast/ へ）。s032 LMArena と s206 Metaculus は HTTP 403（ボット対策）。",
-  "why": "Google Cloud Next の移転先は接続できず（HTTP 0）、移転先が正しい公式ページか確かめられなかった。403 のものは回避せず未確認とした。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "foresight-briefs",
-  "tab": "fs_library",
-  "current_text": "s108 Snowflake Summit のリンク（https://www.snowflake.com/en/summit/）",
-  "concern": "2026-11-12 のリンク点検（nova-app/scripts/foresight_linkcheck.py、書き換えなしの実行）で https://www.snowflake.com/en/events/summit/ への移転（HTTP 200）と記録された。移転先に書き換えるべきか、移転先が今も Summit の公式ページかを確かめたい。",
-  "why": "2026-11-14：/en/summit/ も /en/events/summit/ も、robots.txt まで Cloudflare のサイト側 403（回避しない）。investors.snowflake.com も 403、developers・quickstarts・community.snowflake.com はネットワーク許可外。docs.snowflake.com の Summit 発表のリリースノート（2023〜2025年）と SEC の提出書類（2026年5月・9月の決算発表、10-Q）には Summit のURLが無い。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-14"
- },
- {
-  "area": "foresight-briefs",
-  "tab": "fs_macro",
-  "current_text": "ブリーフ f01 METR の読み（2026年4月公開の Claude Mythos Preview の約17時間）など fs_macro の f04〜f07",
-  "concern": "METR は9月8日の更新を最後に定期更新を止めたと同ページに書かれているので古くはなさそうだが、他の情報源に新しい値が出ている可能性は未確認。",
-  "why": "METR 以外の情報源は個別に開いていない。（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "sglobal",
-  "current_text": "自社公表の約12,000人と、外から見える約9,600人は3年かけて開いた差。…（数字の読み方）",
-  "concern": "現行ボイラープレートに人数の記載が無く、「ボイラープレートの更新が遅い」という見立ての前提が変わった可能性。解釈の文なので書き換え案は出さない。",
-  "why": "自社の人数公表が別のページ（採用・Impact Report）にあるか未確認（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "sglobal / slalom",
-  "current_text": "2026年3月時点で約9,600人（2023年比 約26%減）／12,854→10,230→9,623→9,564",
-  "concern": "第三者集計の新しい版（2026年後半）が出ている可能性",
-  "why": "集計元のページを開けず、検索でも新値を確認できなかった（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "sglobal",
-  "current_text": "2025 GitHub Services & Channel Partner of the Year",
-  "concern": "検索結果では AMER 地域の賞とされ、名称の食い違いの可能性",
-  "why": "GitHub 公式ブログの本文を開いていない（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "sglobal",
-  "current_text": "日本の人員は2023年4月時点で約100名／2026年の日本発の新しい公表は見当たらない",
-  "concern": "最新の人数は公式の日本・ロケーションページに記載なし。「日本発の公表なし」は公式ニュースルームで2026年9〜11月も該当なしと確認でき、記述自体は現状と矛盾しない",
-  "why": "日本の人数の新しい出典が見つからない（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "slalom",
-  "current_text": "SL_CASES（United Airlines +35%／2倍、Norwegian Cruise Line +58% ほか）、SL_SURVEY（93%、5%→52%、68%）",
-  "concern": "続報や調査の新版（2026 Global AI Insights Survey 等）の可能性",
-  "why": "事例・調査の出典ページを開いて照合する時間を取れなかった（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
-  "area": "slalom-global",
-  "tab": "gfirm",
-  "current_text": "GF_*（採用・昇進・面接の定数）",
-  "concern": "採用条件・年収などの時点依存",
-  "why": "今回は見ていない（今回は製品名・モデル名に絞ったため再確認していない。前回の理由のまま持ち越し）",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "itsec",
   "tab": "itsec",
   "current_text": "27701 は 27001 の拡張で、単独では認証を取れない。（クイズの正解の解説と用語解説）",
@@ -700,42 +556,6 @@
   "why": "拒否されたサイトは回避していない。別の公式の根拠（自社の別ドメイン、SEC）が無いものは推測で埋めない。",
   "first_seen": "2026-11-14",
   "last_tried": "2026-11-14"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "us-co-sb26-189 / X.AI v. Weiser の差止め状況",
-  "concern": "検索結果の二次情報では、コロラド州司法省が2026年11月19日に最終規則を公表（法律事務所の記事のみ、規則の施行は州務長官への公表の20日後）と読め、規則採択後28日で申立てという時計が動くため12月中旬に差止め申立てがあり得る。一方、司法長官ページは8月の草案のまま。",
-  "why": "coag.gov・courtlistener・wiley.law・dwt.com が名前解決できず一次情報を開けなかった。二次情報の食い違いも未解消。「司法長官の規則は未確定」の書き方が古い可能性（要再確認）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "in-it-rules-synthetic-content-2026: 第二次改正案が確定したかは未確認",
-  "concern": "検索では2026年2月10日公布・2月20日施行の改正のみ。第二次改正は見つからず。",
-  "why": "MeitY・官報の一次ページを開けていない（検索結果の要約のみ）。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "FERC/NERC 計算負荷：基準案は策定中、確定・承認は未確認（industries.json の電力）",
-  "concern": "二次情報（法律事務所）では、NERCが2026年10月21日に登録基準の承認をFERCへ申立て済みとあり、「策定中」の記述は古い可能性。",
-  "why": "FERCの2026年7月16日命令（12月31日までに提出）は一次で確認済みだが、NERCの申立て自体は NERC/FERC の一次ページを開けていない（dwt.com は取得不可）。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
- },
- {
-  "area": "govdojo",
-  "tab": "govdojo",
-  "current_text": "EUR-Lex の AI Omnibus 本文（規則(EU) 2026/1744）と第50条(2)猶予日",
-  "concern": "12月2日は欧州委員会FAQ・ページで確認したが、条文は未読。",
-  "why": "eur-lex がボット確認のため取得不可。",
-  "first_seen": "2026-12-16",
-  "last_tried": "2026-12-16"
  },
  {
   "area": "companies-a",
@@ -1337,6 +1157,231 @@
   "current_text": "BTM の構成図「エンジニア」への点線「難件のみ」",
   "concern": "AWS ブログ本文に「難件のみエンジニアへ」の裏づけが見当たらない",
   "why": "検算者が受け持ちの外で気づいた点（本文を grep した範囲）。二重確認を経ていないため未適用。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_craft",
+  "current_text": "ブリーフ f21「期待と実装の時間差」の直近の読み（\"read\": null、空欄のまま）",
+  "concern": "空欄のまま",
+  "why": "gartner.com の s112・s196 はどちらも 403（回避しない）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_macro/fs_client/fs_craft",
+  "current_text": "asOf が古いブリーフ：f17（2025-09、MRI提言・IPA調査）、f15（2025-09、NRI調査）、f04（2026-04）、f05（2026-05）、f06（2026-08）、f07（2026-09）、f14（2026-09）、f18（2026-08）、f19（2026-06）、f20（2026-07）、f24〜f26",
+  "concern": "asOf 以降に情報源が更新されている可能性（IPA DX白書、NRIの次回調査 など）。",
+  "why": "今回 f15（NRI 2026年版）と f04 は findings、f06・f18・f20 の根拠は確認して今も正しい。f17 は読みが MRI の提言の引用としては誤りでないが、IPA「DX動向2026」（2026年8月）が出ている（f17 の情報源には入っていない）。f05・f07・f14・f19・f24〜f26 は開いて最新版かを確かめていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "agi",
+  "current_text": "RADAR_ITEMS のうち上の10項目以外の残り項目、AGI_AXES、AGI_SCEN の他のシナリオ",
+  "concern": "年次・数字・「現在」と書かれた記述が残っている可能性。",
+  "why": "RADAR_ITEMS 20項目は全部読み、時点が絡むものを照合した。残り：IEA の電力見通し（iea.org は robots.txt が 403 で取得せず）、Gartner の80%予測と40%中止予測（gartner.com 403）、開発者生産性55%の研究は未照合。AGI_SCEN の Menlo 16% は「2025年版」と版の明記があるので残した。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_library",
+  "current_text": "s108 Snowflake Summit のリンク（https://www.snowflake.com/en/summit/）",
+  "concern": "2026-11-12 のリンク点検（nova-app/scripts/foresight_linkcheck.py、書き換えなしの実行）で https://www.snowflake.com/en/events/summit/ への移転（HTTP 200）と記録された。移転先に書き換えるべきか、移転先が今も Summit の公式ページかを確かめたい。",
+  "why": "2026-12-22 も https://www.snowflake.com/en/summit/ は 403（回避しない）。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_macro",
+  "current_text": "ブリーフ f01 METR の読み（2026年4月公開の Claude Mythos Preview の約17時間）など fs_macro の f04〜f07",
+  "concern": "METR は9月8日の更新を最後に定期更新を止めたと同ページに書かれているので古くはなさそうだが、他の情報源に新しい値が出ている可能性は未確認。",
+  "why": "METR（2026年9月8日で定期更新停止）は今回も一致、f04 は findings。f05・f07 は情報源を開いていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_client",
+  "current_text": "ブリーフ f16「業務と組織の再設計」の直近の読み（\"read\": null）",
+  "concern": "空欄",
+  "why": "s166・s167（meti.go.jp）は robots.txt が 403、s159（sloanreview.mit.edu）は robots.txt で不可。s153（IPA アーカイブの入口）と s158（日本総研 2025年3月の販売戦略レポート）にはブリーフの指標に答える内容が無いので、無理に埋めなかった。IPA「DX動向2026」を情報源に加えれば作れる見込み。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "fs_market",
+  "current_text": "ブリーフ f13「コンサルティングの再定義」の直近の読み（\"read\": null）",
+  "concern": "空欄",
+  "why": "s129・s130 は開けたがトップページの見出しだけで、日付と数字のある根拠が取れなかった。s069 は記事一覧、s123（Slalom）は別の担当範囲。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "agi",
+  "current_text": "RADAR_ITEMS「データセンター電力消費拡大」：IEA の見通し（2025年約485TWh→2030年約950TWh）",
+  "concern": "新しい版の有無",
+  "why": "iea.org は robots.txt が 403 のため取得しなかった。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "agi",
+  "current_text": "RADAR_ITEMS「顧客サービス自律解決80%予測」",
+  "concern": "予測の改定の有無",
+  "why": "gartner.com は 403。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "dojo-quiz",
+  "tab": "dojo-quiz",
+  "current_text": "IPA DX動向2025: DX推進人材の『量』が不足と答えた日本企業の割合は。",
+  "concern": "IPA DX動向2026（2026-07-30公開）が出ている。",
+  "why": "DX動向2025の85.1%と2026年版の対応する数値は本文PDFを確認していない。版を明記した設問なので現状も誤りではない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "dojo-quiz",
+  "tab": "dojo-quiz",
+  "current_text": "Microsoftの「Azure OpenAI Service」とは何ですか？",
+  "concern": "現在の呼称は Azure OpenAI in Microsoft Foundry Models。",
+  "why": "公式文書に旧称も残っており、設問の内容（AzureでOpenAIのモデルを使う基盤）は正しいので置換しない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "dojo-quiz",
+  "tab": "dojo-quiz",
+  "current_text": "Part 3(統計的手法)が策定中。",
+  "concern": "ISO/IEC 24029-3 が発行済みになった可能性。",
+  "why": "iso.org が403で開けない（検索結果では FDIS 段階まで）。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "dojo-quiz",
+  "tab": "dojo-quiz",
+  "current_text": "カナダには現在も連邦のAI包括法枠組みがない。",
+  "concern": "2026年の立法の動き。",
+  "why": "canada.ca が接続エラー。検索結果では単独の AI 法案は見当たらない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "slalom",
+  "current_text": "Slalom Build — アプリや機械学習を組み込んだ製品の設計と構築を担う。",
+  "concern": "slalombuild.com が slalom.com へ転送される。ブランドとしての Slalom Build が残っているか不明。",
+  "why": "統合や改称を述べた公式発表を見つけていない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "sglobal",
+  "current_text": "120名へ研修・オフィスアワー・コーチングを設計（Ocuco）／Ocuco の120人",
+  "concern": "現行の事例ページの本文に120名の記載が見当たらない。",
+  "why": "ページの本文抽出で確認できないだけで、動画や図に含まれる可能性がある。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "sglobal",
+  "current_text": "東京ではなく下関にチームを送り込み、新設の社内ラボのエンジニアと社長に直接つないでいる。",
+  "concern": "元の出典（slalombuild.com の事例）が開けなくなり、下関・社長の記述を確認できない。",
+  "why": "移転先の日本語事例ページの抽出本文に該当の語が無い。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "slalom",
+  "current_text": "日経クロステックの見出しは「PoCはもう古い」。",
+  "concern": "本文の内容（約半数がエンジニア等）",
+  "why": "xtech.nikkei.com の robots.txt が Claude-User を禁止しているため取りに行っていない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "sglobal",
+  "current_text": "2023年9月には約900人・全社の約7%の人員削減が報じられ",
+  "concern": "過去の出来事の確認",
+  "why": "報道元（GeekWire）は今回開いていない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "slalom-global",
+  "tab": "slalom",
+  "current_text": "2026年にほぼ全社がAI支出を増やす計画で、最大の動機は費用削減。",
+  "concern": "最大の動機が費用削減という点",
+  "why": "レポート本文の抽出で該当の記述を確かめていない（76%が効率の観点という記述はある）。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "us-co-sb26-189 / X.AI v. Weiser の差止め状況",
+  "concern": "命令上、xAIの暫定差止め申立ては規則採択から28日以内（12月17日ごろ）。申立て・決定の有無が不明。二次情報では司法長官が12月11日付書簡で施行後3か月はADMT法を執行しないと表明したとされる（本文には未反映）。",
+  "why": "courtlistener は403、coag.gov はボット確認（202）で取得できず。規則の採択日・発効予定日は州務長官の eDocket で確認し findings に入れた。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "in-it-rules-synthetic-content-2026: 第二次改正案が確定したかは未確認",
+  "concern": "二次情報（Freshfields、日付不明）は未確定とする。現在の文（未確認）は誤りとは言えない。",
+  "why": "meity.gov.in は本文が取れず、官報で確認できていない。",
+  "first_seen": "2026-11-12",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "Annex III の分類を説明する委員会のガイドラインは草案で、2026年10月時点で最終版の採択は確認できない",
+  "concern": "最終版が採択された可能性",
+  "why": "検索では草案（2026年5月19日）のみ。採択していないことの一次確認はできていない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "NERCの作業計画のAI/ML成熟度モデル（期限2026年6月30日。その後の状況は未確認）",
+  "concern": "期限後の公表状況",
+  "why": "今回は調べていない（nerc.com の一覧ページはスクリプト描画）。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "govdojo",
+  "tab": "govdojo",
+  "current_text": "コロラド SB 26-189「執行差し控え命令と訴訟の現況は未確認」",
+  "concern": "Bloomberg Government（2026-12-15）が、司法長官は新規則の執行開始を4月中旬まで待つと報道",
+  "why": "二次情報のみ。coag.gov はボット確認で開けない。",
+  "first_seen": "2026-12-22",
+  "last_tried": "2026-12-22"
+ },
+ {
+  "area": "foresight-briefs",
+  "tab": "agi",
+  "current_text": "「EBITへの効果が実証された割合は5.5%」（agi タブ。同じ言い方がクイズ等にも）",
+  "concern": "原稿内の統計 No.12 では「EBITの5%超をAIに帰する高パフォーマー」の割合で、意味を取り違えている疑いが強い。McKinsey 2026年版も出ている",
+  "why": "mckinsey.com が接続エラー・503 で本文を開けない。二次情報だけでは直さない。優先度高。",
   "first_seen": "2026-12-22",
   "last_tried": "2026-12-22"
  }

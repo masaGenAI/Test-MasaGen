@@ -116,28 +116,27 @@
   },
   "foresight-briefs": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 1,
+   "last_attempt": "2026-12-22",
+   "fixed": 2,
    "partial": 0,
-   "rejected": 0,
-   "unverified": 5,
-   "checked_ok": 4,
+   "rejected": 3,
+   "unverified": 9,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "docs.snowflake.com",
-    "www.snowflake.com(403)",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "gartner.com",
+    "snowflake.com",
+    "meti.go.jp(robots.txt 403)",
+    "iea.org(robots.txt 403)",
+    "sec.gov(robots.txt 403)",
+    "mckinsey.com(接続できず)",
+    "sloanreview.mit.edu(robots.txt)",
+    "abc.xyz(403)",
+    "vmblog.com(403)"
    ],
-   "coverage": "RADAR_ITEMS・PHEN_ITEMS・AGI_AXES・AGI_DRILLS・AGI_SCEN・AGI_NOREGRET と nova-app/src/data/foresight-briefs.json を、古い製品名（Vertex AI 等 約70語）とモデル名（Claude/GPT/Gemini/Llama/Muse/Grok/DeepSeek/Qwen 等）で grep。JSON 側の現行モデル記述（Opus 5.5・Fable 5.2・Mythos 5.2・Sonnet 5.5・Haiku 5.5）は公式と一致、古い世代を『現行』として書いた箇所は無し。RADAR_ITEMS・AGI 各定数にも該当なし。ほか『残り』の370億ドルを1件直した（統計）。asOf の古いブリーフの情報源の再確認や Gartner 等は製品名に絞る方針のため見ていない（carry を持ち越し）。",
-   "last_checked": "2026-11-13",
+   "coverage": "agi：RADAR_ITEMS 20項目は全文、AGI_AXES・AGI_SCEN・AGI_DRILLS は日本語を時点の語で確認（思考訓練の仮説は対象外）。ブリーフは27件の直近の読みを一覧で読み、f04・f10・f15 の出典と空欄の f13・f16・f21 を確認。fs_refresh の次回点検日は未到来。45% は radar と現在形の業界別の文を直し、StatRef（2015-17 と年の明記あり）、157983 の問答、161975 の引用は残した。EBIT 5.5% は radar だけ直した。ほかの範囲の StatRef・クイズ・解説（149763・149802・130573 など、McKinsey 2025 と年を書いて約5.5%・39%）は、2026年版（37%・6%）が出ているので担当範囲で要検討。157983 以降の 1,775万時間は確認して一致。f01〜f03・f05〜f09・f11・f12・f14・f17〜f20・f22〜f27 の数字は原則として出典を開き直していない（月次タスクの範囲）。",
+   "last_checked": "2026-12-22",
    "proxy_blocked": [
-    "docs.snowflake.com",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "meti.go.jp"
    ]
   },
   "cloud-dojo": {
@@ -238,56 +237,40 @@
   },
   "govdojo": {
    "status": "checked",
-   "last_attempt": "2026-12-16",
-   "fixed": 3,
+   "last_attempt": "2026-12-22",
+   "fixed": 7,
    "partial": 0,
    "rejected": 0,
    "unverified": 4,
-   "checked_ok": 10,
+   "checked_ok": 12,
    "blocked_hosts": [
-    "www.williamfry.com",
     "coag.gov",
     "www.courtlistener.com",
-    "wiley.law",
-    "www.dwt.com",
-    "www.ferc.gov(news は403、PDF は可)",
-    "eur-lex.europa.eu(未試行・既知のボット確認)"
+    "www.meti.go.jp",
+    "ico.org.uk",
+    "www.publicpower.org",
+    "capitol.texas.gov",
+    "www.law.go.kr",
+    "www.meity.gov.in"
    ],
-   "coverage": "carry 4件を最初に確認（EU12月2日=確認済み・findingへ、Colorado/India/…=unverified、Copilot呼称=checked_ok）。compare.json upcoming の過ぎた予定（2026-12-02の2件）と、NIST・EU・CRA・FERC・日本AI基本計画・Microsoft製品名を一次で照合。MAS AIリスク管理指針（2026年10月7日発行、2027年10月7日効力）は検索要約のみで未開封のため checked_ok に入れていない。見ていない範囲：industries.json の16業界の個別出典の大半、米国州法（テキサス等）、ISO、EUR-Lex本文、日本の個人情報保護法改正（施行政令）。GOVDOJO_BANK の問題文（「2026年10月時点」と時点つき）は直さず、NISTの問題の解説（2026年10月30日時点）も時点つきの記述として残した。meta.json の asof は未更新（全件確認ではないため）。",
-   "last_checked": "2026-12-16",
-   "proxy_blocked": [
-    "www.williamfry.com",
-    "coag.gov",
-    "www.courtlistener.com",
-    "wiley.law",
-    "www.dwt.com"
-   ]
+   "coverage": "carry 4件を最初に確認（Colorado=規則部分をfinding・訴訟はunverified、India=unverified、FERC/NERC=finding、EUR-Lex本文=checked_ok。EUR-Lexのサイトは使わず、EU出版局(publications.europa.eu)の公式配信で官報本文を読んだ）。compare.json の upcoming で今日までに過ぎた予定は2026-12-02の2件のみで、前回（12-16）と今回の本文確認で表記は一致。前回以降〜今日の動きは NIST・米国連邦・コロラド・EU(AI法/PLD/CRA)・英国・日本(APPI/AI基本計画/指針)・NERC を確認。「古いと確かめた語の残り」GitHub Copilot harness 1件は facts.json の禁止規則そのものなので直さない（0か所を直し、1か所を残した）。候補の過ぎた予定・古い時点は data の文を中心に目を通し、時点付き・歴史記述と GOVDOJO_BANK の「2026年10月時点」の問題文は直していない（コロラド・NERCの設問は時点付きで正解は変わらない）。compare.json の upcoming に2027-01-14（コロラド規則発効予定）は足していない。meta.json の asof は未更新（全件確認ではない）。見て…",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "slalom-global": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 0,
+   "last_attempt": "2026-12-22",
+   "fixed": 20,
    "partial": 0,
    "rejected": 0,
-   "unverified": 7,
-   "checked_ok": 8,
+   "unverified": 6,
+   "checked_ok": 15,
    "blocked_hosts": [
-    "docs.snowflake.com",
-    "www.snowflake.com(403)",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
+    "xtech.nikkei.com（robots.txt で Claude-User 禁止のため取得せず）"
    ],
-   "coverage": "SG_FACTS・SG_JPN・SG_CASES・SG_TL・SG_SRC・SG_PAT・SG_NUM・SG_MAP・SG_JP・SL_FACTS・SL_OFFER・SL_SURVEY・SL_CASES・SL_SKILLS・SL_COUNCIL・SL_DRILLS・GF_* と SLALOM_BANK（約81万字）を、古い製品名（Vertex AI 等）とモデル名で grep。Vertex AI・Agentspace・Bedrock Agents・Kendra・Q Business・QuickSight・Azure AI Studio 等の旧名は無し。パートナー名・製品名（上の checked_ok）を公式で照合。SLALOM_BANK の問題文・解説の製品名は grep の範囲のみで、全問を通読してはいない。採用・年収（GF_*）、事例の数字は製品名に絞る方針のため見ていない。",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": [
-    "docs.snowflake.com",
-    "www.techzine.eu",
-    "developer.nvidia.com",
-    "help.openai.com",
-    "adoption.microsoft.com"
-   ]
+   "coverage": "SG_FACTS・SG_JPN・SG_CASES（11件中、公式/AWSページで照合。Kawasaki は PR TIMES を開いた。竹中は未照合）・SG_TL・SG_NUM・SG_MAP・SL_FACTS・SL_SURVEY（93%,5%→）・SL_CASES・GF_* を見た。SLALOM_BANK は候補の行と日本法人・調査関連のみで全問は読んでいない（候補の「最新」45件のうちクイズの一般的な言い回しは対象外と判断）。SL_SKILLS・SL_COUNCIL・SL_DRILLS・SL_PLAN・SL_OFFER は時点依存の固有名詞を grep で見た範囲のみ。68%（300人超の経営層の対話）と SL_FACTS の価値観は未照合。候補の残り「49オフィス」1件は、過去の値として「以前は」と書いた文と日本語版の読み違いの推測なので直さず、0か所修正・1か所（と読み方の注記）を残した。SG_SRC に新しい出典（大阪・シンガポール・年末の受賞）は追加していない。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "postmortem-industry": {
    "status": "checked",
@@ -330,26 +313,22 @@
   },
   "dojo-quiz": {
    "status": "checked",
-   "last_attempt": "2026-11-13",
-   "fixed": 2,
+   "last_attempt": "2026-12-22",
+   "fixed": 18,
    "partial": 0,
-   "rejected": 1,
+   "rejected": 0,
    "unverified": 4,
-   "checked_ok": 7,
+   "checked_ok": 9,
    "blocked_hosts": [
-    "deepmind.google",
-    "projectmariner.google",
-    "platform.openai.com",
-    "www.dwt.com"
+    "www.iso.org",
+    "www.canada.ca",
+    "www.msit.go.kr",
+    "www.industry.gov.au",
+    "www.law.go.kr"
    ],
-   "coverage": "MCQS（126926-137835行）を全文走査：古いと確かめた語（Vertex AI・Agentspace・Chronicle・Bedrock Agents・Kendra・Q Business・Quick・Azure Cache for Redis・AI Studio/Foundry）は Vertex AI の3問（反映済み）以外に無し。『最新/主力/現行/現在/flagship/current』と製品名が近接する箇所は8件で全て年付きの歴史。Mariner 3か所は過去形で正しく据置。照合は約12項目（Agent Platform、Azure OpenAI、Colorado、EN 18286、DMA、Mariner、SK/AutoGen、Assistants API、Swarm、SageMaker、Nova/Titan）。Titan（AWS）の提供終了日、Amazon Nova の縮小報道（設問は2024年の発表で歴史）は未確認。『Azure OpenAI Service』は他の定数（140378・155061・155640・160919・161458・188950・193196・197916 付近など）にも多数あるが、担当外（事例・試験名・集計）なので触れていない。Q&Aの『現時点で』を含む他の問題（EU AI法の施行日など政策系）は先頭から全部は照合していない。",
-   "last_checked": "2026-11-13",
-   "proxy_blocked": [
-    "deepmind.google",
-    "projectmariner.google",
-    "platform.openai.com",
-    "www.dwt.com"
-   ]
+   "coverage": "MCQS 5,100問のうち src 付き100問（aidd-library の範囲）を除外。全問は読まず、年（2023〜2026）を含む352問は設問と正解を一覧で、年を含まない製品名・モデル名などの112問と『現在・現時点』などの語を含む79件は該当箇所を目を通し、疑いの強いものだけ出典で照合した。版・年を明記した統計や予測（McKinsey・Gartner・Stanford AI Index 2025など）と料金の計算問題は照合していない。韓国AI基本法・ブラジル法案・日本のAI法・OpenAI Preparedness・Meta の枠組みは今回開いて照合していない。残りの語 Project Mariner（3か所、1問）は過去形の設問なので直さない。",
+   "last_checked": "2026-12-22",
+   "proxy_blocked": []
   },
   "foresight-library-a": {
    "status": "checked",
@@ -669,6 +648,19 @@
    "partial": 0,
    "rejected": 1,
    "unverified": 15
+  },
+  {
+   "date": "2026-12-22",
+   "areas": [
+    "foresight-briefs",
+    "dojo-quiz",
+    "slalom-global",
+    "govdojo"
+   ],
+   "fixed": 47,
+   "partial": 0,
+   "rejected": 3,
+   "unverified": 23
   }
  ]
 }
