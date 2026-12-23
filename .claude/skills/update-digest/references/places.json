@@ -180,6 +180,43 @@
       "hub": "megatech",
       "tab": "aidd",
       "what": "AI駆動開発 資料のリンク集"
+    },
+    {
+      "prefix": "data/devbasics/",
+      "hub": "megatech",
+      "tab": "devbasics",
+      "what": "TechHub「開発の基礎」の原稿（ビルドで画面の定数に生成）"
+    },
+    {
+      "prefix": "nova-app/src/data/struct-drills.json",
+      "hub": "consulting",
+      "what": "Consulting Hub 構造化・言語化ドリルのデータ"
+    },
+    {
+      "prefix": "nova-app/src/data/cons-refs.json",
+      "hub": "consulting",
+      "what": "Consulting Hub 図解・用語集の出典データ"
+    },
+    {
+      "prefix": "data/abitus/",
+      "hub": "certification",
+      "what": "Certification Hub Abitus（CIA・CISA・AAIA）の原稿（ビルドで画面ファイルに生成）"
+    },
+    {
+      "prefix": "data/finance-refs/",
+      "hub": "finance",
+      "what": "Finance Hub 解説の参照先・時点表記の原稿（ビルドで画面の定数に生成）"
+    },
+    {
+      "prefix": "data/linguistics-trivia/",
+      "hub": "linguisticshub",
+      "what": "Linguistics Hub 豆知識の出典の原稿（ビルドで画面の定数に生成）"
+    },
+    {
+      "prefix": "nova-app/src/data/devbasics.json",
+      "hub": "megatech",
+      "tab": "devbasics",
+      "what": "TechHub「開発の基礎」の生成データ"
     }
   ],
   "names": {
