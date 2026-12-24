@@ -65,7 +65,7 @@ python3 .claude/skills/nova-consistency-audit/scripts/stale_scan.py --review   #
 |---|---|
 | 技術道場（MCQS）の問題の追加・削除 | 技術道場のタイトル・テーマの問題数（自動）、Mastery Track の各テーマ行と難易度内訳（`mqRow` で自動）、ポータルの TechHub タグ（自動）、復習スケジュール `gafa_srs_v1`（添字で保存。削除・並べ替えをするなら添字の付け替えが要る）。問題を作る・直すときは quiz-authoring スキルに従う |
 | 道場系バンク（実務論点マップ・Slalom・ガバナンス道場・理解度チェック）の追加・削除 | Mastery Track の行（`mqDoms` で自動）、弱点レーダーの `WEAK_SOURCES` の領域名、`CheckEngine` の復習キュー（添字で保存。削除したら `removedIdx` を渡して詰め直す）、領域あたりの問題数と出題範囲の区切り（`partSize`） |
-| TechHub にタブを追加 | `TABS`＋ラベル辞書 `tab_xxx`＋描画分岐＋ナビのグループ、Mastery Track の実務行（`BOOTCAMP_QUEST.practice`）とクイズ行（`mega`）、弱点レーダー、ポータルのタブ数（自動） |
+| TechHub にタブを追加 | `TABS`＋ラベル辞書 `tab_xxx`＋描画分岐＋地図の3か所（`219-THNAV.jsx` の `TH_GROUPS`・`TH_ROOMS`・`TH_TAB`。もれは `validate-thnav.mjs` がビルドの前に止める）、Mastery Track の実務行（`BOOTCAMP_QUEST.practice`）とクイズ行（`mega`）、弱点レーダー、ポータルのタブ数（自動） |
 | TechHub のタブに区分（I〜XIV、小タブ、FoldSection）を追加・削除 | Mastery Track の実務行（`BOOTCAMP_QUEST.practice`）の `cats`。チェックは「行ID＋何番目か（c0, c1, …）」で保存されるので、末尾以外に足す・消す・行の間で移すときは `MQ_LAYOUT_MOVES` に旧→新の位置を足し、`MQ_LAYOUT` を1つ上げる。タブの区分は FoldSection の見出しと小タブの配列（`views`・`modes`）で数える |
 | クイズ行の問題数 | `mega` の `qn` は `MQC`（`GafaHub.MASTERY_COUNTS`）、`cons` の `qn`・難易度・用語辞典の内訳と 2ハブ計画の Consulting の問題数は `MQCC`（`ConsultingHubModule.MASTERY_COUNTS`）から数える。手書きで残っているのは「その他ドリル・演習・資格クイズ」（236問。内訳の記録がない）と、論点思考・仮説思考の行の単元別の内訳（データに単元の印がない）だけ |
 | 資格の模試セット数 | Certification Hub の各資格の「模擬試験」に並ぶセット数と、Mastery Track の `CERT_MOCK_SETS`（書いていない資格は5セット）。変えたら `MQ_LAYOUT_MOVES` も |

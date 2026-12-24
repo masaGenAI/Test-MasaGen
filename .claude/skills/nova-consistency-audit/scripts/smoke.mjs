@@ -64,20 +64,29 @@ const { syncNova } = await import(path.join(ROOT, 'nova-app/scripts/nova-src.mjs
 syncNova({ quiet: true });
 const src = fs.readFileSync(path.join(ROOT, 'nova-app/src/ProjectNova.jsx'), 'utf8');
 const mt = src.slice(src.indexOf('const MegaTechHubModule'), src.indexOf('\n// ================= ', src.indexOf('const MegaTechHubModule')));
-const tabKeys = [...mt.matchAll(/\{ id: "([a-z0-9_]+)", k: "(tab_[a-z0-9_]+)" \}/g)].map((m) => m[2]);
-const label = (k) => { const m = mt.match(new RegExp(k + ': \\["([^"]+)"')); return m ? m[1] : null; };
-const names = [...new Set(tabKeys.map(label).filter(Boolean))];
+const tabs = [...mt.matchAll(/\{ id: "([a-z0-9_]+)", k: "(tab_[a-z0-9_]+)" \}/g)].map((m) => ({ id: m[1], k: m[2] }));
+const label = (k) => { const m = mt.match(new RegExp(k + ': \\["([^"]+)"')); return m ? m[1] : k; };
 await page.goto(DIST); await page.waitForTimeout(2500);
 await hubLink('TechHub').click(); await page.waitForTimeout(1500);
 const before = errors.length;
 const missing = [];
-for (const n of names) {
-  const btns = page.getByRole('button', { name: n, exact: true });
-  const c = await btns.count();
-  if (!c) { missing.push(n); continue; }
-  for (let k = 0; k < c; k++) { await btns.nth(k).click().catch(() => {}); await page.waitForTimeout(300); }
+// 図解と一覧にもれが無いことは validate-thnav.mjs がビルドの前に見る。ここでは各タブを開き、帯のタブ名が変わるかとエラーを見る
+for (const { id, k } of tabs) {
+  await page.evaluate((h) => { window.location.hash = h; }, '#megatech/' + id); await page.waitForTimeout(350);
+  const shown = await page.locator('.thn-bar').innerText().catch(() => '');
+  if (!shown.split('\n').includes(label(k))) missing.push(label(k));
 }
-console.log(`■ TechHub タブ巡回: ${names.length - missing.length}/${names.length} 件, 新しいエラー ${errors.length - before} 件` + (missing.length ? `, ナビに見つからないタブ: ${missing.join('・')}` : ''));
+console.log(`■ TechHub タブ巡回: ${tabs.length - missing.length}/${tabs.length} 件, 新しいエラー ${errors.length - before} 件` + (missing.length ? `, 開けないタブ: ${missing.join('・')}` : ''));
+// 図解：部屋を順に押し、中のタブの数が点の数と合うか
+await page.evaluate(() => { window.location.hash = '#megatech/itsec'; }); await page.waitForTimeout(500);
+await page.locator('[aria-controls=techhub-tabs]').click(); await page.waitForTimeout(300);
+let mapNg = 0; const rooms = await page.locator('.thn-r:not(.thn-home)').count();
+for (let i = 0; i < rooms; i++) {
+  const b = page.locator('.thn-r:not(.thn-home)').nth(i);
+  if ((await b.getAttribute('aria-pressed')) !== 'true') { await b.click(); await page.waitForTimeout(120); }
+  if ((await b.locator('.thn-dots i').count()) !== (await page.locator('.thn-panel .thn-t').count())) mapNg++;
+}
+console.log(`■ TechHub の図解: ${rooms} 部屋, 点とタブの数が違う部屋 ${mapNg} 件`);
 await shot('techhub');
 
 // 4. Book-Summary ハブ：出典ごとの件数と単位
