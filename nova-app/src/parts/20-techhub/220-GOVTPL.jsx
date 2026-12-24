@@ -701,7 +701,7 @@ function GovKit({ en, tab0 }) {
 }
 
 // ---------- 共有リンク（#megatech/govdojo/<画面>?キー=値）と提案系タブへの導線 ----------
-const GOV_MODES = ["home", "program", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "review", "risk", "regmap", "industry", "tools", "profile", "lowcode", "kit", "fresh", "taxonomy", "exam"];
+const GOV_MODES = ["home", "program", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "review", "test", "qa", "risk", "regmap", "industry", "tools", "profile", "lowcode", "kit", "fresh", "taxonomy", "exam"];
 function govDeep() {
   try {
     const h = (window.location.hash || "").replace(/^#\/?/, "");
@@ -1573,7 +1573,7 @@ function GovDojo({ onTab } = {}) {
   const navEl = useRef(null);
   const go = (m, o) => { setNav({ m, ...(o || {}), n: Date.now() }); setMode(m); setTimeout(() => { try { const el = navEl.current; window.scrollTo({ top: el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 60) : 0, behavior: "smooth" }); } catch (e) {} }, 30); };
   const navOf = (m) => (nav && nav.m === m ? nav : null);
-  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["tools", ["AIツールの統制", "Controls by AI tool"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["review", ["設計レビュー", "Design review"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]], ["program", ["育成プログラム", "Training program"]]];
+  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["tools", ["AIツールの統制", "Controls by AI tool"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["review", ["設計レビュー", "Design review"]], ["test", ["攻撃試験", "Attack testing"]], ["qa", ["問いに答える", "Answer the question"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]], ["program", ["育成プログラム", "Training program"]]];
   const modeName = (k) => { const m = modes.find((x) => x[0] === k); return m ? m[1][en ? 1 : 0] : k; };
   return (
     <div>
@@ -1593,9 +1593,11 @@ function GovDojo({ onTab } = {}) {
       {mode === "quiz" && <GovQuiz en={en} preset={navOf("quiz") ? navOf("quiz").preset : null} />}
       {mode === "scenario" && <GovScenarios key={(navOf("scenario") || {}).n || 0} en={en} theme0={navOf("scenario") ? navOf("scenario").f : null} />}
       {mode === "review" && <RevDojo key={(navOf("review") || {}).n || 0} en={en} d0={navOf("review") ? navOf("review").d : deep && deep.mode === "review" ? deep.q.d : null} go={go} onTab={onTab} />}
+      {mode === "test" && <TestDojo key={(navOf("test") || {}).n || 0} en={en} v0={navOf("test") ? navOf("test").v : deep && deep.mode === "test" ? deep.q.v : null} x0={navOf("test") ? navOf("test").x : deep && deep.mode === "test" ? deep.q.x : null} go={go} />}
+      {mode === "qa" && <TaxQa key={(navOf("qa") || {}).n || 0} en={en} id0={navOf("qa") ? navOf("qa").id : deep && deep.mode === "qa" ? deep.q.id : null} go={go} />}
       {mode === "workshop" && <GovWorkshop en={en} go={go} />}
       {mode === "risk" && <GovRiskPractice en={en} />}
-      {mode === "regmap" && <GovRegMap en={en} deep={deep && deep.mode === "regmap" ? deep.q : null} />}
+      {mode === "regmap" && <GovRegMap key={(navOf("regmap") || {}).n || 0} en={en} deep={navOf("regmap") ? { id: navOf("regmap").id } : deep && deep.mode === "regmap" ? deep.q : null} />}
       {mode === "industry" && <GovIndustry en={en} onMode={setMode} onTab={onTab} deep={navOf("industry") ? { k: navOf("industry").k } : deep && deep.mode === "industry" ? deep.q : null} />}
       {mode === "profile" && <GovProfile en={en} onTab={onTab} init={deep && deep.mode === "profile" ? { inds: deep.q.i ? deep.q.i.split(",").filter((k) => GOVIND.some((d) => d.key === k)) : [], mk: deep.q.m ? deep.q.m.split(",").filter((r) => GOVREG_ORDER.includes(r)) : ["日本"], th: deep.q.t || "ALL", view: deep.q.v === "exec" ? "exec" : "list" } : null} />}
       {mode === "templates" && <GovTemplates en={en} onTab={onTab} deep={navOf("templates") ? { t: navOf("templates").t } : deep && deep.mode === "templates" ? deep.q : null} />}
@@ -1603,7 +1605,7 @@ function GovDojo({ onTab } = {}) {
       {mode === "kit" && <GovKit en={en} tab0={navOf("kit") ? navOf("kit").tab : null} />}
       {mode === "tools" && <TabAiSecurity onTab={onTab} />}
       {mode === "fresh" && <GovFresh en={en} />}
-      {mode === "taxonomy" && <GovTaxonomy en={en} />}
+      {mode === "taxonomy" && <GovTaxonomy en={en} ans={TAXANS} go={go} />}
       {mode === "exam" && <GovExam en={en} />}
       {mode === "program" && <SgProgram en={en} v0={deep && deep.mode === "program" ? deep.q.v : null} />}
     </div>

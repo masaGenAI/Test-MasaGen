@@ -36,7 +36,7 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 // 画面の切替を4つの組に分ける。[組の名前, [画面の id]]
 const GOV_NAV_GROUPS = [
   [MODE_ROW.learn, ["home", "agent", "diagrams", "incidents", "taxonomy"]],
-  [MODE_ROW.drill, ["quiz", "scenario", "review", "risk", "exam", "program", "workshop"]],
+  [MODE_ROW.drill, ["quiz", "scenario", "review", "test", "qa", "risk", "exam", "program", "workshop"]],
   [MODE_ROW.look, ["usecase", "regmap", "industry", "tools", "fresh"]],
   [MODE_ROW.use, ["profile", "templates", "lowcode", "kit"]],
 ];
@@ -363,6 +363,7 @@ function AgentSec({ en, p0, d0, go, onIncident }) {
           {revs.length ? <><H>{T("この考え方の穴を、構成図で見つける", "Find holes of this kind in a design")}</H><div className="as-row" style={{ margin: 0 }}>{revs.map((d) => <button key={d.id} type="button" className="as-opt" onClick={() => go("review", { d: d.id })}>{L(d.t)}（{L(d.ind)}）→</button>)}</div></> : null}
           <div style={{ display: "flex", flexWrap: "wrap", gap: 8, margin: "18px 0 4px" }}>
             {ids.length ? <button type="button" className="gh-btn" style={{ borderColor: C.gold, color: C.gold, fontWeight: 700, fontSize: 12.5 }} onClick={() => go("quiz", { preset: { n: Date.now(), label: x.t, ids } })}>{T(`この考え方の問題を解く（${ids.length}問）→`, `Drill this principle (${ids.length}) →`)}</button> : null}
+            {id === "P8" ? <button type="button" className="gh-btn" style={{ fontSize: 12.5 }} onClick={() => go("test")}>{T("攻撃試験の練習へ →", "Go to attack testing →")}</button> : null}
             {nx ? <button type="button" className="gh-btn" style={{ fontSize: 12.5 }} onClick={() => pick(nx.id)}>{T("次：", "Next: ")}{L(nx.t)} →</button> : null}
           </div>
           <FoldSection id={"as-src-" + id} color={C.gold} title={T("根拠", "Evidence")} meta={T(`${x.facts.length}件・${AGENTSEC.asof} 確認`, `${x.facts.length}, checked ${AGENTSEC.asof}`)} defaultOpen>

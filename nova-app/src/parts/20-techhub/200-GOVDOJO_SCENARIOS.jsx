@@ -112,7 +112,9 @@ function GovOverview({ en, onMode }) {
     tools: [en ? "Controls by AI tool" : "AIツールの統制", en ? "What each AI tool lets you control, incidents and rules on one timeline, and patterns for safe use" : "ツールごとに何を統制できるか、事故と規制の流れ、安全に使う型"],
     diagrams: [en ? "Diagrams" : "図解", en ? "Lethal trifecta, agent boundaries, response steps and reporting clocks, three control layers" : "致死的三要素・エージェントの境界・対応の流れと報告期限・統制の三層"],
     incidents: [en ? "Incidents" : "インシデント事例", en ? `${GOVDOJO_INCIDENTS.length} real cases, 2024–2026, each broken into how it worked and what would counter it` : `2024〜2026年の実例${GOVDOJO_INCIDENTS.length}件を、仕組み・要因・対策に分解`],
-    taxonomy: [en ? "Issue taxonomy" : "論点体系", en ? "Questions to ask, in security and governance, and how the two connect" : "セキュリティとガバナンスの検討すべき問いと、両者の対応"],
+    taxonomy: [en ? "Issue taxonomy" : "論点体系", en ? `${Object.keys(TAXANS).length} questions with answers, how to decide, what to keep on file and the evidence` : `検討すべき${Object.keys(TAXANS).length}の問いに、答え・判断の目安・残す文書・根拠を付けた辞書`],
+    qa: [en ? "Answer the question" : "問いに答える", en ? `Answer the same ${Object.keys(TAXANS).length} questions aloud in 30 seconds, then compare` : `同じ${Object.keys(TAXANS).length}の問いに30秒で答え、答えと見比べる`],
+    test: [en ? "Attack testing" : "攻撃試験", en ? `Read the record, build the plan, decide from the numbers: ${TESTDOJO.length} drills and ${TESTTOOLS.length} tool guides` : `記録を読む、計画を作る、数字から決める練習${TESTDOJO.length}題と、道具の手順書${TESTTOOLS.length}本`],
     quiz: [en ? "Drills" : "判定演習", en ? `${GOVDOJO_BANK.length} judgement questions in ${GOVDOJO_DOMAINS.length} domains` : `${GOVDOJO_DOMAINS.length}領域・${GOVDOJO_BANK.length}問の判断問題`],
     scenario: [en ? "Scenarios" : "シナリオ", en ? `${GOVDOJO_SCENARIOS.length} cases decided step by step` : `段を追って判断する${GOVDOJO_SCENARIOS.length}本`],
     review: [en ? "Design review" : "設計レビュー", en ? `${REVDOJO.length} architectures with ${REVDOJO.reduce((n, d) => n + d.flaws.length, 0)} planted holes: find them, choose controls, write the remaining risk` : `${REVDOJO.length}枚の構成図に仕込んだ${REVDOJO.reduce((n, d) => n + d.flaws.length, 0)}の穴を見つけ、統制を選び、残るリスクを書く`],
@@ -648,7 +650,8 @@ const GTX_XREF = [
   { th: ["職務権限との関係", "Delegation of authority"], s: "S3", g: "G2", r: ["技術的上限 ↔ 規程上の原則", "Technical cap ↔ policy"] },
 ];
 const GTX_VCOL = { "両方": "#D6B152", "利用者側": "#5FD3C2", "提供者側": "#8FA8E8" };
-function GovTaxonomy({ en, sec = GTX_SEC, gov = GTX_GOV, xref = GTX_XREF, intro, labels }) {
+function GovTaxonomy({ en, sec = GTX_SEC, gov = GTX_GOV, xref = GTX_XREF, intro, labels, ans, go }) {
+  const [openQ, setOpenQ] = useState(null); // 答えを開いている問い（ans があるときだけ）
   const [sel, setSel] = useState({ side: "s", id: (sec[2] || sec[0]).id });
   const list = sel.side === "s" ? sec : gov;
   const cur = list.find((x) => x.id === sel.id) || list[0];
@@ -688,10 +691,15 @@ function GovTaxonomy({ en, sec = GTX_SEC, gov = GTX_GOV, xref = GTX_XREF, intro,
         <div style={{ fontSize: 11.5, color: C.dim, marginBottom: 8 }}>
           {en ? "Mid-issues: " : "中論点: "}{cur.mid.map((m) => m[en ? 1 : 0]).join(" ／ ")}
         </div>
-        <div style={{ fontSize: 12, fontWeight: 800, color: C.text, marginBottom: 4 }}>{en ? "Questions worth asking" : "検討すべき問い"}</div>
-        {cur.q.map((q, i) => (
+        <div style={{ fontSize: 12, fontWeight: 800, color: C.text, marginBottom: 4 }}>{en ? "Questions worth asking" : "検討すべき問い"}{ans ? <span style={{ fontWeight: 400, color: C.muted, marginLeft: 8 }}>{en ? "press to open the answer" : "押すと答えが開く"}</span> : null}</div>
+        {cur.q.map((q, i) => { const k = `${cur.id}-${i + 1}`; return ans && ans[k] ? (
+          <div key={k} style={{ borderTop: `1px solid ${C.line}` }}>
+            <button type="button" aria-expanded={openQ === k} onClick={() => setOpenQ(openQ === k ? null : k)} style={{ display: "grid", gridTemplateColumns: "16px minmax(0,1fr)", gap: 8, width: "100%", textAlign: "left", background: "transparent", border: "none", color: C.text, cursor: "pointer", fontFamily: "inherit", fontSize: 13, lineHeight: 1.7, padding: "9px 0", fontWeight: openQ === k ? 700 : 400 }}><span aria-hidden="true" style={{ color: C.gold }}>{openQ === k ? "▾" : "▸"}</span><span>{q[en ? 1 : 0]}</span></button>
+            {openQ === k ? <div style={{ padding: "2px 0 16px 24px" }}><TaxAnswer id={k} en={en} go={go} /></div> : null}
+          </div>
+        ) : (
           <div key={i} style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, marginBottom: 3 }}>❓ {q[en ? 1 : 0]}</div>
-        ))}
+        ); })}
         <div style={{ fontSize: 11.5, color: C.gold, lineHeight: 1.6, marginTop: 8 }}>
           {en ? "Framework family: " : "参照フレームワーク群: "}<span style={{ color: C.muted }}>{cur.fw}</span>
         </div>

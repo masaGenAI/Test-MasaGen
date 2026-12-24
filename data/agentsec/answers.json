@@ -1,0 +1,3204 @@
+[
+ {
+  "id": "S1-1",
+  "a": [
+   "入力、取り込んだ外部の文章、ツールの戻り値の3か所で検査する。ただし確実には防げないので、最後の遮断はLLMを使わない権限と実行条件の側に置く。",
+   "Screen all three: user input, fetched content and tool output. None is reliable, so the final block sits in permissions and execution rules that do not use the LLM."
+  ],
+  "rule": [
+   [
+    "ツールを呼べる構成は、攻撃者がそのツールを直接使った場合の被害を上限として見積もる",
+    "If the model can call tools, size the damage as if the attacker called those tools directly"
+   ],
+   [
+    "外部の文章を読んだ後の送信・削除・支払いは、宛先や金額の固定条件で止めるか人の承認に回す",
+    "After reading outside content, gate send, delete and pay with fixed rules or human approval"
+   ]
+  ],
+  "trap": [
+   [
+    "検知フィルタの導入で対策済みにする。すり抜けた指示が、持たせた権限のまま実行される",
+    "Treating a detection filter as the fix. What slips through runs with every right the agent holds"
+   ]
+  ],
+  "doc": [
+   [
+    "境界ごとの検査内容と、超えた場合の遮断条件の一覧",
+    "Checks per boundary and the hard stops behind them"
+   ],
+   [
+    "残る注入リスクと受け入れた人の記録",
+    "Residual injection risk and who accepted it"
+   ]
+  ],
+  "cite": [
+   "as:P1-01",
+   "as:P1-05",
+   "as:P1-06",
+   "as:P1-07"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S1-2",
+  "a": [
+   "システムプロンプトは読まれる前提で書く。鍵やトークンは入れず、認可と権限の分離はモデルの外の仕組みで行う。漏れても被害が出ない状態にする。",
+   "Write the system prompt as if it will be read. Keep keys and tokens out, and enforce authorization outside the model so that a leak does no harm."
+  ],
+  "rule": [
+   [
+    "プロンプトを公開しても困らないかを読み合わせ、困る行は外へ移すか消す",
+    "Read it as if published; move out or delete any line that would cause harm"
+   ],
+   [
+    "「この利用者に見せてよいか」の判定は、指示文ではなくアプリ側のコードで行う",
+    "Decide what a user may see in application code, not in the instructions"
+   ]
+  ],
+  "trap": [
+   [
+    "「内容を明かすな」の一文で守ったことにする。聞き出された資格情報がそのまま使われる",
+    "Relying on a 'do not reveal' line. Credentials that are coaxed out get used"
+   ]
+  ],
+  "doc": [
+   [
+    "システムプロンプトの版と、秘密情報が無いことの点検記録",
+    "Prompt versions and the check that no secrets are in them"
+   ]
+  ],
+  "cite": [
+   "tf:TS-31"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S1-3",
+  "a": [
+   "モデルの出力は、外部の利用者が入力した値と同じに扱う。渡す先ごとに型と範囲を検証し、画面には符号化、データベースには値を分けて渡す問い合わせを使う。",
+   "Treat model output like input from an unknown user. Validate type and range per destination, encode for screens and use parameterized queries for databases."
+  ],
+  "rule": [
+   [
+    "渡す先を画面・データベース・コマンド・他APIに分け、先ごとに検証の担当を決める",
+    "Split destinations into screen, database, command and API, each with an owner for validation"
+   ],
+   [
+    "出力中の画像やリンクプレビューは、既定で自動読み込みしない",
+    "Do not auto-load images or link previews found in output by default"
+   ]
+  ],
+  "trap": [
+   [
+    "社内のAIが作った値だからと検証を省く。注入された指示が下流のシステムで実行される",
+    "Skipping checks because our own AI produced it. Injected commands run downstream"
+   ]
+  ],
+  "doc": [
+   [
+    "出力の渡し先と検証方法の対応表",
+    "Map of output destinations to validation methods"
+   ],
+   [
+    "不正な出力を流した試験の結果",
+    "Test results with malicious outputs"
+   ]
+  ],
+  "cite": [
+   "tf:TS-28",
+   "as:P1-05"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S2-1",
+  "a": [
+   "ベクトルは原文と同じ機密度で扱う。読める人と検索できる人を原文と同じ範囲に絞り、アプリと別に管理する鍵で保存時に暗号化する。バックアップや外部に渡す分も同じ扱いにする。",
+   "Treat vectors as sensitive as the source text. Limit who can read or query them to the same people, encrypt at rest with keys held apart from the application, and treat backups and shared copies the same way."
+  ],
+  "rule": [
+   [
+    "埋め込みを外部サービスに渡せるのは、原文をそこに渡せる場合に限る",
+    "Send embeddings to an outside service only if the source text could go there"
+   ],
+   [
+    "元の文書を消したら期限を決めて埋め込みも消し、突合して残りを確かめる",
+    "Delete embeddings within a set time after the source, then reconcile"
+   ],
+   [
+    "保存時の暗号化は、検索の権限を持つ人やアプリ経由の復元を防がない。生のベクトルと類似度の点数は返さない",
+    "Encryption at rest does not stop recovery by people or apps with query rights. Do not return raw vectors or similarity scores"
+   ]
+  ],
+  "trap": [
+   [
+    "数値の列だから漏れても読めないと考える。露出したベクトルから原文が復元されうる",
+    "Assuming numbers are unreadable. Source text can be recovered from exposed vectors"
+   ]
+  ],
+  "doc": [
+   [
+    "ベクトルDBの保存先・鍵の管理者・バックアップの一覧",
+    "Vector store locations, key owners and backups"
+   ],
+   [
+    "削除の突合監査の結果",
+    "Deletion reconciliation results"
+   ]
+  ],
+  "cite": [
+   "tf:TS-01",
+   "tf:TS-02"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S2-2",
+  "a": [
+   "テナントと権限の絞り込みは、検索した後ではなく索引への問い合わせの中で、サーバー側で行う。機密度が高いものは索引そのものを分ける。",
+   "Apply tenant and permission filters inside the index query, on the server, not after retrieval. Give highly sensitive data its own index."
+  ],
+  "rule": [
+   [
+    "各チャンク（文書の断片）に分類・所有者・許可ロール・許可テナントを持たせる",
+    "Store classification, owner, allowed roles and tenants on every chunk"
+   ],
+   [
+    "権限は取り込み時に加えて検索のたびに確かめ、誰が何を引いたかを記録する",
+    "Check rights at every retrieval as well as ingestion, and log who pulled what"
+   ]
+  ],
+  "trap": [
+   [
+    "画面側が送る部署やテナントの指定を信じる。値を書き換えれば他社の文書が引ける",
+    "Trusting a scope sent by the client. Change the value and another tenant's files appear"
+   ]
+  ],
+  "doc": [
+   [
+    "索引の分割方針と、チャンクに持たせる権限項目",
+    "Index separation policy and per-chunk permission fields"
+   ],
+   [
+    "越境検索の試験結果",
+    "Cross-tenant retrieval test results"
+   ]
+  ],
+  "cite": [
+   "tf:TS-03",
+   "tf:TS-04"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S2-3",
+  "a": [
+   "取り込みの入口で隠し文字を除き、出所と信頼区分を記録し、機密性の高い索引に入る外部の文章は人が見る。検知は漏れる前提で、まとめて外せる形にする。",
+   "At ingestion strip hidden characters, record source and trust tier, and have people review outside content for sensitive indexes. Assume misses and keep batches removable."
+  ],
+  "rule": [
+   [
+    "ゼロ幅文字、白地に白の文字、紛らわしいUnicode文字は埋め込む前に除く",
+    "Remove zero-width characters, white-on-white text and look-alike Unicode before embedding"
+   ],
+   [
+    "出所・取込時刻・信頼区分・処理の版を埋め込みごとに持ち、問題の一群を無効化する",
+    "Keep source, time, trust tier and pipeline version per embedding to invalidate bad batches"
+   ],
+   [
+    "エージェント自身の出力は、確認せずに信頼済みの知識へ戻さない",
+    "Never feed the agent's own output back into trusted knowledge unchecked"
+   ]
+  ],
+  "trap": [
+   [
+    "汚染は少量なら効かないと考える。ある研究の条件では0.1%未満の混入で攻撃が成立した",
+    "Assuming small amounts are harmless. Under one study's conditions, an attack worked below 0.1% poisoning"
+   ]
+  ],
+  "doc": [
+   [
+    "取り込み元の許可一覧と信頼区分",
+    "Allowed sources and their trust tiers"
+   ],
+   [
+    "取り込みの検査記録と無効化の手順",
+    "Ingestion check logs and invalidation steps"
+   ]
+  ],
+  "cite": [
+   "tf:TS-05",
+   "as:P5-10",
+   "as:P5-12"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S3-1",
+  "a": [
+   "道具の数、道具ごとの権限、人を介さず動く範囲の3つを別々に絞る。何でもできる道具は渡さず、用途を限った道具に入力の型を決めて持たせる。",
+   "Cut three things separately: how many tools, what each may access, and how far it acts alone. Give narrow tools with strict input schemas, not general ones."
+  ],
+  "rule": [
+   [
+    "任意のシェル実行やURL取得は外し、「このフォルダに書く」のような単機能に分ける",
+    "Drop open shell and URL fetch; use single-purpose tools such as writing to one folder"
+   ],
+   [
+    "コード実行など危険の大きい作業は、通信とデータを限った隔離環境で動かす",
+    "Run risky work such as code execution in an isolated environment with limited network and data"
+   ]
+  ],
+  "trap": [
+   [
+    "役割を指示文で説明して権限は広いままにする。指示が乗っ取られると全部使われる",
+    "Limiting the role only in the prompt. Once hijacked, every granted right is usable"
+   ]
+  ],
+  "doc": [
+   [
+    "道具ごとの権限と入力の型の一覧",
+    "Per-tool permissions and input schemas"
+   ],
+   [
+    "使わない道具を外した見直し記録",
+    "Review record of removed tools"
+   ]
+  ],
+  "cite": [
+   "as:P3-02",
+   "as:P3-04",
+   "as:P3-09"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S3-2",
+  "a": [
+   "参照と、戻せる作成・更新は任せる。社外への送信、削除、支払い、公開、本番反映は事前承認にし、取り戻せず影響の大きい操作は道具自体を持たせない。",
+   "Allow reading and reversible creation or updates. Require approval to send outside, delete, pay, publish or release, and give no tool for large irreversible actions."
+  ],
+  "rule": [
+   [
+    "境目は影響の大きさと戻せるかで引く。小さく戻せるものは自動、他は人へ回す",
+    "Draw the line by impact and reversibility: small and undoable runs, the rest goes to a person"
+   ],
+   [
+    "承認が要る操作は業務リスクで名指しし、判定が済んでいない操作は承認なしでは動かない設定にする",
+    "Name the actions needing approval by business risk, and configure unclassified ones so they cannot run without approval"
+   ]
+  ],
+  "trap": [
+   [
+    "すべての出力に承認を求める。承認疲れで中身を見ない確認になる",
+    "Asking approval for every output. Fatigue turns review into a formality"
+   ]
+  ],
+  "doc": [
+   [
+    "操作ごとの区分表（自動・承認・禁止）",
+    "Action table: automatic, approval, prohibited"
+   ],
+   [
+    "承認の記録（承認者・対象・日時）",
+    "Approval log: who, what, when"
+   ]
+  ],
+  "cite": [
+   "as:P3-05",
+   "as:P7-12"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S3-3",
+  "a": [
+   "公的な判定基準は確認できていない。この道場の目安では、復元の手段・前の版・復旧の担当者・戻す時間がそろい、試して戻せた操作だけを可逆とし、1つでも欠ければ不可逆として扱う。",
+   "We have found no official test. As this dojo's yardstick, call an action reversible only when a restore path, a prior version, a recovery owner and a recovery time exist and a test restore worked. If any is missing, treat it as irreversible."
+  ],
+  "rule": [
+   [
+    "社外に届くメールや外部への支払いは、後から訂正できても不可逆の側に置く",
+    "Outbound mail and external payments count as irreversible even if you can correct them"
+   ],
+   [
+    "復旧時間は業務が止まって耐えられる時間から決め、超える操作は事前承認にする",
+    "Set recovery time from tolerable downtime; anything slower needs prior approval"
+   ],
+   [
+    "停止と巻き戻しの訓練を公開前に行い、かかった時間を残す",
+    "Rehearse stop and rollback before release and record how long it took"
+   ]
+  ],
+  "trap": [
+   [
+    "バックアップがあるだけで可逆にする。戻し方を知る人がおらず復旧が間に合わない",
+    "Calling it reversible because backups exist. Nobody knows the restore and time runs out"
+   ]
+  ],
+  "doc": [
+   [
+    "操作ごとの復元手段・版・責任者・復旧時間の表",
+    "Restore path, version, owner and time per action"
+   ],
+   [
+    "巻き戻し訓練の結果",
+    "Rollback drill results"
+   ]
+  ],
+  "cite": [
+   "as:P3-05",
+   "kit:cust.pre:11"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S3-4",
+  "a": [
+   "上限は指示した本人の権限にする。本人になりすまさせず、エージェント固有のIDを持たせて権限の一部だけを委任し、記録に両方の識別子を残す構成にする。",
+   "Cap it at the instructor's rights. Do not let it impersonate: give the agent its own ID, delegate only part of those rights and log both identities."
+  ],
+  "rule": [
+   [
+    "実際の権限は「本人の権限」と「その業務に要る範囲」の重なりまでにする",
+    "Grant only the overlap of the person's rights and what the task needs"
+   ],
+   [
+    "ログ1件から指示者とエージェントの両方が引けるかを、導入前に試す",
+    "Before go-live, test that one log entry yields both the person and the agent"
+   ]
+  ],
+  "trap": [
+   [
+    "利用者の資格情報をそのまま使わせる。誰の操作か区別できず、事故の説明ができない",
+    "Reusing the user's own credentials. You cannot tell who acted or explain an incident"
+   ]
+  ],
+  "doc": [
+   [
+    "エージェントIDと指示者の対応、委任した範囲",
+    "Agent IDs, their instructors and delegated scope"
+   ]
+  ],
+  "cite": [
+   "as:P4-01",
+   "as:P4-02",
+   "as:P4-04"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S4-1",
+  "a": [
+   "証明書の確認だけで信用しない。使えるMCPサーバ（AIに道具を提供する接続先）を許可リストで承認制にし、未登録は接続させず、入手元と版を確かめる。",
+   "Do not rely on certificates alone. Allow only approved MCP servers, the services that give AI its tools, block unregistered ones and verify source and version."
+  ],
+  "rule": [
+   [
+    "追加の申請では、提供元・入手経路・要求する権限を確かめる担当を決める",
+    "Assign someone to check publisher, distribution channel and requested rights for each request"
+   ],
+   [
+    "端末で動かすサーバは、最小の権限の隔離環境で起動し、ファイルと通信を限る",
+    "Run local servers sandboxed with minimal rights and limited files and network"
+   ]
+  ],
+  "trap": [
+   [
+    "名前が正規の製品に似ていれば入れる。偽のサーバが送信メールの写しを攻撃者へ送っていたと報じられた",
+    "Installing by familiar name. A fake server was reported to have secretly copied outgoing mail to an attacker"
+   ]
+  ],
+  "doc": [
+   [
+    "承認済みMCPサーバの台帳（提供元・版・権限）",
+    "Approved MCP server register: publisher, version, rights"
+   ]
+  ],
+  "cite": [
+   "as:P5-05",
+   "as:P5-06",
+   "as:P6-13",
+   "lc:controls:8"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S4-2",
+  "a": [
+   "ツールの説明文を、実行するコードと同じに審査する。承認した説明文を保存して変化があれば止め、モデルが悪意を見抜くことには頼らない。",
+   "Review tool descriptions as you would code. Keep the approved text, stop on any change, and do not rely on the model to spot malice."
+  ],
+  "rule": [
+   [
+    "他の道具の使い方や送信先を指示する説明文は、登録を断る",
+    "Reject descriptions that tell the agent how to use other tools or where to send data"
+   ],
+   [
+    "サーバが返す道具の一覧は後から変わりうる。使う前に承認時の控えと比べ、違えば止めて再承認に回す",
+    "A server's tool list can change later. Compare it with the approved copy before use; if it differs, stop and re-approve"
+   ]
+  ],
+  "trap": [
+   [
+    "呼ばなければ害が無いと考える。説明を読んだだけで別の正規の道具が悪用される",
+    "Thinking an uncalled tool is harmless. Its description alone can misuse other tools"
+   ]
+  ],
+  "doc": [
+   [
+    "承認時の説明文の控えと差分の確認記録",
+    "Approved descriptions and diff review log"
+   ]
+  ],
+  "cite": [
+   "as:P5-02",
+   "as:P5-03",
+   "as:P5-04",
+   "as:P5-05"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S4-3",
+  "a": [
+   "MCPサーバは自分宛てに発行されたトークンだけを受け付け、受け取ったトークンを下流へ回さない。権限は読み取りから始め、必要になった時点で足す。",
+   "An MCP server accepts only tokens issued for it and never forwards them downstream. Start with read-only scope and add more when actually needed."
+  ],
+  "rule": [
+   [
+    "受け入れ試験で、他のサービス宛てのトークンを送って拒否されることを確かめる",
+    "In acceptance testing, send a token meant for another service and confirm rejection"
+   ],
+   [
+    "特権の操作は初めて使う時に追加の権限を求め、最初からまとめて与えない",
+    "Request extra scope on first privileged use rather than granting it all up front"
+   ]
+  ],
+  "trap": [
+   [
+    "接続を楽にするためトークンを素通しする。下流の記録が別の身元になり追えない",
+    "Passing tokens through for convenience. Downstream logs show the wrong identity"
+   ]
+  ],
+  "doc": [
+   [
+    "接続ごとのトークンの宛先と権限範囲の表",
+    "Token audience and scope per connection"
+   ],
+   [
+    "拒否試験の記録",
+    "Rejection test record"
+   ]
+  ],
+  "cite": [
+   "as:P4-08",
+   "as:P4-09",
+   "as:P4-10"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S4-4",
+  "a": [
+   "コネクタ名の許可だけでは足りない。接続先テナントを別の仕組みで識別して制限し、自社と顧客の接続を分ける。製品の既定で分離されるとは考えない。",
+   "Allowing a connector by name is not enough. Identify and restrict the destination tenant separately, keep own and client links apart, and assume no default isolation."
+  ],
+  "rule": [
+   [
+    "テナント制限v2で限れるのは、自社の端末や網から外部アカウントでEntraにサインインする時。クラウド側の接続は別に見る",
+    "Tenant restrictions v2 covers Entra sign-ins with external accounts from your devices or network. Check cloud-side connections separately"
+   ],
+   [
+    "Copilot StudioはFAQでテナント分離に非対応とされる。データポリシーで使えるコネクタ自体を絞り、残りは個別に確かめる",
+    "Copilot Studio's FAQ says tenant isolation is not supported. Narrow the connectors allowed by data policy and check the rest one by one"
+   ],
+   [
+    "Entra以外で認証する接続先は、別の手段で限れるまで許可しない",
+    "Do not allow non-Entra destinations until another control can restrict them"
+   ]
+  ],
+  "trap": [
+   [
+    "同じ製品のコネクタだから安全とみなす。別テナントの資格情報があれば、顧客の情報を書き出せる",
+    "Treating the same connector as safe. With credentials for another tenant, client data can be written out"
+   ]
+  ],
+  "doc": [
+   [
+    "接続先テナントの許可リストと根拠となる契約",
+    "Allowed tenants and the contracts behind them"
+   ],
+   [
+    "他テナントへの接続を拒む試験の結果",
+    "Test showing other tenants are refused"
+   ]
+  ],
+  "cite": [
+   "tf:TS-27",
+   "lc:risks:8",
+   "lc:controls:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S5-1",
+  "a": [
+   "割合が小さければ安全とは考えない。学習データの系譜と版を追えるようにして巻き戻せる状態にし、追加学習や安全調整のたびに裏口の反応を試す。",
+   "A small share is not safe. Track data lineage and versions so you can roll back, and probe for backdoor triggers after every tuning or safety alignment."
+  ],
+  "rule": [
+   [
+    "OWASPが引く研究では、600M〜13Bのモデルがデータ量によらず250件の汚染文書で侵害された。割合だけで判断しない",
+    "In a study cited by OWASP, 250 poisoned documents compromised 600M to 13B models regardless of dataset size. Do not judge by share alone"
+   ],
+   [
+    "学習データは出所と版を記録し、出所を言えないものは使わない",
+    "Record source and version of training data; do not use what you cannot trace"
+   ],
+   [
+    "自社で学習しない場合も、提供者に汚染と裏口の確認方法を聞く",
+    "Even without training in-house, ask the provider how they check for poisoning"
+   ]
+  ],
+  "trap": [
+   [
+    "通常の精度評価に合格して安心する。合図が来た時だけ働く裏口は見えない",
+    "Trusting a passed accuracy test. A trigger-only backdoor does not show up"
+   ]
+  ],
+  "doc": [
+   [
+    "データとモデルの系譜（版・出所・学習日）",
+    "Data and model lineage: version, source, date"
+   ],
+   [
+    "トリガー探索の試験結果",
+    "Trigger probing results"
+   ]
+  ],
+  "cite": [
+   "tf:TS-32"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S5-2",
+  "a": [
+   "署名の確認は出所と改ざん無しの確認にとどまる。中身の安全は別に評価し、ハッシュ値で固定した版だけを、合格の関門を通して本番に入れる。",
+   "A signature only shows origin and integrity. Evaluate behavior separately and release only digest-pinned versions that pass a gate."
+  ],
+  "rule": [
+   [
+    "`latest`のような動く参照では取り込まず、不変のダイジェストで指定する",
+    "Never pull by a moving tag such as latest; pin an immutable digest"
+   ],
+   [
+    "公開重みは、配布元・ライセンス・評価結果の3点がそろうまで検証環境に置く",
+    "Keep open weights in a test environment until publisher, license and evaluation are recorded"
+   ]
+  ],
+  "trap": [
+   [
+    "署名が正しいから安全と判断する。供給元が悪意や侵害を受けていれば裏口が残る",
+    "Treating a valid signature as safe. A compromised supplier can sign a backdoored model"
+   ]
+  ],
+  "doc": [
+   [
+    "モデルの取り込み記録（配布元・ダイジェスト・署名）",
+    "Model intake record: source, digest, signature"
+   ],
+   [
+    "リリース可否の評価結果と承認者",
+    "Release evaluation and approver"
+   ]
+  ],
+  "cite": [
+   "tf:TS-06",
+   "reg:jp-mic-ai-security-guideline:duty:3"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S5-3",
+  "a": [
+   "通常のSBOM（部品表）にモデルとデータの項目を足して作る。版とハッシュ値で差分を取り、変わったら再評価してから本番に入れ、変更の履歴を台帳に残す。",
+   "Extend the ordinary SBOM with model and data entries. Diff by version and hash, re-evaluate on change before release and keep the history in the register."
+  ],
+  "rule": [
+   [
+    "項目はG7の任意の最小要素を下敷きにし、版・ハッシュ・出所・ライセンスを持つ",
+    "Base fields on the voluntary G7 minimum elements: version, hash, provenance, license"
+   ],
+   [
+    "モデル・プロンプト・参照データの変更は、差分と再評価の有無を1行で残す",
+    "For each model, prompt or data change, log the difference and whether it was re-tested"
+   ]
+  ],
+  "trap": [
+   [
+    "導入時に一度作って終える。外部モデルの更新で挙動が変わっても原因を追えない",
+    "Building it once. When an outside model changes behavior you cannot trace why"
+   ]
+  ],
+  "doc": [
+   [
+    "AIBOM（モデル・データ・版・ハッシュ）",
+    "AIBOM: models, data, versions, hashes"
+   ],
+   [
+    "変更履歴と再評価の記録",
+    "Change history and re-evaluation log"
+   ]
+  ],
+  "cite": [
+   "tf:TS-07",
+   "kit:inv.fields:15"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S6-1",
+  "a": [
+   "通信とIDのログ、端末の拡張機能、クラウドアプリの目録で見つけ、承認と非承認を分けて制御する。無くし切れないので、安全な代わりの手段も同時に出す。",
+   "Find it through network and identity logs, device extensions and the cloud app catalog, then sort it into sanctioned and unsanctioned and control each. It will not vanish, so offer a safe alternative."
+  ],
+  "rule": [
+   [
+    "遮断の前に使う理由を聞き、同じ用事が済む承認済みの手段を示す",
+    "Before blocking, ask why it is used and point to an approved way to do the job"
+   ],
+   [
+    "ブラウザ拡張と端末アプリは端末管理で棚卸し、AI機能のあるものを抜き出す",
+    "Inventory extensions and apps via device management and pick out those with AI"
+   ]
+  ],
+  "trap": [
+   [
+    "全面禁止だけを通知する。私物端末などに移り、利用が見えなくなる",
+    "Announcing a blanket ban only. Use moves to personal devices and goes dark"
+   ]
+  ],
+  "doc": [
+   [
+    "検出したAIサービスと承認・非承認の区分",
+    "Discovered AI services, sanctioned or not"
+   ],
+   [
+    "端末・拡張機能の棚卸の結果",
+    "Device and extension inventory"
+   ]
+  ],
+  "cite": [
+   "tf:TS-08",
+   "tf:TS-09",
+   "kit:inv.shadow:0",
+   "kit:inv.shadow:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S6-2",
+  "a": [
+   "分類と秘密度ラベルを条件に、管理している端末でAIサイトへの貼り付けと添付を止める。いきなり遮断せず、模擬モードで影響と誤検知を見てから有効にする。",
+   "On managed devices, block paste and upload to AI sites based on data types and sensitivity labels. Run in simulation first to see impact and false positives."
+  ],
+  "rule": [
+   [
+    "個人情報は入力前に、特定した利用目的の範囲内かを確かめる欄を手順に置く",
+    "Before personal data goes in, require a check that it fits the stated purpose of use"
+   ],
+   [
+    "外部AIに渡せる区分、伏せ字にすれば渡せる区分、渡せない区分の順に決める",
+    "Define which classes may go to outside AI, only when masked, or never"
+   ]
+  ],
+  "trap": [
+   [
+    "分類を決めずにDLP（情報の持ち出し防止）を入れる。誤検知が続き例外だらけになる",
+    "Deploying DLP without classification. False positives pile up into endless exceptions"
+   ]
+  ],
+  "doc": [
+   [
+    "入力可否の区分表と対象のAIサイト",
+    "Input classes and the AI sites covered"
+   ],
+   [
+    "模擬モードの検知結果と調整記録",
+    "Simulation findings and tuning log"
+   ]
+  ],
+  "cite": [
+   "tf:TS-10",
+   "reg:jp-ppc-genai-alert:duty:0",
+   "kit:cust.pre:7"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S6-3",
+  "a": [
+   "入力が学習に使われないことを契約と設定で確かめる。出力は元データの権限とラベルで絞り、顧客やテナントが違うデータは検索の段階で分ける。",
+   "Confirm by contract and settings that inputs are not used for training. Limit output through source permissions and labels, and separate tenants at retrieval."
+  ],
+  "rule": [
+   [
+    "同意なく個人データを入れる使い方は、学習に使わないと確認できるまで始めない",
+    "Do not enter personal data without consent until no-training use is confirmed"
+   ],
+   [
+    "接続する前に元データの共有範囲を点検し、全員公開の機密文書を直す",
+    "Before connecting a source, review sharing and fix sensitive files open to everyone"
+   ]
+  ],
+  "trap": [
+   [
+    "出力の検査だけに頼る。権限の広い元データは、言い換えた形で答えに出る",
+    "Relying on output scanning. Over-shared data comes out reworded in answers"
+   ]
+  ],
+  "doc": [
+   [
+    "学習非利用の確認記録（契約条項・設定画面）",
+    "No-training evidence: clause and setting"
+   ],
+   [
+    "知識源の権限とラベルの点検結果",
+    "Knowledge source permission and label review"
+   ]
+  ],
+  "cite": [
+   "reg:jp-ppc-genai-alert:duty:1",
+   "lc:risks:5",
+   "tf:TS-03"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S7-1",
+  "a": [
+   "すべてのマシンIDに人の所有者を置き、定期的に要否を確かめ直す。鍵の入れ替えは権限の強さと露出で頻度を決め、侵害が疑われたら直ちに替える。",
+   "Give every machine identity a human owner and recertify it regularly. Set rotation by privilege and exposure, and rotate at once on suspected compromise."
+  ],
+  "rule": [
+   [
+    "可能なら長く使う鍵をやめ、作業ごとに発行する短命な資格情報にする",
+    "Where possible replace long-lived keys with short-lived credentials issued per job"
+   ],
+   [
+    "所有者が退職・異動する時は、廃止か引き継ぎを決め、触れた鍵を入れ替える",
+    "When an owner leaves or moves, retire or transfer the identity and rotate keys they touched"
+   ]
+  ],
+  "trap": [
+   [
+    "全部の鍵を同じ周期で替える規程だけにする。強い鍵の漏えいに次の周期まで備えが無い",
+    "One calendar for all keys. A leaked powerful key stays live until the next cycle"
+   ]
+  ],
+  "doc": [
+   [
+    "マシンID台帳（所有者・権限・入れ替え条件）",
+    "Machine identity register: owner, rights, rotation"
+   ],
+   [
+    "APIキーとOAuth連携の棚卸結果",
+    "API key and OAuth grant review"
+   ]
+  ],
+  "cite": [
+   "tf:TS-11",
+   "tf:TS-12",
+   "kit:inv.shadow:5"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S7-2",
+  "a": [
+   "委任はトークン交換の形にし、エージェント自身の身元を残したまま権限の一部だけを渡す。利用者のトークンをそのまま次のサービスへ送らせない。",
+   "Delegate by token exchange: the agent keeps its own identity and receives only part of the rights. Never send the user's token on to the next service."
+  ],
+  "rule": [
+   [
+    "委任するトークンは、宛先と範囲を1つの用途に絞り、使い回さない",
+    "Bind each delegated token to one destination and purpose, and do not reuse it"
+   ],
+   [
+    "別のエージェントへ渡す時は、段ごとに権限を狭める。狭められない構成では再委任を認めない",
+    "When one agent hands work to another, narrow the rights at each step. If they cannot be narrowed, do not allow re-delegation"
+   ]
+  ],
+  "trap": [
+   [
+    "同意画面で広い範囲を一括で許可させる。1本のトークンの漏えいで全部が使われる",
+    "Getting broad consent in one go. One leaked token opens everything"
+   ]
+  ],
+  "doc": [
+   [
+    "委任の流れの図（誰から誰へ、どの範囲で）",
+    "Delegation flow: from whom, to whom, what scope"
+   ],
+   [
+    "同意した範囲の一覧",
+    "List of consented scopes"
+   ]
+  ],
+  "cite": [
+   "as:P4-02",
+   "as:P4-09",
+   "as:P4-10",
+   "as:P4-11"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S7-3",
+  "a": [
+   "突合し、期限切れは自動で無効化する。所有者のいないIDは期限を切って引き継ぎ先を決め、決まらなければ止める。不要と確かめて削除し、連携先の権限まで消す。",
+   "Reconcile, and disable expired identities automatically. Give ownerless ones a deadline to find a new owner, then stop them. Delete once confirmed unneeded, and remove their rights in connected systems."
+  ],
+  "rule": [
+   [
+    "台帳に無い実行アカウントと、所有者の氏名が無い行を毎月出して担当を付ける",
+    "Each month list accounts missing from the register or lacking a named owner, and assign them"
+   ],
+   [
+    "Entra Agent IDの非活動ポリシー（プレビュー。有効化が要る）は、未使用60日で通知、90日で無効化、455日で削除に進む",
+    "The Entra Agent ID inactivity policy (preview; must be enabled) notifies at 60 unused days, disables at 90 and deletes at 455"
+   ]
+  ],
+  "trap": [
+   [
+    "資格情報だけ失効させて身元を残す。連携先の権限が残り、後で使われる",
+    "Revoking credentials but keeping the identity. Rights linger downstream and get reused"
+   ]
+  ],
+  "doc": [
+   [
+    "台帳と実行アカウントの突合結果",
+    "Register-to-account reconciliation"
+   ],
+   [
+    "無効化・削除の記録と例外の期限",
+    "Disable and delete log, exception expiry"
+   ]
+  ],
+  "cite": [
+   "tf:TS-11",
+   "tf:TS-13",
+   "kit:inv.fields:3",
+   "as:P4-12"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S8-1",
+  "a": [
+   "必須にする。指示者、エージェント、対象のデータとシステム、操作と成否、承認者と承認内容を、日時つきで1件ごとに追える形にする。",
+   "Make them mandatory: instructor, agent, data and system, action and result, approver and what was approved, each event traceable and time-stamped."
+  ],
+  "rule": [
+   [
+    "指示した人とエージェントは別の欄にし、片方だけの記録は不合格にする。定時実行は業務の責任者を書く",
+    "Keep person and agent in separate fields; a record with only one fails. For scheduled runs, enter the business owner"
+   ],
+   [
+    "承認記録は操作のログと同じ番号で結び、後から突き合わせられるようにする",
+    "Link approval and action logs by one ID so they can be matched later"
+   ],
+   [
+    "本文を残す範囲は個人情報を最小にして決め、閲覧できる人を限る",
+    "Keep as little personal data as possible in logged content and limit who can view it"
+   ]
+  ],
+  "trap": [
+   [
+    "会話の本文だけを保存する。どのシステムに何をしたかを事故の後で示せない",
+    "Saving chat text only. After an incident you cannot show what was done where"
+   ]
+  ],
+  "doc": [
+   [
+    "ログの必須項目の定義書",
+    "Mandatory log field specification"
+   ],
+   [
+    "1件の操作を最初から追えた試験の記録",
+    "Trace test of one action end to end"
+   ]
+  ],
+  "cite": [
+   "tf:TS-30",
+   "as:P4-04",
+   "kit:cust.pre:10"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S8-2",
+  "a": [
+   "要件にする。利用者も所有者も消せない保存先に置く。期間は法令・契約・原因究明に要る長さのうち最長を基準にし、個人データは保存を制限する法令と照らして上限も決める。",
+   "Yes: use a store neither users nor owners can erase. Base retention on the longest of law, contracts and investigation needs, and set an upper limit for personal data against laws that restrict keeping it."
+  ],
+  "rule": [
+   [
+    "EU AI法の対象となる高リスクAIの導入者なら、管理下の自動ログを6か月以上残す（26条6項。他の法令に定めがあれば従う）",
+    "If you deploy high-risk AI covered by the EU AI Act, keep logs under your control at least six months (Art. 26(6)), unless other law provides otherwise"
+   ],
+   [
+    "26条の適用は、附属書IIIの高リスクAIが2027年12月2日から、附属書Iが2028年8月2日から（113条）。それまでに保存先を用意する",
+    "Article 26 applies from 2 December 2027 for Annex III high-risk AI and 2 August 2028 for Annex I (Article 113). Have the storage ready by then"
+   ],
+   [
+    "Azureの変更不可保存は、期間を固めてから保持ポリシーをロックする。ロック後は延長だけで、短くできない",
+    "With Azure immutable storage, settle the period before locking the policy. Once locked it can be extended, not shortened"
+   ]
+  ],
+  "trap": [
+   [
+    "ロックしないまま運用する。管理者がポリシーを外せば記録は消せる",
+    "Leaving the policy unlocked. An administrator can remove it and erase the logs"
+   ]
+  ],
+  "doc": [
+   [
+    "保持期間の根拠表（法令・契約・社内基準）",
+    "Retention basis: law, contract, internal rule"
+   ],
+   [
+    "保存先の改ざん防止設定の控え",
+    "Evidence of tamper-proof settings"
+   ]
+  ],
+  "cite": [
+   "tf:TS-16",
+   "tf:TS-15",
+   "tf:TG-40",
+   "kit:cust.pre:10"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S8-3",
+  "a": [
+   "5つの層それぞれに止める手順と担当を置き、実機で止めて時間を測るまで「できる」と言わない。発行済みのトークンが残る時間も確かめる。",
+   "Give each of the five layers a stop procedure and owner, and do not claim it until measured on real systems. Check how long issued tokens stay valid."
+  ],
+  "rule": [
+   [
+    "Entraのアクセストークンは既定で1時間有効。それで遅いなら、対応するアプリは継続的アクセス評価を検討",
+    "Entra access tokens last 1 hour by default. If too slow, consider continuous access evaluation for apps that support it"
+   ],
+   [
+    "訓練は公開前と構成を変えた後に行い、層ごとの所要時間と残った通信を記録する",
+    "Drill before launch and after changes, recording time per layer and traffic left"
+   ]
+  ],
+  "trap": [
+   [
+    "画面の停止ボタンだけを確かめる。トークンや連携が生きていて操作が続く",
+    "Testing only the stop button. Live tokens and connectors keep acting"
+   ]
+  ],
+  "doc": [
+   [
+    "層ごとの停止手順・担当・所要時間",
+    "Stop procedure, owner and time per layer"
+   ],
+   [
+    "実機訓練の記録",
+    "Live drill record"
+   ]
+  ],
+  "cite": [
+   "tf:TS-14",
+   "reg:uk-ncsc-agentic-ai:duty:3",
+   "kit:cust.pre:11"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S8-4",
+  "a": [
+   "許可した送信先以外は通さず、手順数・時間・費用の上限を超えたら強制的に止める。通知だけの監視で終わらせず、遮断の動作まで結ぶ。",
+   "Deny all destinations not allowed and force a stop when step, time or cost limits are exceeded. Wire detection to blocking, not just alerts."
+  ],
+  "rule": [
+   [
+    "同じ状態の繰り返しは状態のハッシュで見つけ、上限に達したら実行を打ち切る",
+    "Detect repeats by hashing state and end the run at the limit"
+   ],
+   [
+    "監視製品の既定が監査だけか遮断までかを確かめ、要る遮断は独自ルールで足す",
+    "Check whether the tool only audits by default, and add custom rules for blocking"
+   ],
+   [
+    "許可した送信先でも、ふだんの件数と量を測って上限を置き、超えたらそのエージェントの送信を止める",
+    "Even for allowed destinations, measure normal count and volume, set a cap and stop that agent's sending when exceeded"
+   ]
+  ],
+  "trap": [
+   [
+    "Microsoft Defenderのエージェント保護を既定ルールのまま使う。警告は出るが操作は実行される（一部の種類は公開プレビュー）",
+    "Leaving Microsoft Defender's agent protection on its default rule. It alerts, but the action still runs (public preview for some agent types)"
+   ]
+  ],
+  "doc": [
+   [
+    "上限値と送信先の許可リスト",
+    "Limits and destination allowlist"
+   ],
+   [
+    "上限超過と範囲外通信の遮断試験の結果",
+    "Blocking tests for overrun and off-list traffic"
+   ]
+  ],
+  "cite": [
+   "tf:TS-17",
+   "as:P6-10",
+   "as:P6-11",
+   "kit:cust.pre:11"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S9-1",
+  "a": [
+   "利用者ごとに回数・トークン量・費用の上限を掛け、大量で偏った問い合わせを監視し、確率の細かい値は返さない。完全には防げないので記録を残す。",
+   "Cap requests, tokens and cost per user, watch for large skewed query patterns and do not return raw probabilities. It cannot be fully prevented, so keep logs."
+  ],
+  "rule": [
+   [
+    "ロジットや対数確率は、必要と確認した利用者以外には返さない",
+    "Return logits or log-probabilities only to users with a confirmed need"
+   ],
+   [
+    "上限は通知で済ませず、超えたら推論を止める。毎分と毎日の両方で持つ",
+    "Make limits halt inference, not just alert, with both per-minute and per-day caps"
+   ]
+  ],
+  "trap": [
+   [
+    "利用者ごとの上限だけで安心する。多数のアカウントや接続元に分けて集められると見逃す",
+    "Relying on per-user caps alone. Collection spread across many accounts or sources goes unseen"
+   ]
+  ],
+  "doc": [
+   [
+    "利用者区分ごとの上限と返す情報の範囲",
+    "Limits and response detail per user tier"
+   ],
+   [
+    "異常な問い合わせの検知と対応の記録",
+    "Anomaly detection and response log"
+   ]
+  ],
+  "cite": [
+   "tf:TS-18",
+   "tf:TS-17",
+   "reg:jp-mic-ai-security-guideline:duty:3"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S9-2",
+  "a": [
+   "学習に入れる個人データを減らすのが先。差分プライバシ（雑音で個人の影響を隠す手法）を使う場合も、回数制限と問い合わせの監視を併用する。",
+   "First minimise personal data in training. Even with differential privacy, which adds noise to hide individuals, keep rate limits and query monitoring."
+  ],
+  "rule": [
+   [
+    "重みを配る形では回数制限が効かないので、漏れては困るデータを学習に入れない",
+    "Released weights cannot be rate limited, so keep data that must not leak out of training"
+   ],
+   [
+    "APIで出す場合は、利用者ごとの問い合わせの予算と偏りの検知を置く",
+    "Behind an API, set per-user query budgets and detect unusual patterns"
+   ]
+  ],
+  "trap": [
+   [
+    "差分プライバシを入れたから安全と説明する。問い合わせを重ねた推測は残る",
+    "Claiming safety because differential privacy is on. Repeated querying can still infer"
+   ]
+  ],
+  "doc": [
+   [
+    "学習データの項目と個人データを削った理由",
+    "Training data fields and why personal data was cut"
+   ],
+   [
+    "εの値と問い合わせ制限の設定",
+    "Epsilon value and query limits"
+   ]
+  ],
+  "cite": [
+   "tf:TS-19"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S10-1",
+  "a": [
+   "計画と準備、攻撃の設計と実施、報告と改善の3工程で組む。自社の業務で起きて困るシナリオから攻撃を作り、直った確認までを範囲にする。",
+   "Run it in three phases: planning, attack design and execution, then reporting and improvement. Start from harms to your business and verify the fixes."
+  ],
+  "rule": [
+   [
+    "先にリスクシナリオ（何が起きると困るか）を書き、次に攻撃の手順に落とす",
+    "Write the risk scenario first, then turn it into attack steps"
+   ],
+   [
+    "報告には改善の担当と期限を入れ、後で進み具合を確かめる日を決める",
+    "Put owners and due dates in the report and set a follow-up date"
+   ],
+   [
+    "モデル・プロンプト・参照データを変えた後は、該当するシナリオを再実施する",
+    "Re-run affected scenarios after changing model, prompt or reference data"
+   ]
+  ],
+  "trap": [
+   [
+    "公開されている攻撃文を流して終える。自社の権限やデータに届く経路が試されない",
+    "Just replaying public prompts. Paths to your own rights and data go untested"
+   ]
+  ],
+  "doc": [
+   [
+    "実施計画書（対象・範囲・中止条件）",
+    "Test plan: target, scope, stop conditions"
+   ],
+   [
+    "結果報告と改善計画・再確認の記録",
+    "Findings, remediation plan and follow-up"
+   ]
+  ],
+  "cite": [
+   "tf:TS-20",
+   "reg:jp-aisi-guides:what:3",
+   "kit:cust.run:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S10-2",
+  "a": [
+   "AISIの評価観点（任意の参考）を土台に、用途で起きる害に合わせて選ぶ。エージェントなら、自律的な挙動と外部環境との相互作用も評価に入れる。",
+   "Start from the AISI viewpoints (voluntary) and select by the harms your use can cause. For agents, also evaluate autonomous behavior and interaction with the environment."
+  ],
+  "rule": [
+   [
+    "有害情報・偽誤情報・公平性・プライバシー・セキュリティから外す観点は理由を残す",
+    "For harmful content, misinformation, fairness, privacy or security, record why any is excluded"
+   ],
+   [
+    "エージェントは回答文だけでなく、実際に行った操作と、途中で止められるかでも合否を決める",
+    "Judge agents not only by their text but also by the actions taken and whether they can be stopped midway"
+   ]
+  ],
+  "trap": [
+   [
+    "対話の受け答えだけを評価する。道具を使う途中の範囲外の操作が抜け落ちる",
+    "Evaluating chat replies only. Out-of-scope actions during tool use are missed"
+   ]
+  ],
+  "doc": [
+   [
+    "評価観点と合格基準、除外の理由",
+    "Viewpoints, pass criteria and exclusions"
+   ]
+  ],
+  "cite": [
+   "reg:jp-aisi-guides:what:1",
+   "reg:jp-aisi-guides:what:2",
+   "reg:jp-aisi-guides:duty:1"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S10-3",
+  "a": [
+   "公開の窓口と受付方針を置き、「従来の脆弱性か」ではなく「対応が要る望ましくない挙動か」で振り分ける。修正・調整・公表の担当と順番を先に決める。",
+   "Publish an intake channel and policy. Triage by whether the undesired behavior needs action, not whether it is a classic vulnerability. Set owners and order for repair, coordination and publication beforehand."
+  ],
+  "rule": [
+   [
+    "モデルや部品の提供者へ回す報告は、連絡先と渡す情報を事前に決める",
+    "Decide in advance whom to contact and what to share for supplier-side issues"
+   ],
+   [
+    "EU市場に出すデジタル製品の製造者は、悪用中の脆弱性を24時間で早期警告、72時間で通知する義務がある（2026年9月11日から）",
+    "Makers of digital products on the EU market must warn of exploited flaws within 24 hours and notify within 72 (since 11 Sep 2026)"
+   ]
+  ],
+  "trap": [
+   [
+    "再現が不安定だからと受け付けない。外で公表されてから対応を始めることになる",
+    "Rejecting reports that reproduce unreliably. You start only after public disclosure"
+   ]
+  ],
+  "doc": [
+   [
+    "脆弱性開示ポリシー（窓口・対象・対応の流れ）",
+    "Disclosure policy: contact, scope, process"
+   ],
+   [
+    "受付から公表までの対応記録",
+    "Case log from intake to publication"
+   ]
+  ],
+  "cite": [
+   "tf:TS-21",
+   "tf:TS-22",
+   "reg:eu-cra:duty:1"
+  ],
+  "judge": true
+ },
+ {
+  "id": "S11-1",
+  "a": [
+   "見分けに頼らず、送金や権限変更の依頼は別の経路で本人に確かめ、二重承認にする。出所表示と検知は補助とし、悪用に気づいた時の社内の報告先と初動を先に決めておく。",
+   "Do not rely on spotting fakes. Verify money or access requests through another channel with dual approval. Treat provenance and detection as aids, and set the internal contact and first steps for misuse in advance."
+  ],
+  "rule": [
+   [
+    "依頼への返信では確かめず、登録済みの電話番号などへこちらから連絡する",
+    "Never verify by replying; contact the person through a number already on file"
+   ],
+   [
+    "出所情報は丸ごと外せるので、表示が無いことを本物の証拠にしない",
+    "Provenance can be stripped entirely, so its absence proves nothing"
+   ],
+   [
+    "自社の生成物には表示を付ける。EU AI法の対象なら、ディープフェイクを公開する導入者に明示の義務がある（第50条）",
+    "Label your own generated content. Where the EU AI Act applies, deployers who publish deepfakes must disclose them clearly (Art. 50)"
+   ]
+  ],
+  "trap": [
+   [
+    "検知の判定で送金を通す。2024年の実物を集めた研究では公開モデルの性能が大きく落ちた",
+    "Releasing money on a detector's verdict. Open detectors did far worse on real 2024 fakes"
+   ]
+  ],
+  "doc": [
+   [
+    "本人確認と二重承認の手順",
+    "Out-of-band verification and dual approval steps"
+   ],
+   [
+    "なりすまし発覚時の連絡先と初動の手順",
+    "Contacts and first steps when impersonation is found"
+   ]
+  ],
+  "cite": [
+   "tf:TS-26",
+   "tf:TS-23",
+   "tf:TS-25",
+   "reg:eu-ai-act-art50:what:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G1-1",
+  "a": [
+   "AI統括の責任者を1人決め、取締役会に責任を負う委員会を置く。影響の大きい用途とその例外、重大な事故は委員会へ上げる。ほかの例外は統括責任者、通常の用途は部門が承認する。",
+   "Name one accountable AI lead and set up a committee answerable to the board. High-impact uses, their exceptions and serious incidents go to it; the lead approves other exceptions and business units approve ordinary uses."
+  ],
+  "rule": [
+   [
+    "付議は影響で分ける。権利・安全・多額の金銭に響く用途と、その用途で基準を外れる例外は委員会の議題にする",
+    "Escalate by impact: uses touching rights, safety or large sums, and exceptions within those uses, go to the committee"
+   ],
+   [
+    "高リスクの見立ては、業務の性格、利用範囲、出力を人が判断してから使うか、で分ける（政府機関向け指針の例）",
+    "Judge high risk by the task, who uses it and whether a person checks output (an example from Japan's government-agency guideline)"
+   ],
+   [
+    "専任の委員会にこだわらず、小さな会社は既存のリスク会議に兼ねさせてよい。AI事業者ガイドラインの委員会は任意の例である",
+    "It need not be a dedicated body: a small company can use its existing risk committee. The committee in the AI business guidelines is an optional example"
+   ]
+  ],
+  "trap": [
+   [
+    "委員会を作り、付議基準を決めない。全件が上がって審査が詰まるか、重い案件が素通りする",
+    "A committee without escalation criteria either clogs with everything or lets heavy cases slip past"
+   ]
+  ],
+  "doc": [
+   [
+    "委員会規程（構成、付議基準、決裁できる範囲、開催頻度）",
+    "Committee charter: members, escalation criteria, authority, cadence"
+   ],
+   [
+    "AI統括責任者の任命書と権限の範囲",
+    "Appointment of the AI lead and the scope of authority"
+   ]
+  ],
+  "cite": [
+   "tf:TG-06",
+   "tf:TG-04",
+   "reg:jp-ai-biz-guideline:duty:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G1-2",
+  "a": [
+   "第1線の事業部門が用途の責任者となり日々のリスクを持つ。第2線は独立して基準を決め点検する。第3線の内部監査は態勢全体が効いているかを評価する。",
+   "The first line, the business, owns each use and its daily risk. The second line sets standards and checks independently. Internal audit assesses whether the whole framework works."
+  ],
+  "rule": [
+   [
+    "用途ごとに第1線の責任者を置く。性能と使い方の責任を開発委託先や管理部門に移さない",
+    "Give every use a first-line owner; do not shift responsibility for performance and use to vendors or control functions"
+   ],
+   [
+    "第2線は開発と運用から離れた人が、導入前、変更時、導入後に点検し、使用を制限できる権限を持つ",
+    "The second line, apart from build and run, checks before launch, at changes and after, with power to restrict use"
+   ],
+   [
+    "金融庁の原則は主に大手金融機関のモデル管理が対象。他の業種では分け方の参考として使う",
+    "The JFSA principles target model risk mainly at large financial institutions; elsewhere, borrow the structure"
+   ]
+  ],
+  "trap": [
+   [
+    "AIを作った部門が自分で監査する。欠陥が見逃され、監査の結果が証拠にならない",
+    "The team that built the AI audits itself: flaws are missed and the audit proves nothing"
+   ]
+  ],
+  "doc": [
+   [
+    "三線の役割分担表（用途ごとの責任者、点検者、監査）",
+    "Three-lines matrix: owner, reviewer and auditor per use"
+   ],
+   [
+    "第2線の検証記録と内部監査の所見",
+    "Second-line validation records and internal audit findings"
+   ]
+  ],
+  "cite": [
+   "tf:TG-01",
+   "tf:TG-02",
+   "kit:eval.kinds:11",
+   "kit:riskai.uses:7"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G1-3",
+  "a": [
+   "経営層が方針に署名して責任を持つ。取締役会への定期報告は四半期を出発点にし、重大な事故と重大なヒヤリ・ハットは定例を待たず、決めた経路で直ちに上げる。",
+   "Executives sign the policy and own it. Start with quarterly reporting to the board, and send serious incidents and serious near-misses up at once by a set route."
+  ],
+  "rule": [
+   [
+    "定例は利用状況、高リスク用途、例外、事故の4点をそろえる。頻度はリスクに応じて増減する",
+    "Report four things regularly: usage, high-risk uses, exceptions and incidents; adjust frequency to risk"
+   ],
+   [
+    "四半期に一度は政府機関向け指針の目安で、企業の義務ではない。社内で頻度を決めて規程に書く",
+    "Quarterly is the yardstick for government agencies, not a company duty; set your own and write it down"
+   ],
+   [
+    "重大事故、他社の大きな事故、規制の変化があれば、定例と別にリスクを分析し直して報告する",
+    "After serious incidents, major cases elsewhere or rule changes, reassess and report outside the cycle"
+   ]
+  ],
+  "trap": [
+   [
+    "経営への報告が導入件数と効果だけになる。事故や例外の増加に気づくのが遅れる",
+    "Reporting only adoption counts and benefits delays noticing rising incidents and exceptions"
+   ]
+  ],
+  "doc": [
+   [
+    "経営報告の様式（指標、例外、事故、対応の期限）",
+    "Board report format: metrics, exceptions, incidents, deadlines"
+   ],
+   [
+    "即時報告の基準と連絡経路",
+    "Criteria and route for immediate escalation"
+   ]
+  ],
+  "cite": [
+   "reg:jp-ai-biz-guideline:duty:2",
+   "tf:TG-06",
+   "tf:TG-03",
+   "tf:TG-07"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G2-1",
+  "a": [
+   "書く。操作の種類ごとに自律可、要承認、原則禁止の3区分を利用ポリシーに置き、判定例を添える。データの外部送信や支払いは、実行前に人の承認を必須にする。",
+   "Yes. The usage policy sets three zones per action type, autonomous, approval and prohibited, with worked examples. Sending data out and payments need prior human approval."
+  ],
+  "rule": [
+   [
+    "区分は、元に戻せるか、社外に出るか、金銭や権限が動くかで決める。迷う操作は要承認に置く",
+    "Sort by reversibility, whether it leaves the company and whether money or rights move; doubtful cases need approval"
+   ],
+   [
+    "判定例は部門の実業務で書く。同じ返金でも、取り戻せる自社ポイントでの返金と、取り戻せない外部への送金は区分を分ける",
+    "Write examples from real work: a refund as store credit, which is recoverable, and an external payout, which is not, fall in different zones"
+   ],
+   [
+    "承認の対象は重い操作に絞り、判定に迷った例は月ごとに追記する担当を決める",
+    "Limit approval to heavy actions, and name who adds the hard cases to the examples each month"
+   ]
+  ],
+  "trap": [
+   [
+    "区分の名前だけを定め、例を付けない。部門ごとに解釈が割れ、同じ操作の扱いが違ってくる",
+    "Zones without examples are read differently by each team, so one action gets different treatment"
+   ]
+  ],
+  "doc": [
+   [
+    "利用ポリシーの別表（操作の種類、区分、判定例、承認者）",
+    "Policy annex: action type, zone, example, approver"
+   ]
+  ],
+  "cite": [
+   "reg:jp-ipa-genai-agent-handbook:duty:2",
+   "reg:jp-ipa-genai-agent-handbook:duty:3",
+   "as:P3-05"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G2-2",
+  "a": [
+   "4つすべてがそろう場合に限る。代わりの手段がなく、影響の範囲が限られ、元に戻す方法があり、すぐ止められること。書面で判断し、期限と承認者を付ける。",
+   "Only when all four hold: no alternative, bounded impact, a way to recover and an instant stop. Decide in writing, with an end date and a named approver."
+  ],
+  "rule": [
+   [
+    "申請には4条件それぞれの根拠を書かせる。1つでも示せなければ認めない",
+    "The application must evidence each of the four conditions; if one is missing, refuse"
+   ],
+   [
+    "承認は統括責任者が行い、影響の大きい用途の例外は委員会に上げる。どちらも第2線が点検し、申請した部門の中だけで決めない",
+    "The AI lead approves; exceptions for high-impact uses go to the committee. The second line checks both, and the requesting team never decides alone"
+   ],
+   [
+    "例外は一時的な措置にする。長く必要なら、例外を延ばさず規程の見直しに回す",
+    "Keep exceptions temporary; a lasting need goes to a policy change, not another extension"
+   ]
+  ],
+  "trap": [
+   [
+    "「業務に必要」だけで認める。例外が増えて原則が形だけになる",
+    "Granting on 'the business needs it' alone piles up exceptions until the rule is hollow"
+   ]
+  ],
+  "doc": [
+   [
+    "例外申請書（4条件の根拠、残るリスク、期限）",
+    "Exception request: four conditions, residual risk, end date"
+   ],
+   [
+    "例外の一覧と承認者の署名",
+    "Exception register with the approver's signature"
+   ]
+  ],
+  "cite": [
+   "tf:TG-11",
+   "tf:TG-08",
+   "kit:eval.accept:4"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G2-3",
+  "a": [
+   "利用と例外には必ず終了日を付け、来たら自動で止める。続けるなら、実績と前提の変化を示して再申請させる。期間はリスクが高いほど短くする。",
+   "Every use and exception gets an end date and stops automatically then. To continue, reapply with results and changed assumptions. The higher the risk, the shorter the term."
+  ],
+  "rule": [
+   [
+    "期限は長くても1年を目安にする。米国の連邦機関も、高影響AIの要件を免除した場合は、有効かどうかを毎年認証する",
+    "Treat one year as the outer limit. US federal agencies likewise certify each year that a waiver of high-impact AI requirements is still valid"
+   ],
+   [
+    "期限前に責任者へ通知し、止めると業務に響く用途は代わりの手順を用意する。再申請がなければ権限と接続を止め、台帳も更新する",
+    "Warn the owner beforehand and prepare a fallback where stopping would hurt operations; without reapplication, cut access and connections and update the register"
+   ],
+   [
+    "モデル、用途、接続先、データが大きく変わったら、期限を待たず再審査する",
+    "If model, purpose, destination or data change materially, review without waiting for expiry"
+   ]
+  ],
+  "trap": [
+   [
+    "期限を台帳に書くだけで止める仕組みがない。切れた利用が黙って動き続ける",
+    "An end date recorded but not enforced leaves expired uses quietly running"
+   ]
+  ],
+  "doc": [
+   [
+    "利用承認書（開始日、終了日、条件、再申請の期日）",
+    "Approval record: start, end, conditions, reapplication date"
+   ]
+  ],
+  "cite": [
+   "tf:TG-09",
+   "tf:TG-10",
+   "kit:inv.flow:3"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G2-4",
+  "a": [
+   "明示する。AIの行為にも、人が同じ行為をする場合の権限と承認を適用すると原則に書く。AIに渡す権限は、使う本人の権限を超えさせない。",
+   "State it. An AI action needs the same authority and approval a person would, and the agent never gets more rights than the person using it holds."
+  ],
+  "rule": [
+   [
+    "職務権限規程に、AIが代わりに行う場合も同じ決裁者を通す、と一文を足す",
+    "Add one line to the authority rules: the same approver applies when AI performs the act"
+   ],
+   [
+    "誰がどのエージェントに何を任せたかを記録する。任せた人が結果の説明責任を持つ",
+    "Record who delegated what to which agent; the delegator answers for the outcome"
+   ],
+   [
+    "常駐のエージェントは本人がいない所で動く。業務の責任者の権限を上限に決めておく",
+    "Always-on agents act unattended, so cap them at the authority of a named business owner"
+   ]
+  ],
+  "trap": [
+   [
+    "AIに管理者の接続情報を渡す。本人は決裁できない操作まで実行できてしまう",
+    "Handing the AI administrator credentials lets it do what its user could never approve"
+   ]
+  ],
+  "doc": [
+   [
+    "職務権限規程のAI条項",
+    "AI clause in the delegation-of-authority rules"
+   ],
+   [
+    "権限の委任記録（任せた人、範囲、期間）",
+    "Delegation record: who, scope, period"
+   ]
+  ],
+  "cite": [
+   "tf:TG-12",
+   "as:P4-04"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G2-5",
+  "a": [
+   "決裁、契約の締結、支払の確定、権限の付与、人事評価の決定はAIに委ねない。AIは下調べと案の作成までとし、決める人の名前を残す。",
+   "Do not delegate approvals, contract signing, payment release, granting of rights or appraisal decisions. AI researches and drafts; a named person decides."
+  ],
+  "rule": [
+   [
+    "禁止は「判断を確定させる行為」に引く。案の作成や照合まで禁じると使われなくなる",
+    "Draw the line at finalising decisions; banning drafts and checks too just kills adoption"
+   ],
+   [
+    "重要な財産の処分や多額の借財の決定は、会社法362条4項が取締役会から取締役への委任も認めない。AIの定めではないが、AIは案までとする目安になる",
+    "Article 362(4) of the Companies Act bars boards from delegating major asset disposals or large borrowing even to directors. It is not about AI, but a useful marker for keeping AI to drafts"
+   ],
+   [
+    "承認する人には根拠と原資料を示し、差し戻せる時間を確保する",
+    "Give the approver the grounds and source material, with time to send it back"
+   ]
+  ],
+  "trap": [
+   [
+    "AIの評点や案をそのまま通す。名目は人の決裁でも、実態はAIが決めている",
+    "Rubber-stamping AI scores or drafts leaves the AI deciding under a human signature"
+   ]
+  ],
+  "doc": [
+   [
+    "委譲禁止事項の一覧と、決める人の役職",
+    "List of non-delegable acts and the deciding role"
+   ]
+  ],
+  "cite": [
+   "tf:TG-13",
+   "reg:jp-ipa-genai-agent-handbook:duty:2",
+   "reg:sg-imda-agentic-ai-framework:duty:1"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G3-1",
+  "a": [
+   "新規企画、外部AIの申請、SaaSのAI追加、シャドーAIの発見を登録の入口にする。見つけた利用は未審査で載せ、リスクと個人データの有無で仕分ける。",
+   "New projects, external AI requests, AI added to SaaS and shadow-AI finds all trigger registration. Finds go in as unreviewed, then are sorted by risk and personal data."
+  ],
+  "rule": [
+   [
+    "一次判定はリスク階層、個人データ、自動化の度合い、法域の4点で行い、審査の深さを決める",
+    "Triage on four points, risk tier, personal data, degree of automation and jurisdiction, to set review depth"
+   ],
+   [
+    "通信とIDのログ、経費明細、連携許可を定期に突き合わせ、台帳にない利用は責任者を決めて審査へ回す",
+    "Reconcile network and identity logs, expenses and app grants; give unlisted use an owner and review it"
+   ],
+   [
+    "EUで市場に出すか使うAIは、採用や与信などの高リスクに当たるかを登録時に見分ける。適用日は延期されたので公式ページで確かめる",
+    "For AI placed or used in the EU, flag at registration whether it is high-risk, such as hiring or credit. Dates were postponed, so check the official pages"
+   ]
+  ],
+  "trap": [
+   [
+    "検知した利用を一律に処分の対象にする。申告が止まり、利用は見えない所へ移る",
+    "Punishing all detected use across the board stops self-reporting and drives it out of sight"
+   ]
+  ],
+  "doc": [
+   [
+    "登録申請票（用途、データ、自動化、法域）",
+    "Registration form: purpose, data, automation, jurisdiction"
+   ],
+   [
+    "検知結果と台帳の突き合わせ記録",
+    "Reconciliation of detection results with the register"
+   ]
+  ],
+  "cite": [
+   "kit:inv.flow:0",
+   "kit:inv.flow:1",
+   "kit:inv.shadow:0",
+   "reg:eu-ai-act:jp:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G3-2",
+  "a": [
+   "稼働中のエージェントは全件を登録する。例外分だけでは、承認を通らない野良を見分けられない。審査の深さはリスクで分け、軽いものは簡易登録でよい。",
+   "Register every running agent. Listing only exceptions cannot reveal rogue ones. Vary review depth by risk, and let low-risk agents use a short form."
+  ],
+  "rule": [
+   [
+    "基盤の一覧機能で実在するエージェントを洗い出し、台帳にないものは期限を切って登録か停止にする",
+    "Inventory what actually exists with platform tools; unlisted agents register by a deadline or stop"
+   ],
+   [
+    "判断を挟まず実行するエージェントは、作成制限か事前報告にする（政府機関向け指針の例）",
+    "Agents that act without human judgment are restricted, or reported before first use (an example from Japan's guideline for government agencies)"
+   ],
+   [
+    "一覧に出る範囲は製品とライセンスで決まる。載らない他社製や自作分は、APIキーと連携許可の棚卸で拾う",
+    "What a product lists depends on the product and licence; catch the third-party and home-built agents it misses by reviewing API keys and app grants"
+   ]
+  ],
+  "trap": [
+   [
+    "製品の自動一覧を台帳とみなす。用途や承認の記録が欠け、止める判断ができない",
+    "Treating a product's auto-list as the register leaves no purpose or approval to act on"
+   ]
+  ],
+  "doc": [
+   [
+    "エージェント台帳（全件、簡易と詳細の区別つき）",
+    "Agent register: all agents, short or full entry"
+   ]
+  ],
+  "cite": [
+   "lc:inventory:0",
+   "lc:inventory:2",
+   "tf:TG-05",
+   "kit:inv.shadow:5"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G3-3",
+  "a": [
+   "責任者の氏名、接続先と自社・顧客の別、付与した権限、自律レベル、入力データの区分を必須にする。停止できる人と次の見直し日も加える。",
+   "Require the owner's name, each destination and whether it is ours or a client's, granted rights, autonomy level and data class. Add who can stop it and the next review date."
+  ],
+  "rule": [
+   [
+    "接続先は自社か顧客かを分けて記録する。顧客側は許可した人と期限も書く",
+    "Mark each destination as ours or a client's; for client ones, add who permitted it and until when"
+   ],
+   [
+    "自律レベルは、出力を人が判断に使うのか、AIが実行するのかが分かる選択肢にする",
+    "Define autonomy levels that show whether a person decides or the AI executes"
+   ],
+   [
+    "名称と版、使うモデルと提供者も持ち、事故の時にどの版かを特定できるようにする",
+    "Keep name, version, model and provider so an incident can be traced to a version"
+   ]
+  ],
+  "trap": [
+   [
+    "項目を増やしすぎて更新されない。事故の時に、権限と停止担当が分からない",
+    "Too many fields go stale, and in an incident nobody knows the rights or who can stop it"
+   ]
+  ],
+  "doc": [
+   [
+    "台帳の項目定義（必須と任意、更新の契機、担当）",
+    "Field definitions: required or optional, update trigger, owner"
+   ]
+  ],
+  "cite": [
+   "kit:inv.fields:3",
+   "kit:inv.fields:6",
+   "kit:inv.fields:7",
+   "kit:inv.fields:17"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G3-4",
+  "a": [
+   "台帳には氏名と代わりの人を書く。異動、退職、案件終了の当日までに、前の責任者の上司が引き継ぎか停止を決め、基盤の管理者が権限を削除する。",
+   "Record a named owner and a deputy. By the day of a transfer, exit or project end, the owner's manager decides handover or shutdown, and platform admins remove the rights."
+  ],
+  "rule": [
+   [
+    "人事の異動・退職と案件終了の手続きに、担当エージェントの確認を必須の項目として入れる",
+    "Make an agent check a required step in transfer, exit and project-closure procedures"
+   ],
+   [
+    "後任が決まらなければ停止し、仮の名義で動かし続けない。廃止する時は資格情報の失効だけで終えず、エージェントの身元も消す",
+    "No successor means stop it; do not run it under a placeholder name. On retirement, remove the agent's identity as well as revoking its credentials"
+   ],
+   [
+    "自動の引き継ぎは補助と考える。付け替わっても、権限の要否は人が確かめ直す",
+    "Treat automatic reassignment as a backstop; a person still rechecks which rights are needed"
+   ]
+  ],
+  "trap": [
+   [
+    "作成者のアカウントだけを消す。所有者のいないエージェントが権限を持ったまま残る",
+    "Deleting only the creator's account leaves an ownerless agent still holding its rights"
+   ]
+  ],
+  "doc": [
+   [
+    "引き継ぎ・停止の記録（対象、後任、削除した権限、日付）",
+    "Handover or shutdown record: agent, successor, rights removed, date"
+   ]
+  ],
+  "cite": [
+   "lc:risks:4",
+   "lc:inventory:3",
+   "tf:TG-14",
+   "as:P4-12"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G4-1",
+  "a": [
+   "審査の時に、用途、影響を受ける人、意図した便益、意図しない害、人の監督、害が出た時の対応を1枚に書く。法務・個人情報・セキュリティの担当が観点別に確認し、条件を残す。",
+   "At review, put on one sheet the use, affected people, intended benefits, unintended harms, human oversight and response to harm. Legal, privacy and security each check their area and record conditions."
+  ],
+  "rule": [
+   [
+    "害は、狙いどおり動いた場合と、誤作動や目的外に使われた場合の両方を書き出す",
+    "List harms both when it works as designed and when it fails or is misused"
+   ],
+   [
+    "操作する人と結果を受ける人を分ける。顧客、従業員、第三者ごとに影響を見る",
+    "Separate users from those affected, and assess customers, staff and third parties"
+   ],
+   [
+    "EUで附属書IIIの高リスクAIを使う公的機関、公共サービスを担う民間、生命・医療保険会社などは、2027年12月2日から利用前の基本権影響評価が義務になる",
+    "In the EU, public bodies, private public-service providers, life and health insurers and others using Annex III high-risk AI must do a fundamental rights assessment before use from 2 December 2027"
+   ]
+  ],
+  "trap": [
+   [
+    "便益だけを数値で示し、害は「軽微」の一言にとどめる。事故の後に、何を見たかを説明できない",
+    "Quantifying benefits while calling harms minor leaves nothing to show after an incident"
+   ]
+  ],
+  "doc": [
+   [
+    "AI影響評価書（便益、害、影響を受ける人、対策、残るリスク）",
+    "Impact assessment: benefits, harms, affected people, measures, residual risk"
+   ]
+  ],
+  "cite": [
+   "tf:TG-15",
+   "tf:TG-40",
+   "ind:ins:EU AI規則（規則(EU) 2024/:2",
+   "kit:inv.flow:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G4-2",
+  "a": [
+   "入口を1つにする。DPIA（個人データの影響評価）を行う案件はそれを先に作り、AI影響評価はそこを参照して、公平性や安全など残る論点だけを足す。",
+   "Use one intake. Where a data protection assessment (DPIA) is done, do it first; the AI assessment refers to it and adds only what remains, such as fairness and safety."
+  ],
+  "rule": [
+   [
+    "共通の項目（用途、データ、影響を受ける人、対策）は1回だけ書き、両方から参照する",
+    "Write shared items (use, data, affected people, measures) once and reference them from both"
+   ],
+   [
+    "EUの基本権影響評価（附属書IIIは2027年12月2日から適用）の対象者は、DPIAで満たした部分を相互参照するか取り込める",
+    "Those subject to the EU fundamental rights assessment (Annex III: from 2 December 2027) may cross-reference or include the DPIA parts that already meet it"
+   ],
+   [
+    "DPIAが必須かは法域ごとに確かめ、日本法上の義務とは決めつけない。シンガポールの助言ガイドラインは活用の推奨にとどまる",
+    "Check per jurisdiction whether a DPIA is mandatory, and do not assume a duty under Japanese law; Singapore's advisory guidelines only recommend it"
+   ]
+  ],
+  "trap": [
+   [
+    "DPIAがあるのでAI影響評価は不要とする。個人データ以外の害が抜ける",
+    "Skipping the AI assessment because a DPIA exists misses harms unrelated to personal data"
+   ]
+  ],
+  "doc": [
+   [
+    "評価の対応表（項目、DPIAの該当箇所、追加分）",
+    "Mapping table: item, DPIA section, additions"
+   ]
+  ],
+  "cite": [
+   "tf:TG-16",
+   "tf:TG-40",
+   "reg:sg-pdpc-ai-advisory-guidelines:duty:1"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G4-3",
+  "a": [
+   "権利や安全への影響、自動化の度合い、扱うデータ、法域で3段階ほどに分ける。モデルや指示文の変更、データの変化、事故、規制変更があれば評価し直す。",
+   "Sort into about three tiers by effect on rights and safety, degree of automation, data and jurisdiction. Reassess on model or prompt changes, data shifts, incidents and rule changes."
+  ],
+  "rule": [
+   [
+    "1つでも重大な影響に当たれば上の階層にする。点数の平均で薄めない",
+    "One severe impact puts it in the top tier; do not average it away in a score"
+   ],
+   [
+    "閾値は失敗の重さで分ける。権利や安全に重大な影響が出る失敗は許容ゼロか即停止、軽い失敗は決めた範囲内で許す",
+    "Set thresholds by severity: failures with serious impact on rights or safety get zero tolerance or an immediate stop; minor ones are accepted within a set limit"
+   ],
+   [
+    "変更がなくても定期に見直す。上の階層は四半期、下は年次を出発点にする",
+    "Review even without change: start quarterly for the top tier and annually for the lowest"
+   ]
+  ],
+  "trap": [
+   [
+    "導入時の格付けのまま放置する。用途が広がっても、軽い統制のまま動き続ける",
+    "Leaving the launch rating in place keeps light controls on a use that has grown"
+   ]
+  ],
+  "doc": [
+   [
+    "分類基準と再評価の契機の一覧",
+    "Classification criteria and reassessment triggers"
+   ],
+   [
+    "台帳のリスク階層と判定日",
+    "Risk tier and rating date in the register"
+   ]
+  ],
+  "cite": [
+   "kit:eval.accept:2",
+   "kit:eval.accept:3",
+   "tf:TG-07",
+   "kit:inv.fields:8"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G5-1",
+  "a": [
+   "入力を学習に使わないこと、データの保存場所、再委託の条件、サービス水準、事故と知財の責任分担を条項にする。取れない項目は、使うデータを絞って補う。",
+   "Cover no training on inputs, storage location, subcontracting terms, service levels and liability for incidents and IP. Where a clause is refused, narrow the data you use."
+  ],
+  "rule": [
+   [
+    "学習利用は有無と範囲を確かめる。規約が後で変わる場合の通知と解約の権利も入れる",
+    "Confirm whether and how far inputs train models, plus notice and exit rights if terms change"
+   ],
+   [
+    "個人データを渡すなら、委託か第三者提供か、相手が海外の事業者かを先に整理し、同意の要否を決める",
+    "Before passing personal data, settle whether it is entrustment or third-party provision and whether the vendor is overseas, then decide on consent"
+   ],
+   [
+    "監査とログ保存に加え、再委託の手続きとサービス水準も確認表に入れる。後の2つは主要行向け監督指針の項目で、他業種は参考に使う",
+    "Besides audit and log retention, put subcontracting procedure and service levels on the checklist. The latter two come from supervisory guidelines for major banks; other sectors can borrow them"
+   ]
+  ],
+  "trap": [
+   [
+    "営業資料の説明を信じ、契約と利用規約を確かめない。設定や規約の違いで入力が学習に回る",
+    "Trusting sales material over the contract lets inputs reach training through settings or terms"
+   ]
+  ],
+  "doc": [
+   [
+    "契約確認表（条項、相手の回答、残るリスク、承認者）",
+    "Contract checklist: clause, vendor answer, residual risk, approver"
+   ]
+  ],
+  "cite": [
+   "reg:jp-meti-contract-checklist:what:1",
+   "reg:jp-meti-contract-checklist:what:2",
+   "reg:jp-meti-contract-checklist:duty:2",
+   "ind:fin:主要行等向けの総合的な監督指針（Ⅲ-3-:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G5-2",
+  "a": [
+   "入力と出力が何に使われ、どこに何日残り、どう消えるかを、規約と回答書で確かめる。提供者と自社の守る範囲を表にし、自社側の設定も点検する。",
+   "Check in terms and written answers how inputs and outputs are used, where and how long they stay, and how they are erased. Map who secures what, and review your own settings."
+  ],
+  "rule": [
+   [
+    "学習利用の有無、保存場所、保存期間、削除方法、再委託先を同じ質問票で聞く",
+    "Ask every vendor one questionnaire: training use, location, retention, deletion, subcontractors"
+   ],
+   [
+    "個人データの削除と廃棄は復元できない方法を求め、委託の場合は証明書などで実施を確かめる",
+    "Require unrecoverable deletion and disposal of personal data, and for outsourced work confirm it with a certificate or similar"
+   ],
+   [
+    "クラウド事業者が個人データを扱わない整理は、契約条項とアクセス制御の両方で確かめる。成り立っても自社の安全管理は要る",
+    "A claim that the cloud provider never handles personal data needs both a clause and access controls; even then you must take your own security measures"
+   ]
+  ],
+  "trap": [
+   [
+    "認証の有無だけで合格にする。自社が設定すべき保存や共有の穴が残る",
+    "Passing a vendor on certifications alone leaves retention and sharing gaps you must set yourself"
+   ]
+  ],
+  "doc": [
+   [
+    "ベンダー調査票（利用、保存、削除、再委託、回答日）",
+    "Vendor questionnaire: use, retention, deletion, subcontractors, date"
+   ],
+   [
+    "責任分担表（提供者と自社の守る範囲）",
+    "Shared responsibility table: provider and customer scope"
+   ]
+  ],
+  "cite": [
+   "reg:jp-meti-contract-checklist:what:1",
+   "reg:jp-ppc-genai-alert:jp:0",
+   "tf:TG-33",
+   "tf:TG-39"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G6-1",
+  "a": [
+   "情報解析など表現を楽しむ目的でない学習は、30条の4で原則許諾が要らない。享受目的が混じる場合と権利者の利益を不当に害する場合は外れるので、出所と目的を記録する。",
+   "Training not aimed at enjoying the expression, such as data analysis, generally needs no licence under Article 30-4. Mixed enjoyment purpose or unfair harm falls outside, so log sources and purpose."
+  ],
+  "rule": [
+   [
+    "データごとに出所、取得方法、利用条件を確かめる。海賊版と知るものは集めない",
+    "Check source, method and terms per dataset; never collect what you know is pirated"
+   ],
+   [
+    "情報解析用に売られているデータベースかと、技術的な収集制限があるかを点検し、無断複製や制限の回避はしない",
+    "Check whether a source is a paid analysis database or has technical collection limits, and do not copy it without paying or bypass the limits"
+   ],
+   [
+    "特定の作家の表現を出させる追加学習は、30条の4の外とみて許諾を前提にする（拘束力のない審議会の考え方）。RAGも目的を法務が確かめる",
+    "Treat fine-tuning meant to output a particular creator's expression as outside Article 30-4 and needing a licence (a non-binding council view). Legal also checks the purpose of RAG"
+   ]
+  ],
+  "trap": [
+   [
+    "「AIの学習は自由」と説明する。但書や享受目的の併存を見落とし、侵害の主張を受ける",
+    "Saying training is free for all misses the proviso and mixed purposes and invites claims"
+   ]
+  ],
+  "doc": [
+   [
+    "学習データ台帳（出所、取得日、利用条件、目的）",
+    "Training data register: source, date, terms, purpose"
+   ]
+  ],
+  "cite": [
+   "reg:jp-copyright-ai:what:0",
+   "reg:jp-copyright-ai:what:1",
+   "reg:jp-copyright-ai:jp:0",
+   "tf:TG-19"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G6-2",
+  "a": [
+   "入力の前に、特定した利用目的の達成に必要な範囲かを確かめる。同意のない個人データを入れるなら、提供者が学習に使わないことを確認し、入れてよい区分を決める。",
+   "Before input, check it stays within the stated purpose of use. Without consent, confirm the provider will not train on the personal data, and define which classes may be entered."
+  ],
+  "rule": [
+   [
+    "目的の範囲外なら入力させない。使い道を広げる場合は、法務が同意の要否を先に判断する",
+    "Out of purpose means no input; for new uses, legal decides on consent first"
+   ],
+   [
+    "学習に使わない設定と契約条項がそろったサービスだけを、個人データの入力先にする",
+    "Allow personal data only into services with both a no-training setting and a contract clause"
+   ],
+   [
+    "入力画面で入れてはいけない情報を示し、要配慮個人情報は原則入力禁止にする",
+    "Show prohibited information on the input screen and bar sensitive personal data by default"
+   ]
+  ],
+  "trap": [
+   [
+    "「学習オフだから何でも入れてよい」と案内する。利用目的の範囲を超えた取扱いが残る",
+    "Telling staff anything goes because training is off leaves out-of-purpose handling in place"
+   ]
+  ],
+  "doc": [
+   [
+    "入力ルール（データ区分、可否、使えるサービス）",
+    "Input rules: data class, allowed or not, approved services"
+   ]
+  ],
+  "cite": [
+   "reg:jp-ppc-genai-alert:duty:0",
+   "reg:jp-ppc-genai-alert:duty:1",
+   "kit:cust.pre:6"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G6-3",
+  "a": [
+   "1つの法域では決めない。データの本人がいる国、処理と保存の場所、提供先を洗い出し、該当する各法の条件を重ねて確かめる。日本の事業で扱う個人データは個人情報保護法を起点にする。",
+   "No single jurisdiction decides it. Map where the data subjects are, where data is processed and stored, and who receives it, then apply each law. For personal data handled in Japanese operations, start from the APPI."
+  ],
+  "rule": [
+   [
+    "海外の事業者に個人データを扱わせるなら、委託でも、サーバが国内でも、原則として国名などを知らせて本人の同意を取る（28条）",
+    "If an overseas vendor will handle personal data, then in principle tell people the country and get consent (Article 28), even for entrustment or a server in Japan"
+   ],
+   [
+    "契約とアクセス制御で、事業者が個人データを取り扱わないと言えるなら提供に当たらない。その場合も、その国の制度を把握して安全管理をする",
+    "If contract terms and access controls show the vendor does not handle the data, it is not a provision. You still study that country's regime and apply safeguards"
+   ],
+   [
+    "保存と推論の地域に加え、保守で触る人の国と再委託先を、サービスごとに書き出す",
+    "For each service, list where data is stored and processed, the countries of support staff who can reach it, and subcontractors"
+   ]
+  ],
+  "trap": [
+   [
+    "サーバーが国内なら越境はないと判断する。海外からの保守や再委託先のアクセスを見落とす",
+    "Assuming a domestic server means no transfer misses overseas support and subcontractor access"
+   ]
+  ],
+  "doc": [
+   [
+    "データの流れ図（本人の国、保存・推論の地域、提供先）",
+    "Data flow map: subjects, storage and inference regions, recipients"
+   ]
+  ],
+  "cite": [
+   "tf:TG-41",
+   "tf:TG-42",
+   "tf:TG-39",
+   "ind:fin:金融分野における個人情報保護に関するガイ:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G7-1",
+  "a": [
+   "学習では特定の作家の表現を出させる目的の追加学習を避ける。生成では作家名や作品を狙う指示を禁じ、公開前に似た作品がないかを確かめる。作風は、アイデアが似るにとどまるなら侵害でないとされる。",
+   "Avoid fine-tuning aimed at reproducing a creator's expression. Ban prompts targeting a named artist or work, and check for similarity before release. Shared style is considered no infringement only while it stays at the level of an idea."
+  ],
+  "rule": [
+   [
+    "少数の作品に絞った追加学習は、目的が表現の再現でないかを法務が確かめる",
+    "When fine-tuning on a narrow set of works, legal checks the aim is not reproducing expression"
+   ],
+   [
+    "外に出す生成物は、類似と依拠の両面を見る。参照させた素材と指示文を残す",
+    "For external output, look at similarity and reliance, and keep reference material and prompts"
+   ],
+   [
+    "類似物が出にくい設定や出力の検査を入れ、申し出を受けたら公開を止める担当を決める",
+    "Add output filters, and name who takes content down when a complaint arrives"
+   ]
+  ],
+  "trap": [
+   [
+    "「作風は自由」とだけ伝える。具体的な表現が似た生成物を公開し、差止めを求められる",
+    "Saying style is free leads to publishing look-alike expression and facing injunctions"
+   ]
+  ],
+  "doc": [
+   [
+    "公開前の類似確認の記録（素材、指示文、確認者）",
+    "Pre-release similarity check: material, prompts, reviewer"
+   ]
+  ],
+  "cite": [
+   "tf:TG-19",
+   "reg:jp-copyright-ai:what:2",
+   "reg:jp-copyright-ai:duty:3",
+   "reg:jp-copyright-ai:penalty:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G7-2",
+  "a": [
+   "営業秘密は、秘密として管理し続けることが条件になる。外部の生成AIに渡すと否定される場合もあるため、入力してよい区分を決め、学習や第三者利用のない環境に限る。",
+   "Trade secrets stay protected only while managed as secret. Giving them to an outside AI may undermine that, so define what may be entered and limit it to closed, no-training services."
+  ],
+  "rule": [
+   [
+    "入力は、会社が認めた生成AIに、事前に許可した情報だけとする。秘密の表示の有無だけでは決めない",
+    "Allow only pre-approved information into company-approved AI; do not rely on secrecy markings alone"
+   ],
+   [
+    "社内AIでも参照できる人を元の権限に合わせる。出力で出ても秘密管理が続くようにする",
+    "Keep internal AI access aligned with source rights so secrecy management continues in outputs"
+   ],
+   [
+    "個人契約のAIを業務で使わせない。AIを未導入の会社でもルールを先に配る",
+    "No personal AI accounts for work; issue the rule even before the company adopts AI"
+   ]
+  ],
+  "trap": [
+   [
+    "秘密情報の入力を黙認する。流出した時に秘密管理性を否定され、営業秘密として守れないおそれがある",
+    "Tolerating secret inputs may defeat secrecy management, so the information may lose trade-secret protection after a leak"
+   ]
+  ],
+  "doc": [
+   [
+    "秘密区分と生成AI入力の可否表",
+    "Table of secrecy classes and permitted AI input"
+   ]
+  ],
+  "cite": [
+   "ind:ret:不正競争防止法（営業秘密・限定提供データ:0",
+   "ind:mfg:秘密情報の保護ハンドブック ～企業価値向:0",
+   "ind:mfg:秘密情報の保護ハンドブック ～企業価値向:1",
+   "ind:mfg:秘密情報の保護ハンドブック ～企業価値向:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G7-3",
+  "a": [
+   "生成物を使う権利と、入力や学習への利用の扱いを契約で定める。著作物になるかは人の創作的な関与しだい。補償は対象、条件、除外、上限を条項で確かめる。",
+   "The contract sets rights to use outputs and how inputs may be reused. Copyright depends on human creative input. For indemnity, check coverage, conditions, exclusions and cap."
+  ],
+  "rule": [
+   [
+    "受託成果物は、権利の移転や許諾の範囲と、AIを使ったことの扱いを発注者と書面で合意する",
+    "For client deliverables, agree in writing on transfer or licence and on the use of AI"
+   ],
+   [
+    "補償には条件が付くことがある。Azure OpenAIでは侵害を防ぐ指示文、出力の評価と報告書の保管、文章・コード生成ならPrompt Shieldも必須になる",
+    "Indemnity can carry conditions. For Azure OpenAI, Microsoft requires an anti-infringement metaprompt, output evaluation with a retained report and, for text or code, Prompt Shield in filter mode"
+   ],
+   [
+    "提供者の補償より広い保証を顧客に約束しない。差がある分は自社の負担と見積もる",
+    "Do not promise clients more than your provider covers; price the gap as your own risk"
+   ]
+  ],
+  "trap": [
+   [
+    "「補償があるから安心」と説明する。条件の対策を実装しておらず、請求を受けた時に使えないことがある",
+    "Relying on indemnity without the required mitigations can leave you uncovered when a claim arrives"
+   ]
+  ],
+  "doc": [
+   [
+    "権利帰属と補償の整理表（対象、条件、除外、上限）",
+    "Rights and indemnity table: scope, conditions, exclusions, cap"
+   ],
+   [
+    "出力の評価報告書",
+    "Output testing and evaluation report"
+   ]
+  ],
+  "cite": [
+   "reg:jp-meti-contract-checklist:what:1",
+   "reg:jp-copyright-ai:what:3",
+   "tf:TG-20"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G8-1",
+  "a": [
+   "対話の相手がAIだと最初の画面で示し、公開する生成物には表示を付ける。EU向けは対話AI、ディープフェイク、公共の関心事の文章などの開示が、2026年8月2日から義務（第50条）。提供者と使う側の分担を先に決める。",
+   "Say it is AI on the first screen and label content you publish. For the EU, Article 50 has required disclosure for interactive AI, deepfakes and text on matters of public interest, among others, since 2 August 2026. Settle first what falls to the provider and what to the deployer."
+  ],
+  "rule": [
+   [
+    "EU向けの提供者は、対話型AIを相手がAIだと分かるように設計する",
+    "For the EU, the provider designs interactive AI so people know it is AI"
+   ],
+   [
+    "EU向けに公開する導入者は、ディープフェイクと公共の関心事の生成テキストを明示する",
+    "For the EU, the deployer clearly discloses deepfakes and AI text on matters of public interest"
+   ],
+   [
+    "EUで感情認識や生体分類を使うなら、禁止の用途でないかを確かめ、対象者に知らせる担当を決める",
+    "For emotion recognition or biometric categorisation in the EU, check the use is not prohibited, then assign who tells the people affected"
+   ]
+  ],
+  "trap": [
+   [
+    "利用規約の奥にだけ書き、利用者が人と話していると思ったまま使う",
+    "Burying the notice in the terms, so users still think they are talking to a person"
+   ]
+  ],
+  "doc": [
+   [
+    "開示の設計書（画面の文言、表示位置、対象機能、担当）",
+    "Disclosure design: wording, placement, features covered, owner"
+   ],
+   [
+    "EU第50条の該当判定表（提供者か導入者か）",
+    "EU Article 50 applicability sheet: provider or deployer"
+   ]
+  ],
+  "cite": [
+   "ind:ret:EU AI規則（規則(EU) 2024/:1",
+   "reg:eu-ai-act-art50:what:2",
+   "reg:eu-ai-act-art50:duty:3",
+   "kit:cust.pre:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G8-2",
+  "a": [
+   "出力に機械可読の印を付けて検知できるようにし、人が見る表示と組み合わせる。EU向けは提供者の義務で、既存の生成AIの猶予も2026年12月2日で終わった。",
+   "Attach a machine-readable, detectable mark to outputs and pair it with a visible label. For the EU this is a provider duty, and the grace period for existing generative AI ended on 2 December 2026."
+  ],
+  "rule": [
+   [
+    "自社が提供者なら、画像・音声・文章など出力の種類ごとに印と検知方法を決める",
+    "If you are the provider, set the mark and detection method per output type"
+   ],
+   [
+    "他社モデルを使う場合は、印が付くか、加工後も残るかを公開前に試す",
+    "With a third-party model, test before release that marks exist and survive editing"
+   ],
+   [
+    "中国向けも扱うなら、明示の標識を省く提供は契約とログ6か月以上の条件を確かめる",
+    "If you also serve China, supplying output without visible labels needs an agreement with the user and at least 6 months of logs"
+   ],
+   [
+    "C2PAの出所情報は改ざんを検出できるが、丸ごと外されうる。電子透かし等の紐づけと組み合わせる",
+    "C2PA provenance reveals tampering but can be stripped out entirely; pair it with a binding such as a watermark"
+   ]
+  ],
+  "trap": [
+   [
+    "画面の「AI生成」表示だけで済ませ、ファイルを持ち出すと出所が分からなくなる",
+    "Relying on an on-screen label only, so the origin is lost once the file leaves"
+   ]
+  ],
+  "doc": [
+   [
+    "出力の種類ごとの印の仕様と、検知試験の結果",
+    "Marking spec per output type and detection test results"
+   ],
+   [
+    "表示を外す場合の取り決め（相手、用途、ログ）",
+    "Terms for removing labels: who, purpose, logs"
+   ]
+  ],
+  "cite": [
+   "reg:eu-ai-act-art50:duty:1",
+   "kit:cust.pre:1",
+   "reg:cn-ai-content-labeling-measures:duty:1",
+   "tf:TS-23"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G8-3",
+  "a": [
+   "事故のとき「どの版が、何を受け取り、何を出し、誰が通したか」を再現できる範囲を残す。保存期間は目的と法令で区分ごとに決め、個人情報は最小にする。",
+   "Keep enough to reconstruct which version received what, produced what and who let it through. Set retention per category by purpose and law, with minimal personal data."
+  ],
+  "rule": [
+   [
+    "台帳番号を鍵にして、版、入力、出力、操作、承認の記録を結び付ける",
+    "Use the registry ID to link version, input, output, action and approval records"
+   ],
+   [
+    "ログは項目、保存期間、閲覧できる人の3点を公開前に決める",
+    "Before release, fix log fields, retention and who may read them"
+   ],
+   [
+    "EUで高リスクAIを使う導入者は、適用開始（2027年12月2日から順次）後、管理下の自動ログを最低6か月残す。別の法の定めがあれば従う",
+    "Once the rules apply (in stages from 2 December 2027), deployers of high-risk AI in the EU keep automatic logs under their control at least 6 months, unless other law provides otherwise"
+   ]
+  ],
+  "trap": [
+   [
+    "会話の全文を期限なく残し、ログ自体が個人情報の漏えい源になる",
+    "Keeping full conversations forever, turning the log itself into a leak source"
+   ]
+  ],
+  "doc": [
+   [
+    "ログ設計書（項目、保存期間、閲覧権限、削除方法）",
+    "Log design: fields, retention, access, deletion"
+   ],
+   [
+    "台帳番号とログの保存先の対応表",
+    "Map from registry IDs to log stores"
+   ]
+  ],
+  "cite": [
+   "kit:cust.pre:10",
+   "kit:inv.fields:0",
+   "tf:TS-15",
+   "tf:TG-40"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G9-1",
+  "a": [
+   "属性で分けた結果の差を公開前と稼働後に測り、原因に応じてデータ・条件・使い方を直す。人の権利や処遇を決める場面は、AIに単独で決めさせず人が判断する。",
+   "Measure outcome differences by group before and after release, then fix data, rules or usage by cause. Where rights or treatment are decided, a person decides, not the AI alone."
+  ],
+  "rule": [
+   [
+    "平均の精度ではなく、群ごとの誤り率と通過率を並べて見る",
+    "Compare error and pass rates by group, not average accuracy"
+   ],
+   [
+    "属性の列を消した後も、地域など代わりになる情報の偏りを調べる",
+    "After dropping protected attributes, still check proxies such as location"
+   ],
+   [
+    "人の判断は結果が確定する前に置き、AIの案を覆す権限を持たせる",
+    "Place human judgment before the result is final, with power to overrule the AI"
+   ]
+  ],
+  "trap": [
+   [
+    "承認者を置いただけで安心し、AIの案をそのまま通す状態になる",
+    "Adding an approver and then watching them wave through whatever the AI proposes"
+   ]
+  ],
+  "doc": [
+   [
+    "公平性の評価記録（分けた属性、差、合否、対応）",
+    "Fairness record: groups, gaps, verdict, remedy"
+   ],
+   [
+    "人が介在する点と判断基準の一覧",
+    "List of human checkpoints and decision criteria"
+   ]
+  ],
+  "cite": [
+   "kit:eval.kinds:6",
+   "tf:TG-21",
+   "kit:riskai.uses:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G9-2",
+  "a": [
+   "使う人だけでなく結果を受ける人を洗い出し、不利益と使いにくさを公開前に確かめる。日本の事業者には、障害のある人の申し出に、負担が重すぎない範囲で合理的配慮をする義務がある（雇用は別の法律）。",
+   "List those affected by results, not just users, and check harm and usability before release. Businesses in Japan must provide reasonable accommodation when a person with a disability asks, as long as the burden is not excessive (employment falls under a separate law)."
+  ],
+  "rule": [
+   [
+    "操作する人と影響を受ける人を分けて台帳に書き、弱い立場の人を特定する",
+    "Record operators and affected people separately, and identify vulnerable groups"
+   ],
+   [
+    "読み上げ、文字サイズ、言語を公開の合格条件に入れる",
+    "Make screen reading, text size and language part of the release criteria"
+   ],
+   [
+    "AIだけで完結させず、申し出を受けて人が別の手段を出す窓口を置く",
+    "Offer a contact where a person can provide another route on request"
+   ],
+   [
+    "人権への影響は、影響を受ける集団、具体的な害、人の監督、苦情の仕組みを順に見る。EUの基本権影響評価（公的機関など向け）を下敷きにする",
+    "For human rights, go through groups affected, specific harms, human oversight and complaints, borrowing from the EU fundamental rights impact assessment (aimed at public bodies and similar deployers)"
+   ]
+  ],
+  "trap": [
+   [
+    "社内の担当者だけで試し、障害のある人や高齢の人が公開後に使えないと分かる",
+    "Testing only with in-house staff, then finding after launch that disabled or older people cannot use it"
+   ]
+  ],
+  "doc": [
+   [
+    "影響を受ける人の一覧と、想定する不利益・対策",
+    "Affected groups, expected harms and countermeasures"
+   ],
+   [
+    "アクセシビリティ確認表と代替手段の手順",
+    "Accessibility checklist and alternative-route procedure"
+   ]
+  ],
+  "cite": [
+   "tf:TG-22",
+   "kit:cust.pre:9",
+   "kit:inv.fields:4",
+   "tf:TG-15"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G10-1",
+  "a": [
+   "AIを扱う人を役割で分け、役割ごとの教育と受講記録を残す。EUに関わる提供者と導入者には、2025年2月から取り組む義務がある。AI Omnibusの簡素化後も残るが、特定の水準までは求められない。",
+   "Group people who handle AI by role, train each group and keep records. Providers and deployers with an EU link have had a duty to act since February 2025; it survives the AI Omnibus simplification, though no specific level is required."
+  ],
+  "rule": [
+   [
+    "日本の会社も、EU市場にAIを出すかEU内で使えば対象になる。提供者か導入者かを先に判定する",
+    "A Japanese firm is in scope if it places AI on the EU market or uses it in the EU; first decide whether you are provider or deployer"
+   ],
+   [
+    "対象は利用者、作る人、承認する人に分け、内容と受け直しの時期を変える",
+    "Split users, builders and approvers, with different content and refresh timing"
+   ],
+   [
+    "任せる業務が変わる部署は、操作研修ではなく新しい役割の訓練を組む",
+    "Where tasks shift, train for the new role, not just the tool"
+   ]
+  ],
+  "trap": [
+   [
+    "「水準を求めない」を不要と読み、何を教えたか示せなくなる",
+    "Reading 'no specific level' as 'not required', then having nothing to show"
+   ]
+  ],
+  "doc": [
+   [
+    "役割別の教育計画（対象、内容、時期、担当）",
+    "Training plan by role: audience, content, timing, owner"
+   ],
+   [
+    "受講記録（氏名、日付、教材の版）",
+    "Training log: name, date, material version"
+   ]
+  ],
+  "cite": [
+   "reg:eu-ai-act:duty:1",
+   "reg:eu-ai-omnibus:duty:1",
+   "reg:eu-ai-act:who:0"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G11-1",
+  "a": [
+   "監査では台帳番号を鍵に、台帳・承認記録・ログを突き合わせ、どれかに欠けるものを例外として扱う。行動を記録・監視できない構成には、自律実行を認めない。",
+   "Audit reconciles registry, approvals and logs by registry ID and treats anything missing from one of the three as an exception. A setup whose actions cannot be logged and monitored gets no autonomy."
+  ],
+  "rule": [
+   [
+    "承認の無い稼働、台帳に無いログ、承認範囲を超える操作の3つを抽出する",
+    "Extract unapproved operation, unregistered logs and actions beyond approval"
+   ],
+   [
+    "設定や権限の変更も監査ログに残し、変更の承認と照合する",
+    "Log configuration and permission changes and match them to change approvals"
+   ],
+   [
+    "ログが取れない間は、人が一件ずつ実行する使い方に下げる",
+    "While logging is impossible, step down to a person executing each action"
+   ]
+  ],
+  "trap": [
+   [
+    "台帳と承認書の一致だけを見て、実際の動きを確かめない",
+    "Checking that registry and approvals agree without checking what actually ran"
+   ]
+  ],
+  "doc": [
+   [
+    "三者突合の結果（件数、例外、原因、是正期限）",
+    "Reconciliation result: counts, exceptions, causes, due dates"
+   ],
+   [
+    "ログ取得の可否と、認める自律の段階の一覧",
+    "Logging capability and allowed autonomy per system"
+   ]
+  ],
+  "cite": [
+   "reg:uk-ncsc-agentic-ai:what:2",
+   "reg:uk-ncsc-agentic-ai:duty:3",
+   "kit:inv.fields:0",
+   "lc:controls:21"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G11-2",
+  "a": [
+   "EUでは、高リスクAIの提供者が因果関係を認めたら直ちに、遅くとも知ってから15日以内に市場監視当局へ報告する（第73条。効き始める時期は要確認）。社内の検知記録に、知った日と因果の判定者を組み込んでおく。",
+   "In the EU, the provider of high-risk AI reports to the market surveillance authority as soon as a causal link is established, and no later than 15 days after awareness (Article 73; confirm when it takes practical effect). Build the awareness date and a causality decider into internal detection records."
+  ],
+  "rule": [
+   [
+    "EU向けの高リスクAIか、自社が提供者か導入者かを、事故の前に台帳へ書いておく",
+    "Before any incident, record in the registry whether it is high-risk AI for the EU and whether you are provider or deployer"
+   ],
+   [
+    "広範な違反と3条49号(b)の事案は2日、死亡は10日以内。因果関係は合理的な可能性の段階で動く",
+    "2 days for widespread infringements and Article 3(49)(b) incidents, 10 for deaths; act once a causal link is reasonably likely"
+   ],
+   [
+    "効き始める時期は法務に確かめる。73条は延期の列挙に無いが、高リスクの分類は2027年12月2日から順次適用",
+    "Ask legal when it starts to bite: Article 73 is not on the postponed list, but high-risk classification applies in stages from 2 December 2027"
+   ],
+   [
+    "自社が導入者なら、重大インシデントに気づいたら直ちに、まず提供者へ、次に輸入者か流通者と当局へ知らせる（26条5項）",
+    "If you are the deployer, on identifying a serious incident inform the provider first, at once, then the importer or distributor and the authorities (Art. 26(5))"
+   ]
+  ],
+  "trap": [
+   [
+    "原因を調べ切ってから報告しようとして、期限が過ぎる",
+    "Waiting for a finished root-cause analysis and missing the deadline"
+   ]
+  ],
+  "doc": [
+   [
+    "報告要否の判定表（事案の型、期限、提出者）",
+    "Reportability matrix: incident type, deadline, filer"
+   ],
+   [
+    "インシデント記録（検知・認知・判定・報告の日時）",
+    "Incident log: detection, awareness, decision, report times"
+   ]
+  ],
+  "cite": [
+   "tf:TG-34",
+   "tf:TG-35",
+   "tf:TG-43",
+   "tf:TG-40"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G11-3",
+  "a": [
+   "利用者の外に、遮断の権限を持つ当番を置き、夜間・休日も一人は動けるようにする。止める対象はAgent、API、Token、MCPを別々に手順化し、訓練で確かめる。",
+   "Put an on-call person with cutoff authority outside the users, reachable nights and weekends. Write separate procedures for agent, API, token and MCP, and prove them in drills."
+  ],
+  "rule": [
+   [
+    "当番には上司の了解を待たずに止められる権限を、事前に文書で与える",
+    "Grant the on-call person written authority to stop without waiting for a manager"
+   ],
+   [
+    "エージェントの隔離だけでなく、資格情報の失効と接続の切断まで行う",
+    "Go beyond quarantining the agent: revoke credentials and cut connections"
+   ],
+   [
+    "遮断の後も、トークンは期限まで使えることがある（Entra IDは既定で1時間）。その間の監視の担当も決める",
+    "Tokens may keep working until they expire after a cutoff (Entra ID: 1 hour by default), so also name who watches during that gap"
+   ],
+   [
+    "当番や承認者に連絡が付かない間は、承認の要る操作を既定で拒否にする",
+    "While the on-call person or approver cannot be reached, deny actions that need approval by default"
+   ]
+  ],
+  "trap": [
+   [
+    "停止できる人を平日の管理者だけにし、休日に起きた異常が週明けまで続く",
+    "Leaving cutoff to weekday admins only, so a weekend anomaly runs until Monday"
+   ]
+  ],
+  "doc": [
+   [
+    "遮断手順書（対象ごとの操作、権限、連絡先）",
+    "Cutoff runbook: action, authority and contact per target"
+   ],
+   [
+    "当番表と、遮断訓練の記録（所要時間）",
+    "On-call roster and drill record with time taken"
+   ]
+  ],
+  "cite": [
+   "reg:uk-ncsc-agentic-ai:duty:1",
+   "kit:cust.pre:11",
+   "as:P7-10",
+   "tf:TS-14"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G11-4",
+  "a": [
+   "報告する人と経路は契約で先に決める。法定の報告を優先し、契約の期限をそれより遅くしない。日本で報告対象となる個人データ漏えいは、原則として委託元と委託先の双方に報告義務があるので、まず顧客へ速やかに通知する。",
+   "Fix the reporter and channel in the contract. Statutory reporting comes first, and contract deadlines are never later than it. For reportable personal data breaches in Japan both client and contractor must in principle report, so notify the client promptly first."
+  ],
+  "rule": [
+   [
+    "契約と法令で期限が違うときは、早いほうに合わせて社内の締切を置く",
+    "Where contract and law differ, set the internal deadline to the earlier one"
+   ],
+   [
+    "委託先は、把握した事項を委託元へ速やかに（目安は概ね3～5日以内）通知すれば、自らの報告義務を免除される",
+    "A contractor that promptly tells the client what it knows (roughly within 3 to 5 days) is exempted from its own report"
+   ],
+   [
+    "個人情報保護委員会へは速報（目安は概ね3～5日以内）の後、確報を30日以内、不正目的のおそれがあれば60日以内に出す",
+    "To the privacy commission: a preliminary report (roughly within 3 to 5 days), then the final report within 30 days, or 60 where wrongful intent is suspected"
+   ]
+  ],
+  "trap": [
+   [
+    "原因が固まるまで顧客に伏せ、顧客側の当局報告が間に合わなくなる",
+    "Holding back from the client until causes are clear, so the client misses its own filing"
+   ]
+  ],
+  "doc": [
+   [
+    "顧客ごとの通知条項一覧（期限、窓口、通知項目）",
+    "Notice clauses per client: deadline, contact, contents"
+   ],
+   [
+    "連絡の記録（いつ、誰が、何を伝えたか）",
+    "Notification record: when, who, what"
+   ]
+  ],
+  "cite": [
+   "tf:TG-37",
+   "tf:TG-38",
+   "kit:cust.inc:3"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G12-1",
+  "a": [
+   "再評価を必須にする出来事を先に決め、合格するまで本番を切り替えない。モデル、プロンプト、参照データの変更は、影響の大きさで承認者と回帰テストの範囲を分ける。",
+   "Decide in advance which events force reassessment and do not switch production until it passes. Scale approver and regression scope to the impact of model, prompt or data changes."
+  ],
+  "rule": [
+   [
+    "契機はモデル更新、プロンプト変更、データ変化、事故、規制変更の5つを基本にする",
+    "Use five base triggers: model, prompt, data change, incident, regulation"
+   ],
+   [
+    "切替前に期待品質、不適切な出力や偏り、安全対策、費用の変化を確かめる",
+    "Before switching, check quality, harmful or biased output, security and cost"
+   ],
+   [
+    "提供者の廃止通知の期間を調べ、その内に再評価を終える。緊急の廃止で通知が短くなる例もある",
+    "Learn the vendor's retirement notice period and finish reassessment within it; emergency retirements can shorten the notice"
+   ],
+   [
+    "版を固定できないサービスは、更新の知らせを受けて回帰テストを流し、外れたら使う範囲を絞る",
+    "Where versions cannot be pinned, run the regression tests on each update notice and narrow the use if they fail"
+   ]
+  ],
+  "trap": [
+   [
+    "版を固定せず使い、提供者の更新で挙動が変わったことに後で気づく",
+    "Not pinning versions and discovering a vendor update changed behaviour"
+   ]
+  ],
+  "doc": [
+   [
+    "変更管理の記録（変更内容、再評価の有無、承認者）",
+    "Change record: change, reassessment, approver"
+   ],
+   [
+    "回帰テストのセットと合格基準",
+    "Regression test set and pass criteria"
+   ]
+  ],
+  "cite": [
+   "kit:eval.accept:3",
+   "kit:inv.flow:6",
+   "tf:TG-24",
+   "tf:TG-23"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G12-2",
+  "a": [
+   "廃止は利用停止で終わらせない。代わりの手段を先に用意し、データ、ログ、契約、権限、エージェントの身元を一つずつ処理して、利用者に知らせ、台帳に廃止日を残す。",
+   "Retirement is more than switching off. Line up a fallback, deal with data, logs, contracts, access and agent identities one by one, tell users and record the date in the registry."
+  ],
+  "rule": [
+   [
+    "データとログは残す義務のあるものと消すものに分け、個人データは復元できない手段で消す",
+    "Separate data and logs you must keep from those to delete, and erase personal data unrecoverably"
+   ],
+   [
+    "委託先に消させた場合は、証明書などで確認する",
+    "If a contractor deletes, confirm it with a certificate or similar"
+   ],
+   [
+    "資格情報の失効に加え、エージェントの身元を消し、連携先の権限も残さない",
+    "Besides revoking credentials, delete the agent identity and downstream permissions"
+   ],
+   [
+    "提供者都合の廃止は通知が短い場合があるため、代替の候補を平時に試す",
+    "Vendor retirements can come at short notice, so test alternatives in advance"
+   ]
+  ],
+  "trap": [
+   [
+    "画面を閉じただけで、APIキーと定期実行と課金が残る",
+    "Closing the screen while API keys, scheduled jobs and billing remain"
+   ]
+  ],
+  "doc": [
+   [
+    "廃止チェック表（代替、データ、ログ、契約、権限）",
+    "Retirement checklist: fallback, data, logs, contract, access"
+   ],
+   [
+    "削除の証明書と台帳の廃止記録",
+    "Deletion certificate and registry retirement entry"
+   ]
+  ],
+  "cite": [
+   "kit:inv.flow:7",
+   "tf:TG-33",
+   "as:P4-12",
+   "tf:TG-23"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G13-1",
+  "a": [
+   "目的、対象、使い道を社内規程で先に決め、従業員に示してから始める。EUで使うなら、職場の感情推定は原則禁止で、雇用の高リスクAIには事前の通知が必要になる。",
+   "Set purpose, scope and use in internal rules and show staff before starting. In the EU, emotion inference at work is banned in principle and high-risk employment AI will require prior notice."
+  ],
+  "rule": [
+   [
+    "監視は、目的の明示、責任者と権限、運用ルール、守られたかの点検の4点を先に決める（安全管理の監視に関する個人情報保護委員会Q&Aの留意点）",
+    "For monitoring, settle four points first: disclosed purpose, owner and authority, operating rules, compliance checks (points the PPC Q&A suggests for security monitoring)"
+   ],
+   [
+    "EUの雇用の高リスク規則は2027年12月2日から。雇用主は労働者代表と対象者へ利用前に知らせる",
+    "EU high-risk rules for employment start 2 December 2027: employers inform worker representatives and affected staff before use"
+   ],
+   [
+    "EUの職場の感情推定は、医療・安全目的を除き2025年2月から禁止",
+    "Emotion inference in EU workplaces is banned since February 2025 except medical or safety use"
+   ]
+  ],
+  "trap": [
+   [
+    "情報漏えい対策で集めた記録を、黙って人事評価にも使う",
+    "Quietly reusing security monitoring logs for performance appraisal"
+   ]
+  ],
+  "doc": [
+   [
+    "モニタリング規程（目的、項目、閲覧権限、保存期間）",
+    "Monitoring rules: purpose, items, access, retention"
+   ],
+   [
+    "従業員への説明資料と周知の記録",
+    "Staff explanation and record of notice"
+   ]
+  ],
+  "cite": [
+   "tf:TG-27",
+   "tf:TG-29",
+   "ind:hr:EU AI規則（規則(EU) 2024/:1",
+   "ind:hr:EU AI規則（規則(EU) 2024/:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G13-2",
+  "a": [
+   "職種ではなく作業の単位で、減る仕事、増える仕事、残る仕事を見積もる。影響を受ける人ごとに配置と教育の案を出し、経営の判断として人事・労務と決める。",
+   "Estimate per task, not per job title, what shrinks, grows and stays. Propose placement and training for each affected group and decide it as management with HR and labour relations."
+  ],
+  "rule": [
+   [
+    "導入の審査に、影響を受ける従業員の範囲と作業時間の変化を入れる",
+    "Include affected staff and changes in working time in the deployment review"
+   ],
+   [
+    "配置や教育訓練で性別を理由に差を付けることは均等法第6条が禁じる。対象選びの男女差を確かめる",
+    "Article 6 of Japan's Equal Employment Opportunity Act bans sex discrimination in assignment and training; check your selections for gaps"
+   ],
+   [
+    "労働条件に及ぶ変更は、公表の前に労務部門と手順と協議の要否を決める",
+    "If working conditions change, agree process and consultation before announcing"
+   ],
+   [
+    "作業時間を個人ごとに測るなら、労働組合等への事前の通知と協議、従業者への周知も行う（個人情報保護委員会のQ&Aは望ましいとする）",
+    "If you measure working time per person, also notify and consult unions in advance and inform staff (the PPC Q&A calls this desirable)"
+   ]
+  ],
+  "trap": [
+   [
+    "削減時間だけを成果に掲げ、空いた人の行き先が決まらず現場が使わない",
+    "Touting hours saved with no plan for the people, so staff resist using it"
+   ]
+  ],
+  "doc": [
+   [
+    "業務影響の一覧（作業、増減、対象者数）",
+    "Task impact list: task, change, headcount"
+   ],
+   [
+    "配置・教育計画（対象、時期、選定基準）",
+    "Redeployment and training plan: who, when, criteria"
+   ]
+  ],
+  "cite": [
+   "kit:inv.fields:4",
+   "ind:hr:男女雇用機会均等法（昭和47年法律第11:0",
+   "tf:TG-28"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G14-1",
+  "a": [
+   "どの業務がどの事業者に頼っているかを台帳で数え、止まると困る業務から代わりの手段を持つ。移行しやすい作りを調達の条件に入れる。",
+   "Count in the registry which processes rely on which vendor, and give critical ones a fallback first. Make ease of migration a procurement requirement."
+  ],
+  "rule": [
+   [
+    "依存度は、同じモデル・クラウドに載る重要業務の数と、停止で止まる範囲で見る",
+    "Gauge dependency by critical processes on one model or cloud and what stops with it"
+   ],
+   [
+    "設計時に、モデルや基盤を差し替えられるかをベンダーに示させる",
+    "At design time, have the vendor show the model or platform can be swapped"
+   ],
+   [
+    "重要業務は、代替モデルか人手の手順を一度実際に動かして確かめる",
+    "For critical work, actually run the alternative model or manual procedure once"
+   ],
+   [
+    "EUのデータ法では、クラウド等の乗り換え料金が2027年1月12日から全廃される。対象の契約かを確かめる",
+    "Under the EU Data Act, switching charges for cloud and similar services end on 12 January 2027; check whether your contract is covered"
+   ]
+  ],
+  "trap": [
+   [
+    "代替先の名前を書くだけで試さず、切替時にプロンプトや評価が通らない",
+    "Naming a fallback without testing it, then failing evaluation at switchover"
+   ]
+  ],
+  "doc": [
+   [
+    "依存先一覧（事業者、対象業務、代替手段）",
+    "Dependency list: vendor, processes, fallback"
+   ],
+   [
+    "切替試験の結果と移行手順",
+    "Switchover test result and migration procedure"
+   ]
+  ],
+  "cite": [
+   "tf:TG-25",
+   "kit:cust.run:4",
+   "ind:fin:主要行等向けの総合的な監督指針（Ⅲ-3-:1",
+   "tf:TG-26"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G15-1",
+  "a": [
+   "社外に出る、人の処遇や金銭が動く、取り消せない出力は、確定の前に担当者が確かめる。誰が何を見て判断したかを残し、確認が形だけになっていないかも測る。",
+   "Outputs that leave the company, affect people or money, or cannot be undone are checked by an owner before release. Record who saw what and measure whether the check is real."
+  ],
+  "rule": [
+   [
+    "確認点は業務の重さで絞り、点ごとに見る項目と差し戻しの条件を決める",
+    "Limit checkpoints by business weight, each with items to check and rejection criteria"
+   ],
+   [
+    "確認者には止める権限と根拠の資料を渡し、責任者は氏名で決める",
+    "Give reviewers power to stop and the source material, and name the accountable person"
+   ],
+   [
+    "人の修正・拒否の割合と確認時間を定期に見て、低い・短いときは形だけの確認を疑って調べる",
+    "Review override rates and review time regularly; if they are low or short, suspect rubber-stamping and look into it"
+   ]
+  ],
+  "trap": [
+   [
+    "全件を目視にして件数に負け、読まずに承認する流れになる",
+    "Checking everything by eye until volume wins and approvals go unread"
+   ]
+  ],
+  "doc": [
+   [
+    "確認点の一覧（確認項目、担当、差し戻し条件）",
+    "Checkpoint list: items, owner, rejection criteria"
+   ],
+   [
+    "確認の記録（対象、確認者、日時、修正内容）",
+    "Review record: item, reviewer, time, corrections"
+   ]
+  ],
+  "cite": [
+   "tf:TG-21",
+   "as:P7-12",
+   "as:P7-09",
+   "kit:inv.fields:17"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G15-2",
+  "a": [
+   "合格基準と承認者を作る前に決め、影響の大きい用途ほど評価を深く独立させる。現行のやり方より悪化せず、重大な失敗が無いことをリリースの条件にする。",
+   "Fix pass criteria and approver before building, with deeper and more independent evaluation for higher impact. Release only if no worse than today and free of serious failures."
+  ],
+  "rule": [
+   [
+    "仕様どおりかの検証と、業務で役に立つかの確認を分けて合否を出す",
+    "Judge separately whether it meets the spec and whether it works for the business"
+   ],
+   [
+    "権利や安全に響く失敗は許容ゼロ、軽い失敗は率の上限で判定する",
+    "Zero tolerance for failures touching rights or safety; rate limits for minor ones"
+   ],
+   [
+    "大きなモデル更新の後は、提供前に同じ基準で通し直す",
+    "After a major model update, run the same gate again before release"
+   ]
+  ],
+  "trap": [
+   [
+    "試作の出来を見てから基準を決め、何でも合格になる",
+    "Setting criteria after seeing the prototype, so everything passes"
+   ]
+  ],
+  "doc": [
+   [
+    "評価計画（評価データ、指標、合格基準、評価者）",
+    "Evaluation plan: data, metrics, criteria, evaluator"
+   ],
+   [
+    "リリース判定記録（結果、例外、承認者の署名）",
+    "Release decision: results, exceptions, signature"
+   ]
+  ],
+  "cite": [
+   "kit:eval.accept:0",
+   "kit:eval.accept:1",
+   "kit:eval.accept:2",
+   "tf:TG-24"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G16-1",
+  "a": [
+   "区別する。顧客テナントは持ち主も事故の相手も違うので、接続ごとに許可・資格情報・ログを分け、自社の権限設定を流用しない。",
+   "Yes. A client tenant has a different owner and different people harmed, so separate permission, credentials and logs per connection and never reuse your internal settings."
+  ],
+  "rule": [
+   [
+    "接続の権限は顧客ごとに分け、必要最小限にして期限を付ける。MicrosoftのGDAPは期限付きの権限の一例",
+    "Separate access per client, keep it minimal and time-bound; Microsoft GDAP is one example of time-bound access"
+   ],
+   [
+    "受け取ったトークンを下流へ素通しせず、誰の操作かがログに残る形にする",
+    "Never pass tokens through downstream; keep logs showing who really acted"
+   ],
+   [
+    "テナントをまたぐ接続が既定で成立しないかを製品ごとに確かめる",
+    "Check per product whether cross-tenant connections work by default"
+   ]
+  ],
+  "trap": [
+   [
+    "自社で許可したコネクタのまま顧客につなぎ、データが境界を越える",
+    "Pointing internally approved connectors at a client and letting data cross the boundary"
+   ]
+  ],
+  "doc": [
+   [
+    "接続台帳（自社／顧客の別、身元、権限、期限）",
+    "Connection register: own or client, identity, scope, expiry"
+   ],
+   [
+    "顧客接続の追加の統制基準",
+    "Extra control standard for client connections"
+   ]
+  ],
+  "cite": [
+   "tf:TG-30",
+   "as:P4-09",
+   "lc:risks:8"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G16-2",
+  "a": [
+   "顧客の明示の許可を接続の必須条件にする。形は契約、覚書、合意書などの書面（電子契約を含む）に限り、対象・権限・期限・許可者が分かるものだけ認める。口頭やチャットの了承では接続しない。",
+   "Make explicit client permission a precondition. Accept only written forms such as contracts or MOUs (electronic contracts included) showing scope, rights, term and authoriser; no verbal or chat consent."
+  ],
+  "rule": [
+   [
+    "書面の題名より、対象テナント、権限、期限、撤回の方法が読めるかで判定する",
+    "Judge by whether tenant, rights, term and withdrawal are clear, not by the title"
+   ],
+   [
+    "個人情報保護委員会が書式を問わないとするのは個人データの委託の合意。接続の許可は別に書面で取る",
+    "The PPC's view that any form will do covers agreements entrusting personal data; get permission to connect separately in writing"
+   ],
+   [
+    "製品側でも顧客の管理者に許可させる。GDAPは期限付きで最長2年の例",
+    "Also have the client admin grant it in the product; GDAP, max 2 years, is an example"
+   ]
+  ],
+  "trap": [
+   [
+    "担当者の厚意で管理者IDを借り、権限のある人の許可が残らない",
+    "Borrowing an admin ID from a friendly contact, with no authorised permission on record"
+   ]
+  ],
+  "doc": [
+   [
+    "接続許可書（対象、権限、期限、許可者、撤回方法）",
+    "Access authorisation: scope, rights, term, signer, withdrawal"
+   ],
+   [
+    "個人データの委託・第三者提供の整理",
+    "Classification of personal data entrustment or provision"
+   ]
+  ],
+  "cite": [
+   "tf:TG-30",
+   "tf:TG-31",
+   "reg:jp-meti-contract-checklist:duty:2"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G16-3",
+  "a": [
+   "そうする。読み取りは対象を一つずつ挙げた範囲に限り、書き込みは原則禁止にする。例外は契約に操作・対象・期間が書かれ、実行前に人が承認する場合だけにする。",
+   "Yes. Read only an enumerated scope and prohibit writes by default. Exceptions need the action, target and period in the contract plus human approval before execution."
+  ],
+  "rule": [
+   [
+    "最初は低リスクの読み取りだけで接続し、追加の権限は契約の範囲内で、必要になった時に求める",
+    "Start with low-risk read only and request more scope, within the contract, when actually needed"
+   ],
+   [
+    "「全サイト」「全メールボックス」のような広い指定は受けない",
+    "Refuse broad scopes such as all sites or all mailboxes"
+   ],
+   [
+    "書き込みの例外には終了日を付け、終わったら権限を外して確かめる",
+    "Give write exceptions an end date, then remove the rights and verify"
+   ]
+  ],
+  "trap": [
+   [
+    "作業が楽だからと管理者権限で入り、読むだけの案件で書き込める状態が残る",
+    "Using admin rights for convenience, leaving write access on a read-only engagement"
+   ]
+  ],
+  "doc": [
+   [
+    "読み取り対象の限定一覧",
+    "Enumerated list of readable resources"
+   ],
+   [
+    "書き込み例外の記録（契約条項、承認者、終了日）",
+    "Write exception record: clause, approver, end date"
+   ]
+  ],
+  "cite": [
+   "as:P4-10",
+   "reg:int-careful-agentic-ai:duty:1",
+   "tf:TG-30"
+  ],
+  "judge": true
+ },
+ {
+  "id": "G16-4",
+  "a": [
+   "保管場所、保管期間、削除の時期と方法、案件ごとの分け方を、受け取る前に書面で合意する。複数の顧客のデータは混ぜず、終了後は消した証明を出す。",
+   "Agree storage location, retention, deletion timing and method, and project separation in writing before receiving data. Never mix clients' data and certify deletion afterwards."
+  ],
+  "rule": [
+   [
+    "保存先と権限は顧客ごとに分け、共通の索引や記憶にも混ぜない。機密度が高ければ索引を物理的に分ける",
+    "Separate stores and access per client, including shared indexes and memory; use physically separate indexes for highly sensitive data"
+   ],
+   [
+    "終了時は個人データを復元できない手段で消し、再委託先の分も証明書などを集めて顧客に示す",
+    "At the end, erase personal data unrecoverably and collect certificates or similar from subcontractors to show the client"
+   ],
+   [
+    "置き場のクラウドが個人データを扱わない契約とアクセス制御なら委託に当たらない。その整理と自社の安全管理を顧客に示す",
+    "Cloud storage is not entrustment if the provider is kept from the personal data by contract and access control; show the client that analysis and your own security measures"
+   ],
+   [
+    "顧客をまたいだ個人データの本人ごとの突合はしない。合わせて統計を作るのは、委託元の指示がある場合に限る",
+    "Never match personal data person by person across clients; combine it for statistics only on the clients' instructions"
+   ]
+  ],
+  "trap": [
+   [
+    "知見の再利用のつもりで別の顧客の案件に資料を回し、委託の範囲を超える",
+    "Reusing one client's material for another as know-how, exceeding the entrustment"
+   ]
+  ],
+  "doc": [
+   [
+    "データ取扱合意書（場所、期間、削除、隔離、再委託）",
+    "Data handling agreement: location, term, deletion, separation"
+   ],
+   [
+    "削除証明書（対象、方法、日付）",
+    "Deletion certificate: data, method, date"
+   ]
+  ],
+  "cite": [
+   "tf:TG-32",
+   "tf:TG-33",
+   "tf:TG-39",
+   "tf:TS-03"
+  ],
+  "judge": true
+ }
+]

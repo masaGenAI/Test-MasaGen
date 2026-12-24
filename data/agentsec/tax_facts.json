@@ -1,0 +1,702 @@
+[
+ {
+  "id": "TS-01",
+  "ja": "OWASPは、保存した埋め込み（ベクトル）から元の文章が復元されうるとし、ベクトルDBのバックアップ、第三者サービスへ渡した埋め込み、クラウド保管の設定ミスで露出した埋め込みは、元の文書の漏えいと同等に扱うべきだとする。",
+  "en": "OWASP says stored embeddings can be inverted to recover source text, so vector-database backups, embeddings sent to third-party services and embeddings exposed through misconfigured cloud storage should be treated as equivalent to a leak of the underlying documents.",
+  "quote": "vector-database backups, embeddings shipped to third-party services, and embeddings exposed through misconfigured cloud storage should be treated as equivalent to a leak of the underlying documents.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM09",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-02",
+  "ja": "OWASPは埋め込みの保管の対策として、元文書を削除したら決めた期間内に埋め込みも消し、消えたことを突合監査で確かめる、ベクトルDBのバックアップは元文書と同じ機微度で扱う、保存時はアプリ層とは別に管理する鍵で暗号化する、を挙げる。",
+  "en": "OWASP's storage controls: delete embeddings within a bounded time after the source document is deleted and verify with reconciliation audits, treat vector-database backups at the same sensitivity as source documents, and encrypt at rest with keys managed separately from the application layer.",
+  "quote": "Delete embeddings within a bounded time when the source document is deleted, and verify with reconciliation audits. Treat vector-database backups at the same sensitivity tier as source documents. Encrypt embeddings at rest with keys managed separately from the application layer.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM09",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-03",
+  "ja": "OWASPは、テナントの絞り込みは検索後のフィルタではなく索引への問い合わせの中で行い、サーバー側で検証すべきだとする（クライアントが送る範囲指定は統制にならない）。機微度の高い用途ではテナントや信頼区分ごとに索引を物理的に分け、アクセス制御はチャンク単位でかける。",
+  "en": "OWASP: enforce tenant scoping inside the index query and validate it server-side, not as a post-retrieval filter; a client-supplied scope is not a control. For high-sensitivity workloads use physically separated indexes per tenant or trust zone, and apply access control per chunk.",
+  "quote": "Enforce tenant scoping inside the index query, not as a post-retrieval filter, and validate it server-side. A client-supplied scope is a suggestion, not a control. Authenticate embedding and similarity-search endpoints as first-class APIs with per-tenant rate limits. For high-sensitivity workloads, use physically separated indexes per tenant or trust zone. Apply access control at the chunk level",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM09",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-04",
+  "ja": "OWASPのRAGチートシートは、取り込み後に権限が変わりうるので検索時にも権限を確かめる、各チャンクに分類・所有者・許可ロール・許可テナントを持たせる、検索のたびに誰（利用者かエージェント）がどの権限情報のチャンクを引いたかを記録する、を勧める。",
+  "en": "OWASP's RAG cheat sheet recommends checking access at retrieval time as well as at ingestion, because permissions may have changed; storing classification, owner, permitted roles and permitted tenants with every chunk; and logging every retrieval with the user or agent identity and the chunks' access metadata.",
+  "quote": "Enforce access control checks at retrieval time, not just at ingestion time. Permissions may have changed since the document was ingested.",
+  "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/RAG_Security_Cheat_Sheet.md",
+  "src": "OWASP Cheat Sheet Series, RAG Security Cheat Sheet",
+  "date": "不明（2026-12-24確認）",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-05",
+  "ja": "OWASPは取り込み時の対策として、埋め込む前にゼロ幅文字・白地に白の文字・見た目の紛らわしいUnicode文字を取り除く、埋め込みごとに出所・取込時刻・信頼区分・パイプラインの版を記録して汚染された一群を無効にできるようにする、機微な索引に入れる外部由来の内容は人が確認する、を挙げる。",
+  "en": "OWASP's ingestion controls: before embedding, strip zero-width characters, white-on-white text and Unicode homoglyphs; record source, ingestion time, trust tier and pipeline version for every embedding so compromised batches can be invalidated; and human-review external content bound for sensitive indexes.",
+  "quote": "Normalize content before embedding: strip zero-width characters, white-on-white text, and Unicode homoglyphs at extraction. Track provenance for every embedding (source, ingestion time, trust tier, pipeline version) so compromised batches can be invalidated and audited. Apply human review to externally sourced content destined for sensitive indexes.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM09",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-06",
+  "ja": "OWASPは、モデルへの署名（例：OpenSSF Model Signing）が証明するのは完全性と出所で、安全性ではないとし、不変の参照、来歴ポリシー、リリースの関門、挙動の評価と組み合わせるよう勧める。署名もハッシュの固定も無いと差し替えられうる。`latest` のような可変の参照で取り込む自動処理では特に危ない。",
+  "en": "OWASP: model signing (e.g. OpenSSF Model Signing) proves integrity and origin, not safety; combine it with immutable artifact references, provenance policy, release gates and behavioral evaluation. Artifacts neither signed nor hash-pinned can be swapped, especially when pipelines resolve a mutable reference such as a `latest` tag.",
+  "quote": "Signing proves integrity and origin, not safety (a validly signed model from a compromised or trusted-but-malicious supplier can still be backdoored), so combine it with immutable artifact references, provenance policy, policy-based release gates",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM04_SupplyChain.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM04",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-07",
+  "ja": "G7サイバーセキュリティ作業部会の「SBOM for AI」最小要素は、通常のSBOMの最小要素に足すAI向けの項目を示す任意の指針（義務でも標準でもない）。項目には、モデルの版・ハッシュ値とそのアルゴリズム・作成者・ライセンス、データセットの出所・ハッシュ・機微度などがある。",
+  "en": "The G7 Cybersecurity Working Group's SBOM for AI minimum elements are voluntary guidance (not mandatory, not a standard) that adds AI items to the general SBOM minimum elements, including model version, hash value and algorithm, producer and license, and dataset provenance, hash and sensitivity.",
+  "quote": "The minimum elements in an SBOM for AI are in addition to the general SBOM minimum elements.",
+  "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/SBOM-for-AI_minimum-elements.pdf?__blob=publicationFile&v=4",
+  "src": "G7 Cybersecurity Working Group, Software Bill of Materials (SBOM) for AI - Minimum Elements",
+  "date": "2026-05-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-08",
+  "ja": "英NCSCのブログは、シャドーAIが完全に無くなる見込みは低いので、無くせると考えずリスクを減らすことを目標にすべきだとする。組織には、率直に話せる前向きなセキュリティ文化をつくることと、AIを安全に業務へ組み込むことを勧め、使う理由を理解している組織ほど安全な代替手段を用意しやすいとする。",
+  "en": "An NCSC blog says shadow AI is unlikely to disappear completely, so aim to reduce risk rather than assume it can be eliminated. Organisations should adopt a positive, open security culture and integrate AI securely; those that understand why staff use shadow AI are better placed to provide secure alternatives.",
+  "quote": "The use of shadow AI is unlikely to disappear completely. As with shadow IT more broadly, the goal should be to reduce risk rather than assume it can be eliminated. To do this, organisations should: adopt a positive cyber security culture.",
+  "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-AI",
+  "src": "英NCSCブログ The hidden risks of shadow AI",
+  "date": "2026-09-07",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-09",
+  "ja": "Microsoftの手順では、Defender for Cloud Apps のアプリカタログを「生成AI」の分類で絞って使われているAIアプリを洗い出し、リスクスコアと利用状況を見て、組織の方針に沿って承認・非承認のタグを付ける。遮断する前の、発見と監視の段階にあたる。",
+  "en": "In Microsoft's guide, filter the Defender for Cloud Apps catalog by the Generative AI category to identify AI apps in use, review risk scores and usage, then tag apps Sanctioned or Unsanctioned under your policy. This is the discovery and monitoring step, before any blocking.",
+  "quote": "Filter the Cloud app catalog by App category > Generative AI to identify AI apps in use. Review the risk score and usage details for each discovered AI app. Tag apps as Sanctioned or Unsanctioned based on your organization's policy.",
+  "url": "https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step1",
+  "src": "Microsoft Learn, Prevent data leak to shadow AI - Step 1: Discover AI apps",
+  "date": "2026-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-10",
+  "ja": "Microsoftの手順のうち、承認済みのAIアプリに機密データが流れるのを防ぐ段階では、管理対象の端末でEndpoint DLPを使い、機密情報の種類や秘密度ラベルを条件に、AIサイトへの貼り付けやアップロードを止める。まずシミュレーションモードで利用者への影響を確かめ、誤検知を見て条件を調整する。",
+  "en": "In Microsoft's step for sensitive data going to sanctioned AI apps, Endpoint DLP on managed devices blocks paste and upload to AI sites based on sensitive information types or sensitivity labels. Run it in simulation mode first to see the impact on users, then review false positives and tune the conditions.",
+  "quote": "Create a DLP policy with Devices as the location. Set conditions to detect content containing sensitive information types or sensitivity labels. Set actions to block paste to browser, upload to cloud services, or copy to clipboard for AI application websites. Run in simulation mode first to understand the impact on users.",
+  "url": "https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step3",
+  "src": "Microsoft Learn, Prevent data leak to shadow AI - Step 3: Block sensitive data going to sanctioned AI apps",
+  "date": "2026-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-11",
+  "ja": "OWASPは、退職者に紐づく非人間ID（サービスアカウントなど）をすべて見直し、不要なら廃止、必要なら別の従業員へ所有者を移して本人が触れた資格情報を入れ替えるよう勧める。さらに、使用中か・必要か・有効な所有者がいるかを定期的に再認定し、すべてのIDに所有者を割り当てる。",
+  "en": "OWASP: review all non-human identities (such as service accounts) tied to departing employees, decommission those not needed, and for the rest transfer ownership and rotate credentials the person had access to. Periodically recertify that each is in use, needed and has a valid owner, and assign every one an owner.",
+  "quote": "Periodically recertify NHIs to confirm they are still in use, actively needed, and have valid owners. Decommission any identities found to no longer be needed, and ensure all NHIs have assigned owners.",
+  "url": "https://owasp.org/www-project-non-human-identities-top-10/2025/1-improper-offboarding/",
+  "src": "OWASP Non-Human Identities Top 10 2025, NHI1 Improper Offboarding",
+  "date": "2025版",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-12",
+  "ja": "OWASPの秘密情報管理チートシートは、固定の資格情報や鍵の入れ替え頻度を、一律の暦ではなく権限の強さ・露出の範囲・提供元のリース方針・運用リスクに合わせるべきだとし、侵害が疑われたら直ちに自動の入れ替えを起こさなければならないとする。接続先が対応していれば、処理のセッションごとに短命の動的シークレットを発行する。",
+  "en": "OWASP's secrets cheat sheet: rotation of static credentials and keys should follow privilege, exposure, provider lease policy and operational risk, not an arbitrary calendar, and must be triggered automatically and immediately on suspected compromise. Where supported, issue short-lived dynamic secrets per workload session.",
+  "quote": "Rotation frequency should align with credential privilege, exposure surface, provider lease policies, and operational risk rather than an arbitrary calendar schedule. Automated rotation must be triggered immediately upon suspected compromise.",
+  "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Secrets_Management_Cheat_Sheet.md",
+  "src": "OWASP Cheat Sheet Series, Secrets Management Cheat Sheet",
+  "date": "不明（2026-12-24確認）",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-13",
+  "ja": "Microsoft Entra Agent ID の既定の非活動ポリシー（プレビュー。管理者が有効にして使う）は、エージェントのIDが使われないまま60日たつと所有者とスポンサーに通知し、90日で無効化、455日で削除する。日数は変えられないが、対象から外すIDは選べる。",
+  "en": "Entra Agent ID's default inactivity policy (preview; an admin must enable it) notifies owners and sponsors after 60 days of inactivity, disables the agent identity at 90 days and deletes it at 455 days. The timeframes cannot be changed, but specific identities can be excluded.",
+  "quote": "The actions and timeframes are not customizable for default policy users. Days inactive Action 60 days Notify the agent identity's sponsors and owners 90 days Disable the agent identity 455 days Delete the agent identity",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-default-inactivity-policy",
+  "src": "Microsoft Learn, Microsoft Entra Agent ID default inactivity policy (preview)",
+  "date": "2026-10-28",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-14",
+  "ja": "Microsoftは、Entra ID が発行するアクセストークンは既定で1時間有効で、それより早く失効させたい場合はリスクになりうると説明する。利用者を無効化しても、アクセストークンを使うアプリでは期限が切れるまで使える。対応アプリなら継続的アクセス評価（CAE）で取り消せる。",
+  "en": "Microsoft: Entra ID access tokens last 1 hour by default, which may be a risk if they must be revoked sooner. After a user is disabled, apps using access tokens lose access only when the token expires; continuous access evaluation (CAE) lets admins revoke tokens for CAE-capable apps.",
+  "quote": "By default, access tokens issued by Microsoft Entra ID last for 1 hour.",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access",
+  "src": "Microsoft Learn, Revoke user access in Microsoft Entra ID",
+  "date": "2026-06-19",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-15",
+  "ja": "EU AI法26条6項は、高リスクAIシステムの導入者に、自らの管理下にある自動生成ログを、そのシステムの意図された目的に見合う期間、少なくとも6か月は保存することを義務づける。EU法や国内法（特に個人データ保護）に別の定めがある場合を除く。いつから適用されるかは別の条文による。",
+  "en": "EU AI Act Art. 26(6): deployers of high-risk AI systems shall keep automatically generated logs under their control for a period appropriate to the intended purpose, at least six months, unless Union or national law (in particular on personal data) provides otherwise. The application date is set elsewhere in the Act.",
+  "quote": "Deployers of high-risk AI systems shall keep the logs automatically generated by that high-risk AI system to the extent such logs are under their control, for a period appropriate to the intended purpose of the high-risk AI system, of at least six months, unless provided otherwise in applicable Union or national law, in particular in Union law on the protection of personal data.",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+  "src": "EU AI Act Article 26(6)（European Commission AI Act Service Desk、統合版）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-16",
+  "ja": "保持期間中は消せないログ保存先の例。Azure Blob の書き換え不可（WORM）保存では、時間ベースの保持ポリシーをロックすると、ポリシーは削除できず、期間は延長できても短縮できない。ロック前は短縮も削除もでき、Microsoftは短期の試験以外でロックせずに使うことを勧めていない。",
+  "en": "An example of a log store that cannot be erased during retention: in Azure Blob WORM storage, a locked time-based retention policy cannot be deleted, and its period can be extended but not shortened. An unlocked policy can be shortened or deleted, and Microsoft doesn't recommend it for anything but short-term testing.",
+  "quote": "You can't delete a locked time-based retention policy. You can extend the retention period, but you can't decrease it.",
+  "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview",
+  "src": "Microsoft Learn, Immutable storage for Azure Blob Storage",
+  "date": "2026-08-25",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-17",
+  "ja": "OWASPは、エージェントの実行すべてに、手順数・再帰の深さ・時間・実行ごとの費用の上限を強制し、状態のハッシュで再帰ループを検出するよう勧める。予算の上限も、通知のしきい値ではなく、超えたら推論を止める強制の仕組みでなければならないとする。",
+  "en": "OWASP: enforce step, recursion depth, time and per-run cost limits on all agent executions and use state hashing to detect recursive loops. Spending caps must halt inference when exceeded rather than act as alerting thresholds.",
+  "quote": "Enforce step limits, recursion depth limits, time limits, and per-run cost ceilings on all agent executions. Use state hashing to detect recursive loops.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM06_UnboundedConsumption.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM06",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-18",
+  "ja": "OWASPは、モデルAPIに細工した問い合わせを送って出力を集め、モデルの一部を複製したり同等の機能のモデルを作ったりする攻撃を挙げ、ロジットや対数確率を返すと抽出が大きく速まるとする（Carlini他2024を引用）。消費全般の対策として、回数に加え、毎分・毎日のトークン量とリクエストごとの推定費用にも上限を置くよう勧める。",
+  "en": "OWASP: attackers query a model API to collect enough outputs to replicate part of a model or build a functional equivalent, and exposing logits and log-probabilities significantly accelerates this (citing Carlini et al., 2024). For consumption generally, also cap tokens per minute and day and estimated cost per request, not just request counts.",
+  "quote": "Attackers query the model API with crafted inputs to collect sufficient outputs to replicate a partial model or fine-tune a functional equivalent. Exposure of logits and log-probabilities significantly accelerates extraction (Carlini et al., 2024).",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM06_UnboundedConsumption.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM06",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-19",
+  "ja": "OWASPは、問い合わせを重ねて個人を再特定する攻撃があるため、εを固定した差分プライバシーは必要だが十分ではなく、回数制限・問い合わせパターンの検知・利用者ごとの予算が要るとする。重みを公開したモデルでは回数制限に頼れず、抽出・メンバーシップ推論・反転がオフラインで無制限に行われる。",
+  "en": "OWASP: iterative queries can re-identify individuals, so fixed-epsilon differential privacy is necessary but not sufficient without rate limiting, query-pattern detection and per-user budgets. Open-weights models cannot rely on rate limits: extraction, membership inference and inversion run offline at unbounded rates.",
+  "quote": "so fixed-epsilon DP is necessary but not sufficient without rate-limiting, query-pattern detection, and per-user budgets.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM02_SensitiveInformationDisclosure.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM02",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-20",
+  "ja": "日本AISIの手法ガイドは、リリース・運用開始前に包括的に行う場合のレッドチーミングの一般的な流れを3工程15ステップで示す。実施計画の策定と準備、攻撃計画・実施（リスクシナリオと攻撃シナリオの作成、実施、記録、後処理）、結果のとりまとめと改善計画で、改善後の進捗確認と必要に応じた再実施まで含む。",
+  "en": "Japan AISI's guide sets out a general flow for comprehensive red teaming before release, in three phases and 15 steps: planning and preparation; attack planning and execution (risk and attack scenarios, execution, records, clean-up); and reporting and improvement, including follow-up and repeat testing as needed.",
+  "quote": "(STEP15) 改善後のフォローアップとして改善状況の進捗を確認し、必要に応じて再度レッドチーミングを実施する",
+  "url": "https://aisi.go.jp/assets/pdf/J1_ai_safety_RT_v1.10_ja.pdf",
+  "src": "日本AISI「AIセーフティに関するレッドチーミング手法ガイド」第1.10版（3工程・STEP1〜15）",
+  "date": "2025-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-21",
+  "ja": "英国政府のAIサイバーセキュリティ行動規範（任意）は、規範の中の要求事項（shall）として、開発者とシステム運用者に、明確で利用しやすい脆弱性開示ポリシーを実装して公表すること、AIシステムのインシデント管理計画と復旧計画を作成・試験・維持することを挙げる。",
+  "en": "The UK government's voluntary Code sets as requirements of the Code (\"shall\") that developers and system operators implement and publish a clear and accessible vulnerability disclosure policy, and create, test and maintain an AI system incident management plan and recovery plan.",
+  "quote": "6.4 Developers and System Operators shall implement and publish a clear and accessible vulnerability disclosure policy. 6.5 Developers and System Operators shall create, test and maintain an AI system incident management plan and an AI system recovery plan.",
+  "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice/code-of-practice-for-the-cyber-security-of-ai",
+  "src": "UK DSIT, Code of Practice for the Cyber Security of AI",
+  "date": "2025-01-31",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-22",
+  "ja": "CERT/CCのブログは、AIの報告では「これはAIの脆弱性か」より「この望ましくない挙動に対して何か（調整と開示）をする必要があるか」を問うほうが重要だとする。失敗の型には、影響を受ける製品や供給元を特定できないこと、供給元が「脆弱性の定義に当たらない」と主張することを挙げる。",
+  "en": "A CERT/CC blog says \"Is this an AI vulnerability?\" matters less than whether something needs to be done (coordinate and disclose) about the undesired behavior. Failure modes include being unable to identify affected products or vendors, and vendors claiming a report does not meet the definition of a vulnerability.",
+  "quote": "Is this an AI vulnerability? is less important than, Do we need to do something (Coordinate and Disclose) about this undesired behavior in this AI system?",
+  "url": "https://www.sei.cmu.edu/blog/protecting-ai-from-the-outside-in-the-case-for-coordinated-vulnerability-disclosure/",
+  "src": "CMU SEI（CERT/CC）ブログ Protecting AI from the Outside In: The Case for Coordinated Vulnerability Disclosure",
+  "date": "2025-02-24",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-23",
+  "ja": "C2PAの文書（2.2版）は、出所情報（マニフェスト）の改ざんは検出できるが、マニフェストが素材から丸ごと取り除かれることへの保護は無いとする。取り除かれた場合に備え、実装者向けガイダンスが、ソフトバインディング（電子透かしなどによる紐づけ）とマニフェストの保管庫の使い方を案内している。",
+  "en": "C2PA (version 2.2 document) says tampering with provenance can be detected, but there is no protection against complete removal of manifests from assets. Its implementer guidance gives direction on using soft bindings (such as watermarks) and manifest repositories to address removal.",
+  "quote": "C2PA uses a combination of cryptographic hashes and signatures to ensure that any tampering of the asset provenance can be detected. C2PA does not offer any protection against the complete removal of C2PA manifests from assets",
+  "url": "https://spec.c2pa.org/specifications/specifications/2.2/security/Security_Considerations.html",
+  "src": "C2PA Security Considerations 2.2（非規範）",
+  "date": "2.2版",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-25",
+  "ja": "2024年にSNSなどで出回ったディープフェイクを集めた Deepfake-Eval-2024 の論文は、オープンソースの最先端の検知モデルのAUC（判別性能の指標）が、従来のベンチマークより動画で50%、音声で48%、画像で45%下がったと報告した。商用モデルやこのデータで追加学習したモデルはそれより良いが、人の鑑定者の精度には届かなかった。",
+  "en": "The Deepfake-Eval-2024 paper, using deepfakes collected in 2024 from social media and elsewhere, reports that open-source state-of-the-art detectors' AUC fell 50% for video, 48% for audio and 45% for images versus previous benchmarks. Commercial models and ones finetuned on this dataset did better but fell short of forensic analysts.",
+  "quote": "with AUC decreasing by 50% for video, 48% for audio, and 45% for image models compared to previous benchmarks.",
+  "url": "https://arxiv.org/abs/2503.02857",
+  "src": "Chandra et al., Deepfake-Eval-2024（arXiv 2503.02857v5）",
+  "date": "2026-05-27",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-26",
+  "ja": "IPAは、社長等をかたる詐欺メール（LINEグループを作らせて振込へ誘導する手口）への備えとして、送信元とされる人に確かめるときは返信せず電話など別の方法を使う、振込には二重チェックなどの承認フローをつくる、不審メールの社内報告手順をつくって実施する、を挙げる。",
+  "en": "Japan's IPA, on emails impersonating company presidents that lead victims into a LINE group and then a bank transfer: confirm with the purported sender by phone or another channel rather than replying, build approval flows such as dual checks for transfers, and set up and run an internal reporting procedure.",
+  "quote": "振込支払いを実施する際の二重チェック等の承認フローを構築する。",
+  "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20260312.html",
+  "src": "IPA 安心相談窓口だより「社長等をかたる詐欺メールに注意！」",
+  "date": "2026-03-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-27",
+  "ja": "Entraのテナント制限v2は、利用者が自社のネットワークや端末から外部のアカウントでサインインするとき、使える外部アプリを制限する仕組み。プロキシや端末などで付けるヘッダーを基にEntraが方針を適用し、方針は外部テナントごとに分けられる。他社アプリをEntra以外のアカウントで使う場合は対象外。管理対象のWindows端末での適用はプレビュー。",
+  "en": "Entra tenant restrictions v2 limits which external apps users can access when signing in with external accounts from your networks or devices. Entra enforces it via a header added by a proxy, device or similar, with separate policies per external tenant. Partner apps used with non-Entra accounts are not covered; enforcement on managed Windows devices is in preview.",
+  "quote": "you can limit what your users can access when they use an external account to sign in from your networks or devices.",
+  "url": "https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2",
+  "src": "Microsoft Learn, Set up tenant restrictions v2",
+  "date": "2026-11-23",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-28",
+  "ja": "OWASPは、モデルもほかの利用者と同じく信用せず（ゼロトラスト）、バックエンドへ渡す応答を検証するよう勧める。使う先に応じた符号化（HTML・JavaScriptなど）、DB操作でのパラメータ化クエリ、制御文字の無害化、Markdown画像やリンクプレビューの自動表示を既定で無効にすることも挙げる。",
+  "en": "OWASP: treat the model as any other user (zero trust) and validate its responses to backend functions. Also encode output for its destination (HTML, JavaScript, etc.), use parameterized queries for database operations, sanitize control characters, and disable auto-rendering of Markdown images and link previews by default.",
+  "quote": "Treat the model as any other user, adopting a zero-trust approach, and apply proper input validation on responses coming from the model to backend functions.",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM10_ImproperOutputHandling.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM10",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-30",
+  "ja": "OWASPのログのチートシートは、アプリのログは出来事ごとに「いつ・どこで・誰が・何を」を記録しなければならないとする。「誰」は人か機械の利用者。加えて、操作の対象（アカウント・データ・ファイルなど）と結果の成否などの記録も検討するよう勧める。",
+  "en": "OWASP's logging cheat sheet: application logs must record when, where, who and what for each event, where who is a human or machine user. It says to additionally consider recording the object (such as an account, data resource or file) and the result status.",
+  "quote": "The application logs must record \"when, where, who and what\" for each event.",
+  "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Logging_Cheat_Sheet.md",
+  "src": "OWASP Cheat Sheet Series, Logging Cheat Sheet",
+  "date": "不明（2026-12-24確認）",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-31",
+  "ja": "OWASPは、システムプロンプトなどの隠れた文脈は見つけられる前提で設計し、資格情報・接続文字列・トークンを入れるべきでないとする。権限の分離や認可の確認などの重要な統制はLLMに任せてはならず、決定的で監査できる形で行うべきだとする。",
+  "en": "OWASP: design on the assumption that hidden context such as the system prompt is discoverable, and do not embed credentials, connection strings or tokens in it. Critical controls such as privilege separation and authorization checks must not be delegated to the LLM and should be enforced in a deterministic, auditable manner.",
+  "quote": "Practitioners should design under the assumption that hidden context is discoverable and that any contents of the context should not be considered a secret. Application developers should ensure that disclosure of hidden context has little or no direct security impact. Sensitive data such as credentials, connection strings, and tokens should not be embedded in it",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM08_HiddenContextExposure.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM08",
+  "date": "2026-08-04",
+  "kind": "primary"
+ },
+ {
+  "id": "TS-32",
+  "ja": "OWASPは、裏口を仕込む攻撃では、わずか250件の汚染文書で、データ量にかかわらず600M〜13Bパラメータのモデルが侵害されるという研究（Souly他2025）を引用する。対策に、データとモデルの系譜の追跡（SBOM/ML-BOM）、署名と検証、データの版管理と巻き戻し、安全調整のたびに裏口の合図（トリガー）を探す試験を挙げる。",
+  "en": "On backdoor poisoning, OWASP cites research (Souly et al., 2025) that as few as 250 poisoned documents compromise 600M to 13B parameter models regardless of dataset size. Controls include tracking data and model lineage (SBOM/ML-BOM), signing and verification, data versioning with rollback, and trigger probing after every alignment cycle.",
+  "quote": "As few as 250 poisoned documents compromise models from 600M to 13B parameters regardless of dataset size (Souly et al., 2025).",
+  "url": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM05_DataModelPoisoning.md",
+  "src": "OWASP Top 10 for LLM Applications 2026, LLM05",
+  "date": "2026-08-04",
+  "kind": "secondary"
+ },
+ {
+  "id": "TG-01",
+  "ja": "金融庁のモデル・リスク管理の原則（大手金融機関向け）は、モデルごとに第1線のモデル・オーナー（使用と性能に責任を持つ者）を定め、第2線に態勢の維持と独立した監視を担う部署を置き、第3線の内部監査部門が態勢全体の有効性を評価すべきだとしている。",
+  "en": "The JFSA principles for systemically important financial institutions say each model should have a first-line model owner, a second-line unit should maintain the framework and monitor model risk independently, and third-line internal audit should assess the framework's overall effectiveness.",
+  "quote": "金融機関は、モデル毎にモデル・オーナー（第１線としてモデル\n使用及びその性能に責任を担う者（部署）をいう。）を設定すべきである。\n② について、金融機関は、第１線の有するモデル・リスクに対して統制を行う\n部署として、モデル・リスク管理部署（第２線としてモデル・リスク管理態\n勢の維持、方針・規程の遵守状況及びモデル・リスク全体に対する独立した\n立場からの監視等に責任を負う者（部署）をいう。）を設置すべきである。",
+  "url": "https://www.fsa.go.jp/common/law/ginkou/pdf_02.pdf",
+  "src": "金融庁「モデル・リスク管理に関する原則」（G-SIBs・D-SIBsなど金融システム上重要な金融機関向け。第1線・第2線・第3線）",
+  "date": "2021-11-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-02",
+  "ja": "金融庁のモデル・リスク管理の原則（大手金融機関向け）は、第3線の内部監査部門がモデル・リスク管理の態勢と実務を独立した立場から評価・検証し、その所見を文書にして取締役会等または関連する委員会に報告すべきだとしている。",
+  "en": "The JFSA principles for systemically important financial institutions say third-line internal audit should independently assess and verify model risk management, and its findings should be documented and reported to the board or a relevant committee.",
+  "quote": "内部監査部門は、モデル・リスク管理態勢とその実務が包括的で厳格かつ実\n効的であるかどうかを、独立した立場から評価・検証すべきである。また、金融\n機関は、自社が行う他の内部監査と同様に、モデル・リスク管理に係る内部監\n査の所見を文書化し、取締役会等又は関連する委員会に報告すべきである。",
+  "url": "https://www.fsa.go.jp/common/law/ginkou/pdf_02.pdf",
+  "src": "金融庁「モデル・リスク管理に関する原則」（G-SIBs・D-SIBsなど金融システム上重要な金融機関向け。第1線・第2線・第3線）",
+  "date": "2021-11-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-03",
+  "ja": "政府の生成AIガイドライン（デジタル庁、各府省庁向け）では、各府省庁のAI統括責任者（CAIO）が、生成AIシステムの運営と利活用の状況を一覧にまとめ、定期的に（目安は四半期に一度程度）先進的AI利活用アドバイザリーボードへ報告する。",
+  "en": "Under Japan's government guideline for ministries, each ministry's Chief AI Officer (CAIO) compiles a list of how its generative AI systems are run and used, and reports it regularly, roughly once a quarter, to the government's AI advisory board.",
+  "quote": "各府省庁の AI 統括責任者（CAIO）は、随時各府省庁内における生成 AI シス\nテムの運営状況及び利活用の状況を一覧的にとりまとめ、その状況を定期的に\n（四半期に一度程度の頻度を目安とする）「先進的 AI 利活用アドバイザリー\nボード」へ報告を行うこととする。",
+  "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/decb64eb-f26e-41cb-8d37-f3dd173108b8/59054b35/20260612_resources_standard_guidelines_guideline_01.pdf",
+  "src": "デジタル社会推進会議幹事会決定・デジタル庁公表「行政の進化と革新のための生成AIの調達・利活用に係るガイドライン」第2.0版（政府機関向け。2026-09-01施行）",
+  "date": "2026-06-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-04",
+  "ja": "政府の生成AIガイドライン（デジタル庁、各府省庁向け）では、AI統括責任者（CAIO）が、業務の性格、利用範囲、出力を職員等が判断してから使うかの3軸による判定シートも参考にリスクを判断し、高リスクに該当する可能性が高い場合は先進的AI利活用アドバイザリーボードに報告する。",
+  "en": "Under Japan's government guideline for ministries, the CAIO judges risk with the help of a sheet built on three axes (nature of the task, range of users, whether staff judge the output before use) and reports likely high-risk uses to the government's AI advisory board.",
+  "quote": "高リスクに該当する可能性が高いと判断した場合には、先進的 AI 利活用アド\nバイザリーボードに報告を行うこと",
+  "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/decb64eb-f26e-41cb-8d37-f3dd173108b8/59054b35/20260612_resources_standard_guidelines_guideline_01.pdf",
+  "src": "デジタル社会推進会議幹事会決定・デジタル庁公表「行政の進化と革新のための生成AIの調達・利活用に係るガイドライン」第2.0版（政府機関向け。2026-09-01施行）",
+  "date": "2026-06-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-05",
+  "ja": "政府の生成AIガイドライン（デジタル庁、各府省庁向け）では、利用者が高度なタスクを実行できるAIエージェント等を作れるシステムの場合、出力の適切さを判断せずに実行するものは、作成を制限するか、作成時は利用開始前に提供者かAI統括責任者（CAIO）へ報告させるルールを整えて周知する。",
+  "en": "Under Japan's government guideline for ministries, where users can build AI agents that run advanced tasks, rules are to be set and publicised that either restrict agents acting without anyone judging the output or require them to be reported to the provider or CAIO before use.",
+  "quote": "出力結果の適切さの判断を行わずにタスクを実\n         行するもの（リスク判定ロジックのＣ①に相当）の作成を制限するか、\n         又は利用者がこれを作成したときには利用開始前に提供者又は AI 統括責\n         任者（CAIO）に報告を求める旨の利活用ルールを整備し、周知する。",
+  "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/decb64eb-f26e-41cb-8d37-f3dd173108b8/59054b35/20260612_resources_standard_guidelines_guideline_01.pdf",
+  "src": "デジタル社会推進会議幹事会決定・デジタル庁公表「行政の進化と革新のための生成AIの調達・利活用に係るガイドライン」第2.0版（政府機関向け。2026-09-01施行）",
+  "date": "2026-06-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-06",
+  "ja": "AI事業者ガイドライン別添は、経営層への報告・共有の方法の例として、取締役会に対して責任を負うAIガバナンスの社内組織（AI倫理委員会等）の設置や、取組状況の取締役会での報告を挙げている。仕組みは自社の特性に応じて設計することが期待されている。",
+  "en": "Japan's non-binding AI business guidelines give examples of reporting to management: an internal AI governance body accountable to the board, such as an AI ethics committee, and reporting AI governance status at board meetings. Each organisation is expected to design what suits it.",
+  "quote": "例えば、以下のような方法が考えられる。\n⚫ 取締役会に対して責任を負う AI ガバナンスに関する社内組織（AI 倫理委員会、AI 倫理審査委員会\n等）を設置\n⚫ AI ガバナンスに関する取組状況を、取締役会において報告",
+  "url": "https://www.soumu.go.jp/main_content/001099164.pdf",
+  "src": "総務省・経済産業省「AI事業者ガイドライン（第1.2版）」別添（法的拘束力のない指針）",
+  "date": "2026-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-07",
+  "ja": "AI事業者ガイドライン別添は、環境・リスクを再分析するタイミングの候補として、四半期・半期・年次などの定期的な実施とは別に、重大なヒヤリ・ハットの発生、他社での重大なAIインシデント、特定のAI技術やインシデントへの社会的注目の高まり、規制環境の変化を挙げている。",
+  "en": "Japan's non-binding AI business guidelines list possible triggers for reanalysing the environment and risks, besides regular quarterly, half-yearly or annual reviews: a serious near-miss, a major AI incident at another company, heightened public attention to an AI technology or incident, and regulatory change.",
+  "quote": "適時な再分析は各主体によって様々ではあるが、定期的（四半期/半期/年次等）な実施とは別に、以\n下のようなタイミングも候補となる。\n⚫ 重大な「ヒヤリ・ハット」が発生した場合\n⚫ 重大な AI インシデントが他社で発生した場合\n⚫ 社会的に、特定の AI 技術又は AI インシデントへの注目が高まった場合\n⚫ 社会的に、規制環境が変化した場合",
+  "url": "https://www.soumu.go.jp/main_content/001099164.pdf",
+  "src": "総務省・経済産業省「AI事業者ガイドライン（第1.2版）」別添（法的拘束力のない指針）",
+  "date": "2026-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-08",
+  "ja": "米OMBのメモM-25-21では、連邦機関のCAIO（最高AI責任者）は、高影響AIに課す最低限のリスク管理の要件を、満たすと安全や権利へのリスクが全体として高まるか、重要な業務に許容できない支障が出ると、個別のリスク評価に基づき書面で判断したうえで免除できる。",
+  "en": "Under OMB M-25-21, a US federal agency's CAIO may waive a minimum risk-management requirement for a specific high-impact AI application after a written determination, based on a system- and context-specific risk assessment, that meeting it would increase risks to safety or rights overall or unacceptably impede critical agency operations.",
+  "quote": "an agency CAIO may waive one or more of the requirements in\nthis section for a specific covered AI application or component after making a written\ndetermination, based upon a system-specific and context-specific risk assessment, that\nfulfilling the requirement would increase risks to safety or rights overall or would create\nan unacceptable impediment to critical agency operations.",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "src": "US OMB Memorandum M-25-21（米国の連邦機関向け。高影響AIが対象の要件）",
+  "date": "2025-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-09",
+  "ja": "米OMBのメモM-25-21では、連邦機関のCAIO（最高AI責任者）は、高影響AIの最低限の要件の免除が引き続き有効かを毎年認証しなければならず、免除はいつでも取り消せる。この責任を下位の職員に委ねることはできない。",
+  "en": "Under OMB M-25-21, a US federal agency's CAIO must certify every year that each waiver of the minimum requirements for high-impact AI is still valid, and may revoke it at any time. This responsibility may not be delegated down to other officials.",
+  "quote": "An agency CAIO, in\ncoordination with other relevant officials, must certify the ongoing validity of each\nwaiver on an annual basis, and may also revoke a previously issued waiver at any time.\nThe CAIO's responsibility under this paragraph shall not be delegated down to other\nofficials.",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "src": "US OMB Memorandum M-25-21（米国の連邦機関向け。高影響AIが対象の要件）",
+  "date": "2025-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-10",
+  "ja": "米OMBのメモM-25-21では、連邦機関のCAIO（最高AI責任者）は、高影響AIの要件の免除を一元管理し、AIを使う条件や状況が大きく変われば再評価し、付与や取り消しから30日以内にその範囲・理由・根拠をOMBに報告しなければならない。",
+  "en": "Under OMB M-25-21, US federal agency CAIOs must centrally track waivers for high-impact AI, reassess them if the conditions or context of use change significantly, and report the scope, justification and evidence to OMB within 30 days of granting or revoking any waiver.",
+  "quote": "CAIOs must centrally track waivers, reassess them if there are significant\nchanges to the conditions or context in which the AI is used, and within 30 days of\ngranting or revoking any waiver, report to 0MB on the scope, justification, and evidence\nsupporting that action.",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "src": "US OMB Memorandum M-25-21（米国の連邦機関向け。高影響AIが対象の要件）",
+  "date": "2025-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-11",
+  "ja": "金融庁のモデル・リスク管理の原則（大手金融機関向け）は、モデル承認に例外規定を設けることもできるとしたうえで、正式な承認を経ない使用は第2線の厳格な統制の下での一時的な措置とすべきで、モデルのリスクと整合している必要があるとしている。",
+  "en": "The JFSA principles for systemically important financial institutions allow exceptions to model approval, but use without formal approval should be only a temporary measure under strict second-line control and must be consistent with the model's risk.",
+  "quote": "金融機関は、モデル承認に関する例外規定を設けることも可能である。ただ\nし、正式なモデル承認を経ずにモデルの使用を例外的に認めることは、あくま\nでも第２線による厳格な統制のもとで行われる一時的な措置であるべきである。\nまた、こうした例外措置は、モデルが有するリスクと整合している必要がある。",
+  "url": "https://www.fsa.go.jp/common/law/ginkou/pdf_02.pdf",
+  "src": "金融庁「モデル・リスク管理に関する原則」（G-SIBs・D-SIBsなど金融システム上重要な金融機関向け。第1線・第2線・第3線）",
+  "date": "2021-11-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-12",
+  "ja": "シンガポールIMDAのエージェント型AIの統治枠組み（実務の推奨をまとめた文書）は、目安として、利用者が自分に許された範囲を超える権限をエージェントに設定できないようにすべきで、こうした権限の委任は明確に記録すべきだとしている。",
+  "en": "As a rule of thumb, IMDA's framework of recommended practices for agentic AI says a human user should not be able to give an agent permissions beyond what that user is authorised to do, and such delegations of authority should be clearly recorded.",
+  "quote": "As a rule of thumb, the human user\nshould not be able to set permissions for the agent greater than what the human user is\nhimself authorised to do, such as accessing data outside the human’s permissions. Such\ndelegations of authority should be clearly recorded.",
+  "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+  "src": "Singapore IMDA, Model AI Governance Framework for Agentic AI, Version 1.5（2026-06-05更新）",
+  "date": "2026-05-20",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-13",
+  "ja": "会社法362条4項は、取締役会が重要な財産の処分・譲受けや多額の借財などの重要な業務執行の決定を取締役に委任することを認めていない。取締役への委任を制限する条文で、AIへの委任を直接定めたものではない。",
+  "en": "Article 362(4) of Japan's Companies Act does not allow a board of directors to delegate decisions on important business execution, such as disposing of or acquiring important assets or borrowing large sums, to directors. It limits delegation to directors and does not itself address AI.",
+  "quote": "取締役会は、次に掲げる事項その他の重要な業務執行の決定を取締役に委任することができない。",
+  "url": "https://laws.e-gov.go.jp/law/417AC0000000086",
+  "src": "会社法 第362条第4項（e-Gov法令検索）",
+  "date": "2026-08-12施行版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-14",
+  "ja": "Microsoftの文書によると、エージェントIDには、ライフサイクルとアクセスの判断に責任を持つ人（スポンサー）を置くべきで、スポンサーが組織を離れると、Microsoft Entra IDがその上司にスポンサーを自動で引き継ぐ。",
+  "en": "Per Microsoft, each agent identity should have an accountable human sponsor responsible for lifecycle and access decisions, and if the sponsor leaves the organization, Microsoft Entra ID automatically reassigns sponsorship to the sponsor's manager.",
+  "quote": "Each agent identity should have an accountable human sponsor responsible for lifecycle and access decisions. Key governance behaviors include:\nAutomatic sponsor transfer: If a sponsor leaves the organization, Microsoft Entra ID automatically reassigns sponsorship to the sponsor's manager.",
+  "url": "https://learn.microsoft.com/en-us/entra/agent-id/manage-agent-identities-admin",
+  "src": "Microsoft Learn, Manage agent identities in your organization",
+  "date": "2026-11-17",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-15",
+  "ja": "EU AI法27条では、公的機関や公共サービスを担う民間など対象の導入者は、高リスクAIの利用開始前に基本権影響評価を行わなければならない。内容は、利用する業務過程、期間と頻度、影響を受ける人や集団、具体的な害のリスク、人による監督、リスクが現実になった場合の措置（内部統治と苦情の仕組みを含む）。",
+  "en": "Under Article 27, covered deployers of high-risk AI, such as public bodies and private entities providing public services, must assess the impact on fundamental rights before deployment: the process of use, period and frequency, people and groups affected, specific risks of harm, human oversight, and measures if risks materialise, including internal governance and complaints.",
+  "quote": "(a) a description of the deployer’s processes in which the high-risk AI system will be used in line with its intended purpose;\n(b) a description of the period of time within which, and the frequency with which, each high-risk AI system is intended to be used;",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
+  "src": "EU AI Act Article 27(1)（欧州委員会 AI Act Service Desk、統合版。高リスクAIの義務で、適用開始日は別途確認）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-16",
+  "ja": "EU AI法27条4項では、基本権影響評価の義務の一部が、GDPR35条などに基づくデータ保護影響評価（DPIA）で既に満たされている場合、導入者は、基本権影響評価でDPIAの該当箇所を相互参照するか、関連部分を取り込むことができる。",
+  "en": "Under Article 27(4), where any of the obligations is already met through a data protection impact assessment (DPIA) under GDPR Article 35 or Article 27 of Directive (EU) 2016/680, the deployer may cross-reference the relevant sections of the DPIA or include its relevant parts in the fundamental rights impact assessment.",
+  "quote": "If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment.",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
+  "src": "EU AI Act Article 27(4)（欧州委員会 AI Act Service Desk、統合版。高リスクAIの義務で、適用開始日は別途確認）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-19",
+  "ja": "文化審議会小委員会の「AIと著作権に関する考え方」（法的拘束力なし）は、特定のクリエイターの少量の作品群に共通する創作的表現を生成AIに出力させる目的で、追加学習のため複製等をすると享受目的が併存し、著作権法30条の4は適用されないと考えられるとする。作風がアイデアにとどまるなら、共通するだけでは侵害にならない。",
+  "en": "A non-binding view by a Council for Cultural Affairs subcommittee: copying a creator's small set of works for additional training meant to make generative AI output the creative expression they share is considered to involve an enjoyment purpose, so Article 30-4 of the Copyright Act does not apply. Sharing a style that stays at the level of an idea is not in itself infringement.",
+  "quote": "意図的に、当該創作的表現の全部又は一部を生成 AI によって出力させることを目\n          的とした追加的な学習を行うため、当該作品群の複製等を行うような場合は、享受目的\n          が併存すると考えられる。",
+  "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+  "src": "文化審議会著作権分科会法制度小委員会「AIと著作権に関する考え方について」（著作権法30条の4）",
+  "date": "2024-03-15",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-20",
+  "ja": "MicrosoftのCustomer Copyright Commitment（出力に対する第三者の知財クレームからの防御）をAzure OpenAIで受けるには、著作権侵害を防ぐよう指示するメタプロンプト、第三者コンテンツの出力を検出する評価と報告書の保管、文章・コード生成ではPrompt Shieldのフィルター設定が必須。GitHubとCopilot Studioの条件は別。",
+  "en": "To keep Microsoft's Customer Copyright Commitment (defence against certain third-party IP claims over output) for Azure OpenAI, customers must use a metaprompt directing the model to prevent copyright infringement, run evaluations to detect third-party content and retain the report, and, for text or code generation, set Prompt Shield to filter mode. GitHub and Copilot Studio have separate terms.",
+  "quote": "The customer offering must have been subjected to evaluations (e.g., guided red teaming, systematic measurement, or other equivalent approach) by the customer using tests designed to detect the output of third-party content. Significant ongoing reproduction of third-party content determined through evaluation must be addressed. The report of results and mitigations must be retained by the customer and provided to Microsoft in the event of a claim.",
+  "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/customer-copyright-commitment",
+  "src": "Microsoft Learn, Customer Copyright Commitment Required Mitigations",
+  "date": "2026-07-13",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-21",
+  "ja": "AI事業者ガイドライン本編は、出力が公平性を欠かないよう、AIに単独で判断させるだけでなく適切なタイミングで人の判断を介在させる利用を検討し、その際は人の判断が自動化バイアス（自動化された仕組みへの過度の信頼）に左右されない対策を講じるべきだとしている。",
+  "en": "To keep output fair, Japan's non-binding AI business guidelines ask organisations to consider bringing in human judgment at the right points rather than only letting AI decide alone, and say measures should be taken so that human judgment is not swayed by automation bias (over-trust in automated systems).",
+  "quote": "AI の出力結果が公平性を欠くことがないよう、AI に単独で判断させるだけでなく、適切なタイミン\nグで人間の判断を介在させる利用を検討する。なおその際には、人間の判断が自動化バイアス\nに左右されないような対策",
+  "url": "https://www.soumu.go.jp/main_content/001099163.pdf",
+  "src": "総務省・経済産業省「AI事業者ガイドライン（第1.2版）」本編（法的拘束力のない指針）",
+  "date": "2026-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-22",
+  "ja": "改正障害者差別解消法の施行により、2024年4月1日から、障害のある人への合理的配慮の提供は、事業者にとって努力義務から義務になった。対応を求める意思が示されたとき、負担が重すぎない範囲で行う。雇用・就業は別の法律（障害者雇用促進法）による。",
+  "en": "Since 1 April 2024, under the amended Act on eliminating disability discrimination, providing reasonable accommodation has been a duty for Japanese businesses, no longer just a duty of effort. It applies when a person with a disability asks for it and the burden is not excessive. Employment is covered by a separate law.",
+  "quote": "合理的配慮の提供：令和6 年4 月1 日から事業者も義務\n● 障害のある人は、社会の中にあるバリアによって生活しづらい場合があります。\n● 障害のある人から、社会の中にあるバリアを取り除くために何らかの対応を必要としているとの意思が示されたときには、負担が重すぎない範囲で対応することが求められます。",
+  "url": "https://www8.cao.go.jp/shougai/suishin/txt/gouriteki_hairyo2/leaflet.txt",
+  "src": "内閣府リーフレット「障害者差別解消法が変わりました！令和6年4月1日から合理的配慮の提供が義務化されました」",
+  "date": "不明（改正法の施行日は2024-04-01）",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-23",
+  "ja": "Microsoft Foundryの一般提供（GA）モデルは、最低提供期間が6か月または12か月で、廃止の少なくとも60日前に通知される。プレビュー版は、少なくとも15日前の通知でいつでも廃止され得る。コンプライアンスやセキュリティ上の問題があれば、通知を短縮した緊急の廃止もある。",
+  "en": "Microsoft Foundry generally available (GA) models have a minimum availability of 6 or 12 months and at least 60 days' notice before retirement. Preview models can be retired at any time with at least 15 days' notice. Compliance or security issues can lead to emergency retirement with shorter notice.",
+  "quote": "Preview models are experimental and can be retired at any time with a minimum 15-day notification. GA models are production-ready and follow one of two minimum availability commitments: 6 months for rapidly evolving model families or 12 months for flagship models that typically require longer commitment. All GA models provide a 60-day notification before retirement.",
+  "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements",
+  "src": "Microsoft Learn, Microsoft Foundry Models lifecycle and support policy",
+  "date": "2026-12-16",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-24",
+  "ja": "政府の生成AIガイドライン（デジタル庁、各府省庁向け）では、生成AIシステムの提供者は、モデルのメジャーアップデートや大規模な追加学習があれば、期待品質、不適切な生成やバイアスの有無、セキュリティ対策、非機能要件や費用の変化などを確認してから、利用者への提供を始める。",
+  "en": "Under Japan's government guideline for ministries, after a major model update or large-scale additional training, the system's provider checks expected quality, absence of inappropriate output or bias, security measures, non-functional requirements and cost changes before offering it to users.",
+  "quote": "生成 AI モデルのメジャーアップデートが実施される場合や追加的な学\n習を大規模に行った場合には、生成 AI システムの目的・用途及びコス\nトとの関係も考慮しつつ、ユーザーへの提供前に生成 AI システムの出\n力が期待品質を満たしていること、及び不適切な生成やバイアスが発\n生していないこと、セキュリティ対策、非機能要件や必要コストの変\n化等を確認した上で提供を開始する。",
+  "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/decb64eb-f26e-41cb-8d37-f3dd173108b8/59054b35/20260612_resources_standard_guidelines_guideline_01.pdf",
+  "src": "デジタル社会推進会議幹事会決定・デジタル庁公表「行政の進化と革新のための生成AIの調達・利活用に係るガイドライン」第2.0版（政府機関向け。2026-09-01施行）",
+  "date": "2026-06-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-25",
+  "ja": "政府の生成AIガイドライン（デジタル庁、各府省庁向け）の調達チェックシートは、ベンダーロックイン回避の基本項目（調達の応募者に原則求める事項）の一つに、ベンダーやシステムの移行のしやすさも踏まえた開発・運用が、設計と実装でできることを挙げている。",
+  "en": "The procurement checklist in Japan's government guideline for ministries lists, among its basic items (requirements bidders are in principle asked to meet) against vendor lock-in, an architecture and implementation that allow development and operation with ease of migrating vendors or systems in mind.",
+  "quote": "生成AIシステムのアーキテクチャ設計と実装において、ベンダーやシステムの移行の容易性も踏まえた開発や運用が可能であること",
+  "url": "https://www.digital.go.jp/assets/contents/node/information/field_ref_resources/decb64eb-f26e-41cb-8d37-f3dd173108b8/59054b35/20260612_resources_standard_guidelines_guideline_01.pdf",
+  "src": "デジタル社会推進会議幹事会決定・デジタル庁公表「行政の進化と革新のための生成AIの調達・利活用に係るガイドライン」第2.0版（政府機関向け。2026-09-01施行） 別紙3 調達チェックシート",
+  "date": "2026-06-12",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-26",
+  "ja": "EUのデータ法（Data Act）では、クラウドなどのデータ処理サービスの乗り換え料金（データ持ち出し料金を含む）が、2027年1月12日から全廃される。それまでの移行期間は、事業者は乗り換えとデータ持ち出しにかかった費用を請求できる。",
+  "en": "Under the EU Data Act, switching charges for data processing services such as cloud, including data egress charges, are entirely removed from 12 January 2027. Until then, as a transitional measure, providers may still charge for the costs incurred in switching and data egress.",
+  "quote": "The Data Act will also entirely remove switching charges, including charges for data egress (i.e. charges for data transit), from 12 January 2027.",
+  "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained",
+  "src": "European Commission, Data Act explained",
+  "date": "2026-11-27",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-27",
+  "ja": "個人情報保護委員会のQ&A（Q5-7）は、個人データの安全管理の一環で従業者をビデオやオンラインで監視する際の留意点として、目的を予め特定して社内規程等に定め従業者に明示する、責任者と権限を定める、ルールを予め作り運用者に徹底する、ルールどおりか確認する、を挙げている。",
+  "en": "For video or online monitoring of employees as part of personal data security, PPC Q&A 5-7 suggests specifying the purpose in advance in internal rules and disclosing it to employees, appointing a responsible person with defined authority, setting rules in advance and making sure operators know them, and checking that the rules are followed.",
+  "quote": "○モニタリングの目的をあらかじめ特定した上で、社内規程等に定め、従業者に明示すること\n○モニタリングの実施に関する責任者及びその権限を定めること\n○あらかじめモニタリングの実施に関するルールを策定し、その内容を運用者に徹底すること\n○モニタリングがあらかじめ定めたルールに従って適正に行われているか、確認を行うこと",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q5-7",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-28",
+  "ja": "個人情報保護委員会のQ&A（Q5-7）は、従業者のモニタリングに関して個人情報の取扱いに係る重要事項等を定めるときは、予め労働組合等に通知して必要に応じて協議し、定めた後は従業者に周知することが望ましいとしている。",
+  "en": "PPC Q&A 5-7 says that when setting important matters on handling personal information in employee monitoring, it is desirable to notify labour unions or similar bodies in advance and consult them as needed, and to inform employees once the matters are set.",
+  "quote": "モニタリングに関して、個人情報の取扱いに係る重要事項等を定めるときは、あらかじめ労働組合等に通知し必要に応じて協議を行うことが望ましく、また、その重要事項等を定めたときは、従業者に周知することが望ましい",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q5-7",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-29",
+  "ja": "EU AI法26条7項では、雇用主である導入者は、職場で高リスクAIを稼働・利用する前に、労働者の代表と影響を受ける労働者に、高リスクAIの利用の対象になることを知らせなければならない。",
+  "en": "Under Article 26(7), before putting into service or using a high-risk AI system at the workplace, deployers who are employers must inform workers' representatives and the affected workers that they will be subject to its use.",
+  "quote": "Before putting into service or using a high-risk AI system at the workplace, deployers who are employers shall inform workers’ representatives and the affected workers that they will be subject to the use of the high-risk AI system.",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+  "src": "EU AI Act Article 26(7)（欧州委員会 AI Act Service Desk、統合版。高リスクAIの義務で、適用開始日は別途確認）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-30",
+  "ja": "MicrosoftのGDAP（パートナーが顧客の環境を管理するための細かい権限）は、最小権限のアクセスを顧客が明示的に許可する仕組みで、期限がある。期間は最長2年で恒久化はできない。6か月ずつの自動延長は設定できるが、Global Administratorを含む関係には使えない。",
+  "en": "With Microsoft GDAP, customers must explicitly grant partners least-privileged, time-bound access. A relationship lasts at most two years and cannot be permanent. It can be set to auto-extend by six months at a time, but not if it includes the Global Administrator role.",
+  "quote": "No. Permanent GDAP relationships with customers aren't possible for security reasons. The maximum duration of a GDAP relationship is two years. You can set Auto extend to Enabled to extend an admin relationship by six months, until terminated or auto extend being set to Disabled.",
+  "url": "https://learn.microsoft.com/en-us/partner-center/customers/gdap-faq",
+  "src": "Microsoft Learn, GDAP frequently asked questions（明示の許可は GDAP introduction、Global Administrator の除外は同FAQ）",
+  "date": "2026-10-28",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-31",
+  "ja": "個人情報保護委員会のQ&A（Q5-8）は、個人データの取扱いの委託契約について、安全管理措置の合意内容を客観的に明確にできる手段であれば、書式の類型を問わないとしている（誓約書や覚書でもよいかという質問への回答）。システムへの接続の許可について述べたものではない。",
+  "en": "On contracts entrusting the handling of personal data, PPC Q&A 5-8 says any form is acceptable as long as it objectively clarifies what the parties agreed on security measures (answering whether a written pledge or memorandum will do). It is not about permission to connect to systems.",
+  "quote": "当該措置の内容に関する委託元・委託先間の合意内容を客観的に明確化できる手段であれば、書式の類型を問いません。",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q5-8",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-32",
+  "ja": "個人情報保護委員会のQ&A（Q7-43）は、複数の会社から個人データの取扱いを委託された委託先は、各社のデータを本人ごとに突合できないとする（委託元の指示で、突合せずに合わせて統計を作ることはできる）。Q7-37は、各社のデータを区別せず混ぜて扱うことを、委託された業務以外の取扱いの例に挙げている。",
+  "en": "PPC Q&A 7-43 says a contractor entrusted by several companies may not match their personal data person by person (on the clients' instructions it may combine them without matching to produce statistics). Q&A 7-37 cites handling different clients' data mixed together without distinction as an example of going beyond the entrusted work.",
+  "quote": "複数の委託を受ける委託先は、各委託元から委託に伴って提供を受けた個人データを本人ごとに突合することはできません。",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q7-43・Q7-37",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-33",
+  "ja": "個人情報保護委員会のガイドライン（通則編）は、個人データの削除や、個人データを記録した機器・電子媒体等の廃棄は、復元できない手段で行わなければならないとする。作業を委託する場合は、委託先が確実に行ったことを証明書等で確認することも重要だとしている。",
+  "en": "The PPC general guidelines require that personal data be deleted, and devices or media holding it be disposed of, by unrecoverable means. When the work is outsourced, they add that it is also important to confirm, for example with a certificate, that the contractor actually did it.",
+  "quote": "個人データを削除し又は個人データが記録された機器、電子媒体等を廃棄する場合は、復元不可能な手段で行わなければならない。\nまた、個人データを削除した場合、又は、個人データが記録された機器、電子媒体等を廃棄した場合には、削除又は廃棄した記録を保存することや、それらの作業を委託する場合には、委託先が確実に削除又は廃棄したことについて証明書等により確認することも重要である。",
+  "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」10-5",
+  "date": "2026-06改正版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-34",
+  "ja": "EU AI法73条では、高リスクAIの提供者は、重大インシデントを市場監視当局に報告しなければならない。AIとの因果関係またはその合理的な可能性を確認したら直ちに、遅くとも提供者（該当する場合は導入者）が知ってから15日以内に行う。",
+  "en": "Under Article 73, providers of high-risk AI must report serious incidents to the market surveillance authorities, immediately after establishing a causal link with the AI system or its reasonable likelihood, and no later than 15 days after the provider (or, where applicable, the deployer) becomes aware.",
+  "quote": "The report referred to in paragraph 1 shall be made immediately after the provider has established a causal link between the AI system and the serious incident or the reasonable likelihood of such a link, and, in any event, not later than 15 days after the provider or, where applicable, the deployer, becomes aware of the serious incident.",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73",
+  "src": "EU AI Act Article 73(1)・(2)（欧州委員会 AI Act Service Desk、統合版。高リスクAIの義務で、適用開始日は別途確認）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-35",
+  "ja": "EU AI法73条では、高リスクAIについて、広範な違反（widespread infringement）や3条49号(b)の重大インシデントは、直ちに、遅くとも知ってから2日以内に報告する。人が死亡した場合は、AIとの因果関係を確認した、または疑った時点で直ちに、遅くとも知った日から10日以内に報告する。",
+  "en": "Under Article 73, for high-risk AI, a widespread infringement or a serious incident under Article 3(49)(b) must be reported immediately and no later than two days after awareness. If a person dies, the report is due immediately once a causal relationship is established or suspected, and no later than 10 days after awareness.",
+  "quote": "a widespread infringement or a serious incident as defined in Article 3, point (49)(b), the report referred to in paragraph 1 of this Article shall be provided immediately, and not later than two days after the provider or, where applicable, the deployer becomes aware of that incident.\n4. Notwithstanding paragraph 2, in the event of the death of a person, the report shall be provided immediately after the provider or the deployer has established, or as soon as it suspects, a causal relationship between the high-risk AI system and the serious incident, but not later than 10 days",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73",
+  "src": "EU AI Act Article 73(3)・(4)（欧州委員会 AI Act Service Desk、統合版。高リスクAIの義務で、適用開始日は別途確認）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-37",
+  "ja": "個人情報保護委員会のガイドライン（通則編）によると、個人データの取扱いを委託している場合、漏えい等の報告対象事態では原則として委託元と委託先の双方が報告義務を負う。委託先は、把握している事項を委託元に速やかに（目安は知ってから概ね3〜5日以内）通知すれば、報告義務を免除される。",
+  "en": "Under the PPC general guidelines, where handling of personal data is entrusted, both the entrusting party and the contractor must in principle report a reportable breach. The contractor is exempted if it promptly notifies the entrusting party of what it knows (roughly within 3 to 5 days of learning of it).",
+  "quote": "「速やか」の日数の目安については、個別の事案によるものの、委託先が当該事態の発生を知った時点から概ね3～5日以内である。",
+  "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」3-5-3-2・3-5-3-5",
+  "date": "2026-06改正版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-38",
+  "ja": "個人情報保護法では、個人データの漏えい等の報告対象事態を知った事業者は、速やかな速報（目安は概ね3〜5日以内）に加え、30日以内（不正の目的で行われたおそれがある場合は60日以内）に、確報を個人情報保護委員会に報告しなければならない。",
+  "en": "Under Japan's personal information protection law, a business that learns of a reportable breach must file a prompt preliminary report (roughly within 3 to 5 days) and then a final report to the PPC within 30 days, or 60 days where the act may have had a wrongful purpose.",
+  "quote": "個人情報取扱事業者は、報告対象事態を知ったときは、速報に加え（※1）、30日以内（規則第7条第3号の事態においては60日以内。同号の事態に加え、同条第1号、第2号又は第4号の事態にも該当する場合も60日以内。）に個人情報保護委員会",
+  "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」3-5-3-3・3-5-3-4（60日は規則第7条第3号の事態。権限が委任されている場合の報告先は事業所管大臣）",
+  "date": "2026-06改正版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-39",
+  "ja": "個人情報保護委員会のQ&A（Q7-53）は、クラウド事業者が個人データを取り扱わないこととなっている場合（契約でその旨を定め、適切にアクセス制御している場合等）は、個人データの提供にも委託にも当たらないとする。この場合も、利用する側は自らの安全管理措置を講じる必要がある（Q7-54）。",
+  "en": "PPC Q&A 7-53 says that where the cloud provider is not to handle the personal data (for example, the contract says so and access is properly controlled), using the cloud is neither provision nor entrustment of personal data. The user must still take its own appropriate security measures (Q&A 7-54).",
+  "quote": "契約条項によって当該外部事業者がサーバに保存された個人データを取り扱わない旨が定められており、適切にアクセス制御を行っている場合等が考えられます。",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q7-53・Q7-54",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-40",
+  "ja": "EU AI法の適用開始は原則2026年8月2日（禁止行為や汎用目的AIの章などは先に適用）。第3章の第1〜3節（6条の分類、高リスクの要件、26条・27条を含む提供者・導入者などの義務。6条5項を除く）は、附属書IIIの高リスクAIが2027年12月2日から、附属書Iの高リスクAIが2028年8月2日から。43条と73条はこの例外に入っていない。",
+  "en": "The EU AI Act applies in principle from 2 August 2026 (some chapters, such as those on prohibited practices and general-purpose AI, applied earlier). Chapter III, Sections 1 to 3 (Article 6 classification, the high-risk requirements and the duties of providers, deployers and others, including Articles 26 and 27; not Article 6(5)) apply from 2 December 2027 for Annex III high-risk systems and 2 August 2028 for Annex I ones. Articles 43 and 73 are not covered by this exception.",
+  "quote": "(c) Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from:\nAMENDED\n(i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and\nAMENDED\n(ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+  "src": "EU AI Act Article 113（26条・27条は第3章第3節、43条は第3章第5節、73条は第9章。欧州委員会 AI Act Service Desk、統合版）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-41",
+  "ja": "個人情報保護委員会のQ&A（10-24）は、個人データの取扱いの委託先が「外国にある第三者」に当たるとき、委託元は原則として、委託先が所在する外国の名称等を本人に情報提供した上で、本人の同意を得る必要があるとする（法28条1項・2項）。その場合も、委託元は安全管理措置を講じ、保有個人データについて講じた措置を本人の知り得る状態に置く必要がある。",
+  "en": "The PPC's Q&A (10-24): where the party entrusted with personal data is a “third party in a foreign country”, the entrusting business must in principle tell the individual the name of that country and related information and obtain the individual's consent (APPI Article 28(1) and (2)). Even then, it must take security control measures and make the measures taken for retained personal data available for the individual to know.",
+  "quote": "なお、委託元は、個人データの取扱いの委託に伴って委託先に個人データを提供する場合において、委託先が「外国にある第三者」（法第28条第１項）に該当するときは、原則として委託先が所在する外国の名称等を本人に情報提供した上で、本人の同意を取得する必要があります（法第28条第１項・第２項）。かかる場合においても、委託元は、上記のとおり、安全管理措置を講じる必要があり、また、保有個人データの安全管理のために講じた措置を本人の知り得る状態に置く必要があります",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q10-24（法第28条第1項・第2項）",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-42",
+  "ja": "個人情報保護委員会のQ&A（12-4）は、外国の事業者が運営するクラウドで、その事業者が個人データを取り扱っているなら、サーバが国内でも「外国にある第三者への提供」（法28条1項）に当たるとする。取り扱わないこととなっている場合や、日本国内で取り扱い、かつ国内で個人情報データベース等を事業の用に供していると認められる場合は当たらない。",
+  "en": "The PPC's Q&A (12-4): if a foreign business operating a cloud service handles the personal data stored there, this counts as provision to a third party in a foreign country (APPI Article 28(1)) even when the server is in Japan. It does not where the operator is not to handle the data, or where it handles the data in Japan and is also regarded as using personal information databases for its business in Japan.",
+  "quote": "当該サーバを運営する外国にある事業者が、当該サーバに保存された個人データを取り扱っている場合には、サーバが国内にある場合であっても、外国にある第三者への提供（法第28条第１項）に該当します。ただし、当該サーバを運営する外国にある事業者が、当該サーバに保存された個人データを日本国内で取り扱っており、日本国内で個人情報データベース等を事業の用に供していると認められる場合には、外国にある第三者への提供（法第28条第１項）に該当しません（ガイドライン（外国にある第三者への提供編）２－２参照）。\nなお、当該サーバを運営する外国にある事業者が、当該サーバに保存された個人データを取り扱わないこととなっている場合には、外国にある第三者への提供（法第28条第１項）に該当しません",
+  "url": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A Q12-4（法第28条第1項）",
+  "date": "2026-10-30",
+  "kind": "primary"
+ },
+ {
+  "id": "TG-43",
+  "ja": "EU AI法26条5項は、高リスクAIの導入者が重大インシデントを特定したら、直ちに、まず提供者へ、次に輸入者か流通者と、関係する市場監視当局へ知らせなければならないとする。提供者に連絡が付かない場合は73条を準用する。法執行機関である導入者の機微な運用データは、この義務の対象外。",
+  "en": "Under Article 26(5) of the EU AI Act, deployers of high-risk AI that have identified a serious incident must immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities. If the provider cannot be reached, Article 73 applies mutatis mutandis. The duty does not cover sensitive operational data of deployers that are law enforcement authorities.",
+  "quote": "Where deployers have identified a serious incident, they shall also immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to reach the provider, Article 73 shall apply mutatis mutandis. This obligation shall not cover sensitive operational data of deployers of AI systems which are law enforcement authorities.",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+  "src": "EU AI Act Article 26(5)（欧州委員会 AI Act Service Desk、統合版。113条により、適用は附属書IIIが2027-12-02、附属書Iが2028-08-02から）",
+  "date": "2026-07-27統合版",
+  "kind": "primary"
+ }
+]

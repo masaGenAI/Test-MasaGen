@@ -46,7 +46,7 @@ const TH_TAB = {
   dojo: { m: ["quiz", "read"], d: ["クイズ、図面、概算、面接まで。構成を口で説明できるまで鍛える", "Quizzes, diagrams, estimates and interviews until you can explain an architecture"] },
   architect: { m: ["read", "quiz"], d: ["AIアーキテクトの役割、設計の手順、考え方と実測ドリル", "The architect's role, design process, mindset and measured-result drills"] },
   devref: { m: ["read"], d: ["作って公開するまでの用語と、AIと一緒に開発する進め方の資料", "Terms on the way to publishing an app, and a library on developing together with AI"] },
-  govdojo: { m: ["read", "quiz", "use"], d: ["学習の順路、エージェントの考え方、判定演習、構成図の設計レビュー、規制マップ、ひな形", "Learning path, agent principles, drills, design review, regulation map and templates"] },
+  govdojo: { m: ["read", "quiz", "use"], d: ["学習の順路、エージェントの考え方、判定演習、設計レビュー、攻撃試験、77の問いの答え、規制マップ", "Learning path, agent principles, drills, design review, attack tests, answers to 77 questions, regulation map"] },
   itsec: { m: ["read", "quiz"], d: ["認証・ネットワーク・データ保護・監視など、AIの手前の土台", "The layer beneath AI: identity, networks, data protection, monitoring"] },
   aiquality: { m: ["read"], d: ["AIの出力が「AIっぽい」と見られる原因と、管理のしかた", "Why output reads as AI-made, and how to manage it"] },
   bpr: { m: ["read"], d: ["AIを入れる前に、業務そのものを組み直す手順", "Steps for redesigning the work itself before adding AI"] },

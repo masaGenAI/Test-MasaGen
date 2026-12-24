@@ -2,7 +2,7 @@
 """TechHub「エージェント・セキュリティ」の事実カードを検査する。
 使い方:
   python3 -I data/agentsec/check_facts.py <facts.json> --text <本文テキストの置き場>   引用が保存した本文にあるかまで見る
-  python3 -I data/agentsec/check_facts.py data/agentsec/facts.json                     形だけを見る（引用の照合なし）
+  python3 -I data/agentsec/check_facts.py data/agentsec/facts.json                     形だけを見る（引用の照合なし。tax_facts.json も同じ）
 カード: {"id","p":"P1〜P10","ja","en","quote","url","src","date","kind":"primary|secondary","file"}
   file は --text の置き場にある、取得した本文のファイル名（差し込んだあとの facts.json には残さない）。
 問題が1件でもあれば終了コード 1。"""
@@ -22,11 +22,12 @@ err, seen, cache = [], set(), {}
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 for i, f in enumerate(F):
     t = f.get("id") or f"#{i}"
-    for k in ("id", "p", "ja", "en", "quote", "url", "src", "date", "kind"):
+    tax = str(f.get("id") or "").startswith(("TS-", "TG-"))  # 論点体系の答えの事実（tax_facts.json）。考え方の番号 p は無くてよい
+    for k in (("id",) if tax else ("id", "p")) + ("ja", "en", "quote", "url", "src", "date", "kind"):
         if not str(f.get(k) or "").strip(): err.append(f"{t}: {k} が空")
     if f.get("id") in seen: err.append(f"{t}: id が重複")
     seen.add(f.get("id"))
-    if not re.fullmatch(r"P([1-9]|10)", f.get("p") or ""): err.append(f"{t}: p が P1〜P10 でない")
+    if not tax and not re.fullmatch(r"P([1-9]|10)", f.get("p") or ""): err.append(f"{t}: p が P1〜P10 でない")
     if f.get("kind") not in ("primary", "secondary"): err.append(f"{t}: kind が primary/secondary でない")
     if not re.match(r"https://", f.get("url") or ""): err.append(f"{t}: url が https でない")
     if JA.search(f.get("en") or ""): err.append(f"{t}: en に日本語")
@@ -50,6 +51,6 @@ for i, f in enumerate(F):
         if p not in cache: cache[p] = norm(open(p, encoding="utf-8", errors="replace").read())
         if norm(f["quote"]) not in cache[p]: err.append(f"{t}: 引用が本文に無い｜{f['quote'][:60]}")
 from collections import Counter
-print(f"事実 {len(F)} 件", dict(sorted(Counter(f.get("p") for f in F).items(), key=lambda x: int(x[0][1:] if x[0] else 0))))
+print(f"事実 {len(F)} 件", dict(sorted(Counter(f.get("p") or "" for f in F).items(), key=lambda x: int(x[0][1:]) if x[0] else 0)))
 print("PROBLEMS", len(err)); [print(" -", e) for e in err]
 sys.exit(1 if err else 0)

@@ -4,6 +4,7 @@
 // 古い日付や取り違えが残っていたら終了コード 1 を返す。  実行: node scripts/validate-govdojo.mjs
 import fs from 'fs';
 import path from 'path';
+import { spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 import { syncNova } from './nova-src.mjs';
@@ -63,6 +64,20 @@ const revSrc = JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', '..', 'd
 const rev = extract('REVDOJO');
 if (JSON.stringify(rev) !== JSON.stringify(revSrc)) { console.error('✗ 設計レビューの図が data/agentsec/reviews.json と違う。python3 -I data/agentsec/build_reviews.py を流し直す'); process.exit(1); }
 walk(rev, 'REVDOJO');
+
+// 攻撃試験（練習・道具の手順書）と、論点体系の答え：同じ理由で原稿と突き合わせる
+const asec = (f) => JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', '..', 'data', 'agentsec', f), 'utf8'));
+const same = (n, got, src, how) => { if (JSON.stringify(got) !== JSON.stringify(src)) { console.error(`✗ ${n} が原稿と違う。python3 -I data/agentsec/${how} を流し直す`); process.exit(1); } walk(got, n); };
+same('TESTDOJO', extract('TESTDOJO'), asec('tests.json').map(({ ref, ...d }) => d), 'build_tests.py');
+same('TESTTOOLS', extract('TESTTOOLS'), asec('tools.json'), 'build_tests.py');
+const ans = extract('TAXANS'), cite = extract('TAXCITE');
+same('TAXANS', Object.fromEntries(Object.keys(ans).sort().map((k) => [k, ans[k]])), Object.fromEntries(asec('answers.json').map((a) => [a.id, { a: a.a, rule: a.rule, trap: a.trap, doc: a.doc, cite: a.cite, ...(a.own && a.own.length ? { own: 1 } : {}) }]).sort((x, y) => (x[0] < y[0] ? -1 : 1))), 'build_answers.py');
+const gone = Object.entries(ans).flatMap(([k, v]) => v.cite.filter((c) => !cite[c]).map((c) => `${k}→${c}`));
+if (gone.length) { console.error('✗ 論点体系の答えが指す根拠が無い：' + gone.join('、')); process.exit(1); }
+walk(cite, 'TAXCITE');
+// 根拠の本文は data/govdojo から写している。写し元だけ直したときに気づけるよう、生成の道具でも確かめる（python3 が無い所では飛ばす）
+const chk = spawnSync('python3', ['-I', path.resolve(__dirname, '..', '..', 'data', 'agentsec', 'build_answers.py'), '--check'], { encoding: 'utf8' });
+if (!chk.error && chk.status !== 0) { console.error(chk.stdout || chk.stderr); process.exit(1); }
 
 let bad = 0;
 for (const r of rules) {

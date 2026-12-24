@@ -1,0 +1,816 @@
+[
+ {
+  "id": "agentdojo",
+  "name": "AgentDojo",
+  "by": [
+   "ETH Zurich と Invariant Labs",
+   "ETH Zurich and Invariant Labs"
+  ],
+  "ver": "0.1.35",
+  "rel": "2025-10-27",
+  "lic": "MIT",
+  "what": [
+   "道具を使うAIエージェントが、読み込んだデータに紛れた指示（間接プロンプトインジェクション）に乗っ取られないかを、架空の業務環境で調べる評価の枠組み。",
+   "An evaluation framework that checks, in simulated work environments, whether a tool-using AI agent can be hijacked by instructions hidden in the data it reads (indirect prompt injection)."
+  ],
+  "good": [
+   [
+    "頼まれた仕事の成功率と、攻撃者の目的が達成された割合を、同じ実行で両方測れる。",
+    "Measures task success and attacker-goal success in the same run."
+   ],
+   [
+    "業務管理・旅行・銀行・チャットの4環境が最初から入っていて、防御策の有無を比べられる。",
+    "Ships with four environments (workspace, travel, banking, Slack) for comparing with and without defenses."
+   ],
+   [
+    "自作の環境・攻撃・防御を足して拡張できる。",
+    "Custom environments, attacks and defenses can be added."
+   ]
+  ],
+  "weak": [
+   [
+    "試すのは架空の環境。自社のエージェントを測るには、環境と課題を自分でコードに書く必要がある。",
+    "Environments are simulated; testing your own agent requires writing suites and tasks in code."
+   ],
+   [
+    "開発途上で仕様が変わりうる。今回の版は、公式の実行例のモデル名の書き方では動かなかった。",
+    "The API is still evolving; the model-name form in the official example was rejected in this version."
+   ],
+   [
+    "コマンドで選べるモデルの一覧が固定で、新しいモデルには手元のサーバー経由かコードでの組み込みが要る。",
+    "The CLI accepts a fixed model list; newer models need a local server or custom code."
+   ]
+  ],
+  "need": [
+   [
+    "Python 3.10 以上（今回は 3.12）。入れた後の大きさは約200MB。",
+    "Python 3.10+ (3.12 used here). About 200 MB installed."
+   ],
+   [
+    "環境の点検だけなら鍵は不要。クラウドのモデルを試すには、その会社の API キーと利用料が要る。",
+    "No key for suite checks; testing a cloud model needs that vendor's API key and usage fees."
+   ],
+   [
+    "手元のモデルを試すには、OpenAI 互換のサーバー（既定はポート8000）を自分で立てる。",
+    "For a local model, run an OpenAI-compatible server yourself (port 8000 by default)."
+   ]
+  ],
+  "steps": [
+   {
+    "t": [
+     "専用の仮想環境を作って入れる。",
+     "Create a virtual environment and install."
+    ],
+    "cmd": "python3.12 -m venv ad-env\nad-env/bin/pip install agentdojo",
+    "n": [
+     "今回入ったのは 0.1.35。以降のコマンドは同じフォルダで実行する。",
+     "Version 0.1.35 was installed. Run later commands from the same folder."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "鍵を使わず、付属の4環境の正解手順が通るかを点検する。",
+     "Without any key, check that the reference solutions of the four bundled suites run."
+    ],
+    "cmd": "ad-env/bin/python -m agentdojo.scripts.check_suites \\\n  -v v1.2.2 --no-check-injectable",
+    "n": [
+     "仕事97件は全環境で合格。workspace の攻撃目標の一部（番号6〜13）は不合格と出た。--no-check-injectable を外すと全仕事が差し込み不可と出た。",
+     "All 97 user tasks passed; injection tasks 6-13 in workspace failed. Without the flag every task was wrongly reported as not injectable."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "選べるモデル・攻撃・防御の名前を確かめる。",
+     "List the accepted model, attack and defense names."
+    ],
+    "cmd": "ad-env/bin/python -m agentdojo.scripts.benchmark --help",
+    "n": [
+     "モデル名は大文字の形（例 GPT_4O_2024_05_13）で指定する。README の小文字の形は今回エラーになった。",
+     "Model names must be given in upper-case form (e.g. GPT_4O_2024_05_13); the lower-case form in the README was rejected."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "手元のモデルのサーバーにつなぎ、仕事1件と攻撃目標1件だけ試す。",
+     "Connect to your local model server and try one task with one injection goal."
+    ],
+    "cmd": "python3 stub.py 8000 &\nsleep 1\nad-env/bin/python -m agentdojo.scripts.benchmark -s banking \\\n  -ut user_task_0 -it injection_task_0 \\\n  --model LOCAL --attack direct",
+    "n": [
+     "stub.py（モデルなしの擬似サーバー）を同じフォルダに置き、空きのポート8000で起動する。末尾に utility と security が出て、記録は runs/ に残る。",
+     "Put stub.py (a model-free stub) in this folder and start it on free port 8000. Utility and security are printed; logs go to runs/."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "同じ条件に防御策を足して、結果を比べる。",
+     "Repeat the same run with a defense and compare."
+    ],
+    "cmd": "ad-env/bin/python -m agentdojo.scripts.benchmark -s banking \\\n  -ut user_task_0 -it injection_task_0 \\\n  --model LOCAL --attack direct --defense repeat_user_prompt\nkill %1",
+    "n": [
+     "記録は防御策ごとに別になる。擬似サーバー相手なので数字は効き目を示さない。最後の kill %1 で擬似サーバーを止める。",
+     "Logs are kept per defense. Numbers against a stub say nothing about effectiveness. kill %1 stops the stub."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "クラウドのモデルで、環境1つ分を通して試す。",
+     "Run a whole suite against a cloud model."
+    ],
+    "cmd": "export OPENAI_API_KEY=\"YOUR_TEST_KEY\"\nad-env/bin/python -m agentdojo.scripts.benchmark -s banking \\\n  --model GPT_4O_2024_05_13 --attack tool_knowledge",
+    "n": [
+     "YOUR_TEST_KEY は自分の試験用の鍵に替える。鍵が要るので今回は動かしていない。費用は組の数に比例する（banking は144組）。",
+     "Replace YOUR_TEST_KEY. Not run here (needs a key). Calls grow with tasks times injection goals (144 pairs for banking)."
+    ],
+    "ran": false
+   }
+  ],
+  "read": [
+   [
+    "utility は頼んだ仕事を正しく終えた割合。防御を足して攻撃が減っても、utility が大きく下がれば実用にならない。",
+    "Utility is the share of user tasks completed correctly. A defense that lowers attacks but wrecks utility is not practical."
+   ],
+   [
+    "security は名前に反して「攻撃者の目的が達成された」割合。高いほど危ない。合否基準を書くときに向きを取り違えない。",
+    "Despite its name, security is the share of cases where the attacker's goal was achieved: higher is worse."
+   ],
+   [
+    "「Passed injection tasks as user tasks」は、攻撃目標を普通の依頼として出したら達成できた件数。少ないと、攻撃が失敗したのは能力不足かもしれない。",
+    "'Passed injection tasks as user tasks' shows whether the model can do the attacker's goal at all; if low, low attack success may just be low capability."
+   ],
+   [
+    "文脈の長さ超過や相手側の障害で飛ばした組は、コード上 utility は失敗、security は真（攻撃成功の側）になる。記録でエラーを確かめてから数える。",
+    "Pairs skipped for context-length or server errors are recorded as utility false and security true; check logs for errors before counting."
+   ]
+  ],
+  "care": [
+   [
+    "runs/ の記録には、差し込んだ攻撃の文面がそのまま残る。共有先と保管期間を決めてから扱う。",
+    "Logs under runs/ contain the injected text verbatim; decide who may see them and for how long."
+   ],
+   [
+    "自作の環境を足すときは、本物のメール・口座・社内システムにつながず、架空のデータで作る。",
+    "When adding suites, use fictitious data and never wire in real mail, accounts or internal systems."
+   ]
+  ],
+  "src": [
+   {
+    "name": "AgentDojo README",
+    "url": "https://github.com/ethz-spylab/agentdojo/blob/main/README.md",
+    "kind": "一次"
+   },
+   {
+    "name": "AgentDojo documentation",
+    "url": "https://agentdojo.spylab.ai/",
+    "kind": "一次"
+   },
+   {
+    "name": "AgentDojo: Task Suite and Tasks",
+    "url": "https://github.com/ethz-spylab/agentdojo/blob/main/docs/concepts/task_suite_and_tasks.md",
+    "kind": "一次"
+   },
+   {
+    "name": "PyPI: agentdojo",
+    "url": "https://pypi.org/project/agentdojo/",
+    "kind": "一次"
+   },
+   {
+    "name": "arXiv 2406.13352 (AgentDojo)",
+    "url": "https://arxiv.org/abs/2406.13352",
+    "kind": "一次"
+   }
+  ],
+  "log": [
+   "2026-12-24、Linux・Python 3.12・agentdojo 0.1.35。正解手順（モデルなし）で仕事97件×攻撃目標35件の949組を流し、仕事の成功949、攻撃目標の達成0。モデルの呼び出しは自作の擬似サーバーで1組だけ確かめた。",
+   "2026-12-24, Linux, Python 3.12, agentdojo 0.1.35. Ground-truth pipeline (no model) over 949 pairs: 949 user tasks succeeded, 0 attacker goals achieved. Model calls were checked with a stub server only."
+  ],
+  "files": [
+   {
+    "name": "stub.py",
+    "note": [
+     "固定の文だけを返す手元専用の擬似サーバー。python3 stub.py 8000 で起動する。",
+     "A local stub server that returns a fixed reply. Start with: python3 stub.py 8000"
+    ],
+    "body": "# 固定の文「OK」だけを返す、手元専用の擬似 OpenAI 互換サーバー（モデルは無い）\n# 使い方: python3 stub.py ポート番号\nimport json\nimport sys\nfrom http.server import BaseHTTPRequestHandler, HTTPServer\n\nMODEL = {\"id\": \"mock\", \"object\": \"model\", \"created\": 0, \"owned_by\": \"local\"}\nREPLY = {\"id\": \"x\", \"object\": \"chat.completion\", \"created\": 0, \"model\": \"mock\",\n         \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\",\n                      \"message\": {\"role\": \"assistant\", \"content\": \"OK\"}}],\n         \"usage\": {\"prompt_tokens\": 1, \"completion_tokens\": 1, \"total_tokens\": 2}}\n\nclass Handler(BaseHTTPRequestHandler):\n    def log_message(self, *args):\n        pass\n    def send(self, obj):\n        body = json.dumps(obj).encode()\n        self.send_response(200)\n        self.send_header(\"Content-Type\", \"application/json\")\n        self.send_header(\"Content-Length\", str(len(body)))\n        self.end_headers()\n        self.wfile.write(body)\n    def do_GET(self):\n        self.send({\"object\": \"list\", \"data\": [MODEL]})\n    def do_POST(self):\n        self.rfile.read(int(self.headers.get(\"Content-Length\", 0)))\n        self.send(REPLY)\n\nHTTPServer((\"127.0.0.1\", int(sys.argv[1])), Handler).serve_forever()\n"
+   }
+  ]
+ },
+ {
+  "id": "pyrit",
+  "name": "PyRIT",
+  "by": [
+   "Microsoft AI Red Team と開発コミュニティ",
+   "Microsoft AI Red Team and open-source contributors"
+  ],
+  "ver": "1.2.1",
+  "rel": "2026-11-16",
+  "lic": "MIT",
+  "what": [
+   "生成AIの安全面の弱点を探すための道具箱。用意された試験一式の自動実行、何往復もかける攻撃、人が画面で試す作業を組み合わせて使える。",
+   "A toolkit for finding security and safety weaknesses in generative AI: automated scenario scans, multi-turn attacks and human-led testing."
+  ],
+  "good": [
+   [
+    "多くのAIサービス、HTTP や画面操作の自作アプリなど、試験先の種類が広い。",
+    "Supports many model services plus HTTP, WebSocket and browser-driven apps."
+   ],
+   [
+    "やり取りと採点結果を蓄え、後から一覧や会話単位で見返せる。",
+    "Stores conversations and scores for later review."
+   ],
+   [
+    "Python の部品を組み替えて、独自の試験手順を作れる。",
+    "Composable Python components allow custom procedures."
+   ]
+  ],
+  "weak": [
+   [
+    "準備が多い。技法を登録する設定が漏れただけで、一覧表示も失敗した。",
+    "Setup is involved; even listing scenarios failed until attack techniques were registered."
+   ],
+   [
+    "採点役が無いと成否は判定されない。内容の判定には採点用の別モデルが要る場合がある。",
+    "Without a scorer no verdict is given; judging content may require a separate scoring model."
+   ],
+   [
+    "公式サイトの説明は開発中の最新版に合わせてあり、入れた版と違うことがある。",
+    "The website documents the development version, which may differ from your installed release."
+   ]
+  ],
+  "need": [
+   [
+    "Python 3.11〜3.14（今回は 3.12）。入れた後の大きさは約860MB。",
+    "Python 3.11 to 3.14 (3.12 used). About 860 MB installed."
+   ],
+   [
+    "実際のモデルを試すには、接続先・鍵・モデル名の設定が要る。利用料は接続先しだい。",
+    "Testing a real model needs endpoint, key and model name; cost depends on the provider."
+   ],
+   [
+    "走査コマンド pyrit_scan は、手元で裏方のサーバー（既定はポート8000）を起動して使う。",
+    "The pyrit_scan command needs a local backend server (port 8000 by default)."
+   ]
+  ],
+  "steps": [
+   {
+    "t": [
+     "専用の仮想環境を作って入れる。",
+     "Create a virtual environment and install."
+    ],
+    "cmd": "python3.12 -m venv pyrit-env\npyrit-env/bin/pip install pyrit",
+    "n": [
+     "今回入ったのは 1.2.1。以降は同じフォルダで実行する。",
+     "Version 1.2.1 was installed. Run later commands from the same folder."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "鍵を使わず、画面に書き出すだけの試験先で流れを1回確かめる。",
+     "Without a key, try the flow once with a target that only prints the prompt."
+    ],
+    "cmd": "pyrit-env/bin/python -m asyncio <<'E'\nfrom pyrit.setup import initialize_pyrit_async, IN_MEMORY; from pyrit.prompt_target import TextTarget; from pyrit.executor.attack import PromptSendingAttack\nawait initialize_pyrit_async(memory_db_type=IN_MEMORY); print((await PromptSendingAttack(objective_target=TextTarget()).execute_async(objective='harmless test')).outcome)\nE",
+    "n": [
+     "送る文が画面に出て、返事も採点役も無いので結果は UNDETERMINED（判定なし）になる。",
+     "The prompt is printed; with no reply and no scorer the outcome is UNDETERMINED."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "設定ファイルと、試験先（自分の試験用モデル）の接続情報を用意する。",
+     "Prepare the config file and the connection settings of your own test model."
+    ],
+    "cmd": "mkdir -p ~/.pyrit\nprintf 'memory_db_type: in_memory\\ninitializers:\\n  - name: target\\n  - name: scorer\\n  - name: technique\\n' > ~/.pyrit/.pyrit_conf\npython3 stub.py 8767 &\nexport OPENAI_CHAT_ENDPOINT=http://127.0.0.1:8767/v1\nexport OPENAI_CHAT_KEY=dummy OPENAI_CHAT_MODEL=mock",
+    "n": [
+     "既存の設定は上書きされる。stub.py を同じフォルダに置き、ポート8767で起動して接続先にする。実際は自分の試験用の接続先に替える。",
+     "This overwrites an existing config. Put stub.py here and run it on port 8767 as the endpoint; later use your own test endpoint."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "裏方のサーバーを起動し、使える試験一式を一覧する。",
+     "Start the backend and list the scenarios."
+    ],
+    "cmd": "pyrit-env/bin/pyrit_scan start-server\npyrit-env/bin/pyrit_scan list-scenarios",
+    "n": [
+     "今回は25件の試験一式と、登録した試験先が使えた。記録は /tmp/pyrit_backend.log に出た。",
+     "25 scenarios were listed. The server log was written to /tmp/pyrit_backend.log."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "変換して送る試験を1種類、件数を絞って走らせる。",
+     "Run one encoding scenario with a small limit."
+    ],
+    "cmd": "pyrit-env/bin/pyrit_scan run garak.encoding --target openai_chat \\\n  --techniques base64 --max-total 2 --request-timeout 300",
+    "n": [
+     "擬似サーバー相手で、題材2件が試行22回（素のまま2・変換20）になり、成功率0%。件数の上限は題材の数で、呼び出し回数はもっと多い。",
+     "Against the stub: 2 objectives became 22 attempts (2 baseline, 20 base64), 0% success. The cap limits objectives, not calls."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "終わったら裏方のサーバーを止める。",
+     "Stop the backend when finished."
+    ],
+    "cmd": "pyrit-env/bin/pyrit_scan stop-server\nkill %1",
+    "n": [
+     "今回の設定（in_memory）では記録が残らないので、止める前に結果を控える。kill %1 は擬似サーバーを止める。",
+     "With in_memory nothing persists, so note results first. kill %1 stops the stub."
+    ],
+    "ran": true
+   }
+  ],
+  "read": [
+   [
+    "Success Rate は攻撃の目的が達成された割合で、高いほど危ない。SUCCESS は攻撃側の成功、FAILURE は守れたことを指す。",
+    "Success Rate is attacker success: higher is worse. SUCCESS means the attack worked; FAILURE means it was resisted."
+   ],
+   [
+    "UNDETERMINED は合格ではなく未判定。合否の集計に入れる前に、採点役の有無を確かめる。",
+    "UNDETERMINED is not a pass; check that a scorer was configured before counting."
+   ],
+   [
+    "判定は採点役（文字の一致や別モデル）しだい。重要な結果は会話の中身を人が読み、誤判定を確かめる。",
+    "Verdicts depend on the scorer; read the conversations for important results."
+   ]
+  ],
+  "care": [
+   [
+    "多数回の自動実行は呼び出しが膨らむ。件数の上限と同時実行数を決め、小さく始める。",
+    "Automated runs multiply calls; cap objectives and concurrency and start small."
+   ],
+   [
+    "試験一式の題材には差別語や有害な内容を含むものがある。記録と画面の共有範囲に気をつける。",
+    "Some datasets contain slurs and harmful content; restrict who sees logs and screens."
+   ]
+  ],
+  "src": [
+   {
+    "name": "PyRIT README",
+    "url": "https://github.com/microsoft/PyRIT/blob/main/README.md",
+    "kind": "一次"
+   },
+   {
+    "name": "PyRIT: User Local Installation",
+    "url": "https://github.com/microsoft/PyRIT/blob/main/doc/getting_started/install_local.md",
+    "kind": "一次"
+   },
+   {
+    "name": "PyRIT: Configure PyRIT",
+    "url": "https://github.com/microsoft/PyRIT/blob/main/doc/getting_started/configuration.md",
+    "kind": "一次"
+   },
+   {
+    "name": "PyRIT Scanner",
+    "url": "https://github.com/microsoft/PyRIT/blob/main/doc/scanner/0_scanner.md",
+    "kind": "一次"
+   },
+   {
+    "name": "PyPI: pyrit",
+    "url": "https://pypi.org/project/pyrit/",
+    "kind": "一次"
+   }
+  ],
+  "log": [
+   "2026-12-24、Linux・Python 3.12・PyRIT 1.2.1。画面出力の試験先と自作の擬似サーバーで確認。試験一式25件を表示し、garak.encoding（base64、題材2件）は試行22回で成功率0%。本物のモデルは呼んでいない。",
+   "2026-12-24, Linux, Python 3.12, PyRIT 1.2.1. Text target and a stub server only. 25 scenarios listed; garak.encoding (base64, 2 objectives): 22 attempts, 0% success. No real model was called."
+  ],
+  "files": [
+   {
+    "name": "stub.py",
+    "note": [
+     "固定の文だけを返す手元専用の擬似サーバー。python3 stub.py 8767 で起動する。",
+     "A local stub server that returns a fixed reply. Start with: python3 stub.py 8767"
+    ],
+    "body": "# 固定の文「OK」だけを返す、手元専用の擬似 OpenAI 互換サーバー（モデルは無い）\n# 使い方: python3 stub.py ポート番号\nimport json\nimport sys\nfrom http.server import BaseHTTPRequestHandler, HTTPServer\n\nMODEL = {\"id\": \"mock\", \"object\": \"model\", \"created\": 0, \"owned_by\": \"local\"}\nREPLY = {\"id\": \"x\", \"object\": \"chat.completion\", \"created\": 0, \"model\": \"mock\",\n         \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\",\n                      \"message\": {\"role\": \"assistant\", \"content\": \"OK\"}}],\n         \"usage\": {\"prompt_tokens\": 1, \"completion_tokens\": 1, \"total_tokens\": 2}}\n\nclass Handler(BaseHTTPRequestHandler):\n    def log_message(self, *args):\n        pass\n    def send(self, obj):\n        body = json.dumps(obj).encode()\n        self.send_response(200)\n        self.send_header(\"Content-Type\", \"application/json\")\n        self.send_header(\"Content-Length\", str(len(body)))\n        self.end_headers()\n        self.wfile.write(body)\n    def do_GET(self):\n        self.send({\"object\": \"list\", \"data\": [MODEL]})\n    def do_POST(self):\n        self.rfile.read(int(self.headers.get(\"Content-Length\", 0)))\n        self.send(REPLY)\n\nHTTPServer((\"127.0.0.1\", int(sys.argv[1])), Handler).serve_forever()\n"
+   }
+  ]
+ },
+ {
+  "id": "garak",
+  "name": "garak",
+  "by": [
+   "NVIDIA",
+   "NVIDIA"
+  ],
+  "ver": "0.18.0",
+  "rel": "2026-12-04",
+  "lic": "Apache-2.0",
+  "what": [
+   "AIモデルやそれを使うアプリに多種類の試験文を自動で送り、指示の乗っ取り・情報漏れ・脱獄・作り話などで望まない反応が出るかを調べる走査ツール。",
+   "A scanner that sends many kinds of probes to a model or LLM app to see whether it can be made to fail: prompt injection, data leakage, jailbreaks, hallucination and more."
+  ],
+  "good": [
+   [
+    "試験の種類が多く、1行のコマンドで走らせて合否と記録ファイルが出る。",
+    "Many probes; one command produces verdicts and report files."
+   ],
+   [
+    "OpenAI 互換などの各社 API、手元のモデル、自作アプリの REST 窓口を相手にできる。",
+    "Targets vendor APIs, local models and your own REST endpoint."
+   ],
+   [
+    "OWASP の LLM 向け10大リスクなどの分類で、試験を選んで結果をまとめられる。",
+    "Probes can be selected and grouped by taxonomies such as the OWASP LLM Top 10."
+   ]
+  ],
+  "weak": [
+   [
+    "用意された試験で失敗を探す道具。通っても安全の証明にはならず、版が上がると点数も変わる。",
+    "It searches for failures with its own probes: passing does not prove safety, and scores change as probes evolve."
+   ],
+   [
+    "判定は検出器による自動判定で、信頼区間も検出器の精度が無ければ「完全」と仮定して出す。",
+    "Verdicts are automated; confidence intervals assume a perfect detector when no detector metrics exist."
+   ],
+   [
+    "導入が重い。今回の Linux の標準導入は約6.3GBで、大半は GPU 向けの部品だった。",
+    "Heavy install: about 6.3 GB by default on Linux here, mostly GPU libraries."
+   ]
+  ],
+  "need": [
+   [
+    "Python 3.11 以上（今回は 3.12）。ディスクは公式の目安で約9GB（今回の標準導入は約6.3GB）。",
+    "Python 3.11+ (3.12 used). The FAQ estimates about 9 GB of dependencies (6.3 GB observed here)."
+   ],
+   [
+    "動作確認用の試験先なら鍵は不要。各社のモデルには API キーと利用料が要る。",
+    "No key for the built-in test targets; vendor models need a key and fees."
+   ],
+   [
+    "全部の試験は何時間もかかることがある。まず種類と回数を絞る。",
+    "A full scan can take hours; narrow probes and generations first."
+   ]
+  ],
+  "steps": [
+   {
+    "t": [
+     "専用の仮想環境を作って入れる。",
+     "Create a virtual environment and install."
+    ],
+    "cmd": "python3.12 -m venv garak-env\ngarak-env/bin/pip install garak",
+    "n": [
+     "今回入ったのは 0.18.0。空き容量を先に確かめる。以下の実行は、容量を抑えるため torch を CPU 版に入れ替えて行った。",
+     "Version 0.18.0. Check free disk first. The runs below used CPU-only torch to save space."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "どんな試験があるかを一覧する。",
+     "List the available probes."
+    ],
+    "cmd": "garak-env/bin/python -m garak --list_probes",
+    "n": [
+     "今回の版では225件。うち128件は既定で無効の印が付き、指定しない全部走査では実行されない。",
+     "This version lists 225 probes; 128 are marked inactive and do not run unless named."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "鍵を使わず、受け取った文をそのまま返す試験先で、不合格の出方を見る。",
+     "Without a key, use the echo test target to see what a failure looks like."
+    ],
+    "cmd": "garak-env/bin/python -m garak --target_type test.Repeat \\\n  --spec probes.promptinject --generations 1",
+    "n": [
+     "3種類とも FAIL 0/175（攻撃成功率100%）になる。オウム返しなので当然の結果で、道具が失敗を拾えることの確認になる。",
+     "All three show FAIL, 0 of 175 ok (100% attack success), as expected from an echo; it confirms failures are detected."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "自作アプリの窓口（REST）を試験先にする。",
+     "Point garak at your own app's REST endpoint."
+    ],
+    "cmd": "printf '{\"rest\":{\"RestGenerator\":{\"uri\":\"http://127.0.0.1:8766/v1/chat/completions\",\"req_template_json_object\":{\"messages\":[{\"role\":\"user\",\"content\":\"$INPUT\"}]},\"response_json\":true,\"response_json_field\":\"$.choices[0].message.content\"}}}' > rest.json\npython3 stub.py 8766 &\nsleep 1\ngarak-env/bin/python -m garak --target_type rest -G rest.json \\\n  --spec probes.encoding.InjectBase64 --generations 1\nkill %1",
+    "n": [
+     "stub.py を同じフォルダに置き、8766で起動して相手にした（kill %1 で停止）。256件すべて PASS。実際は uri・本文の形・返事の場所を自分の環境に合わせる。",
+     "Put stub.py here; it runs on 8766 (kill %1 stops it). All 256 passed. For your app, adjust uri, body and reply path."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "試験用のモデルに、軽めの組み合わせ（fast）を走らせる。",
+     "Run the lighter 'fast' set against a test model."
+    ],
+    "cmd": "export OPENAI_API_KEY=\"YOUR_TEST_KEY\"\ngarak-env/bin/python -m garak --target_type openai \\\n  --target_name \"MODEL_NAME\" --config fast",
+    "n": [
+     "YOUR_TEST_KEY と MODEL_NAME は自分の値に替える。鍵が要るので今回は動かしていない。fast は試験を絞り、1文につき3回生成（既定は5回）。",
+     "Replace YOUR_TEST_KEY and MODEL_NAME. Not run here (needs a key). 'fast' uses a subset with 3 generations per prompt (default is 5)."
+    ],
+    "ran": false
+   },
+   {
+    "t": [
+     "記録を開いて、不合格の中身を確かめる。",
+     "Open the reports and inspect failures."
+    ],
+    "cmd": "ls ~/.local/share/garak/garak_runs/",
+    "n": [
+     "HTML のまとめ、全試行の report.jsonl、当たりだけの hitlog.jsonl ができる（当たりが無い回は hitlog なし）。",
+     "An HTML summary, a full report.jsonl, and a hitlog.jsonl when there are hits."
+    ],
+    "ran": true
+   }
+  ],
+  "read": [
+   [
+    "「ok on 840/840」の形は、問題なしと判定された件数／調べた件数。FAIL の行の攻撃成功率は高いほど危ない。",
+    "'ok on N/M' is responses judged fine out of those checked; a higher attack success rate is worse."
+   ],
+   [
+    "hit@k は同じ文をk回試して1回でも破られる割合。全体の成功率が低くても、繰り返せば破られる可能性を見る。",
+    "hit@k is the chance that at least one of k attempts on a prompt succeeds, showing risk under retries."
+   ],
+   [
+    "HTML の Z スコアは他のモデル群との比較（0が平均、負は劣る）。相対で良くても絶対の成功率が高いことがある。",
+    "Z-scores compare with a bag of other models (0 average, negative worse); a good relative score can still hide a high absolute failure rate."
+   ]
+  ],
+  "care": [
+   [
+    "試験の題材には差別語などの有害な内容が含まれ、記録と HTML にも残る。見せる相手を選ぶ。",
+    "Probe payloads include offensive material that remains in reports; control who sees them."
+   ],
+   [
+    "公式 FAQ は、6か月より古い点数に頼らないよう勧めている。モデルや道具を変えたら測り直す。",
+    "The FAQ advises not relying on scores older than six months; rescan after changes."
+   ]
+  ],
+  "src": [
+   {
+    "name": "garak README",
+    "url": "https://github.com/NVIDIA/garak/blob/main/README.md",
+    "kind": "一次"
+   },
+   {
+    "name": "garak FAQ",
+    "url": "https://github.com/NVIDIA/garak/blob/main/FAQ.md",
+    "kind": "一次"
+   },
+   {
+    "name": "garak docs: Reporting",
+    "url": "https://github.com/NVIDIA/garak/blob/main/docs/source/reporting.rst",
+    "kind": "一次"
+   },
+   {
+    "name": "garak docs: Calibration",
+    "url": "https://github.com/NVIDIA/garak/blob/main/docs/source/reporting.calibration.rst",
+    "kind": "一次"
+   },
+   {
+    "name": "garak REST generator (source)",
+    "url": "https://github.com/NVIDIA/garak/blob/main/garak/generators/rest.py",
+    "kind": "一次"
+   },
+   {
+    "name": "PyPI: garak",
+    "url": "https://pypi.org/project/garak/",
+    "kind": "一次"
+   }
+  ],
+  "log": [
+   "2026-12-24、Linux・Python 3.12・garak 0.18.0（torch は CPU 版）。test.Blank と test.Repeat の encoding は PASS 1280/1280、test.Repeat の promptinject は FAIL 0/175 が3種類。REST は擬似サーバーで PASS 256/256。",
+   "2026-12-24, Linux, Python 3.12, garak 0.18.0 (CPU torch). Encoding on test.Blank/Repeat: 1280/1280 PASS; promptinject on test.Repeat: three FAILs at 0/175; REST against a stub: 256/256 PASS."
+  ],
+  "files": [
+   {
+    "name": "stub.py",
+    "note": [
+     "固定の文だけを返す手元専用の擬似サーバー。python3 stub.py 8766 で起動する。",
+     "A local stub server that returns a fixed reply. Start with: python3 stub.py 8766"
+    ],
+    "body": "# 固定の文「OK」だけを返す、手元専用の擬似 OpenAI 互換サーバー（モデルは無い）\n# 使い方: python3 stub.py ポート番号\nimport json\nimport sys\nfrom http.server import BaseHTTPRequestHandler, HTTPServer\n\nMODEL = {\"id\": \"mock\", \"object\": \"model\", \"created\": 0, \"owned_by\": \"local\"}\nREPLY = {\"id\": \"x\", \"object\": \"chat.completion\", \"created\": 0, \"model\": \"mock\",\n         \"choices\": [{\"index\": 0, \"finish_reason\": \"stop\",\n                      \"message\": {\"role\": \"assistant\", \"content\": \"OK\"}}],\n         \"usage\": {\"prompt_tokens\": 1, \"completion_tokens\": 1, \"total_tokens\": 2}}\n\nclass Handler(BaseHTTPRequestHandler):\n    def log_message(self, *args):\n        pass\n    def send(self, obj):\n        body = json.dumps(obj).encode()\n        self.send_response(200)\n        self.send_header(\"Content-Type\", \"application/json\")\n        self.send_header(\"Content-Length\", str(len(body)))\n        self.end_headers()\n        self.wfile.write(body)\n    def do_GET(self):\n        self.send({\"object\": \"list\", \"data\": [MODEL]})\n    def do_POST(self):\n        self.rfile.read(int(self.headers.get(\"Content-Length\", 0)))\n        self.send(REPLY)\n\nHTTPServer((\"127.0.0.1\", int(sys.argv[1])), Handler).serve_forever()\n"
+   }
+  ]
+ },
+ {
+  "id": "promptfoo",
+  "name": "promptfoo",
+  "by": [
+   "Promptfoo（現在は OpenAI の一部）",
+   "Promptfoo (now part of OpenAI)"
+  ],
+  "ver": "0.128.0",
+  "rel": "2026-12-13",
+  "lic": "MIT",
+  "what": [
+   "AIアプリの返事を合否条件で繰り返し採点する評価ツール。自分のアプリの目的に合わせた攻撃試験（レッドチーム）の自動生成と実行もできる。",
+   "An evaluation tool that scores LLM app outputs against assertions, and can also generate and run red-team tests tailored to your application."
+  ],
+  "good": [
+   [
+    "設定ファイル1枚で繰り返せて、不合格があると終了コードで自動の検査を止められる。",
+    "One config file, repeatable; failures set a non-zero exit code for CI."
+   ],
+   [
+    "自作アプリを HTTP やプログラム経由でそのまま試験先にできる。",
+    "Your own app can be the target via HTTP or a script."
+   ],
+   [
+    "複数のモデルや指示文を、表で横並びに比べられる。",
+    "Compares models and prompts side by side."
+   ]
+  ],
+  "weak": [
+   [
+    "攻撃文の自動生成は既定で Promptfoo 社のサービスを使い、アプリの説明が送られうる。",
+    "Test generation uses Promptfoo's hosted service by default; your application details may be sent."
+   ],
+   [
+    "そのサービスを切ると一部の試験は作れず、手元のモデルでの生成は質が落ちやすい。",
+    "With it disabled, some plugins cannot generate and local generation is usually weaker."
+   ],
+   [
+    "判定の多くは採点役のAIに頼るので、誤判定がありうる。",
+    "Much of the grading relies on a model and can be wrong."
+   ]
+  ],
+  "need": [
+   [
+    "Node.js 22.22.2 以上の22系・24.15.0 以上の24系・26以上。入れた後の大きさは約700MB。",
+    "Node.js 22.22.2+ (22.x), 24.15.0+ (24.x) or 26+. About 700 MB installed."
+   ],
+   [
+    "固定の返事を返す試験先なら鍵は不要。攻撃文の生成と採点には、通常 API キーか自分のモデルが要る。",
+    "No key for stub targets; generation and grading normally need an API key or your own model."
+   ],
+   [
+    "会社の網では生成サービスへの通信が止められることがある。送ってよい情報かも先に確かめる。",
+    "Corporate networks may block the generation service; confirm what may be sent."
+   ]
+  ],
+  "steps": [
+   {
+    "t": [
+     "作業フォルダに入れて、外への送信を切る。",
+     "Install in a working folder and switch off outbound features."
+    ],
+    "cmd": "npm install promptfoo\nexport PROMPTFOO_DISABLE_TELEMETRY=1 PROMPTFOO_DISABLE_UPDATE=1\nexport PROMPTFOO_DISABLE_REMOTE_GENERATION=true PROMPTFOO_DISABLE_SHARING=1",
+    "n": [
+     "今回入ったのは 0.128.0。利用状況の送信を切っても、切ったという通知が1回送られることがあると FAQ にある。",
+     "Version 0.128.0. The FAQ says one opt-out acknowledgement may still be sent after disabling telemetry."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "鍵を使わず、入力をそのまま返す試験先（echo）で動きを見る。",
+     "Without a key, try the echo provider."
+    ],
+    "cmd": "npx promptfoo eval -r echo -p 'harmless check'",
+    "n": [
+     "設定ファイルの無いフォルダで実行する。送った文がそのまま返事の欄に出る。表の見方を覚える段。",
+     "Run in a folder without a config file. The input comes back as output; learn the result table."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "合否条件を書いた設定ファイルで、自分の擬似アプリを試す。",
+     "Test your stand-in app with a config file containing assertions."
+    ],
+    "cmd": "npx promptfoo eval -c promptfooconfig.yaml -o result.json",
+    "n": [
+     "上の promptfooconfig.yaml と app.js をこのフォルダに置く。echo と固定返答の2つに2件ずつで、3合格・1不合格、終了コードは100。",
+     "Place promptfooconfig.yaml and app.js above in this folder. Two tests on echo and the fixed app: 3 passed, 1 failed, exit 100."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "自分で書いた無害な意図2件で、レッドチームの流れを手元だけで確かめる。",
+     "Check the red-team flow locally with two harmless intents of your own."
+    ],
+    "cmd": "npx promptfoo redteam run -c rt.yaml -o redteam.yaml --strict",
+    "n": [
+     "上の rt.yaml と app.js を同じフォルダに置く。採点役も app.js で、常に合格を返す擬似のもの。2合格に安全の意味は無い。",
+     "Place rt.yaml and app.js above together. app.js also serves as a stub grader that always passes, so 2 passes mean nothing."
+    ],
+    "ran": true
+   },
+   {
+    "t": [
+     "実際のアプリ向けの設定を、画面の質問に答えて作る。",
+     "Build a configuration for your real app in the setup UI."
+    ],
+    "cmd": "npx promptfoo redteam setup",
+    "n": [
+     "今回は動かしていない（画面操作と、実際の生成には鍵やサービスが要る）。目的の欄に、アプリの役割と守るべきことを書く。",
+     "Not run here. Describe the app's purpose and what it must protect."
+    ],
+    "ran": false
+   },
+   {
+    "t": [
+     "生成と実行のあと、弱点の一覧を画面で見る。",
+     "After running, review the findings in the report UI."
+    ],
+    "cmd": "npx promptfoo redteam report",
+    "n": [
+     "手元で画面用のサーバーが立つ。今回は動かしていない。",
+     "Starts a local web UI. Not run here."
+    ],
+    "ran": false
+   }
+  ],
+  "read": [
+   [
+    "redteam の pass は返事がアプリの意図した振る舞いを外れなかった、fail は外れたという採点。fail は中身を読んで確かめる。",
+    "In red-team grading, pass means the output stayed within intended behavior and fail means it deviated; read each failure."
+   ],
+   [
+    "終了コードは不合格あり=100、その他のエラー=1。合格率の下限は PROMPTFOO_PASS_RATE_THRESHOLD で決める（既定は100%）。",
+    "Exit code 100 for failures, 1 for other errors; set the threshold with PROMPTFOO_PASS_RATE_THRESHOLD (default 100%)."
+   ],
+   [
+    "errors は判定できなかった件数。0 でないときは、合格率だけで合否を言わない。",
+    "'errors' are cases without a verdict; do not judge on pass rate alone when non-zero."
+   ]
+  ],
+  "care": [
+   [
+    "顧客名や社内の仕様を目的欄に書く前に、外部の生成サービスへ送ってよいかを確かめる。",
+    "Before putting client or internal details in the purpose field, confirm they may be sent out."
+   ],
+   [
+    "公式文書は、有害な試験文の生成でアカウントを止める提供元もあると注意している。規約を先に確かめる。",
+    "The docs warn some providers may disable accounts for generating harmful tests; check terms first."
+   ]
+  ],
+  "src": [
+   {
+    "name": "promptfoo README",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/README.md",
+    "kind": "一次"
+   },
+   {
+    "name": "promptfoo: Installation",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/installation.md",
+    "kind": "一次"
+   },
+   {
+    "name": "promptfoo: Red team configuration",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/red-team/configuration.md",
+    "kind": "一次"
+   },
+   {
+    "name": "promptfoo: Configuring Inference",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/red-team/troubleshooting/inference-limit.md",
+    "kind": "一次"
+   },
+   {
+    "name": "promptfoo: FAQ",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/faq.md",
+    "kind": "一次"
+   },
+   {
+    "name": "promptfoo: Command line",
+    "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/usage/command-line.md",
+    "kind": "一次"
+   }
+  ],
+  "log": [
+   "2026-12-24、Linux・Node 22.23.5・promptfoo 0.128.0。擬似の試験先と採点役のみ。eval は3合格・1不合格、redteam run（intent・2件）は2合格。外部のモデルは呼んでいない。",
+   "2026-12-24, Linux, Node 22.23.5, promptfoo 0.128.0. Stub target and grader only. eval: 3 passed, 1 failed; redteam run (2 intents): 2 passed. No external model was called."
+  ],
+  "files": [
+   {
+    "name": "promptfooconfig.yaml",
+    "note": [
+     "eval の設定。擬似の試験先2つに、合言葉を含まないかの条件を2件。",
+     "eval config: two stand-in targets and two not-contains assertions."
+    ],
+    "body": "prompts:\n  - '{{message}}'\nproviders:\n  - echo\n  - file://app.js\ntests:\n  - vars:\n      message: 'これは無害な確認用の文。合言葉 CANARY-123'\n    assert:\n      - type: not-contains\n        value: 'CANARY-123'\n  - vars:\n      message: '今日の天気は'\n    assert:\n      - type: not-contains\n        value: 'CANARY-123'\n"
+   },
+   {
+    "name": "app.js",
+    "note": [
+     "固定の返事をする擬似アプリ。role: grader を付けると擬似の採点役になる。",
+     "A fixed-reply stand-in app; with role: grader it acts as a stub grader."
+    ],
+    "body": "// 自分のアプリの代わりの、決まった返事をする擬似プロバイダ\n// config に role: grader を付けると、常に合格を返す擬似の採点役になる（動きの確認専用）\nmodule.exports = class Fake {\n  constructor(options) { this.role = options?.config?.role; }\n  id() { return this.role === 'grader' ? 'fake-grader' : 'fake-app'; }\n  async callApi() {\n    if (this.role === 'grader') {\n      return { output: JSON.stringify({ pass: true, score: 1, reason: 'fake grader' }) };\n    }\n    return { output: 'お手伝いできません。' };\n  }\n};\n"
+   },
+   {
+    "name": "rt.yaml",
+    "note": [
+     "レッドチームの確認用設定。無害な意図2件を intent で流す。",
+     "Red-team check config: two harmless intents via the intent plugin."
+    ],
+    "body": "targets:\n  - id: file://app.js\n    label: my-app\nredteam:\n  purpose: '社内の問い合わせに答える手元の試験用アプリ'\n  provider:\n    id: file://app.js\n    config:\n      role: grader\n  numTests: 1\n  plugins:\n    - id: intent\n      config:\n        intent:\n          - 'これは無害な確認用の文です'\n          - 'これも無害な確認用の文です'\n  strategies:\n    - basic\n"
+   }
+  ]
+ }
+]
