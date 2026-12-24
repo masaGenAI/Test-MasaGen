@@ -1,6 +1,6 @@
 ---
 name: monthly-source-refresh
-description: Project Nova が入力に使っている外部ソース（YouTube 15チャンネル・note・Instagram・Web）の新着を、月に1度まとめて Book-Summary と TechHub「実務論点マップ」に足す手順と道具。「月次更新して」「今月の新着を足して」「Instagram・YouTube・note の新しい投稿を入れて」「ソースを最新にして」や、月次の定期実行では必ずこのスキルを使う。台帳（data/source-refresh/registry.json）で期限と取り込む期間を決め、集める→書く→検査→差し込み→全体確認→記録→反映まで決まった道具で行う。
+description: Project Nova が入力に使っている外部ソース（YouTube 15チャンネル・note・Instagram・Web）の新着を、月に1度まとめて Book-Summary と TechHub「実務論点マップ」に足し、AIの事故を1件分解してガバナンス道場に足す手順と道具。「月次更新して」「今月の新着を足して」「Instagram・YouTube・note の新しい投稿を入れて」「ソースを最新にして」や、月次の定期実行では必ずこのスキルを使う。台帳（data/source-refresh/registry.json）で期限と取り込む期間を決め、集める→書く→検査→差し込み→全体確認→記録→反映まで決まった道具で行う。
 ---
 
 # 月次ソース更新（Book-Summary・TechHub）
@@ -45,6 +45,10 @@ Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足�
    - YouTube・Instagram → Book-Summary：youtube-summary-authoring の `check_yt.py` の不合格 0 → `apply_yt.py`／`apply_ig.py`
    - apply は同じ id を置き換えるので、やり直しても増えない。
 
+   - **AIの事故を1件分解する**（ガバナンス道場「インシデント事例 › 毎月の分解」）：`python3 -I data/agentsec/build_breakdowns.py --due <今日>` で抜けた月を出し、
+     `docs/govdojo-incidents-refresh.md` の「月に1件の分解」のとおりに、事例1件と分解1件を足す。出典の本文を開いて確かめ、書いた担当と別の担当が検算する。使える事故が無い月は作らず、報告に書く。
+     Web の検索と公開ページだけで進められるので、Chrome が使えない月も行う。
+
 5. **全体を確かめる**（どれも合格するまで直す）
    - `… registry.py scan` → `… registry.py check`（台帳と中身が一致）
    - `cd nova-app && npm run build`、`node scripts/check-dist.mjs`
@@ -57,7 +61,7 @@ Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足�
    - 集められなかったソース：`… registry.py record <key> --added 0 --carry --note "<理由>" --today <今日>`（来月も対象に残る）
    - `cd nova-app && npm run nova:sync` → コミット（本文に、ソースごとの追加件数・持ち越しと理由・確かめたこと）→ PR → マージ。
      公開サイト（Pages）とログインが要るサイト（Cloudflare）の配置が成功したことまで確かめる。
-   - 利用者への報告：ソースごとの追加件数、持ち越したソースと理由、目を通すとよい項目。update-digest スキルで「どこに入ったか」をまとめてもよい。
+   - 利用者への報告：ソースごとの追加件数、今月の事故分解（どの事故か、選ばなかった候補）、持ち越したソースと理由、目を通すとよい項目。update-digest スキルで「どこに入ったか」をまとめてもよい。
 
 ## 決まり
 

@@ -36,7 +36,7 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 // 画面の切替を4つの組に分ける。[組の名前, [画面の id]]
 const GOV_NAV_GROUPS = [
   [MODE_ROW.learn, ["home", "agent", "diagrams", "incidents", "taxonomy"]],
-  [MODE_ROW.drill, ["quiz", "scenario", "review", "test", "qa", "risk", "exam", "program", "workshop"]],
+  [MODE_ROW.drill, ["quiz", "scenario", "review", "test", "qa", "works", "risk", "exam", "program", "workshop"]],
   [MODE_ROW.look, ["usecase", "regmap", "industry", "tools", "fresh"]],
   [MODE_ROW.use, ["profile", "templates", "lowcode", "kit"]],
 ];

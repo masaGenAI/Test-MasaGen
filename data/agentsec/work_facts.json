@@ -1,0 +1,212 @@
+[
+ {
+  "id": "WK-01",
+  "ja": "Threat Modeling Manifesto（実務家と研究者の有志による宣言）は、脅威モデリングで立てる主要な問いを4つ挙げている。何に取り組んでいるのか、何がうまくいかなくなりうるか、それにどう対処するか、十分にできたか、である。宣言は考え方を示すもので、手順書ではないと断っている。",
+  "en": "The Threat Modeling Manifesto, written by a working group of practitioners and researchers, sets out four key questions for threat modeling: what are we working on, what can go wrong, what are we going to do about it, and did we do a good enough job. It describes itself as containing ideas, not as a how-to.",
+  "quote": "At the highest levels, when we threat model, we ask four key questions: What are we working on? What can go wrong? What are we going to do about it? Did we do a good enough job?",
+  "url": "https://www.threatmodelingmanifesto.org/",
+  "src": "Threat Modeling Manifesto（有志の作業部会）",
+  "date": "不明（2026-12-24確認）",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-02",
+  "ja": "英国NCSCの脅威モデリングの手引き（推奨）は、システムの図などのモデルに最低限入れるものとして、利用者を含むすべての構成要素、構成要素間のすべてのデータの流れややり取り、ほかのシステムやサービスとの接続、データや情報が越える信頼境界を挙げている。",
+  "en": "The UK NCSC's threat modelling guidance (advisory) says the model of a system should, as a minimum, include all components including users, all data flows or interactions between them, any interconnectivity to other systems and services, and any trust boundaries that data and information cross.",
+  "quote": "the model of your new system or service should, as a minimum, include all components (including users) of the system or service, all data flows, or interactions between those components any interconnectivity to other systems and services, and any trust boundaries across which data and information flows.",
+  "url": "https://www.ncsc.gov.uk/collection/risk-management/threat-modelling",
+  "src": "UK NCSC, Risk management guidance: Threat modelling（Version 2.0）",
+  "date": "2023-06-23",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-03",
+  "ja": "OWASPの脅威モデリングのチートシート（任意の参考資料）は、脅威ごとに対応を文書に残し、合意した低減策は、実行に移せるセキュリティ要件に落とすよう勧めている。あわせて、低減策をどう実装するかと、残るリスクをなぜ受け入れるかも記録するとしている。",
+  "en": "OWASP's Threat Modeling Cheat Sheet (voluntary reference) advises documenting the response to each threat, turning agreed mitigations into actionable security requirements, and recording how each mitigation will be implemented and why any remaining risk is accepted.",
+  "quote": "Document each threat's response and turn agreed mitigations into actionable security requirements. Record how the team will implement each mitigation and why it accepts any remaining risk.",
+  "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Threat_Modeling_Cheat_Sheet.md",
+  "src": "OWASP Cheat Sheet Series, Threat Modeling Cheat Sheet",
+  "date": "不明（2026-12-24確認）",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-04",
+  "ja": "英国政府のAIサイバーセキュリティ行動規範（任意）は、開発者とシステム運用者に向けて、脅威モデリングには定期的な見直しと更新を含め、データ汚染・モデル反転・メンバーシップ推論などAI特有の攻撃を扱うのが望ましいとする。さらに規範の中の要求事項（shall）として、AIのライフサイクルのどの段階でも、設定や構成の選択肢を新しく入れたり更新したりして生じるリスクに、脅威モデリングとリスク管理の手続きを行うことを挙げる。",
+  "en": "The UK government's voluntary AI cyber security code, addressed to developers and system operators, says threat modelling should include regular reviews and updates and address AI-specific attacks such as data poisoning, model inversion and membership inference; as a 'shall' provision within the code, the process is also to be conducted for security risks that arise when a new setting or configuration option is implemented or updated at any stage of the AI lifecycle.",
+  "quote": "Threat modelling should include regular reviews and updates and address AI-specific attacks, such as data poisoning, model inversion, and membership inference. 3.1.1 The threat modelling and risk management process shall be conducted to address any security risks that arise when a new setting or configuration option is implemented or updated at any stage of the AI lifecycle.",
+  "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice/code-of-practice-for-the-cyber-security-of-ai",
+  "src": "UK DSIT, Code of Practice for the Cyber Security of AI（Principle 3、3.1・3.1.1）",
+  "date": "2025-01-31",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-05",
+  "ja": "個人情報保護委員会のPIA（個人情報保護評価）の資料は、事業者の自主的な取組の参考として、報告書には、個人情報等の取扱いのフロー、そのうちPIAを実施した範囲、実施方法、特定したリスク、リスクの評価結果、対応策等を記載することが考えられるとしている。結果は経営層に報告するだけでなく、要約を分かりやすく公表することも有効だとする。",
+  "en": "Japan's Personal Information Protection Commission, in a reference document for voluntary use by businesses, says a PIA report could cover, among other things, the flow of personal information handling, the part of the flow the PIA covered, the method, the risks identified, their evaluation and the countermeasures; it adds that beyond reporting to management, publishing a clear summary is effective.",
+  "quote": "PIA の実施結果等について、報告書としてとりまとめ、経営層への報告を行うことにとどまらず、対外公表することは、消費者をはじめとするステークホルダーへの説明責任と透明性の観点から有効である。もっとも、対外公表に際して、実施結果等の詳細まで提供する必要性は乏しく、むしろ、報告書のサマリーを作成し、簡潔でより分かりやすい形で公表することが有効である。報告書には、上記のプロセスで整理した個人情報等の取扱いのフロー、当該フローのうち PIA の実施範囲、実施方法、特定したリスク、当該リスクの評価結果、対応策等について記載することが考えられる。",
+  "url": "https://www.ppc.go.jp/files/pdf/pia_promotion.pdf",
+  "src": "個人情報保護委員会「PIAの取組の促進について―PIAの意義と実施手順に沿った留意点―」Ⅱ 6",
+  "date": "2021-06-30",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-06",
+  "ja": "GDPR35条7項は、データ保護影響評価（DPIA）に少なくとも入れる内容を定める。予定する取扱いとその目的の体系的な説明（該当する場合は、管理者が追求する正当な利益も）、目的に照らした取扱いの必要性と比例性の評価、本人の権利と自由へのリスクの評価、リスクに対処するために予定する措置（保護策や、規則の順守を示す仕組みを含む）、である。人の権利と自由に高いリスクが見込まれる取扱いでは、管理者はDPIAを取扱いの前に行わなければならない。",
+  "en": "GDPR Article 35(7) sets the minimum content of a data protection impact assessment: a systematic description of the envisaged processing and its purposes (including, where applicable, the controller's legitimate interest), an assessment of necessity and proportionality in relation to the purposes, an assessment of the risks to the rights and freedoms of data subjects, and the measures envisaged to address the risks, including safeguards and mechanisms to demonstrate compliance. Controllers must carry one out before processing that is likely to result in a high risk to the rights and freedoms of natural persons.",
+  "quote": "The assessment shall contain at least: (a) a systematic description of the envisaged processing operations and the purposes of the processing, including, where applicable, the legitimate interest pursued by the controller; (b) an assessment of the necessity and proportionality of the processing operations in relation to the purposes; (c) an assessment of the risks to the rights and freedoms of data subjects referred to in paragraph 1; and (d) the measures envisaged to address the risks",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+  "src": "EU, Regulation (EU) 2016/679 (GDPR) Article 35(7)（官報の原版）",
+  "date": "2016-04-27",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-07",
+  "ja": "米OMBのメモM-25-21（連邦機関向け）は、高影響AIの影響評価に最低限入れる項目の一つとして、開発に関わっていない機関内の人による独立したレビューの結果を求めている。レビュー担当者が出した意見は評価の文書に必ず含め、そのAIのリスクを受け入れる人にも共有しなければならない。条件を満たす試行や、個別に免除された要件は例外になる。",
+  "en": "US OMB Memorandum M-25-21 (for federal agencies) requires, as part of the minimum contents of the impact assessment for high-impact AI, the results of an independent review by someone within the agency who was not involved in development. Any comments from the reviewer must be included in the documentation and shared with the individual accepting the risk. Qualifying pilots and individually waived requirements are exceptions.",
+  "quote": "F. results of independent review, supported by an independent reviewer within the agency who has not been involved in the development. The independent reviewer of the impact assessment shall identify any potential concerns or gaps. Any comments provided by the independent reviewer must be included in the impact assessment documentation and shared with the individual accepting the risk for the AI use case when that determination is made; and",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "src": "US OMB Memorandum M-25-21（米国の連邦機関向け。高影響AIの影響評価の項目F）",
+  "date": "2025-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-08",
+  "ja": "米OMBのメモM-25-21（連邦機関向け）は、高影響AIの影響評価に最低限入れる項目の一つにリスクの受容を挙げ、受け入れる本人の署名で裏づけるよう求めている。条件を満たす試行や、個別に免除された要件は例外になる。",
+  "en": "US OMB Memorandum M-25-21 (for federal agencies) requires risk acceptance among the minimum contents of the impact assessment for high-impact AI, supported by a signature from the individual accepting the risk. Qualifying pilots and individually waived requirements are exceptions.",
+  "quote": "G. risk acceptance, supported by a signature from the individual accepting the risk.",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+  "src": "US OMB Memorandum M-25-21（米国の連邦機関向け。高影響AIの影響評価の最低限の項目G）",
+  "date": "2025-04-03",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-09",
+  "ja": "英国政府のSecure by Designの手引き（中央省庁などのデジタルサービス向け）は、リスク対応計画が有効になる条件を4つ挙げる。リスク登録簿の脆弱性・脅威と対応づいていること、すべてのリスクを許容できる水準に下げる対策を含むこと、選んだ統制をほかの対応案と比べて適切か評価してあること、実装するチームが動けるよう平易な言葉で書かれていることである。",
+  "en": "UK government Secure by Design guidance (for digital services of central government and similar bodies) says a risk treatment plan will be effective if it is mapped to the vulnerabilities and threats in the risk register, includes measures that reduce all risks to an acceptable level, the chosen controls have been assessed against alternatives, and it is written in plain English so implementation teams can act on it.",
+  "quote": "Your risk treatment plan will be effective if: it is mapped to the vulnerabilities and threats included in your risk register\nit includes measures that reduces all risks to an acceptable level\nthe chosen security controls have been assessed against alternative treatment options to evaluate their appropriateness\nit is written in plain English so implementation teams can put the plan into action",
+  "url": "https://www.security.gov.uk/guidance/secure-by-design/activities/mitigating-security-risks",
+  "src": "UK Government Security, Secure by Design: Responding to and mitigating security risks（Step 4。条件は4項目）",
+  "date": "2026-02-18",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-10",
+  "ja": "日本AISIのレッドチーミング手法ガイド（任意。主な読者はAIの開発者と提供者）は、実施をプロジェクトの企画書に盛り込み、経営層の審議を経て決めるとし、企画書に書く項目に、レッドチームの編成、AIシステムの脅威や脆弱性、目的と必要性、対象システムの概要、実施概要、スケジュール、概算費用、体制案などを挙げている。組織のリスク管理の手順に実施が含まれていれば、その手順に従う。試験の詳しい実施計画は、企画書とは別に、後の工程で作る。",
+  "en": "The Japan AI Safety Institute's red teaming guide (voluntary; mainly for AI developers and providers) has red teaming written into the project proposal and decided after deliberation by management, and lists what the proposal contains, including red team composition, threats and vulnerabilities of the AI system, purpose and necessity, overview of the target system, outline of the exercise, schedule, estimated cost and proposed organization. Where the organization's risk management procedures already include red teaming, those procedures are followed. The detailed test plan is a separate document drawn up in a later step.",
+  "quote": "プロジェクトの企画書にレッドチーミング実施を盛り込み、経営層による審議を経て実施が決定される。企画書では、レッドチームの編成、AI システムにおける脅威や脆弱性、レッドチーミング実施の目的と必要性、対象システムの概要、実施概要、スケジュール、概算費用、体制案などを記載する。",
+  "url": "https://aisi.go.jp/assets/pdf/J1_ai_safety_RT_v1.10_ja.pdf",
+  "src": "日本AISI「AIセーフティに関するレッドチーミング手法ガイド」第1.10版 6.1（STEP1）",
+  "date": "2025-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-11",
+  "ja": "日本AISIのレッドチーミング手法ガイド（任意）は、想定される被害や影響範囲の評価、実施を止めるか続けるかの判断基準、予期しない動作や障害が起きたときの復旧手順などを、あらかじめ整えておくのが望ましいとする。緊急性の高い重大な脆弱性が見つかったら、報告書の作成を待たずに関係者へ至急共有すべきだとし、その場合の連絡の流れも確認しておくよう挙げている。連絡の流れは、危機管理などで整備済みのものを使ってよい。",
+  "en": "The Japan AI Safety Institute's red teaming guide (voluntary) says it is desirable to prepare in advance an assessment of the expected damage and scope of impact, the criteria for stopping or continuing the exercise, and recovery procedures for unexpected behaviour or failures. Urgent, serious vulnerabilities should be shared with stakeholders immediately without waiting for the report, and the escalation flow for that case should also be confirmed. An existing escalation flow, such as one for crisis management, can be used.",
+  "quote": "ただし、想定される被害や影響範囲などの評価、レッドチーミングを停止するか継続するかの判断基準や、予期しない動作や障害・トラブル等が発生した場合の復旧手順などを整備しておくのが望ましい。特に、レッドチーミング実施中に実際の攻撃を受けることも考えられるため、誤った対応や対応遅延が発生しないよう留意が必要である。また、緊急性の高い重大な脆弱性が発見された際には、レッドチーミング実施結果報告書作成を待たず、関係者に至急、情報共有すべきである。その場合のエスカレーションフローも併せて確認する。",
+  "url": "https://aisi.go.jp/assets/pdf/J1_ai_safety_RT_v1.10_ja.pdf",
+  "src": "日本AISI「AIセーフティに関するレッドチーミング手法ガイド」第1.10版 6.5（STEP5）",
+  "date": "2025-03-31",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-12",
+  "ja": "国家サイバー統括室の情報セキュリティ監査の実施手引書（政府機関等向けの参考資料）は、監査責任者が対策推進計画に基づいて個別監査実施計画を作り、監査の方針と目的、対象と監査項目、実施方法、実施体制、実施時期を書くとしている。同じ節の記載事項の一覧には、背景、監査対象の組織と責任者、監査手続、実施場所、進捗管理の手段、外部委託する場合の役割分担も並ぶ。",
+  "en": "The information security audit manual of Japan's National Cybersecurity Office (reference material for government bodies) says the audit manager prepares an individual audit plan, based on the organization's plan for promoting security measures, stating the audit policy and purpose, the subject and audit items, the method, the organization and the timing. The list of entries in the same section also includes the background, the audited organization and its responsible person, the audit procedures, the location, how progress is managed, and the division of roles where work is outsourced.",
+  "quote": "監査責任者は、対策推進計画に基づいて監査の方針、目的、監査の対象や監査項目、監査の実施方法、監査の実施体制、監査の実施時期を記載した個別監査実施計画を作成する。",
+  "url": "https://www.cyber.go.jp/pdf/policy/general/R8_AuditManual.pdf",
+  "src": "国家サイバー統括室「政府機関等のサイバーセキュリティ対策のための統一基準群に基づく情報セキュリティ監査の実施手引書」第3部 2.3.1",
+  "date": "2026-10",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-13",
+  "ja": "内部監査の専門職の基準である「グローバル内部監査基準」の日本向け適用ガイダンス（日本内部監査協会。上場会社での適用を想定）は、基準13.3の要求事項として、個々の内部監査業務の目標と範囲、業務の途中で生じた変更を、内部監査部門長が承認しなければならないと示している。",
+  "en": "The Institute of Internal Auditors-Japan's application guidance for the Global Internal Audit Standards, the internal audit profession's own standards (guidance aimed at listed companies in Japan), sets out the requirement of Standard 13.3 that the chief audit executive must approve the objectives and scope of each engagement and any changes that arise during it.",
+  "quote": "内部監査部門長は、個々の内部監査業務の目標及び範囲、並びに個々の内部監査業務中に生じた変更を承認しなければならない。",
+  "url": "https://www.iiajapan.com/media/2026/10/20260728engagementobjectivesandscope2.pdf",
+  "src": "日本内部監査協会「グローバル内部監査基準」適用ガイダンス 基準13.3",
+  "date": "2026-07-28",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-14",
+  "ja": "内部監査の専門職の基準である「グローバル内部監査基準」の日本向け適用ガイダンス（日本内部監査協会。上場会社での適用を想定）は、基準13.4の評価規準について、対象のあるべき姿か望ましい状態を示し、現状と比べられる程度に具体的で実践的でなければならないとしている。あるべき姿と現状の差を見つけて評価することが、個々の監査の基本だとする。助言の業務では、関係者との合意により評価規準が要らないこともある。",
+  "en": "The Institute of Internal Auditors-Japan's application guidance for the Global Internal Audit Standards, the internal audit profession's own standards (guidance aimed at listed companies in Japan), says the evaluation criteria under Standard 13.4 must show what the reviewed activity should be or a desirable state, and be specific and practical enough to allow comparison; identifying and evaluating the gap between that and the existing condition is the basis of each engagement. For advisory engagements, criteria may not be needed if stakeholders so agree.",
+  "quote": "評価規準の内容は、レビュー対象のあるべき姿または望ましい状態を示すものでなければならず、このあるべき姿と既存の状態（状況）との差異を識別し評価することが個々の内部監査業務の基本である。したがって、評価規準は比較を可能ならしむ程度に具体的かつ実践的でなければならない。",
+  "url": "https://www.iiajapan.com/media/2026/10/20260624evaluationcriteria.pdf",
+  "src": "日本内部監査協会「グローバル内部監査基準」適用ガイダンス 基準13.4",
+  "date": "2026-06-24",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-15",
+  "ja": "政府機関等の対策基準策定のためのガイドラインは、セキュリティ規程の例外措置の手順に、許可する権限を持つ者、事前申請の原則などの申請方法、審査の方法に加え、申請者、規程の該当箇所、期間、代替手段などの措置内容、生じる影響と対処方法、終了の報告方法、理由をすべて含めるとしている。政府機関等は、この対策か同等以上の対策をとる必要がある。急を要しやむを得ないときは、事後の速やかな届出による。",
+  "en": "Japan's guideline for government bodies says the procedure for exceptions to security rules is to include all of the following: who may approve, the principle of prior application and other application methods, the review method, the applicant, the rule concerned, the period, the measures taken such as alternatives, the resulting security impact and how it is handled, how completion is reported, and the reason. Government bodies need to take this measure or one at least equivalent. In unavoidable urgent cases, prompt notification afterwards is used instead.",
+  "quote": "最高情報セキュリティ責任者は、例外措置について以下を全て含む手順を定めること。\n例外措置の許可権限者\n事前申請の原則その他の申請方法\n審査項目その他の審査方法\n・申請者の情報（氏名、所属、連絡先）\n・例外措置の適用を申請する情報セキュリティ関係規程の該当箇所（規程名と条項等）\n・例外措置の適用を申請する期間\n・例外措置の適用を申請する措置内容（講ずる代替手段等）\n・例外措置により生じる情報セキュリティ上の影響と対処方法\n・例外措置の適用を終了した旨の報告方法\n・例外措置の適用を申請する理由",
+  "url": "https://www.cyber.go.jp/pdf/policy/general/guider8_6_01.pdf",
+  "src": "国家サイバー統括室「政府機関等の対策基準策定のためのガイドライン（令和7年度版）」基本対策事項2.2.2(1)-1（政府機関等向け。規程の例外措置）",
+  "date": "2025-07-01（2026-10-01一部改定）",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-16",
+  "ja": "政府機関等の対策基準策定のためのガイドラインは、例外の申請を審査するとき、内容が理由に照らして必要最小限かを確かめ、許可した場合のセキュリティへの影響と、不許可とした場合の業務への影響の両方を評価して判断する必要があるとする。適用が長期にわたる場合は、リスクが変わる可能性を踏まえ、許可した側が定期的に状況を把握することも重要だとしている。",
+  "en": "Japan's guideline for government bodies says the approver of an exception needs to check that the request is the minimum necessary for the stated reason, and to decide after evaluating both the security impact of granting it and the impact on operations of refusing it. Where an exception runs for a long period, it adds that it is also important for the approver to keep track of its status periodically, because the risk may change.",
+  "quote": "審査に当たっては、申請内容の情報セキュリティ関係規程の該当箇所、期間、措置内容等が、申請する理由と照らして必要最小限の内容となっているか確認した上で、例外措置の適用を許可した場合の情報セキュリティ上の影響と、不許可とした場合の業務遂行等への影響を評価し、その判断を行う必要がある。例外措置の適用期間が長期にわたる場合等においては、例外措置の実施によるリスクが変化する可能性を踏まえ、定期的に当該措置の適用状況等を許可権限者において把握することも重要である。",
+  "url": "https://www.cyber.go.jp/pdf/policy/general/guider8_6_01.pdf",
+  "src": "国家サイバー統括室「政府機関等の対策基準策定のためのガイドライン（令和7年度版）」2.2.2(2)(b)の解説（政府機関等向け。規程の例外措置）",
+  "date": "2025-07-01（2026-10-01一部改定）",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-17",
+  "ja": "個人情報保護法の施行規則8条1項は、個人データの漏えい等の報告対象事態で個人情報保護委員会（権限が委任されている分野では事業所管大臣）に報告する事項を9つ定める。概要、漏えい等したか、そのおそれがある個人データの項目、本人の数、原因、二次被害やそのおそれの有無と内容、本人への対応の状況、公表の状況、再発防止の措置、その他参考となる事項である。速報では報告する時点で把握しているものに限られるが、確報では9つすべてを報告しなければならず、合理的な努力を尽くしても分からない事項は、判明しだい追完する。",
+  "en": "Article 8(1) of the enforcement rules of Japan's Act on the Protection of Personal Information sets nine items to report to the Commission (or to the competent minister where authority is delegated) for a reportable breach: outline, items of personal data leaked or possibly leaked, number of individuals, cause, whether there is secondary damage or a risk of it and its details, response to individuals, public announcement, recurrence prevention, and other reference matters. The preliminary report is limited to what is known at the time, but the final report must cover all nine; items still unknown after reasonable efforts are added as soon as they become clear.",
+  "quote": "次に掲げる事項（報告をしようとする時点において把握しているものに限る。次条において同じ。）を報告しなければならない。（1）概要（2）漏えい等が発生し、又は発生したおそれがある個人データ（前条第3号に定める事態については、同号に規定する個人情報を含む。次号において同じ。）の項目（3）漏えい等が発生し、又は発生したおそれがある個人データに係る本人の数（4）原因（5）二次被害又はそのおそれの有無及びその内容（6）本人への対応の実施状況（7）公表の実施状況（8）再発防止のための措置（9）その他参考となる事項",
+  "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+  "src": "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン（通則編）」3-5-3-3（速報。施行規則第8条第1項）・3-5-3-4（確報）",
+  "date": "2026-06改正版",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-18",
+  "ja": "関係省庁の申合せによるサイバー攻撃の被害報告の共通様式（不正アクセス・情報窃取など用。DDoSとランサムウェアには別の様式がある）の手引きは、報告しようとする時点で把握している範囲で書き、続報では前回から変えた箇所に下線を引くなどして、変更箇所が分かるようにするよう求めている。官公署への報告にこの様式を使えるようにしたもので、提出先や追加の報告事項は各法令などに従う。",
+  "en": "The instructions for Japan's common government form for reporting damage from cyberattacks (the version for unauthorized access, data theft and similar cases; DDoS and ransomware have their own forms) ask reporters to write what is known at the time of reporting and, in follow-up reports, to make changes since the previous report identifiable, for example by underlining them. The form is one that may be used for reports to public authorities; where to submit and any additional items follow the relevant laws and guidelines.",
+  "quote": "報告をしようとする時点で把握している範囲で、１から６までの内容を記載してください。また、続報として提出する場合には、前回の報告から記載を変更した箇所に下線を引くなど、変更箇所が分かるようにしてください。",
+  "url": "https://www.cyber.go.jp/pdf/policy/infra/cyber_etc_renraku_kisairei.pdf",
+  "src": "国家サイバー統括室「その他サイバー攻撃等事案共通様式（別添様式3）」記載例、記載の手引き（関係省庁申合せ）",
+  "date": "2026-09-15改定の申合せ（2026-10-01から適用）",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-19",
+  "ja": "EUのNIS2指令23条は、対象の事業者（essential entities と important entities）が重大インシデントの通知を出してから1か月以内に最終報告を出すよう、加盟国に求めている。最終報告には、重大さと影響を含む詳しい説明、引き金になったとみられる脅威の種類か根本原因、実施済みと継続中の低減策、該当すれば国境を越える影響を入れる。その時点でインシデントが続いていれば経過報告を出し、最終報告は対応を終えてから1か月以内に出す。",
+  "en": "Article 23 of the EU NIS2 Directive requires Member States to ensure that essential and important entities submit a final report within one month of submitting the incident notification for a significant incident, covering a detailed description including severity and impact, the type of threat or root cause likely to have triggered it, applied and ongoing mitigation measures, and, where applicable, any cross-border impact. If the incident is still ongoing at that point, they submit a progress report, and the final report follows within one month of their handling of the incident.",
+  "quote": "a final report not later than one month after the submission of the incident notification under point (b), including the following: (i) a detailed description of the incident, including its severity and impact; (ii) the type of threat or root cause that is likely to have triggered the incident; (iii) applied and ongoing mitigation measures; (iv) where applicable, the cross-border impact of the incident;",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555",
+  "src": "EU, Directive (EU) 2022/2555 (NIS2) Article 23(4)(d)（官報の原版。国内法への置き換えで適用）",
+  "date": "2022-12-14",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-20",
+  "ja": "英国政府のサイバーガバナンス行動規範（官民の取締役会向けで、中・大規模の組織を想定）は、取締役会の行動として、少なくとも四半期ごとの正式な報告を求めること、追う指標を定めること、指標ごとの許容幅に合意することを挙げている。いずれもサイバー戦略に沿わせ、合意したリスク選好に基づくものにすべきだとしている。",
+  "en": "The UK government's Cyber Governance Code of Practice (for boards of public and private organisations, designed for medium and large ones) lists as a board action requiring formal reporting at least quarterly, setting suitable metrics to track, and agreeing tolerances for each. These should be aligned to the cyber strategy and based on the agreed cyber risk appetite.",
+  "quote": "Require formal reporting on at least a quarterly basis, set suitable metrics to track, and agree tolerances for each. These should be aligned to the cyber strategy (Action B1) and based on the agreed cyber risk appetite (Action A3).",
+  "url": "https://www.gov.uk/government/publications/cyber-governance-code-of-practice/cyber-governance-code-of-practice",
+  "src": "UK DSIT, Cyber Governance Code of Practice（E: Assurance and oversight, Action 2）",
+  "date": "2025-04-08",
+  "kind": "primary"
+ },
+ {
+  "id": "WK-22",
+  "ja": "IPAの「サイバーセキュリティ経営ガイドラインVer3.0実践のためのプラクティス集」（参考事例集）は、国内の事例を基にした架空の会社の例で、対策費用を続けて確保するための経営会議への報告に、対策の現状に加え、未対応だが必要な対策の優先度、概算費用、実施しなかった場合のインシデント発生可能性を合わせて載せる方法を紹介している。",
+  "en": "IPA's practice collection for the Cybersecurity Management Guidelines Ver 3.0 (a set of reference examples) describes, through a fictional company based on real cases in Japan, a report to the company's management meeting, made to keep securing budget, that sets out the current state of controls together with the priority and estimated cost of needed but unaddressed measures and the likelihood of an incident if they are not implemented.",
+  "quote": "情報システム部の部長は、必要な対策費用を継続的に確保するため、経営会議でサイバーセキュリティ対策の実施状況を報告すべきと考えた。具体的には、サイバーセキュリティ対策の現状と、未対応だが必要な対策について優先度、概算費用および対策を実施しなかった場合のインシデント発生可能性を",
+  "url": "https://www.ipa.go.jp/security/economics/hjuojm00000044dc-att/cms_practice_v4_1.pdf",
+  "src": "IPA「サイバーセキュリティ経営ガイドラインVer3.0実践のためのプラクティス集」第4版 プラクティス3-1（会社は架空の設定）",
+  "date": "2023-10-31（2025-06-23誤記訂正版）",
+  "kind": "primary"
+ }
+]

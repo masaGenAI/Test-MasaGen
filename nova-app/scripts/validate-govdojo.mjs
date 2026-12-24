@@ -76,8 +76,11 @@ const gone = Object.entries(ans).flatMap(([k, v]) => v.cite.filter((c) => !cite[
 if (gone.length) { console.error('✗ 論点体系の答えが指す根拠が無い：' + gone.join('、')); process.exit(1); }
 walk(cite, 'TAXCITE');
 // 根拠の本文は data/govdojo から写している。写し元だけ直したときに気づけるよう、生成の道具でも確かめる（python3 が無い所では飛ばす）
-const chk = spawnSync('python3', ['-I', path.resolve(__dirname, '..', '..', 'data', 'agentsec', 'build_answers.py'), '--check'], { encoding: 'utf8' });
-if (!chk.error && chk.status !== 0) { console.error(chk.stdout || chk.stderr); process.exit(1); }
+for (const f of ['build_answers.py', 'build_works.py', 'build_breakdowns.py']) {
+  const chk = spawnSync('python3', ['-I', path.resolve(__dirname, '..', '..', 'data', 'agentsec', f), '--check'], { encoding: 'utf8' });
+  if (!chk.error && chk.status !== 0) { console.error(chk.stdout || chk.stderr); process.exit(1); }
+}
+for (const n of ['WORKDOCS', 'WORKCASES', 'WORKORAL', 'WORKCITE', 'GOVBREAK']) walk(extract(n), n);
 
 let bad = 0;
 for (const r of rules) {

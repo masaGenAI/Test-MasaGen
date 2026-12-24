@@ -1,10 +1,10 @@
-# ガバナンス道場：学習の順路・エージェント・セキュリティ・設計レビュー・攻撃試験・論点体系の答えの原稿
+# ガバナンス道場：学習の順路・エージェント・セキュリティ・設計レビュー・攻撃試験・論点体系の答え・成果物と口頭試問・毎月の事故分解の原稿
 
-画面は TechHub › セキュリティ・ガバナンス道場の「学習の順路」「エージェント・セキュリティ」「設計レビュー」「攻撃試験」「論点体系」（答え）「問いに答える」。
+画面は TechHub › セキュリティ・ガバナンス道場の「学習の順路」「エージェント・セキュリティ」「設計レビュー」「攻撃試験」「論点体系」（答え）「問いに答える」「成果物と口頭試問」と、「インシデント事例」の中の「毎月の分解」。
 
 | ファイル | 中身 |
 |---|---|
-| `path.json` | 8つの能力・3つの段階・25の歩み（行き先の画面・できたと言える条件・判定演習の合格の線） |
+| `path.json` | 8つの能力・3つの段階・28の歩み（行き先の画面・できたと言える条件・判定演習の合格の線） |
 | `principles.json` | 10の考え方（一言・守り方の変化・なぜ・決めること・よくある失敗・役員への30秒・事例・根拠の番号） |
 | `facts.json` | 根拠の事実。**出典の本文で確かめ、別の担当が検算したものだけ**。`quote` は本文の逐語（画面には出さない） |
 | `check_facts.py` | 事実カードの検査（形・数字が引用にあるか・`--text` を付けると引用が保存した本文にあるか） |
@@ -17,8 +17,14 @@
 | `answers.json` | 論点体系の77の問いの答え（結論・判断の目安・よくある失敗・残す文書・根拠の指し先）。問いの本文は `200-GOVDOJO_SCENARIOS.jsx` の `GTX_SEC`・`GTX_GOV` が正本 |
 | `tax_facts.json` | 答えのために足した事実（`tf:`）。`facts.json` と同じ決まりで、どの答えからも指されていない事実は入れない |
 | `build_answers.py` | 答えの検査（77問そろっているか、根拠の指し先があるか、数字が根拠にあるか、長さ・文体）をして `219-TAXANS_DATA.jsx` を書く。`--view` で検算用に根拠の本文を並べる |
+| `works.json` | 成果物8種の欄と採点表、案件2つ（資料・模範）、弱い例、役3人、口頭試問の質問24。会社・数字・事故は架空 |
+| `work_facts.json` | 採点表のために足した事実（`wf:`）。決まりは `facts.json` と同じ |
+| `build_works.py` | 成果物と質問の検査（欄の過不足、模範の数字が資料・根拠・計算式にあるか、取締役会の1枚が600字に収まるか、役×文書がそろうか）をして `219-WORKS_DATA.jsx` を書く。`--case`・`--oral` で下書きだけ検査 |
+| `breakdowns.json` | 毎月の事故分解（月に1件）。段と止め方・最も早く止められた段・自社への問い。事実と出典は `200-GOVDOJO_SCENARIOS.jsx` の `GOVDOJO_INCIDENTS` が正本 |
+| `build_breakdowns.py` | 分解の検査をして `219-BREAKDOWN_DATA.jsx` を書く。`--due <日付>` でまだ無い月を出す。`--file`・`--inc` で下書きだけ検査 |
+| `evidence.py` | 根拠の索引と文の検査（上の3つの道具が共通で使う） |
 
-画面の部品は `nova-app/src/parts/20-techhub/219-SECPATH.jsx`（手で直す）。図の判定（任せる段・実行前の可否・試行回数の計算）はそこにあり、「この道場の目安」か計算式そのもので、出典のある事実とは分けて表示している。設計レビューの画面は `219-REVDOJO.jsx`、攻撃試験は `219-TESTDOJO.jsx`、答えと「問いに答える」は `219-TAXANS.jsx`。
+画面の部品は `nova-app/src/parts/20-techhub/219-SECPATH.jsx`（手で直す）。図の判定（任せる段・実行前の可否・試行回数の計算）はそこにあり、「この道場の目安」か計算式そのもので、出典のある事実とは分けて表示している。設計レビューの画面は `219-REVDOJO.jsx`、攻撃試験は `219-TESTDOJO.jsx`、答えと「問いに答える」は `219-TAXANS.jsx`、成果物と口頭試問は `219-WORKS.jsx`、毎月の分解は `219-BREAKDOWN.jsx`。
 
 ## 直すとき
 1. 事実を足す・直す：出典を `sh .claude/skills/govdojo-maintenance/scripts/fetch.sh` で取り、引用つきのカードにする → `check_facts.py --text` を PROBLEMS 0 → 別の担当が検算 → `facts.json`。
@@ -28,6 +34,8 @@
 5. 設計レビュー：`reviews.json` を直して `python3 -I data/agentsec/build_reviews.py`。会社・設計・穴は架空で、対策の考え方は `principles.json` に合わせる。図を足す手順は `.claude/skills/govdojo-maintenance/references/REVIEW_DESIGN_BRIEF.md`。
 6. 攻撃試験：`tests.json`・`tools.json` を直して `python3 -I data/agentsec/build_tests.py`。練習の id は変えない（学習の記録が id で残る）。作り方は同じ場所の `TEST_DRILL_BRIEF.md`・`TEST_TOOLS_BRIEF.md`。
 7. 論点体系の答え：`answers.json`・`tax_facts.json` を直して `python3 -I data/agentsec/build_answers.py`。規制マップ・業界・ローコード・実務キット（`data/govdojo/`）や `facts.json` の文を直したときも流し直す（答えの画面が根拠の本文を写しているため）。作り方は `TAX_ANSWER_BRIEF.md`、検算は `AUDIT_ANSWER_BRIEF.md`。
+8. 成果物と口頭試問：`works.json`・`work_facts.json` を直して `python3 -I data/agentsec/build_works.py`。`data/govdojo/` の文を直したときも流し直す。案件を足すときは `WORKS_BRIEF.md`、質問は `ORAL_BRIEF.md`、検算は `AUDIT_WORKS_BRIEF.md`。
+9. 毎月の事故分解：`docs/govdojo-incidents-refresh.md` の「月に1件の分解」の手順（月次ソース更新から呼ばれる）。
 
 ## 取れなかった出典（2026-12-24）
 Anthropic・OpenAI の一部の記事、NIST（csrc・nvlpubs・nist.gov）、CISA・NSA・ASD の共同指針の本文は、robots.txt の方針で取得していない。共同指針は CISA の告知と英国 NCSC の解説で確かめた範囲だけを書いている。NIST のエージェント向け統制集は本文を確かめられないので載せていない。

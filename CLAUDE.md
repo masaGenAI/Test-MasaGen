@@ -69,7 +69,8 @@ Book-Summary の原稿は `nova-app/public/booksummaryhub.html` の1ファイル
 `.claude/skills/govdojo-maintenance/` の手順に従う（出典の本文で確かめた事実だけ、未確認は未確認と書く）。
 規制マップ・業界別チェック・ローコード・実務キットは `data/govdojo/` を直して `build.py` で生成する（jsx の定数を手で直さない）。
 学習の順路とエージェント・セキュリティは `data/agentsec/` を直して `python3 -I data/agentsec/build.py` で、設計レビューの構成図は `reviews.json` を直して `python3 -I data/agentsec/build_reviews.py` で生成する。
-攻撃試験（練習・道具の手順書）は `tests.json`・`tools.json` → `build_tests.py`、論点体系の77問の答えは `answers.json`・`tax_facts.json` → `build_answers.py`（`data/govdojo/` の文を直したあとも流す）。
+攻撃試験（練習・道具の手順書）は `tests.json`・`tools.json` → `build_tests.py`、論点体系の77問の答えは `answers.json`・`tax_facts.json` → `build_answers.py`、成果物と口頭試問は `works.json`・`work_facts.json` → `build_works.py`（この2つは `data/govdojo/` の文を直したあとも流す）。
+毎月の事故分解は `breakdowns.json` → `build_breakdowns.py`（月に1件。月次ソース更新のときに足す。`docs/govdojo-incidents-refresh.md`）。
 `npm run build` の前に事実の台帳（`data/govdojo/facts.json`）の照合が走るので、食い違いを 0 にしてから入れる。
 
 ## 更新内容を一覧にするとき

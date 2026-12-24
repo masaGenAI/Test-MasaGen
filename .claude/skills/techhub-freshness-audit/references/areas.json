@@ -752,7 +752,7 @@
   },
   {
    "key": "agentsec",
-   "title": "ガバナンス道場：エージェント・セキュリティ（10の考え方）・学習の順路・設計レビュー・攻撃試験・論点体系の答え",
+   "title": "ガバナンス道場：エージェント・セキュリティ（10の考え方）・学習の順路・設計レビュー・攻撃試験・論点体系の答え・成果物と口頭試問・毎月の事故分解",
    "tabs": [
     "govdojo"
    ],
@@ -764,7 +764,10 @@
     "TESTDOJO",
     "TESTTOOLS",
     "TAXANS",
-    "TAXCITE"
+    "TAXCITE",
+    "WORKDOCS",
+    "WORKCITE",
+    "GOVBREAK"
    ],
    "files": [
     "data/agentsec/"
@@ -783,7 +786,7 @@
     "www.soumu.go.jp",
     "www.ipa.go.jp"
    ],
-   "hint": "画面はガバナンス道場の「エージェント・セキュリティ」。事実は data/agentsec/facts.json（出典の引用つき）、本文は principles.json。置換案は data/agentsec/*.json 側に出す（219-AGENTSEC_DATA.jsx は build.py の生成物なので直さない）。変わりやすい順に見る：製品の既定動作（P6-08〜P6-12、P4-05・P4-06）、MCP の仕様の版（P4-08〜P4-10、P5-01、P5-04、P6-13）、Agent Control Standard の既定（P6-05）、OWASP の版、P10 の文書表（総務省ガイドラインがエージェントを扱うようになったか、AISI・IPA・IMDA の改定、NIST のエージェント向け統制集の公開）。攻撃試験の道具の手順書（data/agentsec/tools.json の版とコマンド。AgentDojo・PyRIT・garak・promptfoo は更新が速い）。論点体系の答えの事実（data/agentsec/tax_facts.json）。直したら python3 -I data/agentsec/build.py・build_tests.py・build_answers.py を通す。"
+   "hint": "画面はガバナンス道場の「エージェント・セキュリティ」。事実は data/agentsec/facts.json（出典の引用つき）、本文は principles.json。置換案は data/agentsec/*.json 側に出す（219-AGENTSEC_DATA.jsx は build.py の生成物なので直さない）。変わりやすい順に見る：製品の既定動作（P6-08〜P6-12、P4-05・P4-06）、MCP の仕様の版（P4-08〜P4-10、P5-01、P5-04、P6-13）、Agent Control Standard の既定（P6-05）、OWASP の版、P10 の文書表（総務省ガイドラインがエージェントを扱うようになったか、AISI・IPA・IMDA の改定、NIST のエージェント向け統制集の公開）。攻撃試験の道具の手順書（data/agentsec/tools.json の版とコマンド。AgentDojo・PyRIT・garak・promptfoo は更新が速い）。論点体系の答えの事実（data/agentsec/tax_facts.json）。直したら python3 -I data/agentsec/build.py・build_tests.py・build_answers.py・build_works.py を通す。毎月の分解は `build_breakdowns.py --due <今日>` で抜けた月が無いかを見る（足すのは月次ソース更新）。"
   },
   {
    "key": "aistack",

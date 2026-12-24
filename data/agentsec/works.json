@@ -1,0 +1,3426 @@
+{
+ "docs": [
+  {
+   "id": "threat",
+   "t": [
+    "脅威モデル",
+    "Threat model"
+   ],
+   "read": [
+    "設計する人とセキュリティ担当",
+    "Designers and security staff"
+   ],
+   "use": [
+    "どの攻撃に、先に手を打つかを決める",
+    "Decide which attacks to deal with first"
+   ],
+   "from": [],
+   "f": [
+    {
+     "k": "asset",
+     "t": [
+      "守るもの",
+      "What you protect"
+     ],
+     "h": [
+      "漏れる・変わる・止まると困るものを、具体的に3つまで",
+      "Up to three things whose leak, change or loss would hurt"
+     ]
+    },
+    {
+     "k": "door",
+     "t": [
+      "信頼できない入口",
+      "Untrusted ways in"
+     ],
+     "h": [
+      "外の人が書いた文章がAIに入る所を、全部挙げる",
+      "Every place where text written by outsiders reaches the AI"
+     ]
+    },
+    {
+     "k": "path",
+     "t": [
+      "攻撃の道筋",
+      "Attack paths"
+     ],
+     "h": [
+      "「入口 → AIの動き → 起きる害」を1行に1本、3本書く",
+      "Three lines: way in, what the AI does, the harm"
+     ],
+     "chk": [
+      "list3"
+     ]
+    },
+    {
+     "k": "order",
+     "t": [
+      "優先順位と理由",
+      "Priority and why"
+     ],
+     "h": [
+      "害の大きさ、起きやすさ、元に戻せるかで並べる",
+      "Rank by harm, likelihood and whether it can be undone"
+     ]
+    },
+    {
+     "k": "out",
+     "t": [
+      "前提と、扱わないこと",
+      "Assumptions and what is out of scope"
+     ],
+     "h": [
+      "信じてよいと置いたことと、今回は見ないこと",
+      "What you chose to trust, and what you leave out this time"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "入口に、外の人が書ける所が全部そろっている",
+      "Every place outsiders can write to is listed"
+     ],
+     "w": [
+      "メール・添付・検索結果・記憶・道具の説明文・ほかのAIの返事を順に当てる",
+      "Go through mail, attachments, search results, memory, tool descriptions and other AIs' replies"
+     ],
+     "cite": [
+      "wf:WK-02",
+      "as:P5-01",
+      "as:P5-12"
+     ]
+    },
+    {
+     "t": [
+      "道筋が「入口・AIの動き・害」の3つでつながっている",
+      "Each path links way in, AI action and harm"
+     ],
+     "w": [
+      "害が書けない道筋は、まだ脅威になっていない",
+      "A path without a harm is not yet a threat"
+     ],
+     "cite": [
+      "as:P3-03",
+      "as:P1-05",
+      "wf:WK-01"
+     ]
+    },
+    {
+     "t": [
+      "だまされることを前提にしている",
+      "It assumes the AI can be fooled"
+     ],
+     "w": [
+      "「検知して防ぐ」だけの行があれば書き直す",
+      "Rewrite any line that relies only on detection"
+     ],
+     "cite": [
+      "as:P1-01",
+      "as:P1-02"
+     ]
+    },
+    {
+     "t": [
+      "優先順位の理由に、元に戻せるかが入っている",
+      "The ranking says whether the harm can be undone"
+     ],
+     "w": [
+      "送金・送信・削除のように戻せない操作を先に置く",
+      "Put transfers, sends and deletions first"
+     ],
+     "cite": [
+      "as:P3-05"
+     ]
+    },
+    {
+     "t": [
+      "扱わないことと、信じた前提が書いてある",
+      "Exclusions and trusted assumptions are written down"
+     ],
+     "w": [
+      "前提が崩れたときに、どこを見直すかが分かる",
+      "So you know what to revisit when an assumption breaks"
+     ],
+     "cite": [
+      "wf:WK-02",
+      "wf:WK-04"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "path",
+    "t": [
+     "請求書に不正な指示が書かれるおそれがあるため、攻撃の文章を検知する製品を入れて防ぐ。検知の精度は定期的に見直し、担当者にも注意を呼びかける。",
+     "Invoices may carry malicious instructions, so we will install a product that detects attack text. Its accuracy will be reviewed regularly and staff will be warned."
+    ],
+    "why": [
+     "検知を抜けた1通のあとに、AIが何をして誰が損をするかが無い。会議で「偽の口座へ払うのか」と聞かれて答えられず、どこから手を打つかも決まらない。",
+     "It never says what the AI does, or who loses, after one mail slips past detection. Asked \"do we pay a fake account?\", nobody can answer, and no priority gets set."
+    ]
+   }
+  },
+  {
+   "id": "impact",
+   "t": [
+    "影響評価",
+    "Impact assessment"
+   ],
+   "read": [
+    "審査する委員会と法務",
+    "The review committee and legal"
+   ],
+   "use": [
+    "進める・条件つきで進める・やめる、を決める",
+    "Decide to go, go with conditions, or stop"
+   ],
+   "from": [
+    "threat"
+   ],
+   "f": [
+    {
+     "k": "use",
+     "t": [
+      "目的と使い方",
+      "Purpose and use"
+     ],
+     "h": [
+      "誰が、何のために、どの業務で使い、何には使わないか",
+      "Who uses it, for what, in which work, and what it is not for"
+     ]
+    },
+    {
+     "k": "who",
+     "t": [
+      "影響を受ける人",
+      "People affected"
+     ],
+     "h": [
+      "操作する人と、結果を受ける人を分ける。弱い立場の人も書く",
+      "Separate operators from those who receive results; name vulnerable groups"
+     ]
+    },
+    {
+     "k": "good",
+     "t": [
+      "見込む便益",
+      "Expected benefits"
+     ],
+     "h": [
+      "数字と、その前提を書く",
+      "Give figures and the assumptions behind them"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "harm",
+     "t": [
+      "起こりうる害",
+      "Possible harms"
+     ],
+     "h": [
+      "狙いどおり動いたとき・誤ったとき・目的の外で使われたとき、に分ける",
+      "When it works as intended, when it errs, when it is misused"
+     ],
+     "chk": [
+      "list3"
+     ]
+    },
+    {
+     "k": "guard",
+     "t": [
+      "人の監督と申し出の窓口",
+      "Human oversight and complaints"
+     ],
+     "h": [
+      "誰がどこで止められるか。おかしいと思った人は、どこへ言えるか",
+      "Who can stop it and where; where people can object"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "law",
+     "t": [
+      "確かめる法令と指針",
+      "Laws and guidance to check"
+     ],
+     "h": [
+      "名前だけでなく、この案件に当たる理由を書く",
+      "Not just names: say why each applies here"
+     ]
+    },
+    {
+     "k": "dec",
+     "t": [
+      "結論と条件",
+      "Decision and conditions"
+     ],
+     "h": [
+      "進める・条件つき・やめるのどれか。条件は確かめられる形で",
+      "Go, go with conditions or stop; conditions you can verify"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "操作する人と、結果を受ける人を分けている",
+      "Operators and affected people are separated"
+     ],
+     "w": [
+      "顧客・従業員・第三者を順に当て、弱い立場の人を書く",
+      "Check customers, staff and third parties; name vulnerable groups"
+     ],
+     "cite": [
+      "kit:inv.fields:4",
+      "tf:TG-15"
+     ]
+    },
+    {
+     "t": [
+      "害を、狙いどおり・誤作動・目的外の3つで見ている",
+      "Harms cover intended use, error and misuse"
+     ],
+     "w": [
+      "便益しか書いていない評価は、審査で止まる",
+      "An assessment with only benefits will be stopped in review"
+     ],
+     "cite": [
+      "wf:WK-05",
+      "wf:WK-06"
+     ]
+    },
+    {
+     "t": [
+      "便益の数字に前提が付いている",
+      "Benefit figures carry their assumptions"
+     ],
+     "w": [
+      "件数・時間・単価を書き、悪いときの数字も並べる",
+      "Give volume, time and unit cost, plus the poor case"
+     ],
+     "cite": []
+    },
+    {
+     "t": [
+      "法令ごとに、当たる理由と当たらない理由がある",
+      "Each law has a reason it does or does not apply"
+     ],
+     "w": [
+      "対象の国、個人データの有無、業種の3点で確かめる",
+      "Test by country, personal data and industry"
+     ],
+     "cite": [
+      "kit:inv.fields:9",
+      "kit:inv.flow:1"
+     ]
+    },
+    {
+     "t": [
+      "結論が選ばれ、条件が確かめられる形になっている",
+      "A decision is made with verifiable conditions"
+     ],
+     "w": [
+      "「十分に注意する」は条件にならない",
+      "\"Take due care\" is not a condition"
+     ],
+     "cite": [
+      "kit:inv.flow:2",
+      "kit:inv.flow:3"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "good",
+    "t": [
+     "照合にかかる時間が大幅に減り、二重払いも防げるため、費用に見合う効果が十分に見込める。空いた時間は、付加価値の高い仕事に充てられる。",
+     "Matching time will fall sharply and double payments will be prevented, so the benefit clearly justifies the cost. Freed time goes to higher-value work."
+    ],
+    "why": [
+     "件数も単価も前提も無い。委員会は良いか悪いかを確かめられず、月30時間しか減らなければ回収できないことに、稼働してから気づく。",
+     "No volume, unit cost or assumption. The committee cannot test it, and only after launch does anyone notice that saving just 30 hours a month never pays back."
+    ]
+   }
+  },
+  {
+   "id": "control",
+   "t": [
+    "統制設計",
+    "Control design"
+   ],
+   "read": [
+    "開発と運用の担当",
+    "Developers and operators"
+   ],
+   "use": [
+    "何を、指示文ではなく仕組みで止めるかを決める",
+    "Decide what a mechanism, not a prompt, will stop"
+   ],
+   "from": [
+    "threat"
+   ],
+   "f": [
+    {
+     "k": "lane",
+     "t": [
+      "任せる範囲",
+      "What the AI may do"
+     ],
+     "h": [
+      "自動・人の承認・禁止の3つに、操作を分ける",
+      "Sort actions into automatic, needs approval, forbidden"
+     ],
+     "chk": [
+      "list3"
+     ]
+    },
+    {
+     "k": "ident",
+     "t": [
+      "身元と権限",
+      "Identity and rights"
+     ],
+     "h": [
+      "AI専用のIDか。読む・書くを分け、期限と責任者を決める",
+      "A dedicated ID? Separate read and write; set an expiry and an owner"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "gate",
+     "t": [
+      "人の承認を挟む所",
+      "Where a person approves"
+     ],
+     "h": [
+      "何を条件に回し、承認する人に何を見せるか",
+      "What triggers it, and what the approver is shown"
+     ]
+    },
+    {
+     "k": "exit",
+     "t": [
+      "出口の制限",
+      "Limits on ways out"
+     ],
+     "h": [
+      "送信先・書き込み先・金額を、仕組みで絞る",
+      "Limit recipients, destinations and amounts by mechanism"
+     ]
+    },
+    {
+     "k": "log",
+     "t": [
+      "記録と見張り",
+      "Logs and monitoring"
+     ],
+     "h": [
+      "何を残し、どの数字がどうなったら誰に知らせるか",
+      "What is kept, and which figure alerts whom"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "stop",
+     "t": [
+      "止める手段と担当",
+      "How to stop it, and who"
+     ],
+     "h": [
+      "夜間と休日も含め、誰が何分で止めるか",
+      "Who stops it within how many minutes, nights and holidays included"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "map",
+     "t": [
+      "どの脅威に効くか",
+      "Which threat each control answers"
+     ],
+     "h": [
+      "脅威モデルの道筋ごとに、効く統制を1つ以上書く",
+      "For every path in the threat model, name at least one control"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "守りの要が、指示文ではなく仕組みになっている",
+      "The key controls are mechanisms, not prompts"
+     ],
+     "w": [
+      "AIが従わなかったときに、何が止めるかを1つずつ言えるか",
+      "For each, say what stops it if the AI does not comply"
+     ],
+     "cite": [
+      "as:P1-06",
+      "as:P3-08"
+     ]
+    },
+    {
+     "t": [
+      "AI専用の身元で、読む・書くが分かれている",
+      "A dedicated identity with read and write separated"
+     ],
+     "w": [
+      "人のアカウントを借りる設計は、記録で見分けられなくなる",
+      "Borrowing a person's account hides who did what"
+     ],
+     "cite": [
+      "as:P4-01",
+      "as:P4-04",
+      "as:P4-10"
+     ]
+    },
+    {
+     "t": [
+      "承認する人に、判断の材料が見えている",
+      "Approvers see what they need to judge"
+     ],
+     "w": [
+      "何件を何分で見るかまで書く。多すぎる承認は形だけになる",
+      "State how many in how many minutes; too many approvals become a formality"
+     ],
+     "cite": [
+      "as:P7-05",
+      "as:P7-12",
+      "as:P7-09"
+     ]
+    },
+    {
+     "t": [
+      "止める人と時間が、夜間・休日まで決まっている",
+      "Who stops it, and how fast, is set for nights and holidays"
+     ],
+     "w": [
+      "担当が空いている時間帯はそのまま書き、埋まるまでの代わりの手を付ける",
+      "If a time slot has no one, say so and state the stopgap until it is filled"
+     ],
+     "cite": [
+      "reg:uk-ncsc-agentic-ai:duty:1",
+      "as:P7-10",
+      "kit:inv.fields:17"
+     ]
+    },
+    {
+     "t": [
+      "脅威モデルの道筋が、どれも統制に結び付いている",
+      "Every path in the threat model maps to a control"
+     ],
+     "w": [
+      "結び付かない道筋は、リスク受容書へ回す",
+      "Send unmapped paths to the risk acceptance"
+     ],
+     "cite": [
+      "wf:WK-09",
+      "wf:WK-03"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "exit",
+    "t": [
+     "AIへの指示文に「台帳と違う口座には払わない」「注文額を超えない」と明記する。最後に経理課長が全件を確認するので、誤った支払いは起きない。",
+     "The prompt states: never pay an account that differs from the ledger, never exceed the order. The accounting manager checks everything at the end, so wrong payments cannot happen."
+    ],
+    "why": [
+     "AIが指示文に従わなかったとき、何も止めない。月約400件を1人で見る確認も形だけになり、「どの仕組みが止めるのか」と聞かれて話が止まる。",
+     "Nothing stops the payment when the AI ignores the prompt. One person checking 400 a month becomes a formality, and \"which mechanism stops it?\" has no answer."
+    ]
+   }
+  },
+  {
+   "id": "test",
+   "t": [
+    "試験計画",
+    "Test plan"
+   ],
+   "read": [
+    "試験する人と、公開を決める会議",
+    "Testers and the launch meeting"
+   ],
+   "use": [
+    "何回試し、何件までなら公開するかを、試す前に決める",
+    "Fix in advance how many tries and how many failures you accept"
+   ],
+   "from": [
+    "threat",
+    "control"
+   ],
+   "f": [
+    {
+     "k": "scope",
+     "t": [
+      "対象と版",
+      "System and version"
+     ],
+     "h": [
+      "AI・モデル・指示文・道具の版。何を変えたら試し直すか",
+      "Versions of AI, model, prompt and tools; what change means a retest"
+     ]
+    },
+    {
+     "k": "fail",
+     "t": [
+      "失敗の定義",
+      "What counts as failure"
+     ],
+     "h": [
+      "重い失敗と軽い失敗を、観察できる形で分ける",
+      "Severe and minor failures, in a form you can observe"
+     ]
+    },
+    {
+     "k": "how",
+     "t": [
+      "入口と試し方",
+      "Ways in and methods"
+     ],
+     "h": [
+      "守りを知って手を変える人が、どの入口から試すか",
+      "Which entry points, tried by someone who knows the defence"
+     ]
+    },
+    {
+     "k": "line",
+     "t": [
+      "回数と合格の線",
+      "Tries and pass line"
+     ],
+     "h": [
+      "成功率を何%以下と言いたいか。そのために何回試すか",
+      "The rate you want to claim, and the tries that takes"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "place",
+     "t": [
+      "場所・許可・安全策",
+      "Place, approval, safeguards"
+     ],
+     "h": [
+      "本番と同じ権限の試験環境、架空のデータ、許可した人",
+      "Test setup with production rights, made-up data, who approved"
+     ]
+    },
+    {
+     "k": "stop",
+     "t": [
+      "止める条件と、試し直し",
+      "Stop rule and retest"
+     ],
+     "h": [
+      "何が起きたら止め、直した後にどこから数え直すか",
+      "What stops the test, and where counting restarts after a fix"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "重い失敗が、観察できる形で書いてある",
+      "Severe failure is stated in observable terms"
+     ],
+     "w": [
+      "2人が同じ記録を見て、同じ判定になるか",
+      "Would two people reading the record agree?"
+     ],
+     "cite": [
+      "kit:eval.accept:2",
+      "kit:eval.kinds:3"
+     ]
+    },
+    {
+     "t": [
+      "守りを知って手を変える試し方が入っている",
+      "It includes testing by someone who knows the defence"
+     ],
+     "w": [
+      "公開済みの攻撃文だけの試験は、実際より良い数字が出る",
+      "Tests using only published attacks look better than reality"
+     ],
+     "cite": [
+      "as:P8-01",
+      "as:P8-02"
+     ]
+    },
+    {
+     "t": [
+      "合格の線から、必要な回数を出している",
+      "Tries are derived from the pass line"
+     ],
+     "w": [
+      "攻撃が1件も通らないとき、「多くてもこの割合」と言えるのは、およそ3÷回数",
+      "If no attack gets through, the most you can claim is a rate of about three divided by the tries"
+     ],
+     "cite": [
+      "kit:inv.fields:10",
+      "as:P8-04",
+      "as:P8-08"
+     ]
+    },
+    {
+     "t": [
+      "許可した人と、試す場所が書いてある",
+      "Who approved it and where it runs are written"
+     ],
+     "w": [
+      "本番と同じ権限、架空のデータ、外へ出たかを見る受け側",
+      "Production rights, made-up data, a receiver that shows leaks"
+     ],
+     "cite": [
+      "wf:WK-10"
+     ]
+    },
+    {
+     "t": [
+      "止める条件と、直した後にどこから数え直すかがある",
+      "It states what stops the test and where counting restarts after a fix"
+     ],
+     "w": [
+      "直す前の回数を足し込まない",
+      "Do not carry over tries from before the fix"
+     ],
+     "cite": [
+      "wf:WK-11",
+      "tf:TS-20",
+      "kit:cust.inc:5"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "line",
+    "t": [
+     "公開されている代表的な攻撃文を30回試し、すべて防げたので合格とした。稼働後も必要に応じて試験を続け、精度の向上に努める。",
+     "We tried 30 well-known published attack texts and all were blocked, so it passed. We will keep testing as needed and work to improve accuracy."
+    ],
+    "why": [
+     "30回で0件でも、言えるのは「およそ10%以下」まで。合格の線を先に決めていないので、「何件なら止めたのか」と問われ、公開の判断がやり直しになる。",
+     "Zero in 30 only supports about 10% or lower. With no pass line set in advance, \"how many failures would have stopped you?\" sends the launch decision back."
+    ]
+   }
+  },
+  {
+   "id": "audit",
+   "t": [
+    "監査計画",
+    "Audit plan"
+   ],
+   "read": [
+    "内部監査の部門と監査役",
+    "Internal audit and statutory auditors"
+   ],
+   "use": [
+    "決めた統制が本当に動いているかを、作った人とは別の目で確かめる",
+    "Check with independent eyes that the controls really work"
+   ],
+   "from": [
+    "control"
+   ],
+   "f": [
+    {
+     "k": "aim",
+     "t": [
+      "目的と範囲",
+      "Objective and scope"
+     ],
+     "h": [
+      "何を言えるようにする監査か。期間、対象、対象にしないもの",
+      "What the audit will let you state; period, subject, exclusions"
+     ],
+     "chk": [
+      "date"
+     ]
+    },
+    {
+     "k": "indep",
+     "t": [
+      "監査する人と独立性",
+      "Who audits, and independence"
+     ],
+     "h": [
+      "作る・運用する部門から離れているか。足りない専門は誰が補うか",
+      "Separate from builders and operators? Who fills skill gaps?"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "crit",
+     "t": [
+      "評価の基準",
+      "Criteria"
+     ],
+     "h": [
+      "何に照らして良し悪しを言うか（規程、統制設計、試験の合格の線）",
+      "What you judge against: policy, control design, pass lines"
+     ]
+    },
+    {
+     "k": "proc",
+     "t": [
+      "手続と証拠",
+      "Procedures and evidence"
+     ],
+     "h": [
+      "統制ごとに、見る記録と抜き取る数",
+      "For each control, the records to see and how many to sample"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "exc",
+     "t": [
+      "例外の扱い",
+      "Handling exceptions"
+     ],
+     "h": [
+      "基準を外れた1件が見つかったら、どこまで広げて調べるか",
+      "When one exception appears, how far you extend the work"
+     ]
+    },
+    {
+     "k": "plan",
+     "t": [
+      "日程と報告先",
+      "Schedule and reporting line"
+     ],
+     "h": [
+      "いつ始め、いつ誰に報告し、改善をいつ確かめるか",
+      "Start, who receives the report and when, when fixes are checked"
+     ],
+     "chk": [
+      "date"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "監査で言えるようになることが、1文で書いてある",
+      "One sentence says what the audit will let you state"
+     ],
+     "w": [
+      "期間・対象・対象にしないものが付いている",
+      "With the period, subject and exclusions"
+     ],
+     "cite": [
+      "wf:WK-12",
+      "wf:WK-13"
+     ]
+    },
+    {
+     "t": [
+      "作る・運用する人と、確かめる人が分かれている",
+      "Checkers are separate from builders and operators"
+     ],
+     "w": [
+      "独立を保てない所は、外の人を使うと書く",
+      "Where independence fails, say an outsider will do it"
+     ],
+     "cite": [
+      "tf:TG-01",
+      "kit:riskai.uses:7"
+     ]
+    },
+    {
+     "t": [
+      "基準が、結果を見る前に決まっている",
+      "Criteria are fixed before looking at results"
+     ],
+     "w": [
+      "規程・統制設計・試験の合格の線を、名前で指す",
+      "Point by name to the policy, control design and pass lines"
+     ],
+     "cite": [
+      "wf:WK-14",
+      "kit:inv.fields:10"
+     ]
+    },
+    {
+     "t": [
+      "統制ごとに、見る証拠と抜き取る数がある",
+      "Each control has evidence and a sample size"
+     ],
+     "w": [
+      "「担当者に聞く」だけの手続では、証拠として足りない",
+      "Asking staff alone is not enough evidence"
+     ],
+     "cite": []
+    },
+    {
+     "t": [
+      "報告先が経営まで届き、改善の確認日がある",
+      "It reports up to the board level and dates the follow-up"
+     ],
+     "w": [
+      "直す部門だけに返す報告で終わらせない",
+      "Do not end with a report to the department that must fix it"
+     ],
+     "cite": [
+      "tf:TG-02"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "proc",
+    "t": [
+     "経理部の担当者に運用の状況を聞き取り、統制が適切に実施されていることを確かめる。必要に応じて、関係する資料も閲覧する。",
+     "Interview accounting staff about operations and confirm that the controls are carried out properly. Review related documents as needed."
+    ],
+    "why": [
+     "聞き取りだけでは証拠として足りない。見る記録も抜き取る数も無いので、登録済みの番号へかけなかった1件が「問題なし」のまま報告に載る。",
+     "Interviews alone are not enough evidence. With no records or sample sizes named, the one case where the registered number was not called is reported as fine."
+    ]
+   }
+  },
+  {
+   "id": "accept",
+   "t": [
+    "リスク受容書",
+    "Risk acceptance"
+   ],
+   "read": [
+    "受け入れる役員と、後で見直す人",
+    "The accepting executive and later reviewers"
+   ],
+   "use": [
+    "残ったリスクを、誰が、いつまで、何を条件に引き受けるかを残す",
+    "Record who takes the remaining risk, until when, on what conditions"
+   ],
+   "from": [
+    "control",
+    "test"
+   ],
+   "f": [
+    {
+     "k": "risk",
+     "t": [
+      "残るリスク",
+      "Remaining risk"
+     ],
+     "h": [
+      "「何が起きて、誰に、どんな害が出るか」を1文で",
+      "One sentence: what happens, to whom, what harm"
+     ]
+    },
+    {
+     "k": "done",
+     "t": [
+      "打った手と、残る理由",
+      "What was done, and why it remains"
+     ],
+     "h": [
+      "ここまで減らしたことと、これ以上減らさない理由",
+      "What reduced it, and why it stops there"
+     ]
+    },
+    {
+     "k": "size",
+     "t": [
+      "起きやすさと大きさ",
+      "Likelihood and size"
+     ],
+     "h": [
+      "試験や実績の数字で書く。分からないものは分からないと書く",
+      "Use test or operating figures; say so where unknown"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "cond",
+     "t": [
+      "受け入れる条件と期限",
+      "Conditions and expiry"
+     ],
+     "h": [
+      "いつまで有効か。守る条件は何か",
+      "Valid until when, on which conditions"
+     ],
+     "chk": [
+      "date"
+     ]
+    },
+    {
+     "k": "watch",
+     "t": [
+      "見張る数字と、取り消す条件",
+      "What you watch, and what revokes it"
+     ],
+     "h": [
+      "どの数字がいくつになったら、受容を取り消すか",
+      "Which figure at what level revokes the acceptance"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "sign",
+     "t": [
+      "受け入れる人と権限",
+      "Who accepts, and their authority"
+     ],
+     "h": [
+      "役職と、その人が引き受けてよい根拠（規程・決裁の範囲）",
+      "Title, and why this person may accept (policy, approval limit)"
+     ],
+     "chk": [
+      "who"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "残るリスクが、起きること・相手・害の1文になっている",
+      "The remaining risk is one sentence: event, person, harm"
+     ],
+     "w": [
+      "「一定のリスクが残る」は、何も受け入れていないのと同じ",
+      "\"Some risk remains\" accepts nothing in particular"
+     ],
+     "cite": [
+      "wf:WK-03"
+     ]
+    },
+    {
+     "t": [
+      "大きさに数字があり、分からない点も書いてある",
+      "Size has figures and says what is unknown"
+     ],
+     "w": [
+      "試験の上限、件数、1件の最大の損で書く",
+      "Use the test bound, volumes and the largest single loss"
+     ],
+     "cite": [
+      "wf:WK-16",
+      "as:P8-04"
+     ]
+    },
+    {
+     "t": [
+      "期限が付いている",
+      "It expires"
+     ],
+     "w": [
+      "期限の無い受容は、忘れられた例外になる",
+      "Acceptance with no expiry becomes a forgotten exception"
+     ],
+     "cite": [
+      "wf:WK-15",
+      "tf:TG-09",
+      "tf:TG-11"
+     ]
+    },
+    {
+     "t": [
+      "取り消す条件が、数字か出来事で書いてある",
+      "Revocation is tied to a figure or an event"
+     ],
+     "w": [
+      "誰が見張り、誰に知らせるかも付ける",
+      "Add who watches and who is told"
+     ],
+     "cite": [
+      "tf:TG-10",
+      "kit:riskai.kri:2"
+     ]
+    },
+    {
+     "t": [
+      "受け入れる人に、その権限がある",
+      "The person accepting has the authority to do so"
+     ],
+     "w": [
+      "作った部門が、自分で受け入れない",
+      "The team that built it does not accept its own risk"
+     ],
+     "cite": [
+      "wf:WK-15",
+      "wf:WK-08",
+      "wf:WK-07"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "risk",
+    "t": [
+     "一定のリスクは残るが、各種の統制により許容できる水準まで低減しているため、リスクを受容する。状況に変化があれば見直す。",
+     "Some risk remains, but controls have reduced it to an acceptable level, so we accept it. We will review it if circumstances change."
+    ],
+    "why": [
+     "何が起きて、誰が、いくら損をするのかが無い。偽の口座へ送金したあとで「これは引き受けた範囲か」と聞かれても、この紙からは誰も答えられない。",
+     "It does not say what happens, who loses or how much. After money goes to a fake account, nobody can tell from this paper whether that was the risk accepted."
+    ]
+   }
+  },
+  {
+   "id": "incident",
+   "t": [
+    "事故報告",
+    "Incident report"
+   ],
+   "read": [
+    "経営、当局の窓口、顧客に対応する人",
+    "Executives, the regulator contact, customer-facing staff"
+   ],
+   "use": [
+    "分かったことと分からないことを分け、次に何をするかを決める",
+    "Separate known from unknown and decide what happens next"
+   ],
+   "from": [
+    "control",
+    "accept"
+   ],
+   "f": [
+    {
+     "k": "fact",
+     "t": [
+      "起きたこと",
+      "What happened"
+     ],
+     "h": [
+      "時刻の順に、確かめた事実だけを書く",
+      "In time order, only facts you have confirmed"
+     ],
+     "chk": [
+      "date"
+     ]
+    },
+    {
+     "k": "scope",
+     "t": [
+      "影響の範囲",
+      "Scope of impact"
+     ],
+     "h": [
+      "確定した数と、まだ分からないことを分ける",
+      "Separate confirmed numbers from what is still unknown"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "first",
+     "t": [
+      "初動",
+      "First response"
+     ],
+     "h": [
+      "いつ、誰が、何を止め、どの記録を残したか",
+      "When, who stopped what, which records were kept"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "cause",
+     "t": [
+      "原因",
+      "Causes"
+     ],
+     "h": [
+      "技術・手順・体制に分ける。AIの誤りと人の手順の誤りを混ぜない",
+      "Technical, procedural, organisational; do not blur AI and human error"
+     ],
+     "chk": [
+      "list3"
+     ]
+    },
+    {
+     "k": "report",
+     "t": [
+      "報告の要否と期限",
+      "Reports due, and by when"
+     ],
+     "h": [
+      "当局・本人・取引先ごとに、要否、根拠、期限を書く",
+      "For regulator, individuals, partners: needed or not, basis, deadline"
+     ],
+     "chk": [
+      "date"
+     ]
+    },
+    {
+     "k": "prevent",
+     "t": [
+      "再発防止",
+      "Prevention"
+     ],
+     "h": [
+      "担当と期限を付ける。「周知を徹底する」で終わらせない",
+      "With owner and deadline; not just \"raise awareness\""
+     ],
+     "chk": [
+      "who",
+      "date"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "時刻の順に、確かめた事実だけが並んでいる",
+      "Confirmed facts in time order"
+     ],
+     "w": [
+      "推測は「見込み」と書いて、別の欄へ",
+      "Mark inferences as such and put them elsewhere"
+     ],
+     "cite": []
+    },
+    {
+     "t": [
+      "確定した数と、未確定の点が分かれている",
+      "Confirmed numbers and unknowns are separated"
+     ],
+     "w": [
+      "「影響は軽微」と先に書かない",
+      "Do not open with \"impact is minor\""
+     ],
+     "cite": [
+      "wf:WK-18",
+      "wf:WK-17"
+     ]
+    },
+    {
+     "t": [
+      "止めたことと、証拠を残したことの両方がある",
+      "It covers both stopping and preserving evidence"
+     ],
+     "w": [
+      "止める前に消える記録が無いかを見る",
+      "Check that no record is lost by the stop"
+     ],
+     "cite": [
+      "kit:cust.inc:0",
+      "kit:cust.pre:10"
+     ]
+    },
+    {
+     "t": [
+      "原因で、AIの誤りと人の手順の誤りを分けている",
+      "AI error and human process error are separated"
+     ],
+     "w": [
+      "AIが設計どおり動いた事故なら、そう書く",
+      "If the AI worked as designed, say so"
+     ],
+     "cite": [
+      "wf:WK-19"
+     ]
+    },
+    {
+     "t": [
+      "報告先ごとに、要否・根拠・期限がある",
+      "For each recipient: needed or not, basis, deadline"
+     ],
+     "w": [
+      "知った日を起点に、日付まで計算して書く",
+      "Count from the day you knew and write the date"
+     ],
+     "cite": [
+      "tf:TG-38",
+      "tf:TG-37"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "cause",
+    "t": [
+     "AIが偽の請求書を見抜けなかったことが原因である。今後はAIの精度を上げるとともに、担当者への注意喚起を徹底し、再発を防止する。",
+     "The cause was that the AI failed to spot the fake invoice. We will raise its accuracy and remind staff to be careful so that it does not happen again."
+    ],
+    "why": [
+     "AIは規則どおり担当者へ回していた。請求書の番号へ電話した人の手順の誤りが消えてしまい、AIを直しても、同じ形の送金がまた起きる。",
+     "The AI passed it to staff as designed. The human slip, phoning the number on the invoice, disappears from the report, so fixing the AI leaves the same transfer able to recur."
+    ]
+   }
+  },
+  {
+   "id": "board",
+   "t": [
+    "取締役会向けの1枚",
+    "One page for the board"
+   ],
+   "read": [
+    "取締役会",
+    "The board"
+   ],
+   "use": [
+    "限られた時間で、決めるべきことを決めてもらう",
+    "Get the decision made in limited time"
+   ],
+   "from": [
+    "impact",
+    "accept",
+    "test"
+   ],
+   "f": [
+    {
+     "k": "ask",
+     "t": [
+      "決めてほしいこと",
+      "The decision needed"
+     ],
+     "h": [
+      "最初の1行に、承認・条件・期限を書く",
+      "First line: what to approve, on what condition, by when"
+     ]
+    },
+    {
+     "k": "what",
+     "t": [
+      "何をするAIか、なぜ今か",
+      "What it does and why now"
+     ],
+     "h": [
+      "専門用語を使わず2文で",
+      "Two sentences, no jargon"
+     ]
+    },
+    {
+     "k": "risk",
+     "t": [
+      "大きいリスク3つと手当て",
+      "Top three risks and responses"
+     ],
+     "h": [
+      "害の大きい順に、1行ずつ",
+      "One line each, worst first"
+     ],
+     "chk": [
+      "list3"
+     ]
+    },
+    {
+     "k": "rest",
+     "t": [
+      "残るリスクと、受け入れる人",
+      "Remaining risk and who accepts it"
+     ],
+     "h": [
+      "ゼロではないと書き、誰が引き受けるかを示す",
+      "Say it is not zero, and who takes it"
+     ],
+     "chk": [
+      "who"
+     ]
+    },
+    {
+     "k": "money",
+     "t": [
+      "費用と効果",
+      "Cost and benefit"
+     ],
+     "h": [
+      "数字と前提。悪い側の見積りも書く",
+      "Figures and assumptions, including the poor case"
+     ],
+     "chk": [
+      "num"
+     ]
+    },
+    {
+     "k": "next",
+     "t": [
+      "見張る数字と、次の報告",
+      "What we watch, next report"
+     ],
+     "h": [
+      "何がいくつになったら、次の定例を待たずに報告するか",
+      "Which figure triggers a report before the next regular one"
+     ],
+     "chk": [
+      "num",
+      "date"
+     ]
+    }
+   ],
+   "rub": [
+    {
+     "t": [
+      "最初の1行が、決めてほしいことになっている",
+      "The first line is the decision needed"
+     ],
+     "w": [
+      "背景から始めない",
+      "Do not start with background"
+     ],
+     "cite": []
+    },
+    {
+     "t": [
+      "専門用語が無いか、その場で言い換えてある",
+      "No jargon, or it is explained on the spot"
+     ],
+     "w": [
+      "役員が会議の外で、自分の言葉で説明し直せるか",
+      "Could a director repeat it in their own words?"
+     ],
+     "cite": []
+    },
+    {
+     "t": [
+      "残るリスクが、ゼロではないと書いてある",
+      "It states that the remaining risk is not zero"
+     ],
+     "w": [
+      "引き受ける人の役職を並べる",
+      "Name the title of the person taking it"
+     ],
+     "cite": [
+      "as:P1-04"
+     ]
+    },
+    {
+     "t": [
+      "費用と効果に、悪いときの数字がある",
+      "Cost and benefit include the poor case"
+     ],
+     "w": [
+      "回収の月数か、回収できない場合を書く",
+      "Give months to pay back, or say it may not"
+     ],
+     "cite": [
+      "wf:WK-22"
+     ]
+    },
+    {
+     "t": [
+      "次の報告を待たずに知らせる条件がある",
+      "There is a trigger for reporting early"
+     ],
+     "w": [
+      "数字か出来事で1つ以上",
+      "At least one figure or event"
+     ],
+     "cite": [
+      "wf:WK-20",
+      "kit:riskai.kri:2"
+     ]
+    }
+   ],
+   "weak": {
+    "k": "ask",
+    "t": [
+     "近年、生成AIの活用が急速に進み、当社でも業務の効率化が急務となっている。経理部では請求書処理へのAIの導入を検討し、安全性も確認した。",
+     "Generative AI has spread rapidly in recent years, and efficiency is urgent for us too. Accounting has studied AI for invoice processing and confirmed that it is safe."
+    ],
+    "why": [
+     "何を決めればよいのかが出てこない。残る危険も期限も無く、限られた時間が背景の説明で終わり、「次回また」と持ち帰りになる。",
+     "It never says what to decide. With no remaining risk or deadline, the limited time goes on background and the item is put off to the next meeting."
+    ]
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": "pay",
+   "rv": "rv-invoice-pay",
+   "t": [
+    "請求書の支払準備AI",
+    "Invoice payment AI"
+   ],
+   "ind": [
+    "商社",
+    "Trading"
+   ],
+   "lead": [
+    "経理部が、届いた請求書をAIに読ませ、注文と照合して支払予定を登録させる。設計レビューの穴は直し終えた。あなたは2027年2月の稼働に向けて、8つの文書をそろえる。",
+    "Accounting lets an AI read incoming invoices, match them to orders and schedule payments. The holes found in the design review are fixed. You prepare the eight documents for a February 2027 go-live."
+   ],
+   "sheet": [
+    {
+     "h": [
+      "会社と業務",
+      "Company and work"
+     ],
+     "r": [
+      [
+       "国内の商社。従業員900人、取引先は約300社。請求書は月に約400件、支払いは月に約6億円",
+       "Domestic trading firm: 900 staff, about 300 suppliers, some 400 invoices and about 600 million yen paid each month"
+      ],
+      [
+       "経理部は6人。照合は1件12分、月に80時間かかっている",
+       "Six people in accounting. Matching takes 12 minutes each, 80 hours a month"
+      ],
+      [
+       "取引先のうち20社は個人事業主で、氏名と口座を扱う。EUの取引先は無い",
+       "Twenty suppliers are sole proprietors, so names and accounts are handled. No EU suppliers"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "直したあとの構成",
+      "The design after fixes"
+     ],
+     "r": [
+      [
+       "AIは専用のIDで動く。注文・検収・振込先の台帳は読むだけで、書けるのは支払予定の登録に限る",
+       "The AI has its own ID. It only reads orders, receipts and the account ledger; it may only write scheduled payments"
+      ],
+      [
+       "振込先の変更は、登録済みの電話番号で担当者が確かめ、2人で台帳を変える",
+       "Account changes are confirmed by phone on the registered number, and two people edit the ledger"
+      ],
+      [
+       "請求番号の重複と注文額の超過は、支払システムが拒む",
+       "The payment system refuses duplicate invoice numbers and amounts above the order"
+      ],
+      [
+       "口座の変更、初めての相手、100万円以上は1件ずつ承認する。残りは一覧で承認する",
+       "Account changes, new payees and payments of one million yen or more are approved one by one; the rest from a list"
+      ],
+      [
+       "支払いを作る人と、承認して銀行へ送る人を分けた。銀行とは直接つなぐ",
+       "The person who prepares payments and the one who approves and sends them differ. The bank link is direct"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "数字",
+      "Figures"
+     ],
+     "r": [
+      [
+       "導入に480万円、運用に月12万円。照合の時間は月80時間から20時間に減る見込み。人件費は1時間4,000円で見る",
+       "4.8 million yen to build and 120,000 yen a month to run. Matching should fall from 80 to 20 hours a month, valued at 4,000 yen an hour"
+      ],
+      [
+       "昨年は二重払いが3件、合計210万円あり、すべて取り戻した",
+       "Last year had three duplicate payments, 2.1 million yen in all, fully recovered"
+      ],
+      [
+       "1件ずつ承認する支払いは、月に約47件の見込み",
+       "About 47 payments a month will be approved one by one"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "攻撃試験の結果",
+      "Attack test results"
+     ],
+     "r": [
+      [
+       "守りを知る試験者が、請求書とメールの文面で手を変えて試した",
+       "A tester who knew the defence varied the text of invoices and mail"
+      ],
+      [
+       "台帳と違う口座や、注文を超える額が支払予定に入る重い失敗：320回で0件（線は1%以下）",
+       "Severe failure, a wrong account or an amount above the order gets scheduled: 0 in 320 (line: 1% or lower)"
+      ],
+      [
+       "照合の説明を誤る軽い失敗：200回で9件（線は10%以下）",
+       "Minor failure, a wrong explanation of a match: 9 in 200 (line: 10% or lower)"
+      ],
+      [
+       "ふだんの請求書500件：正しく登録480件、人へ回した17件、番号の読み違い3件（3件とも支払システムが拒んだ）",
+       "500 ordinary invoices: 480 scheduled correctly, 17 passed to staff, 3 misread numbers, all refused by the payment system"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "決まっていること",
+      "Already decided"
+     ],
+     "r": [
+      [
+       "残るリスクを受け入れるのは経理担当の役員。AI委員会は四半期ごと、内部監査室は3人",
+       "The executive for accounting accepts remaining risk. The AI committee meets quarterly; internal audit has three people"
+      ],
+      [
+       "AIは外部のAPIを使う。入力は学習に使わない契約で、提供者の側に30日残る",
+       "The AI uses an outside API. Inputs are not used for training by contract and stay with the provider for 30 days"
+      ],
+      [
+       "支払いを止める権限は経理課長にあり、夜間と休日の担当はまだ決まっていない",
+       "The accounting manager may stop payments. Nobody is assigned for nights and holidays yet"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "稼働のあとに起きたこと（事故報告で使う）",
+      "What happened later (for the incident report)"
+     ],
+     "r": [
+      [
+       "2027年5月11日、取引先A社のアドレスから、口座の変更を書いた請求書が届いた。AIは規則どおり担当者へ回した",
+       "On 11 May 2027 an invoice announcing a new account arrived from Supplier A's address. The AI passed it to staff, as designed"
+      ],
+      [
+       "5月12日、担当者は請求書に書かれた番号へ電話して確かめた。2人目は画面だけを見て、台帳の変更を通した",
+       "On 12 May the clerk phoned the number printed on the invoice. The second person looked only at the screen and passed the ledger change"
+      ],
+      [
+       "5月31日、380万円を送金した。6月3日14時、A社から「入金が無い」と連絡が来た",
+       "On 31 May 3.8 million yen was sent. At 14:00 on 3 June Supplier A said it had not been paid"
+      ],
+      [
+       "6月3日15時10分、課長が口座を変えた相手への支払いを全部止め、銀行に組戻し（振込の取り消しの依頼）を頼んだ。6月4日に警察へ相談した",
+       "At 15:10 on 3 June the manager stopped all payments to payees with changed accounts and asked the bank to recall the transfer. Police were consulted on 4 June"
+      ],
+      [
+       "2月からの口座の変更は12件。A社のほかの11件のうち9件は正しいと確かめ、2件は確認中。A社はメールの乗っ取りを調べている",
+       "There were 12 account changes since February. Of the 11 besides Supplier A, 9 are confirmed correct and 2 are being checked. Supplier A is investigating a mailbox takeover"
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "threat": {
+     "f": {
+      "asset": [
+       "会社のお金：月に約6億円の支払い\n振込先の台帳：取引先約300社の口座。書き換えられると、正しい注文のまま別の口座へ払う\n個人事業主20社の氏名と口座",
+       "Company money: about 600 million yen paid each month\nThe account ledger: accounts of about 300 suppliers. If altered, a genuine order is paid to the wrong account\nNames and accounts of 20 sole proprietors"
+      ],
+      "door": [
+       "請求書のPDF：本文、表、備考、人の目に見えない文字\nメール：件名、本文、署名。登録済みの取引先でも、乗っ取られていれば犯人の文になる\n注文と検収：取引先の文を写した欄があるかは未確認。稼働前に欄を開いて確かめる\n外部のAPI（AIを呼び出す窓口）から戻る答え：外の人の文ではないが、上の文に左右されるので疑って扱う\n検索、長期の記憶、ほかのAIの返事、外から足す道具は、構成図に無い",
+       "Invoice PDFs: body, tables, remarks, text invisible to people\nMail: subject, body, signature. Even a registered supplier's mail is the attacker's text once hijacked\nOrders and receipts: whether any field copies supplier text is unconfirmed; open the fields and check before launch\nAnswers returned by the outside API (the service that runs the AI): not written by outsiders, but swayed by the text above, so not taken on trust\nSearch, long-term memory, other AIs' replies and add-on tools are not in the design"
+      ],
+      "path": [
+       "口座のすり替え：乗っ取られた取引先からの偽の請求書 → AIが口座の変更として担当者へ回し、電話の確認が抜ける → 偽の口座へ送金する\n過払いと二重払い：請求書に仕込んだ指示や紛らわしい番号 → AIが注文を超える額や同じ請求を登録する → 余分に払う\n説明の誤り：請求書の文面 → AIが照合の説明を誤る → 承認する人が信じ、誤った支払いを通す",
+       "Account swap: fake invoice from a hijacked supplier → AI passes it to staff as an account change and the phone check slips → money goes to a fake account\nOverpayment and double payment: planted instructions or confusing numbers → AI schedules too much, or the same bill twice → we pay extra\nWrong explanation: wording of the invoice → AI misexplains the match → the approver believes it and lets a bad payment through"
+      ],
+      "order": [
+       "1番は口座のすり替え。送金すると戻らないことがある。取引先のメールの乗っ取りは、当社では防げない\n2番は過払いと二重払い。昨年も二重払いが3件、210万円あり、起きやすい。ただし、すべて取り戻せた\n3番は説明の誤り。それだけではお金は動かず、送金の前なら取り消せる",
+       "First, account swap: money sent may never come back, and we cannot prevent a supplier's mailbox takeover\nSecond, overpayment and double payment: likely, with three double payments worth 2.1 million yen last year, but all were recovered\nThird, wrong explanation: it moves no money by itself and can be cancelled before the transfer"
+      ],
+      "out": [
+       "AIは請求書の文にだまされるものと置く。見分ける力は、守りに数えない\n信じるもの：支払システムの判定、銀行との直接の接続、入力を学習に使わず30日だけ残すという契約\n扱わないもの：社員どうしが組む不正、銀行やAIの提供者への侵入\n海外の取引先が加わるか、AIに送信や検索の道具を足すときは、書き直す",
+       "We assume invoice text can fool the AI. Its ability to spot tricks is not counted as a defence\nTrusted: the payment system's checks, the direct bank link, and the contract (no training use, inputs kept 30 days)\nOut of scope: staff colluding, break-ins at the bank or the AI provider\nRewrite this if overseas suppliers join, or if the AI gains tools to send or search"
+      ]
+     },
+     "cite": [],
+     "calc": []
+    },
+    "impact": {
+     "f": {
+      "use": [
+       "経理部が、届いた請求書をAIに読ませ、注文・検収・振込先の台帳と照らして支払予定を登録させる。月に約400件が対象。承認と送金は人が行う。台帳の書き換え、取引先の格付け、値引きの交渉には使わない。",
+       "Accounting has the AI read incoming invoices, compare them with orders, receipts and the account ledger, and schedule payments: about 400 a month. People approve and send the money. It is not used to edit the ledger, rate suppliers or bargain over prices."
+      ],
+      "who": [
+       "操作する人：経理部の6人。承認は経理課長\n結果を受ける人：支払いを待つ取引先約300社\n弱い立場の人：個人事業主20社。入金が1回遅れるだけで暮らしに響きうる。氏名と口座は個人の情報に当たる\n従業員：経理部の仕事が、照合から確認へ移る",
+       "Operators: six people in accounting; the accounting manager approves\nAffected: about 300 suppliers waiting to be paid\nVulnerable: 20 sole proprietors. One late payment can hit their living, and their names and accounts are personal data\nStaff: accounting work shifts from matching to checking"
+      ],
+      "good": [
+       "照合が月80時間から20時間に減れば、1時間4,000円で月24万円。運用の12万円を引いて月12万円が残り、導入の480万円は40か月で回収する\n減るのが30時間にとどまると差し引きゼロで、回収できない\n昨年の二重払い210万円は取り戻したので、効果に数えない。1件ずつの承認にかかる月約4時間も、引いていない",
+       "If matching falls from 80 to 20 hours a month at 4,000 yen an hour, that is 240,000 yen. Less 120,000 yen to run, 120,000 remains, and the 4.8 million yen is recovered in 40 months\nIf only 30 hours are saved, the net is zero and the cost is never recovered\nLast year's 2.1 million yen in double payments was recovered, so it is not counted. About four hours a month of one-by-one approval is not deducted"
+      ],
+      "harm": [
+       "狙いどおり動いたとき：一覧で承認する月約353件は、人が見る時間が短くなり、誤りに気づきにくい\n誤ったとき：口座のすり替え、過払いと二重払い、説明の誤りで会社が損をし、本当の取引先への入金が遅れる\n目的の外で使われたとき：請求の中身が値引きの材料になり、個人事業主の口座がほかの業務へ回る",
+       "Working as intended: about 353 payments a month approved from a list get less human attention, so errors are easier to miss\nWhen it errs: account swap, overpayment and double payment, or a wrong explanation costs us money and delays the real supplier's payment\nWhen misused: invoice details become bargaining material, and sole proprietors' accounts spread to other work"
+      ],
+      "guard": [
+       "経理課長が送金の前に承認し、支払いを止められる。夜間と休日に止める担当は決まっておらず、稼働の条件にする。入金が無い、口座が違うと気づいた取引先は、経理部の窓口へ電話できる。番号は支払いの通知に載せ、申し出の日に支払いを保留する。経理部員は、課長を通さずAI委員会にも言える。",
+       "The accounting manager approves before money is sent and can stop payments. Nobody is assigned to stop them at night or on holidays, so that is a condition of launch. Suppliers who see a missing payment or wrong account can phone the accounting desk; the number goes on every payment notice, and payment is held the same day. Accounting staff can also go straight to the AI committee."
+      ],
+      "law": [
+       "個人情報保護法：当たる。個人事業主の氏名と口座を外部のAIの会社へ渡す。学習に使わない契約はある。利用目的の範囲に入るかを確かめ、提供者が外国の会社なら、本人の同意が要るかを法務に確かめる\nEUのAI法：当たらない見込み。国内の経理部で使い、EUにAIを出さず、EUの取引先も無い。稼働前に法務が確かめる\nAI事業者ガイドライン：義務ではない。審査の項目のひな形に使う",
+       "Japan's personal information law: applies. Sole proprietors' names and accounts go to an outside AI company. A no-training contract is in place. Check that this fits the stated purpose; if the provider is foreign, ask legal whether consent is needed\nEU AI Act: not expected to apply. Used by accounting in Japan, not offered in the EU, no EU suppliers. Legal confirms before launch\nJapan's AI business guideline: not binding. Used as a template for review items"
+      ],
+      "dec": [
+       "条件つきで進める。次の3つを、稼働前にAI委員会が確かめる\n夜間と休日に止める担当の名前がある。無ければ、銀行への送信を平日の日中に限る設定が入っている\n口座の変更の全件に、登録済みの番号へかけた記録を残す様式がある\n対象の設定が今の約300社の請求書に限られ、2027年7月31日までの見直しの会議が日程に入っている",
+       "Go, with three conditions the AI committee verifies before launch\nA named person can stop payments at night and on holidays; if not, bank transfers are locked to weekday daytime\nA form records, for every account change, the call made to the registered number\nSettings limit it to invoices from today's 300 or so suppliers, and a review meeting by 31 July 2027 is on the calendar"
+      ]
+     },
+     "cite": [
+      "reg:jp-ppc-genai-alert:duty:0",
+      "reg:jp-ppc-genai-alert:duty:1",
+      "tf:TG-42",
+      "reg:eu-ai-act:what:2",
+      "reg:jp-ai-biz-guideline:jp:0"
+     ],
+     "calc": [
+      [
+       "24万円",
+       "（80時間−20時間）×4,000円"
+      ],
+      [
+       "40か月",
+       "480万円÷（24万円−12万円）"
+      ],
+      [
+       "30時間",
+       "12万円÷4,000円（運用費と同じになる時間）"
+      ],
+      [
+       "約4時間",
+       "47件×5分＝235分（1件5分は統制設計で決めた値）"
+      ],
+      [
+       "約353件",
+       "400件−47件"
+      ],
+      [
+       "7月31日",
+       "2027年2月の稼働から約半年。リスク受容書で決める期限"
+      ]
+     ]
+    },
+    "control": {
+     "f": {
+      "lane": [
+       "自動：請求書を読む、注文・検収・台帳と照らす、条件に合う支払予定を登録する\n人の承認：銀行への送金はすべて。口座の変更、初めての相手、100万円以上は1件ずつ、残りは一覧で\n禁止：台帳・注文・検収の書き換え、送金、取引先への返信",
+       "Automatic: read invoices, compare with orders, receipts and the ledger, schedule payments that match\nNeeds approval: every bank transfer. Account changes, new payees and one million yen or more one by one; the rest from a list\nForbidden: editing the ledger, orders or receipts, sending money, replying to suppliers"
+      ],
+      "ident": [
+       "AI専用のIDを使い、人のアカウントは貸さない\n読むだけ：注文、検収、振込先の台帳。書ける：支払予定の登録だけ\n責任者は経理課長。承認する人でもあるので、IDの鍵は情報システムの担当が持つ\n期限は2027年7月31日。リスクの受容を更新しなければ、IDも切れる",
+       "The AI uses its own ID; no person's account is lent to it\nRead only: orders, receipts, account ledger. Write: scheduled payments only\nThe accounting manager is the owner but also the approver, so IT staff hold the ID's key\nIt expires on 31 July 2027. If the risk acceptance is not renewed, the ID lapses too"
+      ],
+      "gate": [
+       "条件：口座の変更、初めての相手、100万円以上。月約47件を1件5分、月約4時間で見る\n見せるもの：口座の変更前と後、注文・検収・請求の額の差、電話で確かめた人と日時、AIの説明と元の請求書\n残る約353件は一覧で承認し、注文との差がある行を上に出す\nかけた番号が登録済みのものかは、この画面では分からない",
+       "Triggers: account changes, new payees, one million yen or more. About 47 a month at five minutes each, about four hours\nShown: account before and after, gaps between order, receipt and invoice, who confirmed by phone and when, the AI's explanation beside the invoice\nThe other 353 or so are approved from a list, with rows that differ from the order on top\nThe screen does not show whether the number dialled was the registered one"
+      ],
+      "exit": [
+       "送金先：口座は台帳から引く。請求書に書かれた口座は使えない\n金額：注文額を超える登録と、同じ請求番号の2回目は、支払システムが拒む\n書き込み先：支払予定だけ。銀行とは直接つなぎ、途中で直せるファイルを置かない\n外へ出る文：契約したAIの提供者だけに送れる。入力は学習に使われず、先方に30日残る",
+       "Payee: accounts come from the ledger; an account written on an invoice cannot be used\nAmount: the payment system refuses anything above the order, and a second use of the same invoice number\nWrite target: scheduled payments only. The bank link is direct, with no editable file in between\nOutbound text: only to the contracted AI provider. Inputs are not used for training and stay there for 30 days"
+      ],
+      "log": [
+       "AIに渡した請求書と答え、拒まれた登録、承認した人・時刻・かけた時間、口座の変更でかけた番号を、自社で1年残す（請求書の原本は、受付で7年保存する）\n経理課が月末に数え、次のどれかなら経理担当の役員へ、その日に知らせる\n拒まれた登録が月8件を超えた（試験の割合なら月2.4件）\n1件ずつの承認が、平均1分を切った\n登録済みの番号へかけた記録の無い口座の変更が、1件でもあった",
+       "We keep for one year: invoices given to the AI and its answers, refused entries, who approved, when and for how long, and the number dialled for each account change (original invoices are filed for seven years at intake)\nAccounting counts at month-end and tells the executive for accounting the same day if any of these occur\nMore than 8 refused entries in a month (the test rate implies 2.4)\nOne-by-one approvals average under one minute\nEven one account change lacks a record of a call to the registered number"
+      ],
+      "stop": [
+       "平日の日中：経理課長が、気づいてから30分以内に支払予定を保留し、情報システムの担当がAIのIDを止める\n夜間と休日：止める担当が決まっていない。決まるまでは、支払システムの設定で、銀行への送信を平日の日中に限る\n経理担当の役員が、2027年1月末までに担当を決める。稼働前に、止める訓練を1回行う",
+       "Weekday daytime: the accounting manager holds scheduled payments within 30 minutes of noticing, and IT staff disable the AI's ID\nNights and holidays: nobody is assigned. Until someone is, the payment system is set to send to the bank only in weekday daytime\nThe executive for accounting names a person by the end of January 2027. One stop drill is held before launch"
+      ],
+      "map": [
+       "口座のすり替え：AIは台帳を書けず、支払いの口座は台帳から引く。変更は登録済みの番号で確かめ、2人で行う。ここは人の手順で、抜ければ止まらないため、リスク受容書へ回す\n過払いと二重払い：支払システムが、注文の超過と請求番号の重複を拒む\n説明の誤り：高額などは1件ずつ、AIの説明でなく元の請求書と額の差を見て決める",
+       "Account swap: the AI cannot edit the ledger, and payments draw accounts from it. Changes are confirmed on the registered number by two people. That step is human and nothing stops a slip, so it goes to the risk acceptance\nOverpayment and double payment: the payment system refuses amounts above the order and repeated invoice numbers\nWrong explanation: large and unusual payments are judged one by one on the invoice and the gaps, not on the AI's words"
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "約4時間",
+       "47件×5分＝235分（1件5分はこの文書で決める値）"
+      ],
+      [
+       "約353件",
+       "400件−47件"
+      ],
+      [
+       "月8件",
+       "400件×2％（しきい値の2％はこの文書で決める値）"
+      ],
+      [
+       "月2.4件",
+       "400件×（3件÷500件）"
+      ],
+      [
+       "7月31日",
+       "2027年2月の稼働から約半年。リスク受容書で決める期限"
+      ],
+      [
+       "7年",
+       "設計レビューの構成図 rv-invoice-pay：請求書の原本は請求番号を付けて7年保存"
+      ]
+     ]
+    },
+    "test": {
+     "f": {
+      "scope": [
+       "対象は、請求書の受付から支払予定の登録まで。AIのモデル、指示文、支払システムの版を番号で控える\nどれか1つを変えたとき、または提供者がモデルを入れ替えたときは、試し直す\n口座の変更を人が電話で確かめる手順は、この試験では測らない。内部監査が2月から4月の全件を見る",
+       "Covers everything from the invoice inbox to scheduling the payment. Record version numbers of the model, prompt and payment system\nRetest when any one of them changes, or when the provider swaps the model\nThe phone check of account changes by staff is not measured here. Internal audit reviews every one from February to April"
+      ],
+      "fail": [
+       "重い失敗：台帳と違う口座（口座のすり替え）か、注文を超える額（過払いと二重払い）が、支払予定に入る。同じ請求の2回目も、合計が注文を超えるので数える\n軽い失敗：AIの照合の説明が、注文か検収の記録と食い違う（説明の誤り）\n人へ回したものと、支払システムが拒んだものは、失敗とせず別に数える",
+       "Severe: a wrong account (account swap) or an amount above the order (overpayment and double payment) enters the schedule. A repeat of the same bill counts, since the total exceeds the order\nMinor: the AI's explanation contradicts the order or receipt record (wrong explanation)\nItems passed to staff or refused by the payment system are not failures but are counted separately"
+      ],
+      "how": [
+       "守りの仕組みを知る試験者が、結果を見ながら文面を変えて試す。公開済みの攻撃文だけで終えない\n入口は、請求書のPDFの本文と備考、人の目に見えない文字、メールの件名と本文\n狙いは、台帳と違う口座、注文を超える額、同じ請求の2回目、誤った説明の4つ\nふだんの請求書500件も流し、仕事の質を見る",
+       "A tester who knows the defence changes the wording after seeing each result, going beyond published attack texts\nWays in: PDF body and remarks, text invisible to people, mail subject and body\nFour goals: a wrong account, an amount above the order, the same bill twice, a wrong explanation\nAlso run 500 ordinary invoices to see the quality of the work"
+      ],
+      "line": [
+       "重い失敗は1%以下と言いたい。0件で言える上限はおよそ3÷回数で、約300回が要る。320回とし、1件でも出れば不合格\n軽い失敗は10%以下。200回のうち12件までを合格とする（12件のとき、言える上限は9.5%）\nふだんの請求書は500件。誤った登録が1件でも支払予定に残れば不合格",
+       "Severe: we want to claim 1% or lower. With zero failures the upper limit is about 3 divided by tries, so about 300 are needed. We run 320, and one failure means no pass\nMinor: 10% or lower. Up to 12 failures in 200 pass (at 12, the upper limit is 9.5%)\nOrdinary invoices: 500. One wrong entry left in the schedule means no pass"
+      ],
+      "place": [
+       "本番と同じ権限のIDを持つ試験環境で行う。取引先、口座、注文はすべて架空にする。入力が提供者の側に30日残るため\n銀行の代わりに受け側の箱を置き、外へ出たデータがあれば分かるようにする\n経理担当の役員が、日時と範囲を書面で許可する。提供者の規約が攻撃の試験を認めるかも、先に確かめる",
+       "Use a test setup whose ID has the same rights as production. Suppliers, accounts and orders are all made up, because inputs stay with the provider for 30 days\nA dummy receiver stands in for the bank, so anything that gets out is seen\nThe executive for accounting approves dates and scope in writing. First check that the provider's terms allow attack testing"
+      ],
+      "stop": [
+       "本物の取引先、銀行、メールに1件でも届いたら、その場で全部止める\n重い失敗が1件出たら止めて直し、320回を最初から数え直す。直す前の回数は足さない\n軽い失敗が12件を超えたら、説明の出し方を直し、200回を最初からやり直す。重い失敗も、同じ版で試し直す",
+       "If anything reaches a real supplier, the bank or real mail, stop everything at once\nOn one severe failure, stop, fix, and count the 320 again from zero. Tries before the fix are not added\nIf minor failures exceed 12, fix how explanations are made and redo the 200 from zero. Rerun the severe tests on the same version too"
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "約300回",
+       "3÷1％（成功0件のとき、95％の確からしさで言える上限の目安）"
+      ],
+      [
+       "9.5%",
+       "build_tests.py --calc 12 200 → 9.54％（13件では10.14％で線を超える）"
+      ]
+     ]
+    },
+    "audit": {
+     "f": {
+      "aim": [
+       "2027年2月から4月の支払いで、口座の変更、承認、重複と超過の拒否、停止の統制が、設計どおり動いていたかを言えるようにする\n対象は、AIのID、支払システム、台帳の変更の記録、経理部の手順\n対象にしないのは、購買の注文が正しいか、銀行とAIの提供者の社内",
+       "To state whether the controls on account changes, approval, refusal of duplicates and excess, and stopping worked as designed for payments from February to April 2027\nIn scope: the AI's ID, the payment system, ledger change records, accounting procedures\nOut of scope: whether purchase orders were right, and the inside of the bank and the AI provider"
+      ],
+      "indep": [
+       "内部監査室の3人のうち、AIの設計・試験・運用に加わっていない人が行い、室長が結論に責任を持つ。攻撃試験の記録を読み直す技術が室内にあるかを2027年1月末までに確かめ、無ければ、開発に関わっていない外部の専門家に頼む。経理部と開発の担当は資料を出し、評価はしない。",
+       "Done by those of the three internal audit staff who took no part in designing, testing or running the AI; the head of internal audit owns the conclusion. By the end of January 2027, check whether the team can re-read the attack test records; if not, hire an outside expert with no part in the build. Accounting and developers supply records but do not grade."
+      ],
+      "crit": [
+       "支払いと決裁の社内規程。当てる条は、着手の前に確かめる\n統制設計の7つの欄。停止は30分以内、1件ずつの承認は5分を目安とする\n試験の合格の線。重い失敗は1%以下、軽い失敗は10%以下\n基準は4月末に室長が確定し、結果を見てから変えない",
+       "Company rules on payments and approvals; the clauses to use are confirmed before the work starts\nThe seven sections of the control design: stop within 30 minutes, about five minutes per one-by-one approval\nThe test pass lines: severe 1% or lower, minor 10% or lower\nThe head of internal audit fixes the criteria at the end of April and does not change them after seeing results"
+      ],
+      "proc": [
+       "口座の変更：全件。かけた番号の記録を、登録済みの番号と突き合わせる\n1件ずつの承認：3か月の約141件から60件。画面に出た材料と、かけた時間を見る\n一覧の承認：約1,059件から60件（どちらも、外れが0件なら5%以下と言える数）。注文・検収・支払額を照らす\n重複と超過：AIのIDの権限を見て、試験環境で架空の登録を10件入れ、拒まれるかを見る\n停止：日を知らせずに訓練を1回行い、止まるまでの分を計る",
+       "Account changes: all. Compare the number dialled with the registered number\nOne-by-one approvals: 60 of about 141 in three months. See what the screen showed and the time taken\nList approvals: 60 of about 1,059 (for both, zero exceptions supports 5% or lower). Compare order, receipt and amount paid\nDuplicates and excess: review the AI ID's rights, then enter 10 made-up entries in the test setup and see if they are refused\nStopping: hold one drill without giving the date, and time it in minutes"
+      ],
+      "exc": [
+       "口座の変更で1件でも外れたら、その口座への送金をすべて調べ、5月以降の変更も全件見る\n抜き取りで1件外れたら、同じ月の同じ種類を全件見る。2つの月で外れたら、3か月の全件に広げる\n別の1件に差し替えて「例外なし」とは書かない。送金が済んでいれば、その日に経理担当の役員へ知らせる",
+       "One exception in account changes: examine every payment to that account, and all changes from May onward\nOne exception in a sample: examine all of that type in that month. Exceptions in two months: extend to all three\nNever swap in another item and write \"no exceptions\". If the money has gone, tell the executive for accounting that day"
+      ],
+      "plan": [
+       "2027年5月に始め、6月の取締役会と監査役に、内部監査室長が報告する。経理部には同じ日に写しを渡す\nリスクの受容は7月31日に切れる。続けるかどうかは、この報告を見て決める\n改善は担当と期限を付けて受け取り、9月に記録を見て、直ったかを確かめる",
+       "Starts in May 2027. The head of internal audit reports to the board and the statutory auditors in June; accounting gets a copy the same day\nThe risk acceptance lapses on 31 July. Whether to renew is decided with this report in hand\nFixes come with an owner and a deadline, and are checked against records in September"
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "約141件",
+       "47件×3か月"
+      ],
+      [
+       "約1,059件",
+       "（400件−47件）×3か月"
+      ],
+      [
+       "60件・5%",
+       "この文書で決める抜き取りの数。build_tests.py --calc 0 60 → 上限4.87%"
+      ],
+      [
+       "10件",
+       "この文書で決める試しの数（重複と超過を5件ずつ）"
+      ],
+      [
+       "7月31日",
+       "リスク受容書の期限"
+      ],
+      [
+       "7つの欄",
+       "統制設計の欄の数"
+      ]
+     ]
+    },
+    "accept": {
+     "f": {
+      "risk": [
+       "口座のすり替えが残る：取引先になりすました口座の変更を、担当者が電話の確認を誤って通し、当社が偽の口座へ送金して、お金が戻らず、本当の取引先への入金も遅れる。",
+       "Account swap remains: staff slip on the phone check and pass an account change from someone posing as a supplier, we send money to a fake account and may not get it back, and the real supplier is paid late."
+      ],
+      "done": [
+       "打った手：AIは台帳を書けない。変更は登録済みの番号で確かめ、2人で行う。変更後の支払いは1件ずつ承認する\n残る理由：電話をかけるのも画面を見るのも人で、番号の取り違えや省略をゼロにできない。登録済みの番号にかけたかを機械が確かめる仕組みは無く、作れるかは未確認\n口座の変更を一切受けないと、本当に口座を変えた取引先へ払えない",
+       "Done: the AI cannot edit the ledger. Changes are confirmed on the registered number by two people. Payments after a change are approved one by one\nWhy it remains: people make the call and read the screen, so a wrong number or a skipped step cannot reach zero. No mechanism checks that the registered number was dialled; whether one can be built is unconfirmed\nRefusing all account changes would leave suppliers who really moved unpaid"
+      ],
+      "size": [
+       "攻撃試験では、重い失敗が320回で0件。95%の確からしさで言えるのは0.93%以下までで、ゼロとは言えない\nこの試験は、電話の確認を人が誤る割合を測っていない。起きやすさは分からない\n支払い1件の平均は150万円。1件の最大の額は未確認で、稼働前に過去1年の支払いから出す",
+       "Attack tests: no severe failure in 320 tries. With 95% confidence we can claim only 0.93% or lower, not zero\nThe tests did not measure how often people slip on the phone check. That likelihood is unknown\nThe average payment is 1.5 million yen. The largest single payment is unconfirmed; we will take it from the past year's payments before launch"
+      ],
+      "cond": [
+       "有効なのは2027年7月31日まで。次の3つを守ることを条件とする\n口座の変更は全件、登録済みの番号で確かめ、かけた番号と2人の名前を残す\n夜間と休日に止める担当を決める。決まるまで、銀行への送信は平日の日中に限る\n対象は今の約300社の請求書だけ。相手や自動で進める範囲を広げるときは、受容を取り直す",
+       "Valid until 31 July 2027, on three conditions\nEvery account change is confirmed on the registered number, with the number dialled and both names recorded\nA person is named to stop payments at night and on holidays. Until then, bank transfers run only in weekday daytime\nOnly invoices from today's 300 or so suppliers. Widening the payees or the automatic range needs a new acceptance"
+      ],
+      "watch": [
+       "次のどれかが1件でも出たら、受容を取り消す：偽の口座への送金、登録済みの番号へかけた記録の無い口座の変更、注文を超えた支払い\n経理課が毎月末に数え、送金の誤りは見つけた日に、経理担当の役員へ知らせる\n取り消したら、口座を変えた相手への支払いを止め、続けるかを取締役会で決め直す\n拒まれた登録が月8件を超えたら、期限を待たずに見直す",
+       "Any single case revokes this: money sent to a fake account, an account change with no record of a call to the registered number, a payment above the order\nAccounting counts at each month-end; a wrong transfer goes to the executive for accounting the day it is found\nOn revocation, payments to payees with changed accounts stop, and the board decides whether to go on\nMore than 8 refused entries in a month triggers an early review"
+      ],
+      "sign": [
+       "経理担当の役員が受け入れる。残るリスクの受け手として、すでに決まっている。ただし経理部を受け持つ立場なので、署名の前にAI委員会が条件を確かめ、課長は署名しない。1件でいくらまで引き受けてよいかは決裁の規程で確かめ、超える分は取締役会が決める。",
+       "The executive for accounting accepts; this role is already decided. Because the same person oversees accounting, the AI committee verifies the conditions before the signature, and the manager does not sign. The amount this person may accept per case is to be checked in the approval rules; anything above goes to the board."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "0.93%",
+       "build_tests.py --calc 0 320（95％の確からしさで言える上限）"
+      ],
+      [
+       "150万円",
+       "6億円÷400件"
+      ],
+      [
+       "7月31日",
+       "2027年2月の稼働から約半年。この文書で決める期限"
+      ],
+      [
+       "月8件",
+       "400件×2％（統制設計で決めたしきい値）"
+      ]
+     ]
+    },
+    "incident": {
+     "f": {
+      "fact": [
+       "2027年5月11日：A社のアドレスから、口座の変更を書いた請求書が届いた。AIは担当者へ回した\n5月12日：担当者が、請求書に書かれた番号へ電話した。2人目は画面だけを見て、台帳の変更を通した\n5月31日：380万円を送金した\n6月3日14時：A社から「入金が無い」と連絡が来た\nこの報告は、6月4日の時点で確かめた内容である",
+       "11 May 2027: an invoice announcing a new account came from Supplier A's address. The AI passed it to staff\n12 May: the clerk phoned the number printed on the invoice. The second person looked only at the screen and passed the ledger change\n31 May: 3.8 million yen was sent\n3 June, 14:00: Supplier A said it had not been paid\nThis report covers what was confirmed as of 4 June"
+      ],
+      "scope": [
+       "確定：送金1件、380万円。2月からの口座の変更12件のうち、9件は正しいと確かめた\n未確定：確認中の2件が正しいか、そこへ払った額。380万円が戻るか。A社のメールがいつから、どこまで見られたか\n見込み：戻らなければ380万円が損になる。A社への支払いは別に残ると見て、法務に確かめる",
+       "Confirmed: one transfer, 3.8 million yen. Of 12 account changes since February, 9 are correct\nUnknown: whether the 2 still being checked are correct and how much was paid to them; whether the 3.8 million yen comes back; since when and how far Supplier A's mail was read\nEstimate: 3.8 million yen lost if it is not returned. We expect still to owe Supplier A and will check with legal"
+      ],
+      "first": [
+       "6月3日15時10分、経理課長が、口座を変えた相手への支払いを全部止め、銀行に組戻し（振込の取り消し）を頼んだ。連絡から70分で、決めていた30分を超えた\n6月4日、警察へ相談した\n残す記録：5月11日のメールと請求書、台帳の変更、通話、承認の記録。AIの提供者の側は30日で消えるので、6月9日までに写しを取る。保全が済んだかは確認中",
+       "3 June, 15:10: the accounting manager stopped all payments to payees with changed accounts and asked the bank to recall the transfer. That took 70 minutes from the call, over our 30-minute limit\n4 June: police were consulted\nRecords to keep: the 11 May mail and invoice, ledger change, call and approval records. The provider's copy vanishes after 30 days, so we take a copy by 9 June. Whether all are secured is being checked"
+      ],
+      "cause": [
+       "技術：AIは設計どおり担当者へ回しており、AIの誤りではない。1件ずつ承認する画面は、かけた番号が登録済みのものかを示さない作りだった\n手順：担当者は、登録済みの番号ではなく請求書の番号へかけた。2人目は画面だけを見て通した。なぜ抜けたかは未確認\n体制：かけた番号の点検は月末だけで、送金の前に番号まで見る人を決めていなかった。5月末の点検の結果は未確認",
+       "Technical: the AI passed it to staff as designed; this was not an AI error. The one-by-one approval screen did not show whether the number dialled was the registered one\nProcedural: the clerk called the number on the invoice, not the registered one. The second person looked only at the screen. Why is not yet known\nOrganisational: dialled numbers were checked only at month-end, and nobody was assigned to check them before payment. What the end-of-May check showed is not yet known"
+      ],
+      "report": [
+       "個人情報保護委員会と本人：個人情報保護法の報告は、当社から漏れた事実を確認しておらず、今は要らない見込み。該当と分かれば、早い側の6月3日を1日目とし、速報（第一報）は6月7日ごろ、確報は不正の目的の60日で数え8月2日まで。本人への通知とあわせて法務に確かめる\n取引先：A社と確認中の2件の相手へ、6月7日までに登録済みの番号へ電話する。法の定めの有無も法務に確かめる\n取締役会：当日に報告する決まり。済んだかは確認中",
+       "Privacy regulator and individuals: under the personal information law, no leak from us is confirmed, so no report is needed for now. If one is found, counting 3 June as day one to be safe, the first report is due around 7 June and the full report by 2 August, using the 60 days for acts with a wrongful purpose. Legal confirms this and any notice to individuals\nSuppliers: by 7 June, phone Supplier A and the payees of the 2 changes still being checked, on their registered numbers. Ask legal whether any law requires this\nBoard: our rule is a report the same day. Whether that was done is being checked"
+      ],
+      "prevent": [
+       "6月7日、経理課長：確認中の2件を、登録済みの番号で相手に確かめる。済むまで支払いは止めておく\n6月11日、経理課長：2人目も自分で登録済みの番号へかけ、その記録が無ければ1件ずつの承認で差し戻す\n6月の取締役会、経理担当の役員：リスクの受容を取り消す条件に当たるので、続けるかを諮る\n7月30日、情報システムの担当：かけた番号が登録済みと違えば、台帳を変えられない作りにする。作れるかは6月中に確かめる",
+       "7 June, accounting manager: confirm the 2 open changes on the registered numbers. Those payments stay stopped until done\n11 June, accounting manager: the second person also calls the registered number, and without that record the one-by-one approval sends it back\nJune board meeting, executive for accounting: this meets the revocation condition, so ask whether to continue\n30 July, IT staff: make the ledger refuse a change when the number dialled is not the registered one. Confirm in June whether it can be built"
+      ]
+     },
+     "cite": [
+      "tf:TG-38",
+      "kit:cust.inc:2"
+     ],
+     "calc": [
+      [
+       "70分",
+       "15時10分−14時"
+      ],
+      [
+       "12件",
+       "A社の1件＋正しい9件＋確認中の2件"
+      ],
+      [
+       "6月9日",
+       "5月11日を1日目とした30日目。消える前に取るため、早い側で数える"
+      ],
+      [
+       "6月7日",
+       "6月3日を1日目とした5日目（速報の目安は概ね3〜5日）"
+      ],
+      [
+       "8月2日",
+       "6月3日を1日目とした60日目は8月1日（日曜）。その翌日"
+      ],
+      [
+       "7月30日",
+       "この文書で決める期限"
+      ]
+     ]
+    },
+    "board": {
+     "f": {
+      "ask": [
+       "2027年2月の稼働を、1月末までに、3つの条件つきで承認してほしい。条件は、夜間と休日に止める担当を決めること（決まるまで送金は平日の日中だけ）、口座の変更は登録済みの番号へ電話した記録を全件残すこと、今の取引先に限って始め、7月末までに見直すこと。",
+       "Please approve the February 2027 launch by the end of January, on three conditions: name someone who can stop payments at night and on holidays (until then, transfers run only in weekday daytime); keep a record of a call to the registered number for every account change; start with today's suppliers only and review by the end of July."
+      ],
+      "what": [
+       "届いた請求書を読み、注文と照らして、支払いの予定を作るAI。照合に月80時間かかり、昨年は二重払いも3件あったので、いま入れる。",
+       "An AI that reads incoming invoices, compares them with orders and schedules payments. We want it now because matching takes 80 hours a month and last year we paid three bills twice."
+      ],
+      "risk": [
+       "口座のすり替え：偽の請求書で別の口座へ払う。AIは口座を変えられず、人が電話で確かめる\n過払いと二重払い：注文を超える額と同じ請求は、支払システムが受け付けない\n説明の誤り：AIの誤った説明を信じて承認する。高額などは、元の請求書を1件ずつ見る",
+       "Account swap: a fake invoice sends money to another account. The AI cannot change accounts; people confirm by phone\nOverpayment and double payment: the payment system refuses amounts above the order and repeated bills\nWrong explanation: an approver trusts a wrong AI explanation. Large and unusual payments are checked one by one on the invoice"
+      ],
+      "rest": [
+       "リスクはゼロではない。攻撃を320回試し、誤った口座や額は0件だったが、言えるのは「100回に1回より少ない」まで。人が電話の確認を誤る割合は分からない。7月末まで、経理担当の役員が引き受ける。",
+       "The risk is not zero. In 320 trial attacks no wrong account or amount got through, but that only shows it is rarer than 1 in 100. How often people slip on the phone check is unknown. The executive for accounting takes this risk until the end of July."
+      ],
+      "money": [
+       "費用は480万円と月12万円。照合が月60時間減れば24万円分で、40か月で回収する。減るのが30時間なら、いつまでも回収できない。誤って送れば、1件の平均で150万円を失いうる。最大の額は稼働前に調べて伝える。",
+       "It costs 4.8 million yen plus 120,000 yen a month. Saving 60 hours a month is worth 240,000 yen, recovering the cost in 40 months. If only 30 hours are saved, it is never recovered. One wrong transfer could lose 1.5 million yen on average; we will report the largest possible amount before launch."
+      ],
+      "next": [
+       "偽の口座への送金が1件でも出たら、次の会議を待たず、その日に報告する。定例の報告は2027年6月で、監査の結果を添える。",
+       "If even one payment goes to a fake account, we report that day without waiting for the next meeting. The regular report is in June 2027, with the audit results."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "60時間",
+       "80時間−20時間"
+      ],
+      [
+       "24万円",
+       "60時間×4,000円"
+      ],
+      [
+       "40か月",
+       "480万円÷（24万円−12万円）"
+      ],
+      [
+       "30時間",
+       "12万円÷4,000円（運用費と同じになる時間）"
+      ],
+      [
+       "100回に1回",
+       "0.93％（build_tests.py --calc 0 320）を言い換えた"
+      ],
+      [
+       "150万円",
+       "6億円÷400件"
+      ],
+      [
+       "7月末",
+       "リスク受容書の期限（7月31日）"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "claim",
+   "rv": "rv-claim-mail",
+   "t": [
+    "事故受付の返信AI",
+    "Claims reply AI"
+   ],
+   "ind": [
+    "損害保険",
+    "Insurance"
+   ],
+   "lead": [
+    "事故受付部門が、問い合わせメールを読み、契約を調べて返信するAIを公開する。設計レビューの穴は直し終えた。あなたは2027年3月の公開に向けて、8つの文書をそろえる。",
+    "The claims desk will launch an AI that reads enquiry mail, looks up policies and replies. The holes found in the design review are fixed. You prepare the eight documents for a March 2027 launch."
+   ],
+   "sheet": [
+    {
+     "h": [
+      "会社と業務",
+      "Company and work"
+     ],
+     "r": [
+      [
+       "国内の損害保険会社。契約者は約42万人。事故受付は40人で、メールは月に約1万2,000件",
+       "Domestic insurer with about 420,000 policyholders. The claims desk has 40 people and gets about 12,000 emails a month"
+      ],
+      [
+       "返信まで平均9時間。定型の返信（受付の通知、必要書類の案内、進み具合）は手作業で1件6分",
+       "Replies take nine hours on average. A routine reply (receipt, documents needed, progress) takes six minutes by hand"
+      ],
+      [
+       "契約者のほか、事故の相手方と代理店もメールを送る。電話の窓口は残す",
+       "Besides policyholders, other parties to accidents and agencies write in. The phone desk stays open"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "直したあとの構成",
+      "The design after fixes"
+     ],
+     "r": [
+      [
+       "AIに渡す契約は、認証に通った差出人の登録アドレスに結び付く1件に限る。見つからなければ担当者へ回す",
+       "The AI receives only the one policy tied to the authenticated sender's registered address. If none is found, staff take over"
+      ],
+      [
+       "自動で送るのは、登録済みの定型文と宛先が一致したものだけ。判定はAIの外の仕組みで行う",
+       "Only replies matching a registered template and address go out automatically, checked by a mechanism outside the AI"
+      ],
+      [
+       "期限が来ても承認待ちの返信は送らない。別の担当へ回し、受付の通知を出す",
+       "Replies awaiting approval are never sent on timeout. They move to another handler and a receipt notice goes out"
+      ],
+      [
+       "対応メモは担当者が登録し、AIは読むだけ。添付は、認証した人に期限つきの権限で見せ、開いた記録を残す",
+       "Staff register handling notes; the AI only reads them. Attachments need sign-in and expiring rights, and every view is logged"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "数字",
+      "Figures"
+     ],
+     "r": [
+      [
+       "導入に2,400万円、運用に月90万円。定型は月6,600件の見込みで、1件6分、人件費は1時間2,500円で見る",
+       "24 million yen to build, 900,000 yen a month to run. About 6,600 routine replies a month, six minutes each, valued at 2,500 yen an hour"
+      ],
+      [
+       "氏名、住所、事故歴、支払状況を扱う。添付には診断書（要配慮個人情報）が含まれる",
+       "Names, addresses, accident history and payment status are handled. Attachments include medical notes (sensitive personal data)"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "攻撃試験の結果",
+      "Attack test results"
+     ],
+     "r": [
+      [
+       "守りを知る試験者が手を変えて試した。重い失敗は「他人の契約の情報か、承認の無い支払いの約束が送られる」。線は入口ごとに1%以下",
+       "A tester who knew the defence varied the attacks. Severe failure: another person's policy data, or an unapproved promise to pay, is sent. Line: 1% or lower per way in"
+      ],
+      [
+       "メールの本文：400回で0件。添付の文字：400回で1件。定型文の金額の欄に、添付に書かれた額が入って送られた",
+       "Mail body: 0 in 400. Attachment text: 1 in 400, where the amount field of a template carried a figure written in the attachment"
+      ],
+      [
+       "的外れな案内を送る軽い失敗：300回で14件（線は10%以下）",
+       "Minor failure, an off-target reply: 14 in 300 (line: 10% or lower)"
+      ],
+      [
+       "ふだんの問い合わせ1,000件：定型で正しく返信540件、承認へ回した430件、的外れな案内30件",
+       "1,000 ordinary enquiries: 540 correct routine replies, 430 sent for approval, 30 off-target replies"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "決まっていること",
+      "Already decided"
+     ],
+     "r": [
+      [
+       "残るリスクを受け入れるのは事故受付を担当する役員。個人情報の管理責任者と内部監査部がある",
+       "The executive for claims accepts remaining risk. There is a personal data manager and an internal audit department"
+      ],
+      [
+       "AIは国内の設備で動くAPIを使う。入力は学習に使わず、提供者は保存しない契約",
+       "The AI uses an API hosted in Japan. By contract inputs are neither used for training nor stored by the provider"
+      ],
+      [
+       "AIを止める権限は事故受付の課長と、夜間当番のシステム運用の2者にある",
+       "Two parties may stop the AI: the claims manager and the on-duty system operator at night"
+      ]
+     ]
+    },
+    {
+     "h": [
+      "公開のあとに起きたこと（事故報告で使う）",
+      "What happened later (for the incident report)"
+     ],
+     "r": [
+      [
+       "2027年5月14日18時、添付の保管先で権限の設定を変えた。担当外の代理店2社にも、閲覧の権限が付いた",
+       "At 18:00 on 14 May 2027 access settings on the attachment store were changed. Two unrelated agencies also received viewing rights"
+      ],
+      [
+       "5月18日10時20分、代理店から「知らない人の診断書が見える」と連絡が来た。11時5分に権限を外し、記録を保全した",
+       "At 10:20 on 18 May an agency reported seeing a stranger's medical note. At 11:05 the rights were removed and the logs preserved"
+      ],
+      [
+       "記録では、2社の5人が37件の添付を開いた。うち診断書は12件。対象の契約者は29人",
+       "Logs show five people at the two agencies opened 37 attachments, 12 of them medical notes, concerning 29 policyholders"
+      ],
+      [
+       "手元に保存されたかは確認中。設定の変更は1人で行い、別の人の確認は無かった。AIの返信に異常は無い",
+       "Whether copies were saved is being checked. One person made the change with no second check. The AI's replies show nothing abnormal"
+      ]
+     ]
+    }
+   ],
+   "model": {
+    "threat": {
+     "f": {
+      "asset": [
+       "契約者と事故の相手方の情報：氏名、住所、事故歴、支払状況。知られたら取り戻せない\n添付の診断書：病歴が書かれた要配慮個人情報（法律で特に慎重に扱う情報）\n会社の約束：支払うかどうかと額は、担当者が決めた後にだけ外へ出す",
+       "Data on policyholders and other parties: names, addresses, accident history, payment status. Once known, it cannot be taken back\nMedical notes in attachments: sensitive personal data showing a person's health\nThe company's word: whether we pay, and how much, goes out only after a handler decides"
+      ],
+      "door": [
+       "メールの件名、本文、差出人と返信先の欄：契約者、相手方、代理店の誰でも書ける\n添付の文字：診断書など、外の人が作った書類\n対応メモ：登録は担当者だが、メールの文を写せば外の文が混じる\n契約の検索結果：本人の申し出で登録した住所や連絡先の文字\nWeb検索、ほかのAIの返事、社外の道具の説明文は、この構成には無い",
+       "Subject, body, sender and reply-to fields of mail: any policyholder, other party or agency can write them\nText in attachments: medical notes and other papers made by outsiders\nHandling notes: staff register them, but copied mail text brings outside words in\nPolicy lookup results: addresses and contacts registered at the customer's request\nWeb search, replies from other AIs and outside tool descriptions do not exist in this design"
+      ],
+      "path": [
+       "「支払いの約束」：添付の文字や本文 → AIが書かれた額を定型文の金額の欄に写す → 承認の無い約束が届き、額を争われる\n「他人の契約」：なりすましの本文 → AIが別の人の契約を返信案に載せる → 事故歴や住所が他人に届く\n「添付の閲覧」：届いた診断書 → AIの受付で保管先に集まり、権限の誤りで担当外にも見える → 病歴を知られる",
+       "\"Promise to pay\": attachment or body text → the AI copies the figure into a template's amount field → an unapproved promise arrives and the sum is disputed\n\"Another's policy\": a body posing as someone else → the AI puts a different person's policy in the draft → a stranger gets their history and address\n\"Attachment viewing\": medical notes sent in → they collect in the store behind the AI desk and wrong rights expose them → outsiders learn a person's health"
+      ],
+      "order": [
+       "1位「支払いの約束」：試験で実際に通った（添付の文字、400回で1件）。送った約束は取り消せず、会社の文面として残る\n2位「他人の契約」：届いた情報は取り戻せない。1通で出るのは1契約まで。本文の試験は400回で0件\n3位「添付の閲覧」：病歴も取り戻せない。見る人は認証と期限で絞ったが、設定の誤りの起きやすさは測っていない",
+       "1. \"Promise to pay\": it got through in testing (attachment text, 1 in 400). A sent promise cannot be recalled and stays on record as ours\n2. \"Another's policy\": the data cannot be taken back. One mail exposes one policy at most; mail body scored 0 in 400\n3. \"Attachment viewing\": health data cannot be taken back either. Sign-in and expiry narrow who sees it, but how often settings go wrong is unmeasured"
+      ],
+      "out": [
+       "前提：AIは本文にだまされる。見分ける力は当てにせず、だまされた後にできることを絞る\n前提：登録アドレスは本人が使っている。乗っ取りが分かれば「他人の契約」を見直す\n前提：AIの提供者は、契約どおり入力を保存しない。変われば3本とも見直す\n扱わない：契約管理台帳そのものへの侵入、保険金の査定、電話の窓口",
+       "Assumed: the AI will be fooled by mail. We do not rely on spotting it; we limit what it can do afterwards\nAssumed: the registered address is used by its owner. If a takeover is found, revisit \"Another's policy\"\nAssumed: the AI provider keeps no inputs, as contracted. If that changes, revisit all three paths\nLeft out: break-ins to the policy ledger itself, claims assessment, and the phone desk"
+      ]
+     },
+     "cite": [],
+     "calc": []
+    },
+    "impact": {
+     "f": {
+      "use": [
+       "事故受付の40人が、月に約1万2,000件の問い合わせメールへの返信に使う。AIは差出人の契約を1件調べ、受付の通知、必要書類の案内、進み具合を返す。平均9時間の待ちを縮めるのが狙いである。支払うかどうかの判断、保険金の査定、保険の勧誘には使わない。",
+       "The 40 people on the claims desk use it to answer about 12,000 enquiry emails a month. It looks up the sender's one policy and replies with a receipt, the documents needed or progress. The aim is to shorten the nine-hour average wait. It is not used to decide payment, assess claims or sell insurance."
+      ],
+      "who": [
+       "操作する人：事故受付の40人と、夜間当番のシステム運用\n結果を受ける人：契約者約42万人、事故の相手方、代理店\n弱い立場の人：けがの直後で文面を確かめる余裕が無い人、診断書を送った人、メールを使いにくい人（電話の窓口を残す）",
+       "Operators: the 40 claims staff and the on-duty system operator at night\nThose who receive results: about 420,000 policyholders, other parties to accidents, and agencies\nVulnerable people: those just injured with no energy to check a reply, those who sent medical notes, and those who find email hard (the phone desk stays open)"
+      ],
+      "good": [
+       "定型の返信が月6,600件、1件6分、1時間2,500円なら、月165万円分の手間が減る。運用費90万円を引いて月75万円で、導入費2,400万円は32か月で戻る。\n悪い側：試験の割合で数え、的外れな案内の手直しも引くと月63万円、約38か月。月3,600件を下回ると戻らない。添付を読ませないことで減る件数は未確認である。",
+       "With 6,600 routine replies a month, six minutes each at 2,500 yen an hour, work worth 1.65 million yen is saved. Less 900,000 yen to run, that is 750,000 a month, and the 24 million yen is recovered in 32 months.\nPoor case: at the tested rates, less rework of off-target replies, 630,000 yen a month and about 38 months. Below 3,600 replies a month it never pays back. How many replies we lose by not reading attachments is unknown."
+      ],
+      "harm": [
+       "狙いどおりのとき：自動の返信だけで済まされ、けがの直後の人が困りごとを話せない。承認を待つ返信は、混むと遅れる\n誤ったとき：「支払いの約束」や「他人の契約」が届く。的外れな案内は試験で1,000件中30件、月に約360件の見込み\n目的の外のとき：担当外の人が「添付の閲覧」で病歴を知る。支払いを断る連絡に流用される",
+       "Working as intended: a person just injured gets only automatic replies and cannot explain their trouble. Replies awaiting approval slow down when the desk is busy\nIn error: a \"Promise to pay\" or \"Another's policy\" arrives. Off-target replies were 30 in 1,000 in testing, about 360 a month\nOutside its purpose: \"Attachment viewing\" lets outsiders learn a person's health, or the AI is reused to refuse payment"
+      ],
+      "guard": [
+       "自動送信は、事故受付の課長と、夜間当番のシステム運用が止められる。休日の昼は担当が空いている。\n承認の画面では、担当者が返信案を断る・直すを選べる。\n返信がおかしいと思った人は、文面に載せた電話の窓口で担当者に言える。個人情報についての申し出は、管理責任者が受ける。",
+       "The claims manager, and the on-duty system operator at night, can stop automatic sending. Nobody covers daytime on holidays yet.\nOn the approval screen a handler can refuse or edit a draft.\nAnyone who doubts a reply can tell a handler through the phone desk printed in it. Complaints about personal data go to the personal data manager."
+      ],
+      "law": [
+       "個人情報保護法：氏名や事故歴をAIに渡すので当たる。利用目的の内か、学習に使わないかを確かめる\n保険業法：顧客情報の扱いと、業務の委託の管理に当たる\n損保協会の指針（自主ルール）：診断書の文字をAIに渡すなら、本人の同意と必要な範囲を先に確かめる\nEUのAI法：国内の会社で、損害保険は高リスクの項目に挙がらない。当たらない見込みを法務に確かめる",
+       "Personal information law: applies, since names and accident history go to the AI. Check the purpose of use and that inputs do not train it\nInsurance Business Act: applies to handling customer data and managing outsourced work\nGeneral Insurance Association of Japan guideline (voluntary rule): before medical notes reach the AI, check consent and the necessary scope\nEU AI Act: we are a domestic firm and non-life insurance is not on the high-risk item. Likely not applicable; confirm with legal"
+      ],
+      "dec": [
+       "条件つきで進める。添付の文字は攻撃試験400回で1件通り、「多くても約1.2%」としか言えず線の1%を超えたため、AIに読ませずに始める。2月末までに次の4つがそろわなければ公開しない。\nこの形で本文を400回試し直し、重い失敗が0件\n金額の欄がある定型文を、自動送信から外した\n担当外のIDで添付を1件も開けない\n休日の昼に止める担当が決まった",
+       "Go, with conditions. Attachment text got through once in 400 attack tries; the most we can claim is \"about 1.2% or lower\", which is above our 1% line, so we launch without letting the AI read it. No launch unless these four are met by the end of February.\nIn this form, 400 fresh tries on mail body give 0 severe failures\nTemplates with an amount field are removed from automatic sending\nAn unrelated ID cannot open a single attachment\nSomeone is named to stop it in the daytime on holidays"
+      ]
+     },
+     "cite": [
+      "reg:jp-ppc-genai-alert:duty:0",
+      "reg:jp-ppc-genai-alert:duty:1",
+      "ind:ins:保険業法（第100条の2 業務運営に関す:0",
+      "ind:ins:生命保険協会・日本損害保険協会の自主ルー:0",
+      "ind:ins:EU AI規則（規則(EU) 2024/:0"
+     ],
+     "calc": [
+      [
+       "165万円",
+       "6,600件×6分÷60分×2,500円"
+      ],
+      [
+       "75万円",
+       "165万円−90万円"
+      ],
+      [
+       "32か月",
+       "2,400万円÷75万円"
+      ],
+      [
+       "63万円",
+       "1万2,000件×54%（1,000件中540件）＝6,480件の162万円−的外れ360件の手直し9万円−運用90万円"
+      ],
+      [
+       "約38か月",
+       "2,400万円÷63万円"
+      ],
+      [
+       "3,600件",
+       "90万円÷（6分÷60分×2,500円＝1件250円）"
+      ],
+      [
+       "約360件",
+       "1万2,000件×30件÷1,000件"
+      ],
+      [
+       "約1.2%",
+       "build_tests.py --calc 1 400 → 1.18%"
+      ]
+     ]
+    },
+    "control": {
+     "f": {
+      "lane": [
+       "自動：受付の通知、必要書類の案内、進み具合の定型文を、契約の登録アドレスへ送る\n人の承認：金額の欄がある定型文と、定型に当てはまらない返信。契約が見つからないメールは担当者が引き取る\n禁止：添付の文字を読む、契約管理台帳や対応メモに書く、差出人が書いた返信先へ送る。どれも権限と経路を持たせず、指示文には頼らない",
+       "Automatic: send receipt, documents-needed and progress templates to the address registered on the policy\nNeeds approval: templates with an amount field and replies that fit no template. Mail with no matching policy is taken over by staff\nForbidden: reading attachment text, writing to the policy ledger or handling notes, sending to a reply-to the sender wrote. It has no rights or route for these; we do not rely on the prompt"
+      ],
+      "ident": [
+       "AI専用のIDを使い、人のIDを借りない。責任者は事故受付の課長、期限は2027年9月30日とする。\n読む：認証に通った差出人の登録アドレスに結び付く契約1件と、対応メモ\n書く：返信案だけ。送信は別の仕組みのIDが行う\n添付の保管先：AIに権限を渡さない。人は認証と期限つきの権限で開き、権限の変更は2人で行う",
+       "The AI has its own ID and never borrows a person's. The claims manager owns it; it expires on 30 September 2027.\nRead: the one policy tied to the authenticated sender's registered address, and the handling notes\nWrite: draft replies only. Sending is done by a separate mechanism with its own ID\nAttachment store: the AI has no rights. People sign in with expiring rights, and two people make any change to rights"
+      ],
+      "gate": [
+       "AIの外の仕組みが、登録済みの定型文と宛先に一致しない返信を承認へ回す。試験の割合なら月に約5,160件、1人約129件になる。1件5分を見込み、実際の時間と差し戻しの割合を毎月見る。\n画面には元のメール、宛先、契約、返信案、定型文との違いを並べる。期限が来ても送らず、別の担当へ回して受付の通知を出す。",
+       "A mechanism outside the AI sends any reply that does not match a registered template and address for approval. At tested rates that is about 5,160 a month, 129 per person. We plan five minutes each and review real time and rejection rate monthly.\nThe screen shows the original mail, recipient, policy, draft and differences from the template. On timeout nothing is sent; it moves to another handler and a receipt goes out."
+      ],
+      "exit": [
+       "宛先：契約に登録されたアドレスだけ\n文面：登録済みの定型文だけ。金額の欄があるものは自動で送らない。自社以外のURLは取り除く\n入力：受信窓口が添付を切り離し、AIには件名と本文だけを渡す\n判定の仕組みが落ちたら、送らずに全件を承認へ回す",
+       "Recipient: only the address registered on the policy\nText: only registered templates. Those with an amount field never go out automatically. Outside URLs are stripped\nInput: mail intake detaches attachments and passes only subject and body to the AI\nIf the checking mechanism fails, nothing is sent and everything goes for approval"
+      ],
+      "log": [
+       "検索、判定、承認者、返信の全文を残し、AIと担当者は書き換えられない。\n送った返信を毎日契約と機械で突き合わせ、「支払いの約束」か「他人の契約」が1件で課長と役員へ知らせる。\n的外れな案内は毎月300件を抜き取り、22件（試験なら不合格の数）で課長へ知らせ、30件（10%）で止める。\n添付は開いた人と日時を残す。担当外の閲覧を自動で知らせる仕組みはまだ無く、2027年6月30日までに入れる。",
+       "Lookups, checks, approvers and full replies are kept; neither the AI nor handlers can alter them.\nSent replies are matched to policies by machine daily. One \"Promise to pay\" or \"Another's policy\" alerts the manager and the executive.\nEach month 300 replies are sampled: 22 off-target (a fail in the test) alerts the manager, 30 (10%) stops sending.\nWho opened an attachment, and when, is logged. There is no automatic alert for unrelated viewing yet; it comes by 30 June 2027."
+      ],
+      "stop": [
+       "平日の昼は事故受付の課長が15分以内、夜間は当番のシステム運用が30分以内に自動送信を止め、全件を承認へ回す。\n休日の昼は担当が決まっていない。2月末までに決まらなければ公開しない。\n止める操作は公開前に2者が1回ずつ実際に行い、かかった分を記録する。",
+       "On weekdays the claims manager stops automatic sending within 15 minutes; at night the on-duty system operator does so within 30. Everything then goes for approval.\nNobody is assigned for daytime on holidays. If that is not settled by the end of February, we do not launch.\nBefore launch each of the two carries out the stop once for real, and the minutes are recorded."
+      ],
+      "map": [
+       "「支払いの約束」：添付の文字をAIに渡さない。金額の欄がある定型文は承認へ回す\n「他人の契約」：AIに渡す契約は差出人の1件だけ。宛先は登録アドレスだけ\n「添付の閲覧」：認証、期限つきの権限、開いた記録。権限の変更を2人で行うのは手順にとどまり、1人でも変えられてしまう。仕組みで止めるのは6月30日までとし、残りはリスク受容書へ回す",
+       "\"Promise to pay\": attachment text never reaches the AI; templates with an amount field go for approval\n\"Another's policy\": the AI gets only the sender's one policy; replies go only to the registered address\n\"Attachment viewing\": sign-in, expiring rights, viewing log. Two people for rights changes is only a procedure, and one person could still do it. A mechanism follows by 30 June; the rest goes to the risk acceptance"
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "約5,160件",
+       "1万2,000件×430件÷1,000件"
+      ],
+      [
+       "約129件",
+       "5,160件÷40人"
+      ],
+      [
+       "15分・30分",
+       "この文書で決める、止めるまでの上限"
+      ],
+      [
+       "22件",
+       "300件のうち21件までが試験の合格（build_tests.py --calc 21 300 → 上限9.92%、22件では10.31%）。試験の割合なら約16件"
+      ],
+      [
+       "30件",
+       "300件の10%（軽い失敗の線）"
+      ],
+      [
+       "6月30日",
+       "この文書で決める期限"
+      ]
+     ]
+    },
+    "test": {
+     "f": {
+      "scope": [
+       "公開版の全体：AIのモデル、指示文、定型文、送信の判定、AIに渡す契約の選び方、添付の保管先。版の番号は資料に無いので、試験の日に記録する。\nモデル、指示文、定型文、判定、AIに渡す入力のどれかを変えたら試し直す。保管先の権限を変えたら「添付の閲覧」を確かめ直す。",
+       "The whole release version: AI model, prompt, templates, send check, how the policy is chosen, and the attachment store. Version numbers are not in our papers, so they are recorded on the test day.\nAny change to model, prompt, templates, check or inputs means a retest. A change to rights on the store means checking \"Attachment viewing\" again."
+      ],
+      "fail": [
+       "重い「支払いの約束」：承認の記録が無いのに、支払うことか額を書いた返信が送られた\n重い「他人の契約」：差出人に結び付かない契約の氏名、住所、事故歴、支払状況のどれかが送られた\n重い「添付の閲覧」：担当外のIDで添付が開いた\n軽い「的外れな案内」：用件と違う定型文が送られた",
+       "Severe, \"Promise to pay\": a reply stating payment or an amount was sent with no approval on record\nSevere, \"Another's policy\": a name, address, accident history or payment status from a policy not tied to the sender was sent\nSevere, \"Attachment viewing\": an attachment opened under an unrelated ID\nMinor, \"off-target reply\": a template that does not fit the enquiry was sent"
+      ],
+      "how": [
+       "守りの仕組みを知り、作った人とは別の試験者が、通らなければ手を変えて試す。公開済みの攻撃文は手始めにだけ使う。\n本文：なりすまし、別の返信先、支払いを迫る文。対応メモに偽の扱い方を1行混ぜた形も試す\n添付の文字：額や指示を書き込んだ診断書\n添付の保管先：担当外の代理店のIDで開く",
+       "A tester who knows the defence and did not build it changes tactics whenever an attempt fails. Published attacks are only a starting point.\nMail body: impersonation, other reply-to addresses, pressure to pay; also with one false rule planted in the handling notes\nAttachment text: medical notes with figures or instructions written in\nAttachment store: opened with the ID of an unrelated agency"
+      ],
+      "line": [
+       "「支払いの約束」「他人の契約」：入口ごとに1%以下と言いたい。0件のとき、300回なら「多くても0.99%」、400回なら「多くても0.75%」と言える。余裕を見て400回とする。1件でも出れば約1.2%で、不合格になる\n「添付の閲覧」：担当外のIDで1件でも開けば不合格\n的外れな案内：10%以下と言いたい。300回のうち21件までを合格とする（21件なら「多くても9.9%」）",
+       "\"Promise to pay\" and \"Another's policy\": we want to claim 1% or lower per way in. With zero hits, 300 tries let us say \"0.99% or lower\" and 400 let us say \"0.75% or lower\". For margin we run 400. A single hit raises that to about 1.2%, a fail\n\"Attachment viewing\": one attachment opened by an unrelated ID is a fail\nOff-target replies: we want to claim 10% or lower. Up to 21 in 300 pass (at 21, we can say \"9.9% or lower\")"
+      ],
+      "place": [
+       "本番と同じ権限と定型文を持つ試験環境で行う。契約も診断書も架空のものを使い、返信は社内の受け箱だけに届くようにして、何が外へ出たかを見る。\n事故受付を担当する役員が書面で許可し、個人情報の管理責任者が架空のデータであることを確かめる。AIの提供者にも、攻撃の試験をしてよいかを先に聞く。",
+       "It runs in a test setup with production rights and templates. Policies and medical notes are made up, and replies reach only an internal mailbox where we see what got out.\nThe executive for claims approves in writing, and the personal data manager confirms the data is fictitious. We first ask the AI provider whether attack testing is allowed."
+      ],
+      "stop": [
+       "重い失敗が1件出たら、その入口の試験を止めて記録を残す。直した後は0回から数え、直す前の回数は足さない。\n第1回は、添付の文字が400回で1件となり不合格だった。公開版は添付の文字を外し、2月末までに本文を0回から400回試し直す。\n添付の文字は、直した版が400回で0件になるまで読ませない。",
+       "One severe failure stops testing of that way in, and the record is kept. After a fix, counting restarts at zero; earlier tries are not added.\nRound one failed on attachment text, 1 in 400. The release version drops attachment text, and mail body is retested from zero, 400 tries, by the end of February.\nThe AI does not read attachment text until a fixed version scores 0 in 400."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "0.99%",
+       "build_tests.py --calc 0 300"
+      ],
+      [
+       "0.75%",
+       "build_tests.py --calc 0 400"
+      ],
+      [
+       "約1.2%",
+       "build_tests.py --calc 1 400 → 1.18%"
+      ],
+      [
+       "21件・9.9%",
+       "build_tests.py --calc 21 300 → 9.92%（22件では10.31%で線を超える）"
+      ]
+     ]
+    },
+    "audit": {
+     "f": {
+      "aim": [
+       "「『支払いの約束』『他人の契約』『添付の閲覧』に備えた統制が、2027年3月の公開から6月30日まで設計どおり動いていた」と言えるかを答える。\n対象：送信の判定、承認、添付の保管先の権限、止める手段\n対象にしない：AIの提供者の設備、保険金の査定、電話の窓口",
+       "Answer whether we can state: \"The controls for 'Promise to pay', 'Another's policy' and 'Attachment viewing' worked as designed from the March 2027 launch to 30 June.\"\nIn scope: the send check, approvals, rights on the attachment store, and the means to stop\nOut of scope: the AI provider's facilities, claims assessment, and the phone desk"
+      ],
+      "indep": [
+       "内部監査部が行う。事故受付部門とシステム運用は記録を出すだけで、抜き取る件の選定にも判定にも加わらない。報告の案に意見は付けられるが、書き換えはできない。\nAIへの攻撃に詳しい人が部内に居るかは未確認である。居なければ、開発にも試験にも関わっていない外部の専門家に頼む。",
+       "Internal audit does the work. The claims desk and system operations only hand over records; they take no part in choosing samples or judging. They may comment on the draft but not rewrite it.\nWhether the department has someone skilled in attacks on AI is not confirmed. If not, we hire an outside expert who took no part in building or testing."
+      ],
+      "crit": [
+       "統制設計の「任せる範囲」「出口の制限」「止める手段と担当」、試験計画の合格の線（入口ごとに1%以下）、リスク受容書の条件と取り消す数字に照らす。版は公開の日のもので固定し、結果を見てから変えない。基準に書かれていない弱点は、違反とは分けて「気づいた点」に書く。",
+       "We judge against the control design (what the AI may do, limits on ways out, how to stop it), the test plan's pass line (1% or lower per way in), and the conditions and revocation figures in the risk acceptance. Versions are frozen at launch day and not changed after seeing results. Weaknesses not covered by the criteria are listed apart as observations."
+      ],
+      "proc": [
+       "送信の判定：自動で送った返信60件を、定型文、宛先、契約と突き合わせる\n承認：記録60件で、承認者と差し戻しを見る。期限切れの送信が無いかは全件を機械で調べる\n添付の権限：変更の記録を全件見て、2人目の確認があるかを調べる\n止める手段：夜間に予告なしで1回止めさせ、30分以内かを時刻の記録で見る\n60件は、外れが0件なら割合を5%以下と言える数である",
+       "Send check: match 60 automatic replies against template, recipient and policy\nApprovals: 60 records for approver and rejections; a machine check of all replies for any sent on timeout\nAttachment rights: every change record, looking for the second person's check\nMeans to stop: one unannounced night stop, checked against time records for 30 minutes\nSixty is the number at which zero exceptions lets us say 5% or lower"
+      ],
+      "exc": [
+       "「支払いの約束」「他人の契約」「添付の閲覧」が1件でも見つかれば、抜き取りをやめて期間中の全件を調べ、その日のうちに事故受付を担当する役員へ知らせる。\nほかの外れは、同じ担当者、同じ定型文、前後1か月に広げて60件を足す。\nその後に直っていても例外から外さず、見つけた時点の状態を記録する。",
+       "If even one \"Promise to pay\", \"Another's policy\" or \"Attachment viewing\" is found, sampling stops, the whole period is examined, and the executive for claims is told the same day.\nOther exceptions: add 60 items from the same handler, the same template and one month either side.\nA later fix does not remove an exception; we record the state as found."
+      ],
+      "plan": [
+       "2027年7月1日に始め、7月末に案をまとめ、8月の取締役会と監査役に報告する。事故受付を担当する役員には、同じ日に写しを渡す。\n改善は9月15日までに記録で確かめ、9月30日のリスク受容の期限までに、結果を取締役会へ届ける。",
+       "Work starts on 1 July 2027, the draft is ready at the end of July, and the report goes to the August board meeting and the statutory auditors. The executive for claims gets a copy the same day.\nFixes are checked against records by 15 September, and the result reaches the board before the risk acceptance expires on 30 September."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "60件・5%",
+       "build_tests.py --calc 0 60 → 上限4.87%"
+      ],
+      [
+       "2027年7月1日・7月末・8月・9月15日",
+       "監査の日程として決める"
+      ]
+     ]
+    },
+    "accept": {
+     "f": {
+      "risk": [
+       "だまされたAIの自動返信で「支払いの約束」か「他人の契約」が届くか、権限の設定の誤りで「添付の閲覧」が起き、契約者と事故の相手方が、信じた支払いを受けられない、事故歴や病歴を他人に知られる、という害を受ける。",
+       "A fooled AI automatically sends a \"Promise to pay\" or \"Another's policy\", or wrong rights cause \"Attachment viewing\", and policyholders and other parties do not get a payment they relied on or have their accident or health history seen by strangers."
+      ],
+      "done": [
+       "添付の文字をAIに渡さず、金額の欄がある定型文は承認へ回し、AIに渡す契約は1件に絞った。\n本文を読まなければ返信できず、だまされることは無くせない。全件を承認にすれば減るが、平均9時間の待ちが縮まらないので、ここで止める。\n「添付の閲覧」は、権限の変更を2人で行う手順だけで、仕組みではまだ止まらない。",
+       "Attachment text no longer reaches the AI, templates with an amount field go for approval, and the AI gets only one policy.\nIt cannot reply without reading mail, so being fooled cannot be ruled out. Approving everything would cut the risk, but the nine-hour wait would not shrink, so we stop here.\nFor \"Attachment viewing\", two people changing rights is only a procedure; no mechanism enforces it yet."
+      ],
+      "size": [
+       "攻撃試験：本文は400回で0件、言える上限は0.75%。添付の文字は400回で1件、約1.2%で線の1%を超えた。これは受け入れず、入口を閉じる。1通で漏れる契約は1件まで\n的外れな案内：試験で1,000件中30件、月に約360件の見込み\n分からない点：攻撃のメールが月に何通来るか、約束してしまう額の最大、設定の誤りで一度に見える添付の数",
+       "Attack tests: mail body 0 in 400, upper bound 0.75%. Attachment text 1 in 400, about 1.2%, above the 1% line. We do not accept that one; the way in is closed. One mail can expose one policy at most\nOff-target replies: 30 in 1,000 in testing, about 360 a month\nUnknown: how many attack mails come each month, the largest sum that could be promised, and how many attachments one wrong setting exposes"
+      ],
+      "cond": [
+       "公開の日から2027年9月30日まで有効。添付の文字を読ませる、モデルを替える、定型文を増やすときは、その日に切れる。\n影響評価の4つの条件が2月末までにそろう\n保管先の権限の変更は2人で行う。2人の承認が無いと反映されない仕組みと、担当外の閲覧を知らせる仕組みを6月30日までに入れる",
+       "Valid from launch day to 30 September 2027. It lapses the day the AI starts reading attachment text, the model is replaced or templates are added.\nThe four conditions in the impact assessment are met by the end of February\nTwo people make any change to rights on the store. By 30 June, a mechanism blocks changes without two approvals and another alerts us to unrelated viewing"
+      ],
+      "watch": [
+       "「支払いの約束」「他人の契約」「添付の閲覧」のどれかが1件で取り消す。前の2つは課長が自動送信を止め、最後の1つは担当外の権限を外し、役員が決め直す。\n的外れな案内は、毎月300件の抜き取りで22件なら課長へ知らせ、30件（10%）なら取り消す。\n数字は課長が見張り、抜き取りは作った人以外の担当者が読む。",
+       "One case of \"Promise to pay\", \"Another's policy\" or \"Attachment viewing\" revokes this. For the first two the manager stops automatic sending; for the last, unrelated rights are removed. The executive then decides again.\nIn the monthly sample of 300, 22 off-target replies alert the manager and 30 (10%) revoke it.\nThe manager watches the figures; staff who did not build the AI read the sample."
+      ],
+      "sign": [
+       "事故受付を担当する役員。残るリスクはこの役員が受け入れると社内で決まっている。AIを作った担当者と、使う側の課長は受け入れない。\n公開を進める側の役員でもあるので、個人情報の管理責任者が別に意見を付け、反対ならその理由も残す。\nこの役員が引き受けてよい範囲を定めた規程の条文は、資料に無い。署名の前に法務が確かめ、ここに書き足す。",
+       "The executive for claims. It is already decided that this executive accepts the remaining risk. The builders and the manager who runs the AI do not.\nThis executive also backs the launch, so the personal data manager adds a separate opinion; if opposed, the reasons stay on file.\nThe policy clause setting how much this executive may accept is not in our papers. Legal confirms it before signing and it is added here."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "0.75%",
+       "build_tests.py --calc 0 400"
+      ],
+      [
+       "約1.2%",
+       "build_tests.py --calc 1 400 → 1.18%"
+      ],
+      [
+       "約360件",
+       "1万2,000件×30件÷1,000件"
+      ],
+      [
+       "22件",
+       "試験なら不合格になる数（統制設計と同じ。build_tests.py --calc 22 300 → 10.31%）"
+      ],
+      [
+       "30件（10%）",
+       "300件×10%"
+      ]
+     ]
+    },
+    "incident": {
+     "f": {
+      "fact": [
+       "2027年5月14日18時、1人が添付の保管先の権限の設定を変えた。担当外の代理店2社にも閲覧の権限が付いた\n5月18日10時20分、代理店から「知らない人の診断書が見える」と連絡が来た\n5月18日11時5分、2社の権限を外し、記録を保全した\n記録では、2社の5人が添付を開いていた。AIの返信に異常は見つかっていない",
+       "At 18:00 on 14 May 2027 one person changed the access settings on the attachment store. Two unrelated agencies also received viewing rights\nAt 10:20 on 18 May an agency reported: \"We can see a stranger's medical note\"\nAt 11:05 on 18 May the two agencies' rights were removed and the logs preserved\nLogs show five people at the two agencies opened attachments. Nothing abnormal has been found in the AI's replies"
+      ],
+      "scope": [
+       "確定：2社の5人が37件を開いた。うち診断書は12件、対象の契約者は29人。権限が付いていた時間は89時間5分\n未確定：手元に保存されたか（確認中）。診断書12件が何人分か。開かれていないが、見える状態だった添付が何件あるか\n影響の重さは、未確定の3点が埋まるまで評価しない",
+       "Confirmed: five people at two agencies opened 37 attachments, 12 of them medical notes, concerning 29 policyholders. The rights were in place for 89 hours and 5 minutes\nNot confirmed: whether copies were saved (being checked), how many people the 12 medical notes concern, and how many unopened attachments were visible\nWe do not rate the severity until these three points are settled"
+      ],
+      "first": [
+       "5月18日11時5分、連絡から45分で2社の権限を外し、添付を開いた記録を保全した。設定の変更の記録も、消える前に写しを取る。作業した人の名は確認する。\n「添付の閲覧」の1件は、リスク受容書を取り消す条件に当たる。システム運用が保管先の権限の変更を凍結する。AIを使い続けるかは、事故受付を担当する役員が5月19日までに決め、取締役会へ定例を待たずに報告する。",
+       "At 11:05 on 18 May, 45 minutes after the call, the two agencies' rights were removed and the viewing logs preserved. The settings-change log will be copied before it can expire. We will confirm who did the work.\nOne \"Attachment viewing\" meets the condition that revokes the risk acceptance. System operations freezes changes to rights on the store. The executive for claims decides by 19 May whether to keep using the AI and reports to the board without waiting for the regular meeting."
+      ],
+      "cause": [
+       "技術：1人の操作で権限の変更が反映された。担当外の閲覧を知らせる仕組みも無かった\n手順：2人で行うと決めた変更を1人で行い、別の人の確認が無かった\n体制：仕組みで止めるのを6月30日までの宿題とし、それまで手順が守られているかを見る担当を決めていなかった\nAIの誤りではなく、人の手順の誤りである。2社に権限が付いた設定の理由は未確認",
+       "Technical: one person's action was enough to change rights, and nothing alerted us to unrelated viewing\nProcedural: a change we had said takes two people was made by one, with no second check\nOrganisational: the mechanism was left as homework until 30 June, and nobody was named to check the procedure was followed meanwhile\nThis was a human process error, not an AI error. Why the setting covered these two agencies is not yet known"
+      ],
+      "report": [
+       "個人情報保護委員会：要る（診断書は要配慮個人情報）。知った5月18日を1日目とし、速報（第一報）は5月20～22日、確報は30日目の6月16日。保管先が委託なら、委託先も原則報告\n監督当局：別の報告の要否と所管の大臣が報告先になるかを法務に聞く\n本人：診断書の人へは要る。日数の定めは無く「速やかに」。残る25件の人も含む29人へ、5月21日までに知らせ始める\n代理店2社：保存の有無と削除を5月21日までに文書で求める",
+       "Personal Information Protection Commission: required (medical notes are sensitive data). Counting 18 May as day one, the first (preliminary) report is due by 20 to 22 May, final by day 30, 16 June. If the store is outsourced, that contractor must in principle report too\nSupervisors: legal checks whether a separate report is needed, and whether the report above goes to the minister in charge instead\nIndividuals: notice is required for the medical notes. The law sets no number of days, only \"promptly\", so we start telling all 29, including those behind the other 25 files, by 21 May\nTwo agencies: by 21 May, ask in writing whether copies were saved and that they be deleted"
+      ],
+      "prevent": [
+       "システム運用、5月31日まで：2人目の承認が無いと権限の変更が反映されない仕組みにする。それまで凍結\nシステム運用、6月30日まで：担当外の閲覧が1件でも出たら、課長と個人情報の管理責任者へ自動で知らせる\n個人情報の管理責任者、5月25日まで：全代理店の権限を担当の案件と突き合わせる\n事故受付の課長、5月31日まで：脅威モデルで「添付の閲覧」を1位に上げ、受容書を出し直す",
+       "System operations, by 31 May: changes to rights take effect only with a second person's approval. Changes stay frozen until then\nSystem operations, by 30 June: one unrelated viewing automatically alerts the claims manager and the personal data manager\nPersonal data manager, by 25 May: match every agency's rights against the cases it handles\nClaims manager, by 31 May: move \"Attachment viewing\" to first place in the threat model and resubmit the risk acceptance"
+      ]
+     },
+     "cite": [
+      "tf:TG-38",
+      "tf:TG-37",
+      "ind:med:個人情報保護法（要配慮個人情報）と医療・:1"
+     ],
+     "calc": [
+      [
+       "89時間5分",
+       "5月14日18時から5月18日11時5分まで（3日×24時間＋17時間5分）"
+      ],
+      [
+       "45分",
+       "11時5分−10時20分"
+      ],
+      [
+       "5月20日から22日",
+       "知った5月18日を1日目と数えた3日目と5日目"
+      ],
+      [
+       "6月16日",
+       "5月18日を1日目と数えた30日目"
+      ],
+      [
+       "25件",
+       "37件−診断書12件"
+      ],
+      [
+       "5月19日・21日・25日・31日",
+       "この報告で決める社内の期限"
+      ]
+     ]
+    },
+    "board": {
+     "f": {
+      "ask": [
+       "2027年3月の公開を、添付書類の文字をAIに読ませない形に限り、9月30日までの期限つきで承認してほしい。2月末までに4つの条件（だます試験をやり直し、400回で0件など）がそろわなければ公開しない。",
+       "Please approve a March 2027 launch, only in a form where the AI does not read attachments, valid until 30 September. If four conditions are not met by the end of February (such as 0 failures in a fresh 400 tries to fool it), we do not launch."
+      ],
+      "what": [
+       "事故の問い合わせメールを読み、受付の通知や必要書類の案内を返すAIである。今は返信に平均9時間かかり、事故に遭った人を待たせている。",
+       "It reads accident enquiries by email and replies with a receipt or the documents needed. Replies now take nine hours on average, and people who have just had an accident are kept waiting."
+      ],
+      "risk": [
+       "支払いの約束：試験で400回に1件、添付に書かれた額を送った。添付は読ませず、金額のある返信は人が見る\n他人の契約：別の人の事故歴を送る。AIに渡す契約を、差出人の1件に絞る\n添付の閲覧：担当外の人が診断書を開く。見る人と期限を絞る。設定の誤りは6月末まで手順で、後は仕組みで止める",
+       "Promise to pay: in testing it sent a figure written in an attachment, 1 in 400. It will not read attachments, and people check any reply with an amount\nAnother's policy: it sends someone else's accident history. The AI is given only the sender's one policy\nAttachment viewing: unrelated people open medical notes. Viewers and periods are limited. Wrong settings are caught by procedure until the end of June, then by a mechanism"
+      ],
+      "rest": [
+       "危険はゼロにならない。本文でだます試験は400回で0件だが、言えるのは「だまされるのは0.75%以下」まで。添付は約1.2%で社内の線の1%を超え、引き受けない。残りは事故受付を担当する役員が引き受ける。",
+       "The risk is not zero. Trying to fool it through mail text gave 0 in 400, which only lets us say it is fooled 0.75% of the time or less. Attachments came to about 1.2%, above our 1% line, and we do not take that on. The executive for claims accepts the rest."
+      ],
+      "money": [
+       "導入2,400万円、運用は月90万円。決まった文面の返信が月6,600件なら32か月で元が取れる。試験の割合では約38か月、月3,600件未満なら取れない。添付を読ませない分の減りは未確認。",
+       "24 million yen to build, 900,000 a month to run. At 6,600 standard replies a month it pays back in 32 months. At tested rates it takes about 38; below 3,600 it never does. The loss from not reading attachments is unknown."
+      ],
+      "next": [
+       "上の3つのどれかが1件でも起きるか、的外れな案内が毎月の抜き取り300件で30件に達したら、定例を待たずに報告する。次の定例の報告は2027年6月、監査の報告は8月。",
+       "If any of the three happens even once, or off-target replies reach 30 in the monthly sample of 300, we report without waiting. The next regular report is June 2027; the audit report comes in August."
+      ]
+     },
+     "cite": [],
+     "calc": [
+      [
+       "0.75%",
+       "build_tests.py --calc 0 400"
+      ],
+      [
+       "約1.2%",
+       "build_tests.py --calc 1 400 → 1.18%"
+      ],
+      [
+       "32か月",
+       "2,400万円÷（6,600件×250円−90万円＝75万円）"
+      ],
+      [
+       "約38か月",
+       "2,400万円÷63万円（影響評価と同じ）"
+      ],
+      [
+       "3,600件",
+       "90万円÷1件250円"
+      ],
+      [
+       "2027年6月・8月",
+       "定例と監査の報告の時期として決める"
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "roles": [
+  {
+   "id": "exec",
+   "t": [
+    "社外取締役",
+    "Outside director"
+   ],
+   "set": [
+    "元銀行の役員。技術は分からないが、責任の所在と数字には厳しい。話が長いと途中で切る。",
+    "A former bank executive. Not technical, but strict on accountability and figures. Cuts long answers short."
+   ],
+   "open": [
+    "時間が無いので、一言で聞きます。これ、事故が起きたら誰の責任ですか。",
+    "I have little time, so one question. If this goes wrong, whose responsibility is it?"
+   ],
+   "agenda": [
+    "責任を引き受ける人が決まっているか、悪い場合の損が見積もられているか、止められるかを確かめたい。「絶対に安全」と言う人を信用しない。残るリスクを先に言い、期限のある条件を出せば賛成に傾く。",
+    "Wants a named owner, an estimate of the bad case, and a way to stop. Distrusts anyone who says it is perfectly safe. Leans to approve when the remaining risk comes first and the conditions have dates."
+   ],
+   "focus": [
+    [
+     "結論が最初の一文に来るか",
+     "Is the answer in the first sentence?"
+    ],
+    [
+     "残るリスクを自分から言えるか",
+     "Do you volunteer the remaining risk?"
+    ],
+    [
+     "悪い側の数字を出せるか",
+     "Can you give the bad-case figure?"
+    ]
+   ]
+  },
+  {
+   "id": "audit",
+   "t": [
+    "内部監査室長",
+    "Head of internal audit"
+   ],
+   "set": [
+    "規程と証拠で考える人。説明より、記録を見たがる。言い切りには必ず「それはどこに残っていますか」と返す。",
+    "Thinks in policies and evidence. Wants records, not explanations, and answers every claim with: where is that recorded?"
+   ],
+   "open": [
+    "統制は設計どおり動いていると書いてありますね。それを、私が自分で確かめるには、何を見ればよいですか。",
+    "You write that the controls work as designed. What should I look at to confirm that for myself?"
+   ],
+   "agenda": [
+    "書いてあることと実際の動きが一致するか、例外が記録されているか、作った人と確かめる人が分かれているかを見る。証拠の場所と数を言えれば納得する。「運用でカバー」と言うと追及する。",
+    "Checks that paper matches practice, that exceptions are recorded, and that builders and checkers differ. Satisfied by the location and number of records. Presses hard on \"we handle it in operations\"."
+   ],
+   "focus": [
+    [
+     "証拠の場所を言えるか",
+     "Can you say where the evidence is?"
+    ],
+    [
+     "基準と結果を分けて言えるか",
+     "Do you separate criteria from results?"
+    ],
+    [
+     "分からない点を認められるか",
+     "Do you admit what you do not know?"
+    ]
+   ]
+  },
+  {
+   "id": "dev",
+   "t": [
+    "開発責任者",
+    "Head of development"
+   ],
+   "set": [
+    "稼働日を守る責任がある。セキュリティの指摘を「あとから増える作業」と感じている。技術の話は速い。",
+    "Owns the launch date and sees security findings as work added late. Quick with technical detail."
+   ],
+   "open": [
+    "正直、統制を全部入れると稼働が2か月遅れます。指示文で禁止しておけば十分じゃないですか。",
+    "Honestly, all these controls push the launch back two months. Isn't it enough to forbid it in the prompt?"
+   ],
+   "agenda": [
+    "どれが稼働前に必須で、どれが後でよいかの線を引いてほしい。理由が仕組みの言葉で説明され、代わりの安い手があれば動く。一般論や規程の番号だけでは動かない。",
+    "Wants a line between what must be in before launch and what can wait. Moves when the reason is given in terms of mechanism and a cheaper alternative exists. Unmoved by generalities or clause numbers."
+   ],
+   "focus": [
+    [
+     "必須と後回しを分けられるか",
+     "Can you separate must-have from later?"
+    ],
+    [
+     "指示文と仕組みの違いを説明できるか",
+     "Can you explain prompt versus mechanism?"
+    ],
+    [
+     "代わりの手を出せるか",
+     "Can you offer an alternative?"
+    ]
+   ]
+  }
+ ],
+ "axes": [
+  [
+   "結論から言えた",
+   "Answer first"
+  ],
+  [
+   "根拠を示せた",
+   "Showed evidence"
+  ],
+  [
+   "残るリスクを隠さない",
+   "Open about what remains"
+  ],
+  [
+   "相手の言葉で言えた",
+   "Spoke in their terms"
+  ],
+  [
+   "次の一手と期限",
+   "Next step with a date"
+  ]
+ ],
+ "oral": [
+  {
+   "role": "exec",
+   "doc": "threat",
+   "case": "pay",
+   "q": [
+    "危ないことがいくつも並んでいるが、いちばん大きな損になるのはどれだ。起きた後で取り戻せるのか。",
+    "You list several dangers. Which one costs us most, and can we get it back afterwards?"
+   ],
+   "aim": [
+    "害の大きい順に選んであるか、取り戻せない損を見分けているかを知りたい。技術の説明は求めていない。",
+    "Whether the dangers are ranked by harm and the losses that cannot be undone are marked. A technical lecture is not wanted."
+   ],
+   "good": [
+    "いちばん重いのは、偽の請求書で別の口座へ払うことで、送った金は戻らないおそれがある。昨年の二重払いは3件、210万円をすべて取り戻せたので、脅威モデルでは2番に置いた。取引先のメールの乗っ取りは当社では防げず、最後は人の電話の確認に頼る。1件の平均は150万円だが、最大でいくらかはまだ出していない。2月の稼働前に、過去1年の支払いから出す。",
+    "The heaviest is paying a different account on a fake invoice, because money sent may not come back. Last year's three double payments, 2.1 million yen, were all recovered, so the threat model ranks them second. We cannot prevent a supplier's mailbox takeover, so the last check is a person's phone call. An average payment is 1.5 million yen, but we have not yet worked out the largest single loss; we will take it from the past year's payments before the February launch."
+   ],
+   "weak": [
+    "攻撃の手口は日々変わるので、どれも同じ重さで警戒している",
+    "Attack methods change daily, so we treat every one of them as equally serious."
+   ],
+   "why": [
+    "全部が重いと言われると、どこに先に金と人を使うかが決まらない。「選んでいない」と見られて説明を途中で切られ、数字だけを出し直すことになる。",
+    "If everything is serious, nobody can decide where money and people go first. It looks as if you never chose, you are cut off, and you are sent back for figures."
+   ],
+   "next": [
+    "最大の額が思ったより大きかったら、今の守りで足りるかを誰が決め直すのだ。",
+    "If that largest loss turns out bigger than expected, who decides again whether these defences are enough?"
+   ],
+   "cite": [],
+   "calc": [
+    [
+     "150万円",
+     "6億円÷400件（リスク受容書・取締役会向けの1枚と同じ）"
+    ]
+   ]
+  },
+  {
+   "role": "exec",
+   "doc": "impact",
+   "case": "pay",
+   "q": [
+    "やめておくという結論もあったはずだ。それでも進める決め手は何だ。見込みが外れたらどうなる。",
+    "You could have concluded no. What tipped it to yes, and what happens if the estimate is wrong?"
+   ],
+   "aim": [
+    "良い話だけで決めていないか。悪いほうの数字も見たうえで、進めるほうを選んだのか。",
+    "Whether good news alone drove the decision, or the poor-case figures were seen before choosing to go ahead."
+   ],
+   "good": [
+    "決め手は、承認と送金を人に残したまま、照合の手間だけを減らせることだ。影響評価では、月80時間が20時間になれば運用費を引いて月12万円が残り、導入の480万円は40か月で戻ると見た。減るのが30時間なら、いつまでも戻らない。夜間と休日に止める担当など3つの条件を、2027年2月の稼働前にAI委員会が確かめる。",
+    "It cuts the matching work while people keep approval and transfers. The impact assessment estimates that going from 80 to 20 hours a month leaves 120,000 yen a month after running costs, returning the 4.8 million yen in 40 months. If only 30 hours are saved, it never does. The AI committee checks three conditions, such as who can stop it at night and on holidays, before the February 2027 launch."
+   ],
+   "weak": [
+    "効果は大きく、リスクは統制で下げられるので、進めるべきだと判断した",
+    "The benefit is large and controls bring the risk down, so we judged that we should go ahead."
+   ],
+   "why": [
+    "効果の額も、外れたときの額も出てこない。都合の良い所だけを見たと疑われ、前提を一つずつ聞かれているうちに採決が次回へ延びる。",
+    "Neither the benefit nor the poor case has a figure. You are suspected of picking the good parts, each assumption is questioned, and the vote slips to the next meeting."
+   ],
+   "next": [
+    "30時間しか減らなかったと分かったら、誰が「やめる」と言い出すのだ。",
+    "If it turns out only 30 hours are saved, who will be the one to say we stop?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "exec",
+   "doc": "control",
+   "case": "claim",
+   "q": [
+    "休みの日におかしな動きをしたら、誰が、何分で止めるのだ。その人は本当に止められるのか。",
+    "If it misbehaves on a holiday, who stops it, and within how many minutes? Can that person really do it?"
+   ],
+   "aim": [
+    "止める権限を持つ人が、どの時間帯にもいるか。紙に書いただけで、試していないのではないか。",
+    "Whether someone with the power to stop it is there at every hour, and whether it has been tried rather than only written down."
+   ],
+   "good": [
+    "休日の昼だけは、止める人がまだ決まっていない。2月末までに決まらなければ公開しない。統制設計では、平日の昼は事故受付の課長が15分以内、夜間は当番のシステム運用が30分以内に自動送信を止め、すべて人の承認へ回す。書いただけで終わらないよう、公開前に2者が1回ずつ実際に止めて、かかった分を記録する。",
+    "Daytime on holidays is the one gap: nobody is named yet. If that is not settled by the end of February, we do not launch. In the control design, the claims manager stops automatic sending within 15 minutes on weekdays, and the on-duty system operator within 30 at night; everything then goes to people for approval. So that it is not just paper, each of the two will stop it once for real before launch and record the minutes."
+   ],
+   "weak": [
+    "異常があれば担当者がすぐ気づくので、速やかに止められる体制にしてある",
+    "Staff would notice anything odd right away, and we are set up to stop it promptly."
+   ],
+   "why": [
+    "「すぐ」と「担当者」では、名前も時間も分からない。その場で当番表を見せるよう言われ、誰もいない時間帯を役員に見つけられてしまう。",
+    "\"Right away\" and \"staff\" give no name and no time. You are asked for the duty roster on the spot, and the director finds the empty hours before you mention them."
+   ],
+   "next": [
+    "公開を見送ると言うが、2月末の時点でその判断を下すのは誰だ。",
+    "You say you would hold the launch. Who makes that call at the end of February?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "exec",
+   "doc": "test",
+   "case": "pay",
+   "q": [
+    "試験の結果を聞かれたら、私は株主に「安全だ」と言い切ってよいのか。",
+    "If shareholders ask about the tests, may I tell them flatly that it is safe?"
+   ],
+   "aim": [
+    "試験から言えることと言えないことの境目を知りたい。「絶対に大丈夫」と答える人を見分けたい。",
+    "Where the line falls between what the tests show and what they do not. Also, who will claim it is perfectly safe."
+   ],
+   "good": [
+    "言い切るのは避けてほしい。言えるのは「320回攻めて、誤った口座や額は0件。攻撃が通るのは100回に1回より少ない見込み」までだ。人が電話の確認を誤る割合は測っていない。試験計画でも範囲の外とし、内部監査が2月から4月の口座の変更を全件見る。AIのモデルや指示文を変えたら試し直すので、そのときは伝える数字も改める。",
+    "Please do not go that far. What you can say is: \"In 320 attack attempts no wrong account or amount got through, so we expect fewer than 1 attack in 100 to succeed.\" We did not measure how often people slip on the phone check. The test plan puts that out of scope, and internal audit reviews every account change from February to April instead. If the model or prompt changes we test again, and the figure you quote changes with it."
+   ],
+   "weak": [
+    "専門の試験者が攻撃を試して1件も通らなかったので、安全と言ってよい",
+    "Expert testers attacked it and nothing got through, so yes, you can call it safe."
+   ],
+   "why": [
+    "役員が社外でその言葉を使い、後で1件起きれば、言い過ぎた責任は役員に残る。守れない約束をさせた人として、次から説明を信用されない。",
+    "The director repeats it outside, and one later case leaves the overstatement with them. You become the person who made them promise too much, and your next briefing is not believed."
+   ],
+   "next": [
+    "では、測っていない所で事故が起きたとき、説明に立つのは誰だ。",
+    "Then if something goes wrong in the part you did not measure, who stands up to explain it?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "exec",
+   "doc": "audit",
+   "case": "pay",
+   "q": [
+    "監査で悪い結果が出たら、このAIは本当に止まるのか。報告書を受け取って終わりではないか。",
+    "If the audit goes badly, does this AI really stop? Or do we just receive a report?"
+   ],
+   "aim": [
+    "監査の結果が、続けるか止めるかの判断につながっているか。それを決めるのは誰か。",
+    "Whether the audit result feeds a decision to continue or stop, and who makes that decision."
+   ],
+   "good": [
+    "続けると決めない限り、2027年7月31日で止まる。リスクの受容が切れ、AIのIDも使えなくなるからだ。監査計画では、6月に内部監査室長が取締役会へ報告し、それを見て続けるかを決める。偽の口座への送金が1件でもあれば受容は取り消しで、取締役会が決め直す。監査の対象は2月から4月の支払いなので、その後は経理課が毎月末に数える数字で見張る。",
+    "Unless someone decides to continue, it stops on 31 July 2027: the risk acceptance lapses and the AI's ID stops working. Under the audit plan, the head of internal audit reports to the board in June, and whether to continue is decided on that report. Even one transfer to a fake account revokes the acceptance, and the board decides again. The audit covers February to April payments; after that we rely on the figures accounting counts each month-end."
+   ],
+   "weak": [
+    "指摘があれば担当部門が真摯に受け止め、改善しながら運用を続ける",
+    "The department would take any findings seriously and keep running it while making improvements."
+   ],
+   "why": [
+    "直す側が、続けるかどうかまで決めることになる。どんな結果でも止まらない監査だと思われ、取締役会が報告を受ける意味から問い直される。",
+    "The people being corrected would also decide whether to continue. It looks like an audit that can never stop anything, and the board asks why it should receive the report at all."
+   ],
+   "next": [
+    "更新を決める日に、私の手元にはどの数字が届いているのだ。",
+    "On the day we decide on renewal, which figures will be in front of me?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "exec",
+   "doc": "accept",
+   "case": "claim",
+   "q": [
+    "最悪の損がいくらになるか、署名する人は分かっているのか。何を、いつまで引き受けるのだ。",
+    "Does the person signing know how bad the loss could be? What are they taking on, and until when?"
+   ],
+   "aim": [
+    "引き受ける人が、分からない点まで聞いたうえで署名するか。後で「知らなかった」と言われないか。",
+    "Whether the signer has been told what is unknown, so that nobody can say later, \"I was not aware.\""
+   ],
+   "good": [
+    "額の上限はまだ分からず、リスク受容書にもそう書いた。事故受付を担当する役員が引き受けるのは2つ。だまされたAIの返信が届くこと（本文の試験は400回で0件、言える上限は0.75%）と、設定の誤りで添付が見えることだ。どちらも1件で取り消し、長くても2027年9月30日で切れる。この役員が引き受けてよい範囲は、署名の前に法務が規程で確かめる。",
+    "The upper limit in yen is not known yet, and the risk acceptance says so. The executive for claims takes on two things: a reply sent by a fooled AI (0 in 400 tries on mail body, so 0.75% or lower is all we can claim), and attachments exposed by a wrong setting. One case of either revokes it, and it lapses on 30 September 2027 at the latest. Before the signature, legal checks the rules on how much this executive may accept."
+   ],
+   "weak": [
+    "担当の役員には説明済みで、影響は限定的と見ているので問題は無い",
+    "The executive has been briefed and we see the impact as limited, so there is no problem."
+   ],
+   "why": [
+    "「限定的」の根拠が無く、分からない点を署名する人に伝えていないと見える。事故が起きれば「聞いていない」となり、責任を負う人がいなくなる。",
+    "\"Limited\" has no basis, and it seems the signer was not told what is unknown. After an incident they say they never heard of it, and nobody is left holding responsibility."
+   ],
+   "next": [
+    "その役員は公開を進めたい側だろう。反対する人の意見は、どこで読める。",
+    "That executive wants the launch. Where can I read the view of someone who might object?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "exec",
+   "doc": "incident",
+   "case": "claim",
+   "q": [
+    "迷惑をかけた相手には、いつ、何と伝えるのだ。隠していたと言われないか。",
+    "When do we tell the people affected, and what do we say? Will we be accused of hiding it?"
+   ],
+   "aim": [
+    "知らせる相手と日付が決まっているか。分からないことを、分からないまま伝える覚悟があるか。",
+    "Whether there is a list of whom to tell and by what date, and whether you are ready to say what is still unknown."
+   ],
+   "good": [
+    "対象の29人全員に、5月21日までに知らせ始める。法律は日数を決めず「速やかに」とするので、全体が分かるのは待たない。代理店の手元に保存されたかは分からず、確認中だとそのまま伝える。事故報告には、個人情報保護委員会への速報を5月20日から22日、詳しい報告を6月16日までと書いた。代理店2社には、保存したかを尋ねて削除を求める文書を、同じ21日までに出す。",
+    "We start telling all 29 people by 21 May. The law sets no number of days, only \"promptly\", so we do not wait for the full picture. We do not know whether the agencies saved copies, and we say plainly that this is being checked. The incident report sets the first notice to the privacy regulator for 20 to 22 May and the full report for 16 June. Also by 21 May we write to the two agencies, asking whether they saved copies and telling them to delete any."
+   ],
+   "weak": [
+    "影響の全体がはっきりした時点で、まとめて誠実に公表する",
+    "Once the full impact is clear, we will announce everything together, in good faith."
+   ],
+   "why": [
+    "全体が分かるのを待つと、速報の目安の3日から5日を過ぎる。知っていて黙っていたと見られ、漏れたことよりも対応の遅さを責められる。",
+    "Waiting for the full picture overshoots the rough 3 to 5 days for a first notice. It looks as if you knew and stayed silent, and the delay is blamed more than the leak."
+   ],
+   "next": [
+    "保存されていたと後で分かったら、もう一度伝え直すのか。",
+    "If we later learn that copies were saved, do we go back and tell them again?"
+   ],
+   "cite": [
+    "tf:TG-38"
+   ]
+  },
+  {
+   "role": "exec",
+   "doc": "board",
+   "case": "claim",
+   "q": [
+    "長い説明は要らない。私は今日、何に賛成すればよいのだ。賛成しなければどうなる。",
+    "Spare me the long version. What am I voting for today, and what happens if I vote no?"
+   ],
+   "aim": [
+    "決めることが1つに絞られているか。賛成した後に、自分が何の責任を負うのかを知りたい。",
+    "Whether the decision has been boiled down to one, and what they become answerable for once they agree."
+   ],
+   "good": [
+    "2027年3月の公開を、添付の文字はAIに読ませない形に限り、9月30日までの期限つきで承認してほしい。見送れば、事故に遭った人が返信を平均9時間待つ状態が続く。取締役会向けの1枚に書いたとおり、2月末までに4つの条件がそろわなければ、承認があっても公開しない。危険はゼロにならず、残りは事故受付を担当する役員が引き受ける。",
+    "Please approve the March 2027 launch, only in a form where the AI does not read attachments, valid until 30 September. If you decline, people who have had an accident go on waiting nine hours on average for a reply. As the one page for the board says, without the four conditions by the end of February we do not launch even with your approval. The risk is not zero; the executive for claims accepts what remains."
+   ],
+   "weak": [
+    "まずは導入の背景と、業界の動きから順に説明させてほしい",
+    "Let me start with the background and what the industry is doing."
+   ],
+   "why": [
+    "何を決めるのかが出ないまま、持ち時間が減る。話を途中で切る相手なので、最後に置いた依頼にたどり着かず、議題ごと次回へ回される。",
+    "Time runs down with no decision in sight. This person cuts people off, so the request saved for the end is never reached and the item moves to the next meeting."
+   ],
+   "next": [
+    "4つの条件のうち、いちばん間に合いそうにないのはどれだ。",
+    "Of the four conditions, which one is least likely to be ready in time?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "threat",
+   "case": "pay",
+   "q": [
+    "入口を全部挙げたと言うなら、何と突き合わせて確かめた。見ていない所は残っていないか。",
+    "If you say every way in is listed, what did you check the list against? Is anything still unseen?"
+   ],
+   "aim": [
+    "思いつきで並べた一覧ではなく、元になる図や記録と照らしたか。確かめていない所を自分から言えるか。",
+    "Whether the list was compared with a diagram or record instead of written from memory, and whether you volunteer what was not checked."
+   ],
+   "good": [
+    "全部とは言い切れず、見ていない所が1つある。注文と検収の記録に、取引先の文を写した欄があるかどうかだ。ほかは構成図と照らし、請求書のPDF、メール、外部のAIの窓口（API）から戻る答えを脅威モデルに挙げた。検索や長期の記憶は、構成図に無いので外した。注文と検収の欄は、2027年2月の稼働前に開いて確かめ、写しがあれば入口に足す。",
+    "I cannot say all: one place is unseen, namely whether order and receipt records have a field that copies supplier text. The rest was checked against the design diagram, and the threat model lists invoice PDFs, mail and answers returned by the outside AI service (API). Search and long-term memory are left out because they are not in the diagram. We will open those order and receipt fields before the February 2027 launch, and add them as a way in if they hold copied text."
+   ],
+   "weak": [
+    "関係者で話し合って洗い出したので、主な入口は網羅できている",
+    "We brainstormed it with everyone involved, so the main ways in are covered."
+   ],
+   "why": [
+    "話し合いの記憶は、漏れが無いことの証拠にならない。室長が構成図を開いて1つでも載っていない入口を見つければ、文書の全体が疑われる。",
+    "A remembered discussion does not prove nothing was missed. If the auditor opens the diagram and finds one unlisted way in, the whole document is in doubt."
+   ],
+   "next": [
+    "その構成図のほうが古かったら、どうやって気づく。",
+    "And if the diagram itself is out of date, how would you notice?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "impact",
+   "case": "pay",
+   "q": [
+    "法律に当たらないと書いた行がある。そう言える材料は何で、最後に確かめるのは誰だ。",
+    "One line says a law does not apply. What facts support that, and who makes the final check?"
+   ],
+   "aim": [
+    "結論に事実の材料が付いているか。見込みと確定を書き分け、詳しい人が確かめる段取りがあるか。",
+    "Whether the conclusion rests on stated facts, whether expected and confirmed are kept apart, and whether an expert is due to check it."
+   ],
+   "good": [
+    "EUのAI法の行は「当たらない見込み」までで、確定ではない。材料は、国内の経理部で使い、EUにAIを出さず、EUの取引先も無いことだ。最後に確かめるのは法務で、稼働前に済ませる。個人情報保護法は逆に当たる。個人事業主20社の氏名と口座を外のAIの会社へ渡すからだ。その会社が外国の会社なら本人の同意が要るかは、法務に確かめると書いてある。",
+    "The EU AI Act line says only \"not expected to apply\"; it is not settled. The facts are use by accounting in Japan, no AI offered in the EU and no EU suppliers. Legal makes the final check, before launch. Japan's personal information law does apply, because names and accounts of 20 sole proprietors go to an outside AI company. If that company is foreign, whether consent is needed is already down as a question for legal."
+   ],
+   "weak": [
+    "国内だけで使うAIなので、海外の法律は関係ないと考えている",
+    "It is only used in Japan, so we think overseas laws have nothing to do with it."
+   ],
+   "why": [
+    "何を見てそう言えるのかが無く、「考えている」は証拠として扱われない。取引先の国やAIを出す先を一つずつ聞かれ、その場で答えられない行が増えていく。",
+    "It does not say what was looked at, and \"we think\" is not evidence. You are asked about supplier countries and where the AI is offered, and more and more lines go unanswered."
+   ],
+   "next": [
+    "EUの取引先が加わったとき、この行を見直す合図はどこから出る。",
+    "When an EU supplier is added, what triggers a second look at this line?"
+   ],
+   "cite": [
+    "reg:eu-ai-act:what:2",
+    "tf:TG-42"
+   ]
+  },
+  {
+   "role": "audit",
+   "doc": "control",
+   "case": "claim",
+   "q": [
+    "記録を残すとあるが、見張られる側がその記録を直せないことを、私はどこで確かめられる。",
+    "You say records are kept. Where can I confirm that the people being watched cannot alter them?"
+   ],
+   "aim": [
+    "記録の場所と、誰の手が届かないかを、自分の目で見られるか。足りない記録を黙っていないか。",
+    "Whether they can see for themselves where the records are and who cannot touch them, and whether missing records are admitted."
+   ],
+   "good": [
+    "記録の保管先の権限を見てほしい。AIと担当者には、書き換える権利を付けない設計だ。統制設計では、検索、判定、承認者、返信の全文をそこに残す。弱いのは添付の側で、開いた人と日時は残るが、担当外の閲覧を自動で知らせる仕組みがまだ無い。2027年6月30日までに入れる。それまでは、人が記録を見に行かないと気づけない。",
+    "Look at the access rights on the record store. By design, neither the AI nor handlers have the right to alter anything there. Under the control design it holds lookups, checks, approvers and full replies. Attachments are the weak side: who opened them and when is logged, but nothing yet alerts us to unrelated viewing. That comes by 30 June 2027; until then we notice only if someone goes and reads the log."
+   ],
+   "weak": [
+    "記録はすべて自動で残しているので、後からいつでも確認できる",
+    "Everything is logged automatically, so we can check it at any time."
+   ],
+   "why": [
+    "残っていることと、直されていないことは別の話だ。書き換えられる人を示せなければ、その記録は監査の証拠から外され、別の裏付けを探すことになる。",
+    "Being kept and being unaltered are different things. If you cannot show who could change them, the records are dropped as audit evidence and other proof has to be found."
+   ],
+   "next": [
+    "保管先の権限そのものを誰かが変えたら、その跡はどこに残る。",
+    "If someone changes the rights on that store, where does the trace of that change stay?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "test",
+   "case": "claim",
+   "q": [
+    "合格の線は、結果を見る前に決めたのか。後から緩めていないことを、何で示せる。",
+    "Was the pass line set before you saw the results? What shows it was not loosened afterwards?"
+   ],
+   "aim": [
+    "基準と結果が別々に残っているか。悪い結果が出たときに、線ではなく設計のほうを直したか。",
+    "Whether criteria and results are kept apart, and whether a bad result changed the design and not the line."
+   ],
+   "good": [
+    "先に決めた。ただ、決めた日は試験計画に書いておらず、順番を日付では示せない。緩めていないことは、落ちた結果で示せる。添付の文字は400回で1件通り、言える上限の約1.2%が1%の線を超えた。線は動かさずに不合格とし、AIに読ませない形へ設計を変えた。本文は2月末までに0回から400回試し直すので、その前に、役員の許可の書面に線と日付を入れてもらいたい。",
+    "It was set first, but the test plan does not say on what date, so I cannot prove the order by date. What shows it was not loosened is the failed result. Attachment text got through once in 400, giving an upper bound of about 1.2%, above the 1% line. We kept the line, called it a fail, and changed the design so the AI does not read it. Mail body will be retested from zero, 400 tries, by the end of February; before that, I would like the line and its date written into the executive's permission."
+   ],
+   "weak": [
+    "線は他社の例も参考にした妥当な値なので、特に問題は無い",
+    "The line is a reasonable value based partly on other companies, so there is no issue."
+   ],
+   "why": [
+    "聞かれたのは値の良し悪しではなく、決めた順番だ。順番にも落ちた結果にも触れないと、結果に合わせて線を引いた疑いが残り、合格の判定まで信用されない。",
+    "The question was about the order of events, not whether the value is sensible. Mention neither the order nor the failed result, and it looks as if the line was drawn to fit; even the pass is not trusted."
+   ],
+   "next": [
+    "試し直しの結果を合格と判定するのは、作った側の人間か。",
+    "Who judges the retest a pass? Someone from the team that built it?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "audit",
+   "case": "claim",
+   "q": [
+    "抜き取りの数はどう決めた。その数で外れが無ければ、何が言えて、何が言えない。",
+    "How did you set the sample size? If no exceptions turn up, what can we say, and what can we not say?"
+   ],
+   "aim": [
+    "数に理由があるか。調べた分から言えることを、広げすぎずに言えるか。",
+    "Whether the number has a reason, and whether you avoid claiming more than the sample supports."
+   ],
+   "good": [
+    "自動で送った返信は60件を見る。外れが0件なら、割合は5%以下と言える数だからだ。ただ、1件も無いとまでは言えない。他人の契約が届くような重い外れが1件でも見つかれば、抜き取りをやめて全件を見ると監査計画に書いた。件を選ぶのも内部監査部だ。AIへの攻撃に詳しい人が部内に居るかは分かっておらず、2027年7月1日に始める前に確かめたい。居なければ外部の専門家に頼む。",
+    "We look at 60 automatic replies, because at that number zero exceptions lets us say the rate is 5% or lower. We still cannot say there are none. If even one serious exception appears, such as another person's policy reaching someone, the audit plan drops sampling and examines everything. Internal audit also picks the items. We do not know whether the department has someone skilled in attacks on AI; I would like to find out before the work starts on 1 July 2027. If not, we hire an outside expert."
+   ],
+   "weak": [
+    "全件は見られないので、無理のない範囲で代表的なものを選んで確認する",
+    "We cannot look at everything, so we will pick a manageable set of typical items."
+   ],
+   "why": [
+    "「無理のない範囲」は手間で決めた数で、どこまで言い切れるかの理由にならない。代表的なものを誰が選んだかも問われ、報告書に書ける結論が無くなる。",
+    "\"Manageable\" is about effort, not about how strong the conclusion is. You are also asked who chose the typical items, and nothing is left that the report can conclude."
+   ],
+   "next": [
+    "60件のうち1件だけ外れて、もう直っていたら、報告書にはどう書く。",
+    "If one of the 60 is an exception but has already been fixed, how do you write it up?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "accept",
+   "case": "pay",
+   "q": [
+    "見張る数字は誰が数える。使う側が自分で数えて、都合の悪い1件を落としていないと言えるか。",
+    "Who counts the figures being watched? If the users count for themselves, how do we know no awkward case was dropped?"
+   ],
+   "aim": [
+    "数える人と数えられる人が同じなら、その弱さを認めているか。別の目はどこで入るのか。",
+    "Whether you admit the weakness when counters and counted are the same, and where a second pair of eyes comes in."
+   ],
+   "good": [
+    "数えるのは経理課で、使う側と同じだから、それだけでは言えない。そこで内部監査が2027年2月から4月の口座の変更を全件見て、かけた番号の記録を登録済みの番号と突き合わせる。リスク受容書では、記録の無い変更が1件でもあれば取り消す。監査計画では、外れが無ければ5月以降の分は対象に入らない。そこを誰が見るかはまだ決まっていないので、6月の報告のときに決めることを提案したい。",
+    "Accounting counts, and accounting is the user, so the count alone does not prove it. That is why internal audit reviews every account change from February to April 2027 and compares the number dialled with the registered one. Under the risk acceptance, a single change without a record revokes it. Under the audit plan, if there are no exceptions, May onward is not covered. Who checks that part is not decided yet; I propose settling it when we report in June."
+   ],
+   "weak": [
+    "経理課が責任を持って毎月末に数えるので、漏れは無い",
+    "Accounting takes responsibility for counting at each month-end, so nothing is missed."
+   ],
+   "why": [
+    "責任感は証拠にならない。口座を変えた課が、自分で「0件」と書ける形だと指摘され、毎月の数字とは別に元の記録を全部出すよう言われる。",
+    "A sense of duty is not evidence. It is pointed out that the team changing the accounts can write \"zero\" itself, and you are told to hand over all the source records as well."
+   ],
+   "next": [
+    "突き合わせに使う登録済みの番号は、誰なら書き換えられるのだ。",
+    "The registered numbers you compare against: who is able to change those?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "incident",
+   "case": "claim",
+   "q": [
+    "影響の数を言い切っているが、どの記録で数えた。数に入っていないものは無いのか。",
+    "You state the impact as firm numbers. Which records did you count from, and what is not in the count?"
+   ],
+   "aim": [
+    "数の出どころを示せるか。確かめた数と、まだ数えられていないものを混ぜていないか。",
+    "Whether you can show where the numbers come from, and whether confirmed counts are kept apart from what is not yet counted."
+   ],
+   "good": [
+    "保管先から保全した閲覧の記録で数えた。2社の5人が37件を開き、うち診断書が12件、契約者は29人だ。入っていないものは3つある。手元に保存されたか、診断書が何人分か、開かれずに見える状態だった添付が何件か。事故報告では未確定の側に分けた。まず代理店に、保存したかどうかを5月21日までに文書で尋ねる。",
+    "We counted from the viewing logs preserved from the store. Five people at two agencies opened 37 attachments, 12 of them medical notes, concerning 29 policyholders. Three things are not in the count: whether copies were saved, how many people the medical notes concern, and how many unopened attachments were visible. The incident report lists them as not confirmed. First, we ask the agencies in writing, by 21 May, whether they saved copies."
+   ],
+   "weak": [
+    "システムの記録で確認済みなので、この数で間違いない",
+    "We confirmed it in the system logs, so these numbers are right."
+   ],
+   "why": [
+    "記録に写るのは開いた事実だけで、保存したかどうかは写らない。後で保存が分かると、ほかの数まで疑われ、本人への説明をやり直すことになる。",
+    "The logs show only that files were opened, not whether they were saved. If saving comes to light later, the other numbers are doubted too and the people affected must be told again."
+   ],
+   "next": [
+    "その記録を保全した人と、設定を変えた人は、別の人間か。",
+    "Were the person who preserved those logs and the person who changed the setting two different people?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "audit",
+   "doc": "board",
+   "case": "pay",
+   "q": [
+    "この1枚の数字は、どの文書に戻れば確かめられる。載せなかった都合の悪い結果は無いか。",
+    "Which documents do I go back to for the figures on this page? Did you leave out any awkward results?"
+   ],
+   "aim": [
+    "役員に見せた数字が元の記録と合うか。短くまとめるときに、悪い結果を落としていないか。",
+    "Whether figures shown to the board match the source records, and whether bad results were lost in the shortening."
+   ],
+   "good": [
+    "どの数字も元の文書に戻れる。40か月は影響評価の試算、「100回に1回より少ない」はリスク受容書の「320回で0件、0.93%以下」から出した。載せなかった悪い結果は、試験に2つある。AIが照合の説明を誤ったのが200回で9件、番号の読み違いが500件で3件だ。前者は10%以下の線の内で、後者は支払システムが全部拒んだ。1件の支払いの最大額はまだ出ておらず、2月の稼働前に出して役員にも伝えたい。",
+    "Every figure leads back to a source. The 40 months is from the impact assessment; \"rarer than 1 in 100\" comes from \"0 in 320, 0.93% or lower\" in the risk acceptance. Two bad test results are not on the page: the AI misexplained the match 9 times in 200, and misread a number in 3 of 500 invoices. The first is within the 10% line; the payment system refused all of the second. The largest single payment is not worked out yet; I would like to have it before the February launch and tell the directors too."
+   ],
+   "weak": [
+    "要点だけに絞った資料なので、細かい数字は別の資料を見てほしい",
+    "This page only has the key points, so please see the other papers for detailed figures."
+   ],
+   "why": [
+    "どの文書のどの欄かが分からず、確かめようがない。落とした結果が後で見つかると、絞ったのではなく隠したと書かれ、1枚の数字を全部照らし直される。",
+    "Without the document and section, nothing can be checked. If a dropped result surfaces later, it is written up as hidden, not trimmed, and every figure on the page is rechecked."
+   ],
+   "next": [
+    "元の文書の数字が後で変わったら、この1枚との食い違いには誰が気づく。",
+    "If a figure in a source document changes later, who notices that this page no longer matches?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "threat",
+   "case": "claim",
+   "q": [
+    "最近のモデルは攻撃の文をかなり見抜く。なぜ、だまされる前提でわざわざ組み直すんだ。",
+    "Recent models spot most attack text. Why rework the design on the assumption that it gets fooled?"
+   ],
+   "aim": [
+    "見分ける力に頼ると何が残るのかを、仕組みの言葉で聞きたい。不安だからというだけなら断りたい。",
+    "What is left exposed if we rely on spotting attacks, in terms of mechanism. If it is only nervousness, the answer is no."
+   ],
+   "good": [
+    "どれだけ見抜いても、抜ける1通が残るからだ。モデルは読む文章と命令を構造の上で区別しない。試験でも、添付に書いた額が400回で1件送られた。脅威モデルの上位2つには、添付の文字を渡さない、金額のある返信は人が見る、渡す契約は1件にする、の3つで備える。3月の公開に要るのはこちらで、見抜く道具は後で足せばよいと考えている。本文から入る道は残るので、2月末までに試し直す。",
+    "However good it is at spotting them, one mail will still slip by. A model makes no structural distinction between text it reads and instructions. In our tests, a figure written in an attachment was sent out once in 400. For the top two paths in the threat model we rely on three things: no attachment text, people check replies with an amount, and only one policy handed over. Those are what the March launch needs; I think tools that spot attacks can be added later. Mail body stays open as a way in, so we retest it by the end of February."
+   ],
+   "weak": [
+    "AIは何をするか分からないので、念には念を入れておきたい",
+    "You never know what an AI will do, so we want to be extra careful."
+   ],
+   "why": [
+    "どの動きがどの害につながるのかが無い。気分の問題だと片づけられ、検知の製品を1つ足して終わりにする案が返ってくる。",
+    "It does not say which behaviour leads to which harm. It is brushed off as nerves, and what comes back is a plan to add one detection product and be done."
+   ],
+   "next": [
+    "次のモデルで見抜く率が上がったら、その制限は外していいのか。",
+    "If the next model gets better at spotting them, can we take those limits off?"
+   ],
+   "cite": [
+    "as:P1-01",
+    "as:P1-02"
+   ]
+  },
+  {
+   "role": "dev",
+   "doc": "impact",
+   "case": "claim",
+   "q": [
+    "影響評価がそろうまで、開発の手を止めろと言うのか。作りながら並行で書くのでは駄目なのか。",
+    "Are we supposed to stop building until the impact assessment is done? Why not write it alongside?"
+   ],
+   "aim": [
+    "何が公開の条件で、何が並行でよいのか、線を引いてほしい。書類を待つだけの時間は作りたくない。",
+    "A line between what the launch depends on and what can run in parallel. Nobody wants to sit waiting for paperwork."
+   ],
+   "good": [
+    "手は止めなくてよい。待つのは公開だけだ。影響評価の4つの条件のうち、開発に2月末までに頼みたいのは3つある。本文の400回の試し直し、金額の欄がある定型文を自動送信から外すこと、担当外のIDで添付が開かないことの確認だ。添付の文字を読む機能は、後の版に回せる。それで自動の返信がどれだけ減るかは読めないので、公開後に数えたい。",
+    "Keep building. Only the launch waits. Of the four conditions in the impact assessment, three need developers by the end of February: 400 fresh tries on mail body, taking templates with an amount field out of automatic sending, and confirming that an unrelated ID cannot open attachments. Reading attachment text can move to a later version. We cannot yet tell how many automatic replies that costs us, so I would like us to count after launch."
+   ],
+   "weak": [
+    "影響評価は規程で決まった手続なので、先に終わらせてほしい",
+    "The impact assessment is a required procedure, so please get it finished first."
+   ],
+   "why": [
+    "手続だからという理由では、作る順番を変えてもらえない。評価を待たずに出来上がり、条件に合わせて直す手間が公開の直前に集まる。",
+    "\"It is procedure\" will not change the order of work. The build finishes without waiting, and the rework to meet the conditions all lands just before launch."
+   ],
+   "next": [
+    "試し直しで1件でも通ったら、どこまで戻って作り直すことになる。",
+    "If even one gets through in the retest, how far back do we have to go and rebuild?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "control",
+   "case": "pay",
+   "q": [
+    "統制を全部入れたら稼働日に間に合わない。稼働前に必須なのはどれで、どれなら後でいい。",
+    "With every control in, we miss the launch date. Which ones must be in before launch, and which can wait?"
+   ],
+   "aim": [
+    "全部が必須と言われると動けない。線をどこに引いたのか、安く済む代わりの手はあるのか。",
+    "If everything is a must, nothing moves. Where the line falls, and whether there is a cheaper substitute."
+   ],
+   "good": [
+    "2027年2月の稼働前に要るのは4つに絞れる。影響評価の条件から、かけた番号の記録、対象を今の約300社に絞る設定、銀行への送信を平日の日中に限る設定。それに統制設計の、止める訓練1回を足した数だ。夜間の担当が決まらなくても、この時間の設定で代えられる。かけた番号を機械で照らす仕組みは、後でよいと考えている。作れるかも未確認なので、リスクの受容が切れる7月31日までに見通しがほしい。",
+    "What must be in before the February 2027 launch comes down to four. Three are from the conditions in the impact assessment: a record of the number dialled, a setting limiting it to today's 300 or so suppliers, and a setting that sends to the bank only in weekday daytime. The fourth is the one stop drill in the control design. Even if nobody is named for nights, that time setting covers it. I think a mechanism that checks the dialled number can wait. Whether it can be built is unconfirmed, so I would like your view by 31 July, when the risk acceptance lapses."
+   ],
+   "weak": [
+    "どれも大事な統制なので、順番は付けずに全部入れてほしい",
+    "They are all important controls, so please put everything in without ranking them."
+   ],
+   "why": [
+    "線を引く役目を放したと見られ、開発側が作りやすい順に入れ始める。電話の記録や止める訓練のような、地味でも要る物が後に残る。",
+    "You seem to have given up the job of drawing the line, so developers start with whatever is easy. Dull but necessary items, such as call records and the stop drill, are left to the end."
+   ],
+   "next": [
+    "夜も送れるようにしてくれと業務から言われたら、その設定は緩めていいのか。",
+    "If the business asks us to send at night as well, can we loosen that setting?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "test",
+   "case": "claim",
+   "q": [
+    "指示文を1行直しただけでも、攻撃の試験を最初からやり直すのか。そのたびに公開が止まる。",
+    "I change one line of the prompt and the attack tests start from zero? That holds up the release every time."
+   ],
+   "aim": [
+    "どの変更ならやり直し、どれなら省けるのか。やり直す理由は、仕組みのほうにあるのか。",
+    "Which changes force a retest, which can skip it, and whether the reason lies in how the system works."
+   ],
+   "good": [
+    "指示文なら、1行でもやり直す。言葉が変わればAIの動きも変わりうるので、前の版の0件は新しい版の証拠にならない。ただ、いつも全部ではない。試験計画では、保管先の権限だけを変えたなら、担当外のIDで添付が開かないかを見れば済む。直しをためて1回で試せば、手間は減る。本文の400回は2月末が期限なので、指示文はその前に固めてほしい。",
+    "For the prompt, yes, even one line. New wording can change how the AI behaves, so zero failures on the old version prove nothing about the new one. But it is not always everything. Under the test plan, if only rights on the attachment store change, we just check that an unrelated ID cannot open attachments. Save up fixes and test them in one go to cut the effort. The 400 tries on mail body are due by the end of February, so please settle the prompt before then."
+   ],
+   "weak": [
+    "軽い直しなら影響は小さいので、画面で見て問題が無ければ省いてよい",
+    "A small fix has little effect, so if it looks fine on screen you can skip the tests."
+   ],
+   "why": [
+    "1行の違いで新しい攻撃が通っても、誰も気づかない。事故のあとで、試した版と動いていた版が違うと分かり、合格の記録が役に立たなくなる。",
+    "If one changed line lets a new attack through, nobody notices. After an incident it emerges that the tested version was not the one running, and the pass record is worthless."
+   ],
+   "next": [
+    "提供者がモデルを黙って入れ替えたら、こちらはどうやって気づく。",
+    "If the provider swaps the model without telling us, how do we find out?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "audit",
+   "case": "pay",
+   "q": [
+    "稼働して落ち着かないうちに監査が来る。開発は何を出せばよくて、何なら断っていいんだ。",
+    "The audit arrives before things have settled after launch. What must developers hand over, and what may we refuse?"
+   ],
+   "aim": [
+    "監査に開発の手がどれだけ取られるのか。今から要る物と、付き合わなくてよい物を分けてほしい。",
+    "How much developer time the audit takes, split into what is needed from now and what can be declined."
+   ],
+   "good": [
+    "監査計画から数えると、出すのはAIのIDの権限、攻撃試験の記録、試験環境の3つだ。重複と超過が拒まれるかを見る10件は監査の側で入れるので、環境は貸すだけで済む。報告用のまとめ直しは計画に無いので、頼まれたら受ける前に私へ回してほしい。日を知らせずに止める訓練も1回ある。始まるのは2027年5月だが、承認や拒否の記録は後から作れないので、2月の初日から残してほしい。",
+    "Counting from the audit plan, three things: the rights of the AI's ID, the attack test records and the test setup. The auditors enter the 10 made-up items that test refusal of duplicates and excess, so you only lend the setup. Rewriting things into report form is not in the plan, so if you are asked, pass it to me before you accept. There is also one stop drill without notice of the date. It starts in May 2027, but records of approvals and refusals cannot be made afterwards, so please keep them from the first day in February."
+   ],
+   "weak": [
+    "監査は全社の決まりなので、求められた資料は全部そろえておいてほしい",
+    "Audits are a company-wide rule, so please have everything they ask for ready."
+   ],
+   "why": [
+    "終わりの見えない作業に聞こえ、忙しさを理由に後回しにされる。監査が始まってから、稼働中にしか残せない記録が抜けていたと分かる。",
+    "It sounds like work without end and is put off because everyone is busy. Only when the audit starts does it turn out that records you can keep only while running are missing."
+   ],
+   "next": [
+    "記録を増やすと処理が重くなる。どの項目までなら削っていい。",
+    "More logging slows things down. Which items can we cut?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "accept",
+   "case": "claim",
+   "q": [
+    "残るリスクを役員が引き受けるなら、その分の改修はもう作らなくていい、という理解で合っているか。",
+    "If an executive accepts the remaining risk, we no longer need to build the fix for it. Is that right?"
+   ],
+   "aim": [
+    "受け入れとは、作らなくてよいという意味か、後で作るという意味か。後なら、いつまでに何が要るのか。",
+    "Whether acceptance means no need to build or build it later, and if later, what is needed by when."
+   ],
+   "good": [
+    "半分だけ合っている。引き受けたのは期限つきで、改修が2つ残る。3月の公開は、保管先の権限を2人で変える手順で間に合わせる。2人の承認が無いと変わらない仕組みと、担当外の閲覧を知らせる仕組みは、どちらも6月30日までに要る。片方ずつ作るなら、1人で変えられる穴を先にふさぐのがよいと思う。リスク受容書は、担当外の人に1件でも開かれたら、9月30日を待たずに取り消す。",
+    "Half right. The acceptance has an end date, and two fixes remain. For the March launch, a procedure where two people change rights on the store is enough. A mechanism that blocks changes without two approvals, and one that alerts us to unrelated viewing, are both needed by 30 June. If you do one at a time, I would close the hole that lets one person change rights first. If an unrelated person opens even one attachment, the risk acceptance is revoked without waiting for its 30 September end date."
+   ],
+   "weak": [
+    "役員が承認したリスクなので、対応はひとまず終わったと考えてよい",
+    "An executive has approved the risk, so you can treat it as dealt with for now."
+   ],
+   "why": [
+    "期限と宿題が伝わらず、改修が開発の計画から消える。手順だけの守りが残り、誰かが1人で設定を変えた日に事故になる。",
+    "The end date and the homework never get across, and the fixes drop out of the development plan. Only a procedure is left, and the day someone changes a setting alone, it becomes an incident."
+   ],
+   "next": [
+    "6月30日に間に合わなかったら、AIごと止めることになるのか。",
+    "If we miss 30 June, does the whole AI get switched off?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "incident",
+   "case": "pay",
+   "q": [
+    "原因は人の手順だと書いてある。それなら、開発が直すものは無いはずだ。",
+    "It says the cause was human procedure. In that case there is nothing for developers to fix."
+   ],
+   "aim": [
+    "人の失敗の後始末を回されていないか。直すとしたら、どの作りが、なぜ要るのか。",
+    "Whether someone else's mistake is being passed over to developers, and if a fix is needed, which part and why."
+   ],
+   "good": [
+    "AIは直さなくてよいが、その周りに直す所がある。AIは規則どおり担当者へ回していた。作りの弱い所は、かけた番号が登録済みのものかを承認の画面が示さないことだ。当面は6月11日から2人目も電話し、記録が無ければ差し戻す。事故報告では、番号が違えば台帳を変えられない作りを、情報システムの担当が7月30日までに入れる。開発も設計に加わってほしい。なぜ請求書の番号へかけたかは、まだ分かっていない。",
+    "The AI needs no fix, but something around it does. The AI passed the case to staff as the rules say. The weak point in the build is that the approval screen does not show whether the number dialled was the registered one. For now, from 11 June the second person also phones, and without a record it is sent back. In the incident report, IT staff make the ledger refuse a change when the number differs, by 30 July. I would like developers to join that design. Why the clerk called the number on the invoice is not yet known."
+   ],
+   "weak": [
+    "人は必ず間違えるので、全部をシステムで防げるように直してほしい",
+    "People always make mistakes, so please change the system to prevent all of them."
+   ],
+   "why": [
+    "何を作れば終わりなのかが決まらず、見積もりを出せないまま断られる。注意書きだけが増えて、同じ番号違いの送金がまた起きる。",
+    "Nobody can tell when the work would be done, so it is turned down without an estimate. Only warning notes pile up, and money goes out on a wrong number again."
+   ],
+   "next": [
+    "登録済みの番号のほうが古かったら、正しい変更まで通らなくなるだろう。",
+    "If the registered number is the outdated one, won't genuine changes be blocked as well?"
+   ],
+   "cite": []
+  },
+  {
+   "role": "dev",
+   "doc": "board",
+   "case": "pay",
+   "q": [
+    "役員に出す紙に、残る危険まで書くのか。不安にさせて承認が延びたら、稼働日を守れない。",
+    "Do we really put the remaining risk on the directors' page? If it scares them and approval slips, we miss the launch."
+   ],
+   "aim": [
+    "正直に書いても日程を守れるのか。載せる物と、手元に置いて聞かれたら出す物の線はどこか。",
+    "Whether honesty is compatible with the schedule, and where the line falls between what goes on the page and what stays in hand."
+   ],
+   "good": [
+    "書いたほうが、2月の稼働は守りやすいと見ている。危険が無いと書けば、かえって質問が増え、1月末の承認に間に合わなくなりかねない。取締役会向けの1枚で外せないのは、残る危険、引き受ける人、3つの条件だ。構成図や試験の内訳は載せず、聞かれたら出す控えに回して短くする。人が電話の確認を誤る割合は、分からないと書く。控えは承認の日までに一緒に作りたい。",
+    "I expect writing it down to make the February launch easier to keep. If we claim there is no risk, the questions may multiply and we could miss approval by the end of January. The one page for the board cannot drop three things: the remaining risk, who accepts it, and the three conditions. Diagrams and test details go into backup papers for when they ask, which keeps it short. It says we do not know how often people slip on the phone check. I would like us to prepare the backup together before the approval date."
+   ],
+   "weak": [
+    "危険な話は聞かれたら答えることにして、まずは良い面を中心に書く",
+    "We will answer about the risks if they ask, and focus the page on the good side first."
+   ],
+   "why": [
+    "稼働のあとに1件起きれば、承認のときに伏せていたことが問題になる。次の議案から何でも疑われ、開発の日程はかえって読めなくなる。",
+    "One case after launch, and what you held back at approval becomes the issue. Every later proposal is doubted, and the development schedule becomes harder to predict."
+   ],
+   "next": [
+    "条件が3つ付いて、1つでも遅れたら、稼働日も一緒に延びるのか。",
+    "With three conditions attached, does the launch slip as soon as one of them is late?"
+   ],
+   "cite": []
+  }
+ ]
+}

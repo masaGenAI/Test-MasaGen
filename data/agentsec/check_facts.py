@@ -22,7 +22,7 @@ err, seen, cache = [], set(), {}
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 for i, f in enumerate(F):
     t = f.get("id") or f"#{i}"
-    tax = str(f.get("id") or "").startswith(("TS-", "TG-"))  # 論点体系の答えの事実（tax_facts.json）。考え方の番号 p は無くてよい
+    tax = str(f.get("id") or "").startswith(("TS-", "TG-", "WK-"))  # 論点体系の答え・成果物の事実（tax_facts.json・work_facts.json）。考え方の番号 p は無くてよい
     for k in (("id",) if tax else ("id", "p")) + ("ja", "en", "quote", "url", "src", "date", "kind"):
         if not str(f.get(k) or "").strip(): err.append(f"{t}: {k} が空")
     if f.get("id") in seen: err.append(f"{t}: id が重複")

@@ -6,20 +6,25 @@ const TQ_KEY = "taxqa_v1";
 const TQ_RATE = [["まだ答えられない", "Not yet"], ["一部は言えた", "Partly"], ["答えられた", "I could answer"]];
 const tqAll = () => [...GTX_SEC, ...GTX_GOV].flatMap((x) => x.q.map((q, i) => ({ id: `${x.id}-${i + 1}`, x, q })));
 
-// 1問の答え。根拠は、出典で確かめた行（規制マップ・実務キットなど、または事実カード）をそのまま出す
+// 根拠の行。出典で確かめた行（規制マップ・実務キットなど、または事実カード）をそのまま出す。map は TAXCITE か WORKCITE
+const EV_NM = { regmap: ["規制マップ", "Regulation map"], kit: ["実務キット", "Practice kits"], lowcode: ["ローコード統制", "Low-code governance"], industry: ["業界別チェック", "Industry checks"] };
+function EvList({ cites, map, en, go }) {
+  const T = asL(en), L = (x) => x[en ? 1 : 0];
+  return <ul className="as-src">{cites.map((c) => { const z = map[c]; return z ? <li key={c}><span style={{ color: C.text }}>{L(z.t)}</span><br />{z.u ? <a href={z.u} target="_blank" rel="noopener noreferrer">{L(z.s)}</a> : <button type="button" onClick={() => go && z.go && go(z.go.m, z.go)} style={{ background: "none", border: "none", padding: 0, color: C.muted, textDecoration: "underline", cursor: "pointer", fontSize: 11.5, fontFamily: "inherit", textAlign: "left" }}>{z.go ? L(EV_NM[z.go.m]) + (en ? ": " : "：") : ""}{L(z.s)}</button>}{z.d && z.d !== "不明" ? `（${z.d}）` : ""}{z.k2 ? T("・二次情報", " · secondary source") : ""}</li> : null; })}</ul>;
+}
+
+// 1問の答え
 function TaxAnswer({ id, en, go }) {
   const T = asL(en), L = (x) => x[en ? 1 : 0];
   const a = TAXANS[id]; if (!a) return null;
   const Sec = ({ t, xs }) => <div style={{ marginTop: 11 }}><div style={{ fontSize: 12, fontWeight: 800, color: C.gold, marginBottom: 2 }}>{t}</div><ul style={{ margin: 0, paddingLeft: "1.2em", fontSize: 13, lineHeight: 1.75, color: C.text }}>{xs.map((x, i) => <li key={i}>{L(x)}</li>)}</ul></div>;
-  const NM = { regmap: ["規制マップ", "Regulation map"], kit: ["実務キット", "Practice kits"], lowcode: ["ローコード統制", "Low-code governance"], industry: ["業界別チェック", "Industry checks"] };
   return (
     <div>
       <div style={{ fontSize: 14, fontWeight: 700, lineHeight: 1.8, color: C.text }}>{L(a.a)}</div>
       <Sec t={T("判断の目安", "How to decide")} xs={a.rule} />
       <Sec t={T("よくある失敗", "Common mistakes")} xs={a.trap} />
       <Sec t={T("残す文書", "What to keep on file")} xs={a.doc} />
-      <div style={{ marginTop: 11 }}><div style={{ fontSize: 12, fontWeight: 800, color: C.gold, marginBottom: 2 }}>{T("根拠（出典で確かめた行）", "Evidence (checked against the source)")}</div>
-        <ul className="as-src">{a.cite.map((c) => { const z = TAXCITE[c]; return z ? <li key={c}><span style={{ color: C.text }}>{L(z.t)}</span><br />{z.u ? <a href={z.u} target="_blank" rel="noopener noreferrer">{L(z.s)}</a> : <button type="button" onClick={() => go && z.go && go(z.go.m, z.go)} style={{ background: "none", border: "none", padding: 0, color: C.muted, textDecoration: "underline", cursor: "pointer", fontSize: 11.5, fontFamily: "inherit" }}>{z.go ? L(NM[z.go.m]) + (en ? ": " : "：") : ""}{L(z.s)}</button>}{z.d && z.d !== "不明" ? `（${z.d}）` : ""}{z.k2 ? T("・二次情報", " · secondary source") : ""}</li> : null; })}</ul></div>
+      <div style={{ marginTop: 11 }}><div style={{ fontSize: 12, fontWeight: 800, color: C.gold, marginBottom: 2 }}>{T("根拠（出典で確かめた行）", "Evidence (checked against the source)")}</div><EvList cites={a.cite} map={TAXCITE} en={en} go={go} /></div>
       <div style={{ fontSize: 11.5, color: C.dim, lineHeight: 1.6, marginTop: 8 }}>{T("結論と目安は、根拠をもとにしたこの道場の判断です。法的な助言ではありません。", "The answer and guides are this dojo's judgement based on the evidence, not legal advice.")}</div>
     </div>
   );

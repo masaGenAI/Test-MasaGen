@@ -25,5 +25,6 @@
 | REVIEW_DESIGN_BRIEF.md・AUDIT_DESIGN_BRIEF.md | 設計レビューの構成図の作成と、答えを伏せた審査 |
 | TEST_DRILL_BRIEF.md | 攻撃試験の練習（記録・計画・判定）の作成と、答えを伏せた審査 |
 | TEST_TOOLS_BRIEF.md | 攻撃試験の道具の手順書（公式文書＋鍵の要らない範囲で実際に動かす） |
+| WORKS_BRIEF.md・ORAL_BRIEF.md・AUDIT_WORKS_BRIEF.md | 成果物8種の模範、口頭試問の質問、その検算 |
 | TAX_ANSWER_BRIEF.md・AUDIT_ANSWER_BRIEF.md | 論点体系の77の問いの答えと、その検算 |
 | TPL_BRIEF.md・AUDIT_TPL_BRIEF.md | ひな形の下書きと、根拠の行との突き合わせ |
