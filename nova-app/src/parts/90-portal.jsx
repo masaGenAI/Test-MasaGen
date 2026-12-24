@@ -905,7 +905,7 @@ const MQCC_TOTAL = MQCC.applied + MQCC.glossary + MQCC_CX + MQCC_PR;
 // 2ハブ 並行トラック（Finance除外）。
 const BOOTCAMP_HUBS = [
   { id: "HUB-MEGATECH", isHub: true, hub: "megatech", s: 1, e: 19, label: ["TechHub", "TechHub"], sub: ["クイズ＋実務コンテンツ＋用語辞典（辞書）。問題数は Mastery Track の行が各バンクから数える", "quiz banks + practice + glossary; counts come from the banks via the Mastery Track rows"],
-    note: ["TechHub の部屋の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）で進める。クイズは理解度チェック・各道場のバンク・技術道場の14テーマなど、実務はタブごとの読み物。", "Work in TechHub\u2019s room order (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook): quizzes are the comprehension checks, dojo banks and the 14 technical themes; practice is each tab\u2019s reading."],
+    note: ["TechHub のタブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）で進める。クイズは理解度チェック・各道場のバンク・技術道場の14テーマなど、実務はタブごとの読み物。", "Work in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook): quizzes are the comprehension checks, dojo banks and the 14 technical themes; practice is each tab\u2019s reading."],
     pace: ["クイズ＋実務コンテンツ（用語辞典は辞書として別枠）。問題数・項目数は Mastery Track の各行が各バンクから数え、日付は資格・Consulting の計画とは別の暦で1日のペースから割り当てる。", "Quizzes + practice content (the glossary stays a reference). Counts come from the banks via the Mastery Track rows; dates come from a daily pace on a calendar separate from the certs and Consulting plan."],
     mile: [{ k: "c1", label: ["論点〜提案", "Issue to offer"] }, { k: "c2", label: ["技術を設計する", "Design the system"] }, { k: "c3", label: ["守り・業務の変革", "Controls & change"] }, { k: "c4", label: ["練習・動向・調べもの・PLAYBOOK", "Practice, trends, reference & Playbook"] }],
     plan: [["論点〜提案", "戦略・論点・全体像・定量データ、実務論点マップ、AGI・ASI、AX診断・AX手法箱・業界別、価値ドライバー・提案の型・エージェント棚", "Strategy, issues, service map and factbook; practice issue map; AGI/ASI; assessment, toolbox and industries; value drivers, proposal kit and agent shelf"], ["技術を設計する", "AIスタック、技術道場（14テーマ・Key Numbers・開発・クラウド・アーキテクチャ演習・SA面接ほか）、AIアーキテクト道場、AI駆動開発 資料", "AI stack; technical dojo (14 themes, Key Numbers, dev, cloud, architecture drills, SA interview, others); architect academy; AI-driven dev library"], ["守り・業務の変革", "セキュリティ・ガバナンス道場、ITセキュリティ基盤、AI出力品質、業務再設計（BPR）、暗黙知の形式知化、変革の実務", "Security & governance dojo, IT security, AI output quality, process redesign, tacit knowledge, transformation practice"], ["練習・動向・調べもの・PLAYBOOK", "理解度チェック、商談実戦、AIフォーサイト、先端メニュー、事例集（アーキテクチャ・グローバル・失敗学）、企業研究・ファーム実務・Slalom変革道場、PLAYBOOK 8本", "Comprehension checks, deal practice, AI foresight, frontier menu, casebook (architecture, global, postmortems), companies, firm practice, Slalom dojo, 8 playbooks"]],
@@ -1110,7 +1110,7 @@ const BOOTCAMP_OPTIONAL = [
     })() },
 ];
 const optLeaves = (row) => row.tasks.reduce((a, g) => a.concat(g.items), []);
-// TechHub の行は週を割り当てず、TechHub の部屋の並び（219-THNAV.jsx の TH_ROOMS と同じ順・同じ名前）で上から進める。最後に PLAYBOOK。
+// TechHub の行は週を割り当てず、TechHub のタブ一覧の並び（219-THNAV.jsx の TH_ROOMS と同じ順・同じ名前）で上から進める。最後に PLAYBOOK。
 // 各行の s/e は、¼刻みの記録（日数＝週数×7）を保つためだけに残している（バーの位置には使わない）。
 const MQ_TECH_ORDER = [
   { g: ["出発点", "START"], ids: ["Q-P1"] },
@@ -1135,7 +1135,7 @@ const MQ_TECH_GROUPS = (() => {
   return gs;
 })();
 // 2ハブの目印（BOOTCAMP_HUBS の c1〜c4）は、Mastery Track の対応する行の進み具合から自動で付ける（目印ごとに行を同じ重みで平均）。
-// 目印にはチェックの場所がないため、手で付ける値は使わない。TechHub は部屋をまとめたもの（出発点〜提案／技術／守りと変革／残り）、Consulting は各目印の見出しにある分野。
+// 目印にはチェックの場所がないため、手で付ける値は使わない。TechHub は一覧の行をまとめたもの（出発点〜提案／技術／守りと変革／残り）、Consulting は各目印の見出しにある分野。
 const MQ_ROW_BY_ID = (() => { const m = {}; BOOTCAMP_QUEST.mega.concat(BOOTCAMP_QUEST.practice, BOOTCAMP_QUEST.cons).forEach((r) => { m[r.id] = r; }); return m; })();
 const HUB_MILE_ROWS = {
   "HUB-MEGATECH": [[0, 4], [4, 5], [5, 7], [7]].map(([a, b]) => MQ_TECH_GROUPS.slice(a, b).reduce((x, g) => x.concat(g.rows.map((r) => r.id)), [])),
@@ -1195,12 +1195,12 @@ const migrateQuestRows = (tasks) => {
 };
 const BOOTCAMP_QDAILY = {
   summary: (() => {
-    // TechHub は週の計画に入れず、別の暦（部屋の並びの順・1日のペースで日付）で進める。週の計画は資格と Consulting。
+    // TechHub は週の計画に入れず、別の暦（タブ一覧の並びの順・1日のペースで日付）で進める。週の計画は資格と Consulting。
     const sum = (rows) => rows.reduce((a, r) => a + r.qn, 0), f = (n) => n.toLocaleString();
     const cq = sum(BOOTCAMP_QUEST.cons), ce = Math.max(...BOOTCAMP_QUEST.cons.map((r) => r.e));
     const mq = sum(BOOTCAMP_QUEST.mega), pu = sum(BOOTCAMP_QUEST.practice);
-    return [`週の計画は資格と Consulting（クイズ${f(cq)}問）。TechHub のクイズ${f(mq)}問と実務コンテンツ${pu}項目は別の暦で、部屋の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ、1日のペース（既定はクイズ95問・実務3項目）から日付を割り当てる。用語辞典${f(MQ_GLOSSARY)}問は辞書として随時参照・別枠。`,
-      `The week plan covers certs and Consulting (${f(cq)} quiz items). TechHub's ${f(mq)} quiz items and ${pu} practice items run on their own calendar: one row at a time in TechHub's room order (Start → the six stages of an engagement → Practise → Follow what's new → Look it up → Know the firms → Playbook), dated from a daily pace (default 95 Q and 3 practice items). The ${f(MQ_GLOSSARY)}-item glossary stays off-timeline.`];
+    return [`週の計画は資格と Consulting（クイズ${f(cq)}問）。TechHub のクイズ${f(mq)}問と実務コンテンツ${pu}項目は別の暦で、タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ、1日のペース（既定はクイズ95問・実務3項目）から日付を割り当てる。用語辞典${f(MQ_GLOSSARY)}問は辞書として随時参照・別枠。`,
+      `The week plan covers certs and Consulting (${f(cq)} quiz items). TechHub's ${f(mq)} quiz items and ${pu} practice items run on their own calendar: one row at a time in the order of TechHub's tab list (Start → the six stages of an engagement → Practise → Follow what's new → Look it up → Know the firms → Playbook), dated from a daily pace (default 95 Q and 3 practice items). The ${f(MQ_GLOSSARY)}-item glossary stays off-timeline.`];
   })(),
   weekday: { h: ["平日 3時間（~95問）", "Weekday · 3h"], rows: [["当該バンクを消化", "120分", "~95問（大バンクは分割して数日）"], ["誤答の復習", "30分", "間違いだけ即日で回収"], ["資格", "30分", "当該週の資格を進める"]] },
   weekend: { h: ["休日 4時間（~145問）", "Weekend · 4h"], rows: [["まとめ消化", "180分", "~145問（平日の積み残し＋大バンク）"], ["弱点反復", "40分", "正答率の低い範囲を再挑戦"], ["資格の模試", "20分", "受験週の模試を回す"]] },
@@ -1927,7 +1927,7 @@ function PortalBootcamp({ lang, onResume }) {
           {/* 各ハブ（TechHub / Consulting / Certificate）ごとに独立した横スクロール＋目盛りヘッダーを持たせる */}
           {grpHeader("mega", en ? `TECHHUB — QUIZ ${mega.tq.toLocaleString()} + PRACTICE ${practiceUnits}` : `TechHub — クイズ${mega.tq.toLocaleString()}問＋実務コンテンツ${practiceUnits}項目`, `${mega.dq.toLocaleString()} / ${mega.tq.toLocaleString()}${en ? " Q" : "問"}`)}
           {grpOpen.mega ? (<div>
-            <div style={{ fontSize: 10.5, color: NOVA.sub, lineHeight: 1.6, padding: "2px 0 6px" }}>{en ? "TechHub has its own calendar, separate from the certs and Consulting plan: rows run one after another in TechHub\u2019s room order (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook), each sized by the daily pace below." : "TechHub は資格・Consulting の計画とは別の暦。部屋の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ進め、各行の日数は下の1日のペースで決まる。"}</div>
+            <div style={{ fontSize: 10.5, color: NOVA.sub, lineHeight: 1.6, padding: "2px 0 6px" }}>{en ? "TechHub has its own calendar, separate from the certs and Consulting plan: rows run one after another in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook), each sized by the daily pace below." : "TechHub は資格・Consulting の計画とは別の暦。タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ進め、各行の日数は下の1日のペースで決まる。"}</div>
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10, fontSize: 11, color: NOVA.sub, marginBottom: 8 }}>
               <label htmlFor="mq-pace-q" style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>{en ? "Quiz questions per day" : "1日に解くクイズ"}<input id="mq-pace-q" type="number" min="1" step="5" value={mqPace.q} onChange={(e) => onPace("q", e.target.value)} style={{ width: 58, border: `1px solid ${NOVA.line}`, borderRadius: 6, padding: "2px 6px", fontSize: 11, color: NOVA.ink }} />{en ? "Q" : "問"}</label>
               <label htmlFor="mq-pace-p" style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>{en ? "Practice items per day" : "1日に進める実務コンテンツ"}<input id="mq-pace-p" type="number" min="0.5" step="0.5" value={mqPace.p} onChange={(e) => onPace("p", e.target.value)} style={{ width: 52, border: `1px solid ${NOVA.line}`, borderRadius: 6, padding: "2px 6px", fontSize: 11, color: NOVA.ink }} />{en ? "items" : "項目"}</label>

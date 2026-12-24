@@ -2214,39 +2214,6 @@ const NOVA_GUIDES = [
     ["strategy", "戦略", "通説→反証→根拠3つ→経営への問い→最初の一歩、の順で1枚に書き、ポジショニングの一文と合っているか確かめる", "Write one page: received view, counter-evidence, three grounds, the question for management, a first step; check it against your positioning sentence"]] },
 ];
 
-function GuideStrip({ setTab }) {
-  const lang = useLang();
-  const en = lang === "en";
-  const [open, setOpen] = useState(null);
-  return (
-    <div style={{ marginBottom: 18 }}>
-      <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
-        <span style={{ fontSize: 10, fontWeight: 800, color: C.dim, letterSpacing: 2.5 }}>PLAYBOOK</span>
-        {NOVA_GUIDES.map((g, i) => (
-          <button key={i} className="gh-btn" onClick={() => setOpen(open === i ? null : i)}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 10.5, fontWeight: 800, letterSpacing: 1.2, padding: "5px 12px", ...(open === i ? { borderColor: C.gold, color: C.gold } : { color: C.muted }) }}>
-            <span style={{ fontSize: 12, letterSpacing: 0 }}>{g.icon}</span>{g.t}
-          </button>
-        ))}
-      </div>
-      {open !== null && (
-        <div style={{ marginTop: 10, background: C.surface, border: `1px solid ${C.line}`, borderRadius: 10, padding: "12px 14px" }}>
-          <div style={{ fontSize: 12, fontWeight: 800, color: C.gold, marginBottom: 9 }}>{NOVA_GUIDES[open].icon} {en ? NOVA_GUIDES[open].en : NOVA_GUIDES[open].ja}</div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-            {NOVA_GUIDES[open].steps.map((s, i) => (
-              <div key={i} style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}>
-                <span style={{ fontSize: 11, fontWeight: 800, color: C.dim, flexShrink: 0 }}>{i + 1}</span>
-                <button className="gh-btn" onClick={() => setTab(s[0])} style={{ fontSize: 11.5, borderColor: C.teal, color: C.teal, flexShrink: 0 }}>{s[1]} →</button>
-                <span style={{ fontSize: 12, color: C.muted, lineHeight: 1.55 }}>{en ? s[3] : s[2]}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-    </div>
-  );
-}
-
 // ============ 理解度チェック（道場と同形式：領域フィルタ・★弱点出題・領域別正答率記録） ============
 const CHECK_CORE_SEED = [
   { q: ["論点マップの「全体の問い」として正しいものは？","What is the Issue Map's central question?"], ans: 1, opts: [["自社のAI導入率を、競合他社を含む業界平均の水準まで引き上げるにはどうすればよいか？","How do we raise our own AI adoption rate up to the industry average?"],["クライアントの企業価値を最大化するため、AI・AIエージェントをどう構想・実装・統治するか？","How should we conceive, implement and govern AI and agents to maximize client enterprise value?"],["最新のAI技術動向とベンダー各社の製品群を、漏れなく網羅的かつ体系的に理解するにはどうすればよいか？","How do we comprehensively understand the latest AI technology trends and vendor offerings?"],["全社のコスト削減額を3年間で最大化するには、どの業務から自動化すべきか？","How do we maximize company-wide cost savings over the next three years?"]], exp: ["起点は常に「顧客の企業価値」。技術でも導入率でもコスト削減でもなく、企業価値への接続が全論点の親になる。AI導入率の引き上げ、技術動向の網羅的な把握、コスト削減額の最大化は、いずれも手段や一部の成果にすぎず、全論点の親になる企業価値への接続を欠く。","The root is always the client's enterprise value — not tech, adoption or cost. Raising the adoption rate, tracking technology trends comprehensively, and maximizing cost savings are all means or partial outcomes that lack the connection to enterprise value that is the parent of every issue."], ref: ["論点タブ（全体の問い）","Issues tab"] },

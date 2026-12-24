@@ -1,5 +1,5 @@
 // @@nova-part 20-techhub/218-AITOOLS.jsx
-// ============ AIツールの地図（AIツール／AIエージェント／関連）と、ガバナンス道場の「AIツールの統制」の画面 ============
+// ============ AIツール・AIエージェント・関連の3タブと、ガバナンス道場の「AIツールの統制」の画面 ============
 // 中身は AITOOLS（216-AITOOLS_DATA.jsx。data/aitools-map/emit.py が data/aitools-map の調査結果から作る）。
 // ここは図と詳細パネルだけを持つ。事実の文はここに書かない（直すときは data/aitools-map/*.json → emit.py）。
 

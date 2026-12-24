@@ -1678,7 +1678,6 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     const out = [];
     const add = (k, label, sub, extra, act) => out.push({ k, label, sub, act, nl: normalizeSearch(label), hay: normalizeSearch([label, sub, extra].filter(Boolean).join(" ")) });
     TABS.forEach((tb) => add("tab", t(lang, tb.k), "", [t("ja", tb.k), t("en", tb.k), tb.id].join(" "), () => setTab(tb.id)));
-    TABS.forEach((tb) => (tb.views || []).forEach((v) => add("tab", t(lang, "tab_" + v), t(lang, tb.k), [t("ja", "tab_" + v), t("en", "tab_" + v), v].join(" "), () => setTab(v))));
     DOJO_ROWS.forEach(([, ks]) => ks.forEach((k) => add("tab", t(lang, "d_" + k), t(lang, "tab_dojo"), [t("ja", "d_" + k), t("en", "d_" + k)].join(" "), () => setJump({ tab: "dojo", dojoView: k }))));
     SG_VIEWS.forEach((k) => add("tab", t(lang, "d_" + k), en ? "Governance Dojo · Training program" : "ガバナンス道場・育成プログラム", [t("ja", "d_" + k), t("en", "d_" + k), "育成プログラム Training program"].join(" "), () => goHash("#megatech/govdojo/program?v=" + k)));
     add("tab", en ? "Controls by AI tool" : "AIツールの統制", t(lang, "tab_govdojo"), "AIツールの統制 セキュリティ・ガバナンス Controls by AI tool Security & Governance", () => goHash(TH_MOVED_TO));
@@ -1932,7 +1931,6 @@ function GafaHub() {
     const out = [];
     const add = (label, sub, hash, extra) => out.push({ label, sub, hash, extra });
     TABS.forEach((tb) => add(t(lang, tb.k), en ? "TechHub tab" : "TechHub のタブ", "megatech/" + tb.id, [t("ja", tb.k), t("en", tb.k)].join(" ")));
-    TABS.forEach((tb) => (tb.views || []).forEach((v) => add(t(lang, "tab_" + v), "TechHub › " + t(lang, tb.k), "megatech/" + v, [t("ja", "tab_" + v), t("en", "tab_" + v)].join(" "))));
     add(en ? "Controls by AI tool" : "AIツールの統制", en ? "Governance Dojo" : "ガバナンス道場", "megatech/govdojo/tools", "AIツールの統制 Controls by AI tool");
     ((typeof GOVUC !== "undefined" && GOVUC && GOVUC.list) || []).forEach((u) => add(L(u.name), en ? "Governance Dojo · use case" : "ガバナンス道場・使い方から引く", "megatech/govdojo/usecase?u=" + u.key, u.name.join(" ")));
     ((typeof GOVTPL !== "undefined" && GOVTPL && GOVTPL.list) || []).forEach((x) => add(L(x.name), en ? "Governance Dojo · template" : "ガバナンス道場・ひな形", "megatech/govdojo/templates?t=" + x.id, x.name.join(" ")));

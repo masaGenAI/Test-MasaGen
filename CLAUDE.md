@@ -81,7 +81,7 @@ Book-Summary の原稿は `nova-app/public/booksummaryhub.html` の1ファイル
 note は `notes_bs.py`（Book-Summary）、TechHub「実務論点マップ」は `notes_th.py`、YouTube・Instagram の Book-Summary 分は youtube-summary-authoring の道具で、検査に合格したものだけ入れる。
 定期実行は毎月1日（スケジュールされたタスク「Project Nova 月次ソース更新」）。集められないソースは回避せず `registry.py record … --carry` で持ち越す。
 
-## TechHub「AIツールの地図」（とガバナンス道場の「AIツールの統制」）を更新するとき（週次）
+## TechHub の AIツール・AIエージェント・関連のタブ（とガバナンス道場の「AIツールの統制」）を更新するとき（週次）
 `.claude/skills/aitools-weekly-refresh/` の手順に従う（LLM の新しい版・ツールの新登場と更新・使い方の例を、出典で確かめたものだけ足す）。
 データは `data/aitools-map/`。`merge.py` で検査して足し、`emit.py` で生成部品（`216-AITOOLS_DATA.jsx`）を作る。生成部品は手で直さない。
 定期実行は毎週土曜（スケジュールされたタスク「TechHub AIツール週次更新」）。

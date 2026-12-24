@@ -51,13 +51,8 @@ const UI = {
   tab_aitools: ["AIツール", "AI Tools"],
   tab_aiagents: ["AIエージェント", "AI Agents"],
   tab_airelated: ["関連", "Related"],
+  tab_aisecurity: ["AIツールの統制", "Controls by AI tool"], // 画面はガバナンス道場の中（#megatech/govdojo/tools）
   tab_aidd: ["AI駆動開発 資料", "AI-Driven Dev Library"],
-  // 似たタブをまとめた画面の名前（中の画面の名前は、上の元のタブの名前を使う）
-  tab_foresight: ["AIフォーサイト", "AI Foresight"],
-  tab_aimap: ["AIツールの地図", "AI Tools Map"],
-  tab_check: ["理解度チェック", "Comprehension Check"],
-  tab_cases: ["事例集", "Casebook"],
-  tab_devref: ["開発の用語と資料", "Dev Terms & Library"],
   tab_devbasics: ["開発の基礎", "Dev Basics"],
   tab_architect: ["AIアーキテクト道場", "Architect Academy"],
   tab_archcase: ["アーキテクチャ事例", "Architecture Cases"],
