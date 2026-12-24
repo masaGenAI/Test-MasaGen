@@ -3465,7 +3465,7 @@
   "Muse Glimmer（30B、Apache 2.0 の重み公開、2026-08-10 とされる）と Muse Spark 1.1（2026-07-09、公式ページで確認）は、直近の版から外したため詳しく載せていない。",
   "macrumors.com、community.openai.com、techcrunch.com などはこの環境のネットワーク設定で開けず、検索結果の要約で確かめた。",
   "OpenAI：GPT-5.3-Codex（2026-02-05、Wikipedia の検索要約のみ）・GPT-5.1-Codex-Max（2025-11-19）・GPT-5.4 mini/nano（2026-03-17）は系統の主要な版として入れていない。GPT-5.5 Instant（2026-05-05）も別枠。",
-  "Anthropic：Claude Mythos Preview（2026-04-07）、Claude Sonnet 4.6（2026-02-17）、Claude Opus 4.1（2025-08-05）、Claude 2.1（2023-11-21）、Claude 3.5 Sonnet（2024-10-22の更新）と3.5 Haiku は図の簡潔さのため入れていない。Mythos Preview と Sonnet 4.6 の公式ページは開いていない。",
+  "Anthropic：Claude Mythos Preview（2026-04-07）、Claude Sonnet 4.6（2026-02-17）、Claude Opus 4.1（2025-08-05）、Claude 2.1（2023-11-21）、Claude 3.5 Sonnet（2024-10-22の更新）と3.5 Haiku は図の簡潔さのため入れていない。Mythos Preview と Sonnet 4.6 の日付は公式ページで確かめた（2026-12-24）。",
   "Anthropic：Claude 1 の公式ページには版名がなく、「Claude 1」は Wikipedia 側の呼び名。Claude 3 Haiku の提供日（2024-03-13）は Wikipedia のみで、公式ページでは確認していない。",
   "Google：Bard の一般公開（2023-03-21 ごろ）は公式で確かめられなかった。入れたのは公式ブログの発表日（2023-02-06）。",
   "Google：Gemini 3.5 Pro は2026-07-21の公式ブログの時点で未公開（提携先で試験中）。その後の公開は確かめていない。Gemini 3.7 Flash（2026-08-13）・Gemini 3 Deep Think（2025-12-03）・Gemini 2.5 Flash・Gemini 1.5 Flash は入れていない。",

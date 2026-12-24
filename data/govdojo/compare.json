@@ -679,8 +679,8 @@
     },
     "米国（連邦）": {
      "t": [
-      "主要な大統領令・OMB覚書は発出済み。NISTはAI RMF 1.0を行動計画の一環として改定中（2026年10月時点）。",
-      "Key executive orders and OMB memoranda have been issued; NIST is revising AI RMF 1.0 as part of the Action Plan (as of Oct 2026)."
+      "主要な大統領令・OMB覚書は発出済み。NISTはAI行動計画を受けてAI RMF 1.0を改定中で、後継のSI RMF 2.0は草案の段階（2026年12月9日公表。最終版はまだ）。",
+      "Key executive orders and OMB memoranda have been issued; in response to the AI Action Plan, NIST is revising AI RMF 1.0, and its successor, SI RMF 2.0, is at the draft stage (released 9 Dec 2026; not yet final)."
      ],
      "refs": [
       "us-eo-14179",
@@ -781,6 +781,14 @@
    "ev": [
     "主要規定の施行（予定）。司法長官の規則採択の期限",
     "Main provisions take effect (scheduled); deadline for Attorney General rules"
+   ]
+  },
+  {
+   "d": "2027-02-08",
+   "id": "us-nist-ai-rmf",
+   "ev": [
+    "AI RMFの後継（SI RMF 2.0）の草案への意見の締切",
+    "Comments close on the draft SI RMF 2.0, the successor to the AI RMF"
    ]
   },
   {

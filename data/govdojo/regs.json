@@ -1702,8 +1702,8 @@
    "US AI Action Plan"
   ],
   "status": [
-   "2025年7月に公表された連邦政府の政策文書（行動計画）。法律・規則ではなく「推奨される政策行動」の一覧。NISTは2026年12月9日に、AI RMFの初の改定案（SI RMF 2.0のドラフト）を公表し、2027年2月8日まで意見を募集している（最終版は未確認）。",
-   "Federal policy document published in July 2025. It is a list of recommended policy actions, not a statute or regulation. On December 9, 2026, NIST released a draft first update to the AI RMF (the SI RMF 2.0 draft), with comments open until February 8, 2027; a final version is unconfirmed."
+   "2025年7月に公表された連邦政府の政策文書（行動計画）。法律・規則ではなく「推奨される政策行動」の一覧。これを受けてNISTは2026年12月9日に、AI RMF 1.0の後継にあたるSI RMF 2.0の最初の公開草案を公表し、2027年2月8日まで意見を募集している。最終版はまだ出ていない。",
+   "Federal policy document published in July 2025. It is a list of recommended policy actions, not a statute or regulation. In response, NIST released the initial public draft of SI RMF 2.0, the successor to AI RMF 1.0, on December 9, 2026, with comments open until February 8, 2027. No final version has been issued."
   ],
   "dates": [
    {
@@ -1767,7 +1767,7 @@
     "kind": "一次",
     "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
     "quote": [
-     "Winning the Race AMERICA’S AI ACTION PLAN JULY 2025 THE WHITE HOUSE",
+     "Winning the Race AMERICA’S AI ACTION PLAN JULY 2025",
      "America’s AI Action Plan has three pillars: innovation, infrastructure, and international diplomacy and security",
      "Led by the Office of Management and Budget (OMB) and c onsistent with Executive Order 14192 of January 31, 2025, “ Unleashing Prosperity Through Deregulation, ” work with all F ederal agencies to identify, revise, or repeal regulations, rules, memoranda, administrative orders, guidance documents, policy statements, and interagency agreements that unnecessarily hinder AI development or deployment.",
      "The Federal government should not allow AI- related Federal funding to be directed toward states with burdensome AI regulations that waste these funds, but should also not interfere with states’ rights to pass prudent laws that are not unduly restrictive to innovation.",
@@ -1785,15 +1785,26 @@
     ]
    },
    {
-    "name": "NIST: AI Risk Management Framework（改定状況の表示）",
+    "name": "NIST: SI Risk Management Framework（公式ページ。旧AI RMFのページ）",
     "kind": "一次",
     "url": "https://www.nist.gov/itl/ai-risk-management-framework",
     "quote": [
-     "The AI RMF 1.0 is being revised as part of the White House AI Action Plan."
+     "The draft update, the Super Intelligence Risk Management Framework (SI RMF 2.0, or Framework 2.0), revises the guidelines in response to the July 2025 White House AI Action Plan.",
+     "NIST is soliciting public comments on the new draft until February 8, 2027.",
+     "NIST plans to revise several of those resources once a final version of the SI RMF is released."
+    ]
+   },
+   {
+    "name": "NIST: SI RMF 2.0の草案の発表（2026-12-09）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "quote": [
+     "NIST has released a draft of its Super Intelligence Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+     "December 9, 2026"
     ]
    }
   ],
-  "note": "「推奨される政策行動」のうち、実際に実施されたものは個別に確認が必要（例: 州法への対抗は2025年12月のEO 14365、LLM調達はEO 14319とOMB M-26-04で具体化）。NIST AI RMFは2026年12月9日に改定案（SI RMF 2.0のドラフト）が公表され、最終版は未確認。"
+  "note": "「推奨される政策行動」のうち、実際に実施されたものは個別に確認が必要（例: 州法への対抗は2025年12月のEO 14365、LLM調達はEO 14319とOMB M-26-04で具体化）。NIST AI RMFの改定は、2026年12月9日の草案（SI RMF 2.0）まで進み、最終版はまだ。草案の本文を文字で検索した限り、計画が削除を求めた misinformation・diversity・equity・inclusion・climate の語は見当たらない（図の中の文字は対象外）。"
  },
  {
   "id": "us-eo-14365",
@@ -2391,8 +2402,8 @@
    "NIST AI RMF"
   ],
   "status": [
-   "AI RMF 1.0は2023年1月26日、生成AIプロファイル（NIST AI 600-1）は2024年7月26日に公表。いずれも任意利用。NISTは2026年12月9日に、改定案（SI RMF 2.0のドラフト）を公表し、2027年2月8日まで意見を募集している。2026年4月7日には重要インフラ向けプロファイルのコンセプトノートを公表した。最終版の公表は未確認。",
-   "AI RMF 1.0 was released on January 26, 2023 and the Generative AI Profile (NIST AI 600-1) on July 26, 2024; both are for voluntary use. On December 9, 2026 NIST released a draft update (the SI RMF 2.0 draft), with comments open until February 8, 2027. A concept note for a critical-infrastructure profile was released on April 7, 2026. Publication of the final revised framework is unconfirmed."
+   "AI RMF 1.0（NIST AI 100-1）は2023年1月26日、生成AIプロファイル（NIST AI 600-1）は2024年7月26日に公表。どちらも任意。後継のSI RMF 2.0（NIST SP 2400-101）は、2026年12月9日に最初の公開草案が出て、2027年2月8日まで意見を募集中。最終版はまだ出ていない。SI（super intelligence）は、大統領令によるAIの言い換え。重要インフラ向けプロファイルで確かめられたのは、2026年4月7日付のコンセプトノート（構想の文書）まで。",
+   "AI RMF 1.0 (NIST AI 100-1) was released on January 26, 2023 and the Generative AI Profile (NIST AI 600-1) on July 26, 2024; both are voluntary. The initial public draft of the successor, SI RMF 2.0 (NIST SP 2400-101), was released on December 9, 2026, with comments open until February 8, 2027; no final version has been issued. SI (super intelligence) is the term an executive order put in place of AI. For the critical-infrastructure profile, only a concept note dated April 7, 2026 was confirmed."
   ],
   "dates": [
    {
@@ -2412,27 +2423,42 @@
    {
     "d": "2026-04-07",
     "ev": [
-     "重要インフラ向けAI RMFプロファイルのコンセプトノートを公表",
-     "Concept note for a critical-infrastructure AI RMF profile released"
+     "重要インフラ向けAI RMFプロファイルのコンセプトノート（文書の日付）",
+     "Concept note for a critical-infrastructure AI RMF profile (date on the document)"
+    ]
+   },
+   {
+    "d": "2026-12-09",
+    "ev": [
+     "SI RMF 2.0の草案を公表（意見は2027年2月8日まで）",
+     "Draft SI RMF 2.0 released (comments until 8 Feb 2027)"
     ]
    }
   ],
   "what": [
    [
-    "AIのリスクを管理するための任意利用の枠組み（業種・用途を問わない）",
-    "A voluntary, sector- and use-case-agnostic framework for managing AI risk"
+    "AIのリスクを管理するための任意の枠組み。業種・用途・組織の規模を問わない",
+    "A voluntary framework for managing AI risk, for any sector, use case or size of organization"
    ],
    [
-    "中核は4機能: govern（統治）、map、measure、manage",
-    "Core of four functions: govern, map, measure and manage"
+    "GOVERN（統治）は、方針・役割・組織の文化を整える横断の機能で、ほかの3つを支える",
+    "GOVERN sets policies, roles and culture; it cuts across and enables the other three functions"
    ],
    [
-    "生成AIプロファイルは、生成AI固有のリスクと対応行動を示す",
-    "The Generative AI Profile identifies generative-AI-specific risks and actions"
+    "MAPは使う状況とリスクをつかみ、MEASUREは測って監視し、MANAGEは優先順位を付けて対処する",
+    "MAP frames context and risks, MEASURE analyzes and monitors them, MANAGE prioritizes and responds"
    ],
    [
-    "現在、AI行動計画の一環として改定中",
-    "Currently being revised as part of the AI Action Plan"
+    "信頼できるAIの7特性：妥当・信頼、安全、セキュリティ・回復力、説明責任・透明、説明・解釈、プライバシー、公平",
+    "Seven trustworthy-AI traits: valid/reliable, safe, secure/resilient, accountable/transparent, explainable/interpretable, privacy-enhanced, fair"
+   ],
+   [
+    "AI 600-1は、生成AIに特有か、生成AIで強まる12のリスク（もっともらしい誤り、情報漏えいなど）と対応案を示す",
+    "AI 600-1 lists 12 risks unique to or worsened by generative AI (e.g. confabulation, data privacy) with suggested actions"
+   ],
+   [
+    "草案のSI RMF 2.0：4機能と72の小項目は同じ。特性は「正確さ」が増えて8つ。エージェントの権限の絞り込みにも触れる",
+    "Draft SI RMF 2.0: same four functions and 72 subcategories; an accuracy trait makes eight; mentions limiting agent permissions"
    ]
   ],
   "who": [
@@ -2441,54 +2467,123 @@
   ],
   "duty": [
    [
-    "法的義務はない（任意利用）。組織が自らのAIリスク管理に取り入れる",
-    "No legal duty (voluntary); organizations adopt it in their own AI risk management"
+    "法的義務はない（任意）。小項目は、自社の必要と余力に合わせて選んでよい",
+    "No legal duty (voluntary); organizations may select the subcategories that fit their needs and capacity"
    ],
    [
-    "govern・map・measure・manageの4機能をAIのライフサイクル全体に適用",
-    "Apply govern, map, measure and manage at any stage of the AI life cycle"
+    "（任意）GOVERNで体制を整え、次にMAP、その後MEASUREかMANAGEへ進み、これを繰り返す",
+    "(Voluntary) Put GOVERN in place, start with MAP, move to MEASURE or MANAGE, and iterate"
    ],
    [
-    "（参考）テキサス州HB 149が、NIST生成AIプロファイルへの準拠を免責の一場面に挙げる",
+    "（任意）生成AIでは、AI 600-1の対応案から、自社の役割（開発か導入か）に合うものを選ぶ",
+    "(Voluntary) For generative AI, pick the AI 600-1 actions that fit your role as developer or deployer"
+   ],
+   [
+    "（参考）テキサス州HB 149が、NIST生成AIプロファイルへの実質的な準拠を、免責の一場面に挙げる",
     "(Reference) Texas HB 149 cites substantial compliance with the NIST Generative AI Profile in a no-liability case"
    ]
   ],
   "penalty": [
-   "NISTの枠組みは任意利用を意図したもので、本文に罰則・制裁の規定は見当たらない。",
-   "The NIST framework is intended for voluntary use; no penalty or sanction provision appears in the text."
+   "任意の枠組みで、1.0・AI 600-1・SI RMF 2.0の草案の本文に、罰則や制裁の規定は見当たらない。",
+   "The framework is voluntary; no penalty or sanction provision appears in the text of 1.0, AI 600-1 or the draft SI RMF 2.0."
   ],
   "jp": [
-   "日本企業に法的義務はないが、米国のAIガバナンス文書で参照されることが多い基準。テキサス州法（HB 149）は、NISTの生成AIプロファイル等への実質的準拠に基づく内部レビューによる違反発見を、責任を問われない場合の一つに挙げる。NISTのAI RMFページには日本語訳へのリンクがある。改定が進行中のため、参照時は最新版を確認する。",
-   "No legal duty for Japanese companies, but a common reference in US AI governance documents. The Texas statute (HB 149) lists discovery of a violation through an internal review process based on substantial compliance with the NIST Generative AI Profile or similar frameworks as one case where a defendant is not liable. NIST's AI RMF page links to a Japanese translation. As a revision is under way, check for the latest version when citing."
+   "日本企業に法的義務はない。社内規程で引くなら、確定している1.0とAI 600-1を基準にし、SI RMF 2.0は草案と明記するとよい（判断）。NISTは、1.0を使っている組織は活動を大きく変えなくてよいと説明している。テキサス州法（HB 149）は、生成AIプロファイル等への実質的な準拠に基づく内部レビューで違反を見つけた場合を、責任を問われない場合の一つに挙げる。1.0には日本語訳がある。NISTは大統領令14434に従い、今の案内や新しい草案ではAIをSIと書くので、両方の語で探す。",
+   "No legal duty for Japanese companies. If you cite it in internal rules, it is safer to rely on the final 1.0 and AI 600-1 and label SI RMF 2.0 as a draft (our judgement). NIST says organizations already using 1.0 will not need to change their activities significantly. The Texas statute (HB 149) lists discovery of a violation through an internal review process based on substantial compliance with the Generative AI Profile or similar frameworks as one case where a defendant is not liable. A Japanese translation of 1.0 is available. Under Executive Order 14434 NIST writes SI for AI in its current notices and new drafts, so search for both terms."
   ],
   "src": [
    {
-    "name": "NIST: AI Risk Management Framework（公式ページ）",
+    "name": "NIST AI 100-1: AI RMF 1.0（本文PDF）",
+    "kind": "一次",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "quote": [
+     "The Framework is intended to be voluntary, rights-preserving, non-sector-specific, and use-case agnostic, providing flexibility to organizations of all sizes and in all sectors and throughout society to implement the approaches in the Framework.",
+     "GOVERN is a cross-cutting function that is infused throughout AI risk management and enables the other functions of the process.",
+     "provides a structure by which AI risk management functions can align with organizational principles, policies, and strategic priorities;",
+     "cultivates and implements a culture of risk management within organizations designing, developing, deploying, evaluating, or acquiring AI systems;",
+     "Accountability structures are in place so that the appropriate teams and individuals are empowered, responsible, and trained for mapping, measuring, and managing AI risks.",
+     "The MAP function establishes the context to frame risks related to an AI system.",
+     "The MEASURE function employs quantitative, qualitative, or mixed-method tools, techniques, and methodologies to analyze, assess, benchmark, and monitor AI risk and related impacts.",
+     "The MANAGE function entails allocating risk resources to mapped and measured risks on a regular basis and as defined by the GOVERN function. Risk treatment comprises plans to respond to, recover from, and communicate about incidents or events.",
+     "After completing the MANAGE function, plans for prioritizing risk and regular monitoring and improvement will be in place.",
+     "Characteristics of trustworthy AI systems include: valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias",
+     "3.7 Fair – with Harmful Bias Managed",
+     "Some organizations may choose to select from among the categories and subcategories; others may choose and have the capacity to apply all categories and subcategories.",
+     "After instituting the outcomes in GOVERN, most users of the AI RMF would start with the MAP function and continue to MEASURE or MANAGE. However users integrate the functions, the process should be iterative,",
+     "the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems"
+    ]
+   },
+   {
+    "name": "NIST AI 600-1: 生成AIプロファイル（本文PDF）",
+    "kind": "一次",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "quote": [
+     "This document is a cross-sectoral profile of and companion resource for the AI Risk Management Framework (AI RMF 1.0) for Generative AI",
+     "This document defines risks that are novel to or exacerbated by the use of GAI. After introducing and describing these risks, the document provides a set of suggested actions to help organizations govern, map, measure, and manage these risks.",
+     "2. Confabulation: The production of confidently stated but erroneous or false content",
+     "4. Data Privacy: Impacts due to leakage and unauthorized use, disclosure, or de-anonymization of",
+     "12. Value Chain and Component Integration: Non-transparent or untraceable integration of upstream third-party components",
+     "suggested actions relevant to GAI developers may not be relevant to GAI deployers. The applicability of suggested actions to relevant AI actors should be determined based on organizational considerations and their unique uses of GAI systems."
+    ]
+   },
+   {
+    "name": "NIST SP 2400-101（最初の公開草案）: SI RMF 2.0（本文PDF）",
+    "kind": "一次",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+    "quote": [
+     "SI Risk Management Framework 2.0: Initial Public Draft December 9, 2026",
+     "The Framework 2.0 is intended to be a voluntary and flexible resource for organizations to manage risks in the design, development, use, and evaluation of SI products, services, and systems.",
+     "2.0 IPD” to SIframework@nist.gov by February 8, 2027.",
+     "3.7. Fair",
+     "3.8. Accurate with Systematic Error Managed",
+     "to better manage risks, agentic SI systems may be designed with clear scope constraints, traceable logging, and comprehensive permission controls (e.g., identity management, least-privilege design) to prevent unauthorized decision-making and enhance resistance to adversarial use."
+    ]
+   },
+   {
+    "name": "NIST: SI RMF 2.0の草案の発表（2026-12-09）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "quote": [
+     "NIST has released a draft of its Super Intelligence Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+     "As in the 1.0 version, the core concept of SI trustworthiness is addressed through four core organizational functions and 72 subcategories. The new draft is backward-compatible with Version 1.0, so that those already using the RMF will not need to make significant changes to their activities.",
+     "*In accordance with the Sept. 29, 2026, Executive Order 14434: Inaugurating the Era of Super Intelligence, NIST has updated its communications to use the term “super intelligence” in place of “artificial intelligence.”"
+    ]
+   },
+   {
+    "name": "NIST: SI RMF 2.0の説明会の資料（2026-12-15）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/document/2026-12-15-si-rmf-20-webinar-slides",
+    "quote": [
+     "7 → 8 trustworthiness characteristics"
+    ]
+   },
+   {
+    "name": "NIST: SI Risk Management Framework（公式ページ。旧AI RMFのページ）",
     "kind": "一次",
     "url": "https://www.nist.gov/itl/ai-risk-management-framework",
     "quote": [
-     "The NIST AI Risk Management Framework (AI RMF) is intended for voluntary use",
-     "Released on January 26, 2023, the Framework was developed through a consensus-driven",
-     "On July 26, 2024, NIST released NIST-AI-600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile.",
-     "The AI RMF 1.0 is being revised as part of the White House AI Action Plan.",
-     "On April 7, 2026, NIST released a concept note for an AI RMF Profile on Trustworthy AI in Critical Infrastructure.",
-     "NIST AI Risk Management Framework (Japanese)"
+     "NIST plans to revise several of those resources once a final version of the SI RMF is released.",
+     "NIST AI Risk Management Framework 1.0 (Japanese)",
+     "NIST Risk Management Framework Aims to Improve Trustworthiness of Artificial Intelligence January 26, 2023",
+     "A concept note for a Framework Profile on Trustworthy SI in Critical Infrastructure describes a potential guide for critical infrastructure operators"
     ]
    },
    {
-    "name": "NIST: 2023年1月26日の公表ニュース（4機能の説明）",
-    "kind": "一次",
-    "url": "https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial",
-    "quote": [
-     "The second part, the core of the framework, describes four specific functions — govern, map, measure and manage — to help organizations address the risks of AI systems in practice. These functions can be applied in context-specific use cases and at any stages of the AI life cycle."
-    ]
-   },
-   {
-    "name": "NIST: AI 600-1 生成AIプロファイル（刊行物ページ）",
+    "name": "NIST: AI 600-1（刊行物ページ。公表日）",
     "kind": "一次",
     "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
     "quote": [
-     "This document is a cross-sectoral profile of and companion resource for the AI Risk Management Framework (AI RMF 1.0) for Generative AI"
+     "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile Published July 26, 2024",
+     "The AI RMF was released in January 2023, and is intended for voluntary use"
+    ]
+   },
+   {
+    "name": "NIST: 重要インフラ向けプロファイルのコンセプトノート（2026-04-07）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/document/concept-note-artificial-intelligence-risk-management-framework-trustworthy-ai-critical",
+    "quote": [
+     "2026-04-07 Concept Note: Artificial Intelligence Risk Management Framework: Trustworthy AI in Critical Infrastructure Profile",
+     "This profile will guide CI operators towards specific risk management practices to consider when engaging AI-enabled capabilities."
     ]
    },
    {
@@ -2500,7 +2595,8 @@
     ]
    }
   ],
-  "note": "NIST AI 100-1／600-1 のPDF本体（nvlpubs.nist.gov）は取得できなかったため、公式ページと刊行物ページの記載に基づく。govern・map・measure・manageの各機能の詳細や、600-1が挙げるリスク区分は本文を読んでいないため記載していない。重要インフラ向けプロファイルの内容も未確認（コンセプトノートの存在のみ）。"
+  "note": "SI RMF 2.0の草案で変わった点は、NISTの説明と、1.0・草案の本文の見比べによる（図の中の文字は対象外）。NISTによる新旧対照表は見つかっていない。AI 600-1を2.0に合わせて改めるかどうかと時期、重要インフラ向けプロファイルの草案本体が出たかどうかは確認できていない。",
+  "asof": "2026-12-24"
  },
  {
   "id": "us-nist-agent-security",
@@ -2515,8 +2611,8 @@
    "NIST AI Drafts"
   ],
   "status": [
-   "確認できたのは草案・予備草案・情報募集で、確定版は確認できていない。SP 800-53の統制オーバーレイ（IR 8605系）は、2026年12月11日に最初の2巻（手法と予測型AI向け）の草案が意見募集に入った。生成型・エージェント型の巻は今後。Cyber AI Profile（IR 8596）は2025年12月の予備草案",
-   "Only drafts, a preliminary draft and a request for information were found; no final version was confirmed. For the SP 800-53 control overlays (IR 8605 series), the first two volumes (methodology and predictive AI) were released as drafts for comment on 11 December 2026; generative and agentic volumes are still to come. The Cyber AI Profile (IR 8596) is a December 2025 preliminary draft."
+   "ここに挙げるセキュリティの指針は、どれも草案の段階。NISTの安全対策の一覧SP 800-53をAI向けに調整した「統制オーバーレイ」（IR 8605系）は、2026年12月11日に最初の2巻（8605と8605A）の草案が出て、2027年2月12日まで意見を募集中。エージェント向けの8605Dは計画だけで、NISTは続きの巻を2027年に出す予定とする。全巻がそろうまで草案のまま。Cyber AI Profile（IR 8596）は2025年12月の予備草案が今の版。エージェントの安全の情報募集は、2026年5月に結果の報告書（AI 800-5）が出た。",
+   "The security guidance listed here is all still in draft. For the control overlays (IR 8605 series), which tailor NIST's SP 800-53 control catalog to AI, drafts of the first two volumes (8605 and 8605A) were released on 11 December 2026, with comments open until 12 February 2027. The agentic volume (8605D) is only planned; NIST plans to release further volumes in 2027 and says the series stays in draft until all volumes are done. The Cyber AI Profile (IR 8596) is still the December 2025 preliminary draft. A report on the responses to the AI agent security RFI (AI 800-5) was published in May 2026."
   ],
   "dates": [
    {
@@ -2534,10 +2630,31 @@
     ]
    },
    {
+    "d": "2026-02-05",
+    "ev": [
+     "エージェントの身元と認可のコンセプトペーパーを公表（4月2日締切）",
+     "Concept paper on agent identity and authorization released (closed 2 April)"
+    ]
+   },
+   {
     "d": "2026-02-17",
     "ev": [
-     "AIエージェント標準イニシアチブを開始（二次情報）",
-     "AI Agent Standards Initiative launched (secondary source)"
+     "AIエージェント標準イニシアチブの開始を発表",
+     "AI Agent Standards Initiative announced"
+    ]
+   },
+   {
+    "d": "2026-05-18",
+    "ev": [
+     "情報募集への回答をまとめた報告書（NIST AI 800-5）を公表",
+     "Report on the RFI responses (NIST AI 800-5) published"
+    ]
+   },
+   {
+    "d": "2026-09-29",
+    "ev": [
+     "身元と認可のコンセプトペーパーに寄せられた意見の要約を公表",
+     "Summary of comments on the identity concept paper released"
     ]
    },
    {
@@ -2550,64 +2667,142 @@
   ],
   "what": [
    [
-    "草案：IR 8605（オーバーレイの作り方）とIR 8605A（予測型AI向けの統制案）",
-    "Drafts: IR 8605 (how overlays are built) and IR 8605A (proposed controls for predictive AI)"
+    "草案：IR 8605は、SP 800-53の統制をAI向けに調整する5段階の手順。8605Aは予測型AIの統制案",
+    "Drafts: IR 8605 sets a five-phase way to tailor SP 800-53 controls to AI; 8605A proposes controls for predictive AI"
+   ],
+   [
+    "計画中の巻：8605B（生成型）、8605C（安全な開発）、8605D（単独・複数のエージェント）",
+    "Planned volumes: 8605B (generative), 8605C (secure development), 8605D (single and multi-agent)"
+   ],
+   [
+    "8605の草案の指摘：エージェントは自律して動くので、攻撃の影響が誤答にとどまらず、実務の操作に及びうる",
+    "The 8605 draft warns that, because agents act autonomously, attacks can reach real operations, not just wrong outputs"
    ],
    [
     "予備草案：Cyber AI Profile。AIを守る、AIで守る、AIによる攻撃を阻むの3分野",
     "Preliminary draft: Cyber AI Profile, covering Secure, Defend and Thwart"
    ],
    [
-    "情報募集：CAISIがAIエージェントの安全な開発・導入の知見を募った",
-    "RFI: CAISI sought practices for securely developing and deploying AI agents"
+    "AIエージェント標準イニシアチブ：業界主導の標準、公開のプロトコル、安全と身元の研究の3本柱",
+    "AI Agent Standards Initiative: industry-led standards, open protocols, and research on agent security and identity"
    ],
    [
-    "今後：生成型・エージェント型の巻と、AI向けの安全なソフト開発の統制を作るとする",
-    "Planned: volumes on generative and agentic AI, and controls for secure AI software development"
+    "身元と認可：既存の身元管理の標準をエージェントに当てはめる実証の計画。最初の題材はソフト開発の予定",
+    "Identity and authorization: a planned project to apply existing identity standards to agents; software development will be the first use case"
    ]
   ],
   "who": [
-   "AIを採り入れる組織が参考にする文書（草案）。情報募集は、エージェントの開発者・導入者とセキュリティ研究者に意見を求めた。取得した案内と官報に、民間への義務づけや域外適用の記載は見当たらない",
-   "Draft reference documents for organisations adopting AI. The RFI sought input from agent developers, deployers and computer security researchers. The bulletins and notice obtained mention no private-sector mandate or extraterritorial reach."
+   "IR 8605の草案は、AIシステムの設計・導入・保護・統治を担う官民の組織と個人を読者とする。標準イニシアチブと身元の実証の計画は、エージェントを作る・使う組織に関わる。読んだ文書に、民間への義務づけや域外適用の記載は見当たらない。",
+   "The IR 8605 draft addresses public- and private-sector organizations and individuals who design, deploy, secure and govern AI systems. The standards initiative and the planned identity project concern those who build or use agents. The documents read mention no private-sector mandate or extraterritorial reach."
   ],
   "duty": [
+   [
+    "義務はない。NISTは、統制オーバーレイの利用は必須ではなく、準拠の確認リストでもないとする",
+    "No duty: NIST says use of the overlays is not required and they are not compliance checklists"
+   ],
    [
     "（任意）IR 8605と8605Aの草案に、2027年2月12日まで意見を出せる",
     "(Voluntary) Comments on the IR 8605 and 8605A drafts are open until 12 February 2027"
    ],
    [
-    "（任意）予測型AIの統制の点検で、IR 8605Aを草案と断って参考にする",
-    "(Voluntary) Use IR 8605A, labelled as a draft, when reviewing controls for predictive AI"
+    "（任意）予測型AIの統制の点検で、8605Aを草案と断って参考にし、自社に合わせて調整する",
+    "(Voluntary) Use 8605A, labelled as a draft, when reviewing predictive AI controls, and tailor it to your organization"
    ]
   ],
   "penalty": [
-   "取得した案内と官報に罰則の記載は見当たらない",
-   "No penalty appears in the bulletins or notice obtained."
+   "草案（IR 8605・8605A）の本文に、罰則や制裁の規定は見当たらない。",
+   "No penalty or sanction provision appears in the text of the drafts (IR 8605 and 8605A)."
   ],
   "jp": [
-   "AIエージェントは2026年1月の情報募集の対象。統制オーバーレイのエージェント向けの巻はこれからで、草案は確認できていない。日本企業に義務を課すものではない。草案なので、確定した基準として社内規定に引用しない。米国の政府や顧客と取引がある場合は更新を追う。NISTは2026年9月の大統領令に沿ってAIの表記をSI（super intelligence）に改めつつあるため、両方の語で探す",
-   "AI agents are the subject of the January 2026 RFI. The agentic overlay volume is still to come and no draft has been confirmed. It creates no duty for Japanese firms. As these are drafts, do not cite them in internal rules as settled standards. Watch updates if you deal with US government or US customers. Following a September 2026 executive order, NIST is changing 'AI' to 'SI' (super intelligence), so search for both."
+   "日本企業に義務を課すものではない。草案なので、確定した基準として社内規程に引用しない方がよい（判断）。エージェント向けの巻（8605D）はまだ計画だけ。先に備えるなら、8605の草案が挙げる間接プロンプト注入、ツールの改ざん、業務の流れの乗っ取りを自社の点検項目に入れる（判断）。米国の政府や顧客と取引があれば更新を追う。NISTは2026年9月の大統領令に沿って新しい文書でAIをSI（super intelligence）と書き、COSAiSをCOSISに改名した（以前の文書はそのまま）。CAISIも今のページではCAISSIと名乗るので、新旧の名で探す。",
+   "It creates no duty for Japanese firms. As these are drafts, it is safer not to cite them in internal rules as settled standards (our judgement). The agentic volume (8605D) is only planned; to prepare early, add the threats named in the 8605 draft (indirect prompt injection, tool manipulation, workflow hijacking) to your own checks (our judgement). Watch updates if you deal with the US government or US customers. Following a September 2026 executive order NIST writes SI (super intelligence) for AI in new documents and renamed COSAiS to COSIS; earlier documents are unchanged. CAISI's page now uses the name CAISSI, so search for both old and new names."
   ],
   "src": [
    {
-    "name": "NIST bulletin: Control Overlays for SI Systems（2026-12-11）",
+    "name": "NIST IR 8605（最初の公開草案）: 統制オーバーレイの概要と方法（本文PDF）",
     "kind": "一次",
-    "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/435de5d",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605.ipd.pdf",
     "quote": [
-     "NIST has released the first two volumes in the NIST Interagency Report (IR) 8605 series, Control Overlays for SI Systems (COSIS), for public comment:",
-     "NIST will continue to develop additional volumes in this series to address the security of generative and agentic SI systems, as well as controls for secure software development for SI.",
-     "12/11/2026 09:34 AM EST",
-     "The public comment period for both publications is open through February 12, 2027.",
-     "NIST is working to update its communications to incorporate the term “super intelligence” as directed."
+     "Public Comment Period December 11, 2026 – February 12, 2027",
+     "The series will remain in draft until all planned volumes (IR 8605A through D) are completed.",
+     "This volume proposes a five-phase overlay development methodology that includes scope definition, a notional risk assessment, a risk-to-control mapping, control tailoring, and continuous maintenance. IR 8605A through D leverage this methodology to propose a starting set of SP 800-53 controls to manage the unique cybersecurity and privacy risks associated with that type of SI system.",
+     "IR 8605B, Controls for Securing Generative SI Systems (planned)",
+     "IR 8605C, Controls for Developing Secure SI Systems (planned)",
+     "IR 8605D, Controls for Securing Agentic SI Systems (planned)",
+     "IR 8605D, Controls for Securing Agentic SI Systems: Single Agent and Multi-Agent",
+     "which make them vulnerable to indirect prompt injection, skill poisoning/tool manipulation, and workflow hijacking. Because agentic SI systems can take autonomous actions (e.g., generating code and posting it to repositories, sending messages, modifying data, executing transactions), the consequences of adversarial manipulation may extend beyond incorrect outputs to real-world operational impacts.",
+     "This publication series serves individuals and organizations across the public and private sectors who are responsible for designing, deploying, securing, and governing super intelligence systems and technologies",
+     "Control overlays are not intended to serve as compliance checklists.",
+     "Those controls should be further tailored by each implementing organization."
     ]
    },
    {
-    "name": "NIST bulletin: Cyber AI Profile Preliminary Draft（2025-12-16）",
+    "name": "NIST IR 8605A（最初の公開草案）: 予測型AIの統制（本文PDF）",
     "kind": "一次",
-    "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/40020c7",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605a.ipd.pdf",
     "quote": [
-     "National Institute of Standards and Technology (NIST) sent this bulletin at 12/16/2025 02:26 PM EST\nView As Web Page\nNational Cybersecurity Center of Excellence \nCheck out NIST’s Cyber AI Profile Preliminary Draft",
-     "Securing AI System Components (Secure)\nConducting AI-Enabled Cyber Defense (Defend)\nThwarting AI-enabled Cyber Attacks (Thwart)"
+     "This volume applies the five-phase overlay development methodology to establish a specialized set of SP 800-53 security and privacy controls that are tailored specifically for predictive SI systems."
+    ]
+   },
+   {
+    "name": "NIST: 統制オーバーレイの案内（COSIS、旧COSAiS）",
+    "kind": "一次",
+    "url": "https://csrc.nist.gov/projects/cosis",
+    "quote": [
+     "December 11, 2026: NIST releases drafts of NISTIR 8605, Control Overlays for Securing SI Systems: Methodology and Overview and NISTIR 8605A, Control Overlays for Securing SI Systems: Securing Predictive SI Systems for public comment. The public comment period is open through February 12, 2027.",
+     "NIST plans to release additional volumes in this series in 2027 to address securing generative and agentic systems, as well as controls for secure software development for SI.",
+     "SP 800-53 Control Overlays for Securing AI Systems (COSAiS) has been renamed to SP 800-53 Control Overlays for Super Intelligence Systems (COSIS) per the September 29, 2026, Executive Order on Inaugurating the Era of Super Intelligence.",
+     "Previously issued documents and publications have not been altered."
+    ]
+   },
+   {
+    "name": "NIST: 統制オーバーレイのFAQ（利用は必須ではない）",
+    "kind": "一次",
+    "url": "https://csrc.nist.gov/Projects/cosis/faqs",
+    "quote": [
+     "Organizations are not required to use the provided overlays.",
+     "Controls can be selected from the SP 800-53 control catalog, modified to address unique risks or applications, and supplemented to provide application-specific guidance for implementers."
+    ]
+   },
+   {
+    "name": "NIST IR 8596（予備草案）: Cyber AI Profile",
+    "kind": "一次",
+    "url": "https://csrc.nist.gov/pubs/ir/8596/iprd",
+    "quote": [
+     "NIST IR 8596 (Initial Preliminary Draft)",
+     "Date Published: December 16, 2025 Comments Due: January 30, 2026 (public comment period is CLOSED)",
+     "Securing AI System Components (Secure) Conducting AI-Enabled Cyber Defense (Defend) Thwarting AI-enabled Cyber Attacks (Thwart)",
+     "Comments received will inform the initial public draft."
+    ]
+   },
+   {
+    "name": "NIST: AIエージェント標準イニシアチブの発表（2026-02-17）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+    "quote": [
+     "February 17, 2026",
+     "Today, the Center for AI Standards and Innovation (CAISI) at NIST announced the launch of the AI Agent Standards Initiative.",
+     "Facilitating industry-led development of agent standards and U.S. leadership in international standards bodies. Fostering community-led open source protocol development and maintenance for agents. Advancing research in areas of AI agent security and identity to enable new use cases and to promote trusted adoption across sectors of the economy."
+    ]
+   },
+   {
+    "name": "NIST NCCoE: エージェントの身元と認可のコンセプトペーパー（案内）",
+    "kind": "一次",
+    "url": "https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd",
+    "quote": [
+     "Date Published: February 5, 2026 Comments Due: April 2, 2026 (public comment period is CLOSED)",
+     "interested in launching a project to demonstrate how identity standards and best practices can be applied to software agents, with a focus on agentic AI applications."
+    ]
+   },
+   {
+    "name": "NIST: コンセプトペーパーへの意見の要約（2026-09-29）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/news-events/news/2026/09/comments-software-and-agentic-ai-identity-concept-paper",
+    "quote": [
+     "September 29, 2026",
+     "has released a summary of comments received on the Software and Agentic Artificial Intelligence (AI) Identity and Authorization concept paper.",
+     "This DevSecOps environment will provide the first implementation use case for the project, with additional use cases to be determined/scoped in the future.",
+     "the NCCoE’s Secure Software Development (DevSecOps) project will provide the first implementation use case for this project to demonstrate how AI agents can be identified, authenticated, and authorized within the software development lifecycle."
     ]
    },
    {
@@ -2621,16 +2816,24 @@
     ]
    },
    {
-    "name": "National Law Review, NIST's AI Agent Standards Initiative（2026-02-26）",
-    "kind": "二次",
-    "url": "https://natlawreview.com/article/nists-ai-agent-standards-initiative-why-autonomous-ai-just-became-washingtons",
+    "name": "NIST AI 800-5: 情報募集への回答のまとめ（刊行物ページ・要旨）",
+    "kind": "一次",
+    "url": "https://www.nist.gov/publications/summary-analysis-responses-request-information-regarding-security-considerations-ai",
     "quote": [
-     "On February 17, the National Institute of Standards and Technology (NIST) quietly launched the AI Agent Standards Initiative",
-     "Thursday, February 26, 2026"
+     "Summary Analysis of Responses to the Request for Information Regarding Security Considerations for AI Agents Published May 18, 2026",
+     "This report provides an overview of the responses to a Request for Information (RFI) issued by the U.S. Center for AI Standards and Innovation (CAISI) on the state of artificial intelligence (AI) agent security."
+    ]
+   },
+   {
+    "name": "NIST: CAISSI（旧称CAISI）の公式ページ",
+    "kind": "一次",
+    "url": "https://www.nist.gov/caissi",
+    "quote": [
+     "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
     ]
    }
   ],
-  "note": "NISTのサイトは取得できず、草案の本文は読んでいない。NISTの配信メールと連邦官報で確かめた。12月11日は配信日。IR 8605と8605Aには、2026年初めに検討用の草案があったとする二次情報がある。Cyber AI Profileは2026年4〜5月の作業会合でエージェント型AIも扱う予定とされたが、次の草案の公表は未確認。エージェントのIDと認可のコンセプトペーパー（二次情報）のその後も未確認。AI RMFは別項目。",
+  "note": "Cyber AI Profileの次の草案（最初の公開草案）は、2026年12月24日時点のcsrcのページに見当たらず、公表の時期も確認できていない。AI 800-5は刊行物ページの要旨だけを読み、本文は未取得。身元と認可のコンセプトペーパーの本文（NCCoEのサイト）も開けず、csrcとNISTの案内で確かめた。続きの巻（8605B〜D）が2027年の何月に出るかは書かれていない。身元と認可の実証が始まったかどうかも確認できていない。AI RMFは別項目。",
   "asof": "2026-12-24"
  },
  {
@@ -3800,105 +4003,231 @@
    "ETSI EN 304 223"
   ],
   "status": [
-   "欧州規格（EN）。規格の原文は取得できておらず、内容は二次情報と英NCSCの紹介による。2025年12月に公表されたとする二次情報がある。版番号と正確な公表日は未確認",
-   "A European Standard (EN). The standard itself was not retrieved; this entry relies on secondary sources and UK NCSC posts. A secondary source says it was released in December 2025; version number and exact date are not verified."
+   "任意で使う欧州規格（EN）。最新の版はV2.1.1で、2025年12月8日に採択、12日に公表された。EUの整合規格（合わせればEU法に適合と推定される規格）かを示す欄は、ETSIの作業一覧で「No」。適合の確かめ方を定めた仕様TS 104 216は2026年11月24日に公表された。手引きTR 104 128は、前身のTS 104 223に合わせた2025年5月の初版が公表版で、改訂版はまだ草案。",
+   "A European Standard (EN) for voluntary use. The latest version, V2.1.1, was adopted on 8 December 2025 and published on 12 December. ETSI's work programme shows \"No\" in the field for Harmonised Standard (one that gives a presumption of conformity with EU law). TS 104 216, which specifies how to assess conformance, was published on 24 November 2026. For the guide TR 104 128, the published version is the first edition of May 2025, written for the predecessor TS 104 223; a revision is still a draft."
   ],
   "dates": [
    {
-    "d": "2025-05-22",
+    "d": "2025-04",
     "ev": [
-     "前身の技術仕様の公表をNCSCが紹介",
-     "NCSC announced the predecessor technical specification"
+     "前身の技術仕様TS 104 223を公表",
+     "Predecessor specification TS 104 223 published"
     ]
    },
    {
-    "d": "2025-12",
+    "d": "2025-12-08",
     "ev": [
-     "EN 304 223を公表（二次情報）",
-     "EN 304 223 released (secondary source)"
+     "EN 304 223を採択",
+     "EN 304 223 adopted"
+    ]
+   },
+   {
+    "d": "2025-12-12",
+    "ev": [
+     "V2.1.1を公表",
+     "V2.1.1 published"
+    ]
+   },
+   {
+    "d": "2026-01-14",
+    "ev": [
+     "ETSIが公式に発表",
+     "Announced by ETSI"
+    ]
+   },
+   {
+    "d": "2026-09-30",
+    "ev": [
+     "各国が国の規格として公表・承認する期限",
+     "Deadline for national publication or endorsement"
+    ]
+   },
+   {
+    "d": "2026-11-24",
+    "ev": [
+     "適合の確かめ方を定めた仕様TS 104 216を公表",
+     "TS 104 216, on assessing conformance, published"
     ]
    }
   ],
   "what": [
    [
-    "13の原則と要件を、ライフサイクルの5段階に分けて定める（二次）",
-    "Defines 13 principles and requirements across five lifecycle phases (secondary)"
+    "AIを攻撃から守る基本の要件を、13の原則と5段階（設計・開発・導入・保守・廃棄）で定める",
+    "Sets baseline requirements to protect AI from attack: 13 principles across five phases (design, development, deployment, maintenance, end of life)"
    ],
    [
-    "段階は、安全な設計・開発・導入・保守・廃棄（二次）",
-    "Phases: secure design, development, deployment, maintenance and end of life (secondary)"
+    "設計は原則1から4。脅威の周知、安全を考えた設計、脅威の評価とリスク管理、人の責任",
+    "Design, principles 1 to 4: threat awareness, design for security, threat evaluation and risk management, human responsibility"
    ],
    [
-    "深層ニューラルネットワークを使うAIシステムが範囲。生成AIを含む（二次）",
-    "Scope: AI systems that rely on deep neural networks, including generative AI (secondary)"
+    "開発は原則5から9。資産の把握と保護、基盤、供給網、データ・モデル・指示文の記録、試験と評価",
+    "Development, 5 to 9: assets, infrastructure, supply chain, documentation of data, models and prompts, testing and evaluation"
    ],
    [
-    "前身の技術仕様TS 104 223と、手引きTR 104 128を土台にする（二次）",
-    "Builds on the earlier specification TS 104 223 and guidance document TR 104 128 (secondary)"
+    "導入は原則10（利用者への説明）、保守は11と12（更新、挙動の監視）、廃棄は13（データとモデルの処分）",
+    "Deployment, 10: communication with end-users. Maintenance, 11 and 12: updates, behaviour monitoring. End of life, 13: disposal of data and models"
+   ],
+   [
+    "要件は72。この規格に合わせると決めた場合に、必ず満たすのが49（shall）、推奨が23（should）",
+    "72 provisions: for those who choose to conform, 49 are mandatory (shall) and 23 are recommendations (should)"
+   ],
+   [
+    "範囲は深層ニューラルネットワークを組み込むAIで、生成AIを含む。導入しない研究専用のAIは想定しない",
+    "Scope: systems that incorporate deep neural networks, such as generative AI. Not designed for research-only AI that will not be deployed"
    ]
   ],
   "who": [
-   "AIの供給網の関係者。ベンダー、システムインテグレーター、運用者が共通の基準に使えるとされる（二次）。取得した記事に、義務づけや域外適用の記載は見当たらない",
-   "AI supply chain actors: vendors, system integrators and operators can use it as a shared baseline (secondary). The articles obtained mention no mandate or extraterritorial reach."
+   "AIの供給網に関わる企業や個人。主な担い手は、開発者（AIを作る・手を加える）、システム運用者（自社の基盤に組み込み、保守する）、データ管理者（データの権限と正しさを管理する）。1社が複数を兼ねうる。EUのAI法では、開発者は提供者に、運用者は導入者に当たりうる。運用者もシステムに変更を加えれば提供者になりうる、と書く。",
+   "Businesses and individuals in the AI supply chain. The main roles are Developers (create or adapt AI), System Operators (embed, deploy and maintain it in their infrastructure) and Data Custodians (control data permissions and integrity). One entity can hold several roles. The text says that under the EU AI Act Developers can be providers and System Operators can be deployers, or providers if they make changes to the system."
   ],
   "duty": [
    [
-    "（任意）13原則を、調達や開発で確かめる共通の基準に使う",
-    "(Voluntary) Use the 13 principles as a shared baseline in procurement and development"
+    "法律の義務ではない。使うなら、まず自社が開発者・運用者・データ管理者のどれに当たるかを決める",
+    "Not a legal duty. If you use it, first decide which roles you hold: Developer, System Operator or Data Custodian"
    ],
    [
-    "（任意）設計から廃棄まで、データ汚染や間接プロンプト注入への備えを確かめる（二次）",
-    "(Voluntary) From design to end of life, check defences against data poisoning and indirect prompt injection (secondary)"
+    "（規格の必須要件）ほかのシステムとつなぐAIの権限は、機能に要る分だけにし、リスクを評価する（5.1.2-6）",
+    "(\"Shall\" in the standard) Where AI interacts with other systems, grant only the permissions its function requires and risk assess them (5.1.2-6)"
+   ],
+   [
+    "（規格の必須要件）外部の提供者は事前に調べる。AIの事故対応と復旧の計画を作って試す（5.1.2-7、5.2.2-5）",
+    "(\"Shall\" in the standard) Carry out due diligence on external providers; create, test and maintain AI incident and recovery plans (5.1.2-7, 5.2.2-5)"
+   ],
+   [
+    "（規格の必須要件）運用者は、利用者のデータがどこでどう使われ、見られ、保管されるかを分かりやすく伝える（5.3.1-1）",
+    "(\"Shall\" in the standard) System Operators tell end-users in an accessible way where and how their data will be used, accessed and stored (5.3.1-1)"
    ]
   ],
   "penalty": [
-   "取得した記事に罰則の記載は見当たらない（規格の原文は未取得）",
-   "No penalty appears in the articles obtained (the standard itself was not retrieved)."
+   "規格の本文に、罰則や法律上の義務づけの規定は見当たらない。",
+   "No penalty or legal mandate was found in the text of the standard."
   ],
   "jp": [
-   "AIエージェントも対象に含まれると英NCSCが述べる。エージェントだけの規格ではない。EUのAI法の義務を満たす根拠になるかは未確認。取引先から求められたら、版を指定して原文を確かめる",
-   "The UK NCSC says it covers agentic systems too; it is not specific to agents. Whether it supports EU AI Act compliance is not verified. If a customer asks for it, confirm the version and check the original."
+   "規格の「必須」は、合わせると決めた場合の条件で、法律の義務ではない。今は整合規格ではないので、満たしてもEU法に適合したとは推定されない。ETSIは、AI法のサイバーセキュリティの規定の実装を助ける位置づけだと説明する。エージェントは本文に名指しがないが、手引きが権限の要件の説明で触れ、英NCSCは対象に含むと述べる。取引先に求められたらV2.1.1を指定し、適合の示し方はTS 104 216で確かめる。この仕様は認証の制度を定めていない。",
+   "\"Shall\" in the standard is a condition for those who choose to conform, not a legal duty. As it is not a harmonised standard at present, meeting it gives no presumption of conformity with EU law. ETSI says it is positioned to support the AI Act's cybersecurity provisions. The text does not name agents, but the guide discusses them under the permissions provision and the UK NCSC says they are included. If a customer asks for it, specify V2.1.1 and use TS 104 216 to see how conformance is shown; that document does not define a certification scheme."
   ],
   "src": [
    {
-    "name": "Help Net Security, A new European standard outlines security requirements for AI",
-    "kind": "二次",
-    "url": "https://www.helpnetsecurity.com/2026/01/19/etsi-european-standard-ai-security/",
-    "quote": [
-     "ETSI EN 304 223 defines 13 principles and requirements across five phases of the AI lifecycle:",
-     "The scope of the standard covers AI systems that rely on deep neural networks, including generative AI.",
-     "Vendors, system integrators, and operators can use the standard as a shared baseline for AI security practices."
-    ]
-   },
-   {
-    "name": "techUK, ETSI sets out new European standard to strengthen AI cyber security",
-    "kind": "二次",
-    "url": "https://www.techuk.org/resource/etsi-sets-out-new-european-standard-to-strengthen-ai-cyber-security.html",
-    "quote": [
-     "In December, the European Telecommunications Standard Institute (ETSI) released an updated standard titled “Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems”, formally designated EN 304 223.",
-     "It builds on ETSI’s earlier technical specification (TS 104 223) and guidance document (TR 104 128)",
-     "15 January 2026",
-     "EN 304 223 sets out minimum-security measures across the entire AI lifecycle, tackling high-risk threats such as data poisoning, model manipulation, indirect prompt injections"
-    ]
-   },
-   {
-    "name": "UK NCSC, New ETSI standard protects AI systems（TS段階、2025-05-22）",
+    "name": "ETSI EN 304 223 V2.1.1 (2025-12)（規格の本文）",
     "kind": "一次",
-    "url": "https://www.ncsc.gov.uk/blog-post/new-etsi-standard-protects-ai-systems-from-evolving-cyber-threats",
+    "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
     "quote": [
-     "The standard defines 13 core security principles grouped into 5 key stages within the AI system development life cycle.",
-     "Published\n 22 May 2025",
-     "A technical specification on ‘Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems’."
+     "Date of adoption of this EN: 8 December 2025",
+     "or endorsement of this EN (dop/e): 30 September 2026",
+     "V1.1.1 April 2025 Publication as ETSI TS 104 223",
+     "The present document separates principles and requirements into five phases. These are secure design, secure development, secure deployment, secure maintenance and secure end of life.",
+     "includes in its scope systems that incorporate deep neural networks, such as generative AI.",
+     "The present document is not designed for academics who are creating and testing AI systems only for research purposes (AI systems which are not going to be deployed).",
+     "A single entity can hold multiple stakeholder roles",
+     "Primarily applies to: System Operators, Developers, and Data Custodians",
+     "responsible for creating or adapting an AI model and/or system.",
+     "across any sector that has responsibility for embedding/deploying an AI model and system within their infrastructure and/or its ongoing maintenance.",
+     "individual that controls data permissions and the integrity of data that is used for any AI model or system to function.",
+     "Developers can be AI providers under the EU AI Act",
+     "System operators can be deployers under the EU AI Act [i.2] and can also be AI providers if they make changes to the system.",
+     "5.1 Secure Design 5.1.1 Principle 1: Raise awareness of AI security threats and risks",
+     "Principle 2: Design the AI system for security as well as functionality and performance",
+     "Principle 3: Evaluate the threats and manage the risks to the AI system",
+     "Principle 4: Enable human responsibility for AI systems",
+     "5.2 Secure Development 5.2.1 Principle 5: Identify, track and protect the assets",
+     "Principle 6: Secure the infrastructure",
+     "Principle 7: Secure the supply chain",
+     "Principle 8: Document data, models and prompts",
+     "Principle 9: Conduct appropriate testing and evaluation",
+     "5.3 Secure Deployment 5.3.1 Principle 10: Communication and processes associated with End-users and Affected Entities",
+     "5.4 Secure Maintenance 5.4.1 Principle 11: Maintain regular security updates, patches and mitigations",
+     "Principle 12: Monitor the system's behaviour",
+     "5.5 Secure End of Life 5.5.1 Principle 13: Ensure proper data and model disposal",
+     "Where the AI system will be interacting with other systems or data sources, (be they internal or external), Developers and System Operators shall ensure that the permissions granted to the AI system on other systems are only provided as required for functionality and are risk assessed.",
+     "If a Developer or System Operator chooses to work with an external provider, they shall undertake a due diligence assessment",
+     "Developers and System Operators shall create, test and maintain an AI system incident management plan and an AI system recovery plan.",
+     "System Operators shall convey to End-users in an accessible way where and how their data will be used, accessed and stored"
+    ]
+   },
+   {
+    "name": "ETSI Work Programme, REN/SAI-0022（EN 304 223の作業項目）",
+    "kind": "一次",
+    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74952",
+    "quote": [
+     "Publication (2025-12-12) 2.1.1 2025-12-12",
+     "Harmonised Standard Scott Cadzow Kim Nordström No"
+    ]
+   },
+   {
+    "name": "ETSI, ETSI releases world-leading standard for securing AI（2026-01-14）",
+    "kind": "一次",
+    "url": "https://www.etsi.org/newsroom/press-releases/2627-etsi-releases-world-leading-standard-for-securing-ai/",
+    "quote": [
+     "Sophia Antipolis, France, 14 January 2026",
+     "ETSI EN 304 223 defines 13 principles and requirements across five phases"
+    ]
+   },
+   {
+    "name": "ETSI TS 104 216 V1.1.1 (2026-11)（適合性評価の仕様）",
+    "kind": "一次",
+    "url": "https://www.etsi.org/deliver/etsi_ts/104200_104299/104216/01.01.01_60/ts_104216v010101p.pdf",
+    "quote": [
+     "V1.1.1 November 2026 Publication",
+     "The present document specifies a conformance assessment methodology for AI systems",
+     "M The provision is a mandatory requirement R The provision is a recommendation",
+     "at least all mandatory provisions (see clause 4.5), are fulfilled.",
+     "A non-Harmonsied Standard does not confer a presumption of conformity under EU legislation.",
+     "Defining a certification or conformance declaration scheme is out of scope of the present document."
+    ]
+   },
+   {
+    "name": "ETSI Work Programme, DTS/SAI-0025（TS 104 216の作業項目）",
+    "kind": "一次",
+    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74988",
+    "quote": [
+     "Publication (2026-11-24) 1.1.1 2026-11-24"
+    ]
+   },
+   {
+    "name": "ETSI TR 104 128 V1.1.1 (2025-05)（実装の手引き）",
+    "kind": "一次",
+    "url": "https://www.etsi.org/deliver/etsi_tr/104100_104199/104128/01.01.01_60/tr_104128v010101p.pdf",
+    "quote": [
+     "V1.1.1 May 2025 Publication",
+     "meeting the cyber security provisions defined for AI models and systems in ETSI TS 104 223",
+     "There is huge potential and interest in \"agentic systems\", where an AI system can decide and conduct its own actions, typically through integrations with other systems."
+    ]
+   },
+   {
+    "name": "ETSI Work Programme, RTR/SAI-0023（TR 104 128の改訂の作業項目）",
+    "kind": "一次",
+    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78256",
+    "quote": [
+     "Stable draft (2026-11-13) 2.0.4 Draft"
+    ]
+   },
+   {
+    "name": "ETSI Enjoy Magazine, A world first: the ETSI global cybersecurity standard for AI（2026-05-15）",
+    "kind": "一次",
+    "url": "https://www.etsi.org/enjoy-magazine/articles/ai-cybersecurity-standard-etsi-en-304-223/",
+    "quote": [
+     "The standard is also positioned to support implementation of the cyber security provisions from the EU AI Act"
     ]
    },
    {
     "name": "UK NCSC, Thinking carefully before adopting agentic AI",
     "kind": "一次",
     "url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Thinking-carefully-before-adopting-agentic-AI.pdf",
-    "quote": "ETSI EN 304 223: Securing Artificial Intelligence (pdf)\noutlines baseline cyber security requirements for AI systems writ large, including agentic systems."
+    "quote": [
+     "ETSI EN 304 223: Securing Artificial Intelligence (pdf)\noutlines baseline cyber security requirements for AI systems writ large, including agentic systems."
+    ]
+   },
+   {
+    "name": "European Commission, Standardisation of the AI Act（規格の利用は任意、整合規格の意味）",
+    "kind": "一次",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-standardisation",
+    "quote": [
+     "The application of standards remains voluntary.",
+     "Companies that apply harmonised standards are presumed to be compliant with the legal requirements."
+    ]
    }
   ],
-  "note": "規格の原文とETSIの発表は未取得。版番号、条文の要件（shall）の中身、EUの整合規格かどうかは未確認。二次情報（2026年1月）は、適合性評価の仕様TS 104 216が作成中とする。英政府は、英国の行動規範（2025年1月31日公表）を前身のTS 104 223の基にすると述べていた。",
+  "note": "未確認：EUが今後この規格をAI法の整合規格として扱うか。各国が期限（2026年9月30日）までに国の規格として採り入れたか。手引きTR 104 128の改訂版の中身（草案は未公開）。72・49・23は、規格の本文とTS 104 216の表A.3-1を当方で数えた値で、原文に合計の記載はない。",
   "asof": "2026-12-24"
  },
  {

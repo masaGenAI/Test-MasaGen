@@ -226,8 +226,8 @@
      "Notion judges the data in the first notice to be test data; customer chats surface later"
     ],
     "stop": [
-     "漏れたあとなので止められない。第一報で終わりとせず、顧客のデータもある前提で調べ始める。",
-     "Too late to stop. Do not close the case on the first notice; investigate as if customer data were included."
+     "不正アクセスのあとなので止められない。第一報で終わりとせず、顧客のデータもある前提で調べ始める。",
+     "Too late to stop: the access has already happened. Do not close the case on the first notice; investigate as if customer data were included."
     ],
     "p": "P1",
     "can": false
@@ -238,8 +238,8 @@
      "Notified companies in Japan review the chats and disclose"
     ],
     "stop": [
-     "流出は止められないが、被害は減らせる。会話に貼った鍵を作り直し、相手先に早く知らせる。",
-     "The leak cannot be undone, but harm can be reduced. Reissue keys pasted into chats and tell partners early."
+     "ここからは止められないが、被害は減らせる。漏れたものとして、会話に貼った鍵を作り直し、相手先に早く知らせる。",
+     "It cannot be stopped at this stage, but harm can be reduced. Treat the data as leaked: reissue keys pasted into chats and tell partners early."
     ],
     "p": "P4",
     "can": false

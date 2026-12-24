@@ -645,7 +645,7 @@
    "name": "Notion AI（Agent・Custom Agents）",
    "genre": "文章（ライティング・リサーチ）",
    "date": "初出 2023（Notion AI。月日は未確認）。Agent は 2025-09-18（Notion 3.0）",
-   "latest": "Notion 3.8（2026-10-13、agent の文脈）と 2026-10-19『Agents, rebuilt to do more for less』（題名のみ確認、中身は未確認）",
+   "latest": "2026-12-16 の Custom Blocks（ベータ。Notion のデータで動く部品や画面を、エージェントに作らせる）。番号つきの版は Notion 3.8（2026-10-13）が最新",
    "check": "search",
    "what": "Notion のワークスペース内で文書作成・要約・データベース操作を行う AI。3.0 で自律して動く Agent、3.3 で定期・トリガーで動く Custom Agents が加わった。",
    "can": [
@@ -658,21 +658,21 @@
     "Custom Agents は Business・Enterprise 向けの公開ベータで始まり、2026-05-04 から Notion クレジットの追加購入（ベータは 2026-05-03 まで無料）"
    ],
    "history": [
-    {
+    {"d": "2026-12-16", "label": "Custom Blocks（ベータ）：Notion のデータで動く部品や画面を作る"}, {"d": "2026-12-01", "label": "Notion Notetaker：会議を文字にし、要約とやることを残す"}, {
      "d": "2026-10-19",
-     "label": "『Agents, rebuilt to do more for less』（題名のみ確認）"
+     "label": "エージェントの作り直し：自分のコンピューターとブラウザを使い、最長24時間の作業。モデルの自動選択と、新しいクレジット制"
     },
     {
      "d": "2026-10-13",
-     "label": "Notion 3.8：agent の文脈（題名のみ確認）"
+     "label": "Notion 3.8：外部のエージェントを MCP でつなぎ、管理者が接続を確かめて取り消せる。スキルを ChatGPT や Claude とそろえる"
     },
     {
      "d": "2026-09-15",
-     "label": "Notion 3.7：agent のスキル（題名のみ確認）"
+     "label": "Notion 3.7：エージェントへの手順書（スキル）を、チームの共有の棚に置く"
     },
     {
      "d": "2026-07-01",
-     "label": "Notion 3.6：External Agents（題名のみ確認）"
+     "label": "Notion 3.6：外部のエージェント（最初は Claude と Cursor）を Notion の中で動かす"
     },
     {
      "d": "2026-02-24",
@@ -684,7 +684,7 @@
     }
    ],
    "src": [
-    "https://www.notion.com/releases/2026-02-24",
+    "https://www.notion.com/releases", "https://www.notion.com/releases/2026-02-24",
     "https://notion.com/releases/2025-09-18",
     "https://itbrief.com.au/story/notion-unveils-custom-agents-to-automate-team-workflows",
     "https://www.notion.com/blog/introducing-notion-3-0"
@@ -1554,7 +1554,7 @@
   "Runway の 2026 年の新モデル（Gen-5 を含む）は公式に確かめられず。Gen-5 の 2026-07-17 は出典が弱く採らない。",
   "Adobe Firefly の MAX 2026（2026-10 前後）の発表は検索で見つからず。Image Model 5 の一般提供状況は未確認。",
   "Stable Diffusion は 2026 年の画像モデルを確認できず。Stable Audio 2.0・Open の日付も未確認。",
-  "Notion の 3.6〜3.8 と 2026-10-19 のリリースは題名のみ確認。Notion AI の2023年の初出日・Q&A の日付は未確認。",
+  "Notion AI の2023年の初出日・Q&A の日付は未確認。3.6〜3.8 と 2026年10〜12月のリリースは、公式のリリースページで確かめた（2026-12-24）。",
   "Claude Research の 2026 年の更新は確認できず。Grammarly の 2023 年の Grammarly Go と初出年は未確認。2026-02 以降の Go の価格も未確認。",
   "Udio の免許つき新プラットフォームの公開状況は確認できず。Udio の初出日も未確認。",
   "Hume の API 終了（2026-11-13）は Hume ブログ記述の二次引用で、本文未確認。Octave の初出日も未確認。",

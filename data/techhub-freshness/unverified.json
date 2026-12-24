@@ -396,15 +396,6 @@
   "last_tried": "2026-11-13"
  },
  {
-  "area": "itsec",
-  "tab": "itsec",
-  "current_text": "NIST SP 800-88（データ消去）",
-  "concern": "SP 800-88 は2025年9月に Rev.2 が最終版になったと検索結果が伝える。原稿は版を書いていないので誤りではないが、手順表の記述がある場合は影響しうる。",
-  "why": "今回は製品名・モデル名に絞った点検のため再確認せず（前回の理由のまま持ち越し）。csrc.nist.gov は名前解決できず開けない。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-11-13"
- },
- {
   "area": "foresight-library-a",
   "tab": "fs_library",
   "current_text": "IEA(9,10,11)/SEMI(43)/METI(46)/OECD AI and work(65)/Amazon IR(79)/Alphabet IR(89)/Salesforce IR(92)/Snowflake IR(94)/NVIDIA IR(98)/OpenAI(66,99)/Meta IR(101)/Gartner(110,111,112)/LMArena(31)",
@@ -556,15 +547,6 @@
   "why": "拒否されたサイトは回避していない。別の公式の根拠（自社の別ドメイン、SEC）が無いものは推測で埋めない。",
   "first_seen": "2026-11-14",
   "last_tried": "2026-11-14"
- },
- {
-  "area": "companies-a",
-  "tab": "companies",
-  "current_text": "…ChatGPT Enterpriseの業務統合、Secure MCP Tunnel、評価とファインチューニング。",
-  "concern": "「Secure MCP Tunnel」という名称と現在の提供状況が未確認。",
-  "why": "検索結果に developers.openai.com の公式ページ（secure-mcp-tunnels）と公式ブログが出るが、developers.openai.com は名前解決できず本文を開けなかった。openai.com 側に該当ページは見つからず。名称は存在する兆候あり、現状の提供段階は未確認。",
-  "first_seen": "2026-11-12",
-  "last_tried": "2026-12-16"
  },
  {
   "area": "companies-a",

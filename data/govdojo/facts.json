@@ -135,6 +135,26 @@
    "unless": [
     "2025年版|2025 edition|:2025"
    ]
+  },
+  {
+   "id": "etsi-304-223",
+   "desc": "ETSI EN 304 223 は任意の規格で、EUの整合規格ではない（2026年12月）。適合性評価の仕様 TS 104 216 は2026年11月24日に公表済み",
+   "source": "regs:eu-etsi-en-304-223",
+   "forbid": [
+    "TS 104 216[^。]{0,14}(作成中|策定中|under development|in development)",
+    "EN 304 223[^。]{0,24}(は|が)(EUの)?整合規格(だ|である|です|となった)"
+   ],
+   "unless": []
+  },
+  {
+   "id": "nist-si-rmf-draft",
+   "desc": "SI RMF 2.0（NIST SP 2400-101）は最初の公開草案（2026-12-09、意見は2027-02-08まで）。IR 8605B・C・D は計画だけ（2026年12月）",
+   "source": "regs:us-nist-ai-rmf",
+   "forbid": [
+    "SI RMF 2\\.0[^。]{0,14}(が確定|の最終版を公表|has been finali[sz]ed|is final\\b)",
+    "8605[BCD][^。]{0,14}(を公表|が公表|was released|has been released)"
+   ],
+   "unless": []
   }
  ]
 }

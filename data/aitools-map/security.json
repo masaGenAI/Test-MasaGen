@@ -3,10 +3,10 @@
 "openai-gpt": {
 "data": "ChatGPT の Enterprise・Business・Edu・Healthcare と API のデータは、既定では学習に使われない（公式）。Enterprise などは管理者が保持期間を設定でき、削除した会話は30日以内に消える（法的保全を除く）。API は入出力を最大30日保持することがあり、対象エンドポイントではゼロデータ保持が使える。",
 "admin": "SAML SSO、Compliance API による会話・GPT の監査ログ、Enterprise Key Management（自社の暗号鍵）、保存データの所在地の指定（米・欧・英・日・加・韓・シンガポール・豪・印・UAE の顧客が対象）。",
-"cert": "SOC 2 Type 2（Enterprise・Edu・Healthcare・Business・API）。ISO/IEC 27001 などは OpenAI の事業者向けページに整合と書かれているが、ISO 42001 は確かめた公式ページに記載がない。",
+"cert": "SOC 2 Type 2（Enterprise・Edu・Healthcare・Business・API）。ISO/IEC 27001:2022・27701:2019 の認証（API・Enterprise・Edu）。ISO/IEC 42001:2023 は、AI マネジメントシステムを維持していると公式ページに書く（一般向けと事業者向けの製品・モデルが対象。認証機関の名前は書かれていない）。",
 "risks": ["2023-03-20 Redis クライアントの不具合で他人の会話タイトルと一部の支払い情報（Plus 利用者の1.2%）が見えた（OpenAI の事後報告）。", "2025-07-31 共有リンクを検索エンジンに載せられる設定を、約4,500件が Google に出た報道を受けて 2025-08-01 に廃止（TechCrunch ほか）。"],
 "check": "page",
-"src": ["https://openai.com/enterprise-privacy/", "https://openai.com/en-US/business-data/", "https://openai.com/index/march-20-chatgpt-outage", "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines"]
+"src": ["https://openai.com/enterprise-privacy/", "https://openai.com/security-and-privacy/", "https://openai.com/en-US/business-data/", "https://openai.com/index/march-20-chatgpt-outage", "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines"]
 },
 "anthropic-claude": {
 "data": "個人向け（Free・Pro・Max）は、2025年8月の規約改定で、学習への利用を許す設定が既定でオン（設定でオフにできる）。許すと保持が5年、許さないと30日。2025-10-08 付の規約には、オフにしてもフィードバックや安全審査の対象になった内容は学習に使われうると書かれている。法人向け（Team・Enterprise・API）の学習不使用の明記は、今回確かめた範囲では取れていない。Opus 5.6（2026-12-21）は30日間のデータ保持が必須で、ゼロデータ保持（ZDR）は対象の企業契約だけ（Opus 5.5 にこの条件はない）。",
@@ -190,7 +190,7 @@
 "unverified": [
 "Claude の法人向け（Team・Enterprise・API）で学習に使わない旨の明記は、privacy.claude.com と trust.anthropic.com が取得できず確かめていない。tool_sec の anthropic-claude は個人向けの規約と認証・管理機能のみを書いた。",
 "Perplexity の企業向けプランの学習不使用・保持・SOC 2・SSO は、検索では取れなかったため空。",
-"OpenAI の ISO/IEC 42001 の取得は、公式ページで確かめられていない（SOC 2 Type 2 は enterprise-privacy ページで確認）。Microsoft 365 Copilot の ISO 42001 も公式文書では確かめられていない。",
+"OpenAI の ISO/IEC 42001 は、公式ページで「マネジメントシステムを維持している」と確かめた（2026-12-24）。認証機関と証明書の範囲は、信頼ポータルまで見ていない。Microsoft 365 Copilot の ISO 42001 も公式文書では確かめられていない。",
 "Skydive の保持・学習・権限・プロンプトインジェクションの評価は、二次情報のみ（発表直後）。公式のヘルプと system card で要確認。",
 "EchoLeak の公表日、mcp-remote の公表日は報道に正確な日がなく、月までで書いた（d が YYYY-MM）。",
 "OpenClaw の公開インスタンス数（3万〜13.5万）、悪意あるスキル数（341〜1,184超）は情報源で食い違う。Wikipedia と二次記事が根拠で、一次の報告書（Koi・Snyk・Cisco）は本文を開いていない。",
