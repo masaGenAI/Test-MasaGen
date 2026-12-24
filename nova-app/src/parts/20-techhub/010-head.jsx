@@ -487,7 +487,7 @@ const COMP = [
   { id: "gov", short: ["統制・リスク", "Governance"], name: ["統制とリスク", "Governance and risk"],
     can: ["案件の最初に、扱うデータ・規制・責任の所在を確かめ、止める条件と人の関与を設計に組み込める。", "At the start of an engagement, establish the data, the rules and who is accountable, and build stop conditions and human oversight into the design."],
     places: [
-      { tab: "govdojo", d: "core", m: "quiz", n: ["判定演習・シナリオ", "Judgement drills, scenarios"] },
+      { tab: "govdojo", d: "core", m: "quiz", n: ["学習の順路・エージェントの10の考え方・判定演習", "Learning path, ten agent principles, drills"] },
       { tab: "wdrill", x: "gov", d: "core", m: "write", n: ["統制設計：白紙から7項目で書く", "Controls design: seven parts from a blank page"] },
       { tab: "proposal", d: "ref", m: "read", n: ["GOV GATE（審査で聞かれること）", "GOV GATE (what reviewers ask)"] },
       { tab: "itsec", d: "ref", m: "quiz", n: ["ITセキュリティの基礎", "IT security foundations"] },

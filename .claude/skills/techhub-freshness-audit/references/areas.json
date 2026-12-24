@@ -53,7 +53,8 @@
   [
    "foresight-library-a",
    "foresight-library-b",
-   "aistack"
+   "aistack",
+   "agentsec"
   ]
  ],
  "areas": [
@@ -748,6 +749,36 @@
     "www.cac.gov.cn"
    ],
    "hint": "タブ govdojo。まず .claude/skills/govdojo-maintenance/SKILL.md を読み、その「A. 定期確認」の 2（data/govdojo/compare.json の upcoming で今日までに過ぎた予定）と 3（画面の「鮮度・要再確認」の未確認点）を行う。前回の点検（data/techhub-freshness/ledger.json の govdojo の last_checked。記録が無ければ data/govdojo の各項目の最終確認日）以降に動いた規制・指針（EU AI Act の適用時期や簡素化案、日本のAI法と指針、米国の州法、NIST・ISO など）を一次情報で確かめる。置換案は data/govdojo/*.json 側に出す（jsx の GOVREG_*・GOVIND・GOVLC・GOVKIT・GOVTPL・GOVUC は build.py の生成物なので直さない）。urlcheck.py の全件実行は不要。"
+  },
+  {
+   "key": "agentsec",
+   "title": "ガバナンス道場：エージェント・セキュリティ（10の考え方）と学習の順路",
+   "tabs": [
+    "govdojo"
+   ],
+   "cadence": "monthly",
+   "consts": [
+    "AGENTSEC",
+    "SECPATH"
+   ],
+   "files": [
+    "data/agentsec/"
+   ],
+   "hosts": [
+    "genai.owasp.org",
+    "raw.githubusercontent.com",
+    "modelcontextprotocol.io",
+    "arxiv.org",
+    "learn.microsoft.com",
+    "docs.aws.amazon.com",
+    "developers.openai.com",
+    "www.ncsc.gov.uk",
+    "www.imda.gov.sg",
+    "aisi.go.jp",
+    "www.soumu.go.jp",
+    "www.ipa.go.jp"
+   ],
+   "hint": "画面はガバナンス道場の「エージェント・セキュリティ」。事実は data/agentsec/facts.json（出典の引用つき）、本文は principles.json。置換案は data/agentsec/*.json 側に出す（219-AGENTSEC_DATA.jsx は build.py の生成物なので直さない）。変わりやすい順に見る：製品の既定動作（P6-08〜P6-12、P4-05・P4-06）、MCP の仕様の版（P4-08〜P4-10、P5-01、P5-04、P6-13）、Agent Control Standard の既定（P6-05）、OWASP の版、P10 の文書表（総務省ガイドラインがエージェントを扱うようになったか、AISI・IPA・IMDA の改定、NIST のエージェント向け統制集の公開）。直したら python3 -I data/agentsec/build.py を通す。"
   },
   {
    "key": "aistack",

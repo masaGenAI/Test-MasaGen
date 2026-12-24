@@ -289,6 +289,7 @@ const GOVDOJO_DOMAINS = [
   { id: "D8", ja: "業界別の規定", en: "Industry rules" },
   { id: "D9", ja: "ローコード・ノーコード統制", en: "Low-code governance" },
   { id: "D10", ja: "実務キット（台帳・検証・顧客向け・リスク管理）", en: "Practice kits" },
+  { id: "D11", ja: "エージェントの設計・評価", en: "Agent design & evaluation" },
 ];
 const GOVDOJO_TIER = { prohibited: "#E27069", high: "#E28C4E", limited: "#D6B152", minimal: "#72BA88" };
 const GOVDOJO_TIER_LABEL = { prohibited: ["禁止", "Prohibited"], high: ["高リスク", "High"], limited: ["限定", "Limited"], minimal: ["最小", "Minimal"] };

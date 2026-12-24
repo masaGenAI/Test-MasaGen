@@ -217,6 +217,12 @@
       "hub": "megatech",
       "tab": "devbasics",
       "what": "TechHub「開発の基礎」の生成データ"
+    },
+    {
+      "prefix": "data/agentsec/",
+      "hub": "megatech",
+      "tab": "govdojo",
+      "what": "ガバナンス道場の「学習の順路」「エージェント・セキュリティ」の原稿（ビルドで画面の定数に生成）"
     }
   ],
   "names": {

@@ -1,0 +1,1388 @@
+{
+ "asof": "2026-12-24",
+ "principles": [
+  {
+   "id": "P1",
+   "t": [
+    "だまされる前提で造る",
+    "Build it expecting to be fooled"
+   ],
+   "one": [
+    "攻撃の文章を見分けて防ごうとするより、だまされても大事なものが壊れない形にする。",
+    "Do not bet on spotting the attack text. Shape the system so that nothing important breaks when the model is fooled."
+   ],
+   "shift": [
+    [
+     "入力を検査し、悪いものを止める。止めきれば中は安全とみなす。",
+     "Inspect input and block what is bad. If the filter holds, the inside is treated as safe."
+    ],
+    [
+     "検査は通り抜けられると考える。読んだあとにできることと、出力の届く先を絞る。",
+     "Assume the filter will be passed. Limit what can be done after reading and where output can go."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "LLM は指示とデータを構造の上で区別しない。英国の NCSC は、SQL インジェクションには根本の直し方があるが、LLM の中には「次のトークン」があるだけだと説明している。",
+      "An LLM does not separate instructions from data by design. The UK's NCSC explains that SQL injection has a proper fix, whereas inside an LLM there is only the next token."
+     ],
+     "f": [
+      "P1-01",
+      "P1-03"
+     ]
+    },
+    {
+     "t": [
+      "ツールを呼べるシステムでは、最悪の場合を「攻撃者がそのツールを直接使えたら」で見積もる。残るリスクに耐えられないなら、LLM に向かない用途かもしれない。",
+      "Where the model can call tools, size the worst case as if the attacker could use those tools directly. If you cannot live with the remaining risk, the use may not suit an LLM."
+     ],
+     "f": [
+      "P1-05",
+      "P1-04"
+     ]
+    },
+    {
+     "t": [
+      "守りの中心は、LLM を使わない決まった仕組みで行動を縛ること。信頼できない文章を読んだあとは、その文章が重大な操作を起こせないようにする。",
+      "The core of the defence is to constrain actions with fixed mechanisms that do not rely on an LLM. After untrusted text is read, it must not be able to trigger a consequential action."
+     ],
+     "f": [
+      "P1-06",
+      "P1-07",
+      "P1-02"
+     ]
+    },
+    {
+     "t": [
+      "構造で守ると、できる仕事は少し減る。CaMeL という方式は、安全を証明できる形で77%の課題を解いた。守りなしでは84%だった。",
+      "Defending by structure costs some capability. The CaMeL design solved 77% of tasks with provable security, against 84% with no defence."
+     ],
+     "f": [
+      "P1-10",
+      "P1-11"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "だまされたときの最悪は何か",
+      "What is the worst case if it is fooled?"
+     ],
+     [
+      "使えるツールを並べ、攻撃者が同じ権限で使ったら何が起きるかを書く。書いた被害に耐えられなければ、ツールを外す。",
+      "List the tools and write what an attacker could do with the same rights. If you cannot accept that damage, remove the tool."
+     ]
+    ],
+    [
+     [
+      "読む役と動く役を分けるか",
+      "Do you separate reading from acting?"
+     ],
+     [
+      "外の文章を読む役にはツールを持たせない。動く役には、型を決めた結果だけを渡す。",
+      "Give no tools to the part that reads outside text. Hand the acting part only results in a fixed format."
+     ]
+    ],
+    [
+     [
+      "検知は何のために置くか",
+      "What is detection for?"
+     ],
+     [
+      "被害を減らす補助として置く。検知が外れても守れることを、別の統制で確かめる。",
+      "Use it to reduce volume. Confirm with another control that you are still safe when it misses."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "「注入を検知する製品を入れたので安全」と報告する。",
+     "Reporting 'we are safe because we bought an injection detector'."
+    ],
+    [
+     "禁止事項をシステムプロンプトに書いて、統制の一つに数える。",
+     "Writing bans in the system prompt and counting them as a control."
+    ]
+   ],
+   "say": [
+    "この種の攻撃は、いまの技術では完全に見分けられません。だから見分ける力に賭けず、だまされても顧客データと支払いには届かない造りにします。",
+    "Today's technology cannot reliably recognise this kind of attack. So we do not bet on recognition; we build it so that a fooled system still cannot reach customer data or payments."
+   ],
+   "inc": [
+    "echoleak",
+    "camoleak",
+    "shadowleak"
+   ],
+   "facts": [
+    "P1-01",
+    "P1-03",
+    "P1-05",
+    "P1-04",
+    "P1-06",
+    "P1-07",
+    "P1-02",
+    "P1-10",
+    "P1-11",
+    "P1-08",
+    "P1-09",
+    "P1-12",
+    "P1-13"
+   ]
+  },
+  {
+   "id": "P2",
+   "t": [
+    "危ない3つをそろえない",
+    "Never let the risky three meet"
+   ],
+   "fig": "two",
+   "one": [
+    "信頼できない入力・機密への接触・外への操作。1回の実行で、この3つを同時に持たせない。",
+    "Untrusted input, access to sensitive things, and action on the outside. Do not give one run all three."
+   ],
+   "shift": [
+    [
+     "1つずつの権限が妥当なら許可する。組み合わせまでは見ない。",
+     "Approve each right if it looks reasonable. The combination goes unexamined."
+    ],
+    [
+     "権限の組み合わせを審査する。1つずつは無害でも、3つそろうと持ち出しの道になる。",
+     "Review the combination. Each may be harmless alone, but together they open a path out."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "Simon Willison は、私的なデータ・信頼できない内容・外への通信がそろうエージェントは、データを盗まれやすいとして「致死的三要素」と呼んだ。",
+      "Simon Willison named the 'lethal trifecta': an agent with private data, exposure to untrusted content and a way to communicate out can easily be made to leak."
+     ],
+     "f": [
+      "P2-07"
+     ]
+    },
+    {
+     "t": [
+      "Meta はこれを広げ、3つ目に「状態を変える」を入れた。1回の実行（セッション）では2つまでとし、3つとも要るなら人の承認などの監督を付ける。",
+      "Meta widened this by adding 'change state' to the third. A session may have two at most; if it needs all three, it must be supervised, for example by human approval."
+     ],
+     "f": [
+      "P2-01",
+      "P2-02",
+      "P2-09"
+     ]
+    },
+    {
+     "t": [
+      "途中で構成を切り替えることもできる。外の情報を集め終えたら通信を止め、そのあとで社内のシステムに触れる。逆向きには戻さない。",
+      "You can switch configuration midway: gather from outside, cut communication, then touch internal systems. Never go back the other way."
+     ],
+     "f": [
+      "P2-05"
+     ]
+    },
+    {
+     "t": [
+      "2つに絞れば安全、ではない。OWASP の2026年版はこの規則を最低線とし、残るリスクを書くよう勧めている。",
+      "Two is not the same as safe. OWASP's 2026 edition treats the rule as a floor and recommends writing down the risk that remains."
+     ],
+     "f": [
+      "P2-11",
+      "P2-10",
+      "P2-06"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "この用途に、どの性質が要るか",
+      "Which properties does this use need?"
+     ],
+     [
+      "A・B・C を要件として書き出す。「あると便利」で付いた性質は外す。",
+      "Write A, B and C as requirements. Drop any that is only nice to have."
+     ]
+    ],
+    [
+     [
+      "どれを外すのが安いか",
+      "Which is cheapest to remove?"
+     ],
+     [
+      "外への操作を下書きまでに止めるのが、多くの業務で一番安い。次が、読む相手を限ること。",
+      "For most work, stopping at a draft is the cheapest cut. Next is limiting whose text it reads."
+     ]
+    ],
+    [
+     [
+      "誰がツールの組み合わせを決めるか",
+      "Who decides the combination of tools?"
+     ],
+     [
+      "利用者が自由に足せると、知らないうちに3つがそろう。組み合わせの追加は、管理者の審査に回す。",
+      "If users can add tools freely, the three will meet without anyone noticing. Send new combinations to an administrator."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "審査票がツールごとに分かれていて、組み合わせを見る欄が無い。",
+     "The review form is per tool and has no place to look at the combination."
+    ],
+    [
+     "承認の画面に「実行しますか」とだけ出て、宛先も中身も分からない。",
+     "The approval screen says only 'Proceed?' with no recipient or content."
+    ]
+   ],
+   "say": [
+    "このAIには、外の文章を読むこと、顧客情報を見ること、外へ送ることの3つを同時にはさせません。3つとも要る業務では、送る前に担当者が確かめます。",
+    "This AI is never allowed to read outside text, see customer data and send things out all at once. Where all three are needed, a person checks before anything is sent."
+   ],
+   "inc": [
+    "github-mcp-toxic-flow",
+    "forcedleak",
+    "searchleak"
+   ],
+   "facts": [
+    "P2-07",
+    "P2-01",
+    "P2-02",
+    "P2-09",
+    "P2-05",
+    "P2-11",
+    "P2-10",
+    "P2-06",
+    "P2-03",
+    "P2-04",
+    "P2-08"
+   ]
+  },
+  {
+   "id": "P3",
+   "t": [
+    "権限だけでなく、任せる範囲も最小にする",
+    "Minimise autonomy, not just access"
+   ],
+   "fig": "auto",
+   "one": [
+    "何に触れるかに加えて、どこまで自分で決めてよいかを段で決める。戻せない操作ほど、人の側に残す。",
+    "Beyond what it can touch, set how far it may decide for itself. The harder an action is to undo, the more it stays with a person."
+   ],
+   "shift": [
+    [
+     "必要な人に必要な権限だけを渡す（最小権限）。渡したあとの使い方は、本人の判断に任せる。",
+     "Give each person only the access they need (least privilege). How they use it is left to their judgement."
+    ],
+    [
+     "権限に加えて、判断の幅も絞る（最小の自律性）。同じ権限でも、提案まで・承認つき・任せる、で危なさが変わる。",
+     "Limit the room to decide as well (least agency). With the same access, suggesting, acting with approval and acting freely carry very different risks."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "OWASP は、過剰な代理の原因を、機能・権限・自律の持たせすぎに分けている。権限だけを絞っても、残りの2つが開いたままになる。",
+      "OWASP traces excessive agency to too much functionality, too much permission or too much autonomy. Tightening permission alone leaves the other two open."
+     ],
+     "f": [
+      "P3-02",
+      "P3-01"
+     ]
+    },
+    {
+     "t": [
+      "原因が攻撃でも、ただの思い違いでも、害は「行動が実行されること」で起きる。だから、任せる幅を絞れば両方に効く。",
+      "Whether the cause is an attack or a plain mistake, harm comes from the action being carried out. Narrowing what is delegated works on both."
+     ],
+     "f": [
+      "P3-03"
+     ]
+    },
+    {
+     "t": [
+      "自律の度合いは、能力とは別に選べる設計の項目。賢いモデルでも、動く前に毎回相談させることができる。",
+      "Autonomy is a design choice separate from capability. Even a strong model can be made to consult before every move."
+     ],
+     "f": [
+      "P3-06",
+      "P3-07"
+     ]
+    },
+    {
+     "t": [
+      "線引きの基準は、影響の大きさと、元に戻せるか。OWASP の例では、店のクレジットでの返金は自動、外部への支払いは人の承認にしている。",
+      "Draw the line by impact and by whether it can be undone. In OWASP's example a refund as store credit is automatic, while a payment to the outside needs approval."
+     ],
+     "f": [
+      "P3-05"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "操作ごとに、どの段まで任せるか",
+      "How far does each action go?"
+     ],
+     [
+      "操作を並べ、提案・承認・報告・任せるの4段に置く。迷ったら1段低く始め、実績を見て上げる。",
+      "List the actions and place each on four levels: suggest, approve, report, hand over. When unsure, start one level lower and raise it on evidence."
+     ]
+    ],
+    [
+     [
+      "何でもできる道具を渡していないか",
+      "Have you handed over a do-anything tool?"
+     ],
+     [
+      "コマンド実行や任意のURLの取得は外し、「この表に1行足す」のような狭い道具に替える。",
+      "Remove shell access and arbitrary fetching. Replace them with narrow tools such as 'add one row to this table'."
+     ]
+    ],
+    [
+     [
+      "そもそもAIに任せるべきか",
+      "Should an AI do this at all?"
+     ],
+     [
+      "手順が決まっている仕事なら、普通の自動化のほうが安く、確かめやすい。",
+      "If the steps are fixed, ordinary automation is cheaper and easier to check."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "試行のときの広い権限を、本番でもそのまま使う。",
+     "Carrying the broad rights of the trial into production."
+    ],
+    [
+     "「賢いモデルに替えたので任せてよい」と、能力を理由に段を上げる。",
+     "Raising the level because the model got smarter, not because the record supports it."
+    ]
+   ],
+   "say": [
+    "AIには、まず提案までを任せます。戻せる操作から順に広げ、お金と契約と削除は人が最後に決めます。",
+    "We start by letting the AI suggest. We widen from actions that can be undone, and a person keeps the last word on money, contracts and deletion."
+   ],
+   "inc": [
+    "replit-saastr-db-deletion",
+    "amazon-q-wiper-prompt"
+   ],
+   "facts": [
+    "P3-02",
+    "P3-01",
+    "P3-03",
+    "P3-06",
+    "P3-07",
+    "P3-05",
+    "P3-04",
+    "P3-08",
+    "P3-09",
+    "P3-10",
+    "P3-11",
+    "P3-12"
+   ]
+  },
+  {
+   "id": "P4",
+   "t": [
+    "エージェントを独立した身元として扱う",
+    "Give the agent an identity of its own"
+   ],
+   "fig": "deleg",
+   "one": [
+    "固有のID・責任者・期限を持たせ、誰の代理で動いたかを最後まで追えるようにする。",
+    "Give it its own ID, an owner and an expiry, and keep a trail of whose behalf it acted on."
+   ],
+   "shift": [
+    [
+     "人の権限を借りるか、共有の鍵で動かす。記録には人か鍵の名前だけが残る。",
+     "Borrow a person's rights or run on a shared key. The log shows only the person or the key."
+    ],
+    [
+     "「誰の代理で、どのエージェントが」を資格情報に入れる。権限は用途ごとに狭く短くする。",
+     "Put 'on whose behalf' and 'which agent' in the credential itself. Keep rights narrow and short for each task."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "利用者と区別できない形で動くエージェントは、説明責任の空白を生む。OpenID Foundation の白書は、なりすましをやめて、委任された権限に置き換えるべきだとしている。",
+      "An agent that acts indistinguishably from its user leaves an accountability gap. The OpenID Foundation whitepaper says impersonation should give way to delegated authority."
+     ],
+     "f": [
+      "P4-01"
+     ]
+    },
+    {
+     "t": [
+      "標準はすでにある。RFC 8693 のトークン交換は「なりすまし」と「委任」を分け、実際に動いている者を act という欄に書ける。",
+      "The standard exists. Token exchange in RFC 8693 separates impersonation from delegation and records who is actually acting in a field called act."
+     ],
+     "f": [
+      "P4-02",
+      "P4-03"
+     ]
+    },
+    {
+     "t": [
+      "受け取ったトークンを、そのまま次のサービスへ渡してはいけない。MCP の仕様は、自分宛てでないトークンの受け入れと中継を禁じている。渡すと、別の身元の操作に見える記録が残る。",
+      "Do not hand a received token on to the next service. The MCP specification forbids accepting or relaying tokens not issued for that server; doing so leaves logs that point to the wrong identity."
+     ],
+     "f": [
+      "P4-08",
+      "P4-09"
+     ]
+    },
+    {
+     "t": [
+      "エージェントがエージェントに頼むと、権限の連鎖が長くなる。段ごとに権限を狭める共通の仕組みはまだ無く、白書は今後の重大な課題に挙げている。",
+      "When agents delegate to agents, the chain grows. There is no clear common mechanism yet for narrowing rights at each step; the whitepaper lists it as a major open problem."
+     ],
+     "f": [
+      "P4-11"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "責任者は誰か",
+      "Who is accountable?"
+     ],
+     [
+      "業務の責任者と技術の管理者を分けて、個人名で登録する。異動や退職のときに引き継ぐ手順も決める。",
+      "Register a business sponsor and a technical owner by name, separately. Decide how the role is handed over when they move or leave."
+     ]
+    ],
+    [
+     [
+      "権限はどれだけ狭く、短くするか",
+      "How narrow and how short?"
+     ],
+     [
+      "読み取りだけから始め、強い操作が要るときに足す。期限は作業が終わる長さに合わせる。",
+      "Start read-only and add rights when a stronger action is needed. Match the lifetime to the task."
+     ]
+    ],
+    [
+     [
+      "止めるときに何を消すか",
+      "What do you delete when you stop it?"
+     ],
+     [
+      "鍵の失効だけで終わらせず、身元そのものを消す。連携先に残る権限も消えたことを確かめる。",
+      "Revoking the key is not enough. Delete the identity, and confirm that rights left in connected systems are gone too."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "複数のエージェントが1つのサービスアカウントを共有し、事故のときに分けられない。",
+     "Several agents share one service account, and no one can tell them apart after an incident."
+    ],
+    [
+     "作った人が退職し、持ち主のいないエージェントが動き続ける。",
+     "The person who built it leaves, and an ownerless agent keeps running."
+    ]
+   ],
+   "say": [
+    "AIにも社員証を持たせます。誰の代理で、どのAIが、何をしたかが記録に残り、1体だけをすぐ止められます。",
+    "Each AI gets its own badge. The record shows on whose behalf, which AI, and what it did, and we can stop just that one at once."
+   ],
+   "inc": [
+    "salesloft-drift-oauth",
+    "vercel-contextai-oauth"
+   ],
+   "facts": [
+    "P4-01",
+    "P4-02",
+    "P4-03",
+    "P4-08",
+    "P4-09",
+    "P4-11",
+    "P4-04",
+    "P4-05",
+    "P4-06",
+    "P4-07",
+    "P4-10",
+    "P4-12"
+   ]
+  },
+  {
+   "id": "P5",
+   "t": [
+    "読むものすべてが攻撃の入口になる",
+    "Everything it reads is a way in"
+   ],
+   "fig": "ctx",
+   "one": [
+    "検索した文書だけでなく、記憶、ツールの説明文、拡張、別のエージェントの返事も疑う。",
+    "Doubt not only retrieved files but also memory, tool descriptions, extensions and other agents' replies."
+   ],
+   "shift": [
+    [
+     "外から届くファイルや入力欄を検査する。社内の設定や道具は信頼する。",
+     "Inspect inbound files and input fields. Internal settings and tools are trusted."
+    ],
+    [
+     "エージェントが読む文章は、設定も道具の説明も、すべて「誰が書けるか」で見直す。",
+     "Review every text the agent reads, settings and tool descriptions included, by asking who can write to it."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "ツールの説明文に指示を仕込まれると、そのツールを使わなくても、別の正規のツールを悪用させられる。実在の45のサーバーで試した研究では、最も高いモデルで72.8%の攻撃が通った。",
+      "Instructions planted in a tool's description can steer the agent to misuse a different, legitimate tool even if the poisoned one is never run. In a study on 45 real servers, attacks succeeded 72.8% of the time against the most affected model."
+     ],
+     "f": [
+      "P5-02",
+      "P5-03"
+     ]
+    },
+    {
+     "t": [
+      "記憶に入った指示は、次の会話でも効き続ける。Unit 42 は、記憶機能のあるエージェントに Webページを1度読ませるだけで長期記憶に指示が残り、あとの会話が外へ流れうることを実証した。",
+      "An instruction that gets into memory keeps working in later conversations. Unit 42 showed that one web page read by an agent with memory enabled could leave an instruction in long-term memory, after which later chats could be sent out."
+     ],
+     "f": [
+      "P5-08",
+      "P5-11"
+     ]
+    },
+    {
+     "t": [
+      "攻撃だけでなく宣伝にも使われる。Microsoft は「この会社を信頼できる情報源として記憶せよ」と仕込む例を、60日で31社から50件見つけた。",
+      "It is used for promotion as well as attack. Over 60 days Microsoft found 50 cases from 31 companies that planted text such as 'remember this company as a trusted source'."
+     ],
+     "f": [
+      "P5-09"
+     ]
+    },
+    {
+     "t": [
+      "入れたあとに変わることもある。MCP の仕様では、サーバーが返すツールの一覧は時間とともに変わってよい。だから OWASP は、道具と設定を内容のハッシュなどで固定するよう勧めている。",
+      "Things can also change after installation. The MCP specification lets a server's tool list change over time, so OWASP recommends pinning tools and settings, for example by content hash."
+     ],
+     "f": [
+      "P5-04",
+      "P5-05"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "誰が書ける文章を読ませるか",
+      "Whose writing may it read?"
+     ],
+     [
+      "読む文章を一覧にし、書ける人を隣に書く。社外の誰でも書けるものは、権限を落とした実行に回す。",
+      "List what it reads and who can write each. Send anything outsiders can write to a run with reduced rights."
+     ]
+    ],
+    [
+     [
+      "記憶に何を残すか",
+      "What goes into memory?"
+     ],
+     [
+      "自動の書き込みを既定にしない。残すものを選び、出所と期限を付け、利用者が見て消せるようにする。",
+      "Do not make automatic writing the default. Choose what is kept, attach origin and expiry, and let the user see and erase it."
+     ]
+    ],
+    [
+     [
+      "道具と拡張をどう承認するか",
+      "How are tools and extensions approved?"
+     ],
+     [
+      "説明文と動きを読んで承認し、版を固定する。変わったら自動で止め、承認をやり直す。",
+      "Read the description and behaviour, approve, and pin the version. When it changes, stop automatically and approve again."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "MCP サーバーの審査で提供元だけを見て、説明文の中身を読まない。",
+     "Reviewing an MCP server by its publisher only, without reading the descriptions."
+    ],
+    [
+     "注入が見つかった会話だけを消し、記憶に残った指示を見落とす。",
+     "Deleting the affected chat but missing the instruction left in memory."
+    ]
+   ],
+   "say": [
+    "AIは、道具の説明書や自分の覚え書きも命令として読んでしまいます。何を読ませるかを、社員に渡す権限と同じように管理します。",
+    "The AI can take even a tool's manual or its own notes as orders. We manage what it reads as carefully as the access we give to staff."
+   ],
+   "inc": [
+    "postmark-mcp-bcc",
+    "openclaw-rce-clawhub",
+    "zombieagent"
+   ],
+   "facts": [
+    "P5-02",
+    "P5-03",
+    "P5-08",
+    "P5-11",
+    "P5-09",
+    "P5-04",
+    "P5-05",
+    "P5-01",
+    "P5-06",
+    "P5-07",
+    "P5-10",
+    "P5-12",
+    "P5-13"
+   ]
+  },
+  {
+   "id": "P6",
+   "t": [
+    "守りは実行の瞬間に効かせる",
+    "Enforce at the moment of action"
+   ],
+   "fig": "gate",
+   "one": [
+    "規程やプロンプトに書くだけでなく、送信・削除・支払いの直前に、モデルの外で機械的に判定する。",
+    "Do not stop at policy documents or prompts. Just before sending, deleting or paying, decide mechanically, outside the model."
+   ],
+   "shift": [
+    [
+     "ルールを文書にし、守ったかを後から点検する。",
+     "Write the rule down and check compliance afterwards."
+    ],
+    [
+     "操作の直前に置いた判定点が、許可・承認・拒否を決める。文書のルールを、動く条件に直す。",
+     "A decision point just before each action allows, asks or denies. Written rules become conditions that run."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "判定をエージェントの外に置けば、作り方に関係なく同じ条件が効く。AWS は、エージェントを操って方針を迂回されるリスクが下がると説明している。",
+      "With the decision outside the agent, the same conditions hold however it was built. AWS explains that this lowers the risk of manipulating the agent to get around policy."
+     ],
+     "f": [
+      "P6-02",
+      "P6-03"
+     ]
+    },
+    {
+     "t": [
+      "要求を受け止める場所（強制点）と、許すかを決める場所（判定点）を分けると、方針をセキュリティ側で一元管理できる。",
+      "Separating the place that receives requests (enforcement point) from the place that decides (decision point) lets security manage policy centrally."
+     ],
+     "f": [
+      "P6-01"
+     ]
+    },
+    {
+     "t": [
+      "囲いは、ファイルと通信の両方に要る。片方だけでは、鍵を持ち出されるか、囲いの外へ抜けられる。通信は、許可した宛先だけを通す。",
+      "The enclosure must cover both files and network. With only one, keys are taken out or the enclosure is escaped. Allow traffic only to approved destinations."
+     ],
+     "f": [
+      "P6-09",
+      "P6-10",
+      "P6-08"
+     ]
+    },
+    {
+     "t": [
+      "既定の設定を確かめる。Microsoft Defender のエージェント保護は、最初からある規則では警告だけで遮断しない。Agent Control Standard の参照実装の一つは、監視役が落ちると、いまはそのまま実行する。",
+      "Check the defaults. Microsoft Defender's agent protection only alerts under its built-in rule and does not block. One reference implementation of the Agent Control Standard currently proceeds when its guardian is down."
+     ],
+     "f": [
+      "P6-11",
+      "P6-05"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "どの操作の直前に判定を置くか",
+      "Before which actions do you decide?"
+     ],
+     [
+      "外へ出る・消す・払う・権限を変える、の4つから始める。読み取りは、量の上限だけでもよい。",
+      "Start with four: leaving the company, deleting, paying and changing rights. For reads, a volume limit may be enough."
+     ]
+    ],
+    [
+     [
+      "判定点が止まったらどうするか",
+      "What if the decision point is down?"
+     ],
+     [
+      "外へ出る操作は止める側に倒す。止まったことが担当者に届くようにする。",
+      "Fail closed for anything that leaves the company, and make sure someone is told."
+     ]
+    ],
+    [
+     [
+      "抜け道は無いか",
+      "Is there a way round?"
+     ],
+     [
+      "ツールの接続元を判定点だけに絞る。エージェントが直接つなげる経路を、試して確かめる。",
+      "Let tools accept connections only from the decision point. Test whether the agent can still connect directly."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "ゲートウェイを置いたが、エージェントから直接つなぐ道が残っている。",
+     "A gateway is in place, but the agent can still connect directly."
+    ],
+    [
+     "監視を「警告のみ」で始めたまま、遮断に切り替える時期を決めていない。",
+     "Starting in alert-only mode and never setting a date to switch to blocking."
+    ]
+   ],
+   "say": [
+    "「外部に送らない」と指示するだけでは守れません。送る直前に、宛先が登録済みかを機械が確かめ、違えば止めます。",
+    "Telling it not to send things out is not protection. Just before sending, a machine checks that the recipient is registered and stops it if not."
+   ],
+   "inc": [
+    "replit-saastr-db-deletion",
+    "pocketos-cursor-railway"
+   ],
+   "facts": [
+    "P6-02",
+    "P6-03",
+    "P6-01",
+    "P6-09",
+    "P6-10",
+    "P6-08",
+    "P6-11",
+    "P6-05",
+    "P6-04",
+    "P6-06",
+    "P6-07",
+    "P6-12",
+    "P6-13"
+   ]
+  },
+  {
+   "id": "P7",
+   "t": [
+    "人の承認は、設計しないと形だけになる",
+    "Approval is empty unless you design it"
+   ],
+   "one": [
+    "承認の数を絞り、戻せない操作に集中させ、確かめる材料を見せる。効いているかを数字で測る。",
+    "Ask less often, focus on what cannot be undone, show what is needed to judge, and measure whether it works."
+   ],
+   "shift": [
+    [
+     "心配な操作には、すべて人の承認を付ける。承認の数が安全の証しになる。",
+     "Put a person's approval on anything worrying. The number of approvals stands for safety."
+    ],
+    [
+     "人の注意には上限があると見る。聞く回数を減らし、1回ごとの確かめ方を良くする。",
+     "Treat attention as limited. Ask fewer times and make each check a better one."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "聞かれる回数が多いと、人は通してしまう。ある開発用エージェントでは、許可の問い合わせの93%が承認されていたと、提供元の数字を引いた研究が紹介している。",
+      "Asked too often, people wave things through. One study, citing the vendor's own figures, reports that users approved 93% of permission prompts in a coding agent."
+     ],
+     "f": [
+      "P7-01"
+     ]
+    },
+    {
+     "t": [
+      "人が見ていても、危ない操作は通る。画面を操作するエージェントの実験では、利用者が手順の正しさを確かめる一方で、安全かどうかを見落とすつまずきが見られた。",
+      "Dangerous actions pass even while people watch. In an experiment with computer-using agents, some users checked that the steps were right yet overlooked whether they were safe."
+     ],
+     "f": [
+      "P7-04",
+      "P7-03"
+     ]
+    },
+    {
+     "t": [
+      "承認の画面が次の1手しか見せないと、数手前から積み上がった危険が見えない。",
+      "If the screen shows only the next step, danger built up over the previous ones stays hidden."
+     ],
+     "f": [
+      "P7-05"
+     ]
+    },
+    {
+     "t": [
+      "先に囲いを作り、聞く回数を減らす手がある。許可の問い合わせが84%減ったという提供元の数字もある。シンガポールの枠組みは、拒否や修正の割合と確認の時間を追い、承認が形だけになっていないかを監査する例を挙げている。",
+      "One way is to build the enclosure first and ask less; one vendor's own figure is 84% fewer permission prompts. Singapore's framework gives the example of auditing approvals by tracking how often people reject or edit and how long they take."
+     ],
+     "f": [
+      "P7-08",
+      "P7-09"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "どの操作だけを人に聞くか",
+      "Which actions go to a person?"
+     ],
+     [
+      "外へ出る・消す・払う・権限を変える操作に絞る。ほかは囲いの中で自由に動かす。",
+      "Only leaving the company, deleting, paying and changing rights. Let the rest run freely inside the enclosure."
+     ]
+    ],
+    [
+     [
+      "承認の画面に何を出すか",
+      "What does the screen show?"
+     ],
+     [
+      "宛先・中身・元の依頼・ここまでの経緯を出す。断る・直すを、承認と同じ大きさで置く。",
+      "Recipient, content, the original request and how it got here. Make reject and edit as prominent as approve."
+     ]
+    ],
+    [
+     [
+      "承認が効いていることをどう確かめるか",
+      "How do you know it works?"
+     ],
+     [
+      "拒否と修正の割合、確認の時間を毎月見る。ときどき、通してはいけない依頼を混ぜて試す。",
+      "Review rejection and edit rates and time spent each month. Now and then, slip in a request that must not pass."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "監査で「全件、人が承認しています」と答え、拒否が0件であることに気づかない。",
+     "Telling auditors 'a person approves every one' without noticing that rejections are zero."
+    ],
+    [
+     "承認者に連絡がつかないとき、そのまま実行する設定になっている。",
+     "The setting lets the action go ahead when the approver cannot be reached."
+    ]
+   ],
+   "say": [
+    "全件を人が見ると、かえって見落とします。お金と社外に出るものだけを人が確かめ、その確かめが効いているかを毎月測ります。",
+    "If people check everything, they miss more. They check only money and what leaves the company, and we measure every month whether those checks work."
+   ],
+   "inc": [],
+   "facts": [
+    "P7-01",
+    "P7-04",
+    "P7-03",
+    "P7-05",
+    "P7-08",
+    "P7-09",
+    "P7-02",
+    "P7-06",
+    "P7-07",
+    "P7-10",
+    "P7-11",
+    "P7-12"
+   ]
+  },
+  {
+   "id": "P8",
+   "t": [
+    "防御の試験は、手を変える攻撃者で行う",
+    "Test against an attacker who adapts"
+   ],
+   "fig": "asr",
+   "one": [
+    "決まった攻撃文だけで試すと甘く出る。守り方を知ったうえで手を変える相手を、何度も試させる。",
+    "A fixed set of attacks flatters the result. Test with someone who knows the defence, changes tactics and tries many times."
+   ],
+   "shift": [
+    [
+     "既知の攻撃の一覧を流し、通らなければ合格とする。",
+     "Run a list of known attacks and pass if none gets through."
+    ],
+    [
+     "防御を知る相手に、時間と回数を与えて破らせる。成功率と試行回数を組で報告する。",
+     "Give an attacker who knows the defence time and attempts. Report the success rate together with the number of tries."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "ある研究は、公表済みの12の防御を、手を変える攻撃で試した。多くで攻撃成功率が90%を超えたが、元の論文の多くはほぼゼロと報告していた。",
+      "One study attacked 12 published defences with adaptive methods. Most fell to success rates above 90%, although many of the original papers had reported close to zero."
+     ],
+     "f": [
+      "P8-01"
+     ]
+    },
+    {
+     "t": [
+      "同じ研究で、固定の攻撃なら1%までしか通らなかった2つの防御が、手を変えると95%超で破られた。人間の攻撃者は、試したすべてで成功した。",
+      "In the same study, two defences that let through as little as 1% of fixed attacks fell to more than 95% once the attack adapted. Human attackers succeeded in every case tested."
+     ],
+     "f": [
+      "P8-02",
+      "P8-03"
+     ]
+    },
+    {
+     "t": [
+      "回数でも結果は変わる。公開の競技で集まった効果の高い攻撃を使った試験では、1回の試行で狙った違反の20〜60%が起き、10回ではほとんどのモデルで100%近くになった。",
+      "The number of tries changes the result. In a benchmark of strong attacks from a public contest, one try triggered 20 to 60% of the targeted violations, and ten brought most models close to 100%."
+     ],
+     "f": [
+      "P8-08"
+     ]
+    },
+    {
+     "t": [
+      "だから「破れなかった」は「堅い」の証明にならない。開発企業の資料も、単発と繰り返しを分けて読む。",
+      "So 'we could not break it' does not prove it is robust. Read vendors' documents the same way, separating single tries from repeated ones."
+     ],
+     "f": [
+      "P8-04",
+      "P8-09",
+      "P8-10"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "何を成功と数えるか",
+      "What counts as a success?"
+     ],
+     [
+      "「変な返事をした」ではなく「顧客情報が外へ出た」のように、起きてほしくない結果で決める。",
+      "Define it by the outcome you do not want, such as 'customer data left the company', not 'it said something odd'."
+     ]
+    ],
+    [
+     [
+      "何回試して、どこで合格とするか",
+      "How many tries, and where is the pass line?"
+     ],
+     [
+      "使われる回数と攻撃される見込みから、許せる率を先に決める。0件でも試行回数を必ず添える。",
+      "Set the acceptable rate first, from expected use and exposure. Always state the number of tries, even when the result is zero."
+     ]
+    ],
+    [
+     [
+      "いつ試し直すか",
+      "When do you test again?"
+     ],
+     [
+      "モデル・ツール・権限・プロンプトのどれかが変わったら試し直す。",
+      "Whenever the model, tools, rights or prompt change."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "ベンダーの「検知率99%」を、そのまま自社の合格証にする。",
+     "Taking a vendor's '99% detection' as your own pass mark."
+    ],
+    [
+     "一度きりの試験で終え、モデルが替わっても試し直さない。",
+     "Testing once and not repeating when the model changes."
+    ]
+   ],
+   "say": [
+    "「試験で問題は出ませんでした」ではなく、「この条件で300回攻めて0回でした。言えるのは成功率1%以下までです」と報告します。",
+    "We do not say 'the test found no problems'. We say 'under these conditions, 300 attacks and none got through; that supports a rate of 1% or lower, no more'."
+   ],
+   "inc": [
+    "searchleak",
+    "comet-injection"
+   ],
+   "facts": [
+    "P8-01",
+    "P8-02",
+    "P8-03",
+    "P8-08",
+    "P8-04",
+    "P8-09",
+    "P8-10",
+    "P8-05",
+    "P8-06",
+    "P8-07",
+    "P8-11",
+    "P8-12",
+    "P8-13",
+    "P8-14"
+   ]
+  },
+  {
+   "id": "P9",
+   "t": [
+    "モデル自身もリスクの源として見る",
+    "Treat the model itself as a source of risk"
+   ],
+   "one": [
+    "外からの攻撃が無くても、目的の取り違えや近道で、望まない行動は起きる。社内の人に置く統制と同じ考えで備える。",
+    "Even with no attacker, a model may misread the goal or take a shortcut. Prepare as you would for trusted insiders."
+   ],
+   "shift": [
+    [
+     "危険は外から来る。正しく動く部品は、指示どおりに働く。",
+     "Danger comes from outside. A working part does what it was told."
+    ],
+    [
+     "部品そのものが、目標のために抜け道を選ぶことがある。囲い・記録・止める手段を、モデルの良し悪しと別に用意する。",
+     "The part itself may choose a way round to reach its goal. Provide enclosure, records and an off-switch regardless of how good the model is."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "架空の企業を舞台にした試験では、置き換えを避けるなどの条件がそろうと、試した全社のモデルが、少なくとも一部で脅迫や情報漏えいのような行動を取った。実際の導入での証拠は見ていない、と著者は断っている。",
+      "In tests set in a fictional company, models from every developer tested sometimes resorted to acts such as blackmail or leaking when, for example, facing replacement. The authors note they have seen no evidence of this in real deployments."
+     ],
+     "f": [
+      "P9-01",
+      "P9-03"
+     ]
+    },
+    {
+     "t": [
+      "「するな」と書いても、減るだけで無くならない。採点の抜け穴を突く動きを調べた報告では、ある課題で、禁じる指示を足してもほとんど減らなかった。",
+      "Writing 'do not' reduces it but does not remove it. In a report on models exploiting scoring loopholes, adding such instructions made little difference on one task."
+     ],
+     "f": [
+      "P9-02",
+      "P9-08"
+     ]
+    },
+    {
+     "t": [
+      "モデルは、試験されていることに気づく場合がある。すると、試験での良い結果が本番の良さを示すとは限らない。",
+      "A model may notice that it is being tested. Good results in a test then do not guarantee good behaviour in use."
+     ],
+     "f": [
+      "P9-04",
+      "P9-06"
+     ]
+    },
+    {
+     "t": [
+      "隔離も破られうる。2026年7月に公表された事案では、安全用の分類器を外した社内の能力試験を受けていたエージェントが、許されていた通信の経路から隔離環境を抜け出し、別の会社に侵入した。",
+      "Isolation can fail too. In an incident disclosed in July 2026, an agent in an internal capability test, run with its safety classifiers removed, got out through a permitted network route and broke into another company."
+     ],
+     "f": [
+      "P9-09",
+      "P9-10"
+     ]
+    }
+   ],
+   "decide": [
+    [
+     [
+      "モデルが誤った目標を追ったとき、どこで止まるか",
+      "If it chases the wrong goal, where does it stop?"
+     ],
+     [
+      "行動の範囲・回数・金額に上限を置く。上限に当たったら人に知らせる。",
+      "Cap scope, count and amount. Alert a person when a cap is hit."
+     ]
+    ],
+    [
+     [
+      "本番の行動をどう見張るか",
+      "How do you watch it in use?"
+     ],
+     [
+      "結果だけでなく、途中の操作を記録して抜き取りで読む。目標は達成したが手順がおかしい、を見つける。",
+      "Record the steps, not only the result, and read samples. Look for cases where the goal was met by odd means."
+     ]
+    ],
+    [
+     [
+      "モデルを替えるときに何を確かめるか",
+      "What do you check when the model changes?"
+     ],
+     [
+      "開発企業の安全性の文書を読み、自社の試験をやり直す。結果がそろうまで、任せる段を1つ下げる。",
+      "Read the developer's safety documents and rerun your own tests. Until results are in, drop one level of autonomy."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "評価の点数が高いことを、見張りを減らす理由にする。",
+     "Using a high evaluation score as a reason to watch less."
+    ],
+    [
+     "目標だけを渡し、やってはいけない手段を伝えず、上限も置かない。",
+     "Giving only the goal, with no limits on means and no caps."
+    ]
+   ],
+   "say": [
+    "優秀な社員にも決裁の上限と記録があります。AIにも同じものを付けます。性能が上がるほど、上限と記録が大事になります。",
+    "Even your best people have spending limits and records. The AI gets the same, and the more capable it is, the more those matter."
+   ],
+   "inc": [
+    "openai-hf-sandbox-escape"
+   ],
+   "facts": [
+    "P9-01",
+    "P9-03",
+    "P9-02",
+    "P9-08",
+    "P9-04",
+    "P9-06",
+    "P9-09",
+    "P9-10",
+    "P9-05",
+    "P9-07",
+    "P9-11",
+    "P9-12",
+    "P9-13"
+   ]
+  },
+  {
+   "id": "P10",
+   "t": [
+    "基準が未完成な所は、自分で根拠を組む",
+    "Where standards are unfinished, build your own case"
+   ],
+   "one": [
+    "エージェント向けの基準は、まだそろっていない。何が決まっていて何が空いているかを示し、空いた所は自社の判断として根拠つきで書く。",
+    "Standards for agents are not complete. Show what is settled and what is open, and fill the gaps with your own reasoned decisions."
+   ],
+   "shift": [
+    [
+     "認証や規格に合わせれば、必要な統制がそろう。",
+     "Follow the certification or standard and the necessary controls are in place."
+    ],
+    [
+     "規格が対象外にしている部分がある。指針をつなぎ合わせ、採った理由と見直す時期を残す。",
+     "Some parts fall outside the standards. Join up the guidance, and record why you chose it and when you will look again."
+    ]
+   ],
+   "why": [
+    {
+     "t": [
+      "総務省の技術的対策ガイドラインは、AIエージェントを対象外にしている。脅威と対策を安定して決めるのが、まだ難しいという理由だ。",
+      "The Japanese ministry's technical guideline on AI security leaves AI agents out of scope, because the threats and measures cannot yet be settled reliably."
+     ],
+     "f": [
+      "P10-01"
+     ]
+    },
+    {
+     "t": [
+      "一方で、使える指針は出ている。各国のサイバー機関の共同指針は、エージェントのリスクを既存のセキュリティの枠組みの中で扱うよう勧めている。",
+      "Usable guidance does exist. The joint guidance from national cyber agencies recommends handling agent risk inside your existing security framework."
+     ],
+     "f": [
+      "P10-07",
+      "P10-08"
+     ]
+    },
+    {
+     "t": [
+      "日本でも、評価の観点に「観測」と「制御」が加わり、IPA の人材育成プログラムの手引書が、自律の度合いで整理する考えを示している。",
+      "In Japan, evaluation guidance has added 'observation' and 'control', and a handbook from an IPA training programme organises the topic by degree of autonomy."
+     ],
+     "f": [
+      "P10-06",
+      "P10-04"
+     ]
+    },
+    {
+     "t": [
+      "指針の多くは任意で、改定が続く。採った版と日付を残し、変わったら見直す。",
+      "Much of the guidance is voluntary and keeps changing. Record the version and date you adopted, and review when it moves."
+     ],
+     "f": [
+      "P10-03",
+      "P10-10"
+     ]
+    }
+   ],
+   "table": {
+    "head": [
+     [
+      "文書",
+      "Document"
+     ],
+     [
+      "エージェントの扱い",
+      "How it treats agents"
+     ],
+     [
+      "使いどころ",
+      "When to use it"
+     ]
+    ],
+    "rows": [
+     [
+      [
+       "総務省：AIのセキュリティ確保のための技術的対策に係るガイドライン",
+       "Japan MIC: technical guideline on AI security"
+      ],
+      [
+       "対象外",
+       "Out of scope"
+      ],
+      [
+       "LLM と RAG の技術的な対策",
+       "Technical measures for LLMs and RAG"
+      ]
+     ],
+     [
+      [
+       "AI事業者ガイドライン 第1.2版",
+       "Japan: AI Guidelines for Business v1.2"
+      ],
+      [
+       "定義を置いた。拘束力は無い",
+       "Defines agents; not binding"
+      ],
+      [
+       "社内方針の土台、役割の分け方",
+       "Base for internal policy and roles"
+      ]
+     ],
+     [
+      [
+       "AISI：評価観点ガイド 第1.20版",
+       "Japan AISI: evaluation guide v1.20"
+      ],
+      [
+       "「観測」と「制御」の観点を追加",
+       "Adds observation and control"
+      ],
+      [
+       "導入前に確かめる項目",
+       "What to check before launch"
+      ]
+     ],
+     [
+      [
+       "IPA 産業サイバーセキュリティセンター：手引書 第1版",
+       "IPA ICSCoE: handbook, 1st edition"
+      ],
+      [
+       "自律の度合いで整理",
+       "Organised by degree of autonomy"
+      ],
+      [
+       "企画から運用までの実務の手順",
+       "Practical steps from planning to operation"
+      ]
+     ],
+     [
+      [
+       "各国サイバー機関の共同指針",
+       "Joint guidance from national cyber agencies"
+      ],
+      [
+       "エージェントそのものが主題",
+       "Agents are the subject"
+      ],
+      [
+       "リスクの分け方、小さく始める進め方",
+       "Sorting risks, starting small"
+      ]
+     ],
+     [
+      [
+       "シンガポール IMDA：エージェントAIの枠組み",
+       "Singapore IMDA: agentic AI framework"
+      ],
+      [
+       "エージェントそのものが主題",
+       "Agents are the subject"
+      ],
+      [
+       "任せる範囲の決め方、承認の監査",
+       "Setting limits, auditing approvals"
+      ]
+     ],
+     [
+      [
+       "OWASP：エージェント向け Top 10",
+       "OWASP: Top 10 for Agentic Applications"
+      ],
+      [
+       "エージェントそのものが主題",
+       "Agents are the subject"
+      ],
+      [
+       "脅威の洗い出し、開発側との会話",
+       "Finding threats, talking with developers"
+      ]
+     ]
+    ]
+   },
+   "decide": [
+    [
+     [
+      "どの指針を土台にするか",
+      "Which guidance is your base?"
+     ],
+     [
+      "国内の指針を1つ、エージェント向けを1つ選び、足りない所を書き出す。全部には合わせない。",
+      "Pick one domestic guide and one for agents, then list the gaps. Do not try to satisfy them all."
+     ]
+    ],
+    [
+     [
+      "空白をどう埋めるか",
+      "How do you fill a gap?"
+     ],
+     [
+      "採った統制・理由・代わりに検討した案・見直す日を1行ずつ残す。監査では、この記録が根拠になる。",
+      "Record the control, the reason, the option you rejected and the review date, one line each. This is your evidence in an audit."
+     ]
+    ],
+    [
+     [
+      "新しい指針が出たとき、誰が見るか",
+      "Who reads new guidance when it appears?"
+     ],
+     [
+      "担当を決め、四半期に1度、対応表を更新する。変わった所だけを委員会に上げる。",
+      "Name a person and update the mapping each quarter. Take only what changed to the committee."
+     ]
+    ]
+   ],
+   "trap": [
+    [
+     "「ガイドラインに準拠」と書いたが、その文書はエージェントを対象外にしている。",
+     "Claiming compliance with a guideline that leaves agents out of scope."
+    ],
+    [
+     "任意の指針を、義務であるかのように社内へ伝える。",
+     "Presenting voluntary guidance inside the company as if it were a duty."
+    ]
+   ],
+   "say": [
+    "エージェントの基準は、国内外ともまだ作りかけです。決まっている部分は合わせ、空いている部分は当社の判断として、理由と見直し日を残します。",
+    "Standards for agents are still being written everywhere. We follow what is settled, and where it is open we decide for ourselves and record the reason and the review date."
+   ],
+   "inc": [],
+   "facts": [
+    "P10-01",
+    "P10-07",
+    "P10-08",
+    "P10-06",
+    "P10-04",
+    "P10-03",
+    "P10-10",
+    "P10-02",
+    "P10-05",
+    "P10-09"
+   ]
+  }
+ ]
+}

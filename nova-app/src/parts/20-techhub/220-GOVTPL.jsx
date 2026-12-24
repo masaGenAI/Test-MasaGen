@@ -700,7 +700,7 @@ function GovKit({ en, tab0 }) {
 }
 
 // ---------- 共有リンク（#megatech/govdojo/<画面>?キー=値）と提案系タブへの導線 ----------
-const GOV_MODES = ["home", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "profile", "usecase", "templates", "workshop", "lowcode", "kit", "fresh", "taxonomy", "exam"];
+const GOV_MODES = ["home", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "profile", "usecase", "templates", "workshop", "lowcode", "kit", "fresh", "taxonomy", "exam"];
 function govDeep() {
   try {
     const h = (window.location.hash || "").replace(/^#\/?/, "");
@@ -1568,27 +1568,39 @@ function GovDojo({ onTab } = {}) {
   const openIncident = (id) => { setFocusInc({ id, n: Date.now() }); setMode("incidents"); };
   // 画面の間の移動（ユースケースから判定演習・業界・実務キットへ）。上の画面切替を押したら消す
   const [nav, setNav] = useState(null);
-  const go = (m, o) => { setNav({ m, ...(o || {}), n: Date.now() }); setMode(m); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) {} };
+  // 移った先が画面の外に残らないよう、道場の画面切替の位置まで送る（ページの先頭だとタブ一覧だけが見える）
+  const navEl = useRef(null);
+  const go = (m, o) => { setNav({ m, ...(o || {}), n: Date.now() }); setMode(m); setTimeout(() => { try { const el = navEl.current; window.scrollTo({ top: el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 60) : 0, behavior: "smooth" }); } catch (e) {} }, 30); };
   const navOf = (m) => (nav && nav.m === m ? nav : null);
-  const modes = [["home", ["概要", "Overview"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]]];
+  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]]];
+  const modeName = (k) => { const m = modes.find((x) => x[0] === k); return m ? m[1][en ? 1 : 0] : k; };
   return (
     <div>
       <SectionTitle jp="AIセキュリティ・ガバナンス道場 — 読むだけでなく、判断を訓練する" en="AI Security & Governance Dojo — train judgment, not just reading" />
       <div style={{ fontSize: 11.5, color: C.muted, lineHeight: 1.7, background: C.surface2, border: `1px solid ${C.line}`, borderRadius: 8, padding: "8px 12px", marginBottom: 12 }}>
-        {en ? "Scope: AI-specific security and governance (AI use policy, risk tiering, SoA and vendor review, LLM threats, AI incidents). General IT security that AI sits on — EDR, SWG, CASB, ZTNA, SASE, static IPs, SIEM, DLP, ISMS — is in the IT Security Foundations tab next to this one."
-            : "対象：AI固有のセキュリティ・ガバナンス（AI利用規程・リスク階層化・SoA と第三者審査・LLM脅威・AIインシデント）。AIが乗る広義のITセキュリティ（EDR・SWG・CASB・ZTNA・SASE・固定IP・SIEM・DLP・ISMS など）は、隣の「ITセキュリティ基盤」タブにまとめています。"}
+        {en ? "Scope: AI-specific security and governance (AI use policy, risk tiering, SoA and vendor review, LLM and agent threats, AI incidents). General IT security that AI sits on — EDR, SWG, CASB, ZTNA, SASE, static IPs, SIEM, DLP, ISMS — is in the IT Security Foundations tab next to this one."
+            : "対象：AI固有のセキュリティ・ガバナンス（AI利用規程・リスク階層化・SoA と第三者審査・LLM とエージェントの脅威・AIインシデント）。AIが乗る広義のITセキュリティ（EDR・SWG・CASB・ZTNA・SASE・固定IP・SIEM・DLP・ISMS など）は、隣の「ITセキュリティ基盤」タブにまとめています。"}
       </div>
-      <div style={{ display: "flex", gap: 8, marginBottom: 16, flexWrap: "wrap" }}>
-        {modes.filter(([k]) => k !== "templates" || (GOVTPL && GOVTPL.list.length)).map(([k, label]) => (
-          <button key={k} className="gh-btn" onClick={() => { setNav(null); setMode(k); }} style={mode === k ? { borderColor: C.gold, color: C.gold, fontWeight: 700 } : {}}>{en ? label[1] : label[0]}</button>
+      <style>{SP_CSS}</style>
+      <nav ref={navEl} className="gov-nav" aria-label={en ? "Screens in this dojo" : "道場の画面"}>
+        {GOV_NAV_GROUPS.map(([g, ks]) => (
+          <React.Fragment key={g[0]}>
+            <span>{en ? g[1] : g[0]}</span>
+            <div>
+              {ks.filter((k) => k !== "templates" || (GOVTPL && GOVTPL.list.length)).map((k) => (
+                <button key={k} className="gh-btn" aria-pressed={mode === k} onClick={() => { setNav(null); setMode(k); }} style={{ padding: "6px 11px", fontSize: 12.5, ...(mode === k ? { borderColor: C.gold, color: C.gold, fontWeight: 700 } : {}) }}>{modeName(k)}</button>
+              ))}
+            </div>
+          </React.Fragment>
         ))}
-      </div>
-      {mode === "home" && <GovOverview en={en} onMode={setMode} />}
+      </nav>
+      {mode === "home" && <><SecPath en={en} go={go} onTab={onTab} modeName={modeName} /><GovOverview en={en} onMode={(k) => { setNav(null); setMode(k); }} /></>}
+      {mode === "agent" && <AgentSec key={(navOf("agent") || {}).n || 0} en={en} p0={navOf("agent") ? navOf("agent").p : null} d0={deep && deep.mode === "agent" ? deep.q.p : null} go={go} onIncident={openIncident} />}
       {mode === "diagrams" && <GovDiagrams en={en} onOpen={openIncident} />}
       {mode === "incidents" && <GovIncidents en={en} focus={focusInc} />}
       {mode === "usecase" && <GovUseCase en={en} go={go} onIncident={openIncident} onTab={onTab} deep={deep && deep.mode === "usecase" ? deep.q : null} />}
       {mode === "quiz" && <GovQuiz en={en} preset={navOf("quiz") ? navOf("quiz").preset : null} />}
-      {mode === "scenario" && <GovScenarios en={en} />}
+      {mode === "scenario" && <GovScenarios key={(navOf("scenario") || {}).n || 0} en={en} theme0={navOf("scenario") ? navOf("scenario").f : null} />}
       {mode === "workshop" && <GovWorkshop en={en} go={go} />}
       {mode === "risk" && <GovRiskPractice en={en} />}
       {mode === "regmap" && <GovRegMap en={en} deep={deep && deep.mode === "regmap" ? deep.q : null} />}
@@ -1652,8 +1664,8 @@ function TabAiQuality() {
 const STORE_KEY = "gafa_hub_v1";
 
 // ---------- TechHub 横断検索（タブ・用語・定量データ・規制・業界・事例・ユースケース・ひな形・企業・問題） ----------
-const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], dev: ["開発の用語", "Dev term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
-const THS_ORDER = ["tab", "uc", "tpl", "reg", "ind", "lex", "dev", "inc", "fb", "rule", "co", "aidd", "quiz"];
+const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], dev: ["開発の用語", "Dev term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], as: ["エージェントの考え方", "Agent principle"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
+const THS_ORDER = ["tab", "uc", "as", "tpl", "reg", "ind", "lex", "dev", "inc", "fb", "rule", "co", "aidd", "quiz"];
 function thsTabFromHash() {
   try { const m = (window.location.hash || "").replace(/^#\/?/, "").match(/^megatech\/([a-z0-9_]+)(?:[/?]|$)/); return m && TABS.some((x) => x.id === m[1]) ? m[1] : null; } catch (e) { return null; }
 }
@@ -1670,6 +1682,7 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     const add = (k, label, sub, extra, act) => out.push({ k, label, sub, act, nl: normalizeSearch(label), hay: normalizeSearch([label, sub, extra].filter(Boolean).join(" ")) });
     TABS.forEach((tb) => add("tab", t(lang, tb.k), "", [t("ja", tb.k), t("en", tb.k), tb.id].join(" "), () => setTab(tb.id)));
     ((typeof GOVUC !== "undefined" && GOVUC && GOVUC.list) || []).forEach((u) => add("uc", L(u.name), L(u.ex), [u.name.join(" "), u.ex.join(" ")].join(" "), () => goHash("#megatech/govdojo/usecase?u=" + u.key)));
+    AGENTSEC.principles.forEach((x) => add("as", L(x.t), L(x.one), [x.t.join(" "), x.one.join(" "), x.trap.map((w) => w.join(" ")).join(" "), x.why.map((w) => w.t.join(" ")).join(" ")].join(" "), () => goHash("#megatech/govdojo/agent?p=" + x.id)));
     ((typeof GOVTPL !== "undefined" && GOVTPL && GOVTPL.list) || []).forEach((x) => add("tpl", L(x.name), L(x.purpose), x.name.join(" "), () => goHash("#megatech/govdojo/templates?t=" + x.id)));
     GOVREG_ITEMS.forEach((x) => add("reg", L(x.short || x.name), L(GOVREG_RL[x.region] || [x.region, x.region]), [x.name.join(" "), (x.short || []).join(" "), x.id].join(" "), () => goHash("#megatech/govdojo/regmap?id=" + encodeURIComponent(x.id))));
     GOVIND.forEach((d) => {
