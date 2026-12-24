@@ -24,7 +24,7 @@ description: TechHub「セキュリティ・ガバナンス道場」の規制マ
 | `data/agentsec/` | 「学習の順路」（path.json）と「エージェント・セキュリティ」（principles.json・facts.json）。`python3 -I data/agentsec/build.py` で `219-AGENTSEC_DATA.jsx` を作る。画面の部品は `219-SECPATH.jsx`。**設計レビュー**（構成図10枚）は `reviews.json` → `python3 -I data/agentsec/build_reviews.py` → `219-REVDOJO_DATA.jsx`、画面の部品は `219-REVDOJO.jsx`。**攻撃試験**（練習12題・道具の手順書4本）は `tests.json`・`tools.json` → `build_tests.py` → `219-TESTDOJO_DATA.jsx`、画面は `219-TESTDOJO.jsx`。**論点体系の77問の答え**は `answers.json`・`tax_facts.json` → `build_answers.py` → `219-TAXANS_DATA.jsx`、画面は `219-TAXANS.jsx`（「論点体系」と「問いに答える」）。**成果物と口頭試問**は `works.json`・`work_facts.json` → `build_works.py` → `219-WORKS_DATA.jsx`、画面は `219-WORKS.jsx`。**毎月の事故分解**は `breakdowns.json` → `build_breakdowns.py` → `219-BREAKDOWN_DATA.jsx`、画面は `219-BREAKDOWN.jsx`（「インシデント事例」の中）。直し方は `data/agentsec/README.md` |
 | `nova-app/src/ProjectNova.jsx` | 画面。`GOVREG_ASOF`・`GOVREG_ITEMS`・`GOVIND`・`GOVLC`・`GOVKIT`・`GOVREG_CMP`・`GOVUC`・`GOVTPL` は **data から生成する**（手で直さない）。`GOVDOJO_BANK`（判定演習）と `GOVDOJO_SCENARIOS` は jsx が正本 |
 | `nova-app/scripts/validate-govdojo.mjs` | facts.json の照合。`npm run build` の前に自動で走る（prebuild） |
-| `scripts/` | build.py（生成）・urlcheck.py（出典の取り直し）・fetch.sh / h2t.py（取得。UA は nova-refs-check/1.0、robots.txt が禁じる URL は robots_ok.py で止めて取りに行かない）・qcheck.py（下書きの引用確認）・qlen.py（問題の長さ）・cite_index.py（根拠に指せる行の索引とポインタの解決）・tpl_check.py（ひな形と根拠の照合表） |
+| `scripts/` | build.py（生成）・urlcheck.py（出典の取り直し）・fetch.sh / h2t.py（取得。UA は nova-refs-check/1.0、robots.txt は同じ UA で読み、禁じる URL は robots_ok.py で止めて取りに行かない）・qcheck.py（下書きの引用確認）・qlen.py（問題の長さ）・cite_index.py（根拠に指せる行の索引とポインタの解決）・tpl_check.py（ひな形と根拠の照合表） |
 | `references/` | 調査・検算・作問の指示書（下の対応表を見る） |
 
 公開する画面には引用（quote）を出さない。出典は名前・種類・URL だけを出す。

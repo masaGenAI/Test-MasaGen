@@ -38,6 +38,9 @@
 9. 毎月の事故分解：`docs/govdojo-incidents-refresh.md` の「月に1件の分解」の手順（月次ソース更新から呼ばれる）。
 
 ## 取れなかった出典（2026-12-24）
-Anthropic・OpenAI の一部の記事、NIST（csrc・nvlpubs・nist.gov）、CISA・NSA・ASD の共同指針の本文は、robots.txt の方針で取得していない。共同指針は CISA の告知と英国 NCSC の解説で確かめた範囲だけを書いている。NIST のエージェント向け統制集は本文を確かめられないので載せていない。
+Anthropic・OpenAI の一部の記事、NIST（csrc・nvlpubs・nist.gov）、CISA・NSA・ASD の共同指針の本文は、まだ開いていない。共同指針は CISA の告知と英国 NCSC の解説で確かめた範囲だけを書いている。NIST のエージェント向け統制集は本文を確かめていないので載せていない。
+理由は2つに分かれる（2026-12-24 に `robots_ok.py` の読み方を直して確かめ直した。robots.txt を Python の既定の名前で読んでいたため、許可を禁止と取り違えていた）：
+- **次から開ける**：anthropic.com、openai.com、nist.gov・csrc・nvlpubs、etsi.org、notion.com、scan.netsecurity.ne.jp。確かめたのは各サイトの1つの場所だけ。開くページごとの判定は `fetch.sh` がする。開いても 403・ボット確認が返れば未取得のまま。
+- **開かない**：cisa.gov、iso.org、meti.go.jp、jftc.go.jp（robots.txt 自体が 403）、W3C の /TR/ と ai-native.jp（robots.txt が禁止）、cyber.gov.au（robots.txt が読めない）。
 
 論点体系の答えでは、ISO/IEC 42005（AI影響評価。有料規格）、経済産業省の営業秘密管理指針、公正取引委員会の生成AIの報告書の本文を開けていない。該当する答えは、業界別チェックの検証済みの行で言える範囲にとどめた。次は出典が見つからず、この道場の判断として書いている：可逆の4条件（S3-3）、例外を認める4条件と期限（G2-2・G2-3）、顧客環境の接続の許可の形式と書き込みの原則禁止（G16-1〜G16-3）、夜間・休日の当番（G11-3）。EU AI法73条（重大インシデント）がいつから実際に効くかは、113条の本文だけでは言い切れないので、答えでは法務に確かめるとしている。
