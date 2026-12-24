@@ -1069,6 +1069,223 @@
   "note": "国際行動規範は冒頭の3措置（リスクの特定・緩和、導入後の脆弱性対応、透明性報告）を中心に確認し、全措置の網羅は未実施。G7首脳声明（2023年10月30日・12月6日）などの成果文書本体、フレンズグループ（2024年5月発足）の参加国数、アクションプラン2026の内容は未確認。"
  },
  {
+  "id": "int-careful-agentic-ai",
+  "region": "国際",
+  "kind": "ガイドライン",
+  "name": [
+   "エージェント型AIサービスの慎重な導入（米・豪・加・NZ・英の共同指針）",
+   "Careful Adoption of Agentic AI Services (joint guidance)"
+  ],
+  "short": [
+   "エージェントAI共同指針",
+   "Agentic AI Joint Guide"
+  ],
+  "status": [
+   "2026年5月1日に米CISA・NSA、豪ASD、加・NZ・英のサイバー機関が共同で公表した。指針の原文は取得できておらず、内容はCISAの案内と英NCSCの要約による。12月に改定版が出たとする二次情報がある（CISAの表示は12月11日。改定版の本文は未確認）",
+   "Released on 1 May 2026 by CISA, NSA, ASD and the Canadian, New Zealand and UK cyber agencies. The guidance itself was not retrieved; this entry relies on CISA's announcement and the UK NCSC's summary. Secondary sources report a revised version in December (dated 11 December by CISA; revised text not verified)."
+  ],
+  "dates": [
+   {
+    "d": "2026-05-01",
+    "ev": [
+     "共同指針を公表",
+     "Joint guidance released"
+    ]
+   },
+   {
+    "d": "2026-12-11",
+    "ev": [
+     "CISAが改定版を掲載（二次情報）",
+     "CISA posted a revised version (secondary source)"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "CISAの案内：権限昇格、創発的な挙動、説明責任の空白などの新しいリスクを挙げる",
+    "CISA's announcement: new risks include privilege escalation, emergent behaviours and accountability gaps"
+   ],
+   [
+    "NCSCの要約：広いアクセス、予測しにくい挙動、問題の見つけにくさ、説明の難しさ",
+    "NCSC's summary: broader access, unpredictable behaviour, harder-to-spot problems and harder explanation"
+   ],
+   [
+    "CISAの案内：既存のサイバーセキュリティの枠組みとリスク姿勢に合わせて管理する",
+    "CISA's announcement: align agent risk management with existing cyber security frameworks and risk posture"
+   ],
+   [
+    "改定版：ハーネスの定義、マネージドサービス事業者への依存、事例を加えた（二次）",
+    "Revision: adds a harness definition, reliance on managed service providers and a case study (secondary)"
+   ]
+  ],
+  "who": [
+   "エージェント型AIの設計・開発・導入・運用に関わる組織や担当者。CISAの案内は、任務に不可欠な環境への組み込みが進んでいることを背景に挙げる。取得した案内と要約に、域外適用の記載は見当たらない",
+   "Organisations and people who design, develop, deploy or operate agentic AI; CISA notes growing use in mission-critical environments. The announcement and summary obtained mention no extraterritorial reach."
+  ],
+  "duty": [
+   [
+    "（任意）小さく始め、低リスクの業務だけに使い、範囲を区切って段階的に広げる",
+    "(Voluntary) Start small, use agents only for low-risk tasks and expand in bounded steps"
+   ],
+   [
+    "（任意）広範・無制限のアクセスを与えない。特に機微なデータと重要システム",
+    "(Voluntary) Do not grant broad or unrestricted access, especially to sensitive data or critical systems"
+   ],
+   [
+    "（任意）多層防御、強いID管理、堅固な監督の仕組みを整える",
+    "(Voluntary) Use layered defences, strong identity management and robust oversight"
+   ],
+   [
+    "（任意）包括的な脅威モデリング、継続監視、定期的なセキュリティ評価を行う",
+    "(Voluntary) Carry out comprehensive threat modelling, continuous monitoring and regular security assessments"
+   ]
+  ],
+  "penalty": [
+   "取得した案内と要約に罰則の記載は見当たらない。二次情報は、規制ではなく任意の指針だと説明する",
+   "No penalty appears in the announcement or summary obtained. A secondary source describes it as voluntary guidance, not a regulation."
+  ],
+  "jp": [
+   "AIエージェントそのものが対象。日本の機関は共同作成者に含まれない。任意の指針で、日本企業に義務を課すものではない。エージェントの権限、監視、止められる人の決め方を点検する材料に使える。引用する前に、12月の改定版の原文を確かめる",
+   "It is about AI agents. No Japanese agency is a co-author. It is voluntary guidance and creates no duty for Japanese firms. Use it to review agent permissions, monitoring and who can stop an agent. Check the December revision itself before citing."
+  ],
+  "src": [
+   {
+    "name": "CISA bulletin: Guidance on Adopting Agentic AI Services（2026-05-01）",
+    "kind": "一次",
+    "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/41544ff",
+    "quote": [
+     "Today, CISA—along with Australian Signals Directorate’s Australian Cyber Security Centre (ASD’s ACSC), National Security Agency (NSA), Canadian Centre for Cyber Security, New Zealand National Cyber Security Centre (NCSC-NZ), and United Kingdom National Cyber Security Centre (NCSC-UK)—released joint guidance",
+     "05/01/2026 9:00 AM EDT",
+     "However, their autonomy and interconnectedness introduce new cybersecurity risks, including privilege escalation, emergent behaviors, and accountability gaps.",
+     "Limiting agent autonomy by ensuring agents are not granted broad or unrestricted access—especially to sensitive data or critical systems."
+    ]
+   },
+   {
+    "name": "UK NCSC, Thinking carefully before adopting agentic AI（共同指針の要点）",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Thinking-carefully-before-adopting-agentic-AI.pdf",
+    "quote": [
+     "However, the extra autonomy and complexity of agentic systems can increase the attack surface and make behaviour\nharder to predict, test and govern.",
+     "sets out why organisations should start small, use agents only for low-risk tasks, and apply established cyber security\ncontrols from the outset.",
+     "harder to spot problems – particularly when actions occur faster than humans can meaningfully review them"
+    ]
+   },
+   {
+    "name": "Questa AI（改定版の紹介。事業者のブログ）",
+    "kind": "二次",
+    "url": "https://www.questa-ai.com/privacy-cafe/ai-agents-create-a-governance-nightmare-for-enterprises",
+    "quote": [
+     "On December 11, 2026, CISA posted a revised version of \"Careful Adoption of Agentic AI Services\"",
+     "it defines the system's harness and integrates harness-specific considerations across the recommendations; it adds managed service providers as a security-critical dependency",
+     "It is voluntary guidance, not a regulation."
+    ]
+   },
+   {
+    "name": "Cloud Security Allianceの調査メモの転載（wpnews、2026-12-23）",
+    "kind": "二次",
+    "url": "https://wpnews.pro/news/five-eyes-agentic-ai-guidance-revised-harnesses-and-managed-providers",
+    "quote": [
+     "CISA lists a revision date of 11 December 2026, and NCSC-NZ lists a publication date of 14 December 2026",
+     "A copy hosted by the U.S. Department of Defense is dated 30 April 2026",
+     "it adds a vendor-neutral case study on keeping agents within scope"
+    ]
+   }
+  ],
+  "note": "指針の原文は、5月版も12月の改定版も未取得。リスクの分類の全体と、設計・導入・運用の段階別の勧告は未確認。改定版の日付は、二次情報でCISAが12月11日、NZのNCSCが12月14日と分かれる。5月1日はCISAの案内の日付で、米国防総省の掲載版は4月30日付とする二次情報がある。",
+  "asof": "2026-12-24"
+ },
+ {
+  "id": "int-ai-ot-principles",
+  "region": "国際",
+  "kind": "ガイドライン",
+  "name": [
+   "OT（制御技術）へのAI組み込みを安全に行うための原則（米・豪などの共同指針）",
+   "Principles for the Secure Integration of Artificial Intelligence in Operational Technology"
+  ],
+  "short": [
+   "OT向けAI組込み原則",
+   "AI in OT Principles"
+  ],
+  "status": [
+   "2025年12月3日に公表。米CISAと豪ASDが共同で作成し、米NSA・FBIと、加・独・蘭・NZ・英の機関が協力した。要件を課さず、この文書に沿った行動はすべて任意だと明記する",
+   "Published 3 December 2025. Co-authored by CISA and ASD in collaboration with NSA, FBI and Canadian, German, Dutch, New Zealand and UK agencies. It states that it imposes no requirements and that all actions under it are voluntary."
+  ],
+  "dates": [
+   {
+    "d": "2025-12-03",
+    "ev": [
+     "初版を公表",
+     "Initial version published"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "原則1：AI固有のリスクと安全な開発のライフサイクルを理解し、人を教育する",
+    "Principle 1: Understand AI's unique risks and the secure development lifecycle; educate staff"
+   ],
+   [
+    "原則2：OTでAIを使う理由、データの安全、ベンダーの役割、統合の課題を検討する",
+    "Principle 2: Weigh the business case, data security, the role of vendors and integration challenges"
+   ],
+   [
+    "原則3：統治と保証の枠組みを作り、試験と評価を続ける",
+    "Principle 3: Establish governance and assurance frameworks, and keep testing and evaluating"
+   ],
+   [
+    "原則4：監督とフェイルセーフの仕組みを、AIとAIを使うOTに組み込む",
+    "Principle 4: Embed oversight and failsafe practices into AI and AI-enabled OT"
+   ]
+  ],
+  "who": [
+   "重要インフラの所有者・運用者。機械学習、LLM、AIエージェントを主な範囲とし、従来の統計モデルなどを使うシステムにも応用できるとする。域外適用の記載は見当たらない",
+   "Critical infrastructure owners and operators. The focus is ML, LLMs and AI agents; it may also be applied to systems using traditional statistical modelling. It mentions no extraterritorial reach."
+  ],
+  "duty": [
+   [
+    "（任意）OTの安全判断に、LLMなどのAIは「ほぼ確実に使うべきでない」とする",
+    "(Voluntary) AI such as LLMs \"almost certainly should not be used\" to make OT safety decisions"
+   ],
+   [
+    "（任意）人の介在なしに、AIがOTを能動的に制御することを制限する",
+    "(Voluntary) Limit active control of OT by AI without a human in the loop"
+   ],
+   [
+    "（任意）OT網からデータを押し出す構成を優先し、常時の内向き接続を与えない",
+    "(Voluntary) Prefer push-based designs without persistent inbound access to OT"
+   ],
+   [
+    "（任意）従来の自動化や手動に戻すフェイルセーフを備え、事故対応計画を更新する",
+    "(Voluntary) Provide failsafes that revert to conventional automation or manual, and update incident response plans"
+   ]
+  ],
+  "penalty": [
+   "取得した本文に罰則の記載は見当たらない。この文書に沿った行動はすべて任意だと明記する",
+   "No penalty appears in the text obtained; it states that all actions under it are voluntary."
+  ],
+  "jp": [
+   "AIエージェントも範囲に入る。日本の機関は作成者に含まれず、日本企業に義務を課すものではない。重要インフラや工場の制御にLLMやエージェントを入れる案件では、安全判断をAIに任せないこと、AIを止めて従来の自動化や手動に戻せることを、設計の条件に置くとよい",
+   "AI agents are in scope. No Japanese agency is an author and it creates no duty for Japanese firms. For LLMs or agents in critical infrastructure or plant control, it is sensible to make two points design conditions: AI does not make safety decisions, and you can stop it and go back to conventional automation or manual."
+  ],
+  "src": [
+   {
+    "name": "Principles for the Secure Integration of AI in OT（FBI IC3掲載）",
+    "kind": "一次",
+    "url": "https://www.ic3.gov/CSA/2025/251215.pdf",
+    "quote": [
+     "Publication: December 3, 2025",
+     "The scope of this guidance focuses on ML- and large language model (LLM)-based AI and AI\nagents because integrating OT with these types of AI systems involves more complex safety and security\nconsiderations.",
+     "As\nsuch, AI such as LLMs almost\ncertainly should not be used to make\nsafety decisions for OT environments.",
+     "Limit active control of OT infrastructure by AI without a human in the loop",
+     "This document does not create policies, impose requirements, mandate actions, or override existing legal\nor regulatory obligations.",
+     "All actions taken under this document are voluntary"
+    ]
+   }
+  ],
+  "note": "確認したのはFBIのIC3に掲載された初版（2025年12月3日）。2026年1月の改訂版らしい掲載場所が検索で見つかったが、本文は未取得で、改訂の有無と差分は未確認。原則4の表題は、冒頭の一覧と章の見出しで異なる（この項目は章の見出しに合わせた）。",
+  "asof": "2026-12-24"
+ },
+ {
   "id": "jp-meti-contract-checklist",
   "region": "日本",
   "kind": "ガイドライン",
@@ -1160,6 +1377,210 @@
    }
   ],
   "note": "チェックリスト本文（約3万字）は目次・背景・対象者・4.2.1の留意点を中心に確認し、個々のチェック項目の中身は未確認。令和7年2月版以降の改訂の有無は未確認。"
+ },
+ {
+  "id": "jp-mic-ai-security-guideline",
+  "region": "日本",
+  "kind": "ガイドライン",
+  "name": [
+   "総務省「AIのセキュリティ確保のための技術的対策に係るガイドライン」",
+   "MIC Guidelines on Technical Measures for Ensuring AI Security"
+  ],
+  "short": [
+   "総務省AIセキュリティGL",
+   "MIC AI Security GL"
+  ],
+  "status": [
+   "総務省が2026年3月27日に公表した。技術的対策の例を示す指針で、AIエージェントは対象外。新たな脅威の動向に応じて、追補などの対応を図るとしている",
+   "Published by MIC on 27 March 2026. It gives example technical measures; AI agents are out of scope. MIC says it will respond to new threats, for example by adding supplements as needed."
+  ],
+  "dates": [
+   {
+    "d": "2025-12-26",
+    "ev": [
+     "案の意見募集を開始（2026年1月29日まで）",
+     "Public comment on the draft opened (until 29 January 2026)"
+    ]
+   },
+   {
+    "d": "2026-03-27",
+    "ev": [
+     "ガイドラインを策定・公表",
+     "Guidelines adopted and published"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "主な脅威はプロンプトインジェクション（直接・間接）とDoS攻撃",
+    "Main threats: direct and indirect prompt injection, and denial-of-service attacks"
+   ],
+   [
+    "ほかにデータポイズニング、細工をしたモデルの導入、モデル抽出も挙げる",
+    "Also notes data poisoning, introduction of tampered models and model extraction"
+   ],
+   [
+    "開発者と提供者それぞれの対策と、チャットボット2事例の分析を示す",
+    "Sets out measures for developers and providers, and analyses two chatbot cases"
+   ],
+   [
+    "AI事業者ガイドラインの読者が、LLMの具体的なセキュリティ手法として参照できる",
+    "Readers of the AI Guidelines for Business can refer to it for concrete LLM security methods"
+   ]
+  ],
+  "who": [
+   "AI事業者ガイドラインが定義するAI開発者とAI提供者が想定読者。対象はLLMと、LLMを含むAIシステムが中心。AI利用者は想定読者に挙げていない",
+   "Intended readers are AI developers and AI providers as defined in the AI Guidelines for Business. It mainly covers LLMs and systems containing them. AI users are not listed as readers."
+  ],
+  "duty": [
+   [
+    "（任意）開発者：安全基準などを学習させ、不正な指示への耐性を高める",
+    "(Voluntary) Developers: train the model on safety standards to resist malicious instructions"
+   ],
+   [
+    "（任意）提供者：システムプロンプトの工夫と、入力・外部データ・出力の検証",
+    "(Voluntary) Providers: harden system prompts; validate inputs, external data and outputs"
+   ],
+   [
+    "（任意）提供者：オーケストレータやRAGの権限を必要最小限・適切にする",
+    "(Voluntary) Providers: least privilege for the orchestrator and proper access rights for RAG"
+   ],
+   [
+    "（任意）両者：監査ログ、レートリミット、権限管理、構成要素の信頼性確認も必要だとする",
+    "(Voluntary) Both: it also calls for audit logs, rate limits, access management and checks on components"
+   ]
+  ],
+  "penalty": [
+   "取得した本文に罰則の記載は見当たらない。責任主体を決める趣旨ではなく、各組織が合理的な対策を選ぶための指針とされる",
+   "No penalty appears in the text obtained. It does not aim to settle who is responsible for a threat; it is a guide for each organisation to choose reasonable measures."
+  ],
+  "jp": [
+   "AIエージェントは対象外である。技術が急激に発展する途上で、特有の脅威と対策を安定して確定できないためとする。エージェントを扱う場合は、エージェントを対象に含むAISIの評価観点ガイド（第1.20版）なども併せて確認する。LLMを組み込むサービスの提供者は、調達や設計審査の確認項目の材料にできる。対策を講じても脅威の要因を完全に除くことは難しいとし、複数の対策を重ねる前提で書かれている",
+   "AI agents are out of scope, because the technology is changing fast and their specific threats and measures cannot yet be settled. If you use agents, also check guides that cover them, such as the AISI evaluation guide (Version 1.20). Providers of LLM-based services can draw on it for procurement and design review. It says measures cannot fully remove the causes of threats and assumes several are combined."
+  ],
+  "src": [
+   {
+    "name": "総務省 報道資料（2026年3月27日）",
+    "kind": "一次",
+    "url": "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00282.html",
+    "quote": [
+     "令和8年3月27日\n「AIのセキュリティ確保のための技術的対策に係るガイドライン」（案）に対する意見募集の結果及びガイドラインの公表",
+     "令和7年12月26日（金）から令和8年1月29日（木）までの間、意見募集を実施し"
+    ]
+   },
+   {
+    "name": "総務省「AIのセキュリティ確保のための技術的対策に係るガイドライン」本編",
+    "kind": "一次",
+    "url": "https://www.soumu.go.jp/main_content/001064125.pdf",
+    "quote": [
+     "AI エージェントについては、技術が急激な発展の途上にあり、これに特有の脅威\nや対策を安定的に確定することが現時点では困難であることから、対象外としている。",
+     "想定読者は、AI 事業者ガイドラインが定義する AI 開発者及び AI 提供者である。",
+     "本ガイドラインでは、攻撃の具体的な可能性が比較的高いと考えられるプロンプトイン\nジェクション攻撃及び DoS 攻撃（サービス拒否攻撃）への対策を主に示す。",
+     "これらの対策例を実装した場合においても、AI の性質上、脅威を生じさせる要因等を完\n全に排除することは困難である点について留意が必要である。",
+     "各組織が自らの状況に応じて合理的な対策を選択するための指針として提供する\nものである。"
+    ]
+   }
+  ],
+  "note": "別添（付属資料）の本文は未確認。公表後に追補が出たかも未確認。本文が参照するAI事業者ガイドラインは第1.1版。",
+  "asof": "2026-12-24"
+ },
+ {
+  "id": "jp-ipa-genai-agent-handbook",
+  "region": "日本",
+  "kind": "ガイドライン",
+  "name": [
+   "「生成AIおよびAIエージェントを安全に活用するための手引書」第1版（IPA産業サイバーセキュリティセンター 中核人材育成プログラム9期生）",
+   "Handbook for the Safe Use of Generative AI and AI Agents, 1st edition (IPA ICSCoE training programme, 9th cohort)"
+  ],
+  "short": [
+   "AI活用手引書（IPA9期生）",
+   "AI Handbook (IPA cohort)"
+  ],
+  "status": [
+   "2026年7月31日にIPAのサイトで第1版を公開。中核人材育成プログラム9期生の卒業プロジェクトの成果物。IPAの意見を代表するものではなく著者の見解に基づくと明記し、有効期限は発行日から2年間",
+   "1st edition released on the IPA site on 31 July 2026, as a graduation project of the 9th ICSCoE training cohort. It states that it reflects the authors' views and does not represent IPA's opinion, and that it is valid for two years from issue."
+  ],
+  "dates": [
+   {
+    "d": "2026-07-31",
+    "ev": [
+     "第1版を公開",
+     "1st edition released"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "全社ガバナンス、ライフサイクル、被害、固有リスク評価、対策で構成",
+    "Covers company-wide governance, life cycle, harms, inherent-risk assessment and measures"
+   ],
+   [
+    "情報漏洩、権限外の操作など7つの発生被害を定め、低・中・高で評価",
+    "Defines seven harms, such as data leaks and unauthorised actions, rated low/medium/high"
+   ],
+   [
+    "生成AIとエージェントは明確に分けず、機能の範囲とリスクの性質で整理",
+    "Does not strictly separate generative AI from agents; sorts by functions and risk"
+   ],
+   [
+    "対策を技術要件・運用対策・人的統制の3つに分けて示す",
+    "Groups measures into technical requirements, operational measures and human controls"
+   ]
+  ],
+  "who": [
+   "想定読者はAI導入者、AI管理者、セキュリティ担当者。自社開発と、外部からの購入・利用の両方が対象。フィジカルAIと、限られた組織だけが使える「カバードモデル」は対象外",
+   "Intended readers: AI adopters, AI administrators and security staff. Covers both in-house development and purchased services. Physical AI and 'covered models' open only to limited organisations are out of scope."
+  ],
+  "duty": [
+   [
+    "（任意）次の段階へ移る前に関係者で協議し、残存リスクの扱いを文書にする",
+    "(Voluntary) Before moving to the next phase, consult stakeholders and document how residual risks are handled"
+   ],
+   [
+    "（任意）提供者への技術要件をRFPや調達仕様書に書き、契約で合意する",
+    "(Voluntary) Put technical requirements for providers in RFPs and specifications, and agree them by contract"
+   ],
+   [
+    "（任意）決済やデータの外部送信など高リスクの操作は、実行前の人の承認を必須にする",
+    "(Voluntary) Make human approval mandatory before high-risk actions such as payments or sending data out"
+   ],
+   [
+    "（任意）承認対象は重要度で絞り、それ以外はAIの自律実行を認める",
+    "(Voluntary) Limit approvals by importance and let the AI act on its own otherwise"
+   ]
+  ],
+  "penalty": [
+   "取得した本文に罰則の記載は見当たらない。法的な助言ではないとされる",
+   "No penalty appears in the text obtained. The handbook says it is not legal advice."
+  ],
+  "jp": [
+   "AIエージェントを対象に含む。生成AIとの区別よりも、自律性の程度が実務上重要だとする。自律性が高いほど、リスクの影響範囲が広がる傾向があるとする。全出力に承認を求めると承認疲れで形だけになるため、対象を絞る。技術要件は10項目あるが、難しいものや研究段階のものも含み、すべて要求できるとは限らない。SaaSで交渉できない場合は、提供者が第三者のAI脆弱性診断を受けたかで間接的に評価する方法を示す。IPAの公式見解として社内や顧客に説明しない",
+   "AI agents are in scope. In practice the degree of autonomy matters more than the line between generative AI and agents; higher autonomy tends to widen the impact. Asking approval for every output causes fatigue, so narrow the targets. Ten technical requirements are listed, but some are hard or research-stage and cannot all be demanded. For SaaS that cannot be negotiated, check whether the provider had a third-party AI vulnerability assessment. Do not present it as IPA's official view."
+  ],
+  "src": [
+   {
+    "name": "IPA 公開ページ「セキュリティ担当者のための生成AIセキュリティ」",
+    "kind": "一次",
+    "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2026/ai-security.html",
+    "quote": [
+     "2026年7月31日\n「セキュリティ担当者のための生成AIセキュリティ」を公開しました。",
+     "中核人材育成プログラム 卒業プロジェクト 第9期生"
+    ]
+   },
+   {
+    "name": "IPA掲載「生成AIおよびAIエージェントを安全に活用するための手引書」第1版",
+    "kind": "一次",
+    "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2026/rcu1hd0000018kkn-att/rcu1hd0000019kwj.pdf",
+    "quote": [
+     "実務上重要なのは両者の区別\nよりも、AI システムが持つ自律性の程度である。",
+     "人間の承認が必要な操作\nを業務リスクに基づいて明確に定義し、それ以外は AI システムの自律実行を許容するという判断軸を設\nけることが実効性の鍵となる。",
+     "以下のような高リスクな操作については、AI システムが自動実行する前に人間\nの承認を必須とするワークフローを組み込むべきである。",
+     "本書に記載の内容は、独立行政法人情報処理推進機構および産業サイバーセキュリティセンターの意\n見を代表するものではなく、著者の見解に基づいている。\n本書の有効期限は、発行日から 2 年間とする。"
+    ]
+   }
+  ],
+  "note": "付録（被害ごとの対策の組み合わせ）と、第4・5章の評価基準の細部は一部だけ確認した。",
+  "asof": "2026-12-24"
  },
  {
   "id": "us-eo-14179",
@@ -2080,6 +2501,137 @@
    }
   ],
   "note": "NIST AI 100-1／600-1 のPDF本体（nvlpubs.nist.gov）は取得できなかったため、公式ページと刊行物ページの記載に基づく。govern・map・measure・manageの各機能の詳細や、600-1が挙げるリスク区分は本文を読んでいないため記載していない。重要インフラ向けプロファイルの内容も未確認（コンセプトノートの存在のみ）。"
+ },
+ {
+  "id": "us-nist-agent-security",
+  "region": "米国（連邦）",
+  "kind": "ガイドライン",
+  "name": [
+   "NISTのAIセキュリティ文書とAIエージェントの取り組み（統制オーバーレイ草案、Cyber AI Profile予備草案など）",
+   "NIST AI security drafts and work on AI agents (draft control overlays, preliminary draft Cyber AI Profile and related)"
+  ],
+  "short": [
+   "NISTのAI対策草案",
+   "NIST AI Drafts"
+  ],
+  "status": [
+   "確認できたのは草案・予備草案・情報募集で、確定版は確認できていない。SP 800-53の統制オーバーレイ（IR 8605系）は、2026年12月11日に最初の2巻（手法と予測型AI向け）の草案が意見募集に入った。生成型・エージェント型の巻は今後。Cyber AI Profile（IR 8596）は2025年12月の予備草案",
+   "Only drafts, a preliminary draft and a request for information were found; no final version was confirmed. For the SP 800-53 control overlays (IR 8605 series), the first two volumes (methodology and predictive AI) were released as drafts for comment on 11 December 2026; generative and agentic volumes are still to come. The Cyber AI Profile (IR 8596) is a December 2025 preliminary draft."
+  ],
+  "dates": [
+   {
+    "d": "2025-12-16",
+    "ev": [
+     "Cyber AI Profileの予備草案を公表",
+     "Preliminary draft of the Cyber AI Profile released"
+    ]
+   },
+   {
+    "d": "2026-01-08",
+    "ev": [
+     "CAISIがAIエージェントの安全の情報募集を官報に掲載（3月9日締切）",
+     "CAISI RFI on AI agent security published (closed 9 March)"
+    ]
+   },
+   {
+    "d": "2026-02-17",
+    "ev": [
+     "AIエージェント標準イニシアチブを開始（二次情報）",
+     "AI Agent Standards Initiative launched (secondary source)"
+    ]
+   },
+   {
+    "d": "2026-12-11",
+    "ev": [
+     "IR 8605と8605Aの草案を公表（意見は2027年2月12日まで）",
+     "Drafts of IR 8605 and 8605A released (comments until 12 Feb 2027)"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "草案：IR 8605（オーバーレイの作り方）とIR 8605A（予測型AI向けの統制案）",
+    "Drafts: IR 8605 (how overlays are built) and IR 8605A (proposed controls for predictive AI)"
+   ],
+   [
+    "予備草案：Cyber AI Profile。AIを守る、AIで守る、AIによる攻撃を阻むの3分野",
+    "Preliminary draft: Cyber AI Profile, covering Secure, Defend and Thwart"
+   ],
+   [
+    "情報募集：CAISIがAIエージェントの安全な開発・導入の知見を募った",
+    "RFI: CAISI sought practices for securely developing and deploying AI agents"
+   ],
+   [
+    "今後：生成型・エージェント型の巻と、AI向けの安全なソフト開発の統制を作るとする",
+    "Planned: volumes on generative and agentic AI, and controls for secure AI software development"
+   ]
+  ],
+  "who": [
+   "AIを採り入れる組織が参考にする文書（草案）。情報募集は、エージェントの開発者・導入者とセキュリティ研究者に意見を求めた。取得した案内と官報に、民間への義務づけや域外適用の記載は見当たらない",
+   "Draft reference documents for organisations adopting AI. The RFI sought input from agent developers, deployers and computer security researchers. The bulletins and notice obtained mention no private-sector mandate or extraterritorial reach."
+  ],
+  "duty": [
+   [
+    "（任意）IR 8605と8605Aの草案に、2027年2月12日まで意見を出せる",
+    "(Voluntary) Comments on the IR 8605 and 8605A drafts are open until 12 February 2027"
+   ],
+   [
+    "（任意）予測型AIの統制の点検で、IR 8605Aを草案と断って参考にする",
+    "(Voluntary) Use IR 8605A, labelled as a draft, when reviewing controls for predictive AI"
+   ]
+  ],
+  "penalty": [
+   "取得した案内と官報に罰則の記載は見当たらない",
+   "No penalty appears in the bulletins or notice obtained."
+  ],
+  "jp": [
+   "AIエージェントは2026年1月の情報募集の対象。統制オーバーレイのエージェント向けの巻はこれからで、草案は確認できていない。日本企業に義務を課すものではない。草案なので、確定した基準として社内規定に引用しない。米国の政府や顧客と取引がある場合は更新を追う。NISTは2026年9月の大統領令に沿ってAIの表記をSI（super intelligence）に改めつつあるため、両方の語で探す",
+   "AI agents are the subject of the January 2026 RFI. The agentic overlay volume is still to come and no draft has been confirmed. It creates no duty for Japanese firms. As these are drafts, do not cite them in internal rules as settled standards. Watch updates if you deal with US government or US customers. Following a September 2026 executive order, NIST is changing 'AI' to 'SI' (super intelligence), so search for both."
+  ],
+  "src": [
+   {
+    "name": "NIST bulletin: Control Overlays for SI Systems（2026-12-11）",
+    "kind": "一次",
+    "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/435de5d",
+    "quote": [
+     "NIST has released the first two volumes in the NIST Interagency Report (IR) 8605 series, Control Overlays for SI Systems (COSIS), for public comment:",
+     "NIST will continue to develop additional volumes in this series to address the security of generative and agentic SI systems, as well as controls for secure software development for SI.",
+     "12/11/2026 09:34 AM EST",
+     "The public comment period for both publications is open through February 12, 2027.",
+     "NIST is working to update its communications to incorporate the term “super intelligence” as directed."
+    ]
+   },
+   {
+    "name": "NIST bulletin: Cyber AI Profile Preliminary Draft（2025-12-16）",
+    "kind": "一次",
+    "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/40020c7",
+    "quote": [
+     "National Institute of Standards and Technology (NIST) sent this bulletin at 12/16/2025 02:26 PM EST\nView As Web Page\nNational Cybersecurity Center of Excellence \nCheck out NIST’s Cyber AI Profile Preliminary Draft",
+     "Securing AI System Components (Secure)\nConducting AI-Enabled Cyber Defense (Defend)\nThwarting AI-enabled Cyber Attacks (Thwart)"
+    ]
+   },
+   {
+    "name": "Federal Register: RFI Regarding Security Considerations for AI Agents",
+    "kind": "一次",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-08/pdf/2026-00206.pdf",
+    "quote": [
+     "Federal Register / Vol. 91, No. 5 / Thursday, January 8, 2026 / Notices",
+     "must be received on or before March 9,\n2026",
+     "stakeholders—particularly AI agent\ndevelopers, deployers, and computer\nsecurity researchers—to share insights"
+    ]
+   },
+   {
+    "name": "National Law Review, NIST's AI Agent Standards Initiative（2026-02-26）",
+    "kind": "二次",
+    "url": "https://natlawreview.com/article/nists-ai-agent-standards-initiative-why-autonomous-ai-just-became-washingtons",
+    "quote": [
+     "On February 17, the National Institute of Standards and Technology (NIST) quietly launched the AI Agent Standards Initiative",
+     "Thursday, February 26, 2026"
+    ]
+   }
+  ],
+  "note": "NISTのサイトは取得できず、草案の本文は読んでいない。NISTの配信メールと連邦官報で確かめた。12月11日は配信日。IR 8605と8605Aには、2026年初めに検討用の草案があったとする二次情報がある。Cyber AI Profileは2026年4〜5月の作業会合でエージェント型AIも扱う予定とされたが、次の草案の公表は未確認。エージェントのIDと認可のコンセプトペーパー（二次情報）のその後も未確認。AI RMFは別項目。",
+  "asof": "2026-12-24"
  },
  {
   "id": "us-co-sb26-189",
@@ -3236,6 +3788,120 @@
   "note": "条文は EUR-Lex がボット検査で取得できず、欧州委員会のサマリーに基づく（同サマリーは「公式見解ではなく、条文を参照すべき」と明記）。罰金の上限額は未確認。サポート期間の表示、第三者部品のデュー・ディリジェンスは cra_summary の記述（quote 枠の都合で未引用）。AI法との関係（AI組込み製品）は判断であり、取得本文に直接の記述はない。"
  },
  {
+  "id": "eu-etsi-en-304-223",
+  "region": "EU",
+  "kind": "規格",
+  "name": [
+   "ETSI EN 304 223（AIモデル・システムの基本的なサイバーセキュリティ要件）",
+   "ETSI EN 304 223, Baseline Cyber Security Requirements for AI Models and Systems"
+  ],
+  "short": [
+   "ETSI EN 304 223",
+   "ETSI EN 304 223"
+  ],
+  "status": [
+   "欧州規格（EN）。規格の原文は取得できておらず、内容は二次情報と英NCSCの紹介による。2025年12月に公表されたとする二次情報がある。版番号と正確な公表日は未確認",
+   "A European Standard (EN). The standard itself was not retrieved; this entry relies on secondary sources and UK NCSC posts. A secondary source says it was released in December 2025; version number and exact date are not verified."
+  ],
+  "dates": [
+   {
+    "d": "2025-05-22",
+    "ev": [
+     "前身の技術仕様の公表をNCSCが紹介",
+     "NCSC announced the predecessor technical specification"
+    ]
+   },
+   {
+    "d": "2025-12",
+    "ev": [
+     "EN 304 223を公表（二次情報）",
+     "EN 304 223 released (secondary source)"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "13の原則と要件を、ライフサイクルの5段階に分けて定める（二次）",
+    "Defines 13 principles and requirements across five lifecycle phases (secondary)"
+   ],
+   [
+    "段階は、安全な設計・開発・導入・保守・廃棄（二次）",
+    "Phases: secure design, development, deployment, maintenance and end of life (secondary)"
+   ],
+   [
+    "深層ニューラルネットワークを使うAIシステムが範囲。生成AIを含む（二次）",
+    "Scope: AI systems that rely on deep neural networks, including generative AI (secondary)"
+   ],
+   [
+    "前身の技術仕様TS 104 223と、手引きTR 104 128を土台にする（二次）",
+    "Builds on the earlier specification TS 104 223 and guidance document TR 104 128 (secondary)"
+   ]
+  ],
+  "who": [
+   "AIの供給網の関係者。ベンダー、システムインテグレーター、運用者が共通の基準に使えるとされる（二次）。取得した記事に、義務づけや域外適用の記載は見当たらない",
+   "AI supply chain actors: vendors, system integrators and operators can use it as a shared baseline (secondary). The articles obtained mention no mandate or extraterritorial reach."
+  ],
+  "duty": [
+   [
+    "（任意）13原則を、調達や開発で確かめる共通の基準に使う",
+    "(Voluntary) Use the 13 principles as a shared baseline in procurement and development"
+   ],
+   [
+    "（任意）設計から廃棄まで、データ汚染や間接プロンプト注入への備えを確かめる（二次）",
+    "(Voluntary) From design to end of life, check defences against data poisoning and indirect prompt injection (secondary)"
+   ]
+  ],
+  "penalty": [
+   "取得した記事に罰則の記載は見当たらない（規格の原文は未取得）",
+   "No penalty appears in the articles obtained (the standard itself was not retrieved)."
+  ],
+  "jp": [
+   "AIエージェントも対象に含まれると英NCSCが述べる。エージェントだけの規格ではない。EUのAI法の義務を満たす根拠になるかは未確認。取引先から求められたら、版を指定して原文を確かめる",
+   "The UK NCSC says it covers agentic systems too; it is not specific to agents. Whether it supports EU AI Act compliance is not verified. If a customer asks for it, confirm the version and check the original."
+  ],
+  "src": [
+   {
+    "name": "Help Net Security, A new European standard outlines security requirements for AI",
+    "kind": "二次",
+    "url": "https://www.helpnetsecurity.com/2026/01/19/etsi-european-standard-ai-security/",
+    "quote": [
+     "ETSI EN 304 223 defines 13 principles and requirements across five phases of the AI lifecycle:",
+     "The scope of the standard covers AI systems that rely on deep neural networks, including generative AI.",
+     "Vendors, system integrators, and operators can use the standard as a shared baseline for AI security practices."
+    ]
+   },
+   {
+    "name": "techUK, ETSI sets out new European standard to strengthen AI cyber security",
+    "kind": "二次",
+    "url": "https://www.techuk.org/resource/etsi-sets-out-new-european-standard-to-strengthen-ai-cyber-security.html",
+    "quote": [
+     "In December, the European Telecommunications Standard Institute (ETSI) released an updated standard titled “Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems”, formally designated EN 304 223.",
+     "It builds on ETSI’s earlier technical specification (TS 104 223) and guidance document (TR 104 128)",
+     "15 January 2026",
+     "EN 304 223 sets out minimum-security measures across the entire AI lifecycle, tackling high-risk threats such as data poisoning, model manipulation, indirect prompt injections"
+    ]
+   },
+   {
+    "name": "UK NCSC, New ETSI standard protects AI systems（TS段階、2025-05-22）",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/blog-post/new-etsi-standard-protects-ai-systems-from-evolving-cyber-threats",
+    "quote": [
+     "The standard defines 13 core security principles grouped into 5 key stages within the AI system development life cycle.",
+     "Published\n 22 May 2025",
+     "A technical specification on ‘Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems’."
+    ]
+   },
+   {
+    "name": "UK NCSC, Thinking carefully before adopting agentic AI",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Thinking-carefully-before-adopting-agentic-AI.pdf",
+    "quote": "ETSI EN 304 223: Securing Artificial Intelligence (pdf)\noutlines baseline cyber security requirements for AI systems writ large, including agentic systems."
+   }
+  ],
+  "note": "規格の原文とETSIの発表は未取得。版番号、条文の要件（shall）の中身、EUの整合規格かどうかは未確認。二次情報（2026年1月）は、適合性評価の仕様TS 104 216が作成中とする。英政府は、英国の行動規範（2025年1月31日公表）を前身のTS 104 223の基にすると述べていた。",
+  "asof": "2026-12-24"
+ },
+ {
   "id": "uk-ai-framework",
   "region": "英国",
   "kind": "行政文書",
@@ -3556,6 +4222,130 @@
    }
   ],
   "note": "ICOの公式サイト（ico.org.uk）は接続拒否で取得できず、ICOのAIとデータ保護に関するガイダンス本体は未確認。ICOのガイダンス更新は2024年2月の政府回答による記述で、最新状況は未確認。主な規定の施行日は施行規則（SI 2026/82）と gov.uk の施行計画ページで確認した（2026年12月22日）。"
+ },
+ {
+  "id": "uk-ncsc-agentic-ai",
+  "region": "英国",
+  "kind": "ガイドライン",
+  "name": [
+   "英国NCSCのエージェント型AIとプロンプトインジェクションの助言（公式ブログ3本）",
+   "UK NCSC advice on agentic AI and prompt injection (three official blog posts)"
+  ],
+  "short": [
+   "NCSCエージェントAI助言",
+   "NCSC Agentic AI"
+  ],
+  "status": [
+   "NCSCの公式ブログ3本。プロンプトインジェクションの解説（2025年12月8日）、エージェント型AIの導入の助言（2026年5月15日）、リスク管理の暫定的な実務助言（2026年8月20日）。8月の記事は、作成中の正式な指針がいずれ置き換えるとする",
+   "Three official NCSC blog posts: prompt injection (8 December 2025), adopting agentic AI (15 May 2026) and interim practical advice on managing its cyber risk (20 August 2026). The August post says formal guidance now being developed will ultimately supersede it."
+  ],
+  "dates": [
+   {
+    "d": "2025-12-08",
+    "ev": [
+     "プロンプトインジェクションの解説を公表",
+     "Prompt injection post published"
+    ]
+   },
+   {
+    "d": "2026-05-15",
+    "ev": [
+     "エージェント型AIの導入の助言を公表",
+     "Agentic AI adoption blog published"
+    ]
+   },
+   {
+    "d": "2026-08-20",
+    "ev": [
+     "エージェントのリスク管理の暫定助言を公表",
+     "Interim advice on agentic AI risk published"
+    ]
+   }
+  ],
+  "what": [
+   [
+    "2025年12月：LLMは指示とデータを区別せず、注入は完全には防げない可能性が高い",
+    "December 2025: LLMs do not distinguish instructions from data; injection may well never be fully mitigated"
+   ],
+   [
+    "2026年5月：権限が過剰か設計が悪いと、一つの失敗がすぐ重大事故になり得る",
+    "May 2026: if an agent is over-privileged or poorly designed, one failure can quickly become a serious incident"
+   ],
+   [
+    "2026年5月：行動を理解・監視・封じ込めできないエージェントは、導入できる段階にない",
+    "May 2026: if you cannot understand, monitor or contain an agent, it is not ready for deployment"
+   ],
+   [
+    "2026年8月：サンドボックス、ログ、緊急停止などの実務を具体化する",
+    "August 2026: details sandboxing, logging and emergency shutdown"
+   ]
+  ],
+  "who": [
+   "エージェント型AIの設計・開発・導入・運用に関わる人。8月の助言はシステムの設計者と運用者向け。取得した本文に、法的義務や域外適用の記載は見当たらない",
+   "Anyone designing, developing, deploying or operating agentic AI; the August advice targets system designers and operators. The text obtained mentions no legal duty or extraterritorial reach."
+  ],
+  "duty": [
+   [
+    "（任意）本当にAIが必要かを考え、範囲を区切った試行から段階的に広げる",
+    "(Voluntary) Ask whether AI is really needed; start with tightly bounded pilots and expand step by step"
+   ],
+   [
+    "（任意）最小権限と一時的な認証情報を使い、責任者と止められる人を先に決める",
+    "(Voluntary) Use least privilege and temporary credentials; decide owners and who can stop it beforehand"
+   ],
+   [
+    "（任意）LLMを使わない決定論的な安全策で、システムの行動を制約する",
+    "(Voluntary) Constrain the system's actions with deterministic, non-LLM safeguards"
+   ],
+   [
+    "（任意）必ずサンドボックス内で動かし、記録・監視し、いつでも緊急停止できるようにする",
+    "(Voluntary) Always run agents in a sandbox, log and monitor them, and always be able to shut them down"
+   ]
+  ],
+  "penalty": [
+   "取得した本文に罰則の記載は見当たらない。公式ブログの助言である",
+   "No penalty appears in the text obtained; these are official blog posts giving advice."
+  ],
+  "jp": [
+   "5月と8月の助言はAIエージェントが対象。12月の解説はLLM全般で、LLMの出力でツールを呼ぶ場合に影響が大きくなるとする。助言であり、日本企業に義務を課すものではない。社内の導入審査で、権限の範囲、止められる人、残るリスクを許容できるかを確かめる材料になる。残るリスクを許容できないなら、LLMに向かない用途かもしれないとする",
+   "The May and August posts are about AI agents. The December post covers LLMs in general and says the impact grows when a system calls tools based on LLM output. It is advice and creates no duty for Japanese firms. Useful in internal review: access scope, who can stop it, and whether the residual risk is acceptable. If it is not, the NCSC says it may not be a good use case for LLMs."
+  ],
+  "src": [
+   {
+    "name": "UK NCSC, Thinking carefully before adopting agentic AI（2026-05-15）",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/2026-06/Thinking-carefully-before-adopting-agentic-AI.pdf",
+    "quote": [
+     "If an agent is over‑privileged or poorly designed, a single failure can quickly become a serious incident.",
+     "If you cannot understand,\nmonitor or contain an agent’s actions, it is not ready for deployment",
+     "PUBLISHED\n15 May 2026"
+    ]
+   },
+   {
+    "name": "UK NCSC, Prompt injection is not SQL injection (it may be worse)",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+    "quote": [
+     "As there is no inherent distinction between ‘data’ and ‘instruction’, it’s very possible that prompt injection attacks may never be totally mitigated in the way that SQL injection attacks can be.",
+     "Published\n 8 December 2025",
+     "there's a good chance prompt injection will never be properly mitigated in the same way.",
+     "Design protections need to therefore focus more on deterministic (non-LLM) safeguards that constrain the actions of the system"
+    ]
+   },
+   {
+    "name": "UK NCSC, Managing the cyber risk of agentic AI（2026-08-20）",
+    "kind": "一次",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/2026-08/Managing-the-cyber-risk-of-agentic-AI_0.pdf",
+    "quote": [
+     "The NCSC has been researching and experimenting in this area for some time and is working with partners to develop\nformal guidance which will build upon, and ultimately supersede, this blog.",
+     "PUBLISHED\n20 August 2026",
+     "Always run AI agents within a sandboxed environment",
+     "you should always be able to ‘pull the plug’ and halt autonomous AI agent\nactivity immediately."
+    ]
+   }
+  ],
+  "note": "8月の記事がいう正式な指針が、その後に出たかは未確認。2026年12月に改定された共同指針（別項目）がそれに当たるかも未確認。",
+  "asof": "2026-12-24"
  },
  {
   "id": "cn-genai-interim-measures",

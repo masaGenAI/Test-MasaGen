@@ -58,6 +58,12 @@ extract('GOVDOJO_SCENARIOS').forEach((sc, i) => {
   });
 });
 
+// 設計レビュー：生成した画面の定数が、原稿（data/agentsec/reviews.json）と同じか。原稿だけ直して生成を忘れると古い図のまま公開される
+const revSrc = JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', '..', 'data', 'agentsec', 'reviews.json'), 'utf8')).map((d) => ({ ...d, flaws: d.flaws.map(({ ref, ...f }) => f) }));
+const rev = extract('REVDOJO');
+if (JSON.stringify(rev) !== JSON.stringify(revSrc)) { console.error('✗ 設計レビューの図が data/agentsec/reviews.json と違う。python3 -I data/agentsec/build_reviews.py を流し直す'); process.exit(1); }
+walk(rev, 'REVDOJO');
+
 let bad = 0;
 for (const r of rules) {
   const forbid = r.forbid.map((p) => new RegExp(p));

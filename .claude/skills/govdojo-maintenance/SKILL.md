@@ -21,7 +21,7 @@ description: TechHub「セキュリティ・ガバナンス道場」の規制マ
 | `data/govdojo/facts.json` | 主要な事実の台帳（古い日付・取り違えを止める規則） |
 | `data/govdojo/templates.json` | ひな形（AI利用規程の骨子・ユースケース審査票・ベンダー質問票・インシデント初動）。各行は根拠のポインタ（検証済みの1行）か「判断」 |
 | `data/govdojo/usecases.json` | ユースケースの入口（採用・与信・チャットボットなど）。規制の1行・業界の規定・シナリオ・事例・問題の語への**対応づけ（判断）**。中身の文は持たず、規制マップ・業界の検証済みの文を指すだけ |
-| `data/agentsec/` | 「学習の順路」（path.json）と「エージェント・セキュリティ」（principles.json・facts.json）。`python3 -I data/agentsec/build.py` で `219-AGENTSEC_DATA.jsx` を作る。画面の部品は `219-SECPATH.jsx`。直し方は `data/agentsec/README.md` |
+| `data/agentsec/` | 「学習の順路」（path.json）と「エージェント・セキュリティ」（principles.json・facts.json）。`python3 -I data/agentsec/build.py` で `219-AGENTSEC_DATA.jsx` を作る。画面の部品は `219-SECPATH.jsx`。**設計レビュー**（構成図10枚）は `reviews.json` → `python3 -I data/agentsec/build_reviews.py` → `219-REVDOJO_DATA.jsx`、画面の部品は `219-REVDOJO.jsx`。直し方は `data/agentsec/README.md` |
 | `nova-app/src/ProjectNova.jsx` | 画面。`GOVREG_ASOF`・`GOVREG_ITEMS`・`GOVIND`・`GOVLC`・`GOVKIT`・`GOVREG_CMP`・`GOVUC`・`GOVTPL` は **data から生成する**（手で直さない）。`GOVDOJO_BANK`（判定演習）と `GOVDOJO_SCENARIOS` は jsx が正本 |
 | `nova-app/scripts/validate-govdojo.mjs` | facts.json の照合。`npm run build` の前に自動で走る（prebuild） |
 | `scripts/` | build.py（生成）・urlcheck.py（出典の取り直し）・fetch.sh / h2t.py（取得。UA は nova-refs-check/1.0、robots.txt が禁じる URL は robots_ok.py で止めて取りに行かない）・qcheck.py（下書きの引用確認）・qlen.py（問題の長さ）・cite_index.py（根拠に指せる行の索引とポインタの解決）・tpl_check.py（ひな形と根拠の照合表） |
@@ -81,6 +81,8 @@ description: TechHub「セキュリティ・ガバナンス道場」の規制マ
 - `GOVDOJO_BANK` には**末尾に足すだけ**にする（学習履歴が添字で保存されているため、並べ替え・途中への挿入をしない）。
 - 業界別（D8）の問題には業界の印 `ind`（industries.json の key）を付ける。
 - エージェント（D11）の問題には考え方の印 `pr`（P1〜P10）を付け、根拠は `data/agentsec/facts.json` と `principles.json` だけにする。シナリオは `theme: "agent"` を付ける。
+- 設計レビューの構成図を足す・直す：作成は `REVIEW_DESIGN_BRIEF.md`、答えを伏せた審査は `AUDIT_DESIGN_BRIEF.md`。`reviews.json` を直したら `build_reviews.py` を流す（忘れるとビルドの前の照合で止まる）。学習の記録は図の `id` と欠陥の並び順に結び付くので、公開した図の id と欠陥の順は変えない。
+- OWASP LLM Top 10 の番号は2026年版で書く（2025年版の番号を書くときは「2025年版」を添える）。食い違いは facts.json の規則 `owasp-llm-2026-numbers` が止める。
 - 新しい画面を足したら、`220-GOVTPL.jsx` の `GOV_MODES`・`modes` と、`219-SECPATH.jsx` の `GOV_NAV_GROUPS`、`GovOverview` の `desc` の4か所にそろえて足す（食い違いは `nova-app/scripts/validate-thnav.mjs` がビルドの前に止める）。
 - 「育成プログラム」（`#megatech/govdojo/program?v=…`。週ごとのロードマップ・ケース演習・プレイブック・審査シミュレータ・資格対策など8画面）は、2026-12-24 に技術道場から移したもの。画面の並びは `219-SECPATH.jsx` の `SG_VIEWS`、部品は `050-SA_INTERVIEW_QA.jsx`。記録の鍵（`sg_*`・`megatech_dojo_done_v1`）は変えない。
 - 足したら Mastery Track の「道場(N問)」を stale_scan で合わせる。

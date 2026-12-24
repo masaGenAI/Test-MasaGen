@@ -68,7 +68,7 @@ Book-Summary の原稿は `nova-app/public/booksummaryhub.html` の1ファイル
 ## ガバナンス道場の規制・業界・問題を更新するとき
 `.claude/skills/govdojo-maintenance/` の手順に従う（出典の本文で確かめた事実だけ、未確認は未確認と書く）。
 規制マップ・業界別チェック・ローコード・実務キットは `data/govdojo/` を直して `build.py` で生成する（jsx の定数を手で直さない）。
-学習の順路とエージェント・セキュリティは `data/agentsec/` を直して `python3 -I data/agentsec/build.py` で生成する。
+学習の順路とエージェント・セキュリティは `data/agentsec/` を直して `python3 -I data/agentsec/build.py` で、設計レビューの構成図は `reviews.json` を直して `python3 -I data/agentsec/build_reviews.py` で生成する。
 `npm run build` の前に事実の台帳（`data/govdojo/facts.json`）の照合が走るので、食い違いを 0 にしてから入れる。
 
 ## 更新内容を一覧にするとき

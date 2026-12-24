@@ -752,14 +752,15 @@
   },
   {
    "key": "agentsec",
-   "title": "ガバナンス道場：エージェント・セキュリティ（10の考え方）と学習の順路",
+   "title": "ガバナンス道場：エージェント・セキュリティ（10の考え方）・学習の順路・設計レビュー",
    "tabs": [
     "govdojo"
    ],
    "cadence": "monthly",
    "consts": [
     "AGENTSEC",
-    "SECPATH"
+    "SECPATH",
+    "REVDOJO"
    ],
    "files": [
     "data/agentsec/"

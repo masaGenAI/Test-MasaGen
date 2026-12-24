@@ -101,6 +101,40 @@
    "unless": [
     "旧 ?GitHub Copilot|formerly (the )?GitHub Copilot"
    ]
+  },
+  {
+   "id": "owasp-llm-2026-numbers",
+   "desc": "OWASP LLM Top 10 の番号は2026年版（2026-08-04）で書く：03 過剰なエージェンシー、04 サプライチェーン、05 ポイズニング、06 無制限の消費、07 誤情報、08 隠れたコンテキストの露出、09 ベクトルと埋め込み、10 不適切な出力処理。2025年版の番号を書くときは版を添える",
+   "source": "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/",
+   "forbid": [
+    "LLM03[ 　：:（(]{0,2}(供給|サプライ|Supply Chain)",
+    "LLM04[ 　：:（(]{0,2}(データ|ポイズ|モデル汚染|Data and Model|[Dd]ata.poison)",
+    "LLM05[ 　：:（(]{0,2}(不適切|Improper)",
+    "LLM06[ 　：:（(]{0,2}(過剰|Excessive|excessive)",
+    "LLM07[ 　：:（(]{0,2}(システムプロンプト|System Prompt)",
+    "LLM08[ 　：:（(]{0,2}(ベクトル|埋め込み|Vector|vector)",
+    "LLM09[ 　：:（(]{0,2}(誤情報|Misinfo|misinfo)",
+    "LLM10[ 　：:（(]{0,2}(無制限|Unbounded|unbounded)",
+    "(供給|サプライ)[^。（(]{0,12}[（(]LLM03[)）]",
+    "(データ|ポイズ|モデル汚染)[^。（(]{0,12}[（(]LLM04[)）]",
+    "(不適切)[^。（(]{0,12}[（(]LLM05[)）]",
+    "(過剰)[^。（(]{0,12}[（(]LLM06[)）]",
+    "(システムプロンプト)[^。（(]{0,12}[（(]LLM07[)）]",
+    "(ベクトル|埋め込み)[^。（(]{0,12}[（(]LLM08[)）]",
+    "(誤情報)[^。（(]{0,12}[（(]LLM09[)）]",
+    "(無制限)[^。（(]{0,12}[（(]LLM10[)）]",
+    "(Supply Chain)[^.(]{0,24}\\(LLM03\\)",
+    "(Data and Model|[Dd]ata.poison)[^.(]{0,24}\\(LLM04\\)",
+    "(Improper)[^.(]{0,24}\\(LLM05\\)",
+    "(Excessive|excessive)[^.(]{0,24}\\(LLM06\\)",
+    "(System Prompt)[^.(]{0,24}\\(LLM07\\)",
+    "(Vector|vector)[^.(]{0,24}\\(LLM08\\)",
+    "(Misinfo|misinfo)[^.(]{0,24}\\(LLM09\\)",
+    "(Unbounded|unbounded)[^.(]{0,24}\\(LLM10\\)"
+   ],
+   "unless": [
+    "2025年版|2025 edition|:2025"
+   ]
   }
  ]
 }

@@ -36,7 +36,7 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 // 画面の切替を4つの組に分ける。[組の名前, [画面の id]]
 const GOV_NAV_GROUPS = [
   [MODE_ROW.learn, ["home", "agent", "diagrams", "incidents", "taxonomy"]],
-  [MODE_ROW.drill, ["quiz", "scenario", "risk", "exam", "program", "workshop"]],
+  [MODE_ROW.drill, ["quiz", "scenario", "review", "risk", "exam", "program", "workshop"]],
   [MODE_ROW.look, ["usecase", "regmap", "industry", "tools", "fresh"]],
   [MODE_ROW.use, ["profile", "templates", "lowcode", "kit"]],
 ];
@@ -331,6 +331,7 @@ function AgentSec({ en, p0, d0, go, onIncident }) {
   const i = AGENTSEC.principles.indexOf(x), nx = AGENTSEC.principles[i + 1];
   const Fig = x.fig ? AS_FIGS[x.fig] : null;
   const ids = useMemo(() => GOVDOJO_BANK.map((q, k) => (q.pr === id ? k : -1)).filter((k) => k >= 0), [id]);
+  const revs = REVDOJO.filter((d) => d.flaws.some((f) => f.pr === id)).slice(0, 4);
   const pick = (k) => { setId(k); setTimeout(() => { try { if (top.current && top.current.getBoundingClientRect().top < 0) top.current.scrollIntoView({ block: "start" }); } catch (e) {} }, 30); };
   // 狭い画面では一覧が横に並ぶので、選んだ考え方が見える位置まで横に送る
   const listRef = useRef(null);
@@ -359,6 +360,7 @@ function AgentSec({ en, p0, d0, go, onIncident }) {
           <ul style={{ margin: 0, paddingLeft: "1.2em", fontSize: 12.5, lineHeight: 1.8, color: C.text }}>{x.trap.map((w, k) => <li key={k}>{L(w)}</li>)}</ul>
           {x.say ? <div style={{ background: C.surface, border: `1px solid ${C.line}`, borderRadius: 10, padding: "11px 14px", marginTop: 16 }}><div style={{ fontSize: 11.5, color: C.teal, fontWeight: 700, marginBottom: 2 }}>{T("役員に30秒で言うなら", "In 30 seconds, to an executive")}</div><div style={{ fontSize: 13, lineHeight: 1.8 }}>{L(x.say)}</div></div> : null}
           {(x.inc || []).length ? <><H>{T("実際に起きたこと", "What actually happened")}</H><div>{x.inc.map((k) => <GovIncLink key={k} id={k} en={en} onOpen={onIncident} />)}</div></> : null}
+          {revs.length ? <><H>{T("この考え方の穴を、構成図で見つける", "Find holes of this kind in a design")}</H><div className="as-row" style={{ margin: 0 }}>{revs.map((d) => <button key={d.id} type="button" className="as-opt" onClick={() => go("review", { d: d.id })}>{L(d.t)}（{L(d.ind)}）→</button>)}</div></> : null}
           <div style={{ display: "flex", flexWrap: "wrap", gap: 8, margin: "18px 0 4px" }}>
             {ids.length ? <button type="button" className="gh-btn" style={{ borderColor: C.gold, color: C.gold, fontWeight: 700, fontSize: 12.5 }} onClick={() => go("quiz", { preset: { n: Date.now(), label: x.t, ids } })}>{T(`この考え方の問題を解く（${ids.length}問）→`, `Drill this principle (${ids.length}) →`)}</button> : null}
             {nx ? <button type="button" className="gh-btn" style={{ fontSize: 12.5 }} onClick={() => pick(nx.id)}>{T("次：", "Next: ")}{L(nx.t)} →</button> : null}
