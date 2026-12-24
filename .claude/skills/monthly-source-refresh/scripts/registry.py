@@ -6,6 +6,7 @@ usage (リポジトリのルートで):
       ソースごとの件数・最新日付・URL の手がかりを数え直して台帳に書く。人が書いた項目（url・collect・active・memo）は残す。
   python3 -I .claude/skills/monthly-source-refresh/scripts/registry.py due [--today YYYY-MM-DD] [--all]
       今月取り込む対象（active で、前回の実行から cadence_days 以上たったもの）と、取り込む期間（since＝最新日付の翌日）を出す。
+      supply が "user" のソース（利用者がファイルを送るもの）は、集める対象と分けて最後に出す。
   python3 -I .claude/skills/monthly-source-refresh/scripts/registry.py record <key> --added N [--note "..."] [--carry] [--today YYYY-MM-DD]
       取り込み（0件でも）を runs.json に記録し、台帳の last_run を更新する。scan をやり直すと件数・最新日付も更新される。
       --carry：集められなかったソース。理由（--note）を残し、last_run は動かさない（来月も対象に残る）。
@@ -20,7 +21,7 @@ TH = os.path.join(ROOT, "nova-app/src/parts/20-techhub")
 REG = os.path.join(ROOT, "data/source-refresh/registry.json")
 RUNS = os.path.join(ROOT, "data/source-refresh/runs.json")
 DATE = re.compile(r"(\d{4}-\d{2}-\d{2})")
-KEEP = ("url", "collect", "active", "memo", "cadence_days", "last_run", "handle")  # 人が書く項目（scan で上書きしない）
+KEEP = ("url", "collect", "supply", "active", "memo", "cadence_days", "last_run", "handle")  # 人が書く項目（scan で上書きしない）
 PLATFORM = {"yt": "youtube", "note": "note", "ig": "instagram"}
 
 # TechHub のコーパス → どこから集めたか（NOTE_CORPORA.sub と記事 URL から読み取ったもの。scan 後に人が直してよい）
@@ -146,7 +147,7 @@ def cmd_scan():
         v.setdefault("collect", None)
         merged[k] = v
     gone = sorted(set(old) - set(now))
-    reg = {"updated": dt.date.today().isoformat(), "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
+    reg = {"updated": dt.date.today().isoformat(), "note": "scan で数え直す。url・collect・supply・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
            "sources": dict(sorted(merged.items()))}
     save_json(REG, reg)
     print(f"台帳を更新: {len(merged)} ソース（Book-Summary {sum(1 for k in merged if k.startswith('bs:'))}・TechHub {sum(1 for k in merged if k.startswith('th:'))}）")
@@ -171,14 +172,20 @@ def cmd_due(args):
         lr = v.get("last_run")
         days = (today - dt.date.fromisoformat(lr)).days if lr else None
         due = days is None or days >= int(v.get("cadence_days", 27))
+        if v.get("supply") == "user": due = not lr or lr[:7] != today.isoformat()[:7]  # 送ってもらう日がずれても、毎月かならず案内する
         if not due and "--all" not in args: continue
         since = (dt.date.fromisoformat(v["latest"]) + dt.timedelta(days=1)).isoformat() if v.get("latest") else None
         rows.append((k, v, since, days))
+    wait = [r for r in rows if r[1].get("supply") == "user"]
+    rows = [r for r in rows if r[1].get("supply") != "user"]
     print(f"{today} 時点で取り込む対象: {len(rows)} 件")
     for k, v, since, days in rows:
         last = f"前回 {v['last_run']}（{days}日前）" if v.get("last_run") else "前回なし"
         print(f"- {k}  [{v['platform']}] {v['title']}  件数 {v['count']}・最新 {v.get('latest')} → 取り込む期間 {since or '全期間'}〜{today}  ／ {last}"
               + ("" if v.get("url") else "  ※url 未設定"))
+    if wait: print(f"利用者がファイルを送るもの: {len(wait)} 件（自分では集めない。届いていなければ --carry で持ち越し、報告で頼む。references/user_file.md）")
+    for k, v, since, days in wait:
+        print(f"- {k}  {v['title']}  件数 {v['count']}・最新 {v.get('latest')} → 送ってもらう期間 {since or '全期間'}〜{today}")
 
 
 def cmd_record(args):

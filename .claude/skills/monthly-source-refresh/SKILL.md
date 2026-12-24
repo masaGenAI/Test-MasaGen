@@ -27,6 +27,7 @@ Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足�
 1. **期限と期間を出す**
    `python3 -I .claude/skills/monthly-source-refresh/scripts/registry.py scan` → `… registry.py due --today <今日>`。
    出た各ソースの「取り込む期間（since〜今日）」が今月の範囲。`active: false` のソースは出ない。
+   「利用者がファイルを送るもの」（`th:subs`）は自分では集めず、`references/user_file.md` に従う。
 
 2. **集める**（ソースの種類ごとの方法は `references/collect.md`）
    - 期間内の新着の一覧（URL・日付・題名）を、ソースごとに `work/lists/<key>.json` に置く。0件ならそれも記録する。
@@ -61,7 +62,7 @@ Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足�
    - 集められなかったソース：`… registry.py record <key> --added 0 --carry --note "<理由>" --today <今日>`（来月も対象に残る）
    - `cd nova-app && npm run nova:sync` → コミット（本文に、ソースごとの追加件数・持ち越しと理由・確かめたこと）→ PR → マージ。
      公開サイト（Pages）とログインが要るサイト（Cloudflare）の配置が成功したことまで確かめる。
-   - 利用者への報告：ソースごとの追加件数、今月の事故分解（どの事故か、選ばなかった候補）、持ち越したソースと理由、目を通すとよい項目。update-digest スキルで「どこに入ったか」をまとめてもよい。
+   - 利用者への報告：ソースごとの追加件数、今月の事故分解（どの事故か、選ばなかった候補）、持ち越したソースと理由、目を通すとよい項目、利用者のファイルがまだのソース（`references/user_file.md` の頼む文を、期間を入れて載せる）。update-digest スキルで「どこに入ったか」をまとめてもよい。
 
 ## 決まり
 
@@ -80,7 +81,8 @@ Book-Summary は公開版に入らない（`docs/publication-scope.md`）。足�
 | `registry.py scan / due / record / check` | 台帳を今の中身から数え直す／今月の対象と期間を出す／実行を記録する（`--carry` で持ち越し）／台帳と中身の食い違いを見る |
 | `notes_bs.py check / apply` | Book-Summary の note 要約を検査して差し込む。SOURCE_DIGEST の「期間・本数」も数え直す |
 | `notes_th.py check / apply` | TechHub の記事・英訳を検査して差し込む。NOTE_CORPORA の期間・本数・テーマ別件数を数え直す |
+| `take_in.py <zip> --out <フォルダ>` | 利用者が送ったファイルから、まだ入れていない動画だけを取り出し、記事番号を続きに振り直す（`references/user_file.md`） |
 | `common.py` | 長さの範囲（既存の5〜95%点を少し広げる）、簡体字・キリル文字、数の照合、です・ます調の検出 |
 
-検査で止めるもの：必須項目の欠け、id・URL の重複（既存とも batch 内とも）、長さが既存の範囲の外、
+検査で止めるもの：必須項目の欠け、id・URL の重複（既存とも batch 内とも。同じ id で別の記事なら、前の記事が消えるので止める）、長さが既存の範囲の外、
 簡体字・キリル文字、です・ます調（既存がである調のソース）、根拠の本文に無い数、存在しないアカウント・コーパス・テーマ、英訳の欠けや日本語の残り。

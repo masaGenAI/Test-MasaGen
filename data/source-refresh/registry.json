@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
+ "note": "scan で数え直す。url・collect・supply・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
    "key": "bs:ig/insiderjp",
@@ -667,11 +667,11 @@
    "period": "2026-08-22〜2026-12-19",
    "sample_url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
    "url_hint": null,
+   "url": "https://www.youtube.com/@iketomo-ch",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す",
    "active": true,
    "cadence_days": 27,
-   "last_run": null,
-   "url": "https://www.youtube.com/@iketomo-ch",
-   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+   "last_run": null
   },
   "th:itaudit": {
    "key": "th:itaudit",
@@ -704,11 +704,11 @@
    "period": "2026-10-30〜2026-12-23",
    "sample_url": "https://www.youtube.com/watch?v=ww97KMyrLSA",
    "url_hint": null,
+   "url": "https://www.youtube.com/@keitoaiweb/videos",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す",
    "active": true,
    "cadence_days": 27,
-   "last_run": null,
-   "url": "https://www.youtube.com/@keitoaiweb/videos",
-   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+   "last_run": null
   },
   "th:mirudake": {
    "key": "th:mirudake",
@@ -722,11 +722,11 @@
    "period": "2026-10-30〜2026-12-24",
    "sample_url": "https://www.youtube.com/watch?v=gRFCVJ0Sdeg",
    "url_hint": null,
+   "url": "https://www.youtube.com/@mirudake-ai",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す",
    "active": true,
    "cadence_days": 27,
-   "last_run": null,
-   "url": "https://www.youtube.com/@mirudake-ai",
-   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+   "last_run": null
   },
   "th:sec": {
    "key": "th:sec",
@@ -794,11 +794,12 @@
    "period": "2026-09-26〜2026-12-24",
    "sample_url": "https://www.youtube.com/watch?v=cRDal9B7CdY",
    "url_hint": null,
+   "url": "https://www.youtube.com/feed/channels",
+   "collect": "利用者が毎月ファイル（subs_ai_tools.zip。前回と同じ形）を送る（2026-12-25 に利用者が決めた）。自分では集めない。届いたら take_in.py で新しい動画だけを取り出し、notes_th.py で検査して足す。届いていない月は --carry で持ち越し、報告で期間を示して頼む。手順と頼む文は references/user_file.md",
+   "supply": "user",
    "active": true,
    "cadence_days": 27,
-   "last_run": null,
-   "url": "https://www.youtube.com/feed/channels",
-   "collect": "YouTube の登録チャンネル（本人のログインが要る。利用者がログインした Chrome で一覧を見る）のうち、AIツールの使い方を扱う新着だけを集める。字幕は youtube-summary-authoring の手順。見られないときは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+   "last_run": null
   },
   "th:talent": {
    "key": "th:talent",

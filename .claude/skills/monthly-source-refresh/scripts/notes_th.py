@@ -8,7 +8,8 @@ batch.json:
   {"articles": [{"id","d","w","t","th","c","e","a","s","u","k"}, ...],   ← NOTE_ARTICLES と同じ形（f＝図は任意）
    "en": {"<id>": {"t","c","a","e"}, ...}}                                ← 記事エクスプローラの英訳（各記事に必須）
   k はコーパス（NOTE_CORPORA の id）、th はそのコーパスのテーマ名（themes[].t のどれか）、s は A/B/C（エビデンスの強さ）。
-apply は check に合格したときだけ書き込む。同じ id は置き換え（2回流しても増えない）。
+apply は check に合格したときだけ書き込む。同じ id で同じ URL なら置き換え（2回流しても増えない）。同じ id で URL が違うときは止める。
+利用者が送った zip は、先に take_in.py で新しい動画だけにして番号を振り直す。
 同じコーパスの最後の記事のあとに足し、NOTE_CORPORA の period（終わりの日付）・n・テーマ別の件数を数え直す。
 テーマごとの説明文（who・c・e・a）は数え直さないので、件数が大きく動いたテーマは人が読み直す（出力に出す）。
 """
@@ -45,7 +46,7 @@ def check(batch, src_dir=None, since=None):
     rep = Report()
     _, _, _, arts = read("NOTE_ARTICLES"); _, _, _, en = read("NOTE_ART_EN"); _, _, _, corp = read("NOTE_CORPORA")
     cmap = {c["id"]: c for c in corp}
-    ids = {a["id"] for a in arts}; urls = {a.get("u") for a in arts}
+    ids = {a["id"]: a.get("u") for a in arts}; urls = {a.get("u") for a in arts}
     new = batch.get("articles") if isinstance(batch, dict) else None
     ben = batch.get("en", {}) if isinstance(batch, dict) else {}
     if not new: die('batch は {"articles": [...], "en": {...}} にする（articles は1件以上）')
@@ -62,7 +63,8 @@ def check(batch, src_dir=None, since=None):
         if a["th"] not in {t["t"] for t in c["themes"]}: rep.err(w, f"th「{a['th']}」が {a['k']} のテーマに無い（{' / '.join(t['t'] for t in c['themes'])}）")
         if a["s"] not in ("A", "B", "C"): rep.err(w, "s は A/B/C")
         if not re.match(r"https?://", a["u"]): rep.err(w, "u は記事・動画・投稿の URL")
-        if a["id"] in ids: rep.warn(w, "同じ id が既にある（置き換えになる）")
+        if a["id"] in ids and ids[a["id"]] != a["u"]: rep.err(w, f"同じ id が別の記事で使われている（{ids[a['id']]}）。このまま入れると前の記事が消えるので、続きの番号にする")
+        elif a["id"] in ids: rep.warn(w, "同じ id が既にある（置き換えになる）")
         if a["u"] in urls and a["id"] not in ids: rep.err(w, "同じ URL の記事が別の id で既にある")
         if a["id"] in seen_id or a["u"] in seen_u: rep.err(w, "batch の中で id か URL が重複")
         seen_id.add(a["id"]); seen_u.add(a["u"])
