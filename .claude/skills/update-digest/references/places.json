@@ -172,6 +172,12 @@
       "what": "AIツール・AIエージェント・関連のタブ（とガバナンス道場の「AIツールの統制」）のデータ（emit.py で部品を生成）"
     },
     {
+      "prefix": "data/aitools-howto/",
+      "hub": "megatech",
+      "tab": "howto",
+      "what": "AIツール活用方法のデータ（build.py で部品を生成）"
+    },
+    {
       "prefix": "data/source-refresh/",
       "offapp": "月次ソース更新の台帳（対象・実行記録・持ち越し。アプリには出ない）"
     },

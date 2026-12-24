@@ -1,0 +1,551 @@
+{
+ "groups": [
+  {
+   "id": "docs",
+   "t": [
+    "書類・表計算",
+    "Documents and spreadsheets"
+   ]
+  },
+  {
+   "id": "research",
+   "t": [
+    "調べる・記録する",
+    "Research and records"
+   ]
+  },
+  {
+   "id": "auto",
+   "t": [
+    "任せて自動化する",
+    "Hand off and automate"
+   ]
+  },
+  {
+   "id": "remind",
+   "t": [
+    "予定・連絡・声の入力",
+    "Schedules, messages, voice input"
+   ]
+  },
+  {
+   "id": "image",
+   "t": [
+    "画像・デザイン",
+    "Images and design"
+   ]
+  },
+  {
+   "id": "motion",
+   "t": [
+    "動画・3D・音",
+    "Video, 3D and sound"
+   ]
+  },
+  {
+   "id": "safe",
+   "t": [
+    "社外に出せないデータ",
+    "Data that must stay in-house"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "g": "docs",
+   "need": [
+    "資料・調べもの・小さな業務アプリ",
+    "Documents, research and small work apps"
+   ],
+   "first": [
+    "claude"
+   ],
+   "alt": [
+    "gemini4"
+   ]
+  },
+  {
+   "g": "docs",
+   "need": [
+    "Excelの転記・月次集計・グラフ・異常値探し",
+    "Excel data entry, monthly totals, charts and finding odd values"
+   ],
+   "first": [
+    "m365",
+    "claude365"
+   ],
+   "alt": [
+    "aistudio"
+   ]
+  },
+  {
+   "g": "docs",
+   "need": [
+    "資料を最後まで作らせる（Microsoft 365）",
+    "Have a document made from start to finish (Microsoft 365)"
+   ],
+   "first": [
+    "cowork"
+   ],
+   "alt": [
+    "claude"
+   ]
+  },
+  {
+   "g": "docs",
+   "need": [
+    "Googleドライブ・スプレッドシートの整理",
+    "Tidying up Google Drive and Google Sheets"
+   ],
+   "first": [
+    "gemini4"
+   ],
+   "alt": [
+    "gemini"
+   ]
+  },
+  {
+   "g": "docs",
+   "need": [
+    "資料を分かりやすい形に変える",
+    "Turn material into an easier-to-follow format"
+   ],
+   "first": [
+    "notebook"
+   ],
+   "alt": []
+  },
+  {
+   "g": "docs",
+   "need": [
+    "社内規程に照らした事前点検（併用）",
+    "Pre-check against company rules (used together)"
+   ],
+   "first": [
+    "gemini",
+    "notebook"
+   ],
+   "alt": [
+    "m365"
+   ]
+  },
+  {
+   "g": "research",
+   "need": [
+    "会議の記録",
+    "Meeting records"
+   ],
+   "first": [
+    "cmeeting"
+   ],
+   "alt": [
+    "notta"
+   ]
+  },
+  {
+   "g": "research",
+   "need": [
+    "会議や調べものの記録を営業の型にする（併用）",
+    "Turn meeting and research records into a sales template (used together)"
+   ],
+   "first": [
+    "notta",
+    "ccode"
+   ],
+   "alt": [
+    "gemini"
+   ]
+  },
+  {
+   "g": "research",
+   "need": [
+    "SNSの分析と投稿",
+    "Social media analysis and posting"
+   ],
+   "first": [
+    "muse"
+   ],
+   "alt": [
+    "ccode"
+   ]
+  },
+  {
+   "g": "research",
+   "need": [
+    "Xの定点観測と、声の集計",
+    "Regular monitoring of X and tallying what people say"
+   ],
+   "first": [
+    "grokbot"
+   ],
+   "alt": [
+    "ccode"
+   ]
+  },
+  {
+   "g": "research",
+   "need": [
+    "ニュースを移動中に聴く（併用）",
+    "Listen to the news on the go (used together)"
+   ],
+   "first": [
+    "notebook",
+    "grokbot"
+   ],
+   "alt": [
+    "orca"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "制作や業務、フォルダ整理、定期作業の自動化",
+    "Automate production, office work, folder tidying and regular tasks"
+   ],
+   "first": [
+    "ccode"
+   ],
+   "alt": [
+    "codex",
+    "orca"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "複数のAIを1か所で使い分ける",
+    "Use several AIs from 1 place"
+   ],
+   "first": [
+    "orca"
+   ],
+   "alt": [
+    "agentsview"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "常時稼働のAIに、無料で見張り・記録を任せる",
+    "Have an always-on AI watch and record things for free"
+   ],
+   "first": [
+    "muse"
+   ],
+   "alt": [
+    "gagent"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "画面を見ながらの操作代行・案内（初めてのソフトなど）",
+    "Have it operate or guide you on screen (for example, software new to you)"
+   ],
+   "first": [
+    "skydive"
+   ],
+   "alt": [
+    "gptvoice"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "Microsoft 365の中で任せる",
+    "Hand off work inside Microsoft 365"
+   ],
+   "first": [
+    "m365"
+   ],
+   "alt": []
+  },
+  {
+   "g": "auto",
+   "need": [
+    "Google Workspaceの中で任せる",
+    "Hand off work inside Google Workspace"
+   ],
+   "first": [
+    "gagent"
+   ],
+   "alt": [
+    "wsmcp"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "メール受信などをきっかけに自動で始める",
+    "Start automatically when an email arrives or something else happens"
+   ],
+   "first": [
+    "cpstudio"
+   ],
+   "alt": [
+    "ccode"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "自動化の費用を下げる",
+    "Lower the cost of automation"
+   ],
+   "first": [
+    "haiku"
+   ],
+   "alt": [
+    "localai"
+   ]
+  },
+  {
+   "g": "auto",
+   "need": [
+    "作った道具を公開・定期実行する",
+    "Publish a tool you made or run it on a schedule"
+   ],
+   "first": [
+    "aws"
+   ],
+   "alt": [
+    "aistudio"
+   ]
+  },
+  {
+   "g": "remind",
+   "need": [
+    "メール・予定・約束・請求の抜け漏れ防止",
+    "Catch missed emails, appointments, promises and invoices"
+   ],
+   "first": [
+    "dots",
+    "duet"
+   ],
+   "alt": []
+  },
+  {
+   "g": "remind",
+   "need": [
+    "外部との日程調整・請求書の下書き",
+    "Scheduling with outside people and drafting invoices"
+   ],
+   "first": [
+    "dots"
+   ],
+   "alt": [
+    "duet"
+   ]
+  },
+  {
+   "g": "remind",
+   "need": [
+    "AIへの指示や直しを、声で速く詳しく伝える",
+    "Give an AI instructions and corrections by voice, quickly and in detail"
+   ],
+   "first": [
+    "typeless"
+   ],
+   "alt": [
+    [
+     "スキル（手順を書いた指示書）",
+     "Skills (written instructions)"
+    ]
+   ]
+  },
+  {
+   "g": "remind",
+   "need": [
+    "他のアプリの中で、話して返信を書く",
+    "Write replies by speaking inside other apps"
+   ],
+   "first": [
+    "quickwrite"
+   ],
+   "alt": []
+  },
+  {
+   "g": "image",
+   "need": [
+    "図解・バナー・素材を、一部だけ直せる形で作る",
+    "Make diagrams, banners and assets you can edit part by part"
+   ],
+   "first": [
+    "nano"
+   ],
+   "alt": [
+    [
+     "PowerPoint",
+     "PowerPoint"
+    ],
+    "localgen"
+   ]
+  },
+  {
+   "g": "image",
+   "need": [
+    "画像になった資料を直せる形に戻す",
+    "Turn documents saved as images back into an editable form"
+   ],
+   "first": [
+    "gptimage"
+   ],
+   "alt": []
+  },
+  {
+   "g": "image",
+   "need": [
+    "会社・商品の写真",
+    "Company and product photos"
+   ],
+   "first": [
+    "photo"
+   ],
+   "alt": []
+  },
+  {
+   "g": "image",
+   "need": [
+    "AIらしくないサイト・チラシ",
+    "Websites and flyers that do not look AI-made"
+   ],
+   "first": [
+    "photo"
+   ],
+   "alt": [
+    [
+     "見本帳（スタイルブック）",
+     "Style book"
+    ]
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "動画・音声の編集",
+    "Editing video and audio"
+   ],
+   "first": [
+    "codex"
+   ],
+   "alt": [
+    "ccode"
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "直しの多い説明動画・図解の動画（併用）",
+    "Explainer and diagram videos with many revisions (used together)"
+   ],
+   "first": [
+    "ccode",
+    "remotion"
+   ],
+   "alt": [
+    "threejs"
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "人が動く場面・実写らしさ",
+    "Scenes with moving people, realistic footage"
+   ],
+   "first": [
+    "omni"
+   ],
+   "alt": [
+    "seedance"
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "構図を決めて動画を生成する（併用）",
+    "Set the composition first, then generate the video (used together)"
+   ],
+   "first": [
+    "blender",
+    "seedance"
+   ],
+   "alt": []
+  },
+  {
+   "g": "motion",
+   "need": [
+    "写真1枚に奥行きをつける（併用）",
+    "Add depth to 1 photo (used together)"
+   ],
+   "first": [
+    "depth",
+    "blender"
+   ],
+   "alt": [
+    "omni"
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "街や路線を立体で見せる（併用）",
+    "Show cities and rail lines in 3D (used together)"
+   ],
+   "first": [
+    "plateau",
+    "threejs"
+   ],
+   "alt": [
+    "opendata"
+   ]
+  },
+  {
+   "g": "motion",
+   "need": [
+    "写真から立体の模型を作る",
+    "Make a 3D model from a photo"
+   ],
+   "first": [
+    "hi3d"
+   ],
+   "alt": []
+  },
+  {
+   "g": "motion",
+   "need": [
+    "動画の語りと曲",
+    "Narration and music for videos"
+   ],
+   "first": [
+    "omni"
+   ],
+   "alt": [
+    "suno"
+   ]
+  },
+  {
+   "g": "safe",
+   "need": [
+    "社外に出せないデータを、手持ちのPCで扱う",
+    "Handle data that must stay in-house on the PC you already have"
+   ],
+   "first": [
+    "localai"
+   ],
+   "alt": [
+    "smallm"
+   ]
+  },
+  {
+   "g": "safe",
+   "need": [
+    "社外に出せないデータを、専用の機械で扱う",
+    "Handle data that must stay in-house on a dedicated machine"
+   ],
+   "first": [
+    "dgx"
+   ],
+   "alt": []
+  }
+ ]
+}

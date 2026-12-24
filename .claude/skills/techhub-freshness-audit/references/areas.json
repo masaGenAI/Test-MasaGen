@@ -878,6 +878,30 @@
     "cursor.com"
    ],
    "hint": "TechHub ではなく Finance Hub の sec12（AIツール・AIエージェントのプライシング、部品 nova-app/src/parts/10-finance/030-block.jsx）。解説の「（2026年10月時点：…）」の料金・プラン・クレジット・買収などの記述を、公式の料金ページで確かめる。料金には時点を残す規約（quiz-authoring 9）なので、直すときは時点も新しい年月にする。公式の料金ページの一覧は data/finance-refs/refs.json（kind: pricing）。"
+  },
+  {
+   "key": "ai-howto",
+   "title": "AIツール活用方法（ツールの照合と、動画生成AIの料金・規約・収益化の条件）",
+   "tabs": [
+    "howto"
+   ],
+   "cadence": "monthly",
+   "consts": [
+    "HOWTO_TOOLS",
+    "HOWTO_VIDEO"
+   ],
+   "files": [
+    "data/aitools-howto/tools.json",
+    "data/aitools-howto/video.json"
+   ],
+   "hosts": [
+    "support.google.com",
+    "blog.youtube",
+    "help.runwayml.com",
+    "crowdworks.jp",
+    "learn.microsoft.com"
+   ],
+   "hint": "checks と refs の ok が page の行を、出典のページで確かめ直す。直すのは data/aitools-howto/ の JSON（部品 218-HOWTO_DATA.jsx は build.py が作る）。活用例・コツ・注意は動画の発信者の説明なので、事実の点検の対象にしない（時点の書き方だけ見る）。YouTube の収益化条件は2027年2月1日に変わる。"
   }
  ]
 }

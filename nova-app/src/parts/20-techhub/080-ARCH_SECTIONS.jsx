@@ -510,6 +510,7 @@ const TABS = [
   { id: "devbasics", k: "tab_devbasics" },
   { id: "aidd", k: "tab_aidd" },
   { id: "aitools", k: "tab_aitools" },
+  { id: "howto", k: "tab_howto" },
   { id: "aiagents", k: "tab_aiagents" },
   { id: "airelated", k: "tab_airelated" }
 ];

@@ -1,0 +1,6976 @@
+[
+ {
+  "id": "m365",
+  "g": "office",
+  "n": [
+   "Microsoft 365 Copilot",
+   "Microsoft 365 Copilot"
+  ],
+  "mk": "Microsoft",
+  "from": [
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "会社のデータをもとに、表計算・引き継ぎ・繰り返しの依頼を片づける",
+   "Handle spreadsheets, handovers and repeated requests using your company's own data"
+  ],
+  "start": [
+   "Excelの右下かCopilotのチャットで、普通の言葉で頼む。常時動くAutopilotは効果を見てから",
+   "Ask in plain words from the lower right of Excel or in Copilot chat. Add the always-on Autopilot only after you see results"
+  ],
+  "cases": [
+   {
+    "t": [
+     "請求書PDFを支払予定表に転記する",
+     "Copy invoice PDFs into a payment schedule"
+    ],
+    "v": "ELI2L9V-5WA",
+    "s": 389,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "受講記録からダッシュボードを作る",
+     "Build a dashboard from training attendance records"
+    ],
+    "v": "JQ0csRUwEDI",
+    "s": 97,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "データを足して更新を確かめる",
+     "Add data and check that the dashboard updates"
+    ],
+    "v": "JQ0csRUwEDI",
+    "s": 349,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "異常な達成率の原因を調べさせる",
+     "Have it find why an achievement rate looks wrong"
+    ],
+    "v": "ELI2L9V-5WA",
+    "s": 872,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "引き継ぎ資料を音声・図・クイズにする",
+     "Turn handover documents into audio, diagrams and quizzes"
+    ],
+    "v": "jxgKWBh1W_I",
+    "s": 118,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Claudeと同じ条件で比べる",
+     "Compare with Claude under the same conditions"
+    ],
+    "v": "CMIESjcIzbI",
+    "s": 2080,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "繰り返す依頼をスキルにする",
+     "Turn a repeated request into a skill (a reusable set of steps)"
+    ],
+    "v": "cyIfhkofj54",
+    "s": 195,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "スキルの中身と作り方",
+     "What is inside a skill and how to make one"
+    ],
+    "v": "cyIfhkofj54",
+    "s": 481,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "ノートブックからワークスペースへ",
+     "From notebooks to workspaces"
+    ],
+    "v": "BjNGEgO7Alg",
+    "s": 2051,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "Autopilotの月額の目安",
+     "Rough monthly cost of Autopilot"
+    ],
+    "v": "BjNGEgO7Alg",
+    "s": 1684,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "集計は数式で残し、元データが増えたら反映するよう最初に書く",
+     "Say up front that totals must stay as formulas and update when the source data grows"
+    ],
+    "from": [
+     "subs.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "「何を同じ会社とみなすか」など判断の基準を自分の言葉で書く",
+     "Write your own criteria for judgment calls, such as what counts as the same company"
+    ],
+    "from": [
+     "subs.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "うまくいったやり取りは「ここまでをスキルに」と頼む",
+     "When an exchange goes well, ask it to turn everything so far into a skill"
+    ],
+    "from": [
+     "subs.1.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "常時動くAutopilotは、メール分類のような費用の低い役割から置く",
+     "Start the always-on Autopilot with a low-cost role such as sorting email"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "CoworkやAutopilotは、1人ごとの月額とは別に、使った分の費用がかかる",
+     "Cowork and Autopilot are charged by usage, on top of the monthly fee per user"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "選ぶモデル（AIの頭脳）によって、データの渡り先が変わる（動画ではGrokなどの例）",
+     "Where your data goes depends on the model you choose (the video mentions Grok, among others)"
+    ],
+    "from": [
+     "iketomo.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "AIが埋めた行には、人が照合した印を付ける",
+     "Mark the rows filled in by AI once a person has checked them"
+    ],
+    "from": [
+     "subs.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "動画では、Copilot Chatのスキルはまだこれからとされていたが、今は提供済み",
+     "The video said skills in Copilot Chat were still to come, but they are now available"
+    ],
+    "from": [
+     "subs.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "CoworkやAutopilotなど長く動くAIは従量課金。単価は1クレジット（使用量の単位）0.01ドル（2026年9月時点）",
+     "Long-running agents such as Cowork and Autopilot are billed by usage. The pay-as-you-go price is $0.01 for 1 credit, the unit of usage (as of September 2026)"
+    ],
+    "u": "https://futurumgroup.com/?p=96130",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "Copilot Chatのスキルは一般提供になった。動画の「チャットではまだ使えない」は古い",
+     "Skills in Copilot Chat are now generally available. The video's statement that they cannot be used in chat yet is out of date"
+    ],
+    "u": "https://learn.microsoft.com/plugins/build-copilot-chat-skills",
+    "ok": "page",
+    "from": [
+     "subs.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "Copilot Chatのスキルを使えるのはMicrosoft Copilot（Premium）の利用者だけで、Basicは対象外",
+     "Skills in Copilot Chat are only for Microsoft Copilot (Premium) users. Basic users do not get them"
+    ],
+    "u": "https://learn.microsoft.com/plugins/build-copilot-chat-skills",
+    "ok": "page",
+    "from": [
+     "subs.1.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "Copilotノートブックは「ワークスペース」に変わる。一般提供は2026年12月開始予定（11月18日の案内）",
+     "Copilot Notebooks is becoming Copilot Workspaces. General availability was expected to begin in December 2026 (notice dated November 18)"
+    ],
+    "u": "https://mc.merill.net/message/MC1559638",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.1",
+     "subs.1.checks.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cowork",
+  "g": "office",
+  "n": [
+   "Copilot Cowork",
+   "Copilot Cowork"
+  ],
+  "mk": "Microsoft",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "資料作成やメール送信など、仕事の完了まで任せる",
+   "Hand over a whole job, such as making documents or sending email, through to completion"
+  ],
+  "start": [
+   "Copilotの画面右側の「Cowork」を開き、モデル（AIの頭脳）を選んで頼む",
+   "Open Cowork on the right side of Copilot, pick a model (the AI engine) and ask"
+  ],
+  "cases": [
+   {
+    "t": [
+     "Chatとの使い分け",
+     "When to use Cowork and when to use Chat"
+    ],
+    "v": "cTHvErqMEXA",
+    "s": 752,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "使用量と残りを見る",
+     "Check your usage and what is left"
+    ],
+    "v": "cTHvErqMEXA",
+    "s": 687,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "費用を決める4つの要素",
+     "The 4 factors that decide the cost"
+    ],
+    "v": "cTHvErqMEXA",
+    "s": 268,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "軽い・中・重い仕事の目安",
+     "Rough guide to light, medium and heavy jobs"
+    ],
+    "v": "cTHvErqMEXA",
+    "s": 468,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "4つのモデルの費用を比べる",
+     "Compare the cost of 4 models"
+    ],
+    "v": "5-X5Drnnqmg",
+    "s": 317,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "最上位のモデルでスキルを作る",
+     "Build a skill with the top model"
+    ],
+    "v": "5-X5Drnnqmg",
+    "s": 732,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "答えが欲しいだけならChat、完了まで任せるならCowork",
+     "Use Chat when you only need an answer, and Cowork when you want the job finished"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "費用の高い最上位のモデルは、手本とスキル（使い回す手順書）作りだけに使う",
+     "Use the costly top model only to make examples and skills (reusable instructions)"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "繰り返す仕事はスキルか定期実行にする",
+     "Turn repeated work into a skill or a scheduled run"
+    ],
+    "from": [
+     "subs.0.tips.2"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "やり直すと費用が倍になる（動画の説明）",
+     "Redoing a job doubles its cost, according to the video"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "上限は管理者が決める。上限の無い部署では使いすぎに注意",
+     "Admins set the spending limit. Watch for overuse in departments that have no limit"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "/cost（使用量を見る命令）は概算の表示で、請求の正式な記録ではない。/cost自体にクレジットはかからない",
+     "/cost, the command that shows usage, gives an estimate and is not an official billing record. Running /cost itself uses no credits"
+    ],
+    "u": "https://learn.microsoft.com/copilot/implement/usage-based-billing-copilot-credits-cost",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "費用はモデル・読み込む情報・処理時間・使う道具で変わる（動画の4要素と一致）",
+     "Cost varies with the model, the information read, the run time and the tools used, which matches the 4 factors in the video"
+    ],
+    "u": "https://learn.microsoft.com/copilot/implement/usage-based-billing-compare-dashboard-views",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "Microsoft 365 Copilot Businessの初期の上限は1人あたり月4,000クレジット。管理者が変えられる",
+     "Microsoft 365 Copilot Business starts with a limit of 4,000 credits per user per month. Admins can change it"
+    ],
+    "u": "https://learn.microsoft.com/microsoft-365/commerce/usage-based-billing-faq-microsoft-365-copilot-business?view=o365-worldwide",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cpstudio",
+  "g": "office",
+  "n": [
+   "Copilot Studio",
+   "Copilot Studio"
+  ],
+  "mk": "Microsoft",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "メール受信などをきっかけに自動で動き、後の工程までつなぐ",
+   "Start automatically from an event such as an incoming email, and link through to later steps"
+  ],
+  "start": [
+   "先にCopilotのエージェント（役割を決めたAI）で小さく試し、足りなければStudioで作る",
+   "Try a small version with a Copilot agent (an AI with a set role) first, then build in Studio if that is not enough"
+  ],
+  "cases": [
+   {
+    "t": [
+     "始まるきっかけの3つの型",
+     "The 3 types of trigger that start the work"
+    ],
+    "v": "BH3AN_M49NA",
+    "s": 303,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "きっかけの違いを画面で見る",
+     "See the difference between triggers on screen"
+    ],
+    "v": "BH3AN_M49NA",
+    "s": 539,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "月次報告を3通りで比べる",
+     "Compare 3 ways to make a monthly report"
+    ],
+    "v": "BH3AN_M49NA",
+    "s": 971,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "試験の6つの観点",
+     "6 angles for testing an agent"
+    ],
+    "v": "RwzbDA68Wp4",
+    "s": 169,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "試験用CSV（表のファイル）を作る",
+     "Create a CSV (table file) for testing"
+    ],
+    "v": "RwzbDA68Wp4",
+    "s": 446,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "境界値と異常系を試す",
+     "Test boundary values and error cases"
+    ],
+    "v": "RwzbDA68Wp4",
+    "s": 269,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "仕事を入力・処理・出力に分け、入力と出力で道具を選ぶ",
+     "Split the work into input, processing and output, and choose the tool by its input and output"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "質問と期待する回答のCSVはAIに作らせ、人が観点の抜けを見る",
+     "Let AI draft the CSV of questions and expected answers, and have a person look for missing angles"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "合格表示でも、必要な項目が抜けた回答がある",
+     "An answer marked as passed can still be missing required items"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "AIが自動で作った試験問題だけで、公開を決めない",
+     "Do not decide to publish based only on test questions generated by AI"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "1つの試験セットは最大100件。結果の保存は89日なので、残すならCSVで書き出す",
+     "1 test set holds up to 100 cases. Results are kept for 89 days, so export them as CSV if you need them longer"
+    ],
+    "u": "https://learn.microsoft.com/microsoft-copilot-studio/analytics-agent-evaluation-create",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "claude365",
+  "g": "office",
+  "n": [
+   "Claude for Microsoft 365（Excel）",
+   "Claude for Microsoft 365 (Excel)"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "Excelの中で集計・グラフ・前月比を続けて頼む",
+   "Ask for totals, charts and month-over-month changes in one go, inside Excel"
+  ],
+  "start": [
+   "Excelの「ホーム」→「アドイン」で「Claude for Microsoft 365」を追加する",
+   "In Excel, go to Home, then Add-ins, and add Claude for Microsoft 365"
+  ],
+  "cases": [
+   {
+    "t": [
+     "アドインの入れ方と結果",
+     "How to install the add-in, and the result"
+    ],
+    "v": "ci5nZ14opbE",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "頼み文の4つの部品",
+     "The 4 parts of a good request"
+    ],
+    "v": "ci5nZ14opbE",
+    "s": 35,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "「新しいシートに」「合計は数式で」を必ず書く",
+     "Always write \"on a new sheet\" and \"use formulas for totals\""
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "何を見たいグラフかを書く",
+     "Say what you want the chart to show"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "社外から届いたファイルでは使わない（中に隠れた指示でAIが動かされる危険）",
+     "Do not use it on files from outside the company. Instructions hidden in them could steer the AI"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "対象はPro・Max・Team・Enterprise（動画の「有料プラン」と一致）。信頼できるファイルだけで使うよう公式が案内",
+     "Available on Pro, Max, Team and Enterprise, which matches the video's \"paid plans\". Anthropic says to use it only with trusted files"
+    ],
+    "u": "https://claude.com/docs/office-agents/excel",
+    "ok": "page",
+    "from": [
+     "mirudake.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini",
+  "g": "office",
+  "n": [
+   "Gemini（アプリ・スキル）",
+   "Gemini (app and skills)"
+  ],
+  "mk": "Google",
+  "from": [
+   "subs",
+   "keito"
+  ],
+  "use": [
+   "社内資料に照らして答えさせ、同じ指示はスキルにして使い回す",
+   "Get answers checked against company documents, and reuse the same instructions as skills"
+  ],
+  "start": [
+   "設定の「パーソナルインテリジェンス」で連携と指示を入れ、定型の指示は「スキル」に作って@で呼ぶ",
+   "Set up connections and instructions under Personal Intelligence in settings, then save routine instructions as skills and call them with @"
+  ],
+  "cases": [
+   {
+    "t": [
+     "アプリ連携と学習の設定",
+     "Set app connections and training use"
+    ],
+    "v": "VBunSpRSQEY",
+    "s": 178,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "答え方を固定する",
+     "Fix the way it answers"
+    ],
+    "v": "VBunSpRSQEY",
+    "s": 308,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "メール返信スキルを作る",
+     "Make a skill for replying to email"
+    ],
+    "v": "LXhrdpm7hKQ",
+    "s": 626,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "議事録のスキルを作る",
+     "Make a skill for meeting minutes"
+    ],
+    "v": "VBunSpRSQEY",
+    "s": 812,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "議事録と共有メールを続けて作る",
+     "Create minutes and then an email to share them"
+    ],
+    "v": "LXhrdpm7hKQ",
+    "s": 1081,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Gmailからサブスク支払いを集計",
+     "Total up subscription payments from Gmail"
+    ],
+    "v": "LXhrdpm7hKQ",
+    "s": 1163,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "社内資料に照らして点検する",
+     "Check a plan against company documents"
+    ],
+    "v": "VBunSpRSQEY",
+    "s": 651,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "フォルダを読んで資料を作る",
+     "Read a folder and create a document"
+    ],
+    "v": "VBunSpRSQEY",
+    "s": 978,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "ドライブの共有を絞る",
+     "Narrow down who can see files in Drive"
+    ],
+    "v": "0Jq9xDuG7OA",
+    "s": 404,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "パスワード付きExcelの落とし穴",
+     "The trap with password-protected Excel files"
+    ],
+    "v": "0Jq9xDuG7OA",
+    "s": 335,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Apps Script（自動化の仕組み）で受付を作る",
+     "Build a reception system with Apps Script, Google's automation tool"
+    ],
+    "v": "LXhrdpm7hKQ",
+    "s": 1351,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "履歴は残し、学習への利用だけを切る",
+     "Keep your history, and turn off only its use for training"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "見本の議事録を渡してスキルを作る",
+     "Give it sample minutes when you make the skill"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "1スキル1作業で小さく作り、重ねて使う",
+     "Make each skill small, with 1 task per skill, and combine them"
+    ],
+    "from": [
+     "keito.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "全社公開のままのフォルダを先に閉じる",
+     "First close any folders still open to the whole company"
+    ],
+    "from": [
+     "subs.0.tips.2"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "個人向けは有料でもデータの扱いは同じ、と動画は説明。仕事の情報は会社契約で使う",
+     "The video says paid personal plans handle data the same way as free ones. Use a company contract for work information"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "メモリ（覚え書きの機能）は会話から自動で覚えるので、内容を見直す",
+     "Memory picks things up from your chats automatically, so review what it has saved"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "Claude Codeの複雑なスキルは取り込めないことがある",
+     "Complex skills made for Claude Code sometimes cannot be imported"
+    ],
+    "from": [
+     "keito.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "Gem（スキルの前からある指示の保存機能）の添付ファイルは、移らない形式がある",
+     "Some file types attached to Gems, the older way to save instructions, do not carry over"
+    ],
+    "from": [
+     "keito.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "履歴の保存と学習への利用を別々に選べる設定が、2026年11月16日に発表され順次提供。10月の動画の「学習だけは断れない」は古い",
+     "Separate settings for keeping history and for training use were announced on November 16, 2026 and are rolling out. The October video's claim that you cannot refuse training alone is out of date"
+    ],
+    "u": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "新しい設定で履歴を切ると、その後の会話は約2か月保存される。10月の動画の「72時間」は古い",
+     "If you turn the new History setting off, later chats are kept for about 2 months. The 72 hours given in the October video is out of date"
+    ],
+    "u": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "個人アカウントのGemは2026年11月17日に閲覧のみ、12月17日に削除とされる（出典のページは開けず未確認）",
+     "Gems in personal accounts reportedly became view-only on November 17, 2026 and were due to be deleted on December 17 (source page could not be opened, so not confirmed)"
+    ],
+    "u": "https://ghacks.net/2026/11/05/google-will-turn-gemini-gems-into-skills-on-november-17-and-remove-the-old-gems-on-december-17",
+    "ok": "no",
+    "from": [
+     "keito.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "会社向けGoogle WorkspaceのGemは2027年3月1日以降に終了（教育向けは6月1日以降）。それまで作成・編集も可",
+     "Gems in Google Workspace for business end no sooner than March 1, 2027 (June 1 for education). Until then you can still create and edit them"
+    ],
+    "u": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=en",
+    "ok": "page",
+    "from": [
+     "keito.1.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gemini4",
+  "g": "office",
+  "n": [
+   "Gemini 4・Google Antigravity",
+   "Gemini 4 and Google Antigravity"
+  ],
+  "mk": "Google",
+  "from": [
+   "keito",
+   "keito",
+   "iketomo"
+  ],
+  "use": [
+   "費用を抑えた日常の制作と、Googleの業務アプリをまたぐ作業",
+   "Everyday production at lower cost, and work that spans Google's business apps"
+  ],
+  "start": [
+   "PC用アプリAntigravityでフォルダを開いて頼む。モデルは普段Neon、速さはHydrogen、難問はCarbon",
+   "Open a folder in the Antigravity desktop app and ask. Use Neon normally, Hydrogen for speed and Carbon for hard problems"
+  ],
+  "cases": [
+   {
+    "t": [
+     "Antigravityでフォルダを指定して頼む",
+     "Point Antigravity at a folder and ask"
+    ],
+    "v": "hkhSaYlAA98",
+    "s": 336,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "チャットで作った表や文書をその場で直す",
+     "Edit tables and documents made in chat on the spot"
+    ],
+    "v": "ikL4m39bX18",
+    "s": 442,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "ドライブを取引先別に整理する",
+     "Sort Drive files by client"
+    ],
+    "v": "oB-x9TG1xcM",
+    "s": 215,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "経費精算シートに領収書を入力する",
+     "Enter receipts into an expense sheet"
+    ],
+    "v": "1GbKbO11ywI",
+    "s": 232,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "スマホからドライブ整理を頼む",
+     "Ask for a Drive cleanup from your phone"
+    ],
+    "v": "1GbKbO11ywI",
+    "s": 596,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "日常はHydrogenで回す",
+     "Run everyday work on Hydrogen"
+    ],
+    "v": "zuBVh1TyFJw",
+    "s": 1588,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "NeonとOpus・Solの出来を比べる",
+     "Compare the results of Neon with Opus and Sol"
+    ],
+    "v": "BjNGEgO7Alg",
+    "s": 964,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "4モデルの時間と推定費用の比較",
+     "Compare time and estimated cost across 4 models"
+    ],
+    "v": "TL6BxgY8gok",
+    "s": 1635,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Carbonを使う場面の見分け方",
+     "How to tell when to use Carbon"
+    ],
+    "v": "rqgukLCtJnQ",
+    "s": 1193,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "話者と時刻つきの文字起こし",
+     "Transcription with speaker names and times"
+    ],
+    "v": "6TZwJ_A-oc0",
+    "s": 918,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "問い合わせメールを台帳にして返信案を付ける",
+     "Log inquiry emails in a table and add draft replies"
+    ],
+    "v": "oB-x9TG1xcM",
+    "s": 2449,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "判定専用のDecision 1で問い合わせを振り分ける",
+     "Route inquiries with Decision 1, a model made for judging"
+    ],
+    "v": "6TZwJ_A-oc0",
+    "s": 1019,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "請求書の発行とメール送信",
+     "Issue invoices and send them by email"
+    ],
+    "v": "8XDnuwPsmTM",
+    "s": 547,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "安いモデルで1回作り、足りない分だけ上位で直す",
+     "Make 1 version with a cheap model, then use a higher model only to fix what is lacking"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "単価でなく、1つの成果物あたりの費用で比べる",
+     "Compare the cost of 1 finished piece of work, not the unit price"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "計画だけ欲しいときは/planを使う",
+     "Use /plan when you only want a plan"
+    ],
+    "from": [
+     "keito.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "Claude Codeのスキル（使い回す手順書）は、zipで移せる",
+     "You can bring over skills (reusable instructions) from Claude Code as a zip file"
+    ],
+    "from": [
+     "keito.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "PCの中を触るならリモートコントロール、Googleアプリだけならリモートエージェント",
+     "Use Remote Control to work with files on your PC, and Remote Agent if you only need Google apps"
+    ],
+    "from": [
+     "keito.1.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "動画や音声をそのまま読ませたい仕事に回す",
+     "Give it work where the AI should read video or audio directly"
+    ],
+    "from": [
+     "iketomo.2.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "Carbonの入力2ドルは期間限定の価格で、12月から値上がりしてNeonより高い",
+     "Carbon's $2 input price was for a limited time. From December it costs more and is pricier than Neon"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "iketomo.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "ブラウザ操作は毎回承認にする",
+     "Require your approval every time it operates the browser"
+    ],
+    "from": [
+     "keito.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "Swarm（AIの分担作業）は使用量が大きい",
+     "Swarm, where several AIs split the work, uses a lot of your allowance"
+    ],
+    "from": [
+     "keito.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "動画の生成は、外部サービスを使った分の料金が別にかかる",
+     "Generating video costs extra, because it uses an outside service billed by usage"
+    ],
+    "from": [
+     "keito.1.cautions.2"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "100万トークン（文字量の単位）の入力・出力：Neon 3・15ドル、Hydrogen 1.5・7.5ドル、Carbonは12月1日から4・20ドル（11月末まで2・10ドル）",
+     "Input and output prices per 1 million tokens (the unit of text): Neon $3 and $15, Hydrogen $1.5 and $7.5, Carbon $4 and $20 from December 1 ($2 and $10 through the end of November)"
+    ],
+    "u": "https://braindetox.kr/en/posts/gemini_4_neon_release_pricing.html",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "iketomo.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gagent",
+  "g": "office",
+  "n": [
+   "Geminiエージェント（agent・minis・Live）",
+   "Gemini agent, minis and Live"
+  ],
+  "mk": "Google",
+  "from": [
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "先回りして用事を進める。会社では、見せる範囲を絞って任せる",
+   "Let it get ahead on your to-dos. At work, limit what it can see before you hand things over"
+  ],
+  "start": [
+   "会社ではGmailなどの画面から頼み、見せるファイルを絞る。個人は、日本ではまずLiveとタスクで試す",
+   "At work, ask from Gmail and similar screens and limit the files it sees. For personal use in Japan, start with Live and Tasks"
+  ],
+  "cases": [
+   {
+    "t": [
+     "何が新しいか",
+     "What is new"
+    ],
+    "v": "_5WUNJ8xMcs",
+    "s": 67,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Gmailの画面から頼む",
+     "Ask from the Gmail screen"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 122,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "話しながら任せる",
+     "Hand over work while talking"
+    ],
+    "v": "_5WUNJ8xMcs",
+    "s": 376,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "先回りと任せる仕組み",
+     "How it gets ahead and takes on work"
+    ],
+    "v": "_5WUNJ8xMcs",
+    "s": 218,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "minis（役割別のAI）に渡す情報を絞る",
+     "Limit the information you give minis, the role-based AIs"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 220,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "できないこと（手元のPC操作）",
+     "What it cannot do: operate your own PC"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 307,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "日本での範囲と注意",
+     "What is available in Japan, and cautions"
+    ],
+    "v": "_5WUNJ8xMcs",
+    "s": 705,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "用事は1通にまとめて送る",
+     "Put all your requests together in 1 message"
+    ],
+    "from": [
+     "subs.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "何を知らせてほしいかを、普通の言葉で伝えて直す",
+     "Tell it in plain words what you want to be notified about, and adjust from there"
+    ],
+    "from": [
+     "subs.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "会社で使うminisは、権限0から始め、必要なファイルを1つずつ足す",
+     "For minis at work, start with 0 permissions and add the files it needs 1 at a time"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "クラウド（ネット上）で動くため、手元のPCやブラウザは操作できない",
+     "It runs in the cloud, so it cannot operate your own PC or browser"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "個人向けのエージェントのタブは、動画の時点（2026年12月）で日本では未提供",
+     "The Agent tab for personal accounts was not available in Japan when the video was made (December 2026)"
+    ],
+    "from": [
+     "subs.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "無料でも使える量に上限がある",
+     "Even when it is free, there is a limit on how much you can use"
+    ],
+    "from": [
+     "subs.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "会社向けは2026年12月9日に提供開始。既存の契約には数週間かけて順次広げ、minisは限定プレビューから段階的に提供",
+     "The version for companies began rolling out on December 9, 2026. Existing customers get it over the following weeks, and minis are arriving in stages from a private preview"
+    ],
+    "u": "https://sammyguru.com/google-gemini-agents-minis-workspace/",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "既存の契約は管理者の申し込みで12月16日から順次、2027年1月にかけて広がるとされる（出典のページは開けず未確認）",
+     "Existing customers reportedly get access from December 16 if an admin applies, with rollout continuing into January 2027 (source page could not be opened, so not confirmed)"
+    ],
+    "u": "https://letsdatascience.com/news/google-adds-gemini-agent-to-workspace-business-plans-8c6c4143",
+    "ok": "no",
+    "from": [
+     "iketomo.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "個人向けは米国・カナダ・オーストラリア・韓国から始まり、日本はLiveの新機能とタスクだけが対象とされる（出典のページは開けず未確認）",
+     "The personal version reportedly started in the US, Canada, Australia and South Korea, with Japan getting only the new Live features and Tasks (source page could not be opened, so not confirmed)"
+    ],
+    "u": "https://xenospectrum.com/en/gemini-agent-japan-not-included-live/",
+    "ok": "no",
+    "from": [
+     "subs.1.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aistudio",
+  "g": "office",
+  "n": [
+   "Google AI Studio・スプレッドシートのGemini",
+   "Google AI Studio and Gemini in Sheets"
+  ],
+  "mk": "Google",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "道具を無料で試作し（動画の時点）、表の中に専用の画面を作る",
+   "Prototype tools for free (as of the video) and build custom screens inside a spreadsheet"
+  ],
+  "start": [
+   "AI Studioで作りたい物を頼む。表ではGeminiのサイドパネルから頼む",
+   "Describe what you want to make in AI Studio. In a spreadsheet, ask from the Gemini side panel"
+  ],
+  "cases": [
+   {
+    "t": [
+     "表のデータを読むダッシュボードを作る",
+     "Build a dashboard that reads the sheet's data"
+    ],
+    "v": "S8SicYpuHn8",
+    "s": 118,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "AI Studioで道具を作り、公開する",
+     "Make a tool in AI Studio and publish it"
+    ],
+    "v": "hkhSaYlAA98",
+    "s": 775,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "まずAI Studioで形を固め、本格的な運用は別の環境に移す",
+     "Settle the design in AI Studio first, then move to another environment for full-scale use"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "社内データを入れる前に、公開範囲を確かめる",
+     "Check who can see it before you put in company data"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "wsmcp",
+  "g": "office",
+  "n": [
+   "Google WorkspaceのMCP・CLI",
+   "Google Workspace MCP and CLI"
+  ],
+  "mk": "Google",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "社外のAIから、Gmailやドライブを使うための公式の経路",
+   "The official route for outside AI tools to use Gmail and Drive"
+  ],
+  "start": [
+   "ClaudeやCodexの接続設定で、Googleの公式MCP（AIと外部サービスをつなぐ共通の仕組み）を選ぶ",
+   "In the connection settings of Claude or Codex, choose Google's official MCP (a common way to link AI with outside services)"
+  ],
+  "cases": [
+   {
+    "t": [
+     "公式の経路と規約の変更点",
+     "The official route and what changes in the terms"
+    ],
+    "v": "C0QAo468zBY",
+    "s": 3213,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "個人が作ったGoogleとの連携を一覧にし、2027年2月1日までに公式の経路へ移す",
+     "List the Google connections that individuals have built, and move them to the official route by February 1, 2027"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "API（プログラム用の窓口）を直接呼ぶ社外のAIは、今後止められる恐れがある（動画の説明）",
+     "Outside AI tools that call the API (the entry point for programs) directly may be stopped in the future, according to the video"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "社外のAIには、MCPかCLI（文字の命令で動かす道具）の利用を求める。技術的な制限は2027年2月1日に始まる",
+     "Outside AI agents must use MCP or the CLI (a tool run by typed commands). Technical enforcement begins on February 1, 2027"
+    ],
+    "u": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "自社内だけで使う仕組みは、MCPの利用を求められない。社外のAIの直接の呼び出しも、停止ではなく無料枠の量までに制限",
+     "Systems used only inside your own company are not required to use MCP. Direct calls by outside AI are not cut off but held to the free tier's limits"
+    ],
+    "u": "https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genspark",
+  "g": "office",
+  "n": [
+   "Genspark（AIスライド）",
+   "Genspark (AI Slides)"
+  ],
+  "mk": "Genspark",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "短い依頼文からスライドを作る",
+   "Create slides from a short request"
+  ],
+  "start": [
+   "見せる相手・枚数・話の流れを先に決めてから、依頼文を書く",
+   "Decide the audience, the number of slides and the flow first, then write the request"
+  ],
+  "cases": [
+   {
+    "t": [
+     "依頼文の3要素",
+     "The 3 elements of a request"
+    ],
+    "v": "Jd63ML0YorY",
+    "s": 6,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "データの基準（最新の資料か、信頼できる出典か）も書く",
+     "State your standard for data too, such as up-to-date material or trusted sources"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "似せたい見本は、画面の写真（スクリーンショット）で渡す",
+     "Give it a screenshot of any slide you want it to resemble"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "提供元の短い解説で、費用や精度には触れていない",
+     "This is a short explainer from the provider and says nothing about cost or accuracy"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "claude",
+  "g": "build",
+  "n": [
+   "Claude（アプリ・スキル・資料作成）",
+   "Claude (app, skills and documents)"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "資料・調べもの・小さな業務アプリづくりと、手順の型化に使う入口",
+   "A starting point for documents, research, small work apps and turning procedures into reusable templates"
+  ],
+  "start": [
+   "チャットで依頼し、残したい成果物はアーティファクト（画面の横に出る作品）で受け取る",
+   "Ask in chat, and receive anything you want to keep as an artifact (a work that opens beside the chat)"
+  ],
+  "cases": [
+   {
+    "t": [
+     "写真に写った表を文字に起こして表にする",
+     "Turn a table in a photo into text and an editable table"
+    ],
+    "v": "H22xQRf8eZ0",
+    "s": 2571,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "チャットとCowork（作業を任せる画面）を使い分ける",
+     "Choose between chat and Cowork (the screen for handing over work)"
+    ],
+    "v": "uDVXcJ0ScaU",
+    "s": 1337,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "右Shiftの音声入力で確認してもらう",
+     "Press right Shift and ask for a check by voice"
+    ],
+    "v": "CMIESjcIzbI",
+    "s": 2169,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "新しいモデルで消した方がいい指示",
+     "Instructions worth deleting for newer models"
+    ],
+    "v": "FCQkw7IB2x4",
+    "s": 81,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "見た目を良くする1文",
+     "1 sentence that makes visuals look better"
+    ],
+    "v": "FCQkw7IB2x4",
+    "s": 333,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "困り事ごとに足す文",
+     "Sentences to add for each kind of problem"
+    ],
+    "v": "FCQkw7IB2x4",
+    "s": 399,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "毎朝の定期タスクを登録する",
+     "Schedule a task that runs every morning"
+    ],
+    "v": "H22xQRf8eZ0",
+    "s": 4580,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Coworkでフォルダを整理する",
+     "Tidy up a folder with Cowork"
+    ],
+    "v": "H22xQRf8eZ0",
+    "s": 4371,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "アーティファクトをPCのアプリにする",
+     "Turn an artifact into a desktop app"
+    ],
+    "v": "CYB_k15uwaM",
+    "s": 117,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "見本のスライドから作風を読み取る",
+     "Read the style from a sample slide deck"
+    ],
+    "v": "O2tS6hstnms",
+    "s": 655,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "スライドを設計してから作る",
+     "Design the slides first, then build them"
+    ],
+    "v": "O2tS6hstnms",
+    "s": 752,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "中小企業向けプラグインで月次決算や提案書を頼む",
+     "Use the small-business plugin for monthly closing and proposals"
+    ],
+    "v": "Ubyr8F82i2I",
+    "s": 1865,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "詐欺メールの判定アプリを作って常駐させる",
+     "Build a scam-email checker and keep it running on your PC"
+    ],
+    "v": "C0QAo468zBY",
+    "s": 159,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "スキル（手順書）を作る",
+     "Create a skill (a saved procedure)"
+    ],
+    "v": "GYKtFD-bjoo",
+    "s": 553,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "スキルをプラグインに束ねて配る",
+     "Bundle skills into a plugin and share it"
+    ],
+    "v": "GYKtFD-bjoo",
+    "s": 768,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Vercel（サイト公開サービス）の管理アプリを作る",
+     "Build an app to manage sites on Vercel (a web hosting service)"
+    ],
+    "v": "CYB_k15uwaM",
+    "s": 720,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "相談はチャット、仕事はCoworkと分ける",
+     "Use chat for advice and Cowork for the actual work"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "資料と前提はプロジェクト、手順はスキル、自分のことはメモリに置き分ける",
+     "Keep documents and background in projects, procedures in skills, and facts about yourself in memory"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "エフォート（考える深さ）は「高」を標準にし、複雑な開発だけ上げる（Opus 5.5で試したKEITOの動画）",
+     "Set effort (how deeply it thinks) to High by default and raise it only for complex development (from a KEITO video that tested Opus 5.5)"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "文字数を守らせるなら、上限の70%を狙わせる",
+     "To keep it within a length limit, tell it to aim for 70% of the maximum"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "資料は抽出→設計→実装に分ける",
+     "Split document work into 3 stages: extract the style, design, then build"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "指標の定義書を同じフォルダに置く",
+     "Keep the definitions of your metrics in the same folder"
+    ],
+    "from": [
+     "subs.2.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "スキルを自作する前に、業務別プラグインを試して足りない点を知る",
+     "Before writing your own skills, try a plugin made for your type of work to see what is missing"
+    ],
+    "from": [
+     "iketomo.1.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "承認を自動にすると、危ない操作を見落とすことがある",
+     "Automatic approval can let a dangerous action slip past you"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "超過分のクレジット課金は、月の上限額を決めておく",
+     "Set a monthly cap on credit charges for usage beyond your plan"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "軽い用事に重い機能が動くと、枠が早くなくなる",
+     "If a heavy feature runs for a light task, your allowance runs out sooner"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "組織では、管理者の設定で使えない機能がある",
+     "In an organization, some features may be turned off by the administrator"
+    ],
+    "from": [
+     "iketomo.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "見た目を良くする文は出力が増えるので、人に見せる物だけに足す",
+     "The sentence that improves visuals also increases output, so add it only to work you will show people"
+    ],
+    "from": [
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "考える深さは前のモデルの設定を持ち越さず、試し直す",
+     "Do not carry over the effort setting from the previous model; test it again"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "Opus 5.6・Sonnet 5.6は2026-12-21公開。Sonnet 5.6が無料版の標準モデル、3D BuildsはPro・Max・Ultra向けベータ。それより前の動画のモデル比較は読み替えが要る",
+     "Opus 5.6 and Sonnet 5.6 were released on 2026-12-21. Sonnet 5.6 is the default model on the free plan, and 3D Builds is a beta for Pro, Max and Ultra. Model comparisons in earlier videos need to be read with that in mind"
+    ],
+    "u": "https://www.iclarified.com/104679/anthropic-launches-claude-opus-56-and-sonnet-56",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "iketomo.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "API（プログラムから使う窓口）の料金は100万トークンあたり、Opus 5.6が入力4・出力20ドル、Sonnet 5.6が2・10ドル",
+     "API (access from programs) prices per 1 million tokens: Opus 5.6 is $4 input and $20 output; Sonnet 5.6 is $2 and $10"
+    ],
+    "u": "https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "公式の案内（API向け）も「Opus 5.5の指示を残し、書いてある癖が出た所だけ変える」「考える深さはmediumから試す」としている",
+     "The official guide (written for API use) also says to keep your Opus 5.5 prompts, change them only where you see a behavior it describes, and start with medium effort"
+    ],
+    "u": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+    "ok": "page",
+    "from": [
+     "subs.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ccode",
+  "g": "build",
+  "n": [
+   "Claude Code",
+   "Claude Code"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs",
+   "mirudake"
+  ],
+  "use": [
+   "フォルダを作業机にして、制作・整理・自動化を任せる司令塔",
+   "A command center that works inside a folder to build things, organize files and automate work"
+  ],
+  "start": [
+   "デスクトップアプリの「Code」で小さなフォルダを開き、先に計画だけを相談するプランモードから始める",
+   "Open a small folder under \"Code\" in the desktop app and begin in plan mode, which only discusses the plan first"
+  ],
+  "cases": [
+   {
+    "t": [
+     "計画を相談してから動かす",
+     "Discuss the plan first, then let it run"
+    ],
+    "v": "RW3mrF2_nNs",
+    "s": 385,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "1案件1フォルダに規則と記録を残す",
+     "1 project, 1 folder: keep its rules and records there"
+    ],
+    "v": "J0e2nsjMtII",
+    "s": 1502,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "規則をCLAUDE.md（規則ファイル）に残す",
+     "Save your rules in CLAUDE.md (the rules file)"
+    ],
+    "v": "RW3mrF2_nNs",
+    "s": 561,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "手順をスキル（呼び出せる手順書）にする",
+     "Turn a procedure into a skill (instructions you can call up)"
+    ],
+    "v": "RW3mrF2_nNs",
+    "s": 635,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "よく使う手順をスキルにする",
+     "Turn procedures you use often into skills"
+    ],
+    "v": "J0e2nsjMtII",
+    "s": 1796,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "請求書を作る（金額は人が確認）",
+     "Create invoices (a person checks the amounts)"
+    ],
+    "v": "8XbqxjJOP08",
+    "s": 2104,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "スマホから遠隔で指示する",
+     "Give instructions remotely from your phone"
+    ],
+    "v": "H22xQRf8eZ0",
+    "s": 5025,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "スマホから続きを頼む",
+     "Continue a task from your phone"
+    ],
+    "v": "RW3mrF2_nNs",
+    "s": 1351,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "AIに出来を確かめる手段を渡す",
+     "Give the AI a way to check its own work"
+    ],
+    "v": "cRDal9B7CdY",
+    "s": 316,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "規則を条件つきで読ませる",
+     "Load rules only when they apply"
+    ],
+    "v": "DlQvh6FAAb4",
+    "s": 1091,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "禁止する操作の一覧を入れる",
+     "Add a list of forbidden actions"
+    ],
+    "v": "DlQvh6FAAb4",
+    "s": 1822,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "決まった仕事を自動で動かす",
+     "Run routine jobs automatically"
+    ],
+    "v": "J0e2nsjMtII",
+    "s": 2155,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "フック（自動で動く仕掛け）で次の作業を自動化",
+     "Automate the next step with hooks (scripts triggered by events)"
+    ],
+    "v": "RW3mrF2_nNs",
+    "s": 823,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "サブエージェント（分担役）に安いモデルを使わせる",
+     "Have subagents (helper AIs) use a cheaper model"
+    ],
+    "v": "p57ZfsgOp2s",
+    "s": 482,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "動画1本を画像つき記事にする",
+     "Turn 1 video into an illustrated article"
+    ],
+    "v": "bUMJB2ttaC8",
+    "s": 740,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "動画づくりで使う道具の分担を見る",
+     "See how the tools divide the work of making a video"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 63,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "動画で人物の後ろに文字を置く",
+     "Place text behind a person in a video"
+    ],
+    "v": "AoUFJKbdwDA",
+    "s": 35,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "動画の16コマ→文章→動く形で演出を作る",
+     "Build a visual effect: 16 frames, then a written description, then motion"
+    ],
+    "v": "LoJgFDj9NxQ",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "演出をスキルとして残す",
+     "Save a visual effect as a skill"
+    ],
+    "v": "LoJgFDj9NxQ",
+    "s": 43,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "1工程ずつ画面の部品を足す",
+     "Add on-screen design elements 1 step at a time"
+    ],
+    "v": "fst95FULNco",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "1行の注文と厚い調査で映像を作る",
+     "Make a video from a 1-line request and thorough research"
+    ],
+    "v": "0lz9lpkg41I",
+    "s": 28,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "曖昧な注文から映像にする",
+     "Turn a vague request into a video"
+    ],
+    "v": "IM9h3sDfwfA",
+    "s": 209,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "Webサイトを決まった流れで作る",
+     "Build a website with a set workflow"
+    ],
+    "v": "ycnq_SKtEoA",
+    "s": 424,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "ショート動画を自己点検つきで編集する",
+     "Edit short videos with a built-in self-check"
+    ],
+    "v": "679baCrFPDw",
+    "s": 2989,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Mods（拡張機能）でトークンの内訳を画面に出す",
+     "Show a token breakdown on screen with Mods (extensions)"
+    ],
+    "v": "3npRKnj2h_8",
+    "s": 1429,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "Modsで題名・状態・次の一手を自動でつける",
+     "Use Mods to add titles, status and next steps automatically"
+    ],
+    "v": "p57ZfsgOp2s",
+    "s": 851,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "作る・確認・直すの繰り返しを組む",
+     "Set up a loop of making, checking and fixing"
+    ],
+    "v": "IIoRe93Mosg",
+    "s": 647,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "目標・背景・合格の基準を渡し、細かい手順は減らす",
+     "Give the goal, the background and the pass criteria, and cut back on detailed steps"
+    ],
+    "from": [
+     "subs.2.tips.3"
+    ]
+   },
+   {
+    "t": [
+     "修正の指摘は、その場で規則ファイルに残させる",
+     "When you correct it, have it save the correction to the rules file right away"
+    ],
+    "from": [
+     "iketomo.1.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "CLAUDE.mdが200行を超えたら、ルール（条件つきで読む別ファイル）に分ける",
+     "When CLAUDE.md passes 200 lines, split it into rules (separate files loaded only when they apply)"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "スキルは小さく作り、案件ごとに組み合わせを替える。1案件だけの手順はスキルにせず、その案件のフォルダに置く",
+     "Keep skills small and change the combination for each project. If only 1 project uses a procedure, leave it in that project's folder instead of making a skill"
+    ],
+    "from": [
+     "keito.0.tips.0",
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "スキルを作ったら、使い方をObsidian（メモアプリ）へ自動で残す",
+     "When you create a skill, have its usage saved automatically to Obsidian (a note app)"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "人に見せる前にAI自身に点検させる。頼み文の最後に「1枚書き出して自分で見て、直して」と書く（KEITOとAI検証チャンネルの動画）",
+     "Have the AI check its own work before you show anyone. End the request with \"export 1 frame, look at it yourself and fix it\" (videos by KEITO and the mirudake-ai channel)"
+    ],
+    "from": [
+     "keito.0.tips.2",
+     "mirudake.3.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "確認は、作ったAIとは別のAIに任せる。AIは自分の成果を高く評価しがちだという（たくむ【AI効率化】の動画）",
+     "Leave checking to a different AI from the one that made it, because an AI tends to rate its own work highly, according to the speaker (a video by the takumu_ai channel)"
+    ],
+    "from": [
+     "subs.2.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "動画の直しは、止めた1コマを貼り、直す所を1～2文で書く",
+     "To fix a video, paste 1 paused frame and describe the change in 1 to 2 sentences"
+    ],
+    "from": [
+     "mirudake.3.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "見た目の決まり（色・文字・影・音）を文書にし、直すたびに読ませる",
+     "Write down the style rules (color, type, shadow, sound) and have it read them before every fix"
+    ],
+    "from": [
+     "mirudake.3.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "「どの作業をHaiku（安いモデル）にすべきか調べて設定して」と頼む",
+     "Ask it to \"find out which tasks should use Haiku (the cheaper model) and set that up\""
+    ],
+    "from": [
+     "iketomo.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "本当に止めたい操作は、禁止の一覧とフックの両方に書く",
+     "Put actions you truly want to stop in both the deny list and a hook"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "絶対にさせない操作はdeny（禁止）、送信の手前はask（毎回確認）に置く",
+     "Set actions it must never take to deny, and set ask (confirm every time) just before anything is sent"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "外部のスキルは、中身を読んで調べてから、使う分だけ入れる",
+     "Read and check outside skills first, and install only the ones you will use"
+    ],
+    "from": [
+     "keito.0.cautions.1",
+     "mirudake.3.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "Modsは出どころの分かる物だけを入れる",
+     "Install only Mods whose source you know"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "話者の試験では、READMEに隠れた指示には気づいたが、入れたMCP（外部の道具をつなぐ部品）やライブラリの中身は見抜けなかった",
+     "In the speaker's tests, it noticed instructions hidden in a README but did not see through what an installed MCP server (a part that connects outside tools) or library was doing"
+    ],
+    "from": [
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "スマホからの続きは、PCがスリープすると止まる",
+     "Work continued from your phone stops when the PC goes to sleep"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "長い会話は読み直しでトークン（文字量の単位）を使う。話者の例ではMV1本で約1億2000万、着せ替え動画で20億超",
+     "Long chats use tokens (the unit of text volume) by rereading. In the speaker's cases, 1 music video used about 120 million and a restyled video used over 2 billion"
+    ],
+    "from": [
+     "mirudake.3.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "CLAUDE.md・スキル・フック・サブエージェント・MCP・プラグインをどう使い分けるかを、公式が説明している",
+     "The official guide explains when to use CLAUDE.md, skills, hooks, subagents, MCP and plugins"
+    ],
+    "u": "https://code.claude.com/docs/en/features-overview",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "Modsは2026-10-01公開。Claude Codeと同じ権限で動き、隔離されないため、信頼できる提供元の物だけを入れるよう公式が案内",
+     "Mods launched on 2026-10-01. They run with the same access as Claude Code and are not sandboxed, so the official post says to install them only from sources you trust"
+    ],
+    "u": "https://claude.com/blog/claude-code-mods",
+    "ok": "page",
+    "from": [
+     "iketomo.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "サンドボックス（コマンドを囲いの中で動かす設定）は最初は切。有効にすると書き込み先と通信先が制限されるが、公式は「安全の境界ではない」と断っている",
+     "Sandboxing (running commands inside limits) is off at first. Turning it on limits where commands can write and connect, but the official page notes that it \"isn't a security boundary\""
+    ],
+    "u": "https://code.claude.com/docs/en/sandboxing",
+    "ok": "page",
+    "from": [
+     "subs.2.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "囲いの中から通信を許す相手の一覧は、最初は空。ただし環境変数（鍵などを入れる設定値）は囲いの中からも見える",
+     "The list of hosts that sandboxed commands may reach starts empty. However, environment variables (settings that may hold keys) are still visible inside the sandbox"
+    ],
+    "u": "https://code.claude.com/docs/en/sandbox-reference.md",
+    "ok": "page",
+    "from": [
+     "subs.2.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku",
+  "g": "build",
+  "n": [
+   "Claude Haiku 5.5",
+   "Claude Haiku 5.5"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "探索・要約・確認・分類を安く受け持つ裏方のモデル",
+   "A low-cost model that works behind the scenes on searching, summarizing, checking and sorting"
+  ],
+  "start": [
+   "主役のモデルはそのままにし、サブエージェント（分担役のAI）やAPIの単純な処理だけを切り替える",
+   "Keep your main model as it is, and switch only subagents (helper AIs) and simple API jobs to Haiku"
+  ],
+  "cases": [
+   {
+    "t": [
+     "サブエージェント（分担役のAI）との相性",
+     "How well it suits subagents (helper AIs)"
+    ],
+    "v": "p57ZfsgOp2s",
+    "s": 196,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "費用が下がる仕組み",
+     "How the cost goes down"
+    ],
+    "v": "p57ZfsgOp2s",
+    "s": 482,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "GPT-6 Lunaと比べる",
+     "Compare it with GPT-6 Luna"
+    ],
+    "v": "p57ZfsgOp2s",
+    "s": 1145,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "探索・ログ確認・単発の事実確認から替える",
+     "Start by switching searches, log checks and one-off fact checks"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "安いモデルどうしも、自分の仕事で速さと正確さを比べる",
+     "Compare low-cost models with each other too, for speed and accuracy on your own work"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "答えの決まらない難しい作業は上のモデルに残す",
+     "Leave hard work with no set answer to a higher model"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "動画の「10分の1」は短い指示の場合。10万トークン（文字量の単位）を超えると単価が上がる",
+     "The \"1/10 of the price\" in the video applies to short prompts. Above 100,000 tokens (the unit of text volume), the unit price goes up"
+    ],
+    "from": [
+     "iketomo.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "100万トークンあたり入力0.1ドル・出力0.5ドルは、10万トークンまでの指示の価格。超えると0.5ドル・2.5ドルになる",
+     "$0.1 input and $0.5 output per 1 million tokens is the price for prompts up to 100,000 tokens. Above that it is $0.5 and $2.5"
+    ],
+    "u": "https://anthropic.com/claude/haiku",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "Claude Codeでは指示が長くなりやすく、前の版Haiku 4.5より90%安いはずが、52.5%にとどまったという試算がある",
+     "Prompts tend to get long in Claude Code. One estimate found a saving of 52.5% over the previous Haiku 4.5, not the headline 90%"
+    ],
+    "u": "https://bestagent.dev/claude-haiku-5-5-100k-cliff-tested-2026/",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "codex",
+  "g": "build",
+  "n": [
+   "ChatGPT Work・Codex",
+   "ChatGPT Work and Codex"
+  ],
+  "mk": "OpenAI",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs",
+   "mirudake"
+  ],
+  "use": [
+   "予約実行、動画や画像の素材づくり、依頼の記録からの自動化を任せる",
+   "Hand over scheduled tasks, video and image material, and automation based on your past requests"
+  ],
+  "start": [
+   "ChatGPTのアプリでCodexに切り替え、練習用のフォルダを選び、することと「しないこと」を書いて頼む",
+   "Switch to Codex in the ChatGPT app, choose a practice folder, and write both what to do and what not to do"
+  ],
+  "cases": [
+   {
+    "t": [
+     "権限を承認ありにする",
+     "Set permissions to require approval"
+    ],
+    "v": "kKTpyF891PI",
+    "s": 509,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "会話の途中で後日の確認を予約する",
+     "Schedule a later check in the middle of a chat"
+    ],
+    "v": "uDVXcJ0ScaU",
+    "s": 220,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "写真の素材を作る",
+     "Create photo material"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 70,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "写真の頼み方を具体化する",
+     "Make photo requests more specific"
+    ],
+    "v": "N_Cz21bBSJM",
+    "s": 448,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "AGENTS.md（規則ファイル）に決まりを書く",
+     "Write your rules in AGENTS.md (the rules file)"
+    ],
+    "v": "oYRvUiBs7V4",
+    "s": 745,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "危ないコマンドを禁止する",
+     "Block dangerous commands"
+    ],
+    "v": "kKTpyF891PI",
+    "s": 667,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "資料に仕込まれた指示に従わせない",
+     "Keep it from following instructions planted in documents"
+    ],
+    "v": "kKTpyF891PI",
+    "s": 740,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "30日分の依頼を読ませ、自動化の題材を探す",
+     "Have it read 30 days of requests to find things to automate"
+    ],
+    "v": "oYRvUiBs7V4",
+    "s": 366,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "一度ログインしたサイトの作業を任せる",
+     "Hand over work on a site you have logged in to once"
+    ],
+    "v": "uDVXcJ0ScaU",
+    "s": 344,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "映像に環境音を足す",
+     "Add ambient sound to footage"
+    ],
+    "v": "DctbWbRa23w",
+    "s": 135,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "動画の仮編集を頼む",
+     "Ask for a rough cut of a video"
+    ],
+    "v": "KPxtYiFJ6G0",
+    "s": 222,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "YouTube動画の編集を頼む",
+     "Ask it to edit a YouTube video"
+    ],
+    "v": "DctbWbRa23w",
+    "s": 670,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "持続モードで仕上げを高める",
+     "Improve the finish with the mode that keeps working longer"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 1222,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "動画編集ソフトの操作を攻略させる",
+     "Have it work out how to operate video-editing software"
+    ],
+    "v": "iSwU7gWQ4rU",
+    "s": 222,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "手順をスキルにして安いモデルで回す",
+     "Save the steps as a skill and run them on a cheaper model"
+    ],
+    "v": "iSwU7gWQ4rU",
+    "s": 318,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "映像に9工程の効果を足す",
+     "Add effects to footage in 9 steps"
+    ],
+    "v": "I-YuubgELUk",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "自作の道具からChatGPTに調べさせる（MCPイベント）",
+     "Have a tool you built ask ChatGPT to do research (MCP events)"
+    ],
+    "v": "3npRKnj2h_8",
+    "s": 788,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "音ゲー風の映像を遊べるゲームにする",
+     "Turn rhythm-game-style footage into a playable game"
+    ],
+    "v": "DctbWbRa23w",
+    "s": 577,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "記録を渡す前に、連絡先・金額・鍵を伏せる",
+     "Mask contact details, amounts and keys before you hand over any records"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "お願いはAGENTS.md、必ず止める物はRules（機械的に止める設定）に書く",
+     "Put requests in AGENTS.md, and put anything that must be stopped in Rules (settings that block it mechanically)"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "動画は最初の20秒で試す",
+     "Try a video edit on the first 20 seconds"
+    ],
+    "from": [
+     "subs.2.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "テロップは注目箇所だけ、カットなし、のように範囲を区切る",
+     "Limit the scope, for example \"captions only at key points, no cuts\""
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "画像は、構図・光・レンズまで書いた文に直してから渡す",
+     "For images, rewrite the request to cover composition, light and lens before you hand it over"
+    ],
+    "from": [
+     "mirudake.3.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "出来の確認は、別のAIに成果物だけ渡して再現させる",
+     "To check the result, give only the finished work to another AI and have it reproduce it"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "高いモデルは初回だけ使い、終わったら「安いモデルでもできるスキルにして」と頼む",
+     "Use the expensive model only the first time, then ask it to \"turn this into a skill that a cheaper model can run\""
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "ダウンロードのフォルダを作業場所にしない（外から来た指示ファイルが混ざる）",
+     "Do not use your downloads folder as the workspace (instruction files from outside can get mixed in)"
+    ],
+    "from": [
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "フルアクセス（確認なしで何でもできる設定）を常用しない",
+     "Do not make a habit of full access (the setting that lets it do anything without asking)"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "持続モード（長く作業を続ける設定）と高速モードは使用量が大きい",
+     "The mode that keeps working longer and the fast mode both use a lot of your allowance"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "チャットと作業の枠は共通。使い切るとチャットも安いモデルになる（動画の時点）",
+     "Chat and work share 1 allowance. When it runs out, chat also drops to a cheaper model (at the time of the video)"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "同じ文でも仕上がりはAIの解釈で変わる",
+     "The same wording can give different results, depending on how the AI reads it"
+    ],
+    "from": [
+     "mirudake.3.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "GPT-Adaは、動画（2026-12-23公開）の説明では選ばれた企業・研究機関だけが使え、一般には未提供とされる。公式の提供範囲は未確認",
+     "According to the video (published 2026-12-23), GPT-Ada is open only to selected companies and research institutions and not to the general public. Its official availability has not been confirmed"
+    ],
+    "u": "https://www.youtube.com/watch?v=ww97KMyrLSA&t=1885s",
+    "ok": "no",
+    "from": [
+     "keito.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "ChatGPT Plusは月20ドル（2026年12月時点）。使える量はモデルと作業の内容で変わり、5時間ごとと週ごとの上限がある",
+     "ChatGPT Plus is $20 a month (as of December 2026). How much you can use depends on the model and the task, with 5-hour and weekly limits"
+    ],
+    "u": "https://help.openai.com/en/articles/6950777-chatgpt-plus-cancellation-and-refund-policy",
+    "ok": "page",
+    "from": [
+     "iketomo.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "AGENTS.mdは上の階層から順に読まれ、作業場所に近いファイルの内容が優先される（公式）。「一番上が最も優先」とも聞こえる動画の説明とは違う",
+     "AGENTS.md files are read from the top level down, and the file closest to your working folder takes priority (official). This differs from the video, which can sound as if the top file has the highest priority"
+    ],
+    "u": "https://developers.openai.com/codex/guides/agents-md.md",
+    "ok": "page",
+    "from": [
+     "subs.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orca",
+  "g": "build",
+  "n": [
+   "Orca",
+   "Orca"
+  ],
+  "mk": "Stably AI",
+  "from": [
+   "keito",
+   "iketomo"
+  ],
+  "use": [
+   "複数のAIエージェントを1つの画面で動かし、使い分ける",
+   "Run several AI agents on 1 screen and switch between them"
+  ],
+  "start": [
+   "本体を入れ、使うAI（Claude Codeなど）を黒い画面（文字で命令する画面）で入れてログインし、権限を「代わりに承認」にする",
+   "Install Orca, install the AI you use (such as Claude Code) in the terminal (the text-command screen) and log in, then set permissions to \"approve on my behalf\""
+  ],
+  "cases": [
+   {
+    "t": [
+     "AIごとの導入とログイン",
+     "Install and log in to each AI"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 492,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "権限の決め方",
+     "How to decide on permissions"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 890,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "AIごとの使用量を並べて見る",
+     "See the usage of each AI side by side"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 340,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "スマホとつなぐ",
+     "Connect your phone"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 1011,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "スマホから頼む・確認する",
+     "Request and check work from your phone"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 979,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "Claude Codeから他のAIに画像を頼む",
+     "Have Claude Code ask another AI for images"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 30,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "途中で別のAIに引き継ぐ",
+     "Hand a task over to another AI partway through"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 1577,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "失敗したら別のAIに切り替わる",
+     "Switch to another AI when one fails"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 609,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Bots（担当役のAI）に毎朝の担当を持たせる",
+     "Give Bots (AIs with set roles) a job for every morning"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 1936,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "外部APIの費用を月額枠に移す",
+     "Move outside API costs into your monthly plan"
+    ],
+    "v": "-W4zYGbRm8E",
+    "s": 2232,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "細かい機能を覚えるより、元のAI（Claude Codeなど）を先に使いこなす",
+     "Get good at the underlying AI (such as Claude Code) before learning the finer features"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "1プロジェクト＝1フォルダにし、作業ごとにスペースを分ける",
+     "Keep 1 project in 1 folder, and use a separate space for each task"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "残り枠を見て、埋まったAIの仕事を空いているAIへ回す",
+     "Watch the remaining allowances and move work from an AI that is full to one with room"
+    ],
+    "from": [
+     "iketomo.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "Botsには枠が余りやすいAI（話者はGemini）を割り当てる",
+     "Assign Bots an AI whose allowance tends to be left over (Gemini, in the speaker's case)"
+    ],
+    "from": [
+     "iketomo.1.tips.2"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "権限を全許可（フルアクセス）にすると承認を求めなくなるので避ける",
+     "Avoid full access, because Orca then stops asking for approval"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "iketomo.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "Orcaは入れ物なので、使える枠は契約分のまま増えない",
+     "Orca is only a container, so your allowance stays at what your plans give you"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "オープンソース（MITライセンス）の無料ソフトで、契約中のClaude CodeやCodexをそのまま使う",
+     "It is free, open-source software (MIT license) that uses the Claude Code or Codex plan you already have"
+    ],
+    "u": "https://orca.dev/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "iketomo.1.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "対応はmacOS・Windows・Linux。スマホ版（iOS・Android）は、PCなどで動く作業の通知を受けて返事をするための画面",
+     "It runs on macOS, Windows and Linux. The phone app (iOS and Android) is a companion for getting notices from, and replying to, work running on your computers"
+    ],
+    "u": "https://orca.dev/",
+    "ok": "page",
+    "from": [
+     "iketomo.1.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "agentsview",
+  "g": "build",
+  "n": [
+   "AgentsView",
+   "AgentsView"
+  ],
+  "mk": "オープンソース",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "複数のAIの利用記録をまとめて見て、使い方を振り返る",
+   "View the usage records of several AIs together and review how you use them"
+  ],
+  "start": [
+   "Claude Codeに「AgentsViewを入れて」と頼む",
+   "Ask Claude Code to \"install AgentsView\""
+  ],
+  "cases": [
+   {
+    "t": [
+     "利用状況を一覧する",
+     "See your usage in one list"
+    ],
+    "v": "cWnuhBXVWeQ",
+    "s": 1767,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "記録から6種類の学びを取り出す",
+     "Draw 6 kinds of lessons from the records"
+    ],
+    "v": "cWnuhBXVWeQ",
+    "s": 1860,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "分析は手元のPCで動くモデルに任せると、費用も外への持ち出しもない",
+     "If a model running on your own PC does the analysis, there is no cost and nothing leaves the PC"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "取り出した「警告」（避けたい失敗）を規則ファイルに足す",
+     "Add the \"warnings\" it finds (mistakes to avoid) to your rules file"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "記録には機密が残っていることがある",
+     "The records may still contain confidential information"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "aws",
+  "g": "build",
+  "n": [
+   "AWS（Claude Codeから操作）",
+   "AWS (operated from Claude Code)"
+  ],
+  "mk": "Amazon",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "作った道具の公開と、PCを閉じても動く定期実行に使う",
+   "Publish tools you have built and run scheduled jobs that keep going with your PC closed"
+  ],
+  "start": [
+   "無料アカウントを作り、AWSの画面に出る指示文をClaude Codeに貼る",
+   "Create a free account and paste the instructions shown on the AWS screen into Claude Code"
+  ],
+  "cases": [
+   {
+    "t": [
+     "Claude CodeをAWSに接続する",
+     "Connect Claude Code to AWS"
+    ],
+    "v": "35r8V7oy1Ak",
+    "s": 490,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "アプリを公開する",
+     "Publish an app"
+    ],
+    "v": "35r8V7oy1Ak",
+    "s": 1462,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "毎朝9時の情報収集を作る",
+     "Build a news-gathering job that runs at 9 every morning"
+    ],
+    "v": "35r8V7oy1Ak",
+    "s": 1725,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "公開前の4つの点検",
+     "4 checks before you publish"
+    ],
+    "v": "35r8V7oy1Ak",
+    "s": 2674,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "本番と試作のアカウントを分ける",
+     "Use separate accounts for live services and trials"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "費用は毎日通知させる",
+     "Have it notify you of the cost every day"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "元の動画は、AWS提供の広告回",
+     "The source video is an episode sponsored by AWS"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "AIが消した場合に備えて控えを取る",
+     "Keep a backup in case the AI deletes something"
+    ],
+    "from": [
+     "iketomo.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "新規は最大200ドル分のクレジットが付く。無料プランは6か月か使い切りで終わり、有料に切り替えない限り請求されない",
+     "New customers get up to $200 in credits. The free plan ends after 6 months or when the credits run out, and you are not charged unless you switch to a paid plan"
+    ],
+    "u": "https://aws.amazon.com/free/free-tier/",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "duet",
+  "g": "always",
+  "n": [
+   "Claude Duet",
+   "Claude Duet"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "メールや予定を見て先に気づき、朝の整理と下書きを進める",
+   "Watches your mail and calendar, notices things first, and handles the morning roundup and drafts"
+  ],
+  "start": [
+   "メールか予定表を1つだけつなぎ、朝のまとめを受け取る。利用枠の減りが気になれば、自動のまとめを切る",
+   "Connect just 1 app, mail or calendar, and get the morning summary. If it uses too much of your allowance, turn the automatic summaries off"
+  ],
+  "cases": [
+   {
+    "t": [
+     "最初の設定で見る所",
+     "What to look at in the first setup"
+    ],
+    "v": "8lL6du-DYJI",
+    "s": 114,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "今週のタスクをまとめてもらう",
+     "Have it sum up this week's tasks"
+    ],
+    "v": "pPwJ7PVXpeA",
+    "s": 590,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "dotsとの確認頻度の違い",
+     "How often it checks, compared with dots"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 1546,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "勝手に動く分を止める",
+     "Stop it from running on its own"
+    ],
+    "v": "8lL6du-DYJI",
+    "s": 202,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "端末の登録を消す",
+     "Remove a registered device"
+    ],
+    "v": "8lL6du-DYJI",
+    "s": 583,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Claude Codeへ伝言する",
+     "Send a message to Claude Code"
+    ],
+    "v": "8lL6du-DYJI",
+    "s": 323,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Claude Codeへ作業を渡す",
+     "Pass work to Claude Code"
+    ],
+    "v": "pPwJ7PVXpeA",
+    "s": 1101,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "常時起動のMacと組み合わせる",
+     "Combine it with a Mac that is always on"
+    ],
+    "v": "pPwJ7PVXpeA",
+    "s": 775,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "実作業はClaude Codeに渡し、Duetは気づきと下書きに絞る",
+     "Pass the actual work to Claude Code and keep Duet to noticing and drafting"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "すぐ気づいてほしい仕事はdots、丁寧な整理はDuetと分ける",
+     "Use dots for things you need noticed quickly, and Duet for careful organizing"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "覚えてほしい決まりがあればメモリをオンにする",
+     "Turn memory on if you have rules you want it to remember"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "勝手に動かしたくなければ、「頼まれた時以外は動かない」とルールに1文足す",
+     "If you do not want it acting on its own, add 1 sentence to the rules: \"do nothing unless asked\""
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "使用量の画面で、Duetの分を数日ごとに見る",
+     "Check Duet's share on the usage screen every few days"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "つないだアプリは、最初はほぼ確認なしで操作できる（動画の説明）",
+     "At first, it can operate connected apps with almost no confirmation (according to the video)"
+    ],
+    "from": [
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "裏で動いた分もプランの使用量に数えられる",
+     "Work it does in the background also counts toward your plan's usage"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "話者の環境では確認が1日5回。急ぎの検知には向かない",
+     "In the speaker's setup it checked 5 times in 1 day, so it does not suit urgent alerts"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "先回りを切ると、Duetの価値も下がる",
+     "Turning off its proactive work also reduces the value of Duet"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "2026-12-10に順番待ちなしの正式提供になり、日本を含む153の国・地域のPro・Max・Ultra・Teamで使える。動画の「11月26日から招待」はその前の説明",
+     "On 2026-12-10 it left preview with no waitlist, and is available on Pro, Max, Ultra and Team in 153 countries and regions including Japan. The \"invitations from November 26\" in the video describes the earlier stage"
+    ],
+    "u": "https://book.st-hakky.com/en/news/claude-duet-waitlist-removed-150-countries",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "iketomo.1.checks.0",
+     "subs.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dots",
+  "g": "always",
+  "n": [
+   "ChatGPT dots",
+   "ChatGPT dots"
+  ],
+  "mk": "OpenAI",
+  "from": [
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "予定・約束・請求の抜け漏れを先に知らせ、日程調整や下書きも進める",
+   "Flags missed plans, promises and bills early, and moves scheduling and drafts forward"
+  ],
+  "start": [
+   "ChatGPTの左上の「dots」を開いて自分用のdotを作り、メールや予定表など必要なプラグインだけをつなぐ",
+   "Open \"dots\" at the top left of ChatGPT, create your own dot, and connect only the plugins you need, such as mail and calendar"
+  ],
+  "cases": [
+   {
+    "t": [
+     "約束の期限を知らせる",
+     "Get told when a promise is due"
+    ],
+    "v": "dQ7NfSdEsMA",
+    "s": 321,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "予定表にない日程を見つけ、二重予約を防ぐ",
+     "Find dates missing from your calendar and avoid double booking"
+    ],
+    "v": "dQ7NfSdEsMA",
+    "s": 231,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "会議前の資料をNotionと予定表に入れる",
+     "Put pre-meeting material into Notion and your calendar"
+    ],
+    "v": "dQ7NfSdEsMA",
+    "s": 180,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "把握している論点を書き出させる",
+     "Have it write out the issues it is tracking"
+    ],
+    "v": "9HbWnA7WmEY",
+    "s": 412,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "専用メールに転送した分だけ任せる",
+     "Let it handle only what you forward to a dedicated address"
+    ],
+    "v": "CMIESjcIzbI",
+    "s": 611,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "使っていない契約を洗い出す",
+     "Find subscriptions you are not using"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 1832,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "電話で3つの仕事を頼む",
+     "Ask for 3 jobs over the phone"
+    ],
+    "v": "eB-htReYRak",
+    "s": 80,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "限界と権限の考え方",
+     "Its limits, and how to think about permissions"
+    ],
+    "v": "eB-htReYRak",
+    "s": 631,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "外部との日程調整を任せる",
+     "Leave scheduling with people outside your company to it"
+    ],
+    "v": "eB-htReYRak",
+    "s": 255,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "模型を作り3Dプリントする",
+     "Design a model and 3D-print it"
+    ],
+    "v": "eB-htReYRak",
+    "s": 535,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "通知のたびに、いる・いらないを返して覚えさせる",
+     "Answer each notice with \"useful\" or \"not needed\" so that it learns"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "全部のメールを見せたくなければ、専用メールへの転送だけで使う",
+     "If you do not want it to see all your mail, only forward messages to a dedicated address"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "スマホから頼み、結果は下書きで受け取る",
+     "Ask from your phone and receive the result as a draft"
+    ],
+    "from": [
+     "subs.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "人は承認だけを押す形にする",
+     "Set things up so that a person only has to press approve"
+    ],
+    "from": [
+     "subs.1.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "つなぐ先と権限を広げるほど役立つが、見える範囲も、乗っ取られた時の被害も大きくなる。把握している内容を書き出させて確かめる",
+     "The more you connect and permit, the more useful it is, but it also sees more and the damage is greater if it is hijacked. Have it write out what it knows and check it"
+    ],
+    "from": [
+     "iketomo.0.cautions.0",
+     "subs.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "メモリ不足で止まることがある",
+     "It sometimes stops because it runs out of memory"
+    ],
+    "from": [
+     "subs.1.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "Plus（月20ドル）にもdotsが含まれる。対象は18歳以上・対応地域（公式ヘルプ、2026年12月時点）。動画の「Proが条件」は撮影時点の話",
+     "Plus ($20 a month) also includes dots, for users aged 18 and older in supported regions (official help, as of December 2026). The \"Pro required\" in the video was true when it was filmed"
+    ],
+    "u": "https://help.openai.com/en/articles/6950777-chatgpt-plus-cancellation-and-refund-policy",
+    "ok": "page",
+    "from": [
+     "iketomo.0.checks.0",
+     "subs.1.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "muse",
+  "g": "always",
+  "n": [
+   "Muse",
+   "Muse"
+  ],
+  "mk": "Meta",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "無料で始め、見張り・記録・予定の整理やInstagramの分析を任せる",
+   "Start for free and hand over monitoring, record keeping, schedules and Instagram analysis"
+  ],
+  "start": [
+   "登録後すぐに「AIモデルの改善に協力」をオフ、アクセス許可を「常に確認」にしてから、アプリをつなぐ",
+   "Right after signing up, turn off \"help improve AI models\" and set access permission to \"always ask\", then connect your apps"
+  ],
+  "cases": [
+   {
+    "t": [
+     "最初の設定",
+     "The first setup"
+    ],
+    "v": "cWnuhBXVWeQ",
+    "s": 288,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "起きた失敗と3つの設定",
+     "Mistakes that happened, and 3 settings to change"
+    ],
+    "v": "HmTe1ckGv7Y",
+    "s": 1539,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "価格の変化だけ知らせる",
+     "Get notified only when a price changes"
+    ],
+    "v": "HmTe1ckGv7Y",
+    "s": 1284,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "買い物を途中まで進めてもらう",
+     "Have it take an online purchase partway"
+    ],
+    "v": "cWnuhBXVWeQ",
+    "s": 473,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "返信が要る連絡を毎朝拾う",
+     "Pick out messages that need a reply every morning"
+    ],
+    "v": "HmTe1ckGv7Y",
+    "s": 453,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "出張の候補を予定と合わせて探す",
+     "Look for business-trip options that fit your calendar"
+    ],
+    "v": "HmTe1ckGv7Y",
+    "s": 637,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "メールの扱いをdotsと比べる",
+     "Compare how it handles mail with dots"
+    ],
+    "v": "CMIESjcIzbI",
+    "s": 720,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "SNSの数字を毎日記録する",
+     "Record social media numbers every day"
+    ],
+    "v": "nlMajR_fnUY",
+    "s": 162,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "自分のInstagramを分析する",
+     "Analyze your own Instagram account"
+    ],
+    "v": "-vlfdARcxqs",
+    "s": 2665,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "競合広告を調べて案を出す",
+     "Research competitors' ads and get ideas"
+    ],
+    "v": "-vlfdARcxqs",
+    "s": 3141,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Canvaで作ってInstagramへ投稿",
+     "Create in Canva and post to Instagram"
+    ],
+    "v": "-vlfdARcxqs",
+    "s": 3549,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "ソフトを入れて声や別AIを使う",
+     "Install software to use voices and other AIs"
+    ],
+    "v": "yQ18kUb8A2I",
+    "s": 74,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Museの中でClaude Codeを動かす",
+     "Run Claude Code inside Muse"
+    ],
+    "v": "-vlfdARcxqs",
+    "s": 3804,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "公開情報の調べものや買い物の下調べから試す",
+     "Start with research on public information or comparing things to buy"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "やること・条件・出す形・止める所の4点を書く",
+     "Write 4 things: the task, the conditions, the output format and where to stop"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "仕事のファイルが無い専用アカウントをつなぐ",
+     "Connect a dedicated account that holds no work files"
+    ],
+    "from": [
+     "subs.2.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "見張りを頼む時は「ブラウザで開き直して」と添える（古い表示を避ける）",
+     "When you ask it to monitor a page, add \"reopen it in the browser\" (to avoid an outdated view)"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "数字の記録は、最初の1週間を手作業と照合する",
+     "For number records, compare the first 1 week with your own manual log"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "重い作業は、Museの中に入れたClaude Codeに回す",
+     "Pass heavy work to Claude Code installed inside Muse"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "自分からメールを送れる設計なので、送信・投稿・支払いは「常に許可」にせず、毎回確認にする",
+     "It is designed to be able to send mail by itself, so do not set sending, posting or paying to \"always allow\"; have it ask every time"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "「常に許可」は操作の種類ごとの設定で、送る中身までは確かめない",
+     "\"Always allow\" applies to a type of action and does not check what is being sent"
+    ],
+    "from": [
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "頼んでいない定期タスクが入っていないか見る",
+     "Check that no scheduled tasks you did not ask for have been added"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "自動の投稿と他人のアカウント調査は利用制限の危険があり、任せないという発信者（かずりりぃ）もいる",
+     "One creator (the chatgpt_ai_kazlily channel) does not hand over automatic posting or research on other people's accounts, because the account could be restricted"
+    ],
+    "from": [
+     "subs.2.cautions.2"
+    ]
+   },
+   {
+    "t": [
+     "毎日の自動化は無料枠では足りない見込み（KEITOの動画の時点）",
+     "The free allowance is unlikely to cover daily automation (at the time of the KEITO video)"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "話者の確認では、日本のカード決済は撮影時点で不可",
+     "When the speaker tried it, payment with a Japanese card did not work (at the time of filming)"
+    ],
+    "from": [
+     "iketomo.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "無料の選択肢には、その後日本で始まったGeminiのタスク（個人向け）もある",
+     "Another free option is Gemini tasks (for personal accounts), which later became available in Japan"
+    ],
+    "from": [
+     "iketomo.1.cautions.2"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "有料はPowerが月20ドル、Maximumが月100ドル（2026-12-08時点）。円の金額は、公式のヘルプとストアでは確かめられない（2026-11-09時点）",
+     "Paid plans are Power at $20 a month and Maximum at $100 a month (as of 2026-12-08). Yen prices could not be confirmed in the official help or app stores (as of 2026-11-09)"
+    ],
+    "u": "https://uravation.com/media/meta-muse-pricing-2026-11/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "subs.2.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "動画の「2,799円」は発売時の報道と同じ額。その後のアプリの画面では、Powerが月3,499円、Maximumが月16,990円（2026-10-26時点）",
+     "The 2,799 yen in the video matches press reports at launch. The app later showed Power at 3,499 yen a month and Maximum at 16,990 yen (as of 2026-10-26)"
+    ],
+    "u": "https://smartscope.blog/en/blog/meta-muse-japan-launch-free-plan-limitations-invite-2026/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "学習への協力は初期状態でオン。設定の「データコントロール」でオフにできる",
+     "Sharing your data for AI training is on by default. You can turn it off under \"Data Controls\" in the settings"
+    ],
+    "u": "https://smartscope.blog/en/blog/meta-muse-japan-launch-free-plan-limitations-invite-2026/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.1",
+     "subs.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grokbot",
+  "g": "always",
+  "n": [
+   "Grok Bot",
+   "Grok Bot"
+  ],
+  "mk": "SpaceXAI",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "X（旧Twitter）の定点観測と、毎朝・毎週のまとめを役割ごとのボットに任せる",
+   "Have bots with set roles track posts on X (formerly Twitter) and prepare daily and weekly summaries"
+  ],
+  "start": [
+   "対象の有料プランでgrok.comの右上から開き、「X調査用のチームを作り、毎朝9時に通知して」と頼む",
+   "On an eligible paid plan, open it from the top right of grok.com and ask it to \"create a team for researching X and notify me at 9 every morning\""
+  ],
+  "cases": [
+   {
+    "t": [
+     "商談前に業界を調べる",
+     "Research an industry before a sales meeting"
+    ],
+    "v": "j96YILMfQ0s",
+    "s": 617,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "毎朝のまとめを予約する",
+     "Schedule a summary for every morning"
+    ],
+    "v": "j96YILMfQ0s",
+    "s": 747,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "X情報収集チームと定期通知",
+     "A team that gathers information on X and sends regular notices"
+    ],
+    "v": "1DmznuvBVFU",
+    "s": 308,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Xの口コミを集めて表とネタにする",
+     "Collect opinions on X and turn them into a table and content ideas"
+    ],
+    "v": "j96YILMfQ0s",
+    "s": 552,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "利用枠が急に埋まった例",
+     "A case where the allowance suddenly filled up"
+    ],
+    "v": "QkgmqG6QdAw",
+    "s": 1961,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "何でも屋として使う",
+     "Use it as an all-round helper"
+    ],
+    "v": "CVTr9OgmQmk",
+    "s": 502,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Slackから呼び出す",
+     "Call it from Slack"
+    ],
+    "v": "ablVHPY9ewQ",
+    "s": 835,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "本づくりの進行管理を任せる",
+     "Leave managing the schedule of a book project to it"
+    ],
+    "v": "fBk2CUdAUQA",
+    "s": 61,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "スライド作成チームを組む",
+     "Put together a team that makes slides"
+    ],
+    "v": "1DmznuvBVFU",
+    "s": 567,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "1Passwordでログインを任せる",
+     "Let it log in through 1Password"
+    ],
+    "v": "1DmznuvBVFU",
+    "s": 942,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "中のClaude Codeで動画を作る",
+     "Make a video with Claude Code running inside it"
+    ],
+    "v": "1DmznuvBVFU",
+    "s": 1818,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "止まっても困らない調査から任せる",
+     "Start with research that causes no trouble if it stops"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "役割ごとにボットを分け、会話が長くなりすぎないようにする",
+     "Use a separate bot for each role so that no chat gets too long"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "定期実行は右側の「ルーティン」で見直す",
+     "Review scheduled runs under \"Routines\" on the right"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "資料を頼むなら、骨子と型を先に渡す",
+     "If you ask for a document, give it the outline and template first"
+    ],
+    "from": [
+     "subs.2.tips.2"
+    ]
+   },
+   {
+    "t": [
+     "重い作業や資料づくりは、クラウドPC（ネット上の専用PC）に入れたClaude CodeやCodexに回す",
+     "Pass heavy work and document making to Claude Code or Codex, for example Claude Code installed on its cloud PC (a dedicated computer online)"
+    ],
+    "from": [
+     "keito.0.tips.0",
+     "subs.2.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "使用量の枠が小さく、減りが速いという声が複数ある",
+     "Several creators say the allowance is small and runs down fast"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "使っていなくても裏で動き、枠を消費する",
+     "It runs in the background and uses up the allowance even when you are not using it"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "ログインを任せるのは業務と無関係のアカウントから",
+     "When you let it log in, start with accounts unrelated to work"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "集計を見せる時は、Xの利用者に偏った声だと注記する",
+     "When you share the results, note that they lean toward people who use X"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "The X Subscription（Xの定額契約）のPremium（月30ドル）・Super・Ultraに含まれ、月8ドルのPlusには含まれない（公式、2026年12月時点）",
+     "It is included in the Premium ($30 a month), Super and Ultra plans of The X Subscription, but not in Plus at $8 a month (official, as of December 2026)"
+    ],
+    "u": "https://docs.x.ai/x-subscription/pricing",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "subs.2.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "Grok Botだけの月額契約は無い（2026-12-04時点）。SuperGrokなどの旧契約の人は、条件が合えば追加の契約なしで使える",
+     "There is no monthly plan for Grok Bot alone (as of 2026-12-04). People on older plans such as SuperGrok may be able to use it without a new contract if they meet the conditions"
+    ],
+    "u": "https://uravation.com/media/grok-bot-pricing-2026-12/",
+    "ok": "page",
+    "from": [
+     "subs.2.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "skydive",
+  "g": "voice",
+  "n": [
+   "ChatGPT Skydive",
+   "ChatGPT Skydive"
+  ],
+  "mk": "OpenAI",
+  "from": [
+   "keito",
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "声や文字で頼み、画面を見ながらPCを操作・案内してもらう",
+   "Ask by voice or text, and have it operate your PC or guide you while it watches the screen"
+  ],
+  "start": [
+   "ChatGPTのデスクトップアプリを新しくし、左下から起動して、画面収録と操作の許可を入れる",
+   "Update the ChatGPT desktop app, start Skydive from the lower left, and allow screen recording and control"
+  ],
+  "cases": [
+   {
+    "t": [
+     "始め方と許可",
+     "How to start, and the permissions"
+    ],
+    "v": "eHzbKt-6y1k",
+    "s": 123,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "画面を見ながら教えてもらう",
+     "Have it teach you while it watches the screen"
+    ],
+    "v": "eHzbKt-6y1k",
+    "s": 385,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "ファイル整理を頼む",
+     "Ask it to tidy up files"
+    ],
+    "v": "eHzbKt-6y1k",
+    "s": 173,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "13枚の画像をまとめて切り抜く",
+     "Crop 13 images in one go"
+    ],
+    "v": "Hw-r6TkfZ0g",
+    "s": 162,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Gmailの返信を下書きして直す",
+     "Draft a Gmail reply and fix it"
+    ],
+    "v": "Hw-r6TkfZ0g",
+    "s": 649,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "旅行の予定をカレンダーに入れる",
+     "Put travel plans into your calendar"
+    ],
+    "v": "Hw-r6TkfZ0g",
+    "s": 769,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "動いている間は触れない",
+     "You cannot use the PC while it is working"
+    ],
+    "v": "eHzbKt-6y1k",
+    "s": 252,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "アプリの設定やショートカットを直す",
+     "Fix app settings and shortcuts"
+    ],
+    "v": "Hw-r6TkfZ0g",
+    "s": 2249,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Mac同士の接続設定を直す",
+     "Fix the connection settings between Macs"
+    ],
+    "v": "Dfi3Rkh7IdE",
+    "s": 748,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "知らない音楽ソフトで曲を作る",
+     "Make a song in music software you have never used"
+    ],
+    "v": "Dfi3Rkh7IdE",
+    "s": 502,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "料金と使える時間",
+     "Price and hours you can use"
+    ],
+    "v": "eHzbKt-6y1k",
+    "s": 482,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "時給に直して費用を考える",
+     "Think about the cost as an hourly wage"
+    ],
+    "v": "Dfi3Rkh7IdE",
+    "s": 1030,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "使いたいアプリの画面を先に開いておく",
+     "Open the app you want to use before you start"
+    ],
+    "from": [
+     "subs.2.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "ゴールと制約を先に言い、違和感はその場で声に出す",
+     "State the goal and the limits first, and speak up at once if something looks off"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "設定の変更と、13枚の画像の切り抜きのような単純な加工から任せる",
+     "Start with changes to settings and simple edits, such as cropping 13 images"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "大量のファイルの移動や仕分けは遅かったので、Claude Codeに回す（別の動画の結果）",
+     "Moving or sorting a large number of files was slow in another video, so give that to Claude Code"
+    ],
+    "from": [
+     "subs.2.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "いつもの頼み方はカスタム指示に入れておく",
+     "Save the way you usually ask in the custom instructions"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "話さない間はマイクをミュートにする。頼んだ操作は続く",
+     "Mute the microphone when you are not talking. The work you asked for carries on"
+    ],
+    "from": [
+     "iketomo.1.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "マイクを切り忘れると、待ち受けている間も利用枠が減り続ける",
+     "If you forget to turn off the microphone, your allowance keeps shrinking even while it only listens"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "subs.2.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "Codexと利用枠が共通。使い込む人は配分を決める",
+     "It shares its allowance with Codex. If you use both heavily, decide how to split it"
+    ],
+    "from": [
+     "iketomo.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "メールは下書きまでにし、送信前に画面で確かめる",
+     "Stop at drafts for email, and check them on screen before sending"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "顧客名や金額の画面では使わない",
+     "Do not use it on screens that show customer names or amounts of money"
+    ],
+    "from": [
+     "subs.2.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "動画の時点ではMacだけだったが、2026年12月18日（米国時間）にWindows版が出た",
+     "It was Mac only when the videos were made, but a Windows version came out on December 18, 2026 (US time)"
+    ],
+    "from": [
+     "iketomo.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "対象はPro 100・200・500とBusiness Premiumで、Plusは通常は対象外。MacはmacOS 26以降が要る（2026年12月16日時点）",
+     "Included with Pro 100, 200 and 500 and with Business Premium, but not normally with Plus. A Mac needs macOS 26 or later (as of December 16, 2026)"
+    ],
+    "u": "https://findskill.ai/blog/chatgpt-skydive-mac-who-can-use-it-2026/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0",
+     "iketomo.1.checks.0",
+     "subs.2.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "週の目安はPro 100で約5時間、200で約10時間、500で約25時間（2026年12月18日の記事。他の機能を使わない場合）",
+     "Rough weekly time: about 5 hours on Pro 100, 10 on Pro 200 and 25 on Pro 500, if you use nothing else (article dated December 18, 2026)"
+    ],
+    "u": "https://itechify.com/2026/12/18/chatgpt-skydive-mac-voice-control-setup/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.1",
+     "iketomo.1.checks.1",
+     "subs.2.checks.1"
+    ]
+   },
+   {
+    "t": [
+     "Windowsにも対応。PlusとBusiness Standardも、日本時間2027年1月3日3時まで週1時間まで無料で試せる",
+     "It now supports Windows too. Plus and Business Standard users can also try it free for up to 1 hour a week until 3 a.m. on January 3, 2027, Japan time"
+    ],
+    "u": "https://news.livedoor.com/article/detail/33114367/",
+    "ok": "page",
+    "from": []
+   }
+  ]
+ },
+ {
+  "id": "gptvoice",
+  "g": "voice",
+  "n": [
+   "ChatGPT 音声（GPT-Live-1.2）",
+   "ChatGPT Voice (GPT-Live-1.2)"
+  ],
+  "mk": "OpenAI",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "カメラや画面を見せながら、その場で相談する",
+   "Get advice on the spot while showing your camera or screen"
+  ],
+  "start": [
+   "スマホのアプリで音声会話を始め、カメラを入れる",
+   "Start a voice chat in the phone app and turn on the camera"
+  ],
+  "cases": [
+   {
+    "t": [
+     "カメラをオンにする",
+     "Turn on the camera"
+    ],
+    "v": "2hCdKyGuuE4",
+    "s": 56,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "無くなった物を当てる",
+     "Have it guess which object is gone"
+    ],
+    "v": "2hCdKyGuuE4",
+    "s": 189,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "画面の数字を相談する",
+     "Ask about numbers on a screen"
+    ],
+    "v": "2hCdKyGuuE4",
+    "s": 456,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "カメラと元データの使い分け",
+     "When to use the camera and when to send the original data"
+    ],
+    "v": "2hCdKyGuuE4",
+    "s": 547,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "見せたい物の全体が入るように映す",
+     "Frame the shot so everything you want to show is in view"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "数字の比較は、画面を映さずCSV（表のファイル）で渡す",
+     "To compare numbers, send a CSV (table file) instead of pointing the camera at the screen"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "一瞬を見て合図するような頼みは、反応が遅れる",
+     "It reacts late when asked to signal at an exact moment"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "映す前に、名前や通知が出ていないか見る",
+     "Before you show anything, check that no names or notifications are visible"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "ライブ映像はPlus・Pro・Business・Enterpriseのスマホアプリだけ。FreeとGo、PC版は音声のみ（2026年12月21日時点）",
+     "Live video is only in the phone app on Plus, Pro, Business and Enterprise. Free, Go and the desktop version are audio only (as of December 21, 2026)"
+    ],
+    "u": "https://www.igeeksblog.com/chatgpt-voice-gpt-live-1-2-live-video/",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quickwrite",
+  "g": "voice",
+  "n": [
+   "Claude quick write",
+   "Claude quick write"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "他のアプリの中で、話して文字を入れ、返信の下書きも頼む",
+   "Speak to enter text inside other apps, and have replies drafted too"
+  ],
+  "start": [
+   "デスクトップアプリの設定で「どこでも音声入力」をオンにし、決まったキーを押しながら話す",
+   "Turn on Dictate anywhere in the desktop app's settings, then hold down the set key and speak"
+  ],
+  "cases": [
+   {
+    "t": [
+     "話して文字を入れる",
+     "Speak to enter text"
+    ],
+    "v": "Y-2Gd1z4X5Q",
+    "s": 218,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "話して返信を書いてもらう",
+     "Speak and have a reply written for you"
+    ],
+    "v": "Y-2Gd1z4X5Q",
+    "s": 289,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "文字で頼む・選んだ文を直す",
+     "Ask by typing, and fix selected text"
+    ],
+    "v": "Y-2Gd1z4X5Q",
+    "s": 329,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "声と文字の記録の扱い",
+     "How voice and text records are handled"
+    ],
+    "v": "Y-2Gd1z4X5Q",
+    "s": 625,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "まず音声入力のキー1つだけ覚える",
+     "Learn just 1 key first, the one for voice input"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "要点だけ話し、日時と金額は目で確かめる",
+     "Say only the main points, and check dates, times and amounts with your own eyes"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "会話の画面を読ませると、他人の発言も送られる",
+     "If you let it read a chat screen, other people's messages are sent too"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "文章の頼み事と、言い直しを整える音声入力は、利用枠に数えられる",
+     "Writing requests and dictation with cleanup both count toward your usage limit"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "2026年12月17日にベータ版（試験提供）を公開。対象はFree・Pro・Max・Ultraで、TeamとEnterpriseは対象外",
+     "Released in beta (a trial version) on December 17, 2026 for Free, Pro, Max and Ultra. Team and Enterprise are not included"
+    ],
+    "u": "https://winbuzzer.com/2026/12/18/claude-adds-voice-dictation-and-drafting-across-desktop-apps-xcxwbn/",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "macOS・Windows・Linux（X11という画面方式のみ）のデスクトップアプリで使える",
+     "Works in the desktop app on macOS, Windows and Linux (only with the X11 display system)"
+    ],
+    "u": "https://claude.com/changelog/dictate-with-quick-write",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "typeless",
+  "g": "voice",
+  "n": [
+   "Typeless",
+   "Typeless"
+  ],
+  "mk": "Typeless",
+  "from": [
+   "keito",
+   "iketomo"
+  ],
+  "use": [
+   "話した言葉を整えて入力する。背景の説明や、細かい直しの依頼に",
+   "Tidies up your speech as it types. Good for explaining background and asking for small fixes"
+  ],
+  "start": [
+   "アプリを入れてマイクなどを許可し、話し始めるキーを決める（動画ではWindowsはAltキー）",
+   "Install the app, allow the microphone and other access, and set a key to start talking (Alt on Windows in the video)"
+  ],
+  "cases": [
+   {
+    "t": [
+     "話した内容を整えて入力する",
+     "Tidy up what you say and enter it as text"
+    ],
+    "v": "tc8ecHu4lX0",
+    "s": 297,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "固有名詞を辞書に入れる",
+     "Add proper names to the dictionary"
+    ],
+    "v": "QwmAHER6iNw",
+    "s": 401,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "選んだ文章を声で直す",
+     "Fix selected text by voice"
+    ],
+    "v": "tc8ecHu4lX0",
+    "s": 820,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "長さ別の使い方",
+     "How to use it by length of speech"
+    ],
+    "v": "QwmAHER6iNw",
+    "s": 647,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "小声で使う",
+     "Use it in a low voice"
+    ],
+    "v": "QwmAHER6iNw",
+    "s": 1266,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "迷いながら相談する",
+     "Ask for advice while still undecided"
+    ],
+    "v": "QwmAHER6iNw",
+    "s": 970,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "スマホからClaude Codeへ指示する",
+     "Give instructions to Claude Code from your phone"
+    ],
+    "v": "tc8ecHu4lX0",
+    "s": 1357,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "整理してから話そうとしない。まとめるのはAIに任せる",
+     "Do not try to organize your thoughts before you speak. Leave that to the AI"
+    ],
+    "from": [
+     "iketomo.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "目的・背景・条件を2〜3分話し、細かな決まりはスキル（使い回す手順書）に置く",
+     "Talk for 2 to 3 minutes about the purpose, background and conditions, and keep detailed rules in a skill (reusable instructions)"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "会社で使う前や社外秘を話す前に、録音した音声データの扱いを確かめる",
+     "Check how recorded voice data is handled before you use it at work or talk about confidential matters"
+    ],
+    "from": [
+     "keito.0.cautions.0",
+     "iketomo.1.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "元の動画はどちらも宣伝を含む（片方は提供元の広告、片方は紹介リンクつき）",
+     "Both source videos are partly promotional: one is an ad paid for by the provider, and the other has a referral link"
+    ],
+    "from": [
+     "keito.0.cautions.1",
+     "iketomo.1.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "有料版のProは年払いで月12ドル、月払いは30ドル。無料版は週の単語数に上限（2026年11月23日、競合サービスの調べ）",
+     "The paid Pro plan is $12 a month billed yearly, or $30 billed monthly. The free version limits words per week (checked by a competing service on November 23, 2026)"
+    ],
+    "u": "https://lumevoice.com/blog/typeless-pricing/",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cmeeting",
+  "g": "voice",
+  "n": [
+   "Claudeミーティング",
+   "Claude Meetings"
+  ],
+  "mk": "Anthropic",
+  "from": [
+   "keito"
+  ],
+  "use": [
+   "会議の記録・タスク・ホワイトボードを同時に作る",
+   "Create meeting notes, tasks and a whiteboard at the same time"
+  ],
+  "start": [
+   "カレンダーとつなぎ、Google MeetのリンクでClaudeを呼び、参加を承認する",
+   "Connect your calendar, invite Claude with the Google Meet link, and approve it to join"
+  ],
+  "cases": [
+   {
+    "t": [
+     "既存のGoogle Meetに呼ぶ",
+     "Invite it to an existing Google Meet call"
+    ],
+    "v": "hz1Dpa0G0qo",
+    "s": 139,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "会話から議事録とタスクを作る",
+     "Turn the conversation into minutes and tasks"
+    ],
+    "v": "hz1Dpa0G0qo",
+    "s": 274,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "議事録をホワイトボードにまとめる",
+     "Sum up the minutes on a whiteboard"
+    ],
+    "v": "hz1Dpa0G0qo",
+    "s": 616,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "見出しの言語や色分けは、会議中に声で頼める",
+     "During the meeting you can ask by voice for things like the heading language or color coding"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "参加者へAIの同席と記録を先に伝える",
+     "Tell participants beforehand that an AI will join and keep a record"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   },
+   {
+    "t": [
+     "議事録・ホワイトボード・調査ページは共有設定が別々",
+     "Minutes, whiteboards and research pages each have their own sharing settings"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "2026年11月12日からTeam・Enterprise向けにベータ版（試験提供）を順次提供。Google Meetの通話に参加する",
+     "A beta (trial version) has been rolling out to Team and Enterprise since November 12, 2026. Claude joins Google Meet calls"
+    ],
+    "u": "https://claude.com/changelog/claude-meetings-beta",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.0"
+    ]
+   },
+   {
+    "t": [
+     "議事録や会議中の成果物は2027年2月10日まで無料。ほかの会議サービスへの対応はこれから（2026年11月13日時点）",
+     "Minutes and items made during meetings are free until February 10, 2027. Support for other meeting services is still to come (as of November 13, 2026)"
+    ],
+    "u": "https://blockchain.news/news/anthropic-launches-claude-meetings-beta",
+    "ok": "page",
+    "from": [
+     "keito.0.checks.1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "notta",
+  "g": "voice",
+  "n": [
+   "Notta（Memo Pro・CLI）",
+   "Notta (Memo Pro and CLI)"
+  ],
+  "mk": "Notta",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "会議の記録を1か所に集め、AIに読ませる",
+   "Gather meeting records in 1 place and let AI read them"
+  ],
+  "start": [
+   "録音をNottaに集め、CLI（文字の命令で動かす道具）を入れてClaude Codeから読ませる",
+   "Gather recordings in Notta, then install its CLI (a tool run by typed commands) so Claude Code can read them"
+  ],
+  "cases": [
+   {
+    "t": [
+     "買う前に知ること",
+     "What to know before you buy"
+    ],
+    "v": "H889Gzi3cSo",
+    "s": 655,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "スマホの録音と比べる",
+     "Compare it with recording on a phone"
+    ],
+    "v": "H889Gzi3cSo",
+    "s": 276,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "会議の途中でAIに聞く",
+     "Ask the AI in the middle of a meeting"
+    ],
+    "v": "H889Gzi3cSo",
+    "s": 419,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "商談の記録から型を作る",
+     "Work out a repeatable sales approach from meeting records"
+    ],
+    "v": "H889Gzi3cSo",
+    "s": 539,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "固有名詞を単語登録しておく",
+     "Register proper names in the word list"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "録音機のボタンを重要な所で短く押し、印を付ける",
+     "Press the recorder's button briefly at important points to mark them"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "録音することの告知と同意、保存期間を先に決める",
+     "Decide first how you will give notice, get consent and how long to keep recordings"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "企業の提供を受けた動画での評価",
+     "The opinions come from a video sponsored by the company"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "t": [
+     "AIから記録を読むMCPとCLIは全プランで使え、録音機Memo Proは定価で税込29,700円（2026年12月1日、動画の発信者の記事）",
+     "MCP and the CLI, which let AI read your records, work on every plan. The Memo Pro recorder lists at 29,700 yen with tax (December 1, 2026 article by the video's creator)"
+    ],
+    "u": "https://digirise.ai/chaen-ai-lab/notta-memo-pro-review/",
+    "ok": "page",
+    "from": [
+     "subs.0.checks.0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nano",
+  "g": "visual",
+  "n": [
+   "Nano Banana 3",
+   "Nano Banana 3"
+  ],
+  "mk": "Google",
+  "from": [
+   "keito",
+   "subs"
+  ],
+  "use": [
+   "画像の一部だけを直し、背景・絵・文字の部品に分けて使い回す",
+   "Fix just one part of an image, and split it into background, artwork and text parts you can reuse"
+  ],
+  "start": [
+   "Geminiで画像を作り「背景・絵・文字のレイヤー（重ねた層）に分けて」と頼む。Google Flowでも始められる",
+   "Make an image in Gemini and ask it to \"split this into background, artwork and text layers\" (stacked parts). You can also start in Google Flow"
+  ],
+  "cases": [
+   {
+    "t": [
+     "使える場所と無料の範囲",
+     "Where you can use it, and what is free"
+    ],
+    "v": "G2xwgrHDMfs",
+    "s": 620,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "一部だけ直す",
+     "Change only one part"
+    ],
+    "v": "G2xwgrHDMfs",
+    "s": 287,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "色をコードで指定する",
+     "Set colors by code"
+    ],
+    "v": "G2xwgrHDMfs",
+    "s": 500,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "ポスターの文字だけ翻訳する",
+     "Translate only the text on a poster"
+    ],
+    "v": "-NsqN-oT4-o",
+    "s": 995,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "手描きラフを清書する",
+     "Turn a rough hand sketch into clean artwork"
+    ],
+    "v": "-NsqN-oT4-o",
+    "s": 1253,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "レイヤーに分ける",
+     "Split an image into layers"
+    ],
+    "v": "-NsqN-oT4-o",
+    "s": 214,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "図解をPowerPointで直せる形にする",
+     "Make a diagram you can edit in PowerPoint"
+    ],
+    "v": "xfHeIRM_TMs",
+    "s": 1095,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "動く素材の実例",
+     "Examples of animated assets"
+    ],
+    "v": "G2xwgrHDMfs",
+    "s": 69,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "色は言葉でなくカラーコード（#0057FFのような番号）で渡す",
+     "Give colors as color codes (such as #0057FF), not in words"
+    ],
+    "from": [
+     "keito.0.tips.0",
+     "subs.1.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "背景・人物・文字を分けて作らせる",
+     "Have it make the background, people and text as separate parts"
+    ],
+    "from": [
+     "subs.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "文字を後で直すなら、SVG（拡大しても荒れない図の形式）か、分けた層で受け取る",
+     "If you will edit the text later, get the file as SVG (a drawing format that stays sharp at any size) or as separate layers"
+    ],
+    "from": [
+     "keito.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "実在の人物の顔は、同じ顔に保つ力が弱い（発信者が試した範囲）",
+     "It is weak at keeping a real person's face the same (within what the creator tried)"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "何度も編集すると、少しずつ変わることがあるという。5回続けても崩れなかったという発信者もいる",
+     "Repeated edits may shift the image little by little, one creator says. Another saw no change after 5 edits in a row"
+    ],
+    "from": [
+     "subs.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "キャラクターや作風を真似る使い方は、権利を確かめる",
+     "Check the rights before imitating a character or an art style"
+    ],
+    "from": [
+     "subs.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "keito.0.checks.0"
+    ],
+    "t": [
+     "18歳以上なら無料プランでも使え、1回の頼みで最大4枚（Pro・Ultraは10枚）。動画の「無料は1日4枚」は公開情報と異なる",
+     "Anyone 18 or older can use it on the free plan, with up to 4 images from 1 prompt (10 on Pro and Ultra). The video's \"4 free images a day\" differs from this"
+    ],
+    "u": "https://penchan.co/en/ai/gemini/nano-banana-3/",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "keito.0.checks.1"
+    ],
+    "t": [
+     "API（プログラムからの利用）は1K画像1枚0.034ドル。生成は1K・2Kで、4K・8Kは拡大（2026年12月時点）",
+     "Through the API (use from a program), a 1K image costs $0.034. It generates at 1K and 2K; 4K and 8K are upscaled (as of December 2026)"
+    ],
+    "u": "https://techstartups.com/2026/12/08/google-launches-nano-banana-3-its-most-advanced-ai-image-model-yet-with-precise-editing-editable-layers-and-8k-upscaling/",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "subs.1.checks.0"
+    ],
+    "t": [
+     "Google Flowでは、1K画像を1日20枚まで無料で作れる（2026年12月21日時点）",
+     "In Google Flow, you can make up to 20 images a day at 1K for free (as of December 21, 2026)"
+    ],
+    "u": "https://spawningpoint.com/article/nano-banana-3-2026",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "subs.1.checks.1"
+    ],
+    "t": [
+     "Flowの追加の道具（層への切り分け、SVGの編集）は有料プランのみ（2026年12月時点）",
+     "Flow's extra tools (splitting into layers, editing SVG) are for paid plans only (as of December 2026)"
+    ],
+    "u": "https://penchan.co/en/ai/gemini/nano-banana-3/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "notebook",
+  "g": "visual",
+  "n": [
+   "Geminiノートブック（旧NotebookLM）",
+   "Gemini Notebook (formerly NotebookLM)"
+  ],
+  "mk": "Google",
+  "from": [
+   "iketomo",
+   "subs"
+  ],
+  "use": [
+   "集めた資料を、漫画・スライド・音声など相手に合う形に変える",
+   "Turn the material you collect into a form that suits the audience, such as a comic, slides or audio"
+  ],
+  "start": [
+   "資料を登録し、右側のボタンから漫画・スライド・音声などの形を選ぶ",
+   "Add your sources, then pick a format such as comic, slides or audio from the buttons on the right"
+  ],
+  "cases": [
+   {
+    "t": [
+     "入門向けに漫画を作る",
+     "Make a comic for beginners"
+    ],
+    "v": "OW_Oqz-c0uI",
+    "s": 913,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "作る前に構成を直す",
+     "Fix the outline before it is made"
+    ],
+    "v": "cWnuhBXVWeQ",
+    "s": 899,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "書籍と自分の業務データを合わせて聞く",
+     "Ask questions across books and your own work data"
+    ],
+    "v": "uDVXcJ0ScaU",
+    "s": 1039,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "知りたいことを決める",
+     "Decide what you want to know"
+    ],
+    "v": "ablVHPY9ewQ",
+    "s": 82,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "朝の情報係を作る",
+     "Build a morning news assistant"
+    ],
+    "v": "ablVHPY9ewQ",
+    "s": 440,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Grok Botで毎朝動かす",
+     "Run it every morning with Grok Bot"
+    ],
+    "v": "ablVHPY9ewQ",
+    "s": 782,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "Slackで候補を承認する",
+     "Approve the candidates in Slack"
+    ],
+    "v": "ablVHPY9ewQ",
+    "s": 900,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "入門は漫画、説明はスライド、難しい理解は音声と使い分ける",
+     "Use a comic for an introduction, slides for an explanation, and audio for working through something difficult"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "毎朝の情報収集では、候補を承認してから音声にする",
+     "For a morning news routine, approve the candidates before turning them into audio"
+    ],
+    "from": [
+     "subs.1.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "聴いて長すぎた点を、次の指示で直す",
+     "Note where the audio ran too long and fix it in your next instruction"
+    ],
+    "from": [
+     "subs.1.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "利用枠がチャットなどと共通になり、使い切るとチャットも止まる（動画の時点）",
+     "Usage limits are now shared with chat and other features, so using them up also stops chat (at the time of the video)"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "Orca（複数のAIを1画面で動かすアプリ）で毎朝動かす場合は、PCの起動が要る",
+     "If you run it every morning with Orca (an app that runs several AIs in 1 window), your PC must be on"
+    ],
+    "from": [
+     "subs.1.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "エージェント（作業を代行するAI）にGoogleのログインを渡すので、専用アカウントにする",
+     "You hand your Google login to an agent (an AI that does tasks for you), so use a separate account for it"
+    ],
+    "from": [
+     "subs.1.cautions.1"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "gptimage",
+  "g": "visual",
+  "n": [
+   "ChatGPT（画像・パワポ化）",
+   "ChatGPT (images, image to PowerPoint)"
+  ],
+  "mk": "OpenAI",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "画像の背景を透明にする。画像になった資料を、文字を直せる形に戻す",
+   "Make an image background transparent, and turn slides saved as images back into editable text"
+  ],
+  "start": [
+   "画像を添付し、条件（変えない物・描かない物など）を箇条書きで送る",
+   "Attach the image and send your conditions as a bullet list (what must not change, what must not be drawn)"
+  ],
+  "cases": [
+   {
+    "t": [
+     "透過PNGで出させる",
+     "Get a transparent PNG"
+    ],
+    "v": "NAJV2FXoy88",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "濃い色の上で確かめる",
+     "Check it on a dark color"
+    ],
+    "v": "NAJV2FXoy88",
+    "s": 25,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "画像をパワポに作り直す",
+     "Rebuild an image as a PowerPoint slide"
+    ],
+    "v": "8XJe6doBZDU",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "頼み文の4点",
+     "4 points to put in the prompt"
+    ],
+    "v": "8XJe6doBZDU",
+    "s": 54,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "文字はテキストボックスにし、画像に残さないと書く",
+     "Say that all text must go into text boxes and none may stay in the image"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "最後に元の画像と見比べて直させる",
+     "At the end, have it compare the result with the original image and fix the differences"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "市松模様は、透明の印でなく絵として描かれていることがある",
+     "A checkerboard pattern may be drawn into the picture, not a sign of transparency"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "数字と固有名詞は人が照合する",
+     "A person must check the numbers and proper names"
+    ],
+    "from": [
+     "mirudake.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "photo",
+  "g": "visual",
+  "n": [
+   "生成AIの画像（人物・商品・チラシ・サイト案）",
+   "AI-generated images (people, products, flyers, website concepts)"
+  ],
+  "mk": "各社",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "撮影の言葉で写真を指定し、AIらしい癖（全員同じ顔など）を外す",
+   "Describe photos in camera terms and remove AI habits, such as everyone having the same face"
+  ],
+  "start": [
+   "カメラ・光・人物の違い・入れない物の4つを書く",
+   "Write 4 things: the camera, the light, how the people differ, and what to leave out"
+  ],
+  "cases": [
+   {
+    "t": [
+     "会社写真の4つの指定",
+     "4 things to specify for company photos"
+    ],
+    "v": "v8hRxiJCnoo",
+    "s": 17,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "人物を1人ずつ変える",
+     "Change the people 1 by 1 so they look different"
+    ],
+    "v": "kxMvV5j9HyA",
+    "s": 2,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "カメラの動きの言葉",
+     "Words for camera movement"
+    ],
+    "v": "get1h5cONAI",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "先に実例を20件調べる",
+     "Research 20 real examples first"
+    ],
+    "v": "8zejRAdtf4Q",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "世界観の案を4つ出させる",
+     "Ask for 4 visual concepts"
+    ],
+    "v": "lORHB6FXzYI",
+    "s": 26,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "向き・構図・大きさ・レンズは名前で頼む",
+     "Ask for the angle, composition, size and lens by name"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "数字に「離れた所から」など見え方の言葉を添える",
+     "Next to numbers, add words for how it should look, such as \"from a distance\""
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "「変えない物」と「変わった所を教えて」を書く",
+     "Write what must not change, and add \"tell me what changed\""
+    ],
+    "from": [
+     "mirudake.0.tips.2"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "AIの人物を実在の社員や顧客に見せない",
+     "Do not present AI-made people as real employees or customers"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "チラシは価格・商品名・特典を変えさせない",
+     "For flyers, do not let it change prices, product names or offers"
+    ],
+    "from": [
+     "mirudake.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "remotion",
+  "g": "motion",
+  "n": [
+   "Remotion",
+   "Remotion"
+  ],
+  "mk": "Remotion",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "HTMLとCSS（Webページの書き方）で、文字と動きの多い動画を作る",
+   "Make videos full of text and motion with HTML and CSS, the code used for web pages"
+  ],
+  "start": [
+   "Remotionを入れた作業フォルダで、Claude Codeなどに見せ方の型の名前を入れて頼む",
+   "In a work folder with Remotion installed, ask Claude Code or a similar tool, naming the style you want"
+  ],
+  "cases": [
+   {
+    "t": [
+     "使う理由とライセンス",
+     "Why use it, and the license"
+    ],
+    "v": "N_Cz21bBSJM",
+    "s": 231,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "上質なテロップ20例",
+     "20 examples of refined on-screen text"
+    ],
+    "v": "ITE-QG6IcvQ",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "最初の場面だけ書き出す",
+     "Render only the first scene"
+    ],
+    "v": "N_Cz21bBSJM",
+    "s": 448,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "仕上げの3段階",
+     "3 stages of finishing"
+    ],
+    "v": "Y1WTNP2zXyw",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "見本帳を作る",
+     "Build a style book"
+    ],
+    "v": "l6PhVBUyJjw",
+    "s": 47,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "動きを4段に分ける",
+     "Break motion into 4 levels"
+    ],
+    "v": "l6PhVBUyJjw",
+    "s": 127,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "「見せたい言葉＋型の名前」で頼む",
+     "Ask with \"the words to show + the name of the style\""
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "1場面で承認してから残りを作る",
+     "Approve 1 scene before making the rest"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   },
+   {
+    "t": [
+     "新しくできた部品は見本帳に戻す",
+     "Put newly made parts back into the style book"
+    ],
+    "from": [
+     "mirudake.0.tips.2"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "会社で使う前に、会社全体の人数を確かめる（人数で有料かどうかが決まる）",
+     "Before using it at work, check your company's total headcount, which decides whether you must pay"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "無料は個人と3人までの組織。4人以上の会社は有料ライセンスが必要（動画の説明と一致。2026年12月時点）",
+     "It is free for individuals and organizations of up to 3 people. Companies of 4 or more need a paid license (matches the video; as of December 2026)"
+    ],
+    "u": "https://www.remotion.dev/docs/license/pricing",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "自社の動画を手作業で作る用途は1人（1席）月25ドル。自動化の用途は別の料金で、月100ドルから（2026年12月時点）",
+     "Making your own company's videos by hand costs $25 a month per person (1 seat). Automation is priced separately, from $100 a month (as of December 2026)"
+    ],
+    "u": "https://www.remotion.dev/docs/license/faq",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "blender",
+  "g": "motion",
+  "n": [
+   "Blender（Python・BlenderMCP）",
+   "Blender (Python, BlenderMCP)"
+  ],
+  "mk": "Blender Foundation ほか",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "写真の奥行き、模型、動画生成の下書きを3D（立体）で作る",
+   "Make depth for photos, models and drafts for video generation in 3D"
+  ],
+  "start": [
+   "Blenderを入れ、Claudeとつなぐか、Pythonの台本を画面なしで動かす",
+   "Install Blender, then connect it to Claude or run a Python script without opening the screen"
+  ],
+  "cases": [
+   {
+    "t": [
+     "知識ゼロで模型を組む",
+     "Build a model with no 3D knowledge"
+    ],
+    "v": "D4f5Psl1EXw",
+    "s": 34,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "説明書の束の役割",
+     "What the bundle of instructions does"
+    ],
+    "v": "D4f5Psl1EXw",
+    "s": 80,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "写真に奥行きをつける",
+     "Add depth to a photo"
+    ],
+    "v": "DpTsrbSfBaI",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "画面なしで3つ同時に描く",
+     "Render 3 jobs at once without the screen"
+    ],
+    "v": "dS_aaNhaiow",
+    "s": 15,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "レンズを総当たりで探す",
+     "Find the lens by trying them all"
+    ],
+    "v": "0lz9lpkg41I",
+    "s": 57,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "写真の中へは、まっすぐ進む動きにする",
+     "To move into a photo, have the camera go straight ahead"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "絵柄は「ローポリ」（角ばった粗い立体）など1語で替える",
+     "Switch the art style with 1 word, such as \"low-poly\" (coarse, angular shapes)"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "つなぐ道具は任意のプログラムを動かせるので、仕事の端末では隔離した環境で使う",
+     "The connecting tool can run any program, so on a work computer use it in an isolated environment"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "利用状況を自動で送る設定（統計）は切る",
+     "Turn off the setting that sends usage statistics automatically"
+    ],
+    "from": [
+     "mirudake.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "BlenderMCPは任意のPythonを実行でき、公式も使う前の保存と注意を求めているとされる（出典のページは開けず、未確認）",
+     "BlenderMCP can reportedly run any Python code, and its makers are said to ask users to save first and take care (source page could not be opened; not confirmed)"
+    ],
+    "u": "https://pypi.org/project/blender-mcp/1.6.2/",
+    "ok": "no"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "コードを実行する機能に脆弱性（弱点）CVE-2026-10688が登録され、外から接続できる状態は危ないとされる（出典は開けず、未確認）",
+     "A vulnerability, CVE-2026-10688, is reportedly registered for its code-running feature, making outside access risky (source could not be opened; not confirmed)"
+    ],
+    "u": "https://www.sentinelone.com/vulnerability-database/cve-2026-10688/",
+    "ok": "no"
+   }
+  ]
+ },
+ {
+  "id": "threejs",
+  "g": "motion",
+  "n": [
+   "three.js",
+   "three.js"
+  ],
+  "mk": "オープンソース",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "ブラウザで3D（立体）の映像を描き、直しを数字で行う",
+   "Draw 3D scenes in the browser and make corrections with numbers"
+  ],
+  "start": [
+   "Claude Codeに、素材のデータと見せたい動きを渡す",
+   "Give Claude Code your source data and the motion you want to show"
+  ],
+  "cases": [
+   {
+    "t": [
+     "得と損を比べる",
+     "Weigh the pros and cons"
+    ],
+    "v": "9YpDUEacrlQ",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "街を立ち上げる",
+     "Make a city rise up"
+    ],
+    "v": "IM9h3sDfwfA",
+    "s": 92,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "音に合わせて動かす",
+     "Move things to the sound"
+    ],
+    "v": "yTbe5LVkIx8",
+    "s": 1,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "走査の光を物の表面に走らせる",
+     "Run a scanning light over surfaces"
+    ],
+    "v": "IM9h3sDfwfA",
+    "s": 152,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "直したい数字だけを変え、1コマを書き出して見る",
+     "Change only the number you want to fix, then render 1 frame and look at it"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "細部は1つずつ直し、前後を同じカメラの位置で比べる",
+     "Fix details 1 at a time, and compare before and after from the same camera position"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "人や質感は苦手。実写らしさが要る場面は別の方式にする",
+     "It is weak at people and textures. Use another method for scenes that must look real"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "depth",
+  "g": "motion",
+  "n": [
+   "Depth Anything V2",
+   "Depth Anything V2"
+  ],
+  "mk": "公開モデル",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "写真1枚から、手前と奥の距離の差をAIで測る",
+   "Use AI to measure what is near and what is far from 1 photo"
+  ],
+  "start": [
+   "Claude Codeなどに「Depth Anything V2のSmall」と、版まで指定して頼む",
+   "Ask Claude Code or a similar tool for \"Depth Anything V2 Small\", naming the exact size"
+  ],
+  "cases": [
+   {
+    "t": [
+     "奥行きで写真を立体にする",
+     "Use depth to make a photo three-dimensional"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 174,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "顔の点を前後に動かす",
+     "Move the dots of a face back and forth"
+    ],
+    "v": "I-YuubgELUk",
+    "s": 47,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "文字の列を顔に沿わせる",
+     "Wrap columns of text around a face"
+    ],
+    "v": "gRFCVJ0Sdeg",
+    "s": 55,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "奥行きで層に分け、隠れた所は描き足す",
+     "Split the photo into layers by depth, and paint in the hidden parts"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "版によって商用利用の可否が違う。動画では版を書かない回もある",
+     "Whether commercial use is allowed depends on the size. Some of the videos do not name the size"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "Smallだけが商用可（Apache 2.0）。Base・Large・Giantは非商用（CC-BY-NC-4.0）",
+     "Only Small allows commercial use (Apache 2.0). Base, Large and Giant are non-commercial (CC-BY-NC-4.0)"
+    ],
+    "u": "https://roboflow.com/model-licenses/depth-anything-v2",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "hi3d",
+  "g": "motion",
+  "n": [
+   "Hi3D（MCP）",
+   "Hi3D (MCP)"
+  ],
+  "mk": "Hitem3D",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "写真や画像から立体の模型を作る",
+   "Make 3D models from photos and images"
+  ],
+  "start": [
+   "Claude CodeにHi3DのMCP（AIに外の道具をつなぐ規格）を足し、ブラウザで許可する",
+   "Add Hi3D's MCP (a standard for connecting outside tools to AI) to Claude Code and approve it in the browser"
+  ],
+  "cases": [
+   {
+    "t": [
+     "AIだけで作る場合との差",
+     "How it differs from using only a general AI"
+    ],
+    "v": "uVAN803cKYk",
+    "s": 117,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "MCPをつなぐ",
+     "Connect the MCP"
+    ],
+    "v": "uVAN803cKYk",
+    "s": 554,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "見積もってから作る",
+     "Get a cost estimate before making it"
+    ],
+    "v": "uVAN803cKYk",
+    "s": 388,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "費用は、画像を作る分と立体にする分を分けて見る",
+     "Look at the cost of making the image and the cost of making it 3D separately"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "加工した結果は別ファイルに残して見比べる",
+     "Save each processed result as a separate file and compare them"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "活用例の動画は企業の提供を受けた広告。評価はほかの情報とも比べる",
+     "The example video is a paid promotion. Compare its verdict with other sources"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "大きい画像は縮めてから渡す",
+     "Shrink large images before you hand them over"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "subs.0.checks.0"
+    ],
+    "t": [
+     "無料プランの模型は公開（CC BY 4.0）になる。非公開と商用利用は有料プランに含まれる（2026年10月時点の紹介ページ。月額は載っていない）",
+     "Models made on the free plan are public (CC BY 4.0). Private and commercial use come with the paid plans (per a review page from October 2026, which lists no monthly price)"
+    ],
+    "u": "https://www.techbloat.com/software/hi3d/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "seedance",
+  "g": "motion",
+  "n": [
+   "Seedance（動画生成）",
+   "Seedance (video generation)"
+  ],
+  "mk": "ByteDance",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "3Dの下書きの位置と動きを保ったまま、実写風の動画にする",
+   "Turn a 3D draft into realistic video while keeping its positions and motion"
+  ],
+  "start": [
+   "Blender（3D制作ソフト）で作った灰色の下書きを、参照動画として渡す",
+   "Make a gray draft in Blender (3D software) and hand it over as the reference video"
+  ],
+  "cases": [
+   {
+    "t": [
+     "やり直しを減らす",
+     "Cut down on retries"
+    ],
+    "v": "HGMynILSjWg",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "下書きから実写へ",
+     "From draft to realistic footage"
+    ],
+    "v": "YqVbj3Zg0NU",
+    "s": 98,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "4つの絵柄に変える",
+     "Turn it into 4 visual styles"
+    ],
+    "v": "jBF2MrSXlFI",
+    "s": 0,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "位置と動きは下書き、絵柄は生成AIと分担する",
+     "Let the draft set positions and motion, and let the AI set the visual style"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "質感の試行回数に上限を決める",
+     "Set a limit on how many times you retry for texture"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "下書きを作り込むと、ゲームの質感に寄る",
+     "If the draft is too detailed, the result starts to look like a video game"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "費用は回数で増える。動画の例は14回で約32ドル",
+     "The cost grows with every run. In the video's example, 14 runs cost about $32"
+    ],
+    "from": [
+     "mirudake.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "ByteDanceの説明では、2.5は質感の無い3Dの下書きでカメラの位置と構図を固定する使い方に対応（2026年7月の記事）",
+     "ByteDance says version 2.5 accepts untextured 3D drafts to lock the camera position and composition (article from July 2026)"
+    ],
+    "u": "https://www.cined.com/bytedance-seedance-2-5-api-goes-live-30-second-single-shot-clips-50-reference-inputs-and-3d-camera-blockouts/",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "2.5は、実在の人の顔が写った画像・動画を参照に使えないとする記事がある（2026年12月）",
+     "One article says version 2.5 blocks reference images and videos that contain real human faces (December 2026)"
+    ],
+    "u": "https://programminginsider.com/how-streaming-producers-are-using-seedance-2-5-and-seedance-2-5-flash-for-short-form-series-prototypes/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "omni",
+  "g": "motion",
+  "n": [
+   "Gemini Omni・TTS・Nano Banana",
+   "Gemini Omni, Gemini TTS and Nano Banana"
+  ],
+  "mk": "Google",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "人が動く場面、語りの声、写真の描き足しを受け持つ",
+   "Handle scenes with moving people, narration, and painting in missing parts of photos"
+  ],
+  "start": [
+   "足りない場面だけを、写真1枚と動きの説明で頼む",
+   "Ask only for the scenes you are missing, with 1 photo and a description of the motion"
+  ],
+  "cases": [
+   {
+    "t": [
+     "人が動く場面だけ頼む",
+     "Ask only for scenes where people move"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 378,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "写真を層に分けて描き足す",
+     "Split a photo into layers and paint in the gaps"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 206,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "数行まとめて声を読ませる",
+     "Have several lines read in one go"
+    ],
+    "v": "XGw_O7dMzs8",
+    "s": 65,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "測って選び、後から速める",
+     "Measure, choose, then speed it up"
+    ],
+    "v": "XGw_O7dMzs8",
+    "s": 95,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "声（TTS＝文章の読み上げ）は3〜4行まとめて頼む",
+     "Ask for the voice (TTS, text read aloud) in blocks of 3 to 4 lines"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "早口は頼まず、後で速める",
+     "Do not ask for fast speech; speed it up afterward"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "動画の生成が工程の中で一番高い。下書きを決め切ってから使う",
+     "Generating video is the most expensive step. Use it only after the draft is settled"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "suno",
+  "g": "motion",
+  "n": [
+   "Suno・Lyria（曲）",
+   "Suno and Lyria (music)"
+  ],
+  "mk": "Suno・Google",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "動画に合わせる曲や歌を作る",
+   "Make music and songs to go with a video"
+  ],
+  "start": [
+   "曲を作り、その拍に合わせて動画の場面の長さを決める",
+   "Make the music, then set the length of each video scene to its beat"
+  ],
+  "cases": [
+   {
+    "t": [
+     "拍に合わせて場面を切り替える",
+     "Switch scenes on the beat"
+    ],
+    "v": "IM9h3sDfwfA",
+    "s": 298,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "曲と口の動きを合わせる",
+     "Match the music and the mouth movements"
+    ],
+    "v": "V1kLjBc2p94",
+    "s": 289,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "声が鳴る間は曲を下げる",
+     "Lower the music while someone is speaking"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "歌詞は文字数を減らして乗せる",
+     "Use fewer characters in the lyrics so they fit the tune"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "Sunoは契約と入手の方法で、商用の可否が変わる",
+     "With Suno, whether commercial use is allowed depends on your plan and how you got the song"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "Sunoの無料プランの曲は非商用だけ。後から有料契約しても、その曲に自動で商用の許諾は付かない（2026年12月時点）",
+     "Songs made on Suno's free plan are for non-commercial use only. Subscribing later does not automatically add commercial rights to them (as of December 2026)"
+    ],
+    "u": "https://help.suno.com/en/categories/550145-rights",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "2026-09-03から、商用にできるのは有料プランで正規に保存した曲だけになったとされる（出典のページは開けず、未確認）",
+     "Since 2026-09-03, only songs properly downloaded on a paid plan can reportedly be used commercially (source page could not be opened; not confirmed)"
+    ],
+    "u": "https://about.suno.com/blog/suno-updates-tos",
+    "ok": "no"
+   }
+  ]
+ },
+ {
+  "id": "plateau",
+  "g": "motion",
+  "n": [
+   "PLATEAU（3D都市モデル）",
+   "PLATEAU (3D city models)"
+  ],
+  "mk": "国土交通省",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "国が公開する立体データで、実在の街並みを見せる",
+   "Show real cityscapes with 3D data published by the Japanese government"
+  ],
+  "start": [
+   "使う地域のデータを取り、1地点で位置を合わせてから広げる",
+   "Get the data for your area, align it at 1 point, then extend it"
+  ],
+  "cases": [
+   {
+    "t": [
+     "データの中身と描き方",
+     "What the data contains and how to draw it"
+    ],
+    "v": "znuQaoy1yJg",
+    "s": 37,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "街を黒い面で立てる",
+     "Raise the city as black surfaces"
+    ],
+    "v": "znuQaoy1yJg",
+    "s": 319,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "駅の再現の限界",
+     "The limits of recreating a station"
+    ],
+    "v": "ozwMznm16VM",
+    "s": 173,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "データごとに違う座標（位置の表し方）の決まりを、1地点で合わせてから広げる",
+     "Each dataset has its own coordinate rules (how positions are written). Align them at 1 point before extending"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "測った値と推定した値を、線や色で描き分ける",
+     "Use different lines or colors for measured values and estimated values"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "出典を書けば、複製・加工・再配布・商用利用ができる（2021年8月の発表）",
+     "If you credit the source, you may copy, modify, redistribute and use it commercially (announced August 2021)"
+    ],
+    "u": "https://www.mlit.go.jp/report/press/toshi03_hh_000078.html",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "公共データ利用規約・CC BY 4.0・ODC BY・ODbLのオープンライセンスで公開。商用も無料で、手続きは不要（2026年12月時点）",
+     "It is released under open licenses: the Public Data License, CC BY 4.0, ODC BY and ODbL. Commercial use is free and needs no application (as of December 2026)"
+    ],
+    "u": "https://www.mlit.go.jp/plateau/start-guide/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "opendata",
+  "g": "motion",
+  "n": [
+   "公共データ（国土数値情報・公共交通・OpenStreetMap）",
+   "Public data (National Land Numerical Information, public transport, OpenStreetMap)"
+  ],
+  "mk": "国・自治体・OSM",
+  "from": [
+   "mirudake"
+  ],
+  "use": [
+   "路線・時刻・標高・人口を地図に重ねる",
+   "Layer rail lines, timetables, elevation and population on a map"
+  ],
+  "start": [
+   "使うデータと出典の一覧を先に作り、位置を合わせる",
+   "First list the data you will use and its sources, then align the positions"
+  ],
+  "cases": [
+   {
+    "t": [
+     "9種類のデータの使い方",
+     "How to use 9 kinds of data"
+    ],
+    "v": "znuQaoy1yJg",
+    "s": 48,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "時刻表の使い方",
+     "How to use timetables"
+    ],
+    "v": "znuQaoy1yJg",
+    "s": 169,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "電車を時刻表どおりに動かす",
+     "Run trains exactly on the timetable"
+    ],
+    "v": "RT7H468aUiQ",
+    "s": 0,
+    "ch": "mirudake"
+   },
+   {
+    "t": [
+     "足りないデータを探す",
+     "Look for the data that is missing"
+    ],
+    "v": "ozwMznm16VM",
+    "s": 173,
+    "ch": "mirudake"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "データに無い数字は画面に出さない",
+     "Do not show numbers that are not in the data"
+    ],
+    "from": [
+     "mirudake.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "推定で動く部分を明かす",
+     "Say which parts move by estimate"
+    ],
+    "from": [
+     "mirudake.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "OpenStreetMap（有志が作る地図）と他のデータを混ぜて配る時は、条件の相性を確かめる",
+     "Before distributing OpenStreetMap (a volunteer-made map) mixed with other data, check that the license terms are compatible"
+    ],
+    "from": [
+     "mirudake.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "mirudake.0.checks.0"
+    ],
+    "t": [
+     "都営交通の時刻表などは、公共交通オープンデータセンターで公開されているとされる（出典のページは開けず、未確認）",
+     "Toei (Tokyo Metropolitan) transport timetables and other data are reportedly published at the Public Transportation Open Data Center (source page could not be opened; not confirmed)"
+    ],
+    "u": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/2019/sub_p_201905318600_h.html",
+    "ok": "no"
+   },
+   {
+    "from": [
+     "mirudake.0.checks.1"
+    ],
+    "t": [
+     "両方の時刻表を使う民間の試作では、都営のデータはCC BY 4.0、東京メトロは公共交通オープンデータ基本ライセンスで利用している",
+     "One company's prototype that shows both networks uses the Toei data under CC BY 4.0 and the Tokyo Metro data under a separate basic license for public transport open data"
+    ],
+    "u": "https://tradivance.co.jp/lab/train/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "dgx",
+  "g": "local",
+  "n": [
+   "NVIDIA DGX Spark（ローカルLLM）",
+   "NVIDIA DGX Spark (local LLM)"
+  ],
+  "mk": "NVIDIA",
+  "from": [
+   "keito"
+  ],
+  "use": [
+   "社外に出せないデータを、手元に置く専用機のAIで扱う",
+   "Work with data that cannot leave the company, using AI on a dedicated machine you keep on site"
+  ],
+  "start": [
+   "Open WebUI（ブラウザからAIと話す画面）を入れ、軽いモデルから試す",
+   "Install Open WebUI (a browser screen for talking to the AI) and start with a light model"
+  ],
+  "cases": [
+   {
+    "t": [
+     "軽いモデルの応答速度",
+     "How fast a light model responds"
+    ],
+    "v": "WEgvIK3qNcQ",
+    "s": 732,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "gpt-oss 120Bを動かす",
+     "Run gpt-oss 120B"
+    ],
+    "v": "WEgvIK3qNcQ",
+    "s": 825,
+    "ch": "keito"
+   },
+   {
+    "t": [
+     "Hermes Agentで検索から図解まで",
+     "From search to diagram with Hermes Agent"
+    ],
+    "v": "WEgvIK3qNcQ",
+    "s": 1159,
+    "ch": "keito"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "要約・文字起こしなど、質の差が出にくい作業に絞る",
+     "Limit it to tasks where quality differs little, such as summaries and transcription"
+    ],
+    "from": [
+     "keito.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "質は上位のクラウドAI（ネット経由で使うAI）に及ばない（発信者の比較）",
+     "Its quality does not match the top cloud AIs (AIs used over the internet), by the creator's comparison"
+    ],
+    "from": [
+     "keito.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "本体は約120万円（話者の購入時点）で品薄",
+     "The machine cost about 1.2 million yen when the speaker bought it, and it is in short supply"
+    ],
+    "from": [
+     "keito.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": []
+ },
+ {
+  "id": "localai",
+  "g": "local",
+  "n": [
+   "ローカルAI（LM Studio・PocketPal）",
+   "Local AI (LM Studio, PocketPal)"
+  ],
+  "mk": "LM Studioほか",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "社外に出せないデータと、大量の単純作業を自分のPCで処理する",
+   "Handle data that cannot leave the company, and large amounts of simple work, on your own PC"
+  ],
+  "start": [
+   "LM Studioを入れ、モデルを選んで読み込む。スマホはPocketPalで試せる",
+   "Install LM Studio, then choose and load a model. On a phone, try PocketPal"
+  ],
+  "cases": [
+   {
+    "t": [
+     "LM Studioの使い方",
+     "How to use LM Studio"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 930,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "量子化（圧縮）とメモリの考え方",
+     "How to think about quantization (compression) and memory"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 1470,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "Orcaからローカルのモデルを呼ぶ",
+     "Call a local model from Orca"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 1297,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "クラウドと分担させる",
+     "Share the work with a cloud AI"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 4049,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "話者のPCでは20〜30B（B＝10億。モデルの大きさ）が目安。自分のPCで動く物はAIに選ばせる",
+     "On the speaker's PC, about 20 to 30B works well (B means billion, a measure of model size). Let an AI pick what runs on yours"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "計画はクラウドのAI、細かい処理はローカル（手元のPC）に分ける",
+     "Leave planning to a cloud AI and detailed processing to the local one (on your PC)"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "汎用の大きなAIの代わりに、難しい判断をさせない",
+     "Do not use it in place of a large general-purpose AI for difficult judgments"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "iketomo.0.checks.0"
+    ],
+    "t": [
+     "LM Studioは仕事でも無料で使える（2025年7月の発表）",
+     "LM Studio is free to use at work too (announced July 2025)"
+    ],
+    "u": "https://www.lmstudio.ai/blog/free-for-work",
+    "ok": "page"
+   },
+   {
+    "from": [
+     "iketomo.0.checks.1"
+    ],
+    "t": [
+     "LM Studioの公式文書に、Claude Codeからローカルのモデルを呼ぶ手順がある",
+     "LM Studio's official documentation gives the steps for calling a local model from Claude Code"
+    ],
+    "u": "https://lmstudio.ai/docs/integrations/claude-code",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "smallm",
+  "g": "local",
+  "n": [
+   "用途を絞った小型モデル（Whisperなど）",
+   "Small single-purpose models (Whisper and others)"
+  ],
+  "mk": "OpenAIほか",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "文字起こし・個人情報の除去・仕分けを手元のPCで回す",
+   "Run transcription, personal data removal and sorting on your own PC"
+  ],
+  "start": [
+   "仕事を1つ選び、Claude CodeやCodexに導入を頼む",
+   "Pick 1 task and ask Claude Code or Codex to set up a model for it"
+  ],
+  "cases": [
+   {
+    "t": [
+     "手元で文字起こしする",
+     "Transcribe on your own machine"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 2893,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "名簿を仕分けて対象外を除く",
+     "Sort a contact list and remove non-targets"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 3473,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "個人情報を二重に取り除く",
+     "Remove personal data with a double check"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 2972,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "過去の発信を並列で探す",
+     "Search past posts in parallel"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 3576,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "自分のデータで追加学習させる",
+     "Train further on your own data"
+    ],
+    "v": "A6o0niy6l0Q",
+    "s": 3718,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "最後のまとめだけを賢いモデルに渡す",
+     "Hand only the final summary to a smarter model"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "人の判断の記録をためると、後で追加学習に使える",
+     "Keep records of human decisions; you can use them later for further training"
+    ],
+    "from": [
+     "iketomo.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "個人情報の除去は抜けがある。別モデルと人で確かめる",
+     "Personal data removal misses some items. Check with another model and with a person"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "iketomo.0.checks.0"
+    ],
+    "t": [
+     "OpenAIのPrivacy Filterは手元で動く公開モデルで、文章中の個人情報を見つけて隠す（2026年4月の発表）",
+     "OpenAI's Privacy Filter is an open model that runs on your own machine and finds and masks personal information in text (announced April 2026)"
+    ],
+    "u": "https://openai.com/index/introducing-openai-privacy-filter/",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "localgen",
+  "g": "local",
+  "n": [
+   "ローカル生成AI（画像・動画・音声）",
+   "Local generative AI (images, video, audio)"
+  ],
+  "mk": "各社（公開モデル）",
+  "from": [
+   "subs"
+  ],
+  "use": [
+   "画像・動画・音声を自分のPCで作る",
+   "Make images, video and audio on your own PC"
+  ],
+  "start": [
+   "用途を1つに絞り、導入の解説を見ながら1モデルだけ試す",
+   "Narrow it down to 1 purpose and try just 1 model while following a setup guide"
+  ],
+  "cases": [
+   {
+    "t": [
+     "画像モデルを比べる",
+     "Compare image models"
+    ],
+    "v": "nGWAa2Rf5n4",
+    "s": 60,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "動画モデルのまとめ",
+     "A roundup of video models"
+    ],
+    "v": "nGWAa2Rf5n4",
+    "s": 576,
+    "ch": "subs"
+   },
+   {
+    "t": [
+     "声と音楽のモデル",
+     "Voice and music models"
+    ],
+    "v": "nGWAa2Rf5n4",
+    "s": 676,
+    "ch": "subs"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "同じ頼み文で比べる",
+     "Compare models with the same prompt"
+    ],
+    "from": [
+     "subs.0.tips.0"
+    ]
+   },
+   {
+    "t": [
+     "モデル名・ライセンス・確認日を台帳に残す",
+     "Keep a record of each model's name, license and the date you checked it"
+    ],
+    "from": [
+     "subs.0.tips.1"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "導入の手順は、活用例の動画では扱っていない",
+     "The example video does not cover how to set it up"
+    ],
+    "from": [
+     "subs.0.cautions.0"
+    ]
+   },
+   {
+    "t": [
+     "商用の条件はモデルごとに違い、途中で変わる",
+     "Commercial terms differ by model and change over time"
+    ],
+    "from": [
+     "subs.0.cautions.1"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "from": [
+     "subs.0.checks.0"
+    ],
+    "t": [
+     "動画モデルの第一候補に挙がったMiniMax H3は、商用なら名称の表示、売上2,000万ドル超なら別途の承認が要る。EU・英国・韓国・米国は許諾の対象外（2026年8月時点）",
+     "MiniMax H3, named the first choice among video models, must be credited by name in commercial products, and needs separate approval above $20 million in revenue. The license excludes the EU, UK, South Korea and US (as of August 2026)"
+    ],
+    "u": "https://www.atlascloud.ai/blog/guides/minimax-h3-open-source-weights",
+    "ok": "page"
+   }
+  ]
+ },
+ {
+  "id": "onepw",
+  "g": "local",
+  "n": [
+   "1Password",
+   "1Password"
+  ],
+  "mk": "1Password",
+  "from": [
+   "iketomo"
+  ],
+  "use": [
+   "パスワードの使い回しをなくし、1か所にまとめて管理する",
+   "Stop reusing passwords and manage them all in 1 place"
+  ],
+  "start": [
+   "サービスごとに別の長いパスワードを作り、まとめて保管する",
+   "Create a different long password for each service and store them together"
+  ],
+  "cases": [
+   {
+    "t": [
+     "漏えいに備える7つの行動",
+     "7 steps to prepare for a data leak"
+    ],
+    "v": "ikL4m39bX18",
+    "s": 4102,
+    "ch": "iketomo"
+   },
+   {
+    "t": [
+     "1Passwordの流出で守られた物・出た物",
+     "The 1Password breach: what stayed safe and what got out"
+    ],
+    "v": "C0QAo468zBY",
+    "s": 3766,
+    "ch": "iketomo"
+   }
+  ],
+  "tips": [
+   {
+    "t": [
+     "鍵（自分のパスワードと端末の秘密鍵）をなくさない",
+     "Do not lose your keys (your own password and the secret key on your device)"
+    ],
+    "from": [
+     "iketomo.0.tips.0"
+    ]
+   }
+  ],
+  "cautions": [
+   {
+    "t": [
+     "1Passwordの情報流出（2026年11月の動画で説明）に便乗した、偽のログイン案内に注意する",
+     "Watch out for fake login notices that take advantage of the 1Password data breach (covered in a November 2026 video)"
+    ],
+    "from": [
+     "iketomo.0.cautions.0"
+    ]
+   }
+  ],
+  "checks": []
+ }
+]

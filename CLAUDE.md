@@ -86,6 +86,10 @@ note は `notes_bs.py`（Book-Summary）、TechHub「実務論点マップ」は
 データは `data/aitools-map/`。`merge.py` で検査して足し、`emit.py` で生成部品（`216-AITOOLS_DATA.jsx`）を作る。生成部品は手で直さない。
 定期実行は毎週土曜（スケジュールされたタスク「TechHub AIツール週次更新」）。
 
+## TechHub「AIツール活用方法」を更新するとき
+データは `data/aitools-howto/`（README に決まり）。`python3 -I data/aitools-howto/build.py` で検査して生成部品（`218-HOWTO_DATA.jsx`）を作る。生成部品は手で直さない。
+動画の発信者の説明と、出典を開いて確かめたことを分けて書く。動画を足すときは、先に実務論点マップへ記事を入れる。
+
 ## 正解の番号を、正解を伏せて解き直して確かめるとき
 `.claude/skills/quiz-key-audit/` の手順に従う（`export.py` で正解を伏せた問題を書き出し、解答役が解いた結果を `compare.py` で突き合わせ、食い違った問題だけを読んで確かめる）。
 

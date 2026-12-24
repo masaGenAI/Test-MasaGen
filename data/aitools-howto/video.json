@@ -1,0 +1,2190 @@
+{
+ "kinds": [
+  {
+   "t": [
+    "映像を生み出す",
+    "Generates footage"
+   ],
+   "can": [
+    "文章や画像から、数秒〜30秒の映像を作る。雰囲気で見せる広告に向く",
+    "Makes clips from a few seconds to 30 seconds out of text or images. Suits ads that sell a mood"
+   ],
+   "eg": [
+    "Google Flow、Muse Video 2、Runway、Kling、Seedance",
+    "Google Flow, Muse Video 2, Runway, Kling, Seedance"
+   ],
+   "weak": [
+    "同じ絵を保ったままの細かい直し。作り直すと絵が丸ごと変わりやすい",
+    "Small fixes that keep the same picture; a redo tends to change the whole image"
+   ]
+  },
+  {
+   "t": [
+    "AIの話し手が説明する",
+    "An AI presenter explains"
+   ],
+   "can": [
+    "原稿から、人が話す動画を作る",
+    "Turns a script into a video of a person talking"
+   ],
+   "eg": [
+    "HeyGen",
+    "HeyGen"
+   ],
+   "weak": [
+    "動きの多い場面",
+    "Scenes with a lot of movement"
+   ]
+  },
+  {
+   "t": [
+    "部品を組み立てる",
+    "Assembles parts"
+   ],
+   "can": [
+    "文字・図・字幕を、コードや編集ソフトで動かす。直しが何度も入る説明動画に向く。1コマを5〜10秒で確かめられ、書き出し直しに追加料金もかからない、という制作者の報告がある。仕事では1つに絞らず、3種類を役割で組み合わせることが多い",
+    "Animates text, diagrams and captions with code or editing software. Suits explainer videos that get many corrections. One creator reports that 1 frame can be checked in 5 to 10 seconds and that re-exporting costs nothing extra. For paid work, people often combine all 3 kinds by role rather than rely on 1"
+   ],
+   "eg": [
+    "Claude Code＋Remotion、CapCut",
+    "Claude Code + Remotion, CapCut"
+   ],
+   "weak": [
+    "人物や質感の実写らしさ",
+    "Realistic people and textures"
+   ],
+   "ref": [
+    "r29"
+   ]
+  }
+ ],
+ "choose": [
+  {
+   "need": [
+    "お金をかけずに試す",
+    "Try it without paying"
+   ],
+   "pick": [
+    "Google Flow",
+    "Google Flow"
+   ],
+   "why": [
+    "契約なしで1日50クレジットが無料。1本10クレジットのVeo 3.1 Liteなら最大5本。日本時間の23時〜翌2時ごろは、無料だと動画を作れないことがある",
+    "50 free credits a day with no subscription. On Veo 3.1 Lite, 1 clip costs 10 credits, so that makes up to 5 clips. Around 23:00 to 2:00 Japan time, free accounts may not be able to make video"
+   ],
+   "ref": [
+    "r33",
+    "r7"
+   ]
+  },
+  {
+   "need": [
+    "SNS向けの音声つき動画",
+    "Social video with sound"
+   ],
+   "pick": [
+    "Muse Video 2",
+    "Muse Video 2"
+   ],
+   "why": [
+    "最長30秒の1本に、映像と合った音がつく",
+    "1 clip runs up to 30 seconds, with sound matched to the picture"
+   ],
+   "ref": [
+    "r40",
+    "r10"
+   ]
+  },
+  {
+   "need": [
+    "受注して納品する",
+    "Deliver paid client work"
+   ],
+   "pick": [
+    "Runway",
+    "Runway"
+   ],
+   "why": [
+    "利用規約が、作った動画の商用利用を制限しないとしている（プランの区別はない）。公式ヘルプも全プランで商用利用を認めているとされる",
+    "The terms say Runway does not restrict commercial use of what you make, with no difference between plans. Its help page is also reported to allow commercial use on every plan"
+   ],
+   "ref": [
+    "r31",
+    "r3"
+   ]
+  },
+  {
+   "need": [
+    "人物が動く長めの場面",
+    "Longer scenes with people moving"
+   ],
+   "pick": [
+    "Kling 4.0（有料）",
+    "Kling 4.0 (paid)"
+   ],
+   "why": [
+    "最長30秒。料金の案内では有料会員は商用利用できる。ただし利用規約は書面の許可を求めており、食い違うため、受注前に公式へ問い合わせる",
+    "Up to 30 seconds. The plan guide says paid members may use clips commercially, but the terms of service ask for written permission. The two conflict, so ask Kling before you take the job"
+   ],
+   "ref": [
+    "r44",
+    "r43",
+    "r42"
+   ]
+  },
+  {
+   "need": [
+    "権利に厳しい企業の案件",
+    "Clients strict about rights"
+   ],
+   "pick": [
+    "Adobe Firefly",
+    "Adobe Firefly"
+   ],
+   "why": [
+    "自社モデルを商用向けと説明しているとされる（解説記事による）",
+    "Adobe is reported to describe its own models as made for commercial use (from an explainer article)"
+   ],
+   "ref": [
+    "r1"
+   ]
+  },
+  {
+   "need": [
+    "研修・商品説明",
+    "Training and product explainers"
+   ],
+   "pick": [
+    "HeyGen（有料）",
+    "HeyGen (paid)"
+   ],
+   "why": [
+    "話し手の撮影がいらない。有料プランで作った動画は商用利用できる",
+    "No need to film a presenter. Videos made on a paid plan can be used commercially"
+   ],
+   "ref": [
+    "r47",
+    "r48"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "flow",
+   "n": [
+    "Google Flow（Veo 3.1 Lite・Gemini Omni）",
+    "Google Flow (Veo 3.1 Lite, Gemini Omni)"
+   ],
+   "fit": [
+    "はじめて作る動画、音声つきの短い場面",
+    "Your first video; short scenes with sound"
+   ],
+   "len": [
+    "Veo 3.1 Liteは4・6・8秒、Omniは3〜10秒（有料プランは15秒まで）",
+    "Veo 3.1 Lite: 4, 6 or 8 seconds. Omni: 3 to 10 seconds (up to 15 on paid plans)"
+   ],
+   "free": [
+    "1日50クレジット（Veo 3.1 Liteなら最大5本）",
+    "50 credits per day (1 day covers up to 5 clips on Veo 3.1 Lite)"
+   ],
+   "paid": [
+    "Google AI Plus 月725円（2026年11月時点、解説記事による）",
+    "Google AI Plus, 725 yen a month (November 2026, from an explainer article)"
+   ],
+   "terms": [
+    "Googleは生成物の所有権を主張しない。商用利用は利用規約に従うよう案内するだけで、プラン別の商用条項は見当たらない",
+    "Google does not claim ownership of what you make. On commercial use, its help page only points to the terms of service; no plan-by-plan clause was found"
+   ],
+   "v": "cond",
+   "vt": [
+    "条件つき：納品前に規約を確認",
+    "With conditions: check the terms before delivery"
+   ],
+   "ref": [
+    "r33",
+    "r34",
+    "r35",
+    "r1"
+   ]
+  },
+  {
+   "id": "muse",
+   "n": [
+    "Muse Video 2（Meta）",
+    "Muse Video 2 (Meta)"
+   ],
+   "fit": [
+    "SNS向けの縦動画、音声つき30秒",
+    "Vertical social video, 30 seconds with sound"
+   ],
+   "len": [
+    "4〜30秒（720p）",
+    "4 to 30 seconds (720p)"
+   ],
+   "free": [
+    "Museアプリで使える（無料で作れる量は確認できていない）",
+    "Available in the Muse app (how much is free could not be confirmed)"
+   ],
+   "paid": [
+    "開発者向けは1秒0.08ドル（直しのために渡した動画の秒数にもかかる）",
+    "For developers, $0.08 for 1 second (also charged for each second of video you send in to edit)"
+   ],
+   "terms": [
+    "開発者向けの規約では、生成物の権利は利用者にある。Museアプリで作った物を仕事に使う条件は確認できていない",
+    "The developer terms give you the rights to the output. The conditions for using Muse app clips in paid work could not be confirmed"
+   ],
+   "v": "cond",
+   "vt": [
+    "条件つき：納品前に規約を確認",
+    "With conditions: check the terms before delivery"
+   ],
+   "ref": [
+    "r38",
+    "r39",
+    "r41",
+    "r10"
+   ]
+  },
+  {
+   "id": "runway",
+   "n": [
+    "Runway Gen-4.5",
+    "Runway Gen-4.5"
+   ],
+   "fit": [
+    "生成と編集を1か所で",
+    "Generating and editing in 1 place"
+   ],
+   "len": [
+    "2〜10秒（解説記事による）",
+    "2 to 10 seconds (from an explainer article)"
+   ],
+   "free": [
+    "初回だけ125クレジット（透かしあり）",
+    "125 credits, one time only (with a watermark)"
+   ],
+   "paid": [
+    "Standard 月15ドル（年払いは月12ドル）",
+    "Standard, $15 a month ($12 a month billed yearly)"
+   ],
+   "terms": [
+    "利用規約が、作った動画の商用利用を制限しないとしている。入力と出力はRunwayのAIの学習に使われることがある",
+    "The terms do not restrict commercial use of your output. Inputs and outputs may be used to train Runway's AI"
+   ],
+   "v": "ok",
+   "vt": [
+    "使いやすい：有料なら透かしなし",
+    "Easy to use: no watermark on paid plans"
+   ],
+   "ref": [
+    "r31",
+    "r32",
+    "r1"
+   ]
+  },
+  {
+   "id": "kling",
+   "n": [
+    "Kling 4.0",
+    "Kling 4.0"
+   ],
+   "fit": [
+    "人物の動き、長い1カット。2026年12月に、有料会員向けの4.5先行版も出た",
+    "People in motion; one long shot. A preview of 4.5 opened to paid members in December 2026"
+   ],
+   "len": [
+    "3〜30秒",
+    "3 to 30 seconds"
+   ],
+   "free": [
+    "あり（量は公表されていない。原則として透かしあり）",
+    "Yes (amount not published; exports generally carry a watermark)"
+   ],
+   "paid": [
+    "Standard 初月6.99ドル、以後は月8.8ドル（定価10ドル）",
+    "Standard, $6.99 for the first month, then $8.8 a month (list price $10)"
+   ],
+   "terms": [
+    "料金の案内は、有料会員は商用可、無料分は不可とする。2026年12月18日改定の利用規約は、書面の許可がない商用利用と広告利用を禁じており、食い違う",
+    "The plan guide allows commercial use for paid members and not on the free plan. The terms of service revised on December 18, 2026 bar commercial and advertising use without written permission, so the two conflict"
+   ],
+   "v": "cond",
+   "vt": [
+    "条件つき：有料会員は可と案内。受注前に公式へ確かめる",
+    "With conditions: paid members are told yes; confirm with Kling before a job"
+   ],
+   "ref": [
+    "r43",
+    "r42",
+    "r44",
+    "r4"
+   ]
+  },
+  {
+   "id": "seedance",
+   "n": [
+    "Seedance 2.5（Dreamina）",
+    "Seedance 2.5 (Dreamina)"
+   ],
+   "fit": [
+    "参考素材を多く使う長めの場面、下書きからの実写化。2026年12月時点で2.6も出ている",
+    "Longer scenes with many reference files; turning a rough draft into realistic footage. Version 2.6 is also out as of December 2026"
+   ],
+   "len": [
+    "4〜30秒（最長30秒は解説記事による）",
+    "4 to 30 seconds (the 30-second maximum is from an explainer article)"
+   ],
+   "free": [
+    "あり（毎日、無料のクレジットがつく。量は示されていない）",
+    "Yes (free credits every day; the amount is not stated)"
+   ],
+   "paid": [
+    "ベーシック 月2,380円（2026年11月時点、解説記事による）",
+    "Basic, 2,380 yen a month (November 2026, from an explainer article)"
+   ],
+   "terms": [
+    "Dreaminaの規約（米国向け、2026年1月22日版）は、広告と商用目的の利用を禁じる。有料プランの例外は見当たらない",
+    "Dreamina's terms (US version, January 22, 2026) bar advertising and commercial use. No exception for paid plans was found"
+   ],
+   "v": "no",
+   "vt": [
+    "受注には不向き：商用を認める別サービス経由で使う",
+    "Not for client work: use it through another service that allows commercial use"
+   ],
+   "ref": [
+    "r45",
+    "r5",
+    "r1",
+    "r30"
+   ]
+  },
+  {
+   "id": "firefly",
+   "n": [
+    "Adobe Firefly",
+    "Adobe Firefly"
+   ],
+   "fit": [
+    "企業案件、権利を気にする場面",
+    "Corporate jobs where rights matter"
+   ],
+   "len": [
+    "多くは8秒（一部15秒）",
+    "Mostly 8 seconds (15 for some models)"
+   ],
+   "free": [
+    "あり（回数の上限つき）",
+    "Yes (with a cap on the number of runs)"
+   ],
+   "paid": [
+    "Standard 月1,580円（2026年11月時点、解説記事による）",
+    "Standard, 1,580 yen a month (November 2026, from an explainer article)"
+   ],
+   "terms": [
+    "自社モデルは商用向けと説明しているとされる（解説記事による）。他社モデルは各社の規約しだい",
+    "Adobe is reported to describe its own models as made for commercial use (explainer article). Other companies' models follow their own terms"
+   ],
+   "v": "ok",
+   "vt": [
+    "使いやすい：自社モデルに限定する",
+    "Easy to use: stick to Adobe's own models"
+   ],
+   "ref": [
+    "r1"
+   ]
+  },
+  {
+   "id": "heygen",
+   "n": [
+    "HeyGen",
+    "HeyGen"
+   ],
+   "fit": [
+    "人が話す説明・研修動画（AIの話し手）",
+    "Explainers and training with an AI presenter"
+   ],
+   "len": [
+    "Creatorは1本30分まで",
+    "On Creator, 1 video can run up to 30 minutes"
+   ],
+   "free": [
+    "月3本・各1分まで（透かしあり）",
+    "3 videos a month, up to 1 minute each (with a watermark)"
+   ],
+   "paid": [
+    "Creator 月29ドル",
+    "Creator, $29 a month"
+   ],
+   "terms": [
+    "無料で作った動画は個人・非商用だけで、受託と広告に使えない。有料プランの動画は商用利用できる",
+    "Free-plan videos are for personal, non-commercial use only, not client work or ads. Videos made on a paid plan can be used commercially"
+   ],
+   "v": "cond",
+   "vt": [
+    "有料なら可",
+    "Yes, on a paid plan"
+   ],
+   "ref": [
+    "r47",
+    "r48"
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "n": [
+    "Higgsfield",
+    "Higgsfield"
+   ],
+   "fit": [
+    "1契約で複数モデルを試す",
+    "Trying several models on 1 subscription"
+   ],
+   "len": [
+    "使うモデルによる",
+    "Depends on the model"
+   ],
+   "free": [
+    "あり（制限つき）",
+    "Yes (limited)"
+   ],
+   "paid": [
+    "Starter 月19ドル（米国向けの公式料金表、2026年12月）",
+    "Starter, $19 a month (official US price list, December 2026)"
+   ],
+   "terms": [
+    "利用規約は、作った動画の商用利用を制限せず、権利を依頼主に渡すことも認める。無料分は商用不可とされ、案内が食い違う",
+    "The terms do not restrict commercial use and let you pass your rights to a client. Free-plan output is reported as not for commercial use, so the guidance conflicts"
+   ],
+   "v": "cond",
+   "vt": [
+    "有料なら可",
+    "Yes, on a paid plan"
+   ],
+   "ref": [
+    "r49",
+    "r50",
+    "r1"
+   ]
+  },
+  {
+   "id": "hailuo",
+   "n": [
+    "Hailuo AI",
+    "Hailuo AI"
+   ],
+   "fit": [
+    "短い場面を安く試す",
+    "Testing short scenes cheaply"
+   ],
+   "len": [
+    "15秒まで（解説記事による）",
+    "Up to 15 seconds (from an explainer article)"
+   ],
+   "free": [
+    "毎日のおまけ分があるとされる",
+    "A small daily bonus, reportedly"
+   ],
+   "paid": [
+    "Standard 月14.99ドル（2026年11月時点、解説記事による）",
+    "Standard, $14.99 a month (November 2026, from an explainer article)"
+   ],
+   "terms": [
+    "有料で作り、透かしなしで保存した動画は可とされる。一方、利用規約はサービスの利用を個人・非商用に限ると書いている",
+    "Videos made on a paid plan and saved without a watermark are reported as fine. The terms of service, however, limit use of the service to personal, non-commercial purposes"
+   ],
+   "v": "cond",
+   "vt": [
+    "有料なら可とされる：規約と食い違うため、受注前に確かめる",
+    "Reportedly yes on a paid plan; the terms conflict, so confirm before a job"
+   ],
+   "ref": [
+    "r51",
+    "r1"
+   ]
+  },
+  {
+   "id": "pika",
+   "n": [
+    "Pika",
+    "Pika"
+   ],
+   "fit": [
+    "効果つきの短い動画",
+    "Short clips with effects"
+   ],
+   "len": [
+    "15秒まで（解説記事による）",
+    "Up to 15 seconds (from an explainer article)"
+   ],
+   "free": [
+    "あり（クレジットを買って使う。透かしなし）",
+    "Yes (you buy credit packs; no watermark)"
+   ],
+   "paid": [
+    "Starter 月10ドル",
+    "Starter, $10 a month"
+   ],
+   "terms": [
+    "無料は不可、Starter以上は可。無料のままクレジットを買っても商用にはできない。他社モデルはそのモデルの条件も守る",
+    "Not on the free plan; yes from Starter up. Buying credits on the free plan does not add commercial use. Other companies' models also carry their own terms"
+   ],
+   "v": "cond",
+   "vt": [
+    "有料なら可",
+    "Yes, on a paid plan"
+   ],
+   "ref": [
+    "r52",
+    "r53",
+    "r1"
+   ]
+  },
+  {
+   "id": "luma",
+   "n": [
+    "Luma",
+    "Luma"
+   ],
+   "fit": [
+    "雰囲気のある短い映像",
+    "Short, atmospheric footage"
+   ],
+   "len": [
+    "5秒または10秒",
+    "5 or 10 seconds"
+   ],
+   "free": [
+    "料金ページに記載なし",
+    "Not listed on the pricing page"
+   ],
+   "paid": [
+    "Plus 月30ドル",
+    "Plus, $30 a month"
+   ],
+   "terms": [
+    "有料契約の期間中に作った動画だけ可",
+    "Only videos made during an active paid subscription"
+   ],
+   "v": "cond",
+   "vt": [
+    "有料なら可",
+    "Yes, on a paid plan"
+   ],
+   "ref": [
+    "r54",
+    "r55"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "t": [
+    "Soraは終了した",
+    "Sora has shut down"
+   ],
+   "d": [
+    "OpenAIは2026年3月に、アプリと開発者向けの提供をやめると発表した。アプリとWeb版は4月26日、開発者向けは9月24日に終わった。Soraを前提にした古い解説は使わない。",
+    "In March 2026 OpenAI said it would end both the app and developer access. The app and web version closed on April 26 and developer access on September 24. Skip older guides that assume Sora."
+   ],
+   "ref": [
+    "r12",
+    "r46"
+   ]
+  },
+  {
+   "t": [
+    "Seedanceは公式アプリの規約に注意",
+    "Seedance: read the official app's terms"
+   ],
+   "d": [
+    "映像の評価は高いが、公式アプリDreaminaの規約は商用目的の利用と広告利用を禁じている（米国向けの版で確認）。受注には、商用を認める別のサービス経由で使う。",
+    "The footage is well rated, but the terms of the official app, Dreamina, bar commercial and advertising use (checked in the US version). For client work, use it through another service that allows commercial use."
+   ],
+   "ref": [
+    "r45",
+    "r5"
+   ]
+  },
+  {
+   "t": [
+    "無料で作った動画は、後から有料にしても商用にできないことがある",
+    "Paying later may not make a free clip usable for work"
+   ],
+   "d": [
+    "Lumaの規約は、有料契約の期間中に作った動画だけを商用可とする。Pikaも無料プランは商用不可で、クレジットを買い足しても変わらない。納品物は最初から有料プランで作る。",
+    "Luma's terms allow commercial use only for videos made during a paid subscription. Pika's free plan also excludes it, even if you buy credits. Make anything you will deliver on a paid plan from the start."
+   ],
+   "ref": [
+    "r55",
+    "r52"
+   ]
+  }
+ ],
+ "first30": [
+  [
+   "パソコンでGoogle Flowを開き、Googleアカウントでログインする（18歳以上が対象）。支払い方法は登録しなくてよい。",
+   "Open Google Flow on a computer and sign in with a Google account (you must be 18 or older). No payment method is needed."
+  ],
+  [
+   "新しいプロジェクトを作り、モデルに「Veo 3.1 Lite」を選ぶ（1本10クレジット。無料分は1日50クレジット）。",
+   "Create a new project and choose \"Veo 3.1 Lite\" as the model (1 clip costs 10 credits; the free allowance is 50 credits a day)."
+  ],
+  [
+   "縦横比を選ぶ。SNSなら縦（9:16）、YouTubeの通常動画なら横（16:9）。",
+   "Pick the shape: vertical (9:16) for social media, horizontal (16:9) for a regular YouTube video."
+  ],
+  [
+   "「頼み方の型」にある「商品紹介」の頼み文を貼り、商品名だけを自分の物に変えて生成する。",
+   "Paste the \"Product shot\" request from Prompt patterns, change only the product name to yours, and generate."
+  ],
+  [
+   "できた動画を見て、直す点を1つだけ書いて作り直す。一度に2つ以上直さない。",
+   "Watch the result, write down just 1 thing to fix, and make it again. Never fix 2 or more things at once."
+  ],
+  [
+   "うまくいった頼み文と、失敗の理由をメモに残す。これが受注時の時間短縮になる。画面の名前や無料枠は変わることがあるため、うまく進まないときは公式ヘルプを確かめる。",
+   "Note the requests that worked and why others failed. This saves time once you take paid jobs. Screen names and free allowances can change, so check the official help if you get stuck."
+  ]
+ ],
+ "steps": [
+  {
+   "t": [
+    "目的を1文で決める",
+    "Write the goal in 1 sentence"
+   ],
+   "d": [
+    "誰に見せ、見た後に何をしてほしいか。品質は「動画にする前」で決まる。",
+    "Who will watch it, and what should they do afterwards? Quality is decided before you generate any video."
+   ]
+  },
+  {
+   "t": [
+    "台本を秒数つきで書く",
+    "Write the script with timings"
+   ],
+   "d": [
+    "15秒なら「引き3秒・中身9秒・案内3秒」が目安。",
+    "For 15 seconds, aim for a 3-second hook, 9 seconds of content and a 3-second call to action."
+   ]
+  },
+  {
+   "t": [
+    "絵コンテを静止画で作る",
+    "Make the storyboard from still images"
+   ],
+   "d": [
+    "人物・商品・場所の基準になる画像もここで決める。",
+    "Settle the reference images for people, products and places here too."
+   ]
+  },
+  {
+   "t": [
+    "静止画と仮の音をつないだ下書き動画を作る",
+    "Cut a draft from stills and temporary sound"
+   ],
+   "d": [
+    "依頼主の確認はこの段階でもらう。",
+    "Get the client's approval at this stage."
+   ]
+  },
+  {
+   "t": [
+    "必要な場面だけを動画にする",
+    "Generate only the scenes that need it"
+   ],
+   "d": [
+    "文章だけで頼むと、やり直しが続きやすい。静止画を最初の1コマに指定し、1カット1動作にする。",
+    "Text-only requests tend to lead to redo after redo. Set a still as the first frame, and keep to 1 action per shot."
+   ]
+  },
+  {
+   "t": [
+    "音・字幕・文字を編集ソフトで足す",
+    "Add sound, captions and text in an editor"
+   ],
+   "d": [
+    "商品名や価格は、生成した映像の中に描かせない。",
+    "Do not let the AI draw product names or prices inside the footage."
+   ]
+  },
+  {
+   "t": [
+    "人が確認する",
+    "Have a person check it"
+   ],
+   "d": [
+    "手・指・文字・ロゴ・商品の形・不自然な動きを見る。",
+    "Look at hands, fingers, text, logos, product shapes and unnatural movement."
+   ]
+  },
+  {
+   "t": [
+    "頼み文・使ったツール・日付・元素材を保存する",
+    "Save the requests, tools, dates and source files"
+   ],
+   "d": [
+    "権利を聞かれたときの説明に使う。",
+    "You will need them if anyone asks about rights."
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "t": [
+    "ミュージックビデオ（縦横2本）",
+    "Music video (2 versions, vertical and horizontal)"
+   ],
+   "how": [
+    "下書きで決め切り、人が動く場面だけを生成した",
+    "Everything was settled in the draft; only scenes with people moving were generated"
+   ],
+   "cost": [
+    "約1,000円、作業は合計4時間ほど（月額料金は別。制作者の自己申告）",
+    "About 1,000 yen and roughly 4 hours of work in total (monthly fees not included; the creator's own figures)"
+   ],
+   "ref": [
+    "r27"
+   ]
+  },
+  {
+   "t": [
+    "車の走行映像",
+    "Footage of a car driving"
+   ],
+   "how": [
+    "3Dの下書きを渡したが、質感が決まらず14回生成した。下書きで道や車の位置は決められても、質感までは決められない。2つの例の費用の差を生んだのは、作り直しの回数だった",
+    "A 3D draft was supplied, but the textures would not settle and it took 14 runs. A draft can fix where the road and car go, not how surfaces look. The number of redos made the cost difference between these 2 examples"
+   ],
+   "cost": [
+    "曲を含めて約7,000円（制作者の自己申告）",
+    "About 7,000 yen including the music (the creator's own figures)"
+   ],
+   "ref": [
+    "r28",
+    "r30"
+   ]
+  }
+ ],
+ "calc": {
+  "fx": 160,
+  "fixed": 5000,
+  "n": 5,
+  "models": [
+   {
+    "id": "muse2",
+    "n": "Muse Video 2",
+    "usd": 0.08,
+    "ref": [
+     "r38",
+     "r9"
+    ]
+   },
+   {
+    "id": "veo31fast",
+    "n": "Veo 3.1 Fast",
+    "usd": 0.1,
+    "ref": [
+     "r36",
+     "r2"
+    ]
+   },
+   {
+    "id": "seedance25",
+    "n": "Seedance 2.5",
+    "usd": 0.231,
+    "ref": [
+     "r37",
+     "r2"
+    ]
+   },
+   {
+    "id": "veo31",
+    "n": "Veo 3.1",
+    "usd": 0.4,
+    "ref": [
+     "r36",
+     "r2"
+    ]
+   }
+  ],
+  "fees": [
+   {
+    "id": "cw",
+    "n": [
+     "クラウドワークス",
+     "CrowdWorks"
+    ],
+    "tiers": [
+     [
+      100000,
+      0.2
+     ],
+     [
+      200000,
+      0.1
+     ],
+     [
+      null,
+      0.05
+     ]
+    ],
+    "ref": [
+     "r56",
+     "r16"
+    ]
+   },
+   {
+    "id": "coconala",
+    "n": [
+     "ココナラ",
+     "Coconala"
+    ],
+    "tiers": [
+     [
+      null,
+      0.22
+     ]
+    ],
+    "ref": [
+     "r58",
+     "r16"
+    ]
+   },
+   {
+    "id": "direct",
+    "n": [
+     "直接契約",
+     "Direct contract"
+    ],
+    "tiers": [
+     [
+      null,
+      0
+     ]
+    ],
+    "ref": []
+   }
+  ],
+  "cases": [
+   {
+    "id": "short",
+    "n": [
+     "SNSショート",
+     "Social short"
+    ],
+    "price": 8000,
+    "route": "cw",
+    "sec": 30,
+    "model": "muse2",
+    "retry": 3,
+    "hours": 4
+   },
+   {
+    "id": "ad",
+    "n": [
+     "SNS広告の素材",
+     "Social ad clip"
+    ],
+    "price": 20000,
+    "route": "cw",
+    "sec": 15,
+    "model": "muse2",
+    "retry": 5,
+    "hours": 8
+   },
+   {
+    "id": "corp",
+    "n": [
+     "会社紹介（直接契約）",
+     "Company profile (direct contract)"
+    ],
+    "price": 150000,
+    "route": "direct",
+    "sec": 90,
+    "model": "veo31fast",
+    "retry": 4,
+    "hours": 30
+   }
+  ],
+  "note": [
+   "受注額・作業時間・やり直しの倍率・為替は説明用の仮の値。月額プランは料金の体系が違い、この単価とは直接比べられない。初めの3例では生成費は受注額の4〜14%で、利益を決めるのは作業時間。安いツールを探すより、手直しの回数を契約で決めるほうが効く。手数料は、ココナラの22%は税込、クラウドワークスの20%・10%・5%は税抜で、別に消費税がかかる（20%の部分は実質22%）。消費税・振込手数料・税金は計算に入れていない。",
+   "Fees, hours, retry factors and the exchange rate are made-up starting values. Monthly plans are priced differently and cannot be compared directly with these rates. In the 3 starting examples, generation costs only 4 to 14% of the fee; your hours decide the profit. Fixing the number of revisions in the contract helps more than hunting for a cheaper tool. Coconala's 22% includes consumption tax. CrowdWorks' 20%, 10% and 5% do not, so tax is added on top (the 20% band is effectively 22%). Consumption tax, transfer fees and income taxes are not in this calculation."
+  ]
+ },
+ "routes": [
+  {
+   "t": [
+    "法人へ直接提案",
+    "Pitch companies directly"
+   ],
+   "p": [
+    "高い（1本5万〜30万円の例）",
+    "High (examples of 50,000 to 300,000 yen per video)"
+   ],
+   "wall": [
+    "中：提案と打ち合わせが必要",
+    "Medium: takes proposals and meetings"
+   ],
+   "pos": [
+    "業界知識がある人の本命。実績ができたら比率を上げると、手数料がない分だけ手取りが増える",
+    "The main goal for people with industry knowledge. Shift towards it once you have a track record: with no platform fee, you keep more"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "クラウドソーシング",
+    "Crowdsourcing sites"
+   ],
+   "p": [
+    "低〜中（1本3,000円〜3万円の例）",
+    "Low to medium (examples of 3,000 to 30,000 yen per video)"
+   ],
+   "wall": [
+    "低：募集に応募する。クラウドワークスの手数料は、10万円以下の部分で20%（別に消費税）",
+    "Low: apply to posted jobs. CrowdWorks takes 20% of the part up to 100,000 yen, plus consumption tax"
+   ],
+   "pos": [
+    "最初の実績3件を作る場。その後に、得意な業界の会社へ直接提案する",
+    "Where you build your first 3 finished jobs. After that, pitch companies in an industry you know"
+   ],
+   "ref": [
+    "r56",
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "スキル出品（ココナラ等）",
+    "Selling a skill listing (Coconala and similar)"
+   ],
+   "p": [
+    "低〜中",
+    "Low to medium"
+   ],
+   "wall": [
+    "中：待ちの営業。ココナラの手数料は22%（税込）。AIイラストを使う動画は出品禁止とされる",
+    "Medium: you wait for buyers. Coconala takes 22% including tax. Videos using AI illustrations are reportedly banned"
+   ],
+   "pos": [
+    "写真風・実写風に絞るなら可とされる",
+    "Reportedly fine if you stick to photo-like, realistic footage"
+   ],
+   "ref": [
+    "r58",
+    "r59",
+    "r18"
+   ]
+  },
+  {
+   "t": [
+    "YouTube・TikTokの広告収入",
+    "Ad income on YouTube or TikTok"
+   ],
+   "p": [
+    "不安定",
+    "Unstable"
+   ],
+   "wall": [
+    "高：YouTubeは2027年2月から、新しく申し込む人の再生の条件が2倍になる",
+    "High: from February 2027, YouTube doubles the viewing requirement for new applicants"
+   ],
+   "pos": [
+    "収入源より作品集と集客の場。最初に狙うのは受託",
+    "A portfolio and a way to be found, more than a source of income. Aim for client work first"
+   ],
+   "ref": [
+    "r20"
+   ]
+  },
+  {
+   "t": [
+    "自分の商品・本業の集客に使う",
+    "Promote your own product or business"
+   ],
+   "p": [
+    "売上しだい",
+    "Depends on your sales"
+   ],
+   "wall": [
+    "低：審査も手数料もない",
+    "Low: no screening, no platform fee"
+   ],
+   "pos": [
+    "失敗しても損が小さい",
+    "Little to lose if it fails"
+   ],
+   "ref": []
+  }
+ ],
+ "prices": [
+  {
+   "t": [
+    "SNSショートの運用代行",
+    "Running a client's social shorts"
+   ],
+   "p": [
+    "3,000〜8,000円",
+    "3,000 to 8,000 yen"
+   ],
+   "fit": [
+    "未経験から入りやすい",
+    "Easy to enter without experience"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "EC商品の紹介動画",
+    "Product videos for online shops"
+   ],
+   "p": [
+    "3,000〜2万円",
+    "3,000 to 20,000 yen"
+   ],
+   "fit": [
+    "同じ型で本数を重ねる",
+    "Reuse one format and build volume"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "SNS広告の素材",
+    "Clips for social ads"
+   ],
+   "p": [
+    "1万〜3万円",
+    "10,000 to 30,000 yen"
+   ],
+   "fit": [
+    "マーケ経験があると有利",
+    "Marketing experience helps"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "eラーニング・研修動画",
+    "E-learning and training videos"
+   ],
+   "p": [
+    "3万〜20万円",
+    "30,000 to 200,000 yen"
+   ],
+   "fit": [
+    "研修・人事の経験が効く",
+    "Training or HR experience pays off"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "営業資料の動画化",
+    "Turning sales decks into video"
+   ],
+   "p": [
+    "5万〜15万円",
+    "50,000 to 150,000 yen"
+   ],
+   "fit": [
+    "法人営業の経験が効く",
+    "Corporate sales experience pays off"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "採用・会社紹介",
+    "Recruiting and company profiles"
+   ],
+   "p": [
+    "10万〜30万円",
+    "100,000 to 300,000 yen"
+   ],
+   "fit": [
+    "法人向けの経験が必要",
+    "Needs experience with corporate clients"
+   ],
+   "ref": [
+    "r15"
+   ]
+  },
+  {
+   "t": [
+    "MV・ブランド映像",
+    "Music videos and brand films"
+   ],
+   "p": [
+    "10万〜50万円",
+    "100,000 to 500,000 yen"
+   ],
+   "fit": [
+    "作品集が必須、不定期。この表は解説記事1本の目安で、統計ではない",
+    "A portfolio is a must, and jobs are irregular. This table comes from 1 explainer article, not statistics"
+   ],
+   "ref": [
+    "r15"
+   ]
+  }
+ ],
+ "bundle": [
+  [
+   "お試し：15秒の縦動画1本。修正1回まで。",
+   "Trial: 1 vertical video of 15 seconds, with 1 revision."
+  ],
+  [
+   "標準：同じ商品の縦動画3本（最初の3秒だけを変える）。どれが見られたかの報告つき。修正2回まで。",
+   "Standard: 3 vertical videos of the same product, changing only the first 3 seconds, with a report on which one was watched. Up to 2 revisions."
+  ],
+  [
+   "継続：月4本と、月1回の振り返り。台本と素材の管理を含む。映像だけなら誰でも作れるが、業界の知識・台本・公開後の改善まで含めると、単価の理由を説明できる。",
+   "Ongoing: 4 videos a month plus 1 monthly review, including scripts and file management. Anyone can make footage alone; add industry knowledge, scripts and improvement after release, and you can justify your rate."
+  ]
+ ],
+ "plan90": [
+  {
+   "t": [
+    "1〜30日",
+    "Days 1 to 30"
+   ],
+   "do": [
+    "分野を1つに絞り、架空の会社を題材に見本を3本作る。頼み文と時間を記録する",
+    "Narrow down to 1 field and make 3 samples for an imaginary company. Record your requests and the time spent"
+   ],
+   "next": [
+    "15秒の動画を4時間以内で作れる",
+    "You can make a 15-second video within 4 hours"
+   ]
+  },
+  {
+   "t": [
+    "31〜60日",
+    "Days 31 to 60"
+   ],
+   "do": [
+    "クラウドソーシングで応募する。AIの使用は応募文に書く",
+    "Apply on crowdsourcing sites. Say in your application that you use AI"
+   ],
+   "next": [
+    "納品3件、時給を計算できる。60日で受注がなければ、分野か見本を変える",
+    "3 jobs delivered, and you can work out your hourly pay. If you have no jobs by day 60, change your field or your samples"
+   ]
+  },
+  {
+   "t": [
+    "61〜90日",
+    "Days 61 to 90"
+   ],
+   "do": [
+    "知人や同じ業界の会社に、見本つきで直接提案する。継続の形を用意する",
+    "Pitch people you know and companies in the same industry, with samples. Prepare an ongoing package"
+   ],
+   "next": [
+    "継続の契約1件。日数は進め方の目安で、収入を約束するものではない",
+    "1 ongoing contract. The day counts are a guide to pace, not a promise of income"
+   ]
+  }
+ ],
+ "apply": [
+  "はじめまして。○○業界で○年、販売促進に携わってきました。\nご希望の「15秒のSNS広告」に近い見本を3本作りました（URL）。\n映像の一部に生成AIを使います。使うツールは商用利用できる有料プランで、実在の人物や他社の商品は出しません。AIの使用に差し支えがあれば、使わない方法もご相談できます。\n進め方は、台本 → 静止画の下書き → 動画の順です。下書きの段階で一度ご確認いただくため、大きな手戻りを防げます。\n納期は○日、修正は2回まで含みます。",
+  "Hello. I have worked in sales promotion in the [industry] industry for [number] years.\nI made 3 samples close to the 15-second social ad you are looking for (URL).\nPart of the footage uses generative AI. I use paid plans that allow commercial use, and I do not show real people or other companies' products. If AI is a problem for you, I can also suggest a way without it.\nI work in this order: script → draft in still images → video. You check it once at the draft stage, which prevents large reworks.\nDelivery takes [number] days, with up to 2 revisions included."
+ ],
+ "before": [
+  [
+   "AIを使ってよい範囲と、公開時にAI使用を表示するか",
+   "How far AI may be used, and whether to label it when the video is published"
+  ],
+  [
+   "修正の回数と、追加料金",
+   "The number of revisions, and the charge for extra ones"
+  ],
+  [
+   "納品の形式、使う場所と期間",
+   "The delivery format, and where and how long the video will be used"
+  ],
+  [
+   "素材（写真・ロゴ・音楽）を誰が用意し、許可を取るか",
+   "Who supplies the photos, logos and music, and who gets permission"
+  ],
+  [
+   "似ているという指摘が来たときの対応と責任の範囲",
+   "What happens, and who is responsible, if someone says it looks like another work"
+  ],
+  [
+   "秘密の資料をAIに入力してよいか",
+   "Whether confidential material may be put into the AI"
+  ]
+ ],
+ "ypp": [
+  {
+   "t": [
+    "登録者数",
+    "Subscribers"
+   ],
+   "now": [
+    "1,000人",
+    "1,000"
+   ],
+   "next": [
+    "1,000人（変更の発表なし）",
+    "1,000 (no change announced)"
+   ],
+   "ref": [
+    "r20",
+    "r60"
+   ]
+  },
+  {
+   "t": [
+    "通常動画（過去1年）",
+    "Regular videos (past 1 year)"
+   ],
+   "now": [
+    "4,000時間",
+    "4,000 hours"
+   ],
+   "next": [
+    "8,000時間",
+    "8,000 hours"
+   ],
+   "ref": [
+    "r20",
+    "r60",
+    "r21"
+   ]
+  },
+  {
+   "t": [
+    "またはショート（過去90日）",
+    "Or Shorts (past 90 days)"
+   ],
+   "now": [
+    "1,000万回",
+    "10 million views"
+   ],
+   "next": [
+    "2,000万回",
+    "20 million views"
+   ],
+   "ref": [
+    "r20",
+    "r60",
+    "r21"
+   ]
+  },
+  {
+   "t": [
+    "ショートの収益分配",
+    "Revenue share on Shorts"
+   ],
+   "now": [
+    "—",
+    "—"
+   ],
+   "next": [
+    "90日で1,000万回以上のチャンネルが対象（参加済みの人も）",
+    "Channels with at least 10 million views in 90 days (existing members too)"
+   ],
+   "ref": [
+    "r20",
+    "r21"
+   ]
+  }
+ ],
+ "yppNote": [
+  "上の3行は新しく申し込む人の条件で、参加済みの人には影響しない。ショートだけなら1日平均約22万回の視聴が必要で、副業の初期には現実的ではない。AIで作ったこと自体は収益化を妨げない。ただし、独自の視点がなく大量生産に見える動画、無関係なAI映像のつなぎ合わせ、健康・法律・お金の助言をするAIの専門家は対象外になる。審査はチャンネル全体で行われる。本物と見間違える映像には、AIで作ったことの開示も必要になる。（YouTube公式の発表とヘルプ）",
+  "The first 3 rows apply to new applicants; people already in the program are not affected. On Shorts alone you would need about 220,000 views a day on average, which is not realistic early in a side job. Using AI does not by itself block monetization. But videos that look mass-produced with no viewpoint of your own, unrelated AI clips strung together, and AI \"experts\" giving health, legal or money advice are not eligible. YouTube reviews the whole channel. Footage that could be mistaken for real must also be disclosed as AI-made. (YouTube's announcement and help pages)"
+ ],
+ "rules": [
+  {
+   "t": [
+    "著作権",
+    "Copyright"
+   ],
+   "risk": [
+    "既存の作品に似ていて、それをもとにしたと言える場合は侵害になり得る。作品名などを入力して似た物を出すと、もとにしたと判断されやすい。AI任せの作品は、自分の著作権が認められないこともある",
+    "If your video resembles an existing work and can be said to be based on it, it may infringe. Typing in a work's title and getting something similar makes that finding likely. Work left entirely to AI may not earn you copyright either"
+   ],
+   "act": [
+    "作品名・作家名・キャラクター名を頼み文に入れない。人が決めた点の記録を残す",
+    "Keep titles, authors and character names out of your requests. Record what a person decided"
+   ],
+   "ref": [
+    "r22",
+    "r62"
+   ]
+  },
+  {
+   "t": [
+    "顔と声",
+    "Faces and voices"
+   ],
+   "risk": [
+    "法務省が2026年8月、生成AIなどによる顔や声の無断利用について、民事上の責任の考え方を報告書にまとめた",
+    "In August 2026 Japan's Ministry of Justice published a report on civil liability for using faces and voices without permission, including through generative AI"
+   ],
+   "act": [
+    "実在の人は、書面の許可があるときだけ使う",
+    "Use real people only with written permission"
+   ],
+   "ref": [
+    "r23",
+    "r63"
+   ]
+  },
+  {
+   "t": [
+    "クラウドワークス",
+    "CrowdWorks"
+   ],
+   "risk": [
+    "AIの利用可否を事前に依頼主へ確認し、使用を意図的に隠さないよう求めている。AIの利用自体は禁じていない",
+    "It asks workers to check with the client first whether AI is allowed, and not to hide its use. AI itself is not banned"
+   ],
+   "act": [
+    "応募文に書き、返事をメッセージに残す",
+    "Say so in your application and keep the reply in your messages"
+   ],
+   "ref": [
+    "r57",
+    "r17"
+   ]
+  },
+  {
+   "t": [
+    "ココナラ",
+    "Coconala"
+   ],
+   "risk": [
+    "AIで作ったイラストを納品物にする出品を禁じている（2023年12月の公式のお知らせ）。AIイラストを素材に使った動画も出品禁止で、AIの写真風画像は可の例に入るとされる（出品の決まりのページは今回開けていない）",
+    "It bans listings that deliver AI-made illustrations (official notice, December 2023). Videos using AI illustrations as material are reportedly banned too, while photo-like AI images are among the allowed examples (the listing rules page could not be opened this time)"
+   ],
+   "act": [
+    "イラスト・アニメ風のAI動画は出品しない。出品の前に、公式ヘルプで今の決まりを確かめる",
+    "Do not list AI videos in an illustration or anime style. Check the current rules in the official help before listing"
+   ],
+   "ref": [
+    "r59",
+    "r18"
+   ]
+  },
+  {
+   "t": [
+    "広告",
+    "Advertising"
+   ],
+   "risk": [
+    "広告だと分からない投稿は、2023年10月から景品表示法（うそや大げさな表示を禁じる法律）の違反になる。実際と違う見せ方も規制される。違反を問われるのは広告主の事業者",
+    "Since October 2023, posts that hide the fact they are ads violate the Act against Unjustifiable Premiums and Misleading Representations, Japan's law on false or exaggerated claims. Showing a product as something it is not is also regulated. The advertiser is the one held liable"
+   ],
+   "act": [
+    "商品の効果や使用感をAIで作らない。架空の口コミを作らない",
+    "Do not use AI to invent a product's effects or feel. Do not make up reviews"
+   ],
+   "ref": [
+    "r67"
+   ]
+  },
+  {
+   "t": [
+    "税金",
+    "Tax"
+   ],
+   "risk": [
+    "会社員の副業所得が年20万円以下なら、所得税の確定申告は原則いらない。その場合でも住民税の申告は必要",
+    "If an employee's side income (after expenses) is 200,000 yen a year or less, an income tax return is generally not needed. A resident tax return is still required"
+   ],
+   "act": [
+    "売上と経費を月ごとに記録する。迷ったら税務署・市区町村・税理士へ",
+    "Record sales and expenses every month. If unsure, ask the tax office, your city office or a tax accountant"
+   ],
+   "ref": [
+    "r65",
+    "r66",
+    "r26"
+   ]
+  },
+  {
+   "t": [
+    "勤務先",
+    "Your employer"
+   ],
+   "risk": [
+    "副業の可否・競業・情報管理は会社ごとに違う",
+    "Rules on side jobs, competing work and information handling differ by company"
+   ],
+   "act": [
+    "始める前に就業規則を確かめ、必要なら届け出る",
+    "Check your work rules before you start, and notify the company if required"
+   ],
+   "ref": []
+  }
+ ],
+ "scams": [
+  [
+   "「誰でも」「必ず」「最短で月○万円」と言う",
+   "They say \"anyone can\", \"guaranteed\" or \"X yen a month in no time\""
+  ],
+  [
+   "面接や無料相談のはずが、講座の勧誘になる",
+   "An interview or free consultation turns into a pitch for a course"
+  ],
+  [
+   "その場で決めるよう迫る、借金や分割払いをすすめる",
+   "They push you to decide on the spot, or suggest a loan or installments"
+  ],
+  [
+   "画面共有や遠隔操作のアプリを入れさせる",
+   "They make you install a screen-sharing or remote-control app"
+  ],
+  [
+   "実績の根拠や、解約の条件を文書で出さない",
+   "They will not put proof of results or cancellation terms in writing"
+  ]
+ ],
+ "scamNote": [
+  "1つでも当てはまったら契約しない。高額な講座は先に買わない。AI講座などのビジネス講座の相談は2025年度に3,551件で、2020年度からの6年間で最も多い。電話勧誘販売（Web会議を含む）の平均契約額は87万円だった。困ったら消費者ホットライン「188」に相談できる。Web会議での勧誘は、クーリング・オフ（一定期間内の無条件の解約）の対象になる場合がある。（国民生活センター、2026年9月16日）",
+  "If even 1 of these applies, do not sign. Do not buy an expensive course first. Complaints about business courses, including AI courses, reached 3,551 in fiscal 2025, the most in the 6 years since fiscal 2020. Contracts sold by phone solicitation (including web meetings) averaged 870,000 yen. If you are in trouble, call Japan's consumer hotline, 188. Sales pitches in web meetings may qualify for cooling-off (cancelling without conditions within a set period). (National Consumer Affairs Center of Japan, September 16, 2026)"
+ ],
+ "check": [
+  [
+   "使ったプランで商用利用ができることを、今日の規約で確かめた",
+   "Checked in today's terms that the plan you used allows commercial use"
+  ],
+  [
+   "透かしが残っていない（消えない見えない印は、依頼主に伝えた）",
+   "No visible watermark is left (and the client knows about any invisible mark that cannot be removed)"
+  ],
+  [
+   "手・指・文字・ロゴ・商品の形に崩れがない",
+   "Hands, fingers, text, logos and product shapes are intact"
+  ],
+  [
+   "実在の人物・作品・商品に似ていない",
+   "Nothing resembles a real person, work or product"
+  ],
+  [
+   "音楽と声の利用条件を確かめた",
+   "Checked the conditions for using the music and voices"
+  ],
+  [
+   "価格・商品名・日付を人が照合した",
+   "A person checked prices, product names and dates against the source"
+  ],
+  [
+   "AIの使用を依頼主に伝え、返事を残した",
+   "Told the client that AI was used, and kept the reply"
+  ],
+  [
+   "頼み文・ツール名・作成日・素材を保存した",
+   "Saved the requests, tool names, creation dates and source files"
+  ]
+ ],
+ "limits": [
+  [
+   "料金と規約は2026年12月24日に公式ページで確かめ直した。Adobe FireflyとHailuo AIの料金や条件、Google AI PlusとDreaminaの円の料金は、公式ページを読んだ解説記事に頼っている。公式で直接確かめたのは、出典の一覧で「確かめた」とある公式・公的機関の資料である。",
+   "Prices and terms were rechecked on official pages on December 24, 2026. Adobe Firefly and Hailuo AI, and the yen prices of Google AI Plus and Dreamina, still rely on explainer articles that read the official pages. What was confirmed first-hand are the official and public sources marked as read in the list."
+  ],
+  [
+   "Klingは公式の案内と利用規約で、Hailuo AIは解説記事と利用規約で、商用利用の条件が食い違う。Higgsfieldは、月19ドルを15ドルとする資料もある。契約時に公式ページで確かめる。",
+   "Kling's own plan guide and terms of service conflict on commercial use, and for Hailuo AI the explainer article and the terms conflict. Some sources list Higgsfield at $15 a month instead of $19. Check the official page when you sign up."
+  ],
+  [
+   "Google FlowとMuseアプリは、仕事で使うときの条件をはっきり示す条項を確認できていない。",
+   "For Google Flow and the Muse app, no clause clearly setting out the conditions for paid work could be confirmed."
+  ],
+  [
+   "副業の単価は、募集の統計ではなく解説記事の目安である。別の記事は、編集中心なら1本3,000〜10,000円、AI生成込みなら1分1万〜3万円としているとされる。応募の前に、同じ条件の募集を10件見て確かめる。",
+   "Rates for side jobs are estimates from an explainer article, not statistics from job postings. Another article reportedly puts editing-only work at 3,000 to 10,000 yen per video, and work including AI generation at 10,000 to 30,000 yen per minute. Before applying, look at 10 postings with the same conditions."
+  ],
+  [
+   "映像の品質は、自分では比べていない。作例の費用と作業時間は、制作者の説明をまとめた物である。法律と税の説明は一般的な情報で、助言ではない。個別の判断は専門家に確かめる。",
+   "The footage quality was not compared first-hand. Costs and hours in the examples summarize what the creator said. The legal and tax notes are general information, not advice. Ask a professional about your own case."
+  ]
+ ],
+ "refs": [
+  {
+   "id": "r1",
+   "t": [
+    "COACH AI 動画生成AI29選（各社ページを2026年11月に確認）",
+    "COACH AI: 29 video AI tools (company pages checked November 2026)"
+   ],
+   "u": "https://aitech-japan.co.jp/coachai/column/video-generation-ai/",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r2",
+   "t": [
+    "一創 動画生成AIランキング（2026年11月）",
+    "Issoh: video AI ranking (November 2026)"
+   ],
+   "u": "https://www.issoh.co.jp/column/details/13579/",
+   "kind": "article",
+   "ok": "no"
+  },
+  {
+   "id": "r3",
+   "t": [
+    "Runway公式 Usage rights",
+    "Runway official: Usage rights"
+   ],
+   "u": "https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights",
+   "kind": "official",
+   "ok": "no"
+  },
+  {
+   "id": "r4",
+   "t": [
+    "Kling AIの規約の読み解き（2026年10月10日の有料規約）",
+    "Reading Kling AI's terms (paid terms of October 10, 2026)"
+   ],
+   "u": "https://novoads.ai/en/blog/is-kling-ai-free",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r5",
+   "t": [
+    "Seedance・Dreaminaの広告利用の可否",
+    "Can Seedance and Dreamina be used for ads?"
+   ],
+   "u": "https://adtestbench.com/tools/seedance/",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r6",
+   "t": [
+    "Google Flowの料金とクレジット（2026年12月12日確認）",
+    "Google Flow prices and credits (checked December 12, 2026)"
+   ],
+   "u": "https://magichour.ai/blog/google-flow",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r7",
+   "t": [
+    "Veoの無料枠（Flowのクレジット）",
+    "Veo's free allowance (Flow credits)"
+   ],
+   "u": "https://freakyjolly.com/is-veo-free/",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r8",
+   "t": [
+    "Geminiの動画の長さとプラン",
+    "Gemini video length and plans"
+   ],
+   "u": "https://aibusinessweekly.net/p/google-gemini-video",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r9",
+   "t": [
+    "Muse Video 2の仕様と価格",
+    "Muse Video 2: specs and price"
+   ],
+   "u": "https://www.fastlane.ai/blog/muse-video-2",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r10",
+   "t": [
+    "Meta、Muse Video 2を広告ツールへ",
+    "Meta to bring Muse Video 2 to its ad tools"
+   ],
+   "u": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/",
+   "kind": "press",
+   "ok": "page"
+  },
+  {
+   "id": "r11",
+   "t": [
+    "Seedanceの秒単価（API。ページは削除されている）",
+    "Seedance price per second (API; page has been removed)"
+   ],
+   "u": "https://indibloghub.com/seedance-pricing",
+   "kind": "article",
+   "ok": "no"
+  },
+  {
+   "id": "r12",
+   "t": [
+    "OpenAI、Soraのアプリ終了を発表",
+    "OpenAI announces the end of the Sora app"
+   ],
+   "u": "https://www.engadget.com/ai/openai-is-shutting-down-its-sora-video-generation-app-211023358.html",
+   "kind": "press",
+   "ok": "page"
+  },
+  {
+   "id": "r13",
+   "t": [
+    "Google Cloud公式 Veo 3.1の頼み方",
+    "Google Cloud official: prompting guide for Veo 3.1"
+   ],
+   "u": "https://cloud.google.com/blog/ja/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r14",
+   "t": [
+    "AIショート動画の受注単価（AI PICKS）",
+    "Freelance rates for AI short videos (AI PICKS)"
+   ],
+   "u": "https://aipicks.jp/mag/ai-short-video-freelance-rates-2026",
+   "kind": "article",
+   "ok": "no"
+  },
+  {
+   "id": "r15",
+   "t": [
+    "AI動画副業の案件別単価（AIと奴隷）",
+    "AI video side-job rates by type (ai-slave.com)"
+   ],
+   "u": "https://ai-slave.com/ai-douga-seisei-fukugyou/",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r16",
+   "t": [
+    "副業サイトの手数料比較（公式ヘルプを2026年9月確認）",
+    "Side-job site fees compared (official help checked September 2026)"
+   ],
+   "u": "https://holytech.jp/column/video-editing-sns-operate-sns-operate-agency-guide-3/",
+   "kind": "article",
+   "ok": "no"
+  },
+  {
+   "id": "r17",
+   "t": [
+    "クラウドワークス公式 AI活用ポリシー",
+    "CrowdWorks official: AI policy"
+   ],
+   "u": "https://crowdworks.jp/static/lp/ai_policy/",
+   "kind": "official",
+   "ok": "no"
+  },
+  {
+   "id": "r18",
+   "t": [
+    "ココナラ公式 AI技術を使用した出品へのスタンス",
+    "Coconala official: stance on listings that use AI"
+   ],
+   "u": "https://coconala-support.zendesk.com/hc/ja/articles/48479864968729-AI%E6%8A%80%E8%A1%93%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%87%BA%E5%93%81%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9",
+   "kind": "official",
+   "ok": "no"
+  },
+  {
+   "id": "r19",
+   "t": [
+    "YouTube公式 チャンネル収益化ポリシー",
+    "YouTube official: channel monetization policies"
+   ],
+   "u": "https://support.google.com/youtube/answer/1311392?hl=ja",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r20",
+   "t": [
+    "YouTube公式 2027年のパートナープログラム変更",
+    "YouTube official: 2027 Partner Program changes"
+   ],
+   "u": "https://blog.youtube/intl/ja-jp/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r21",
+   "t": [
+    "YouTube収益化基準の改定（AV Watch）",
+    "YouTube revises its monetization thresholds (AV Watch)"
+   ],
+   "u": "https://av.watch.impress.co.jp/docs/news/2132212.html",
+   "kind": "press",
+   "ok": "page"
+  },
+  {
+   "id": "r22",
+   "t": [
+    "文化庁 AIと著作権について",
+    "Agency for Cultural Affairs: AI and copyright"
+   ],
+   "u": "https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r23",
+   "t": [
+    "法務省 肖像・声の無断利用の報告書（2026年8月）",
+    "Ministry of Justice: report on unauthorized use of likeness and voice (August 2026)"
+   ],
+   "u": "https://www.moj.go.jp/MINJI/minji05_00778.html",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r24",
+   "t": [
+    "国民生活センター ビジネス講座の相談増加（2026年9月16日）",
+    "National Consumer Affairs Center: complaints about business courses rise (September 16, 2026)"
+   ],
+   "u": "https://www.kokusen.go.jp/news/data/n-20260916_3.html",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r25",
+   "t": [
+    "相談件数と契約額の内訳（Web担当者Forum）",
+    "Breakdown of complaints and contract values (Web Tantousha Forum)"
+   ],
+   "u": "https://webtan.impress.co.jp/n/2026/09/17/53308",
+   "kind": "press",
+   "ok": "no"
+  },
+  {
+   "id": "r26",
+   "t": [
+    "副業所得20万円以下と住民税（freee）",
+    "Side income of 200,000 yen or less and resident tax (freee)"
+   ],
+   "u": "https://www.freee.co.jp/personal-business/guide/articles/8924/",
+   "kind": "article",
+   "ok": "page"
+  },
+  {
+   "id": "r27",
+   "t": [
+    "作例：MV1本を約1000円で作る（AI検証チャンネル）",
+    "Example: 1 music video for about 1000 yen (AI testing channel)"
+   ],
+   "u": "https://www.youtube.com/watch?v=V1kLjBc2p94",
+   "kind": "video",
+   "ok": "no"
+  },
+  {
+   "id": "r28",
+   "t": [
+    "作例：下書きを渡しても約7,000円（AI検証チャンネル）",
+    "Example: about 7,000 yen even with a draft (AI testing channel)"
+   ],
+   "u": "https://www.youtube.com/watch?v=YqVbj3Zg0NU",
+   "kind": "video",
+   "ok": "no"
+  },
+  {
+   "id": "r29",
+   "t": [
+    "作例：コードと生成AIの使い分け（AI検証チャンネル）",
+    "Example: when to use code and when to use generative AI (AI testing channel)"
+   ],
+   "u": "https://www.youtube.com/watch?v=9YpDUEacrlQ",
+   "kind": "video",
+   "ok": "no"
+  },
+  {
+   "id": "r30",
+   "t": [
+    "作例：下書きでやり直しを減らす（AI検証チャンネル）",
+    "Example: fewer redos with a draft (AI testing channel)"
+   ],
+   "u": "https://www.youtube.com/watch?v=HGMynILSjWg",
+   "kind": "video",
+   "ok": "no"
+  },
+  {
+   "id": "r31",
+   "t": [
+    "Runway公式 利用規約（4.4 生成物の商用利用）",
+    "Runway official: Terms of Use (4.4, commercial use of outputs)"
+   ],
+   "u": "https://runwayml.com/terms-of-use",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r32",
+   "t": [
+    "Runway公式 料金",
+    "Runway official: pricing"
+   ],
+   "u": "https://runwayml.com/pricing",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r33",
+   "t": [
+    "Google Flow公式ヘルプ クレジットの数と更新",
+    "Google Flow Help: credits and how they refresh"
+   ],
+   "u": "https://support.google.com/flow/answer/16526234?hl=ja",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r34",
+   "t": [
+    "Google Flow公式ヘルプ モデルごとの長さと機能",
+    "Google Flow Help: models, lengths and features"
+   ],
+   "u": "https://support.google.com/flow/answer/16352836?hl=en",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r35",
+   "t": [
+    "Google Flow公式ヘルプ 始め方・透かし・商用利用",
+    "Google Flow Help: getting started, watermarks, commercial use"
+   ],
+   "u": "https://support.google.com/flow/answer/16353333?hl=en",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r36",
+   "t": [
+    "Google Cloud公式 Veo 3.1の秒単価",
+    "Google Cloud official: Veo 3.1 price per second"
+   ],
+   "u": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r37",
+   "t": [
+    "BytePlus公式 Seedance 2.5の秒単価",
+    "BytePlus official: Seedance 2.5 price per second"
+   ],
+   "u": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r38",
+   "t": [
+    "Meta公式 Muse Video 2の秒単価",
+    "Meta official: Muse Video 2 price per second"
+   ],
+   "u": "https://dev.meta.ai/docs/pricing-rate-limits",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r39",
+   "t": [
+    "Meta公式 Muse Video 2の長さと画質",
+    "Meta official: Muse Video 2 length and resolution"
+   ],
+   "u": "https://dev.meta.ai/docs/muse-video",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r40",
+   "t": [
+    "Meta公式 Muse Video 2の発表（2026年12月16日）",
+    "Meta official: Muse Video 2 announcement (December 16, 2026)"
+   ],
+   "u": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r41",
+   "t": [
+    "Meta公式 開発者向けの利用規約（4.1 生成物の権利）",
+    "Meta official: developer terms of service (4.1, rights to outputs)"
+   ],
+   "u": "https://dev.meta.ai/legal/terms-of-service",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r42",
+   "t": [
+    "Kling AI公式 利用規約（2026年12月18日改定）",
+    "Kling AI official: Terms of Service (revised December 18, 2026)"
+   ],
+   "u": "https://kling.ai/docs/user-policy",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r43",
+   "t": [
+    "Kling AI公式 プランとクレジットの案内（2026年7月28日）",
+    "Kling AI official: plans and credits guide (July 28, 2026)"
+   ],
+   "u": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r44",
+   "t": [
+    "Kling AI公式 Kling 4.0の仕様",
+    "Kling AI official: Kling 4.0 specs"
+   ],
+   "u": "https://kling.ai/quickstart/kling-4-model-user-guide",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r45",
+   "t": [
+    "Dreamina公式 利用規約（米国向け、2026年1月22日）",
+    "Dreamina official: Terms of Service (US, January 22, 2026)"
+   ],
+   "u": "https://dreamina.capcut.com/clause/dreamina-terms-of-service",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r46",
+   "t": [
+    "OpenAI公式 Soraの終了について",
+    "OpenAI official: the Sora discontinuation"
+   ],
+   "u": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r47",
+   "t": [
+    "HeyGen公式 料金",
+    "HeyGen official: pricing"
+   ],
+   "u": "https://www.heygen.com/pricing",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r48",
+   "t": [
+    "HeyGen公式 利用規約",
+    "HeyGen official: terms of service"
+   ],
+   "u": "https://www.heygen.com/terms",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r49",
+   "t": [
+    "Higgsfield公式 料金表（米国向け）",
+    "Higgsfield official: price list (US)"
+   ],
+   "u": "https://higgsfield.ai/pricing.md",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r50",
+   "t": [
+    "Higgsfield公式 利用規約（2026年12月16日改定）",
+    "Higgsfield official: terms of use (revised December 16, 2026)"
+   ],
+   "u": "https://higgsfield.ai/terms-of-use-agreement",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r51",
+   "t": [
+    "Hailuo AI公式 利用規約（2026年8月19日改定）",
+    "Hailuo AI official: terms of service (revised August 19, 2026)"
+   ],
+   "u": "https://hailuoai.video/doc/terms-of-service.html",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r52",
+   "t": [
+    "Pika公式 よくある質問（商用利用・透かし）",
+    "Pika official: FAQ (commercial use, watermark)"
+   ],
+   "u": "https://pika.art/faq",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r53",
+   "t": [
+    "Pika公式 料金",
+    "Pika official: pricing"
+   ],
+   "u": "https://pika.art/pricing",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r54",
+   "t": [
+    "Luma公式 料金",
+    "Luma official: pricing"
+   ],
+   "u": "https://lumalabs.ai/pricing",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r55",
+   "t": [
+    "Luma公式 利用規約（2026年5月14日改定）",
+    "Luma official: terms of service (revised May 14, 2026)"
+   ],
+   "u": "https://lumalabs.ai/legal/tos",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r56",
+   "t": [
+    "クラウドワークス公式 ワーカーのシステム利用料",
+    "CrowdWorks official: system fee for workers"
+   ],
+   "u": "https://crowdworks.jp/pages/guides/employee/fee",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r57",
+   "t": [
+    "クラウドワークス公式 AIポリシーの全文（お知らせブログ）",
+    "CrowdWorks official: full AI policy (news blog)"
+   ],
+   "u": "https://blog.crowdworks.jp/archives/5811/",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r58",
+   "t": [
+    "ココナラ公式 販売手数料の改定（2021年4月）",
+    "Coconala official: change to seller fees (April 2021)"
+   ],
+   "u": "https://coconala.com/news/532",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r59",
+   "t": [
+    "ココナラ公式 出品における生成AIガイドライン（2023年12月）",
+    "Coconala official: generative AI rules for listings (December 2023)"
+   ],
+   "u": "https://coconala.com/news/917",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r60",
+   "t": [
+    "YouTube公式ヘルプ パートナープログラムの利用資格",
+    "YouTube Help: Partner Program eligibility"
+   ],
+   "u": "https://support.google.com/youtube/answer/72851?hl=ja",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r61",
+   "t": [
+    "YouTube公式ヘルプ 生成AIコンテンツの開示",
+    "YouTube Help: disclosing AI-generated content"
+   ],
+   "u": "https://support.google.com/youtube/answer/14328491?hl=ja",
+   "kind": "official",
+   "ok": "page"
+  },
+  {
+   "id": "r62",
+   "t": [
+    "文化庁 AIと著作権に関する考え方について（2024年3月、PDF）",
+    "Agency for Cultural Affairs: General understanding on AI and copyright (March 2024, PDF)"
+   ],
+   "u": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r63",
+   "t": [
+    "法務省 肖像・声の無断利用の報告書の本文（PDF）",
+    "Ministry of Justice: full report on likeness and voice (PDF)"
+   ],
+   "u": "https://www.moj.go.jp/content/001468288.pdf",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r64",
+   "t": [
+    "国民生活センター 報告書の本文（PDF、クーリング・オフの説明）",
+    "National Consumer Affairs Center: full report (PDF, cooling-off)"
+   ],
+   "u": "https://www.kokusen.go.jp/pdf/n-20260916_3.pdf",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r65",
+   "t": [
+    "名古屋市 副収入がある会社員の住民税の申告",
+    "City of Nagoya: resident tax returns for employees with side income"
+   ],
+   "u": "https://www.city.nagoya.jp/kurashi/zeikin/1035069/1012012/1012022/1033974/1012026.html",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r66",
+   "t": [
+    "国税庁 No.1900 給与所得者で確定申告が必要な人",
+    "National Tax Agency No.1900: employees who must file a tax return"
+   ],
+   "u": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm",
+   "kind": "public",
+   "ok": "page"
+  },
+  {
+   "id": "r67",
+   "t": [
+    "消費者庁 ステルスマーケティングの規制",
+    "Consumer Affairs Agency: rules on stealth marketing"
+   ],
+   "u": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+   "kind": "public",
+   "ok": "page"
+  }
+ ]
+}

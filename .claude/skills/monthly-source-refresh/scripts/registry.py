@@ -2,7 +2,7 @@
 
 usage (リポジトリのルートで):
   python3 -I .claude/skills/monthly-source-refresh/scripts/registry.py scan
-      Book-Summary（YouTube・note・Instagram）と TechHub（実務論点マップの11コーパス）の今の中身から、
+      Book-Summary（YouTube・note・Instagram）と TechHub（実務論点マップの各コーパス）の今の中身から、
       ソースごとの件数・最新日付・URL の手がかりを数え直して台帳に書く。人が書いた項目（url・collect・active・memo）は残す。
   python3 -I .claude/skills/monthly-source-refresh/scripts/registry.py due [--today YYYY-MM-DD] [--all]
       今月取り込む対象（active で、前回の実行から cadence_days 以上たったもの）と、取り込む期間（since＝最新日付の翌日）を出す。
@@ -25,7 +25,7 @@ PLATFORM = {"yt": "youtube", "note": "note", "ig": "instagram"}
 
 # TechHub のコーパス → どこから集めたか（NOTE_CORPORA.sub と記事 URL から読み取ったもの。scan 後に人が直してよい）
 TH_PLATFORM = {"sec": "note", "talent": "note", "arch": "note", "future": "note", "follow": "note", "audit": "note",
-               "stabiji": "youtube", "bpr": "youtube", "hayatasu": "youtube", "studymeter": "web", "aina": "web", "gartner": "instagram"}
+               "stabiji": "youtube", "bpr": "youtube", "hayatasu": "youtube", "mirudake": "youtube", "subs": "youtube", "iketomo": "youtube", "keito": "youtube", "studymeter": "web", "aina": "web", "gartner": "instagram"}
 
 
 def die(msg):

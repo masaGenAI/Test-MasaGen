@@ -1,0 +1,276 @@
+{
+ "patterns": [
+  {
+   "g": "make",
+   "use": [
+    "写真を頼む",
+    "Ask for a photo"
+   ],
+   "p": [
+    "【場面】…【カメラ】50mm・f/4で撮った実写【光】窓からの昼光【人物】1人ずつ年齢・髪型・服を変える【入れない物】文字が写る物・握手・光の効果",
+    "[Scene] ... [Camera] Realistic photo shot at 50mm, f/4 [Light] Daylight from a window [People] Vary the people 1 by 1: different age, hairstyle and clothes [Leave out] Anything with visible text, handshakes, light effects"
+   ],
+   "v": "v8hRxiJCnoo"
+  },
+  {
+   "g": "make",
+   "use": [
+    "写り方だけを変える",
+    "Change only how it is shot"
+   ],
+   "p": [
+    "添えた写真の物と場所は変えない。○○のセンサー（またはF値・レンズ）で、写る範囲は同じ。変わった所を教えて",
+    "Do not change the objects or the place in the attached photo. Show it as if shot with a [sensor size] sensor (or at a given f-number or with a given lens), keeping the same framing. Tell me what changed."
+   ],
+   "v": "3s4dN6Etjn4"
+  },
+  {
+   "g": "make",
+   "use": [
+    "カメラの動き",
+    "Camera movement"
+   ],
+   "p": [
+    "（始点）から（終点）へ（動きの名前）して",
+    "[Name of the movement] from [starting point] to [end point]."
+   ],
+   "v": "get1h5cONAI"
+  },
+  {
+   "g": "make",
+   "use": [
+    "効果をかける",
+    "Add an effect"
+   ],
+   "p": [
+    "（対象）に（効果の名前）を（場所・向き）でかけて",
+    "Apply [name of the effect] to [target], at [position and direction]."
+   ],
+   "v": "jzeVZg6waK0"
+  },
+  {
+   "g": "make",
+   "use": [
+    "テロップ",
+    "On-screen text"
+   ],
+   "p": [
+    "「見せる言葉」を（書体）で（置き場所）に（動きの型）で出して",
+    "Show \"[words to display]\" in [typeface], placed at [position], with [type of motion]."
+   ],
+   "v": "ITE-QG6IcvQ"
+  },
+  {
+   "g": "make",
+   "use": [
+    "調べてから作る",
+    "Research, then make"
+   ],
+   "p": [
+    "同種の実例を20件集め、書体・色・配置を数えて表にして。まねずに方向だけを使い、AIらしい表現は外して",
+    "Collect 20 real examples of the same kind, count the typefaces, colors and layouts they use, and put the results in a table. Do not copy them; use them only for direction, and leave out anything that looks AI-made."
+   ],
+   "v": "8zejRAdtf4Q"
+  },
+  {
+   "g": "make",
+   "use": [
+    "案を選んでから作る",
+    "Choose, then make"
+   ],
+   "p": [
+    "はっきり違う4案を1枚の画像で見せて。選んだ1案の見た目だけを今の物に当て、文章と構成は変えないで",
+    "Show me 4 clearly different concepts in 1 image. Then apply only the look of the 1 I choose to what I have now, without changing the text or the structure."
+   ],
+   "v": "lORHB6FXzYI"
+  },
+  {
+   "g": "make",
+   "use": [
+    "自分で確かめさせる",
+    "Have it check itself"
+   ],
+   "p": [
+    "できたら1枚書き出して自分で見て、（合格の基準）を満たすまで直して",
+    "When you are done, export 1 image, look at it yourself, and keep fixing it until it meets [your passing standard]."
+   ],
+   "v": "gRFCVJ0Sdeg"
+  },
+  {
+   "g": "make",
+   "use": [
+    "Excelの集計",
+    "Excel totals"
+   ],
+   "p": [
+    "（まとめ方）の表を新しいシートに作り、合計は数式で。（見たいこと）が分かるグラフを付けて",
+    "Create a table by [how to group the data] on a new sheet, and use formulas for the totals. Add a chart that makes [what I want to see] clear."
+   ],
+   "v": "ci5nZ14opbE"
+  },
+  {
+   "g": "make",
+   "use": [
+    "画像を編集できる形へ",
+    "Make an image editable"
+   ],
+   "p": [
+    "文字は全部テキストボックスに、グラフは数値から直せる形に。開いて元の画像と見比べ、ずれを直して",
+    "Put all text into text boxes, and make the charts editable from their numbers. Open the file, compare it with the original image, and fix anything that is out of place."
+   ],
+   "v": "8XJe6doBZDU"
+  },
+  {
+   "g": "video",
+   "use": [
+    "基本の型",
+    "Basic template"
+   ],
+   "p": [
+    "【撮り方】寄り・引き・目線の高さ、カメラの動き\n【主役】誰・何か（年齢・服・色）\n【動き】1カットに1つだけ\n【場所】いつ・どこ・天気\n【雰囲気】光・色・画の質感\n【音】効果音・環境音・せりふ（「」で囲む）\n【入れない物】文字・ロゴ・余分な人物",
+    "[Shot] Close-up, wide or eye level, plus the camera movement\n[Subject] Who or what (age, clothes, color)\n[Action] Only 1 per shot\n[Place] When, where, weather\n[Mood] Light, color, texture of the image\n[Sound] Sound effects, background sound, dialogue (put it in quotation marks)\n[Leave out] Text, logos, extra people"
+   ]
+  },
+  {
+   "g": "video",
+   "use": [
+    "商品紹介（8秒）",
+    "Product intro (8 sec)"
+   ],
+   "p": [
+    "机の上の高さから、商品へゆっくり近づく。\n主役は添付写真のコーヒー缶。形・色・ラベルは変えない。\n缶の横に、湯気の立つカップが置かれている。\n朝の窓辺、やわらかい自然光、落ち着いた木の机。\n音は、注ぐ音と小鳥の声だけ。\n画面に文字とロゴを足さない。",
+    "From desk height, move slowly toward the product.\nThe subject is the coffee can in the attached photo. Do not change its shape, color or label.\nA steaming cup sits next to the can.\nBy a morning window, soft natural light, a calm wooden desk.\nThe only sounds are pouring and birdsong.\nDo not add any text or logos to the screen."
+   ]
+  },
+  {
+   "g": "video",
+   "use": [
+    "店舗の雰囲気（8秒）",
+    "Shop atmosphere (8 sec)"
+   ],
+   "p": [
+    "入口から店内へ、目線の高さでまっすぐ進む。\n主役は添付写真のカフェの店内。家具の配置は変えない。\n奥で湯気が静かに上がる。人物は入れない。\n夕方、あたたかい照明。\n音は、食器の小さな音と落ち着いた環境音。",
+    "Move straight from the entrance into the shop at eye level.\nThe subject is the cafe interior in the attached photo. Do not change the furniture layout.\nSteam rises quietly in the back. No people.\nEvening, warm lighting.\nThe sounds are the soft clink of dishes and calm background noise."
+   ]
+  },
+  {
+   "g": "video",
+   "use": [
+    "研修の導入（8秒）",
+    "Training opener (8 sec)"
+   ],
+   "p": [
+    "胸から上の構図、カメラは固定。\n主役は30代の会社員（架空の人物、紺のジャケット）。\nパソコンの画面を見て、少し困った顔をする。\n昼のオフィス、自然な明るさ。\nせりふは「このメール、開いていいのかな」。\n画面に文字を出さない。",
+    "Framed from the chest up, with a fixed camera.\nThe subject is an office worker in their 30s (a fictional person in a navy jacket).\nThey look at a computer screen with a slightly worried face.\nA daytime office with natural brightness.\nThe line is \"Is it okay to open this email?\"\nDo not show any text on the screen."
+   ]
+  },
+  {
+   "g": "video",
+   "use": [
+    "画像から動かす",
+    "Animate an image"
+   ],
+   "p": [
+    "添付画像を最初の1コマにする。\n人物・服・背景は変えない。\n動かすのは髪とカーテンだけ。風は左から弱く。\nカメラは動かさない。",
+    "Use the attached image as frame 1, the opening frame.\nDo not change the person, clothes or background.\nMove only the hair and the curtain. The wind is weak and comes from the left.\nDo not move the camera."
+   ]
+  },
+  {
+   "g": "video",
+   "use": [
+    "直しを頼む",
+    "Ask for a fix"
+   ],
+   "p": [
+    "良い点：構図と光はこのまま。\n直す点：2秒目で手の形が崩れる。手を画面の外に出す。\nほかは変えない。",
+    "What works: keep the composition and light as they are.\nWhat to fix: at 2 seconds the hand loses its shape. Move the hand out of the frame.\nDo not change anything else."
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "w": [
+    "ゆっくり近づく（ドリーイン）",
+    "Move in slowly (dolly in)"
+   ],
+   "see": [
+    "主役が少しずつ大きくなる",
+    "The subject gradually gets larger"
+   ],
+   "use": [
+    "商品・表情を見せる",
+    "Showing a product or an expression"
+   ]
+  },
+  {
+   "w": [
+    "横に並んで追う（トラッキング）",
+    "Follow alongside (tracking shot)"
+   ],
+   "see": [
+    "主役と同じ速さで動く",
+    "The camera moves at the same speed as the subject"
+   ],
+   "use": [
+    "歩く人、車",
+    "People walking, cars"
+   ]
+  },
+  {
+   "w": [
+    "回り込む（オービット）",
+    "Circle around (orbit)"
+   ],
+   "see": [
+    "主役の周りを回る",
+    "The camera moves around the subject"
+   ],
+   "use": [
+    "商品の立体感",
+    "Showing a product in three dimensions"
+   ]
+  },
+  {
+   "w": [
+    "見上げる（ローアングル）",
+    "Look up (low angle)"
+   ],
+   "see": [
+    "大きく堂々と見える",
+    "The subject looks large and imposing"
+   ],
+   "use": [
+    "建物、人物",
+    "Buildings, people"
+   ]
+  },
+  {
+   "w": [
+    "背景をぼかす（浅い被写界深度）",
+    "Blur the background (shallow depth of field)"
+   ],
+   "see": [
+    "主役だけがくっきりする",
+    "Only the subject is sharp"
+   ],
+   "use": [
+    "人物、料理",
+    "People, food"
+   ]
+  },
+  {
+   "w": [
+    "固定",
+    "Fixed (static shot)"
+   ],
+   "see": [
+    "カメラが動かない",
+    "The camera does not move"
+   ],
+   "use": [
+    "せりふ、説明",
+    "Dialogue, explanations"
+   ]
+  }
+ ]
+}

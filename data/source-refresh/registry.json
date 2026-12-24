@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "note": "scan で数え直す。url・collect・active・memo・cadence_days・last_run は人が書く（scan で消えない）。",
  "sources": {
   "bs:ig/insiderjp": {
@@ -655,6 +655,24 @@
    "cadence_days": 27,
    "last_run": null
   },
+  "th:iketomo": {
+   "key": "th:iketomo",
+   "hub": "techhub",
+   "platform": "youtube",
+   "corpus": "iketomo",
+   "title": "AIエージェントの使いこなしと費用の設計（いけともch）",
+   "sub": "YouTube「いけともch」通常動画29本",
+   "count": 29,
+   "latest": "2026-12-19",
+   "period": "2026-08-22〜2026-12-19",
+   "sample_url": "https://www.youtube.com/watch?v=CMIESjcIzbI",
+   "url_hint": null,
+   "active": true,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://www.youtube.com/@iketomo-ch",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+  },
   "th:itaudit": {
    "key": "th:itaudit",
    "hub": "techhub",
@@ -673,6 +691,42 @@
    "memo": "2026-12-17に利用者が渡したダイジェスト（全28本、2025-02-02〜2026-10-06）から登録し、月次の対象にした。",
    "cadence_days": 27,
    "last_run": "2026-12-22"
+  },
+  "th:keito": {
+   "key": "th:keito",
+   "hub": "techhub",
+   "platform": "youtube",
+   "corpus": "keito",
+   "title": "AIツールの実演に学ぶ使い分け（KEITO）",
+   "sub": "YouTube「KEITO【AI&WEB ch】」通常動画29本",
+   "count": 29,
+   "latest": "2026-12-23",
+   "period": "2026-10-30〜2026-12-23",
+   "sample_url": "https://www.youtube.com/watch?v=ww97KMyrLSA",
+   "url_hint": null,
+   "active": true,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://www.youtube.com/@keitoaiweb/videos",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
+  },
+  "th:mirudake": {
+   "key": "th:mirudake",
+   "hub": "techhub",
+   "platform": "youtube",
+   "corpus": "mirudake",
+   "title": "AIで作る映像・画像・資料の頼み方と実費（AI検証チャンネル）",
+   "sub": "YouTube「AI検証チャンネル」通常動画14本・ショート40本",
+   "count": 54,
+   "latest": "2026-12-24",
+   "period": "2026-10-30〜2026-12-24",
+   "sample_url": "https://www.youtube.com/watch?v=gRFCVJ0Sdeg",
+   "url_hint": null,
+   "active": true,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://www.youtube.com/@mirudake-ai",
+   "collect": "YouTube：チャンネルの「動画」一覧を新しい順に見て、取り込む期間に公開された動画だけを集める（Claude in Chrome）。字幕は youtube-summary-authoring の手順（make_fetch_list.py → 字幕ファイル → vtt_to_subs.py）。自動取得が止められたら無理に回避せず、そのチャンネルは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
   },
   "th:sec": {
    "key": "th:sec",
@@ -727,6 +781,24 @@
    "active": true,
    "cadence_days": 27,
    "last_run": "2026-12-22"
+  },
+  "th:subs": {
+   "key": "th:subs",
+   "hub": "techhub",
+   "platform": "youtube",
+   "corpus": "subs",
+   "title": "AIツール別の使い方と守り方（登録チャンネル横断）",
+   "sub": "YouTube登録チャンネル18局・40本",
+   "count": 40,
+   "latest": "2026-12-24",
+   "period": "2026-09-26〜2026-12-24",
+   "sample_url": "https://www.youtube.com/watch?v=cRDal9B7CdY",
+   "url_hint": null,
+   "active": true,
+   "cadence_days": 27,
+   "last_run": null,
+   "url": "https://www.youtube.com/feed/channels",
+   "collect": "YouTube の登録チャンネル（本人のログインが要る。利用者がログインした Chrome で一覧を見る）のうち、AIツールの使い方を扱う新着だけを集める。字幕は youtube-summary-authoring の手順。見られないときは持ち越す。使い方の動画を足したら、AIツール活用方法（data/aitools-howto/tools.json の活用例と videos.json）にも足す"
   },
   "th:talent": {
    "key": "th:talent",

@@ -49,6 +49,7 @@ const UI = {
   tab_fs_refresh: ["月次メンテナンス", "Monthly Refresh"],
   tab_fs_collection: ["コレクション", "Collection"],
   tab_aitools: ["AIツール", "AI Tools"],
+  tab_howto: ["AIツール活用方法", "How to Use AI Tools"],
   tab_aiagents: ["AIエージェント", "AI Agents"],
   tab_airelated: ["関連", "Related"],
   tab_aisecurity: ["AIツールの統制", "Controls by AI tool"], // 画面はガバナンス道場の中（#megatech/govdojo/tools）
@@ -476,6 +477,7 @@ const COMP = [
       { tab: "devbasics", d: "core", m: "read", n: ["自分で作って公開するまでの60語", "60 terms for building and publishing an app yourself"] },
       { tab: "dojo", v: "devlang", d: "core", m: "quiz", n: ["開発・言語道場（Git・API・コンテナ・Python・SQL など）", "Dev & languages dojo (Git, APIs, containers, Python, SQL and more)"] },
       { tab: "lexicon", d: "ref", m: "read", n: ["辞書として引く", "Use as a dictionary"] },
+      { tab: "howto", d: "core", m: "use", n: ["AIツールを目的から選び、実演を真似て試す", "Choose an AI tool by purpose and copy a demo"] },
       { tab: "frontier", d: "ref", m: "read", n: ["先端技術の成熟度", "Maturity of frontier technology"] },
       { tab: "aistack", d: "ref", m: "quiz", n: ["AIスタックの9層と横断7軸・責任分界・お金の流れ", "AI stack: 9 layers and 7 axes, responsibility split, money flows"] },
     ] },

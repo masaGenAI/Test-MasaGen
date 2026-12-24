@@ -1661,8 +1661,8 @@ function TabAiQuality() {
 const STORE_KEY = "gafa_hub_v1";
 
 // ---------- TechHub 横断検索（タブ・用語・定量データ・規制・業界・事例・ユースケース・ひな形・企業・問題） ----------
-const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], dev: ["開発の用語", "Dev term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], as: ["エージェントの考え方", "Agent principle"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
-const THS_ORDER = ["tab", "uc", "as", "tpl", "reg", "ind", "lex", "dev", "inc", "fb", "rule", "co", "aidd", "quiz"];
+const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], dev: ["開発の用語", "Dev term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], how: ["AIツールの使い方", "Tool guide"], as: ["エージェントの考え方", "Agent principle"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
+const THS_ORDER = ["tab", "how", "uc", "as", "tpl", "reg", "ind", "lex", "dev", "inc", "fb", "rule", "co", "aidd", "quiz"];
 function thsTabFromHash() {
   try { const m = (window.location.hash || "").replace(/^#\/?/, "").match(/^megatech\/([a-z0-9_]+)(?:[/?]|$)/); return m ? thResolve(m[1]) : null; } catch (e) { return null; }
 }
@@ -1694,6 +1694,7 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     MEGATECH_FACTBOOK.forEach((it) => add("fb", en ? (it.hEn || it.h) : it.h, en ? (it.vEn || it.v) : it.v, [it.h, it.hEn, it.src].filter(Boolean).join(" "), () => setJump({ tab: "factbook", fbq: it.h })));
     COMPANIES.forEach((c) => add("co", c.name, c.org || "", c.prod || "", () => setTab("companies")));
     DEVBASICS.terms.forEach((t) => add("dev", en ? t.en : t.t, (en && t.oneEn) || t.one, [t.t, t.en, t.id, t.one].join(" "), () => setJump({ tab: "devbasics", dbId: t.id })));
+    HOWTO_TOOLS.forEach((x) => add("how", L(x.n), L(x.use), [x.n.join(" "), x.mk, x.use.join(" ")].join(" "), () => setJump({ tab: "howto", tool: x.id })));
     AIDD_LIB.items.forEach((d) => add("aidd", (en && d.titleEn) || d.title, (en && d.pubEn) || d.pub, [d.title, d.titleEn, d.pub, d.pubEn, d.id].filter(Boolean).join(" "), () => setJump({ tab: "aidd", aiddId: d.id })));
     return out;
   }, [lang]);
@@ -1911,6 +1912,7 @@ function GafaHub() {
         {tab === "aidd" && <TabAidd key={resetKey} />}
         {tab === "devbasics" && <TabDevBasics key={resetKey} />}
         {FS_VIEWS[tab] && <TabForesight key={resetKey + tab} view={tab} />}
+        {tab === "howto" && <TabHowto key={resetKey} onTab={setTab} />}
         {tab === "aitools" && <TabAiTools key={resetKey} onTab={setTab} />}
         {tab === "aiagents" && <TabAiAgents key={resetKey} onTab={setTab} />}
         {tab === "airelated" && <TabAiRelated key={resetKey} onTab={setTab} />}
@@ -1962,6 +1964,15 @@ function GafaHub() {
       checkCore: doms(CHECK_CORE_BANK, CHECK_DOMAINS_CORE), checkAx: doms(CHECK_AX_BANK, CHECK_DOMAINS_AX),
       noteIssue: doms(NOTEISSUE_BANK, NOTEISSUE_DOMAINS), slalom: doms(SLALOM_BANK, SLALOM_DOMAINS),
       aistack: doms(AISTACK_BANK, AISTACK_DOMAINS),
+      // Mastery Track の実務の行に出す区分の名前（[日, 英]）。印は並び順で保存されるので、元のデータは末尾に足す
+      sec: {
+        path: SECPATH.stages.map((x) => x.t), agent: AGENTSEC.principles.map((x) => x.t), review: REVDOJO.map((x) => x.t),
+        test: TESTDOJO.map((x) => x.t).concat(TESTTOOLS.map((x) => ["道具：" + x.name, "Tool: " + x.name])),
+        qa: GTX_SEC.concat(GTX_GOV).map((x) => [x.id + " " + x.t[0], x.id + " " + x.t[1]]),
+        works: WORKDOCS.map((x) => x.t).concat(WORKROLES.map((x) => ["口頭試問：" + x.t[0], "Oral exam: " + x.t[1]])),
+        breaks: GOVBREAK.map((x) => [x.m.replace("-", "年").replace(/年0?/, "年") + "月", x.m]),
+      },
+      howto: HOWTO_GROUPS.map((x) => x.t), devbasics: DEVBASICS.stages.map((x) => [x.name, x.nameEn]),
     };
   })();
   return GafaHub;

@@ -25,7 +25,7 @@ const TH_ROOMS = [
   { id: "guard", col: C.gold, n: ["守りを固める", "Set the controls"], q: ["何が起きたら止め、誰が責任を持つか", "What stops the system, and who is accountable?"], tabs: [["govdojo", "itsec", "aisecurity", "aiquality"]] },
   { id: "change", col: C.gold, n: ["業務を変える", "Change the work"], q: ["現場が使い続け、成果が数字に出るか", "Will people keep using it, and will it show in the numbers?"], tabs: [["bpr", "tacit", "xform"]] },
   { id: "drill", col: C.teal, n: ["練習する", "Practise"], q: ["解く、書く、話すの順に負荷を上げる", "Step up from solving to writing to talking"], tabs: [["checkcore", "checkax", "salesdojo"], ["casework", "wdrill", "livedojo"]] },
-  { id: "watch", col: C.fore, n: ["動きを追う", "Follow what's new"], q: ["何が変わり、いま何が使えるか", "What is changing, and what can you use now?"], tabs: [["fs_macro", "fs_market", "fs_client"], ["fs_craft", "fs_library", "fs_refresh", "fs_collection"], ["aitools", "aiagents", "airelated", "frontier"]] },
+  { id: "watch", col: C.fore, n: ["動きを追う", "Follow what's new"], q: ["何が変わり、いま何が使えるか", "What is changing, and what can you use now?"], tabs: [["fs_macro", "fs_market", "fs_client", "frontier"], ["fs_craft", "fs_library", "fs_refresh", "fs_collection"], ["howto", "aitools", "aiagents", "airelated"]] },
   { id: "lookup", col: C.fore, n: ["調べる", "Look it up"], q: ["用語の意味、根拠にする数字、似た事例を引く", "Find what a term means, a number to cite, or a similar case"], tabs: [["lexicon", "factbook"], ["sglobal", "archcase", "postmortem"]] },
   { id: "firm", col: C.fore, n: ["会社を知る", "Know the firms"], q: ["会社ごとに、仕事の進め方と評価がどう違うか", "How do work and evaluation differ from firm to firm?"], tabs: [["companies", "gfirm", "slalom"]] },
 ];
@@ -76,6 +76,7 @@ const TH_TAB = {
   fs_library: { m: ["read"], d: ["層や種類で情報源を探す", "Find sources by layer and kind"] },
   fs_refresh: { m: ["use"], d: ["情報源の確認状況と、毎月の手入れの記録", "The check status of sources and the monthly upkeep record"] },
   fs_collection: { m: ["use"], d: ["自分で集めた保存・動画・メモの置き場所", "Where your own saves, videos and notes live"] },
+  howto: { m: ["use", "read"], d: ["目的からツールを選び、始め方と真似る動画、頼み方の型、動画生成AIの費用まで見る", "Choose a tool by purpose, then see how to start, demos to copy, prompt patterns and what video AI costs"] },
   aitools: { m: ["read"], d: ["主なモデルの版の動きと、生成ツールの現在", "Version history of the main models, and generative tools today"] },
   aiagents: { m: ["read"], d: ["エージェントの種類の地図と、周りの道具", "A map of agent types and the tools around them"] },
   airelated: { m: ["read"], d: ["公開モデルや周辺ツールと、新しい情報の追い方", "Open-weight models, surrounding tools and how to keep up"] },
