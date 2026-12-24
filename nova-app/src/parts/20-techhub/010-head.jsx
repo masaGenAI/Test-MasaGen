@@ -384,6 +384,9 @@ const C = {
   text: "#EDE8F4", muted: "#ADA4C6", dim: "#9187AE", fore: "#8FA2FF", wineInk: "#E57B89"
 };
 
+// 画面の中の切り替え。道場など画面の多い所は、どこでもこの4行の型に並べる（空の行は出さない）
+const MODE_ROW = { learn: ["学ぶ", "Learn"], drill: ["練習する", "Practise"], look: ["引く", "Look up"], use: ["仕事で使う", "Use at work"] };
+
 const GLOBAL_CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap');
 .gh-root{font-family:'IBM Plex Sans JP',system-ui,sans-serif;background:${C.bg};color:${C.text};min-height:100vh;}

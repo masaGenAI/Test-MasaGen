@@ -81,7 +81,8 @@ description: TechHub「セキュリティ・ガバナンス道場」の規制マ
 - `GOVDOJO_BANK` には**末尾に足すだけ**にする（学習履歴が添字で保存されているため、並べ替え・途中への挿入をしない）。
 - 業界別（D8）の問題には業界の印 `ind`（industries.json の key）を付ける。
 - エージェント（D11）の問題には考え方の印 `pr`（P1〜P10）を付け、根拠は `data/agentsec/facts.json` と `principles.json` だけにする。シナリオは `theme: "agent"` を付ける。
-- 新しい画面を足したら、`220-GOVTPL.jsx` の `GOV_MODES`・`modes` と、`219-SECPATH.jsx` の `GOV_NAV_GROUPS`、`GovOverview` の `desc` の4か所にそろえて足す。
+- 新しい画面を足したら、`220-GOVTPL.jsx` の `GOV_MODES`・`modes` と、`219-SECPATH.jsx` の `GOV_NAV_GROUPS`、`GovOverview` の `desc` の4か所にそろえて足す（食い違いは `nova-app/scripts/validate-thnav.mjs` がビルドの前に止める）。
+- 「育成プログラム」（`#megatech/govdojo/program?v=…`。週ごとのロードマップ・ケース演習・プレイブック・審査シミュレータ・資格対策など8画面）は、2026-12-24 に技術道場から移したもの。画面の並びは `219-SECPATH.jsx` の `SG_VIEWS`、部品は `050-SA_INTERVIEW_QA.jsx`。記録の鍵（`sg_*`・`megatech_dojo_done_v1`）は変えない。
 - 足したら Mastery Track の「道場(N問)」を stale_scan で合わせる。
 
 ## 3. 過去の失敗（再発させない）

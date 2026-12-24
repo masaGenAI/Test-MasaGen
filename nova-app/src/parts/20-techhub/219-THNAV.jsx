@@ -46,7 +46,7 @@ const TH_TAB = {
   dojo: { m: ["quiz", "read"], d: ["クイズ、図面、概算、面接まで。構成を口で説明できるまで鍛える", "Quizzes, diagrams, estimates and interviews until you can explain an architecture"] },
   architect: { m: ["read", "quiz"], d: ["AIアーキテクトの役割、設計の手順、考え方と実測ドリル", "The architect's role, design process, mindset and measured-result drills"] },
   devref: { m: ["read"], d: ["作って公開するまでの用語と、AIと一緒に開発する進め方の資料", "Terms on the way to publishing an app, and a library on developing together with AI"] },
-  govdojo: { m: ["read", "quiz", "use"], d: ["学習の順路、エージェントの考え方、判定演習、規制マップ、AIツールの統制、ひな形", "Learning path, agent principles, drills, regulation map, controls by AI tool and templates"] },
+  govdojo: { m: ["read", "quiz", "use"], d: ["学習の順路、エージェントの考え方、判定演習、育成プログラム、規制マップ、ひな形", "Learning path, agent principles, drills, training program, regulation map and templates"] },
   itsec: { m: ["read", "quiz"], d: ["認証・ネットワーク・データ保護・監視など、AIの手前の土台", "The layer beneath AI: identity, networks, data protection, monitoring"] },
   aiquality: { m: ["read"], d: ["AIの出力が「AIっぽい」と見られる原因と、管理のしかた", "Why output reads as AI-made, and how to manage it"] },
   bpr: { m: ["read"], d: ["AIを入れる前に、業務そのものを組み直す手順", "Steps for redesigning the work itself before adding AI"] },
@@ -113,6 +113,9 @@ const TH_CSS = `.thn-bar{display:flex;align-items:center;gap:8px 10px;flex-wrap:
 .thn-t[aria-current]{background:${C.surface2}}.thn-t[aria-current] b{color:${C.gold}}
 .thn-in{display:flex;flex-wrap:wrap;gap:2px 12px;padding:0 10px 7px;margin-top:2px}.thn-in button{background:none;border:0;border-bottom:1px dotted ${C.dim};color:${C.muted};font:inherit;font-size:12px;padding:3px 0;cursor:pointer}.thn-in button:hover{color:${C.text}}.thn-in button[aria-current]{color:${C.gold};border-bottom:1px solid ${C.gold}}.thn-in button:focus-visible,.thn-view button:focus-visible{outline:2px solid ${C.gold};outline-offset:2px}
 .thn-view{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.gov-nav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;margin-bottom:18px;align-items:center}.gov-nav>span{font-size:11.5px;color:${C.dim};font-weight:700}.gov-nav>div{display:flex;flex-wrap:wrap;gap:6px}
+.gov-nav .mode-i{display:inline-flex;align-items:stretch;flex:none}.gov-nav .mode-i .gh-btn{border-radius:0 8px 8px 0;border-left:0}.gov-nav .mode-i .mode-c{background:${C.surface2};border:1px solid ${C.line};border-right:0;border-radius:8px 0 0 8px;color:${C.dim};font-size:14px;line-height:1;padding:0 4px 0 9px;cursor:pointer}.gov-nav .mode-i .mode-c[aria-checked=true]{color:${C.teal}}.gov-nav .mode-i.on .mode-c,.gov-nav .mode-i.on .gh-btn{border-color:${C.gold}}.gov-nav .mode-i .mode-c:focus-visible{outline:2px solid ${C.gold};outline-offset:2px}
+.mode-link{background:none;border:0;border-bottom:1px solid ${C.teal};color:${C.teal};font:inherit;padding:0;cursor:pointer}.mode-link:focus-visible{outline:2px solid ${C.gold};outline-offset:2px}
 .thn-g{border-top:1px solid ${C.line}}.thn-gh{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;color:${C.text};font:inherit;font-size:13.5px;font-weight:700;padding:11px 2px;cursor:pointer;text-align:left}
 .thn-gh i{width:9px;height:9px;border-radius:50%;flex:none}.thn-gh span{color:${C.dim};font-size:12px;font-weight:400}.thn-gh em{margin-left:auto;font-style:normal;color:${C.dim};font-size:12px}
 .thn-gl{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 14px 21px}
@@ -121,7 +124,41 @@ const TH_CSS = `.thn-bar{display:flex;align-items:center;gap:8px 10px;flex-wrap:
 .thn-chev{margin:0;min-height:66px;padding:11px 18px 11px 14px;--p:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%)}
 .thn-base{grid-template-columns:1fr}.thn-drill{grid-template-columns:repeat(3,auto);justify-content:space-between}.thn-drill>span:first-child{grid-column:1/-1}
 .thn-sib{flex-wrap:nowrap;overflow-x:auto;padding:7px 4px 0;scrollbar-width:none}.thn-sib button{padding:9px 0}.thn-panel h3+span{display:block;margin:3px 0 0}
-.thn-how button{padding:7px 13px}.thn-seg button{padding:9px 14px}.thn-gl{padding-left:0}.thn-in button{padding:7px 0}}`;
+.thn-how button{padding:7px 13px}.thn-seg button{padding:9px 14px}.thn-gl{padding-left:0}.thn-in button{padding:7px 0}}
+@media(max-width:620px){.gov-nav>div{flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}.gov-nav .gh-btn{flex:none}}`;
+
+// 画面の中の切り替え（4行の型。行の名前は 010-head.jsx の MODE_ROW）
+// done・onDone を渡すと、画面ごとの「完了」の印を付けられる（技術道場・育成プログラム）
+function ModeNav({ en, groups, cur, onPick, name, aria, done, onDone, navRef }) {
+  return (
+    <nav ref={navRef} className="gov-nav" aria-label={aria}>
+      {groups.map(([g, ks]) => (
+        <React.Fragment key={g[0]}>
+          <span>{en ? g[1] : g[0]}</span>
+          <div>
+            {ks.map((k) => {
+              const b = <button key={k} type="button" className="gh-btn" aria-pressed={cur === k} onClick={() => onPick(k)} style={{ padding: "6px 11px", fontSize: 12.5, ...(cur === k ? { borderColor: C.gold, color: C.gold, fontWeight: 700 } : {}) }}>{name(k)}</button>;
+              return onDone ? <span key={k} className={"mode-i" + (cur === k ? " on" : "")}><button type="button" role="checkbox" className="mode-c" aria-checked={!!done[k]} aria-label={en ? `Mark ${name(k)} done` : `${name(k)}を完了にする`} title={en ? "Toggle done" : "完了にする / 解除"} onClick={() => onDone(k)}>{done[k] ? "☑" : "☐"}</button>{b}</span> : b;
+            })}
+          </div>
+        </React.Fragment>
+      ))}
+    </nav>
+  );
+}
+// 技術道場と育成プログラムの「完了」の印（端末に保存。鍵は以前から同じ）
+function useDojoDone() {
+  const [done, setDone] = useState({});
+  useEffect(() => { (async () => { try { const r = await window.storage.get("megatech_dojo_done_v1"); if (r && r.value) setDone(JSON.parse(r.value)); } catch (e) {} })(); }, []);
+  const toggle = (id) => setDone((prev) => { const next = { ...prev }; if (next[id]) delete next[id]; else next[id] = true; try { window.storage.set("megatech_dojo_done_v1", JSON.stringify(next)); } catch (e) {} return next; });
+  return [done, toggle];
+}
+// 技術道場の画面（名前は辞書の d_<id>）
+const DOJO_ROWS = [
+  [MODE_ROW.learn, ["diagrams", "versus"]],
+  [MODE_ROW.drill, ["mcq", "archquiz", "drills", "mock", "devlang", "cloud"]],
+  [MODE_ROW.look, ["industry"]],
+];
 
 // 図解：部屋を押す／やり方で選ぶ／場面で選ぶ、の3つの入り方。どれも下の一覧からタブへ移る
 function ThMap({ en, lang, tab, pick, recent, narrow, sel, setSel }) {

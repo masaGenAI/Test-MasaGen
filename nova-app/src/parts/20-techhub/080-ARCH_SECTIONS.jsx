@@ -424,6 +424,13 @@ function ItSecDiagrams({ en, onOpen }) {
   );
 }
 
+// ITセキュリティ基盤の画面。並びの型はガバナンス道場・技術道場と同じ
+const ITSEC_ROWS = [
+  [MODE_ROW.learn, ["home", "diagrams", "incidents", "taxonomy"]],
+  [MODE_ROW.drill, ["quiz", "scenario", "exam"]],
+  [MODE_ROW.look, ["glossary", "compare"]],
+  [MODE_ROW.use, ["practice"]],
+];
 function TabItSec() {
   const lang = useLang();
   const en = lang === "en";
@@ -438,11 +445,7 @@ function TabItSec() {
   return (
     <div>
       <SectionTitle jp="ITセキュリティ基盤 — AIの手前にある、広義のセキュリティ・ガバナンス" en="IT Security Foundations — the general security and governance layer beneath AI" />
-      <div style={{ display: "flex", gap: 8, marginBottom: 16, flexWrap: "wrap" }}>
-        {modes.map(([k, label]) => (
-          <button key={k} className="gh-btn" onClick={() => setMode(k)} style={mode === k ? { borderColor: C.gold, color: C.gold, fontWeight: 700 } : {}}>{en ? label[1] : label[0]}</button>
-        ))}
-      </div>
+      <ModeNav en={en} groups={ITSEC_ROWS} cur={mode} onPick={setMode} name={(k) => { const m = modes.find((x) => x[0] === k); return m ? m[1][en ? 1 : 0] : k; }} aria={en ? "Screens in this tab" : "このタブの画面"} />
       {mode === "home" && <ItSecOverview en={en} go={go} />}
       {mode === "diagrams" && <ItSecDiagrams en={en} onOpen={openIncident} />}
       {mode === "incidents" && <GovIncidents en={en} focus={focusInc} kit={ITSEC_INC_KIT} />}

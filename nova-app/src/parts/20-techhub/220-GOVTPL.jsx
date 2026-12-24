@@ -700,7 +700,7 @@ function GovKit({ en, tab0 }) {
 }
 
 // ---------- 共有リンク（#megatech/govdojo/<画面>?キー=値）と提案系タブへの導線 ----------
-const GOV_MODES = ["home", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "tools", "profile", "lowcode", "kit", "fresh", "taxonomy", "exam"];
+const GOV_MODES = ["home", "program", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "tools", "profile", "lowcode", "kit", "fresh", "taxonomy", "exam"];
 function govDeep() {
   try {
     const h = (window.location.hash || "").replace(/^#\/?/, "");
@@ -1572,7 +1572,7 @@ function GovDojo({ onTab } = {}) {
   const navEl = useRef(null);
   const go = (m, o) => { setNav({ m, ...(o || {}), n: Date.now() }); setMode(m); setTimeout(() => { try { const el = navEl.current; window.scrollTo({ top: el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 60) : 0, behavior: "smooth" }); } catch (e) {} }, 30); };
   const navOf = (m) => (nav && nav.m === m ? nav : null);
-  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["tools", ["AIツールの統制", "Controls by AI tool"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]]];
+  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["tools", ["AIツールの統制", "Controls by AI tool"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]], ["program", ["育成プログラム", "Training program"]]];
   const modeName = (k) => { const m = modes.find((x) => x[0] === k); return m ? m[1][en ? 1 : 0] : k; };
   return (
     <div>
@@ -1582,18 +1582,8 @@ function GovDojo({ onTab } = {}) {
             : "対象：AI固有のセキュリティ・ガバナンス（AI利用規程・リスク階層化・SoA と第三者審査・LLM とエージェントの脅威・AIインシデント）。AIが乗る広義のITセキュリティ（EDR・SWG・CASB・ZTNA・SASE・固定IP・SIEM・DLP・ISMS など）は、隣の「ITセキュリティ基盤」タブにまとめています。"}
       </div>
       <style>{SP_CSS}</style>
-      <nav ref={navEl} className="gov-nav" aria-label={en ? "Screens in this dojo" : "道場の画面"}>
-        {GOV_NAV_GROUPS.map(([g, ks]) => (
-          <React.Fragment key={g[0]}>
-            <span>{en ? g[1] : g[0]}</span>
-            <div>
-              {ks.filter((k) => k !== "templates" || (GOVTPL && GOVTPL.list.length)).map((k) => (
-                <button key={k} className="gh-btn" aria-pressed={mode === k} onClick={() => { setNav(null); setMode(k); }} style={{ padding: "6px 11px", fontSize: 12.5, ...(mode === k ? { borderColor: C.gold, color: C.gold, fontWeight: 700 } : {}) }}>{modeName(k)}</button>
-              ))}
-            </div>
-          </React.Fragment>
-        ))}
-      </nav>
+      <ModeNav navRef={navEl} en={en} aria={en ? "Screens in this dojo" : "道場の画面"} cur={mode} onPick={(k) => { setNav(null); setMode(k); }} name={modeName}
+        groups={GOV_NAV_GROUPS.map(([g, ks]) => [g, ks.filter((k) => k !== "templates" || (GOVTPL && GOVTPL.list.length))])} />
       {mode === "home" && <><SecPath en={en} go={go} onTab={onTab} modeName={modeName} /><GovOverview en={en} onMode={(k) => { setNav(null); setMode(k); }} /></>}
       {mode === "agent" && <AgentSec key={(navOf("agent") || {}).n || 0} en={en} p0={navOf("agent") ? navOf("agent").p : null} d0={deep && deep.mode === "agent" ? deep.q.p : null} go={go} onIncident={openIncident} />}
       {mode === "diagrams" && <GovDiagrams en={en} onOpen={openIncident} />}
@@ -1613,6 +1603,7 @@ function GovDojo({ onTab } = {}) {
       {mode === "fresh" && <GovFresh en={en} />}
       {mode === "taxonomy" && <GovTaxonomy en={en} />}
       {mode === "exam" && <GovExam en={en} />}
+      {mode === "program" && <SgProgram en={en} v0={deep && deep.mode === "program" ? deep.q.v : null} />}
     </div>
   );
 }
@@ -1683,6 +1674,8 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     const add = (k, label, sub, extra, act) => out.push({ k, label, sub, act, nl: normalizeSearch(label), hay: normalizeSearch([label, sub, extra].filter(Boolean).join(" ")) });
     TABS.forEach((tb) => add("tab", t(lang, tb.k), "", [t("ja", tb.k), t("en", tb.k), tb.id].join(" "), () => setTab(tb.id)));
     TABS.forEach((tb) => (tb.views || []).forEach((v) => add("tab", t(lang, "tab_" + v), t(lang, tb.k), [t("ja", "tab_" + v), t("en", "tab_" + v), v].join(" "), () => setTab(v))));
+    DOJO_ROWS.forEach(([, ks]) => ks.forEach((k) => add("tab", t(lang, "d_" + k), t(lang, "tab_dojo"), [t("ja", "d_" + k), t("en", "d_" + k)].join(" "), () => setJump({ tab: "dojo", dojoView: k }))));
+    SG_VIEWS.forEach((k) => add("tab", t(lang, "d_" + k), en ? "Governance Dojo · Training program" : "ガバナンス道場・育成プログラム", [t("ja", "d_" + k), t("en", "d_" + k), "育成プログラム Training program"].join(" "), () => goHash("#megatech/govdojo/program?v=" + k)));
     add("tab", en ? "Controls by AI tool" : "AIツールの統制", t(lang, "tab_govdojo"), "AIツールの統制 セキュリティ・ガバナンス Controls by AI tool Security & Governance", () => goHash(TH_MOVED_TO));
     ((typeof GOVUC !== "undefined" && GOVUC && GOVUC.list) || []).forEach((u) => add("uc", L(u.name), L(u.ex), [u.name.join(" "), u.ex.join(" ")].join(" "), () => goHash("#megatech/govdojo/usecase?u=" + u.key)));
     AGENTSEC.principles.forEach((x) => add("as", L(x.t), L(x.one), [x.t.join(" "), x.one.join(" "), x.trap.map((w) => w.join(" ")).join(" "), x.why.map((w) => w.t.join(" ")).join(" ")].join(" "), () => goHash("#megatech/govdojo/agent?p=" + x.id)));

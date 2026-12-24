@@ -94,6 +94,19 @@ for (let i = 0; i < rooms; i++) {
   if ((await b.locator('.thn-dots i').count()) !== (await page.locator('.thn-panel .thn-t').count())) mapNg++;
 }
 console.log(`■ TechHub の図解: ${rooms} 部屋, 点とタブの数が違う部屋 ${mapNg} 件`);
+// 画面の中の切り替え（4行の型）を順に押す：道場2つ・ITセキュリティ基盤・育成プログラム
+const beforeIn = errors.length; const inn = [];
+for (const h of ['dojo', 'itsec', 'govdojo', 'govdojo/program']) {
+  await page.evaluate((x) => { window.location.hash = x; }, '#megatech/' + h); await page.waitForTimeout(700);
+  const nav = page.locator('.gov-nav').last(); const n = await nav.locator('button[aria-pressed]').count(); let bad = 0;
+  for (let i = 0; i < n; i++) {
+    const nv = page.locator('.gov-nav').nth(h === 'govdojo/program' ? 1 : 0); const b = nv.locator('button[aria-pressed]').nth(i);
+    await b.click().catch(() => { bad++; }); await page.waitForTimeout(250);
+    if ((await b.getAttribute('aria-pressed').catch(() => null)) !== 'true' || /このセクションでエラーが発生しました/.test(await text())) bad++;
+  }
+  inn.push(`${h} ${n}画面${bad ? `（NG ${bad}）` : ''}`);
+}
+console.log(`■ TechHub の中の切り替え: ${inn.join('・')}, 新しいエラー ${errors.length - beforeIn} 件`);
 await shot('techhub');
 
 // 4. Book-Summary ハブ：出典ごとの件数と単位

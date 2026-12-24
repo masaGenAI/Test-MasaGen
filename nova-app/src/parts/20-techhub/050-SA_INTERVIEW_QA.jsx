@@ -9395,7 +9395,7 @@ function ReviewSimulatorView() {
 
           {r.refs.length > 0 && (
             <div style={{ marginTop: 14, background: "rgba(13,148,136,0.08)", border: `1px solid ${C.teal}`, borderRadius: 8, padding: "11px 13px" }}>
-              <div style={{ fontSize: 11, fontWeight: 700, color: C.teal, marginBottom: 6 }}>{en ? "Study next (in this dojo)" : "次に学ぶ（この道場内）"}</div>
+              <div style={{ fontSize: 11, fontWeight: 700, color: C.teal, marginBottom: 6 }}>{en ? "Study next (in this program)" : "次に学ぶ（このプログラム内）"}</div>
               {r.refs.map((x, i) => (
                 <div key={i} style={{ fontSize: 12, lineHeight: 1.6, color: C.text, marginBottom: 3 }}>→ {en ? x.en : x.ja}</div>
               ))}
@@ -9721,8 +9721,8 @@ function CurriculumView() {
       <div>
         <div style={{ fontSize: 12, color: C.muted, marginBottom: 12, lineHeight: 1.8 }}>
           {en
-            ? "The full maturity roadmap: L1 Vocabulary → L2 Countermeasures → L3 Design → L4 Response → L5 Integration. Each week is tied to the quizzes, case drills, playbook, and simulator in this dojo. Don't skip levels. Progress is saved on this device."
-            : "育成ロードマップ全体：L1 語彙 → L2 対応策 → L3 設計 → L4 対応 → L5 統合。各週をこの道場のクイズ・ケース演習・プレイブック・シミュレータに紐付けている。段階は飛ばさない。進捗は端末内に保存される。"}
+            ? "The full maturity roadmap: L1 Vocabulary → L2 Countermeasures → L3 Design → L4 Response → L5 Integration. Each week is tied to the Tech Dojo quizzes and to the case drills, playbook, and simulator in this program. Don't skip levels. Progress is saved on this device."
+            : "育成ロードマップ全体：L1 語彙 → L2 対応策 → L3 設計 → L4 対応 → L5 統合。各週を、技術道場のクイズと、このプログラムのケース演習・プレイブック・シミュレータに紐付けている。段階は飛ばさない。進捗は端末内に保存される。"}
         </div>
         <div style={{ marginBottom: 16, fontSize: 11.5, color: C.teal }}>
           {en ? `Overall: ${totalDone}/${CURR_FLAT.length} weeks` : `全体進捗：${totalDone}/${CURR_FLAT.length} 週`}
@@ -10355,8 +10355,8 @@ function CertPrepView() {
       <div>
         <div style={{ fontSize: 12, color: C.muted, marginBottom: 10, lineHeight: 1.8 }}>
           {en
-            ? "Certification track: pick a cert, then study by its exam domains. Each domain has a summary, a content map to this dojo, and its own confirmation quiz. AIGP follows BoK v2.1 (effective 2 Feb 2026, four domains) and ISC2 CC follows the exam outline effective 1 Sep 2026 (five domains), as of Nov 2026. The five ISO/IEC 42001 Foundation sections are a study breakdown; PECB's exam has two competency domains (AIMS fundamental principles and concepts; AIMS), as of Dec 2026. Verify the current blueprint on the official body's site."
-            : "資格対策トラック：資格を選び、その試験ドメイン別に学ぶ。各ドメインに、概要・この道場への学習マップ・確認クイズを用意。AIGPはBoK v2.1（2026年2月2日発効・4ドメイン）、ISC2 CCは2026年9月1日発効のアウトライン（5ドメイン）の構成に合わせている（2026年11月時点）。ISO/IEC 42001 Foundationの5区分は学習用の区分で、PECBの公式の試験は2つのコンピテンシードメイン（AIMSの基本原則と概念／AIMS。2026年12月時点）。最新の試験ブループリントは各認定団体の公式で確認のこと。"}
+            ? "Certification track: pick a cert, then study by its exam domains. Each domain has a summary, a map of what to study here, and its own confirmation quiz. AIGP follows BoK v2.1 (effective 2 Feb 2026, four domains) and ISC2 CC follows the exam outline effective 1 Sep 2026 (five domains), as of Nov 2026. The five ISO/IEC 42001 Foundation sections are a study breakdown; PECB's exam has two competency domains (AIMS fundamental principles and concepts; AIMS), as of Dec 2026. Verify the current blueprint on the official body's site."
+            : "資格対策トラック：資格を選び、その試験ドメイン別に学ぶ。各ドメインに、概要・このプログラムで学ぶものの対応表・確認クイズを用意。AIGPはBoK v2.1（2026年2月2日発効・4ドメイン）、ISC2 CCは2026年9月1日発効のアウトライン（5ドメイン）の構成に合わせている（2026年11月時点）。ISO/IEC 42001 Foundationの5区分は学習用の区分で、PECBの公式の試験は2つのコンピテンシードメイン（AIMSの基本原則と概念／AIMS。2026年12月時点）。最新の試験ブループリントは各認定団体の公式で確認のこと。"}
         </div>
         <CertPicker />
         <div style={{ fontSize: 11.5, color: C.text, marginBottom: 4 }}>{en ? cert.fullEn : cert.fullJa}</div>
@@ -10406,7 +10406,7 @@ function CertPrepView() {
         </div>
 
         <div style={{ background: "rgba(212,175,55,0.08)", border: `1px solid ${C.gold}`, borderRadius: 8, padding: "11px 13px", marginBottom: 16 }}>
-          <div style={{ fontSize: 11.5, fontWeight: 700, color: C.gold, marginBottom: 8 }}>{en ? "Study with (in this dojo)" : "この道場で学ぶ"}</div>
+          <div style={{ fontSize: 11.5, fontWeight: 700, color: C.gold, marginBottom: 8 }}>{en ? "Study with" : "あわせて学ぶもの"}</div>
           <Bullets items={en ? d.mapEn : d.mapJa} mark="→" color={C.gold} />
         </div>
 
@@ -10801,26 +10801,7 @@ function TabDojo() {
   const [drillSteps, setDrillSteps] = useState({});
   const [layouts, setLayouts] = useState({}); // 図面key -> {nodeId: {x,y}}
   const [picked, setPicked] = useState(false); // 図面を選んで表示中か（false=一覧表示）
-  // 各道場タブの「完了」チェック状態（端末内に自動保存）
-  const [tabDone, setTabDone] = useState({});
-  useEffect(() => {
-    (async () => {
-      try {
-        const r = await window.storage.get("megatech_dojo_done_v1");
-        if (r && r.value) setTabDone(JSON.parse(r.value));
-      } catch (e) {}
-    })();
-  }, []);
-  const toggleTabDone = (id, e) => {
-    if (e) e.stopPropagation();
-    setTabDone((prev) => {
-      const next = { ...prev };
-      if (next[id]) delete next[id];
-      else next[id] = true;
-      try { window.storage.set("megatech_dojo_done_v1", JSON.stringify(next)); } catch (_) {}
-      return next;
-    });
-  };
+  const [tabDone, toggleTabDone] = useDojoDone();
   const __opBack = useLocalHistory([[view, setView], [key, setKey], [sel, setSel], [drill, setDrill], [picked, setPicked]]);
   useRegisterBack(__opBack.back, __opBack.canBack);
   const d = DIAGRAMS[key];
@@ -10875,22 +10856,11 @@ function TabDojo() {
   return (
     <div>
       <SectionTitle jp="技術道場 — 構成を「語れる」まで" en="Architecture Dojo" />
-      <div style={{ display: "flex", gap: 8, marginBottom: 16, flexWrap: "wrap" }}>
-        {[["dashboard", "d_dashboard"], ["curriculum", "d_curriculum"], ["cert", "d_cert"], ["exam", "d_exam"], ["mcq", "d_mcq"], ["cases", "d_cases"], ["playbook", "d_playbook"], ["sim", "d_sim"], ["generator", "d_generator"], ["diagrams", "d_diagrams"], ["archquiz", "d_archquiz"], ["industry", "d_industry"], ["versus", "d_versus"], ["drills", "d_drills"], ["mock", "d_mock"], ["devlang", "d_devlang"], ["cloud", "d_cloud"]].map(([v, k]) => (
-          <button key={v} className="gh-btn" onClick={() => { setView(v); if (v === "diagrams") setPicked(false); }}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 6, ...(view === v ? { borderColor: C.wine, color: C.wineInk, fontWeight: 700 } : {}), ...(tabDone[v] ? { borderColor: "#16A34A" } : {}) }}>
-            <span
-              role="checkbox"
-              aria-checked={!!tabDone[v]}
-              tabIndex={0}
-              onClick={(e) => toggleTabDone(v, e)}
-              title={dlang === "en" ? "Toggle done" : "完了にする / 解除"}
-              style={{ cursor: "pointer", fontSize: 14, lineHeight: 1, userSelect: "none", color: tabDone[v] ? "#16A34A" : "#94a3b8" }}>
-              {tabDone[v] ? "☑" : "☐"}
-            </span>
-            <span>{t(dlang, k)}</span>
-          </button>
-        ))}
+      <ModeNav en={dlang === "en"} groups={DOJO_ROWS} cur={view} onPick={(v) => { setView(v); if (v === "diagrams") setPicked(false); }} name={(k) => t(dlang, "d_" + k)} done={tabDone} onDone={toggleTabDone} aria={dlang === "en" ? "Screens in this dojo" : "道場の画面"} />
+      <div style={{ fontSize: 12, color: C.dim, margin: "-8px 0 18px", lineHeight: 1.7 }}>
+        {dlang === "en" ? "Looking for the security and governance roadmap, case drills, playbook or cert prep? They moved to the " : "セキュリティ・ガバナンスのロードマップ、ケース演習、プレイブック、資格対策は、"}
+        <button type="button" className="mode-link" onClick={() => { try { window.location.hash = "#megatech/govdojo/program"; } catch (e) {} }}>{dlang === "en" ? "training program" : "セキュリティ・ガバナンス道場の「育成プログラム」"}</button>
+        {dlang === "en" ? " in the Security & Governance Dojo." : "へ移しました。"}
       </div>
 
       {view === "diagrams" && !picked && (
@@ -11127,22 +11097,6 @@ function TabDojo() {
       {view === "archquiz" && <ArchQuizView key={resetKey} />}
 
       {view === "mcq" && <McqView key={resetKey} />}
-
-      {view === "cases" && <CaseDrillView key={resetKey} />}
-
-      {view === "playbook" && <PlaybookView key={resetKey} />}
-
-      {view === "sim" && <ReviewSimulatorView key={resetKey} />}
-
-      {view === "curriculum" && <CurriculumView key={resetKey} />}
-
-      {view === "dashboard" && <DashboardView key={resetKey} />}
-
-      {view === "cert" && <CertPrepView key={resetKey} />}
-
-      {view === "exam" && <SGExamView key={resetKey} />}
-
-      {view === "generator" && <GeneratorView key={resetKey} />}
     </div>
   );
 }

@@ -10,7 +10,6 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 .sp-bar{height:5px;border-radius:3px;background:${C.surface2};overflow:hidden;margin-top:9px}.sp-bar i{display:block;height:100%;background:${C.teal}}
 .sp-step{display:grid;grid-template-columns:30px minmax(0,1fr) 218px;gap:4px 12px;padding:14px 12px;border-top:1px solid ${C.line};align-items:start}
 .sp-next{background:${C.surface2};border-radius:12px;border-top-color:transparent;padding:17px 12px}.sp-next + .sp-step{border-top-color:transparent}
-.gov-nav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;margin-bottom:18px;align-items:center}.gov-nav>span{font-size:11.5px;color:${C.dim};font-weight:700}.gov-nav>div{display:flex;flex-wrap:wrap;gap:6px}
 .sp-chk{width:26px;height:26px;border-radius:50%;border:2px solid ${C.line};background:transparent;color:${C.bg};font-size:14px;font-weight:800;line-height:1;cursor:pointer;padding:0}
 .sp-chk[aria-checked=true]{background:${C.teal};border-color:${C.teal}}
 .sp-go{display:flex;flex-direction:column;gap:6px;align-items:stretch}
@@ -32,14 +31,14 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 .as-src a{color:${C.muted};overflow-wrap:anywhere}
 .as-tbl{width:100%;border-collapse:collapse;font-size:12px;line-height:1.6}.as-tbl th{text-align:left;color:${C.dim};font-size:11px;padding:6px 10px 6px 0;border-bottom:1px solid ${C.line}}.as-tbl td{vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid ${C.line}}
 @media(max-width:860px){.as-wrap{grid-template-columns:minmax(0,1fr)}.as-list{position:static;flex-direction:row;overflow-x:auto;padding-bottom:4px}.as-tab{flex:none;max-width:210px;border-color:${C.line}}}
-@media(max-width:620px){.gov-nav>div{flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}.gov-nav .gh-btn{flex:none}.sp-stages{grid-template-columns:minmax(0,1fr)}.sp-step{grid-template-columns:30px minmax(0,1fr)}.sp-go{grid-column:2;flex-direction:row;flex-wrap:wrap;margin-top:6px}.as-flow{grid-template-columns:minmax(0,1fr);gap:20px}.as-node:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}.as-dl{grid-template-columns:minmax(0,1fr);gap:2px}.as-dl dd{margin-bottom:8px}}`;
+@media(max-width:620px){.sp-stages{grid-template-columns:minmax(0,1fr)}.sp-step{grid-template-columns:30px minmax(0,1fr)}.sp-go{grid-column:2;flex-direction:row;flex-wrap:wrap;margin-top:6px}.as-flow{grid-template-columns:minmax(0,1fr);gap:20px}.as-node:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}.as-dl{grid-template-columns:minmax(0,1fr);gap:2px}.as-dl dd{margin-bottom:8px}}`;
 
 // 画面の切替を4つの組に分ける。[組の名前, [画面の id]]
 const GOV_NAV_GROUPS = [
-  [["学ぶ", "Learn"], ["home", "agent", "diagrams", "incidents", "taxonomy"]],
-  [["練習する", "Practise"], ["quiz", "scenario", "risk", "exam", "workshop"]],
-  [["引く", "Look up"], ["usecase", "regmap", "industry", "tools", "fresh"]],
-  [["仕事で使う", "Use at work"], ["profile", "templates", "lowcode", "kit"]],
+  [MODE_ROW.learn, ["home", "agent", "diagrams", "incidents", "taxonomy"]],
+  [MODE_ROW.drill, ["quiz", "scenario", "risk", "exam", "program", "workshop"]],
+  [MODE_ROW.look, ["usecase", "regmap", "industry", "tools", "fresh"]],
+  [MODE_ROW.use, ["profile", "templates", "lowcode", "kit"]],
 ];
 const GOV_CERT_NAME = { aigp: "AIGP", iso42001f: "ISO 42001 F", iso42001li: "ISO 42001 LI", ccsk: "CCSK", cism: "CISM", aaism: "AAISM", aair: "AAIR", aaia: "AAIA", cisa: "CISA", sc500: "SC-500" };
 
@@ -369,6 +368,36 @@ function AgentSec({ en, p0, d0, go, onIncident }) {
           </FoldSection>
         </article>
       </div>
+    </div>
+  );
+}
+
+// ============ ガバナンス道場：育成プログラム（週ごとのロードマップと、ケース演習・プレイブック・資格対策など） ============
+// 以前は技術道場に入っていた8画面。部品と記録の鍵（sg_*・megatech_dojo_done_v1）は変えていない。
+const SG_VIEWS = ["curriculum", "cases", "playbook", "sim", "generator", "cert", "exam", "dashboard"];
+function SgProgram({ en, v0 }) {
+  const lang = useLang();
+  const { setJump } = useJump();
+  const [v, setV] = useState(SG_VIEWS.includes(v0) ? v0 : "curriculum");
+  const __opBack = useLocalHistory([[v, setV]]);
+  useRegisterBack(__opBack.back, __opBack.canBack);
+  const [done, toggle] = useDojoDone();
+  return (
+    <div>
+      <div style={{ fontSize: 12.5, color: C.muted, lineHeight: 1.8, marginBottom: 12 }}>
+        {en ? "Work through it week by week, from vocabulary to running governance in an organisation. It stands apart from the Learning path; you do not need to do both at once. The quizzes it refers to are in the "
+          : "用語から始めて、組織に統制を根づかせるところまでを、週ごとに進める。「学習の順路」とは別の進め方で、同時に進めなくてよい。文中の「クイズ」は"}
+        <button type="button" className="mode-link" onClick={() => setJump({ tab: "dojo", dojoView: "mcq" })}>{en ? "Tech Dojo quiz" : "技術道場のクイズ"}</button>{en ? "." : "にある。"}
+      </div>
+      <ModeNav groups={[[["中の画面", "Inside"], SG_VIEWS]]} en={en} cur={v} onPick={setV} name={(k) => t(lang, "d_" + k)} done={done} onDone={toggle} aria={en ? "Screens in the training program" : "育成プログラムの画面"} />
+      {v === "curriculum" && <CurriculumView />}
+      {v === "cases" && <CaseDrillView />}
+      {v === "playbook" && <PlaybookView />}
+      {v === "sim" && <ReviewSimulatorView />}
+      {v === "generator" && <GeneratorView />}
+      {v === "cert" && <CertPrepView />}
+      {v === "exam" && <SGExamView />}
+      {v === "dashboard" && <DashboardView />}
     </div>
   );
 }

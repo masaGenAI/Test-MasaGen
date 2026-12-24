@@ -38,5 +38,16 @@ views.filter((v, i) => views.indexOf(v) !== i || tabs.includes(v)).forEach((v) =
 for (const id of [...tabs, ...views]) if (!new RegExp('^\\s*tab_' + id + ': \\["[^"]+", "[^"]+"\\]', 'm').test(text)) err.push(`名前（tab_${id}）が無い`);
 const fs2 = [...((text.match(/const FS_VIEWS = \{([^}]*)\}/) || [])[1] || '').matchAll(/(\w+):/g)].map((m) => m[1]);
 for (const id of [...tabs.filter((x) => !screens.find((y) => y.id === x).views), ...views]) if (!text.includes(`{tab === "${id}" && `) && !fs2.includes(id)) err.push(`画面を出す行（tab === "${id}"）が無い`);
+// 画面の中の切り替え（4行の型）：並べた画面と、画面を出す行が合っているか。どちらかにしか無い画面は、入口が消えるか空の画面になる
+const rows = (name) => { const m = text.match(new RegExp('^const ' + name + ' = (\\[[\\s\\S]*?\\n\\]);', 'm')); if (!m) throw new Error('見つからない: ' + name); return [...m[1].matchAll(/\[MODE_ROW\.\w+, \[([^\]]*)\]\]/g)].flatMap((x) => x[1].match(/\w+/g) || []); };
+const body = (fn) => { const i = text.search(new RegExp('^function ' + fn + '\\(', 'm')); return text.slice(i, text.indexOf('\n}\n', i)); };
+const shown = (src, v) => [...new Set([...src.matchAll(new RegExp('\\{' + v + ' === "(\\w+)" &&', 'g'))].map((m) => m[1]))];
+const same = (label, ids, out) => { ids.filter((x) => !out.includes(x)).forEach((x) => err.push(`${label}: 切り替えにあるが画面が無い: ${x}`)); out.filter((x) => !ids.includes(x)).forEach((x) => err.push(`${label}: 画面はあるが切り替えに無い: ${x}`)); };
+same('技術道場', rows('DOJO_ROWS'), shown(body('TabDojo'), 'view'));
+same('ITセキュリティ基盤', rows('ITSEC_ROWS'), shown(body('TabItSec'), 'mode'));
+const gov = rows('GOV_NAV_GROUPS');
+same('ガバナンス道場', gov, shown(body('GovDojo'), 'mode'));
+same('ガバナンス道場（番地 GOV_MODES）', gov, (text.match(/^const GOV_MODES = \[([^\]]*)\]/m)[1].match(/\w+/g) || []));
+same('育成プログラム', text.match(/^const SG_VIEWS = \[([^\]]*)\]/m)[1].match(/\w+/g), shown(body('SgProgram'), 'v'));
 if (err.length) { console.error('✗ TechHub の地図とタブが食い違う:\n - ' + err.join('\n - ')); process.exit(1); }
 console.log(`✓ TechHub の地図: ${tabs.length} 画面（中の画面 ${views.length}）・${rooms.length} 部屋、もれと重なりなし`);

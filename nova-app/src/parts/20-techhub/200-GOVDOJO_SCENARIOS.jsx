@@ -117,6 +117,7 @@ function GovOverview({ en, onMode }) {
     scenario: [en ? "Scenarios" : "シナリオ", en ? `${GOVDOJO_SCENARIOS.length} cases decided step by step` : `段を追って判断する${GOVDOJO_SCENARIOS.length}本`],
     risk: [en ? "Risk practice" : "リスク評価実務", en ? "Score a real case and see the risk that remains" : "実案件を採点し、残るリスクを確かめる"],
     exam: [en ? "Mock exam" : "模試", en ? "20 random questions, timed if you like" : "20問をランダムに。時間制限も選べる"],
+    program: [en ? "Training program" : "育成プログラム", en ? "A week-by-week roadmap with case drills, playbook cards, a review simulator and cert prep" : "週ごとのロードマップと、ケース演習・対応策カード・審査シミュレータ・資格対策"],
     workshop: [en ? "Workshop (instructor)" : "講師用ワークショップ", en ? "Project a scenario, discuss against the clock, count hands, reveal the principle" : "シナリオを投影し、時間を決めて討議、挙手を数えて原則を開く"],
     usecase: [en ? "By use case" : "ユースケースから引く", en ? `Rules, incidents and drills for ${(GOVUC && GOVUC.list.length) || 0} common uses` : `よくある使い方${(GOVUC && GOVUC.list.length) || 0}つごとに、規定・事例・演習`],
     regmap: [en ? "Regulation map" : "規制マップ", en ? `${GOVREG_ITEMS.length} laws and guidelines with a timeline` : `国内外の法令・ガイドライン${GOVREG_ITEMS.length}件を年表つきで`],
