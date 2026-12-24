@@ -1,5 +1,5 @@
 // @@nova-part 20-techhub/218-AITOOLS.jsx
-// ============ AIツール・エージェント（4タブ：AIツール／AIエージェント／関連／セキュリティ・ガバナンス）の画面 ============
+// ============ AIツールの地図（AIツール／AIエージェント／関連）と、ガバナンス道場の「AIツールの統制」の画面 ============
 // 中身は AITOOLS（216-AITOOLS_DATA.jsx。data/aitools-map/emit.py が data/aitools-map の調査結果から作る）。
 // ここは図と詳細パネルだけを持つ。事実の文はここに書かない（直すときは data/aitools-map/*.json → emit.py）。
 
@@ -1117,7 +1117,7 @@ function TabAiSecurity({ onTab } = {}) {
   const unv = AITOOLS.unv.find((g) => g.file === "security");
   return (
     <div>
-      <AitHead en={en} ja="セキュリティ・ガバナンス — AIツールを安全に使う" enT="Security & Governance — using AI tools safely"
+      <AitHead en={en} ja="AIツールの統制 — ツールごとの比較と、安全に使う型" enT="Controls by AI tool — comparison and patterns for safe use"
         lead={["ツールごとの統制を表で、事故と規制の流れを時系列で、安全に使う型をカードで見る。押すと詳しく開く。", "Controls per tool as a table, incidents and rules on one timeline, and safe-use patterns as cards. Tap for details."]} />
       <div className="ait-card">
         <AitCardHead en={en} ja="ツールの統制の比較" enT="Controls by tool"

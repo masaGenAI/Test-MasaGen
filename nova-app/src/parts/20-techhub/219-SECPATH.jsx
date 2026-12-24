@@ -38,7 +38,7 @@ const SP_CSS = `.sp-stages{display:grid;grid-template-columns:repeat(3,minmax(0,
 const GOV_NAV_GROUPS = [
   [["学ぶ", "Learn"], ["home", "agent", "diagrams", "incidents", "taxonomy"]],
   [["練習する", "Practise"], ["quiz", "scenario", "risk", "exam", "workshop"]],
-  [["引く", "Look up"], ["usecase", "regmap", "industry", "fresh"]],
+  [["引く", "Look up"], ["usecase", "regmap", "industry", "tools", "fresh"]],
   [["仕事で使う", "Use at work"], ["profile", "templates", "lowcode", "kit"]],
 ];
 const GOV_CERT_NAME = { aigp: "AIGP", iso42001f: "ISO 42001 F", iso42001li: "ISO 42001 LI", ccsk: "CCSK", cism: "CISM", aaism: "AAISM", aair: "AAIR", aaia: "AAIA", cisa: "CISA", sc500: "SC-500" };

@@ -14,8 +14,10 @@ const pick = (name, close) => {
   const j = s.indexOf('\n' + close + ';', i);
   return new Function('C', 'return ' + s.slice(i, j + 2))(new Proxy({}, { get: () => '' }));
 };
-const tabs = pick('TABS', ']').map((x) => x.id);
-const groups = pick('TH_GROUPS', ']').flatMap((g) => g.ids);
+const screens = pick('TABS', ']');
+const tabs = screens.map((x) => x.id);
+const views = screens.flatMap((x) => x.views || []);
+const text = all.join('\n');
 const rooms = pick('TH_ROOMS', ']');
 const info = pick('TH_TAB', '}');
 const err = [];
@@ -24,13 +26,17 @@ const cmp = (label, ids) => {
   ids.filter((t) => !tabs.includes(t)).forEach((t) => err.push(`${label} にあるが TABS に無い: ${t}`));
   ids.filter((t, i) => ids.indexOf(t) !== i).forEach((t) => err.push(`${label} に2回出てくる: ${t}`));
 };
-cmp('TH_GROUPS（一覧）', groups);
-cmp('TH_ROOMS（図解）', rooms.flatMap((r) => r.tabs));
+cmp('TH_ROOMS（部屋）', rooms.flatMap((r) => r.tabs));
 cmp('TH_TAB（説明）', Object.keys(info));
 for (const [k, v] of Object.entries(info)) {
   if (!v.m.length || v.m.some((m) => !['read', 'quiz', 'write', 'talk', 'use'].includes(m))) err.push(`TH_TAB.${k}: やり方（m）が空か、決めた語でない`);
   if (v.d.length !== 2 || v.d.some((x) => !x)) err.push(`TH_TAB.${k}: 説明が日英そろっていない`);
 }
 for (const r of rooms) if (r.seg && r.seg.flatMap((x) => x[1]).join() !== r.tabs.join()) err.push(`TH_ROOMS ${r.id}: seg と tabs が違う`);
+// まとめた画面の中身：重なり、名前の付け忘れ、画面を出す分岐の書き忘れ
+views.filter((v, i) => views.indexOf(v) !== i || tabs.includes(v)).forEach((v) => err.push(`TABS の views が重なっている: ${v}`));
+for (const id of [...tabs, ...views]) if (!new RegExp('^\\s*tab_' + id + ': \\["[^"]+", "[^"]+"\\]', 'm').test(text)) err.push(`名前（tab_${id}）が無い`);
+const fs2 = [...((text.match(/const FS_VIEWS = \{([^}]*)\}/) || [])[1] || '').matchAll(/(\w+):/g)].map((m) => m[1]);
+for (const id of [...tabs.filter((x) => !screens.find((y) => y.id === x).views), ...views]) if (!text.includes(`{tab === "${id}" && `) && !fs2.includes(id)) err.push(`画面を出す行（tab === "${id}"）が無い`);
 if (err.length) { console.error('✗ TechHub の地図とタブが食い違う:\n - ' + err.join('\n - ')); process.exit(1); }
-console.log(`✓ TechHub の地図: ${tabs.length} タブ・${rooms.length} 部屋、もれと重なりなし`);
+console.log(`✓ TechHub の地図: ${tabs.length} 画面（中の画面 ${views.length}）・${rooms.length} 部屋、もれと重なりなし`);

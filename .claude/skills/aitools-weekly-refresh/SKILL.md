@@ -1,11 +1,11 @@
 ---
 name: aitools-weekly-refresh
-description: TechHub「AIツール・エージェント」（タブ：AIツール／AIエージェント／関連／セキュリティ・ガバナンス。データは data/aitools-map/）を毎週1回最新にする手順と道具。LLM の新しい版（何が変わり・何ができるようになり・何が他より優れるか）、エージェント・生成ツール・周辺ツールの新登場と更新、使い方の例（note・YouTube・Instagram など）、セキュリティの事故・規制・ツールの統制を、出典で確かめたものだけ足す。「AIツールを更新して」「今週の新しいモデルを入れて」「AIエージェントのタブを最新に」「週次メンテナンス」や、週次の定期実行では必ずこのスキルを使う。
+description: TechHub「AIツールの地図」（中の画面：AIツール／AIエージェント／関連）と、ガバナンス道場の「AIツールの統制」（データは data/aitools-map/）を毎週1回最新にする手順と道具。LLM の新しい版（何が変わり・何ができるようになり・何が他より優れるか）、エージェント・生成ツール・周辺ツールの新登場と更新、使い方の例（note・YouTube・Instagram など）、セキュリティの事故・規制・ツールの統制を、出典で確かめたものだけ足す。「AIツールを更新して」「今週の新しいモデルを入れて」「AIエージェントのタブを最新に」「週次メンテナンス」や、週次の定期実行では必ずこのスキルを使う。
 ---
 
-# AIツール・エージェントの週次更新
+# AIツールの地図の週次更新
 
-TechHub の4タブ（`#megatech/aitools`・`aiagents`・`airelated`・`aisecurity`）は、`data/aitools-map/` の JSON から
+TechHub の4画面（`#megatech/aitools`・`aiagents`・`airelated`・`#megatech/govdojo/tools`）は、`data/aitools-map/` の JSON から
 `emit.py` が `nova-app/src/parts/20-techhub/216-AITOOLS_DATA.jsx` を作って表示している。
 画面の部品は `218-AITOOLS.jsx`（手書き）。**生成物を手で直さない。**
 
@@ -56,7 +56,7 @@ TechHub の4タブ（`#megatech/aitools`・`aiagents`・`airelated`・`aisecurit
    - `cd nova-app && npm run build && npm run build:public && node scripts/check-dist.mjs`
    - `python3 .claude/skills/nova-consistency-audit/scripts/stale_scan.py`（MISMATCH 0）
    - `NODE_PATH=/opt/node-tools/node_modules node .claude/skills/nova-consistency-audit/scripts/smoke.mjs`（実行時エラー 0）
-   - 4タブを Playwright で開き、足した版・ツールが図と時系列に出て、押すと詳細が出ることを確かめる（1280px と 390px、コンソールエラー 0、横のはみ出しなし。
+   - 4画面を Playwright で開き、足した版・ツールが図と時系列に出て、押すと詳細が出ることを確かめる（1280px と 390px、コンソールエラー 0、横のはみ出しなし。
      期間の切り替え（全期間／2025年〜／直近12か月）で点の数が変わること、セキュリティの表とタイムラインの点を押すと詳細が出ること）。
 
 6. **反映する**：`cd nova-app && npm run nova:sync` → コミット（本文に、足した版・ツール・使い方の例の件数、未確認の件数、確かめたこと）→ 決められたブランチへ push。
@@ -80,7 +80,7 @@ TechHub の4タブ（`#megatech/aitools`・`aiagents`・`airelated`・`aisecurit
 - 週次の `new.json` の `security` を `merge.py apply` で足す（`tool_sec` は id ごとに置き換え、`incidents`・`rules` は d と t が同じものを足さない、`practices` は t が同じものを足さない）。
 - 事故・規制の日付は発生・公表・施行の日。月までしか分からないものは YYYY-MM。全件に `src` と `check`（page|search）。
 - `tool_sec` の id は tools か families の id（知らない id は emit が警告する）。表の印は上の `sec_marks`。
-- 画面：`#megatech/aisecurity`（統制の比較表・事故と規制の時系列・実務の型・確かめきれなかった点）。ツールの詳細パネルと版の詳細にも「セキュリティ・統制」が出る。
+- 画面：`#megatech/govdojo/tools`（統制の比較表・事故と規制の時系列・実務の型・確かめきれなかった点）。ツールの詳細パネルと版の詳細にも「セキュリティ・統制」が出る。
   AIツールのタイムラインの「規制の節目を重ねる」は `rules` を使う。
 
 ## 決まり

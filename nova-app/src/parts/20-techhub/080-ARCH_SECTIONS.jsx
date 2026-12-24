@@ -458,6 +458,9 @@ function TabItSec() {
 }
 
 
+// TechHub の画面。views があるものは、似たタブを1つの画面にまとめたもの（中の切り替えで移る）。
+// 番地（#megatech/<id>）・学習記録・場面別の手順は、まとめる前の id（views の中の名前）をそのまま使う。
+// 「セキュリティ・ガバナンス」（aisecurity）は、セキュリティ・ガバナンス道場の「AIツールの統制」（#megatech/govdojo/tools）へ移した。
 const TABS = [
   { id: "strategy", k: "tab_strategy" },
   { id: "issues", k: "tab_issues" },
@@ -471,7 +474,7 @@ const TABS = [
   { id: "bpr", k: "tab_bpr" },
   { id: "gfirm", k: "tab_gfirm" },
   { id: "slalom", k: "tab_slalom" },
-  { id: "sglobal", k: "tab_sglobal" },
+  { id: "cases", k: "tab_cases", views: ["sglobal", "archcase", "postmortem"] },
   { id: "proposal", k: "tab_proposal" },
   { id: "salesdojo", k: "tab_salesdojo" },
   { id: "casework", k: "tab_casework" },
@@ -480,33 +483,20 @@ const TABS = [
   { id: "industry", k: "tab_industry" },
   { id: "agentshelf", k: "tab_agentshelf" },
   { id: "agi", k: "tab_agi" },
-  { id: "checkcore", k: "tab_checkcore" },
-  { id: "checkax", k: "tab_checkax" },
+  { id: "check", k: "tab_check", views: ["checkcore", "checkax"] },
   { id: "factbook", k: "tab_factbook" },
   { id: "dojo", k: "tab_dojo" },
   { id: "architect", k: "tab_architect" },
-  { id: "archcase", k: "tab_archcase" },
   { id: "frontier", k: "tab_frontier" },
   { id: "govdojo", k: "tab_govdojo" },
   { id: "itsec", k: "tab_itsec" },
-  { id: "postmortem", k: "tab_postmortem" },
   { id: "aiquality", k: "tab_aiquality" },
   { id: "companies", k: "tab_companies" },
   { id: "lexicon", k: "tab_lexicon" },
   { id: "noteissues", k: "tab_noteissues" },
-  { id: "fs_macro", k: "tab_fs_macro" },
-  { id: "fs_market", k: "tab_fs_market" },
-  { id: "fs_client", k: "tab_fs_client" },
-  { id: "fs_craft", k: "tab_fs_craft" },
-  { id: "fs_library", k: "tab_fs_library" },
-  { id: "fs_refresh", k: "tab_fs_refresh" },
-  { id: "fs_collection", k: "tab_fs_collection" },
-  { id: "aidd", k: "tab_aidd" },
-  { id: "devbasics", k: "tab_devbasics" },
-  { id: "aitools", k: "tab_aitools" },
-  { id: "aiagents", k: "tab_aiagents" },
-  { id: "airelated", k: "tab_airelated" },
-  { id: "aisecurity", k: "tab_aisecurity" }
+  { id: "foresight", k: "tab_foresight", views: ["fs_macro", "fs_market", "fs_client", "fs_craft", "fs_library", "fs_refresh", "fs_collection"] },
+  { id: "devref", k: "tab_devref", views: ["devbasics", "aidd"] },
+  { id: "aimap", k: "tab_aimap", views: ["aitools", "aiagents", "airelated"] }
 ];
 // ============ AIアーキテクト道場（役割/スキル/設計/学習/ユースケース/演習/思考/業界別） ============
 const ARCH_SECTIONS = [

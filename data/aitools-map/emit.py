@@ -1,4 +1,4 @@
-"""data/aitools-map の調査結果から TechHub「AIツール・エージェント」4タブのデータ部品を作る。
+"""data/aitools-map の調査結果から TechHub「AIツールの地図」とガバナンス道場「AIツールの統制」のデータ部品を作る。
 
 usage:
   python3 data/aitools-map/emit.py            検査して nova-app/src/parts/20-techhub/216-AITOOLS_DATA.jsx を書く

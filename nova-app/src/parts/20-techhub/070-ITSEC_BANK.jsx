@@ -3617,8 +3617,8 @@ function TabBpr() {
             : "AIの価値は買えるツールではなく、業務への組み込みと定着で差がつく。BPRコンサルの現場知を、1業務を半年で改善しきる道筋、消せる仕事の仕分け、システム化の判定、導入の谷、KPIの付け替え、外注前の関門として図解します。"}
       </div>
       <div style={{ fontSize: 11, color: C.dim, lineHeight: 1.8, background: C.surface2, border: `1px solid ${C.line}`, borderRadius: 8, padding: "10px 12px", marginBottom: 10 }}>
-        {en ? "Source: a digest of all 53 regular videos (13 Jul – 13 Oct 2026) from the YouTube channel 泥臭コンサルの非常識なDX学 [Mudness Partners], taken from the full auto-generated captions. Nearly every figure is the speaker's own field experience or estimate (evidence strength C) and was not independently verified — check in your own setting before reusing a number. Every #number links to the video; the full list is under Dojo & Research › Practice Issue Map."
-            : "出所：YouTube「泥臭コンサルの非常識なDX学【Mudness Partners】」の通常動画53本（2026-07-13〜10-13）を自動字幕の全文から要約したダイジェスト。数値のほとんどは話者の支援現場の経験・試算（エビデンス強度C）で、独自検証はしていません。持ち出す前に自社で再現を確かめてください。#番号から各動画へ飛べます。全動画の一覧は 道場・リサーチ › 実務論点マップ にあります。"}
+        {en ? "Source: a digest of all 53 regular videos (13 Jul – 13 Oct 2026) from the YouTube channel 泥臭コンサルの非常識なDX学 [Mudness Partners], taken from the full auto-generated captions. Nearly every figure is the speaker's own field experience or estimate (evidence strength C) and was not independently verified — check in your own setting before reusing a number. Every #number links to the video; the full list is in the Practice Issue Map (TechHub › Frame the issue)."
+            : "出所：YouTube「泥臭コンサルの非常識なDX学【Mudness Partners】」の通常動画53本（2026-07-13〜10-13）を自動字幕の全文から要約したダイジェスト。数値のほとんどは話者の支援現場の経験・試算（エビデンス強度C）で、独自検証はしていません。持ち出す前に自社で再現を確かめてください。#番号から各動画へ飛べます。全動画の一覧は「実務論点マップ」（論点を立てる）にあります。"}
       </div>
       <FoldSection title={en ? "I. ROADMAP — one process, end to end, in six months" : "I. 改善ロードマップ — 1業務を半年でやり切る"} color={C.gold}>
         <BprRoadmap en={en} />
@@ -3660,10 +3660,10 @@ const ITSEC_LAYERS = [
 ];
 const ITSEC_SPLIT = [
   { t: ["AI固有のセキュリティ・ガバナンス", "AI-specific security & governance"], col: C.gold,
-    where: ["道場・リサーチ › セキュリティ・ガバナンス道場（AI利用規程・リスク階層化・SoA と第三者審査・LLM脅威と統制・インシデント対応・業種横断）／実務論点マップの「AIセキュリティ」", "Dojo & Research › Security & Governance Dojo; the AI-security corpus in the Practice Issue Map"],
+    where: ["セキュリティ・ガバナンス道場（AI利用規程・リスク階層化・SoA と第三者審査・LLM脅威と統制・インシデント対応・業種横断）／実務論点マップの「AIセキュリティ」", "Security & Governance Dojo; the AI-security corpus in the Practice Issue Map"],
     eg: ["プロンプトインジェクション、学習データ・出力の権利、モデルのリスク区分（EU AI Act 等）、AI利用ガイドライン", "Prompt injection, training-data and output rights, model risk tiers (EU AI Act), AI use policies"] },
   { t: ["広義のITセキュリティ・ガバナンス（このタブ）", "General IT security & governance (this tab)"], col: C.teal,
-    where: ["道場・リサーチ › ITセキュリティ基盤", "Dojo & Research › IT Security Foundations"],
+    where: ["ITセキュリティ基盤", "IT Security Foundations"],
     eg: ["EDR・SWG・CASB・ZTNA・SASE・固定IP・SIEM・DLP・ISMS など、AIの有無に関係なく企業ITを守る仕組み", "EDR, SWG, CASB, ZTNA, SASE, static IPs, SIEM, DLP, ISMS — controls that protect enterprise IT with or without AI"] },
 ];
 

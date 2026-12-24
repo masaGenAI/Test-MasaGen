@@ -169,7 +169,7 @@
     {
       "prefix": "data/aitools-map/",
       "hub": "megatech",
-      "what": "AIツール・エージェント タブのデータ（emit.py で部品を生成）"
+      "what": "AIツールの地図（とガバナンス道場の「AIツールの統制」）のデータ（emit.py で部品を生成）"
     },
     {
       "prefix": "data/source-refresh/",

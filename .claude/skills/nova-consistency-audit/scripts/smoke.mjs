@@ -64,19 +64,26 @@ const { syncNova } = await import(path.join(ROOT, 'nova-app/scripts/nova-src.mjs
 syncNova({ quiet: true });
 const src = fs.readFileSync(path.join(ROOT, 'nova-app/src/ProjectNova.jsx'), 'utf8');
 const mt = src.slice(src.indexOf('const MegaTechHubModule'), src.indexOf('\n// ================= ', src.indexOf('const MegaTechHubModule')));
-const tabs = [...mt.matchAll(/\{ id: "([a-z0-9_]+)", k: "(tab_[a-z0-9_]+)" \}/g)].map((m) => ({ id: m[1], k: m[2] }));
+const tabs = [...mt.matchAll(/\{ id: "([a-z0-9_]+)", k: "(tab_[a-z0-9_]+)"(?:, views: \[([^\]]*)\])? \}/g)].map((m) => ({ id: m[1], k: m[2], views: (m[3] || '').match(/\w+/g) || [] }));
 const label = (k) => { const m = mt.match(new RegExp(k + ': \\["([^"]+)"')); return m ? m[1] : k; };
 await page.goto(DIST); await page.waitForTimeout(2500);
 await hubLink('TechHub').click(); await page.waitForTimeout(1500);
 const before = errors.length;
 const missing = [];
 // 図解と一覧にもれが無いことは validate-thnav.mjs がビルドの前に見る。ここでは各タブを開き、帯のタブ名が変わるかとエラーを見る
-for (const { id, k } of tabs) {
+for (const { id, k, views } of tabs) {
   await page.evaluate((h) => { window.location.hash = h; }, '#megatech/' + id); await page.waitForTimeout(350);
   const shown = await page.locator('.thn-bar').innerText().catch(() => '');
   if (!shown.split('\n').includes(label(k))) missing.push(label(k));
+  // まとめた画面：中の画面を番地で開き、切り替えの印が付くかを見る
+  for (const v of views) {
+    await page.evaluate((h) => { window.location.hash = h; }, '#megatech/' + v); await page.waitForTimeout(350);
+    const on = await page.locator('.thn-view [aria-pressed=true]').innerText().catch(() => '');
+    if (on !== label('tab_' + v)) missing.push(label('tab_' + v));
+  }
 }
-console.log(`■ TechHub タブ巡回: ${tabs.length - missing.length}/${tabs.length} 件, 新しいエラー ${errors.length - before} 件` + (missing.length ? `, 開けないタブ: ${missing.join('・')}` : ''));
+const inner = tabs.reduce((a, x) => a + x.views.length, 0);
+console.log(`■ TechHub タブ巡回: ${tabs.length} 画面＋中の画面 ${inner}, 開けない ${missing.length} 件, 新しいエラー ${errors.length - before} 件` + (missing.length ? `, 開けないタブ: ${missing.join('・')}` : ''));
 // 図解：部屋を順に押し、中のタブの数が点の数と合うか
 await page.evaluate(() => { window.location.hash = '#megatech/itsec'; }); await page.waitForTimeout(500);
 await page.locator('[aria-controls=techhub-tabs]').click(); await page.waitForTimeout(300);

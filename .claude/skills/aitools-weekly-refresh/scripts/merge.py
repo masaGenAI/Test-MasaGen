@@ -1,4 +1,4 @@
-"""AIツール・エージェント（data/aitools-map/）に、週次の調査結果を検査して足す。
+"""AIツールの地図（data/aitools-map/）に、週次の調査結果を検査して足す。
 
 usage（リポジトリのルートで）:
   python3 -I .claude/skills/aitools-weekly-refresh/scripts/merge.py check <new.json> --today YYYY-MM-DD

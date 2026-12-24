@@ -700,7 +700,7 @@ function GovKit({ en, tab0 }) {
 }
 
 // ---------- 共有リンク（#megatech/govdojo/<画面>?キー=値）と提案系タブへの導線 ----------
-const GOV_MODES = ["home", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "profile", "usecase", "templates", "workshop", "lowcode", "kit", "fresh", "taxonomy", "exam"];
+const GOV_MODES = ["home", "agent", "usecase", "templates", "workshop", "diagrams", "incidents", "quiz", "scenario", "risk", "regmap", "industry", "tools", "profile", "lowcode", "kit", "fresh", "taxonomy", "exam"];
 function govDeep() {
   try {
     const h = (window.location.hash || "").replace(/^#\/?/, "");
@@ -727,7 +727,7 @@ function GovShare({ en, url, note }) {
     </span>
   );
 }
-const GOV_SALES_TABS = [["proposal", ["提案の型", "Proposal Kit"]], ["industry", ["業界別（AX実務）", "Industries (AX practice)"]], ["salesdojo", ["商談ドリル", "Sales Dojo"]], ["casework", ["ケース演習", "Case Work"]], ["livedojo", ["模擬商談LIVE", "Live Deal Dojo"]]];
+const GOV_SALES_TABS = [["proposal", ["提案の型", "Proposal Kit"]], ["industry", ["業界別", "Industries"]], ["salesdojo", ["商談ドリル", "Sales Dojo"]], ["casework", ["ケース演習", "Case Work"]], ["livedojo", ["模擬商談LIVE", "Live Deal Dojo"]]];
 function GovToSales({ en, onTab }) {
   if (!onTab) return null;
   return (
@@ -1572,7 +1572,7 @@ function GovDojo({ onTab } = {}) {
   const navEl = useRef(null);
   const go = (m, o) => { setNav({ m, ...(o || {}), n: Date.now() }); setMode(m); setTimeout(() => { try { const el = navEl.current; window.scrollTo({ top: el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 60) : 0, behavior: "smooth" }); } catch (e) {} }, 30); };
   const navOf = (m) => (nav && nav.m === m ? nav : null);
-  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]]];
+  const modes = [["home", ["学習の順路", "Learning path"]], ["agent", ["エージェント・セキュリティ", "Agent security"]], ["tools", ["AIツールの統制", "Controls by AI tool"]], ["usecase", ["ユースケースから引く", "By use case"]], ["diagrams", ["図解", "Diagrams"]], ["incidents", ["インシデント事例", "Incidents"]], ["quiz", ["判定演習", "Drills"]], ["scenario", ["シナリオ", "Scenarios"]], ["workshop", ["講師用ワークショップ", "Workshop (instructor)"]], ["risk", ["リスク評価実務", "Risk practice"]], ["regmap", ["規制マップ", "Regulation map"]], ["industry", ["業界別チェック", "Industry checks"]], ["profile", ["自社チェック表", "My checklist"]], ["templates", ["ひな形", "Templates"]], ["lowcode", ["ローコード統制", "Low-code governance"]], ["kit", ["実務キット", "Practice kits"]], ["fresh", ["鮮度・要再確認", "Freshness & re-check"]], ["taxonomy", ["論点体系", "Issue taxonomy"]], ["exam", ["模試", "Mock exam"]]];
   const modeName = (k) => { const m = modes.find((x) => x[0] === k); return m ? m[1][en ? 1 : 0] : k; };
   return (
     <div>
@@ -1609,6 +1609,7 @@ function GovDojo({ onTab } = {}) {
       {mode === "templates" && <GovTemplates en={en} onTab={onTab} deep={navOf("templates") ? { t: navOf("templates").t } : deep && deep.mode === "templates" ? deep.q : null} />}
       {mode === "lowcode" && <GovLowCode en={en} />}
       {mode === "kit" && <GovKit en={en} tab0={navOf("kit") ? navOf("kit").tab : null} />}
+      {mode === "tools" && <TabAiSecurity onTab={onTab} />}
       {mode === "fresh" && <GovFresh en={en} />}
       {mode === "taxonomy" && <GovTaxonomy en={en} />}
       {mode === "exam" && <GovExam en={en} />}
@@ -1667,7 +1668,7 @@ const STORE_KEY = "gafa_hub_v1";
 const THS_KIND = { tab: ["タブ", "Tab"], lex: ["用語", "Term"], dev: ["開発の用語", "Dev term"], fb: ["定量データ", "Figure"], reg: ["規制・指針", "Regulation"], ind: ["業界", "Industry"], rule: ["業界の規定", "Industry rule"], inc: ["事例", "Incident"], uc: ["ユースケース", "Use case"], as: ["エージェントの考え方", "Agent principle"], tpl: ["ひな形", "Template"], co: ["企業", "Company"], aidd: ["AI駆動開発の資料", "AI-dev document"], quiz: ["問題", "Questions"] };
 const THS_ORDER = ["tab", "uc", "as", "tpl", "reg", "ind", "lex", "dev", "inc", "fb", "rule", "co", "aidd", "quiz"];
 function thsTabFromHash() {
-  try { const m = (window.location.hash || "").replace(/^#\/?/, "").match(/^megatech\/([a-z0-9_]+)(?:[/?]|$)/); return m && TABS.some((x) => x.id === m[1]) ? m[1] : null; } catch (e) { return null; }
+  try { const m = (window.location.hash || "").replace(/^#\/?/, "").match(/^megatech\/([a-z0-9_]+)(?:[/?]|$)/); return m ? thResolve(m[1]) : null; } catch (e) { return null; }
 }
 function TechHubSearch({ lang, setTab, setJump, narrow }) {
   const en = lang === "en";
@@ -1681,6 +1682,8 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
     const out = [];
     const add = (k, label, sub, extra, act) => out.push({ k, label, sub, act, nl: normalizeSearch(label), hay: normalizeSearch([label, sub, extra].filter(Boolean).join(" ")) });
     TABS.forEach((tb) => add("tab", t(lang, tb.k), "", [t("ja", tb.k), t("en", tb.k), tb.id].join(" "), () => setTab(tb.id)));
+    TABS.forEach((tb) => (tb.views || []).forEach((v) => add("tab", t(lang, "tab_" + v), t(lang, tb.k), [t("ja", "tab_" + v), t("en", "tab_" + v), v].join(" "), () => setTab(v))));
+    add("tab", en ? "Controls by AI tool" : "AIツールの統制", t(lang, "tab_govdojo"), "AIツールの統制 セキュリティ・ガバナンス Controls by AI tool Security & Governance", () => goHash(TH_MOVED_TO));
     ((typeof GOVUC !== "undefined" && GOVUC && GOVUC.list) || []).forEach((u) => add("uc", L(u.name), L(u.ex), [u.name.join(" "), u.ex.join(" ")].join(" "), () => goHash("#megatech/govdojo/usecase?u=" + u.key)));
     AGENTSEC.principles.forEach((x) => add("as", L(x.t), L(x.one), [x.t.join(" "), x.one.join(" "), x.trap.map((w) => w.join(" ")).join(" "), x.why.map((w) => w.t.join(" ")).join(" ")].join(" "), () => goHash("#megatech/govdojo/agent?p=" + x.id)));
     ((typeof GOVTPL !== "undefined" && GOVTPL && GOVTPL.list) || []).forEach((x) => add("tpl", L(x.name), L(x.purpose), x.name.join(" "), () => goHash("#megatech/govdojo/templates?t=" + x.id)));
@@ -1743,11 +1746,12 @@ function TechHubSearch({ lang, setTab, setJump, narrow }) {
 }
 
 function GafaHub() {
-  const [tab, _setTab] = useState(() => (govDeep() ? "govdojo" : thsTabFromHash() || "strategy"));
+  const [tab, _setTab] = useState(() => (thOldHash() || govDeep() ? "govdojo" : thsTabFromHash() || "strategy"));
   const [resetKey, setResetKey] = useState(0); // 「↑トップへ」で現在タブを再マウント→初期化（道場以外）
   // 開いている画面に道場の共有リンクを貼ったとき：道場のタブへ移り、道場を開き直してリンクの位置を読む
   useEffect(() => {
     const f = () => {
+      thOldHash();
       if (govDeep() && govDeep().mode) { _setTab("govdojo"); setResetKey((n) => n + 1); return; }
       const id = thsTabFromHash(); if (id) _setTab((cur) => (cur === id ? cur : id));
     };
@@ -1760,7 +1764,12 @@ function GafaHub() {
   }, [tab]);
   // 1つ前の画面に戻る（閲覧履歴。setTab 経由のタブ遷移を自動記録）
   const [tabHist, setTabHist] = useState([]);
-  const setTab = (k) => { if (k !== tab) setTabHist((h) => [...h, tab]); _setTab(k); };
+  const setTab = (k0) => {
+    if (k0 === TH_MOVED) { setTabHist((h) => [...h, tab]); try { window.location.hash = TH_MOVED_TO; } catch (e) {} return; }
+    const k = thResolve(k0) || k0;
+    if (k !== tab) setTabHist((h) => [...h, tab]);
+    _setTab(k);
+  };
   // 子(道場/企業→さらに深いクイズ/CloudDojo等)の操作履歴を優先し、無ければタブ履歴を戻る
   const hubBack = useHubBack();
   const goBackTab = () => {
@@ -1908,7 +1917,6 @@ function GafaHub() {
         {tab === "aitools" && <TabAiTools key={resetKey} onTab={setTab} />}
         {tab === "aiagents" && <TabAiAgents key={resetKey} onTab={setTab} />}
         {tab === "airelated" && <TabAiRelated key={resetKey} onTab={setTab} />}
-        {tab === "aisecurity" && <TabAiSecurity key={resetKey} onTab={setTab} />}
         </FoldScope>
         </HubBackCtx.Provider>
       </div>
@@ -1926,6 +1934,8 @@ function GafaHub() {
     const out = [];
     const add = (label, sub, hash, extra) => out.push({ label, sub, hash, extra });
     TABS.forEach((tb) => add(t(lang, tb.k), en ? "TechHub tab" : "TechHub のタブ", "megatech/" + tb.id, [t("ja", tb.k), t("en", tb.k)].join(" ")));
+    TABS.forEach((tb) => (tb.views || []).forEach((v) => add(t(lang, "tab_" + v), "TechHub › " + t(lang, tb.k), "megatech/" + v, [t("ja", "tab_" + v), t("en", "tab_" + v)].join(" "))));
+    add(en ? "Controls by AI tool" : "AIツールの統制", en ? "Governance Dojo" : "ガバナンス道場", "megatech/govdojo/tools", "AIツールの統制 Controls by AI tool");
     ((typeof GOVUC !== "undefined" && GOVUC && GOVUC.list) || []).forEach((u) => add(L(u.name), en ? "Governance Dojo · use case" : "ガバナンス道場・使い方から引く", "megatech/govdojo/usecase?u=" + u.key, u.name.join(" ")));
     ((typeof GOVTPL !== "undefined" && GOVTPL && GOVTPL.list) || []).forEach((x) => add(L(x.name), en ? "Governance Dojo · template" : "ガバナンス道場・ひな形", "megatech/govdojo/templates?t=" + x.id, x.name.join(" ")));
     GOVREG_ITEMS.forEach((x) => add(L(x.short || x.name), en ? "Governance Dojo · regulation" : "ガバナンス道場・規制", "megatech/govdojo/regmap?id=" + x.id, [x.name.join(" "), (x.short || []).join(" ")].join(" ")));

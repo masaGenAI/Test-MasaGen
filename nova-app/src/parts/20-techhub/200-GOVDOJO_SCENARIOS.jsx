@@ -109,6 +109,7 @@ function GovOverview({ en, onMode }) {
   // 画面ごとの一言（組に分けた一覧に出す）
   const desc = {
     agent: [en ? "Agent security" : "エージェント・セキュリティ", en ? `${AGENTSEC.principles.length} principles for the age of agents, with figures, decisions and evidence` : `エージェント時代の${AGENTSEC.principles.length}の考え方を、図・決めること・根拠つきで`],
+    tools: [en ? "Controls by AI tool" : "AIツールの統制", en ? "What each AI tool lets you control, incidents and rules on one timeline, and patterns for safe use" : "ツールごとに何を統制できるか、事故と規制の流れ、安全に使う型"],
     diagrams: [en ? "Diagrams" : "図解", en ? "Lethal trifecta, agent boundaries, response steps and reporting clocks, three control layers" : "致死的三要素・エージェントの境界・対応の流れと報告期限・統制の三層"],
     incidents: [en ? "Incidents" : "インシデント事例", en ? `${GOVDOJO_INCIDENTS.length} real cases, 2024–2026, each broken into how it worked and what would counter it` : `2024〜2026年の実例${GOVDOJO_INCIDENTS.length}件を、仕組み・要因・対策に分解`],
     taxonomy: [en ? "Issue taxonomy" : "論点体系", en ? "Questions to ask, in security and governance, and how the two connect" : "セキュリティとガバナンスの検討すべき問いと、両者の対応"],
