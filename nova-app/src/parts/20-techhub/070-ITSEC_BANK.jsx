@@ -2391,12 +2391,17 @@ function CheckEngine({ bank, domains, storeKey, jp, intro, introEn, noTitle, par
   const [stats, setStats] = useState({});
   const [done, setDone] = useState({});
   const [wrong, setWrong] = useState({});
+  // 前回の続き：テーマを順番どおりに解いたとき、最後に答えた場所を覚える（{ f: テーマ, r: 範囲, p: 何問目か（0から）, t: 時刻 }）
+  const lastKey = storeKey.replace("_stats_", "_last_");
+  const [last, setLast] = useState(null);
+  const jumpRef = useRef(null);
   const doneKey = storeKey.replace("_stats_", "_done_");
   const wrongKey = storeKey.replace("_stats_", "_wrong_");
   useEffect(() => {
     let live = true;
     (async () => { try { const r = await window.storage.get(storeKey); if (live && r && r.value) setStats(JSON.parse(r.value)); } catch (e) {} })();
     (async () => { try { const r = await window.storage.get(doneKey); if (live && r && r.value) setDone(JSON.parse(r.value)); } catch (e) {} })();
+    (async () => { try { const r = await window.storage.get(lastKey); const v = r && r.value ? JSON.parse(r.value) : null; if (live && v && typeof v.p === "number" && (v.f === "ALL" || domains.some((d) => d.id === v.f))) setLast(v); } catch (e) {} })();
     (async () => {
       try {
         const r = await window.storage.get(wrongKey);
@@ -2472,11 +2477,28 @@ function CheckEngine({ bank, domains, storeKey, jp, intro, introEn, noTitle, par
     return idx;
   }, [base, range, order, nR]);
   useEffect(() => { setPos(0); setSel(null); setAnsMap({}); }, [range, filter, order, tagF]);
+  // 「前回の続き」：テーマ → 範囲 → 何問目、の順に合わせる。上の2つの「先頭へ戻す」処理のあとに動くよう、ここに置く
+  useEffect(() => {
+    const j = jumpRef.current;
+    if (!j || filter !== j.f) return;
+    const r = nR > 1 ? Math.min(j.r, nR - 1) : -1;
+    if (range !== r) { setRange(r); return; }
+    jumpRef.current = null; setPos(Math.min(j.p, Math.max(0, pool.length - 1)));
+  }, [filter, range, pool, last && last.go]);
+  const resume = () => {
+    if (!last) return;
+    let r = last.r, p = last.p + 1; // 最後に答えた問題の次から
+    const len = last.f === "ALL" ? bank.length : bank.filter((x) => x.d === last.f).length;
+    if (last.f !== "ALL" && r >= 0) { const c = chunkCount(len), size = r === c - 1 ? len - r * partSize : partSize; if (p >= size && r < c - 1) { r += 1; p = 0; } else if (p >= size) p = size - 1; }
+    jumpRef.current = { f: last.f, r, p };
+    setOrder("seq"); setTagF("ALL"); setFilter(last.f); setLast((v) => ({ ...v, go: (v.go || 0) + 1 }));
+  };
   const record = (dom, ok) => setStats(prev => { const next = JSON.parse(JSON.stringify(prev || {})); if (!next[dom]) next[dom] = { c: 0, a: 0 }; next[dom].a++; if (ok) next[dom].c++; try { window.storage.set(storeKey, JSON.stringify(next)); } catch (e) {} return next; });
   const n = pool.length; const qi = n ? pool[pos] : -1; const Q = qi >= 0 ? bank[qi] : null;
   const opts = Q ? (en ? Q.oEn : Q.o) : []; const ans = Q ? Q.a : 0;
   const markWrong = (idx, isWrong) => setWrong(prev => { const next = { ...prev }; if (isWrong) next[idx] = true; else delete next[idx]; try { window.storage.set(wrongKey, JSON.stringify(next)); } catch (_) {} return next; });
-  const choose = i => { if (sel !== null || !Q) return; setSel(i); if (ansMap[pos] === undefined) { record(Q.d, i === ans); markWrong(qi, i !== ans); } setAnsMap(m => ({ ...m, [pos]: i })); };
+  const choose = i => { if (sel !== null || !Q) return; setSel(i); if (ansMap[pos] === undefined) { record(Q.d, i === ans); markWrong(qi, i !== ans); } setAnsMap(m => ({ ...m, [pos]: i }));
+    if (order === "seq" && tagF === "ALL" && (filter === "ALL" || domains.some((d) => d.id === filter))) { const v = { f: filter, r: nR > 1 ? range : -1, p: pos, t: Date.now() }; setLast((x) => ({ ...v, go: x ? x.go : 0 })); try { window.storage.set(lastKey, JSON.stringify(v)); } catch (_) {} } };
   const go = d => { const np = Math.min(Math.max(pos + d, 0), n - 1); setPos(np); setSel(ansMap[np] !== undefined ? ansMap[np] : null); };
   const dinfo = Q ? (domains.find(x => x.id === Q.d) || {}) : {};
   const domAcc = d => { const s0 = stats[d] || { c: 0, a: 0 }; return s0.a ? Math.round(s0.c / s0.a * 100) : null; };
@@ -2489,6 +2511,11 @@ function CheckEngine({ bank, domains, storeKey, jp, intro, introEn, noTitle, par
       </div>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 6, flexWrap: "wrap", gap: 8 }}>
         <div style={{ fontSize: 11, color: C.gold }}>{en ? "Pick a theme" : "テーマを選ぶ"}</div>
+        {last ? (() => {
+          const dm = domains.find((d) => d.id === last.f), nm = last.f === "ALL" ? (en ? "All" : "すべて") : (en ? dm.en : dm.ja), at = (last.r > 0 && last.f !== "ALL" ? last.r * partSize : 0) + last.p + 1;
+          const where = last.f === "ALL" && last.r >= 0 ? "" : en ? `, after Q${at}` : `・${at}問目の次`;
+          return <button className="gh-btn" onClick={resume} style={{ fontSize: 12, padding: "5px 13px", borderColor: C.teal, color: C.teal, fontWeight: 700 }}>{en ? `▶ Continue from last time (${nm}${where})` : `▶ 前回の続き（${nm}${where}）`}</button>;
+        })() : null}
         <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
           <span style={{ fontSize: 10.5, color: C.dim }}>{en ? "Question order" : "出題順"}</span>
           {[["seq", en ? "Fixed" : "固定"], ["random", en ? "Random" : "ランダム順"]].map(([k, lb]) => (

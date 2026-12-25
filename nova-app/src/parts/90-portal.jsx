@@ -3293,6 +3293,8 @@ function ProjectNova() {
 
           <NovaSearch lang={lang} />
 
+          <NovaPlan lang={lang} />
+
           <NovaToday lang={lang} />
 
           <PortalDaily lang={lang} onResume={(id) => setActive(id)} />

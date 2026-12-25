@@ -2953,6 +2953,8 @@ function ReviewToggle({ review, setReview, t }) {
 // ---------- Quiz Tab ----------
 function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
   const [domain, setDomain] = useState(initDomain == null ? -1 : initDomain);
+  // まだ解いていない問題だけ。対象は切り替えた時点の記録で決め、解いても一覧が動かないようにする（復習モードと同じ）
+  const [fresh, setFresh] = useState(false);
   const [lvl, setLvl] = useState(0);
   const [review, setReview] = useState(false);
   const [idx, setIdx] = useState(0);
@@ -2964,11 +2966,12 @@ function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
 
   const pool = useMemo(
     () => Q.map((q, i) => ({ ...q, id: i })).filter((q) =>
-      (domain === -1 || q.d === domain) && (lvl === 0 || q.lv === lvl) && (!review || (stats[q.id] && !stats[q.id].ok))
+      (domain === -1 || q.d === domain) && (lvl === 0 || q.lv === lvl) && (!review || (stats[q.id] && !stats[q.id].ok)) && (!fresh || !stats[q.id])
     ),
-    [domain, review, lvl]
+    [domain, review, lvl, fresh]
   );
-  useEffect(() => { setIdx(0); setPicked(null); setChecked(false); }, [domain, review, lvl]);
+  useEffect(() => { setIdx(0); setPicked(null); setChecked(false); }, [domain, review, lvl, fresh]);
+  const nFresh = Q.reduce((n, q, i) => n + ((domain === -1 || q.d === domain) && (lvl === 0 || q.lv === lvl) && !stats[i] ? 1 : 0), 0);
 
   const controls = (
     <>
@@ -2989,10 +2992,17 @@ function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
   );
   if (pool.length === 0) return (
     <div>
-      <ReviewToggle review={review} setReview={setReview} t={t} />
+      <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+        <ReviewToggle review={review} setReview={(v) => { setReview(v); if (v) setFresh(false); }} t={t} />
+        <div style={{ marginBottom: 12 }}>
+          <button onClick={() => { setFresh(!fresh); if (!fresh) setReview(false); }} aria-pressed={fresh} style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 18, border: `1.8px solid ${C.blue}`, background: fresh ? C.blue : "#fff", color: fresh ? "#fff" : C.blue, fontSize: 12.5, fontWeight: 800, cursor: "pointer" }}>
+            {tt("▶ まだ解いていない問題", "▶ Not answered yet")}（{nFresh.toLocaleString()}）
+          </button>
+        </div>
+      </div>
       {controls}
       <Card style={{ textAlign: "center", padding: 32, color: C.sub }}>
-        {review ? t(L.noWrong) : lang === "ja" ? "この分野・難易度の問題はありません。難易度を「すべて」にしてください。" : "No questions match this domain and level. Set the level to All."}
+        {review ? t(L.noWrong) : fresh ? tt("この分野・難易度は、すべて解き終えています。", "You have answered every question in this domain and level.") : lang === "ja" ? "この分野・難易度の問題はありません。難易度を「すべて」にしてください。" : "No questions match this domain and level. Set the level to All."}
       </Card>
     </div>
   );
@@ -3012,7 +3022,14 @@ function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
 
   return (
     <div>
-      <ReviewToggle review={review} setReview={setReview} t={t} />
+      <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+        <ReviewToggle review={review} setReview={(v) => { setReview(v); if (v) setFresh(false); }} t={t} />
+        <div style={{ marginBottom: 12 }}>
+          <button onClick={() => { setFresh(!fresh); if (!fresh) setReview(false); }} aria-pressed={fresh} style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 18, border: `1.8px solid ${C.blue}`, background: fresh ? C.blue : "#fff", color: fresh ? "#fff" : C.blue, fontSize: 12.5, fontWeight: 800, cursor: "pointer" }}>
+            {tt("▶ まだ解いていない問題", "▶ Not answered yet")}（{nFresh.toLocaleString()}）
+          </button>
+        </div>
+      </div>
       {controls}
       <Card>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
