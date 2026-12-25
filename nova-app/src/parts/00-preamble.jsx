@@ -60,6 +60,31 @@ function useQuizSlot(key) {
   const read = () => loadQuizSave(key);
   return { meta, save, remove, read };
 }
+// 正しいものに ok の印がある選択肢（1問＝1つの配列）を、画面に出す順へ並べ替える。同じ key なら毎回同じ並び。
+// 原稿は正解を先頭に書いたものが多く、そのまま出すと正解が A ばかりになる。正解の位置は1組の中で均等に割り振り、順番も混ぜる。
+// 印が1つでない配列はそのまま返す。偏りは scripts/validate-choicepos.mjs がビルドの前に見る。
+function novaEvenOk(lists, key) {
+  let s = 2166136261;
+  for (let i = 0; i < key.length; i++) { s ^= key.charCodeAt(i); s = Math.imul(s, 16777619); }
+  const rnd = () => { s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), s | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const mix = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const out = lists.slice(), byN = {};
+  lists.forEach((o, i) => { if (Array.isArray(o) && o.length > 1 && o.filter((x) => x && x.ok).length === 1) (byN[o.length] = byN[o.length] || []).push(i); });
+  Object.keys(byN).forEach((k) => {
+    const n = Number(k), ids = byN[k], off = Math.floor(rnd() * n), at = mix(ids.map((_, j) => (j + off) % n));
+    ids.forEach((id, j) => { const o = lists[id], rest = mix(o.filter((x) => !x.ok)); rest.splice(at[j], 0, o.find((x) => x.ok)); out[id] = rest; });
+  });
+  return out;
+}
+// 本試験形式のケース（ケースごとに questions[].options）を、上の決まりで並べ替えた写しを返す。
+// 正解を番号（a）だけで書いた問題は、ok の印を補う（画面は印を見て採点するので、無いと何を選んでも不正解になる）
+function novaEvenCases(cases, key) {
+  const list = Array.isArray(cases) ? cases : [cases];
+  const marked = (q) => (q.options.some((o) => o.ok) || !Number.isInteger(q.a) ? q.options : q.options.map((o, i) => ({ ...o, ok: i === q.a })));
+  const mixed = novaEvenOk(list.flatMap((c) => (c && c.questions ? c.questions.map(marked) : [])), "case|" + key);
+  let i = 0;
+  return list.map((c) => (c && c.questions ? { ...c, questions: c.questions.map((q) => ({ ...q, options: mixed[i++] })) } : c));
+}
 // key ごとに「完了チェック集合」を端末内へ自動保存するフック。
 // has(id)=チェック済みか / toggle(id, e)=切替。ドメインチップ・模試セット・ケース単位で使う。
 function useDoneSet(key) {

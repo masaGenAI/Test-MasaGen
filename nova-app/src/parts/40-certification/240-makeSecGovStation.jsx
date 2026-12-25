@@ -8,7 +8,7 @@
 // どれも日英両対応。渡さないキット（AIGP など）は今までどおり。
 function makeSecGovStation(cfg){
   const { C, DOMAINS, PASS, STORE_KEY, T, BANK, CONFUSE, COMPARE, GLOSSARY, DIAGRAMS, FIGS, HARD } = cfg;
-  const WRITTEN = cfg.WRITTEN || [], SCEN = cfg.SCEN || [], CASES = cfg.CASES || [], TREES = cfg.TREES || [];
+  const WRITTEN = cfg.WRITTEN || [], SCEN = cfg.SCEN || [], CASES = novaEvenCases(cfg.CASES || [], cfg.STORE_KEY || "secgov"), TREES = cfg.TREES || [];
   try { SECGOV_REG.push({ code: T.ja.appTitle, hue: C.primary, bank: BANK }); } catch (e) {}
   const DOM_HUE = Object.fromEntries(DOMAINS.map(d=>[d.id,d.hue]));
   const G = "#5c6975";

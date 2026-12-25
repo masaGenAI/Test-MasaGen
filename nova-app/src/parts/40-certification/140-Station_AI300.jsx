@@ -210,7 +210,7 @@ const AI300_EXAM_CASES = [{"id":"ai300-1","title":{"ja":"ケース：Contoso Fin
 function ExamCaseRunner({ cases, lang, onBack, backRef, ck }) {
   const caseDone = useDoneSet("case:" + (ck || "x"));
   const g = (o) => (o && (o[lang] != null ? o[lang] : o.ja));
-  const clist = Array.isArray(cases) ? cases : [cases];
+  const clist = useMemo(() => novaEvenCases(cases, ck || "x"), [cases, ck]);
   const [pick, setPick] = useState(clist.length === 1 ? 0 : null);
   const [qi, setQi] = useState(0);
   const [answers, setAnswers] = useState({});

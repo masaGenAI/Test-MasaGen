@@ -473,16 +473,6 @@ function ArchQuizView() {
   const prevQ = () => { if (idx > 0) { setPicked(null); setAnswered(false); setIdx((i) => i - 1); } };
   const restart = () => { setIdx(0); setPicked(null); setAnswered(false); setDone(false); setScore((s) => ({ ...s, [mode]: 0 })); setSeen((s) => ({ ...s, [mode]: 0 })); };
 
-  // 選択肢をシャッフル（決定的）: choice/fill用
-  const shuffled = (arr, salt) => {
-    const a = arr.map((v, i) => [v, i]);
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = (salt * 9301 + i * 49297) % 233280 % (i + 1);
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a.map(([v]) => v);
-  };
-
   return (
     <div>
       <div style={{ fontSize: 12, color: C.muted, marginBottom: 12, lineHeight: 1.7 }}>
@@ -548,8 +538,8 @@ function ArchQuizView() {
           <div style={{ fontSize: 11, color: C.wineInk, letterSpacing: ".2em", marginBottom: 6 }}>{modeLabel}{lang === "en" ? " (" + (idx + 1) + "/" + list.length + ")" : "（" + (idx + 1) + "/" + list.length + "）"}</div>
           <div className="gh-display" style={{ fontSize: 17, marginBottom: 12 }}>{tq ? tq.q : q.q}</div>
           <div style={{ display: "grid", gap: 8 }}>
-            {q.opts.map((o, i) => {
-              const isCorrect = i === q.a, isPicked = picked === i;
+            {archPerm(mode, idx, q.opts.length).map((i) => {
+              const o = q.opts[i], isCorrect = i === q.a, isPicked = picked === i; // picked は元の番号（途中保存から再開しても同じ選択肢を指す）
               const bg = answered ? (isCorrect ? C.wineDeep : (isPicked ? "#3a2030" : C.surface2)) : C.surface2;
               const bd = answered ? (isCorrect ? C.teal : (isPicked ? C.wine : C.line)) : C.line;
               return (
@@ -592,7 +582,7 @@ function ArchQuizView() {
           </div>
           <div style={{ fontSize: 11.5, color: C.muted, marginBottom: 8 }}>{t(lang, "aq_fillprompt")}</div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(140px,1fr))", gap: 8 }}>
-            {shuffled((tq ? tq.opts : q.opts), idx + 1).map((o) => {
+            {archPerm("fill", idx, q.opts.length).map((i) => (tq ? tq.opts : q.opts)[i]).filter((o) => o != null).map((o) => {
               const ansStr = tq ? tq.a : q.a;
               const isCorrect = o === ansStr, isPicked = picked === o;
               const bg = answered ? (isCorrect ? C.wineDeep : (isPicked ? "#3a2030" : C.surface2)) : C.surface2;
@@ -1120,6 +1110,11 @@ function seededShuffle(arr, seed) {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
+
+// アーキクイズの選択肢の並び（問題ごとに決まった順）。原稿の正解は B・A に偏っているので、画面では必ずこれを通す。
+// 正解の位置の偏りは scripts/validate-choicepos.mjs がビルドの前に見る。
+const ARCH_SALT = { choice: 1, order: 5, fill: 7 };
+function archPerm(mode, i, n) { return seededShuffle([...Array(n).keys()], ARCH_SALT[mode] * 1000003 + i * 7919); }
 
 const DIFF_LABEL = { 1: "★☆☆ 基礎", 2: "★★☆ 標準", 3: "★★★ 難問" };
 function stars(d) { return "★★★".slice(0, d) + "☆☆☆".slice(0, 3 - d); }
@@ -8304,6 +8299,7 @@ const CASE_DRILLS = [
     modelEn: "In safety-critical domains where errors cause injury or major harm, layer controls to the maximum: 1) human final decision (HITL, or supervisory HOTL); 2) fail-safes and graceful degradation; 3) rigorous verification/validation (V&V) and continuous monitoring; 4) responsibility split and audit trail; 5) keep AI assistive. Full automation justified by 'high accuracy' is unacceptable against irreversible harm.",
   },
 ];
+novaEvenOk(CASE_DRILLS.map((x) => x.opts), "th|CASE_DRILLS").forEach((o, i) => { CASE_DRILLS[i].opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 function CaseDrillView() {
   const lang = useLang();
@@ -9022,6 +9018,7 @@ const PLAYBOOK = [
     },
   },
 ];
+novaEvenOk(PLAYBOOK.map((x) => x.quiz.opts), "th|PLAYBOOK").forEach((o, i) => { PLAYBOOK[i].quiz.opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 function PlaybookView() {
   const lang = useLang();
@@ -10147,6 +10144,7 @@ const AIGP_QUIZ = [
     opts: [{ ja: "規制動向を継続的に追跡し方針を更新する", en: "Continuously track regulation and update policy", ok: true }, { ja: "一度作った規程を永久に固定", en: "Freeze policy forever", ok: false }, { ja: "無視する", en: "Ignore it", ok: false }, { ja: "法務を関与させない", en: "Exclude legal", ok: false }],
     whyJa: "規制動向を追跡し方針を更新し続ける。", whyEn: "Track regulation and keep updating policy." },
 ];
+novaEvenOk(AIGP_QUIZ.map((x) => x.opts), "th|AIGP_QUIZ").forEach((o, i) => { AIGP_QUIZ[i].opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 // ── CISSP（8ドメイン）──
 const CISSP_DOMAINS = [
@@ -10201,6 +10199,7 @@ const CISSP_QUIZ = [
   { id: "cissp15", dom: "c8", qJa: "セキュアコーディングで基本的なのは？", qEn: "A basic secure-coding practice?", opts: [{ ja: "入力検証とエスケープでインジェクションを防ぐ", en: "Input validation and escaping to prevent injection", ok: true }, { ja: "検証を省く", en: "Skip validation", ok: false }, { ja: "エラーを無視", en: "Ignore errors", ok: false }, { ja: "認証情報をハードコード", en: "Hardcode credentials", ok: false }], whyJa: "入力検証・エスケープでインジェクションを防ぐ。", whyEn: "Validate and escape input to prevent injection." },
   { id: "cissp16", dom: "c8", qJa: "開発ライフサイクルにセキュリティを組み込む考え方は？", qEn: "Building security into the SDLC is called?", opts: [{ ja: "シフトレフト（早期から考慮）", en: "Shift left (consider security early)", ok: true }, { ja: "リリース後だけ", en: "Only after release", ok: false }, { ja: "一切考えない", en: "Never consider it", ok: false }, { ja: "運用任せ", en: "Leave to ops", ok: false }], whyJa: "早期からセキュリティを考慮するシフトレフト。", whyEn: "Shift left — consider security early." },
 ];
+novaEvenOk(CISSP_QUIZ.map((x) => x.opts), "th|CISSP_QUIZ").forEach((o, i) => { CISSP_QUIZ[i].opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 // ── ISC2 CC（Certified in Cybersecurity, 5ドメイン）──
 const CC_DOMAINS = [
@@ -10237,6 +10236,7 @@ const CC_QUIZ = [
   { id: "cc_q9", dom: "cc5", qJa: "不要になったデータの適切な廃棄は？", qEn: "Proper disposal of data no longer needed?", opts: [{ ja: "方針に従い安全に消去/破壊する", en: "Securely wipe/destroy per policy", ok: true }, { ja: "そのまま放置", en: "Leave it", ok: false }, { ja: "誰でも持ち出せる場所へ", en: "Put it where anyone can take it", ok: false }, { ja: "暗号化せず公開", en: "Publish unencrypted", ok: false }], whyJa: "方針に従い安全に消去・破壊する。", whyEn: "Securely wipe/destroy per policy." },
   { id: "cc_q10", dom: "cc2", qJa: "セキュリティ意識向上トレーニングの目的は？", qEn: "Purpose of security-awareness training?", opts: [{ ja: "人的ミス・フィッシング等のリスクを減らす", en: "Reduce human error and phishing risk", ok: true }, { ja: "無意味", en: "Pointless", ok: false }, { ja: "速度向上", en: "Speed", ok: false }, { ja: "コスト増だけ", en: "Just cost", ok: false }], whyJa: "人的リスク（ミス・フィッシング）を減らす。", whyEn: "Reduces human risk (error, phishing)." },
 ];
+novaEvenOk(CC_QUIZ.map((x) => x.opts), "th|CC_QUIZ").forEach((o, i) => { CC_QUIZ[i].opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 // ── ISO/IEC 42001 Foundation（PECB・AIマネジメントシステム）──
 const ISO42001F_DOMAINS = [
@@ -10273,6 +10273,7 @@ const ISO42001F_QUIZ = [
   { id: "iso42001f_9", dom: "if5", qJa: "AIMSの継続的改善に使われる考え方は？", qEn: "Which model drives continual improvement of an AIMS?", opts: [{ ja: "PDCA（計画・実行・評価・改善）サイクル", en: "The PDCA (Plan-Do-Check-Act) cycle", ok: true }, { ja: "一度作って固定", en: "Build once and freeze", ok: false }, { ja: "破棄", en: "Discard", ok: false }, { ja: "無計画", en: "No plan", ok: false }], whyJa: "PDCAで継続的に改善する。", whyEn: "Improve continually via PDCA." },
   { id: "iso42001f_10", dom: "if5", qJa: "パフォーマンス評価で行うのは？", qEn: "What is done under performance evaluation?", opts: [{ ja: "内部監査とマネジメントレビュー", en: "Internal audit and management review", ok: true }, { ja: "何もしない", en: "Nothing", ok: false }, { ja: "広告出稿", en: "Advertising", ok: false }, { ja: "価格改定", en: "Price changes", ok: false }], whyJa: "内部監査とマネジメントレビューを実施する。", whyEn: "Conduct internal audit and management review." },
 ];
+novaEvenOk(ISO42001F_QUIZ.map((x) => x.opts), "th|ISO42001F_QUIZ").forEach((o, i) => { ISO42001F_QUIZ[i].opts = o; }); // 原稿は正解が先頭。画面に出る順をここで決める
 
 // 資格グループ（ハブ内の分類）
 const CERT_GROUPS = [

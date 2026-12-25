@@ -1,13 +1,18 @@
 #!/usr/bin/env node
-// Consulting Hub の4択で、画面に出る正解の位置（A〜D）が偏っていないかを見る。ビルドの前に走る。
-// 原稿の並びだけを見ていたため、画面での並べ替えが壊れて「用語・ケース・グラフ選びの正解が全問 D」になっていたのを見落とした（2026-12-25）。
-// ここでは原稿から並べ替えの関数そのものを取り出し、画面と同じ計算をして数える。  実行: node scripts/validate-choicepos.mjs [原稿のフォルダ]
+// 選択式の問題で、画面に出る正解の位置（A〜D）が偏っていないかを見る。ビルドの前に走る。
+// 2026-12-25 に見つけた2つの見落としを防ぐ：
+//   ・Consulting Hub：原稿はきれいなのに、並べ替えの計算が壊れて、用語・ケース・グラフ選びの正解が画面では全問 D だった
+//   ・TechHub・資格ハブ：原稿の正解が先頭に寄っているのに、並べ替えずに出していた（資格の本試験形式ケースなど）
+// (1) 原稿から並べ替えの関数そのものを取り出し、画面と同じ計算をして数える。
+// (2) 原稿の問題集を全部見て、正解の位置が寄っているのに「並べ替えて出す」一覧（SHUFFLED）に無いものがあれば止める。
+// 実行: node scripts/validate-choicepos.mjs [src/parts のフォルダ]
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const dir = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(here, '..', 'src', 'parts', '30-consulting');
+const root = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(here, '..', 'src', 'parts');
+const dir = path.join(root, '30-consulting');
 const err = [], rd = (f) => fs.readFileSync(path.join(dir, f), 'utf8');
 const stop = (m) => { console.error('✗ 正解の位置の検査ができない: ' + m); process.exit(1); };
 const files = Object.fromEntries(fs.readdirSync(dir).filter((f) => f.endsWith('.jsx')).map((f) => [f, rd(f)]));
@@ -63,6 +68,83 @@ M.forEach((r, o) => r.forEach((k, i) => { if (Math.abs(k / T - 0.25) > 0.04) err
 // 画面が別の並べ替えを使い始めたら、ここの数え方と合わなくなるので止める
 const calls = Object.entries(files).filter(([f]) => f !== '020-Q.jsx').flatMap(([f, t]) => t.split('\n').map((l, i) => [f, i + 1, l])).filter(([, , l]) => /seededPerm\([^)]*,\s*4\)/.test(l) && !/^function perm/.test(l));
 calls.forEach(([f, n]) => err.push(`${f}:${n} が seededPerm(…, 4) を直に呼んでいる。permQuiz などの関数にして、この検査にも足す`));
+
+// ── TechHub と資格ハブ ──
+const all = []; // [相対パス, 中身]
+(function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith('.jsx')) all.push([path.relative(root, p), fs.readFileSync(p, 'utf8')]); } })(root);
+const src = Object.fromEntries(all), pre = src['00-preamble.jsx'] || '', T5 = src['20-techhub/050-SA_INTERVIEW_QA.jsx'] || '', AQ = src['20-techhub/030-ARCH_QUIZ.jsx'], GS = src['20-techhub/200-GOVDOJO_SCENARIOS.jsx'];
+const fn = (t, n) => { const m = new RegExp('^function ' + n + '\\([\\s\\S]*?^}', 'm').exec(t); return m ? m[0] : stop('関数 ' + n + ' が見つからない'); };
+if (!AQ || !GS) stop('TechHub の部品がそろっていない');
+const H = new Function(fn(pre, 'novaEvenOk') + '\n' + fn(pre, 'novaEvenCases') + '\nreturn { novaEvenOk, novaEvenCases };')();
+const salt = /^const ARCH_SALT = \{.*\};$/m.exec(T5), ap = /^function archPerm\(.*$/m.exec(T5);
+if (!salt || !ap) stop('archPerm が見つからない');
+const archPerm = new Function(fn(T5, 'mulberry32') + '\n' + fn(T5, 'seededShuffle') + '\n' + salt[0] + '\n' + ap[0] + '\nreturn archPerm;')();
+const okAt = (o) => o.findIndex((x) => x.ok), need = (t, s, w) => { if (!t.includes(s)) err.push(w + ' の並べ替えが外れている'); };
+console.log('[validate-choicepos] TechHub');
+const A3 = lit(AQ, 'ARCH_QUIZ');
+for (const [k, name] of [['choice', '選択'], ['order', '並び順'], ['fill', '穴埋め']]) {
+  look('アーキクイズ・' + name, A3[k].map((q, i) => archPerm(k, i, q.opts.length).indexOf(typeof q.a === 'number' ? q.a : q.opts.indexOf(q.a))));
+}
+need(T5, 'archPerm(mode, idx, q.opts.length)', 'アーキクイズ（選択・並び順）'); need(T5, 'archPerm("fill", idx, q.opts.length)', 'アーキクイズ（穴埋め）');
+for (const [k, name] of [['CASE_DRILLS', 'ケース演習'], ['PLAYBOOK', 'プレイブック'], ['AIGP_QUIZ', '確認クイズ AIGP'], ['CISSP_QUIZ', '確認クイズ CISSP'], ['CC_QUIZ', '確認クイズ CC'], ['ISO42001F_QUIZ', '確認クイズ ISO 42001']]) {
+  look(name, H.novaEvenOk(lit(T5, k).map((x) => (x.quiz || x).opts), 'th|' + k).map(okAt)); need(T5, `novaEvenOk(${k}.map(`, name);
+}
+const steps = lit(GS, 'GOVDOJO_SCENARIOS').flatMap((x) => x.steps);
+const st = H.novaEvenOk(steps.map((x) => x.choices), 'th|GOVDOJO_SCENARIOS');
+for (const n of [...new Set(st.map((x) => x.length))].sort()) look(`道場のシナリオ（${n}択）`, st.filter((x) => x.length === n).map(okAt), n);
+need(GS, 'novaEvenOk(steps.map(', '道場のシナリオ');
+
+const cases = [];
+for (const [f, t] of all) {
+  const n = (t.match(/^function ExamCaseRunner\(/gm) || []).length, u = (t.match(/novaEvenCases\(cases, ck/g) || []).length;
+  if (n !== u) err.push(`${f}: 本試験形式ケースの画面（ExamCaseRunner）が novaEvenCases を通していない`);
+  for (const m of t.matchAll(/^const (\w+_EXAM_CASES) = /gm)) { const v = lit(t, m[1]); const qs = H.novaEvenCases(v, m[1]).flatMap((c) => c.questions);
+    qs.forEach((q) => { const k = q.options.filter((o) => o.ok).length; if (k !== 1) err.push(`${m[1]} 問${q.n}: 正解の印が ${k} 個（1つにする。無いと何を選んでも不正解になる）`); else cases.push(okAt(q.options)); }); }
+}
+need(src['40-certification/240-makeSecGovStation.jsx'] || '', 'novaEvenCases(cfg.CASES', '本試験形式ケース（共通の画面）');
+console.log('[validate-choicepos] 資格ハブ'); look('本試験形式ケース', cases);
+
+// ── 並べ替えの登録もれ ── 正解の位置が寄っている問題集は、画面で並べ替えているものだけ（どこで並べ替えるかを書いておく）
+const SHUFFLED = {
+  Q: 'permQuiz', DEV_QUIZ: 'seededShuffle（050）', ARCH_QUIZ: 'archPerm', SET3: 'CLF の shuffledQ', GOVDOJO_SCENARIOS: 'novaEvenOk',
+  CASE_DRILLS: 'novaEvenOk', PLAYBOOK: 'novaEvenOk', AIGP_QUIZ: 'novaEvenOk', CISSP_QUIZ: 'novaEvenOk', CC_QUIZ: 'novaEvenOk', ISO42001F_QUIZ: 'novaEvenOk',
+};
+const OPT = /["']?\b(o|opts|options|choices)\b["']?\s*:\s*\[/;
+let seenSets = 0, seenQ = 0;
+for (const [f, t] of all) {
+  if (f.startsWith('10-finance/')) continue; // Finance は全部を shuffledChoices で並べ替える（下で確かめる）
+  const re = /^\s*(?:const|let|var) (\w+) ?= ?(?=[[{])/gm;
+  let m;
+  while ((m = re.exec(t))) {
+    const s = m.index + m[0].length; let i = s, d = 0, q = null;
+    for (; i < t.length; i++) { const c = t[i]; if (q) { if (c === '\\') i++; else if (c === q) q = null; continue; } if (c === '/' && t[i + 1] === '/') { while (i < t.length && t[i] !== '\n') i++; continue; } if (c === '"' || c === "'" || c === '`') { q = c; continue; } if (c === '[' || c === '{' || c === '(') d++; else if ((c === ']' || c === '}' || c === ')') && --d === 0) break; }
+    const body = t.slice(s, i + 1);
+    if (body.length < 800 || !OPT.test(body)) continue;
+    let v; try { v = (0, eval)('(' + body + ')'); } catch (e) { continue; }
+    re.lastIndex = i;
+    const P = [];
+    (function walk(o, depth) {
+      if (!o || typeof o !== 'object' || depth > 9) return;
+      if (!Array.isArray(o)) {
+        const L = [o.o, o.opts, o.options, o.choices].find((x) => Array.isArray(x) && x.length >= 3 && x.length <= 6);
+        if (L) {
+          let a = [o.a, o.ans, o.answer, o.correct].find((x) => Number.isInteger(x) && x >= 0 && x < L.length);
+          if (a == null && L.filter((x) => x && x.ok === true).length === 1) a = okAt(L);
+          if (a != null) { P.push([a, L.length]); return; }
+        }
+      }
+      for (const x of Object.values(o)) walk(x, depth + 1);
+    })(v, 0);
+    if (P.length < 10) continue;
+    seenSets++; seenQ += P.length;
+    const n = Math.min(...P.map((x) => x[1])), c = Array(6).fill(0); P.forEach(([a]) => c[a]++);
+    const mx = Math.max(...c), lim = 1 / n + Math.max(0.12, 3.3 * Math.sqrt((1 / n) * (1 - 1 / n) / P.length));
+    if (mx / P.length > lim && !SHUFFLED[m[1]] && !/_EXAM_CASES$/.test(m[1])) err.push(`${f} の ${m[1]}: 原稿の正解が ${'ABCDEF'[c.indexOf(mx)]} に ${(mx / P.length * 100).toFixed(0)}%（${mx}/${P.length}問）。画面で並べ替えるか、原稿の並びを散らし、並べ替えたら SHUFFLED に書く`);
+  }
+}
+console.log(`[validate-choicepos] 原稿の問題集 ${seenSets}・${seenQ.toLocaleString()} 問を見た`);
+if (seenQ < 40000) err.push(`原稿から読めた問題が少なすぎる（${seenQ}問）。読み方が合わなくなっている`);
+need(src['10-finance/010-head.jsx'] || '', 'shuffledChoices(item, section.id)', 'Finance Hub の4択');
 
 if (err.length) { console.error('✗ 正解の位置が偏っている:\n - ' + [...new Set(err)].join('\n - ')); process.exit(1); }
 console.log('✓ 正解の位置に偏りは無い');
