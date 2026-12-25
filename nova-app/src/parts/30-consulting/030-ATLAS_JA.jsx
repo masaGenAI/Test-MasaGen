@@ -2003,16 +2003,29 @@ const DIAGRAMS = [
 // =====================================================================
 // Utilities
 // =====================================================================
+// 種から決まった並びを作る（同じ種なら、描き直しても同じ並び）。
+// 以前は大きな数の掛け算で下の桁が失われ、4択では先頭の選択肢がかならず D に来ていた（正解を先頭に置く画面は全問 D）。
+// 32ビットの掛け算（Math.imul）で混ぜ、上の桁から位置を決める。正解の位置の偏りは scripts/validate-choicepos.mjs がビルドの前に見る。
 function seededPerm(seed, n) {
   const a = [...Array(n).keys()];
-  let s = seed * 2654435761 % 4294967296;
+  let s = Math.imul((seed | 0) ^ 0x5bd1e995, 0x9e3779b1) | 0;
+  const rnd = () => {
+    s = (s + 0x6d2b79f5) | 0;
+    let t = Math.imul(s ^ (s >>> 15), s | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
   for (let i = n - 1; i > 0; i--) {
-    s = (s * 1103515245 + 12345) % 2147483648;
-    const j = s % (i + 1);
+    const j = Math.floor(rnd() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
 }
+// 4択の画面ごとの並び。画面と検査（validate-choicepos.mjs）が同じ関数を使う
+function permQuiz(id) { return seededPerm(id + 7, 4); } // 応用クイズ・日次・模試・間隔反復（id＝Q の添字）
+function permTerm(gi) { return seededPerm(gi + 5, 4); } // 用語の暗記（gi＝GLOSSARY の添字）
+function permCase(open, step) { return seededPerm(open * 11 + step + 3, 4); } // ケース演習（step は1から）
+function permChart(k, n) { return seededPerm(k * 31 + 7, n); } // グラフ選び
 const STORAGE_KEY = "consulting-thinking-hub-v1";
 
 // =====================================================================
@@ -2512,8 +2525,8 @@ function ReviewTab({ lang = "ja", pool = [], stats = null }) {
         <div style={box()}>
           <div style={{ fontSize: 16, lineHeight: 1.6, fontWeight: 600, display: "flex", alignItems: "flex-start", gap: 6 }}><span style={{ flex: 1 }}>{lang === "ja" ? q.j : q.e}</span><StarButton id={"q#" + novaQHash(q.j || q.e || "")} text={q.j || q.e} scope={"Consulting"} /></div>
           <div style={{ marginTop: 14, display: "grid", gap: 8 }}>
-            {q.o.map((opt, i) => {
-              const isAns = i === q.a;
+            {permQuiz(id).map((oi, i) => {
+              const opt = q.o[oi], isAns = oi === q.a;
               const show = session.revealed;
               return (
                 <div key={i} style={{
@@ -2984,7 +2997,7 @@ function QuizTab({ lang, stats, recordAnswer, tt, t, initDomain }) {
     </div>
   );
   const q = pool[idx % pool.length];
-  const perm = seededPerm(q.id + 7, 4);
+  const perm = permQuiz(q.id);
   const dom = DOMAINS[q.d];
 
   const pick = (pos) => {
@@ -3081,7 +3094,7 @@ function BasicsTab({ lang, stats, recordAnswer, tt, t }) {
   const ordered = seededPerm(g.gi + 31, sameD.length).map((k) => sameD[k])
     .concat(seededPerm(g.gi + 17, rest.length).map((k) => rest[k]));
   const opts = [g.gi, ...ordered.slice(0, 3)];
-  const perm = seededPerm(g.gi + 5, 4);
+  const perm = permTerm(g.gi);
   const key = "g" + g.gi;
 
   const pick = (pos) => {
@@ -3180,7 +3193,7 @@ function DailyTab({ lang, stats, recordAnswer, tt, t, srDue, onGoReview }) {
   const qid = ids[idx];
   const q = Q[qid];
   const dom = DOMAINS[q.d];
-  const perm = seededPerm(qid + 7, 4);
+  const perm = permQuiz(qid);
   const pick = (pos) => {
     if (checked) return;
     setPicked(pos);
@@ -3300,11 +3313,11 @@ function GrandMockTab({ lang, stats, recordAnswer, tt, t }) {
   }
 
   const grade = () => {
-    set_.forEach((qid) => { const perm = seededPerm(qid + 7, 4), p = answers[qid]; if (p != null) recordAnswer(qid, perm[p] === Q[qid].a); });
+    set_.forEach((qid) => { const perm = permQuiz(qid), p = answers[qid]; if (p != null) recordAnswer(qid, perm[p] === Q[qid].a); });
     setGraded(true);
     if (typeof window !== "undefined" && window.scrollTo) window.scrollTo(0, 0);
   };
-  const isC = (qid) => { const p = answers[qid]; return p != null && seededPerm(qid + 7, 4)[p] === Q[qid].a; };
+  const isC = (qid) => { const p = answers[qid]; return p != null && permQuiz(qid)[p] === Q[qid].a; };
   const score = set_.filter(isC).length;
   const perDom = DOMAINS.map((dm) => {
     const ids = set_.filter((qid) => Q[qid].d === dm.id);
@@ -3337,7 +3350,7 @@ function GrandMockTab({ lang, stats, recordAnswer, tt, t }) {
         </div>
       )}
       {set_.map((qid, n) => {
-        const q = Q[qid], perm = seededPerm(qid + 7, 4), dom = DOMAINS[q.d], p = answers[qid];
+        const q = Q[qid], perm = permQuiz(qid), dom = DOMAINS[q.d], p = answers[qid];
         return (
           <Card key={qid} style={{ marginBottom: 14 }}>
             <div style={{ fontSize: 11.5, color: dom.color, fontWeight: 800, marginBottom: 8 }}>Q{n + 1} \u00b7 {lang === "ja" ? dom.ja : dom.en}</div>
@@ -3398,14 +3411,14 @@ function MockTab({ lang, recordAnswer, tt, t }) {
   }
   const grade = () => {
     set_.forEach((qid) => {
-      const q = Q[qid], perm = seededPerm(qid + 7, 4), p = answers[qid];
+      const q = Q[qid], perm = permQuiz(qid), p = answers[qid];
       if (p != null) recordAnswer(qid, perm[p] === q.a);
     });
     setGraded(true);
   };
   const score = set_.filter((qid) => {
     const p = answers[qid]; if (p == null) return false;
-    return seededPerm(qid + 7, 4)[p] === Q[qid].a;
+    return permQuiz(qid)[p] === Q[qid].a;
   }).length;
 
   return (
@@ -3418,7 +3431,7 @@ function MockTab({ lang, recordAnswer, tt, t }) {
         </Card>
       )}
       {set_.map((qid, n) => {
-        const q = Q[qid], perm = seededPerm(qid + 7, 4), dom = DOMAINS[q.d], p = answers[qid];
+        const q = Q[qid], perm = permQuiz(qid), dom = DOMAINS[q.d], p = answers[qid];
         return (
           <Card key={qid} style={{ marginBottom: 14 }}>
             <div style={{ fontSize: 11.5, color: dom.color, fontWeight: 800, marginBottom: 8 }}>{t(L.q)}{n + 1} · {dom.mark} {lang === "ja" ? dom.ja : dom.en}</div>
@@ -3473,7 +3486,7 @@ function CasesTab({ lang, tt, t }) {
   const dom = DOMAINS[cs.dom];
   const total = cs.steps.length;
   const cur = cs.steps[step - 1];
-  const perm = cur && cur.opt ? seededPerm(open * 11 + step + 3, 4) : null;
+  const perm = cur && cur.opt ? permCase(open, step) : null;
   const finished = mode === "drill" && answered && step === total;
 
   const pick = (pos) => {

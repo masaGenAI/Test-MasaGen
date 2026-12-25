@@ -567,7 +567,7 @@ function PrChartDrill({ items }) {
   const [picked, setPicked] = useState(null);
   useEffect(() => { let ok = true; prLoad(PR_DKEY).then((v) => { if (ok) setRec(v); }); return () => { ok = false; }; }, []);
   // 選択肢の並びは問題ごとに決まった順（描き直しても変わらない）
-  const opts = useMemo(() => items.map((x, k) => { const all = [x.a, ...x.w]; return seededPerm(k * 31 + 7, all.length).map((p) => all[p]); }), [items]);
+  const opts = useMemo(() => items.map((x, k) => { const all = [x.a, ...x.w]; return permChart(k, all.length).map((p) => all[p]); }), [items]);
   const x = items[i];
   const done = Object.keys(rec).filter((k) => items[+k]), okN = done.filter((k) => rec[k].ok).length;
   const choose = (o) => {
