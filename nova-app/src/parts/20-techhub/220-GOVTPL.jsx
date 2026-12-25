@@ -1973,6 +1973,18 @@ function GafaHub() {
         breaks: GOVBREAK.map((x) => [x.m.replace("-", "年").replace(/年0?/, "年") + "月", x.m]),
       },
       howto: HOWTO_GROUPS.map((x) => x.t), devbasics: DEVBASICS.stages.map((x) => [x.name, x.nameEn]),
+      // 分類・順番・名前。Mastery Track はこれをそのまま使う（219-THNAV.jsx の TH_ROOMS を直せば、両方そろって変わる）
+      tabs: TH_ROOMS.map((r) => ({ g: r.n, tabs: r.tabs.flat().map((id) => ({ id, n: [t("ja", "tab_" + id), t("en", "tab_" + id)] })) })),
+      // Mastery Track の行の区分（[日, 英]）。印は並び順で保存されるので、元のデータは末尾に足す
+      rows: {
+        issues: [["論点思考の型", "Issue thinking"], ["仮説思考の型", "Hypothesis thinking"], ["仮説トレーナー", "Hypothesis trainer"], ["変換ドリル", "Conversion drills"], ["論点マップ", "Issue map"]],
+        consult: CONSULT_PHASES.map((x) => x.t), value: VALUE_TREE.map((x) => x.t),
+        architect: ARCH_SECTIONS.map((x) => [x.titleJa.replace(/ — .*/, ""), x.titleEn.replace(/ — .*/, "")]).concat([["参照アーキテクチャ", "Reference architectures"]]),
+        cases: CASE_CARDS.map((x, i) => { const e = [["製造", "Manufacturing"], ["金融", "Finance"], ["小売", "Retail"], ["物流", "Logistics"], ["製薬", "Pharma"], ["公共", "Public sector"], ["エネルギー", "Energy"], ["建設", "Construction"]].find((y) => x.ind.startsWith(y[0])); return [`CASE ${i + 1} ${x.ind.replace(/（.*/, "")}`, `CASE ${i + 1} ${e ? e[1] : ""}`]; }),
+        wdrill: WD_KINDS.map((x) => x.n), live: LIVE_PERSONAS.map((x) => x.name),
+        lexicon: Object.keys(LX_CAT_KEY).map((c) => [c, t("en", LX_CAT_KEY[c])]), factbook: FB_CATS.map((c) => [c, FACTBOOK_CATS_EN.c[c] || c]),
+        scenes: NOVA_GUIDES.map((x) => [x.ja.replace(/ — .*/, ""), x.en]),
+      },
     };
   })();
   return GafaHub;

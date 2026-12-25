@@ -90,10 +90,16 @@ note は `notes_bs.py`（Book-Summary）、TechHub「実務論点マップ」は
 データは `data/aitools-howto/`（README に決まり）。`python3 -I data/aitools-howto/build.py` で検査して生成部品（`218-HOWTO_DATA.jsx`）を作る。生成部品は手で直さない。
 動画の発信者の説明と、出典を開いて確かめたことを分けて書く。動画を足すときは、先に実務論点マップへ記事を入れる。
 
-## トップの「今日の学習プラン」を作り直す・直すとき
-4週間・28日分の計画。`data/plan/build.py` の一覧（読み物の順、クイズのテーマ、週の到達点）と開始日を直し、`python3 -I data/plan/build.py` で検査して `86-PLAN_DATA.jsx` を作る（部品は手で直さない。`--list` で28日分を文字で見る）。画面は `87-plan.jsx`。
-配分の条件（平日180分＝朝120・夜60、休日270分、日曜の朝に振り返り、土曜に予備60分、語学・講座・心身は含めない）は利用者が決めたもの。変えるときは利用者に確かめる。
-次の4週間を作るときは開始日を変える（土曜はじまり）。計画の id が変わり、付けた印は新しい計画に引き継がれない。
+## トップの Daily Plan（4週間の学習計画）を作り直す・直すとき
+4週間・28日分の計画。`data/plan/build.py` の一覧（読み物の順、クイズの割り振り、週の到達点）と開始日を直し、`python3 -I data/plan/build.py` で検査して `86-PLAN_DATA.jsx` を作る（部品は手で直さない。`--list` で28日分を文字で見る）。画面は `87-plan.jsx`。
+- 分数は決め打ちにしない。`data/plan/volume.json`（教材の実測の字数と問題数）から計算する。教材を大きく変えたら、ビルドのあとに `NODE_PATH=/opt/node-tools/node_modules node data/plan/measure.mjs` で測り直す。
+- どの項目にも「どこからどこまで」（問題の番号・節・冊数）と、時間の計算の中身を書く。朝・夜や前半・後半には分けない。
+- 配分の条件（平日は3時間まで、休日は4〜5時間、日曜に振り返り60分、土曜に予備60分、語学・講座・心身は含めない）は利用者が決めたもの。変えるときは利用者に確かめる。
+- 次の4週間を作るときは開始日を変える（土曜はじまり）。計画の id が変わり、付けた印は新しい計画に引き継がれない。
+- トップの Daily の4つ（Plan・Review・Others・info）は名前と見出しの形をそろえる。Plan に付けた印は、Daily Others と Mastery Track にも付く。
+
+## TechHub のタブと Mastery Track
+Mastery Track の TechHub の行は、分類・順番・タブの名前を TechHub のタブ一覧（`219-THNAV.jsx` の `TH_ROOMS`）から自動で受け取る。タブを足したら `90-portal.jsx` の `MQ_TAB_ROWS` に行を足す（もれは `validate-thnav.mjs` がビルドの前に止める）。行の区分は並び順で記録しているので、分けたり移したりするときは `MQ_LAYOUT` を1つ上げて移し替えを書く。
 
 ## 正解の番号を、正解を伏せて解き直して確かめるとき
 `.claude/skills/quiz-key-audit/` の手順に従う（`export.py` で正解を伏せた問題を書き出し、解答役が解いた結果を `compare.py` で突き合わせ、食い違った問題だけを読んで確かめる）。

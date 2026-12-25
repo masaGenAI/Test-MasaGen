@@ -85,6 +85,10 @@ def is_data_line(line):
     t = line.lstrip()
     if t.startswith(('{"d"', '{"id"', '{ cat:', '{"cat"', '{d:', '{"q', '{"qJa"', '{"j"', '{ d:')):
         return True
+    # Daily Plan の1日分（86-PLAN_DATA.jsx）。「1〜27問目（全106問）」のような範囲を書く行で、数は data/plan/ の実測から作る。
+    # 問題集の実数と合っているかは、ビルドの前の validate-plan.mjs（measure.mjs --check）が見る
+    if t.startswith('[{"k":"') and '"r":[' in t:
+        return True
     # 英訳の辞書（日本語→英語）。キーは記事題名や図の文言そのものなので、件数の主張として数えない
     if t.startswith('const TH_EN = '):
         return True
@@ -139,20 +143,20 @@ for h in HTML:
     if h.exists():
         rows += scan(h, h.name)
 
-# Mastery Track：TechHub の行（BOOTCAMP_QUEST の mega・practice）が並び順 MQ_TECH_ORDER に入っているか。
-# 入れ忘れた行は最後の PLAYBOOK の下に回り、利用者から見えにくくなる（2026-12 に AIスタックの行がそうなっていた）。
+# Mastery Track：TechHub の行（BOOTCAMP_QUEST の mega・practice）が、タブとの対応表 MQ_TAB_ROWS に入っているか。
+# 分類・順番・タブの名前は TechHub（TH_ROOMS）から自動で受け取るので、ここでは行の入れ忘れだけを見る（ビルドの前の validate-thnav.mjs も同じことを見る）。
 def mastery_order_gaps(path):
     src = path.read_text(encoding="utf-8")
     try:
-        a, b = src.index("const BOOTCAMP_QUEST"), src.index("const MQ_TECH_ORDER")
+        a, b = src.index("const BOOTCAMP_QUEST"), src.index("const MQ_TAB_ROWS")
         c = src.index("const MQ_TECH_GROUPS", b)
     except ValueError:
-        return []
+        return [("MISMATCH", path.name, 1, "Mastery Track の対応表", "MQ_TAB_ROWS が見つからない", "", "")]
     seg, order_seg = src[a:b], src[b:c]
     ids = re.findall(r'\{\s*id:\s*"(Q-M[A-Z0-9-]*)",\s*name:\s*\["([^"]*)"', seg) + re.findall(r'\{"id":\s*"(Q-P\d+)",\s*"name":\s*\["([^"]*)"', seg)
-    order = set(re.findall(r'"(Q-[A-Z0-9-]+)"', order_seg))
+    order = set(re.findall(r'"(Q-[A-Z0-9-]+)"', order_seg)) | {"Q-P21"}  # Q-P21 は「場面から探す」
     line_of = lambda i: src.count("\n", 0, src.index(f'"{i}"', a)) + 1
-    return [("MISMATCH", path.name, line_of(i), "Mastery Track の並び順の漏れ", f"{i} {n}", "MQ_TECH_ORDER に入れる", "")
+    return [("MISMATCH", path.name, line_of(i), "Mastery Track の行の入れ忘れ", f"{i} {n}", "MQ_TAB_ROWS に入れる", "")
             for i, n in ids if i not in order]
 
 

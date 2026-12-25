@@ -1,14 +1,14 @@
 // @@nova-part 85-today.jsx
 // ================================================================
-// Project-Nova : Portal Shell — 今日のメニュー（ハブ横断）
-// 各ハブがばらばらに持っている「期限が来た間隔反復」「間違えた問題の控え」「正答率の低い分野」を読み、
-// 決めた時間（15・30・60分）に収まる分だけ、優先順に1本に並べて出す。「開く」で該当の画面へ移る。
-//   優先順：1) 期限が来た間隔反復（期限が古い順）  2) 間違えた問題の控え（古い順）  3) 正答率が低い分野（低い順）
+// Project-Nova : Portal Shell — Daily Review（間違えた問題と、期限が来た復習だけを集めた一覧）
+// 各ハブがばらばらに持っている「期限が来た間隔反復」「間違えた問題」「正答率の低い分野」を読み、
+// 決めた時間（15・30・60分）に収まる分だけ、優先順に1本に並べて出す。「開く」で該当の画面へ移る。Daily Plan の復習の回もここを使う。
+//   優先順：1) 期限が来た間隔反復（期限が古い順）  2) 間違えた問題（古い順）  3) 正答率が低い分野（低い順）
 // 各ハブの記録は読むだけで書き換えない。保存するのは時間の設定と開閉だけ（nova_today_v1）。
 // 項目は、復習を済ませる・解き直すと各ハブの記録が変わり、次に数え直したときに自然に消える。
 // ================================================================
 const NOVA_TODAY_KEY = "nova_today_v1";
-const NOVA_TODAY_SEC_PER_Q = 45; // 1問あたりの目安（秒）
+const NOVA_TODAY_SEC_PER_Q = 60; // 1問あたりの目安（秒）。data/plan/volume.json の実測（約40〜70秒）に合わせた
 const NOVA_TODAY_BUDGETS = [15, 30, 60];
 const NOVA_TODAY_WEAK_MIN = 4; // 弱点に数える最小の解答数
 const NOVA_TODAY_WEAK_ACC = 0.7; // 正答率がこれ未満の分野を弱点とする
@@ -26,6 +26,17 @@ const NOVA_TODAY_WEAK_TO = {
   aics_study_v2: "certification/aicx", pl900_study_v2: "certification/pl900",
   govdojo_stats_v1: "megatech", noteissue_stats_v1: "megatech", slalom_stats_v1: "megatech",
 };
+// 間違えた問題を持っている記録（資格の復習リスト NOVA_REVIEW_KEYS のほかに）。n: 記録 → いま残っている数、t: いちばん古い時刻
+const novaTodayTrue = (v) => Object.keys(v).filter((k) => v[k] && /^\d+$/.test(k)).length;
+const NOVA_TODAY_WRONG = [
+  { key: "consulting-thinking-hub-v1", name: ["Consulting Hub 応用クイズ", "Consulting Hub applied quiz"], to: "consulting/quiz", how: ["「苦手復習」を ON にすると、間違えた問題だけになります", "Turn on “Review Misses” to see only the misses"],
+    n: (v) => Object.keys(v).filter((k) => /^\d+$/.test(k) && v[k] && v[k].ok === false).length, t: (v) => Object.keys(v).filter((k) => /^\d+$/.test(k) && v[k] && v[k].ok === false && +v[k].t).map((k) => +v[k].t) },
+  { key: "clf_c02_dashboard_v1", name: ["CLF-C02", "CLF-C02"], to: "certification/clf", how: ["「復習」タブを開く", "Open the Review tab"], n: (v) => Object.keys(v.wrong || {}).length },
+  ...[["noteissue", "実務論点マップ", "Practice Issue Map", "megatech/noteissues"], ["govdojo", "ガバナンス道場 判定演習", "Governance Dojo drills", "megatech/govdojo/quiz"], ["itsec", "ITセキュリティ基盤", "IT Security Foundations", "megatech/itsec"], ["axcheck_core", "理解度チェック 基礎", "Check — Core", "megatech/checkcore"],
+    ["axcheck_ax", "理解度チェック AX実務", "Check — AX", "megatech/checkax"], ["aistack", "AIスタック", "AI stack", "megatech/aistack"], ["slalom", "Slalom変革道場", "Slalom Dojo", "megatech/slalom"]]
+    .map(([k, ja, en, to]) => ({ key: k + "_wrong_v1", name: ["TechHub " + ja, "TechHub " + en], to, how: ["テーマの並びの「復習」を押す", "Choose “Review” in the theme list"], n: novaTodayTrue })),
+  { key: "acad_quiz_score_v1", name: ["TechHub AIアーキテクト道場", "TechHub AI Architect Dojo"], to: "megatech/architect", how: ["「確認クイズ」を開く", "Open the quiz screen"], n: (v) => Object.keys(v).filter((k) => v[k] === false).length },
+];
 const novaTodayWeakTo = (key) => {
   if (NOVA_TODAY_WEAK_TO[key]) return NOVA_TODAY_WEAK_TO[key];
   const m = /^([a-z0-9]+)_hub_study_v\d+$/.exec(key);
@@ -59,10 +70,21 @@ async function novaTodayCollect() {
     const cert = novaReviewLabel(k);
     items.push({ pri: 2, kind: "queue", n: vs.length, age: oldest ? now - oldest : 0, name: [cert, cert], to: "certification/" + k.replace(/_(review|wrong)_v\d+$/, "").replace(/_/g, "") });
   }
+  // 資格以外のハブと CLF の間違い。2026-12-26 までここを読んでいなかったので、Consulting などで間違えても一覧が空のままだった
+  const wrong = NOVA_TODAY_WRONG.concat((FinanceHubModule.WEAK_KEYS || []).map((x) => ({ key: x.key, name: ["Finance Hub " + x.label[0], "Finance Hub " + x.label[1]], to: "finance/" + x.key.split("_")[1], how: ["「まちがえた問題」で絞る", "Filter by “Missed”"], n: (v) => Object.keys(v).filter((k) => v[k] && v[k].correct === false).length })));
+  for (const s of wrong) {
+    const v = await get(s.key);
+    if (!v || typeof v !== "object") continue;
+    const n = s.n(v), ts = s.t ? s.t(v) : [];
+    if (n) items.push({ pri: 2, kind: "queue", n, age: ts.length ? Math.max(0, now - Math.min(...ts)) : 0, name: s.name, to: s.to, how: s.how });
+  }
   for (const src of WEAK_SOURCES) {
+    if (!src.key) continue;
     const parsed = await get(src.key);
     if (!parsed || typeof parsed !== "object") continue;
     const table = src.kind === "prog" ? (parsed.progress || {}) : parsed;
+    // AIGP・CISA などは、間違えた問題を同じ保存の中の review に並べている
+    if (Array.isArray(parsed.review) && parsed.review.length) items.push({ pri: 2, kind: "queue", n: parsed.review.length, age: 0, name: src.hub, to: novaTodayWeakTo(src.key), how: ["「復習」を開く", "Open Review"] });
     Object.entries(table).forEach(([dom, v]) => {
       if (!v || typeof v !== "object") return;
       const a = Number(v.attempts != null ? v.attempts : v.a) || 0;
@@ -98,6 +120,7 @@ function NovaToday({ lang }) {
   const [open, setOpen] = useState(true);
   const [budget, setBudget] = useState(30);
   const [items, setItems] = useState(null);
+  const box = useRef(null);
   const load = () => { novaTodayCollect().then(setItems, () => setItems([])); };
   useEffect(() => {
     (async () => {
@@ -112,7 +135,10 @@ function NovaToday({ lang }) {
     // 別のタブやアプリから戻ってきたときに数え直す
     const onShow = () => { if (!document.hidden) load(); };
     document.addEventListener("visibilitychange", onShow);
-    return () => document.removeEventListener("visibilitychange", onShow);
+    // Daily Plan の「復習」から来たとき：開いて、この位置まで送る
+    const onOpen = () => { setOpen(true); load(); setTimeout(() => { try { box.current.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {} }, 40); };
+    window.addEventListener("nova-review-open", onOpen);
+    return () => { document.removeEventListener("visibilitychange", onShow); window.removeEventListener("nova-review-open", onOpen); };
   }, []);
   const save = (b, o) => { try { window.storage.set(NOVA_TODAY_KEY, JSON.stringify({ budget: b, open: o })).catch(() => {}); } catch (e) {} };
   const toggle = () => { const v = !open; setOpen(v); save(budget, v); };
@@ -134,37 +160,29 @@ function NovaToday({ lang }) {
       const d = days(it.age);
       return en
         ? `${it.take} missed question${it.take === 1 ? "" : "s"} to redo${it.take < it.n ? ` (of ${it.n})` : ""}${d > 0 ? ` · oldest from ${d} day${d === 1 ? "" : "s"} ago` : ""}`
-        : `間違えた問題の控え ${it.take}問${it.take < it.n ? `（全${it.n}問のうち）` : ""}${d > 0 ? `・いちばん古いのは${d}日前` : ""}`;
+        : `間違えた問題 ${it.take}問${it.take < it.n ? `（全${it.n}問のうち）` : ""}${d > 0 ? `・いちばん古いのは${d}日前` : ""}`;
     }
     const pct = Math.round(it.acc * 100);
     return en
       ? `${it.dom[1]}: ${pct}% correct (${it.c}/${it.a}) → redo ${it.take}`
       : `${it.dom[0]}：正答率${pct}%（${it.c}/${it.a}）→ ${it.take}問解き直す`;
   };
+  const total = (items || []).reduce((a, it) => a + (it.kind === "weak" ? 0 : it.n), 0);
+  const nothing = items !== null && !(items || []).length;
   const restText = [
     rest.srs ? (en ? `${rest.srs} due reviews` : `復習 ${rest.srs}問`) : "",
-    rest.queue ? (en ? `${rest.queue} missed questions` : `控え ${rest.queue}問`) : "",
+    rest.queue ? (en ? `${rest.queue} missed questions` : `間違い ${rest.queue}問`) : "",
     rest.weak ? (en ? `${rest.weak} weak area${rest.weak === 1 ? "" : "s"}` : `弱点 ${rest.weak}分野`) : "",
   ].filter(Boolean).join(en ? ", " : "・");
   const chip = (on) => ({ fontSize: 11, fontWeight: 700, color: on ? "#fff" : NOVA.sub, background: on ? NOVA.accent : "transparent", border: `1px solid ${on ? NOVA.accent : NOVA.line}`, borderRadius: 999, padding: "2px 11px", cursor: "pointer" });
 
   return (
-    <div style={{ margin: "18px 0 4px" }}>
-      <div onClick={toggle} role="button" aria-expanded={open} aria-label={en ? "Today's menu" : "今日のメニュー"} style={{ display: "flex", alignItems: "center", gap: 10, cursor: "pointer", padding: "2px 0" }}>
-        <span style={{ color: NOVA.faint, fontSize: 10, width: 10, flexShrink: 0 }}>{open ? "▾" : "▸"}</span>
-        <span style={{ width: 26, height: 26, borderRadius: 8, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 13, color: "#fff", background: NOVA.accent }}>◷</span>
-        <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", lineHeight: 1.2 }}>
-          <span style={{ fontFamily: NOVA_SERIF, fontSize: 15.5, fontWeight: 700, color: NOVA.ink, letterSpacing: 0.2 }}>{en ? "Today's Menu" : "今日のメニュー"}</span>
-          <span style={{ fontSize: 8.5, fontWeight: 800, letterSpacing: 1.2, color: "#fff", background: NOVA.accent, borderRadius: 999, padding: "2px 8px" }}>{en ? "CROSS-HUB" : "横断"}</span>
-          {!open && items !== null ? (
-            <span style={{ fontSize: 11.5, color: NOVA.sub }}>
-              {plan.length ? (en ? `${plan.length} item${plan.length === 1 ? "" : "s"} · about ${mins(used)} min` : `${plan.length}件・約${mins(used)}分`) : (en ? "nothing due" : "今日の分はありません")}
-            </span>
-          ) : null}
-        </div>
-      </div>
-      <NovaRule margin="6px 0 10px" />
-      {open && (
+    <div ref={box} style={{ margin: "18px 0 4px", scrollMarginTop: 12 }} data-nova-review="">
+      <NovaDailyHead open={open} onToggle={toggle} icon="◷" bg={"linear-gradient(135deg,#17406F,#3E8FD6)"} title="Daily Review" badge={en ? "REDO" : "解き直し"}
+        sub={en ? "Questions you missed and reviews that are due, from TechHub, Consulting, Finance and Certification" : "TechHub・Consulting・Finance・資格で間違えた問題と、期限が来た復習を集めた一覧"}
+        right={items === null ? "" : plan.length ? (en ? <><b style={{ color: NOVA.accent }}>{total}</b> waiting</> : <>残り <b style={{ color: NOVA.accent }}>{total}</b>問</>) : (en ? "Nothing now" : "いまはなし")} />
+      {open && nothing ? <div style={{ fontSize: 12, color: NOVA.sub, lineHeight: 1.7, padding: "0 0 8px" }}>{en ? "Nothing to redo yet. Questions you miss in TechHub, Consulting, Finance or Certification will appear here." : "いまは解き直すものがありません。TechHub・Consulting・Finance・資格で間違えた問題が、ここに出ます。"}</div> : null}
+      {open && !nothing && (
         <div style={{ padding: "0 0 8px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 10, flexWrap: "wrap" }}>
             <span style={{ fontSize: 11.5, color: NOVA.sub, marginRight: 2 }}>{en ? "Time today" : "今日の時間"}</span>
@@ -180,7 +198,7 @@ function NovaToday({ lang }) {
             <div style={{ fontSize: 12, color: NOVA.sub, lineHeight: 1.7 }}>
               {restText
                 ? (en ? `Nothing fits in ${budget} minutes. Waiting: ${restText}. Choose a longer time to see them.` : `${budget}分に収まる項目がありません。待っているもの：${restText}。時間を長くすると出ます。`)
-                : (en ? "No reviews are due, no missed questions are waiting, and no area with 4+ answers is under 70%. Carry on with the Mastery Track below." : "期限が来た復習・間違えた問題の控え・正答率70%未満の分野（解答4問以上）は、いまありません。下の Mastery Track の続きへどうぞ。")}
+                : (en ? "Nothing to redo now." : "いまは解き直すものがありません。")}
             </div>
           ) : (
             <>
@@ -209,7 +227,7 @@ function NovaToday({ lang }) {
           <div style={{ fontSize: 10.5, color: NOVA.faint, marginTop: 6, lineHeight: 1.6 }}>
             {en
               ? `Order: due reviews, then missed questions, then weak areas. Estimated at ${NOVA_TODAY_SEC_PER_Q} seconds per question. Reads each hub's records on this device; it does not change them.`
-              : `並び順は、期限が来た復習 → 間違えた問題の控え → 正答率の低い分野。1問${NOVA_TODAY_SEC_PER_Q}秒で見積もっています。この端末にある各ハブの記録を読むだけで、書き換えません。`}
+              : `並び順は、期限が来た復習 → 間違えた問題 → 正答率の低い分野（70%未満）。1問${NOVA_TODAY_SEC_PER_Q}秒で見積もっています。この端末にある各ハブの記録を読むだけで、書き換えません。`}
           </div>
         </div>
       )}

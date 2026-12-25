@@ -50,5 +50,21 @@ const gov = rows('GOV_NAV_GROUPS');
 same('ガバナンス道場', gov, shown(body('GovDojo'), 'mode'));
 same('ガバナンス道場（番地 GOV_MODES）', gov, (text.match(/^const GOV_MODES = \[([^\]]*)\]/m)[1].match(/\w+/g) || []));
 same('育成プログラム', text.match(/^const SG_VIEWS = \[([^\]]*)\]/m)[1].match(/\w+/g), shown(body('SgProgram'), 'v'));
+// Mastery Track（90-portal.jsx の MQ_TAB_ROWS）：どのタブにも行があり、どの行も1つのタブだけに入っていること。
+// 2026-12-25 まで「基礎」の行に4タブ、「商談実戦」に4タブが入り、価値ドライバーは TechHub と別の分類にあり、用語辞典は行が無かった。
+const portal = fs.readFileSync(path.join(dir, '..', '90-portal.jsx'), 'utf8');
+const tr = portal.match(/^const MQ_TAB_ROWS = (\{[\s\S]*?\n\});/m);
+if (!tr) err.push('Mastery Track の MQ_TAB_ROWS が見つからない');
+else {
+  const T = new Function('return ' + tr[1])(), ids = Object.values(T).flat();
+  const quest = portal.slice(portal.indexOf('const BOOTCAMP_QUEST = {'), portal.indexOf('const MQ_TAB_ROWS'));
+  const rowsAll = [...quest.matchAll(/\{ ?"?id"?: "(Q-(?:M\w+|P\d+))"/g)].map((m) => m[1]);
+  tabs.filter((x) => !(T[x] || []).length).forEach((x) => err.push(`Mastery Track に行が無いタブ: ${x}`));
+  Object.keys(T).filter((x) => !tabs.includes(x)).forEach((x) => err.push(`MQ_TAB_ROWS にあるが、TechHub に無いタブ: ${x}`));
+  ids.filter((x, i) => ids.indexOf(x) !== i).forEach((x) => err.push(`Mastery Track の行が2つのタブに入っている: ${x}`));
+  ids.filter((x) => !rowsAll.includes(x)).forEach((x) => err.push(`MQ_TAB_ROWS にあるが、行が無い: ${x}`));
+  rowsAll.filter((x) => !ids.includes(x) && x !== 'Q-P21').forEach((x) => err.push(`Mastery Track の行が、どのタブにも入っていない: ${x}`));
+  rowsAll.filter((x, i) => rowsAll.indexOf(x) !== i).forEach((x) => err.push(`Mastery Track の行の番号が重なっている: ${x}`));
+}
 if (err.length) { console.error('✗ TechHub の一覧とタブが食い違う:\n - ' + err.join('\n - ')); process.exit(1); }
-console.log(`✓ TechHub の一覧: ${tabs.length} タブ・${rooms.length} 行、もれと重なりなし`);
+console.log(`✓ TechHub の一覧: ${tabs.length} タブ・${rooms.length} 行、もれと重なりなし（Mastery Track も同じ並び）`);

@@ -156,7 +156,7 @@ const UI = {
   correct: ["正解", "Correct"],
   wrong: ["不正解", "Incorrect"],
   // アーキクイズ
-  aq_intro: ["図面で学んだ構成を、手を動かして定着させるクイズ。4形式を切り替えられます。その場で正誤と解説が出ます。", "Reinforce the architectures you learned in the Diagrams, hands-on. Switch between 4 formats; instant feedback and explanations."],
+  aq_intro: ["図面で学んだ構成を、手を動かして定着させるクイズ。5形式を切り替えられます。その場で正誤と解説が出ます。", "Reinforce the architectures you learned in the Diagrams, hands-on. Switch between 5 formats; instant feedback and explanations."],
   aq_node: ["ノード当て", "Find the Node"],
   aq_choice: ["四択判断", "Multiple Choice"],
   aq_fill: ["空欄埋め", "Fill the Blank"],
@@ -171,6 +171,9 @@ const UI = {
   aq_sound: ["妥当な設計だ", "Sound design"],
   aq_hasproblem: ["問題がある（アンチパターン）", "Has a problem (anti-pattern)"],
   aq_isanti: ["これはアンチパターンです", "this is an anti-pattern"],
+  aq_issound: ["これは妥当な設計です", "this design is sound"],
+  aq_whysound: ["妥当な理由：", "Why it is sound: "],
+  aq_pair: ["対になるアンチパターン", "The matching anti-pattern"],
   aq_problem: ["問題点", "Problem"],
   aq_fix: ["正しい設計：", "Correct design: "],
   // 業界別パターン

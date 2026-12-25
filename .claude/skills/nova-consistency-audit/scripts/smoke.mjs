@@ -47,8 +47,8 @@ console.log('  ' + pick(t, /問題は合計[^。]+。/));
 console.log('  ' + pick(t, /\d+\/\d+資格/));
 
 // 2. 各ハブを開く（開けること・実行時エラーがないこと）
-// ポータルの「Daily Others」にも TechHub・Consulting Hub・Finance Hub という名前の記録ボタンがあるので、そこは除いてハブの入口を押す
-const hubLink = (h) => page.getByText(h, { exact: true }).and(page.locator(':not([data-nova-daily] *)')).first();
+// ポータルの Daily Plan・Review・Others にも TechHub・Consulting Hub・Finance Hub という名前が出るので、そこは除いてハブの入口を押す
+const hubLink = (h) => page.getByText(h, { exact: true }).and(page.locator(':not([data-nova-daily] *, [data-nova-plan] *, [data-nova-review] *)')).first();
 const hubs = ['Consulting Hub', 'TechHub', 'Finance Hub', 'Certification Hub', 'Language Hub', 'Linguistics Hub', 'Book-Summary', 'Learning Tracker', 'Anything Memo', 'Training Hub', 'Side Work Hub'];
 console.log('■ ハブ');
 for (const h of hubs) {

@@ -385,6 +385,10 @@ function ArchQuizView() {
   const [score, setScore] = useState({ node: 0, choice: 0, fill: 0, anti: 0, order: 0 });
   const [seen, setSeen] = useState({ node: 0, choice: 0, fill: 0, anti: 0, order: 0 });
   const slot = useQuizSlot("gafa_archquiz_resume_v1");
+  // アンチパターンの何周目か（周ごとに、問題がある設計と妥当な設計が入れ替わる）
+  const [lap, setLap] = useState(0);
+  const saveLap = (v) => { setLap(v); try { window.storage.set("gafa_archquiz_anti_v1", JSON.stringify({ lap: v })); } catch (e) {} };
+  useEffect(() => { (async () => { try { const r = await window.storage.get("gafa_archquiz_anti_v1"); const v = r && r.value ? JSON.parse(r.value) : null; if (v && v.lap > 0) setLap(Math.floor(v.lap)); } catch (e) {} })(); }, []);
   // オンデマンド翻訳: "mode:idx" -> 翻訳済みオブジェクト。永続キャッシュ。
   const [trans, setTrans] = useState({});
   const [transBusy, setTransBusy] = useState(false);
@@ -446,7 +450,7 @@ function ArchQuizView() {
     if (m === "choice" || m === "order") return it.qEn && Array.isArray(it.optsEn) && it.expEn ? { q: it.qEn, opts: it.optsEn, exp: it.expEn } : null;
     if (m === "fill") return it.titleEn && it.descEn && Array.isArray(it.chainEn) && it.aEn && Array.isArray(it.optsEn) && it.expEn
       ? { title: it.titleEn, desc: it.descEn, chain: it.chainEn, a: it.aEn, opts: it.optsEn, exp: it.expEn } : null;
-    if (m === "anti") return it.sceneEn && it.fixEn ? { scene: it.sceneEn, bad: it.badEn, why: it.whyEn, fix: it.fixEn } : null;
+    if (m === "anti") return it.sceneEn && it.fixEn ? { scene: it.sceneEn, good: it.goodEn, bad: it.badEn, why: it.whyEn, fix: it.fixEn } : null;
     return null;
   };
   // EN表示かつ未翻訳なら自動翻訳（フックは最上位で）。静的英語があればそれを最優先。
@@ -471,7 +475,7 @@ function ArchQuizView() {
     setIdx((i) => i + 1);
   };
   const prevQ = () => { if (idx > 0) { setPicked(null); setAnswered(false); setIdx((i) => i - 1); } };
-  const restart = () => { setIdx(0); setPicked(null); setAnswered(false); setDone(false); setScore((s) => ({ ...s, [mode]: 0 })); setSeen((s) => ({ ...s, [mode]: 0 })); };
+  const restart = () => { if (mode === "anti") saveLap(lap + 1); setIdx(0); setPicked(null); setAnswered(false); setDone(false); setScore((s) => ({ ...s, [mode]: 0 })); setSeen((s) => ({ ...s, [mode]: 0 })); };
 
   return (
     <div>
@@ -486,10 +490,10 @@ function ArchQuizView() {
         <span style={{ flex: 1 }} />
         <span style={{ fontSize: 12, color: C.teal }}>{t(lang, "aq_score")} {score[mode]} / {seen[mode]}</span>
         <button className="gh-btn" style={{ fontSize: 11, padding: "3px 9px", borderColor: C.teal, color: C.teal }}
-          onClick={() => slot.save({ mode, idx, picked, answered, done, score, seen }, modeLabel)}>{slot.meta ? (lang === "en" ? "💾 Saved" : "💾 保存済") : (lang === "en" ? "💾 Save" : "💾 セーブ")}</button>
+          onClick={() => slot.save({ mode, idx, picked, answered, done, score, seen, lap }, modeLabel)}>{slot.meta ? (lang === "en" ? "💾 Saved" : "💾 保存済") : (lang === "en" ? "💾 Save" : "💾 セーブ")}</button>
         {slot.meta && (
           <button className="gh-btn" style={{ fontSize: 11, padding: "3px 9px" }}
-            onClick={async () => { const d = await slot.read(); if (!d) return; setMode(d.mode || "node"); setIdx(d.idx || 0); setPicked(d.picked == null ? null : d.picked); setAnswered(!!d.answered); setDone(!!d.done); setScore(d.score || score); setSeen(d.seen || seen); }}>{lang === "en" ? "▶ Resume" : "▶ 続きから"}</button>
+            onClick={async () => { const d = await slot.read(); if (!d) return; setMode(d.mode || "node"); setIdx(d.idx || 0); const old = d.mode === "anti" && d.lap == null; if (d.lap != null) setLap(d.lap); setPicked(old || d.picked == null ? null : d.picked); setAnswered(!old && !!d.answered); setDone(!!d.done); setScore(d.score || score); setSeen(d.seen || seen); }}>{lang === "en" ? "▶ Resume" : "▶ 続きから"}</button>
         )}
       </div>
       {lang === "en" && (
@@ -506,7 +510,7 @@ function ArchQuizView() {
           <div className="gh-display" style={{ fontSize: 18, marginBottom: 8 }}>{lang === "en" ? "Mode complete" : "このモードを一周しました"}</div>
           <div style={{ fontSize: 14, color: C.teal, marginBottom: 14 }}>{t(lang, "aq_score")} {score[mode]} / {seen[mode]}（{seen[mode] ? Math.round(score[mode] / seen[mode] * 100) : 0}%）</div>
           <button className="gh-btn gh-btn-primary" onClick={restart}>{lang === "en" ? "Restart this mode" : "このモードをもう一度"}</button>
-          <div style={{ fontSize: 11.5, color: C.muted, marginTop: 10 }}>{lang === "en" ? "Pick another mode from the tabs above." : "他のモードは上のタブから選べます。"}</div>
+          <div style={{ fontSize: 11.5, color: C.muted, marginTop: 10 }}>{mode === "anti" ? (lang === "en" ? "On the next lap, sound and flawed designs swap places. " : "もう一周すると、妥当な設計と問題がある設計が入れ替わります。") : ""}{lang === "en" ? "Pick another mode from the tabs above." : "他のモードは上のタブから選べます。"}</div>
         </Card>
       )}
 
@@ -609,27 +613,32 @@ function ArchQuizView() {
       )}
 
       {/* アンチパターン */}
-      {!done && mode === "anti" && (
+      {!done && mode === "anti" && (() => { const isBad = archAntiBad(idx, list.length, lap), v = tq || q, hit = (picked === "bad") === isBad; return (
         <Card>
           <div style={{ fontSize: 11, color: C.wineInk, letterSpacing: ".2em", marginBottom: 6 }}>{modeLabel}（{idx + 1}/{list.length}）</div>
-          <div style={{ fontSize: 13.5, lineHeight: 1.8, background: C.surface2, borderRadius: 8, padding: "12px 14px", marginBottom: 12, borderLeft: `3px solid ${C.wine}` }}>
-            {tq ? tq.scene : q.scene}
+          <div style={{ fontSize: 13.5, lineHeight: 1.8, background: C.surface2, borderRadius: 8, padding: "12px 14px", marginBottom: 12, borderLeft: `3px solid ${C.gold}` }}>
+            {isBad ? v.scene : v.good || v.scene}
           </div>
           <div style={{ fontSize: 12, color: C.muted, marginBottom: 10 }}>{t(lang, "aq_antiq")}</div>
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-            <button className="gh-btn" onClick={() => choose("ok", false)} disabled={answered}
-                    style={answered && picked === "ok" ? { borderColor: C.wine, color: C.wineInk } : {}}>{t(lang, "aq_sound")}</button>
-            <button className="gh-btn" onClick={() => choose("bad", true)} disabled={answered}
-                    style={answered && picked === "bad" ? { borderColor: C.teal, color: C.teal } : {}}>{t(lang, "aq_hasproblem")}</button>
+            <button className="gh-btn" onClick={() => choose("ok", !isBad)} disabled={answered}
+                    style={answered && picked === "ok" ? { borderColor: hit ? C.teal : C.wine, color: hit ? C.teal : C.wineInk } : {}}>{t(lang, "aq_sound")}</button>
+            <button className="gh-btn" onClick={() => choose("bad", isBad)} disabled={answered}
+                    style={answered && picked === "bad" ? { borderColor: hit ? C.teal : C.wine, color: hit ? C.teal : C.wineInk } : {}}>{t(lang, "aq_hasproblem")}</button>
           </div>
           {answered && (
             <div style={{ marginTop: 12, fontSize: 12.5, lineHeight: 1.8 }}>
-              <div style={{ color: picked === "bad" ? C.teal : C.wine, fontWeight: 700, marginBottom: 6 }}>
-                {(picked === "bad" ? t(lang, "correct") : t(lang, "wrong")) + " — " + t(lang, "aq_isanti")}
+              <div style={{ color: hit ? C.teal : C.wineInk, fontWeight: 700, marginBottom: 6 }}>
+                {(hit ? t(lang, "correct") : t(lang, "wrong")) + " — " + t(lang, isBad ? "aq_isanti" : "aq_issound")}
               </div>
               <div style={{ background: C.bg, borderRadius: 8, padding: "10px 12px", border: `1px solid ${C.line}` }}>
-                <div style={{ marginBottom: 6 }}><span style={{ color: C.wineInk, fontWeight: 700 }}>{t(lang, "aq_problem")}（{tq ? tq.bad : q.bad}）：</span>{tq ? tq.why : q.why}</div>
-                <div><span style={{ color: C.teal, fontWeight: 700 }}>{t(lang, "aq_fix")}</span>{tq ? tq.fix : q.fix}</div>
+                {isBad ? (<>
+                  <div style={{ marginBottom: 6 }}><span style={{ color: C.wineInk, fontWeight: 700 }}>{t(lang, "aq_problem")}{lang === "en" ? ` (${v.bad}): ` : `（${v.bad}）：`}</span>{v.why}</div>
+                  <div><span style={{ color: C.teal, fontWeight: 700 }}>{t(lang, "aq_fix")}</span>{v.fix}</div>
+                </>) : (<>
+                  <div style={{ marginBottom: 6 }}><span style={{ color: C.teal, fontWeight: 700 }}>{t(lang, "aq_whysound")}</span>{v.fix}</div>
+                  <div><span style={{ color: C.wineInk, fontWeight: 700 }}>{t(lang, "aq_pair")}{lang === "en" ? ` (${v.bad}): ` : `（${v.bad}）：`}</span>{v.scene} {v.why}</div>
+                </>)}
               </div>
             </div>
           )}
@@ -638,7 +647,7 @@ function ArchQuizView() {
             <button className="gh-btn gh-btn-primary" onClick={next} disabled={!answered} style={{ padding: "9px 22px", opacity: answered ? 1 : 0.45 }}>{idx + 1 >= list.length ? (lang === "en" ? "See results" : "結果を見る") : t(lang, "next_q")}</button>
           </div>
         </Card>
-      )}
+      ); })()}
     </div>
   );
 }
@@ -1115,6 +1124,9 @@ function seededShuffle(arr, seed) {
 // 正解の位置の偏りは scripts/validate-choicepos.mjs がビルドの前に見る。
 const ARCH_SALT = { choice: 1, order: 5, fill: 7 };
 function archPerm(mode, i, n) { return seededShuffle([...Array(n).keys()], ARCH_SALT[mode] * 1000003 + i * 7919); }
+// アンチパターン：同じ設問を「問題がある設計」と「妥当な設計」のどちらで出すか。半分ずつで、もう一周すると入れ替わる
+// （2026-12-26 まで全問が「問題がある」で、中身を読まなくても満点が取れた）
+function archAntiBad(i, n, lap) { return seededShuffle([...Array(n).keys()], 23).slice(0, Math.ceil(n / 2)).includes(i) === ((lap || 0) % 2 === 0); }
 
 const DIFF_LABEL = { 1: "★☆☆ 基礎", 2: "★★☆ 標準", 3: "★★★ 難問" };
 function stars(d) { return "★★★".slice(0, d) + "☆☆☆".slice(0, 3 - d); }
@@ -11410,12 +11422,14 @@ function PagedGrid({ items, step, render, en, min }) {
     </div>
   );
 }
+// 用語辞典の分類 → 名前のキー（画面の並び。Mastery Track の「用語辞典」の行もこれを使う）
+const LX_CAT_KEY = { "推論": "lx_c_inference", "アルゴリズム": "lx_c_algo", "学習": "lx_c_training", "RAG": "lx_c_rag", "エージェント": "lx_c_agent", "評価": "lx_c_eval", "分散": "lx_c_distributed", "運用": "lx_c_ops", "戦略": "lx_c_strategy", "概念": "lx_c_concept" };
 function TabLexicon() {
   const lang = useLang();
   const { jump, setJump } = useJump();
   const ALL = "すべて";
-  const cats = [ALL, "推論", "アルゴリズム", "学習", "RAG", "エージェント", "評価", "分散", "運用", "戦略", "概念"];
-  const catKey = { "すべて": "lx_all", "推論": "lx_c_inference", "アルゴリズム": "lx_c_algo", "学習": "lx_c_training", "RAG": "lx_c_rag", "エージェント": "lx_c_agent", "評価": "lx_c_eval", "分散": "lx_c_distributed", "運用": "lx_c_ops", "戦略": "lx_c_strategy", "概念": "lx_c_concept" };
+  const cats = [ALL, ...Object.keys(LX_CAT_KEY)];
+  const catKey = { "すべて": "lx_all", ...LX_CAT_KEY };
   const catLabel = (c) => t(lang, catKey[c] || "lx_all");
   const [cat, setCat] = useState(ALL);
   const [query, setQuery] = useState("");

@@ -905,9 +905,9 @@ const MQCC_TOTAL = MQCC.applied + MQCC.glossary + MQCC_CX + MQCC_PR;
 // 2ハブ 並行トラック（Finance除外）。
 const BOOTCAMP_HUBS = [
   { id: "HUB-MEGATECH", isHub: true, hub: "megatech", s: 1, e: 19, label: ["TechHub", "TechHub"], sub: ["クイズ＋実務コンテンツ＋用語辞典（辞書）。問題数は Mastery Track の行が各バンクから数える", "quiz banks + practice + glossary; counts come from the banks via the Mastery Track rows"],
-    note: ["TechHub のタブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）で進める。クイズは理解度チェック・各道場のバンク・技術道場の14テーマなど、実務はタブごとの読み物。", "Work in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook): quizzes are the comprehension checks, dojo banks and the 14 technical themes; practice is each tab\u2019s reading."],
+    note: ["TechHub のタブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → 場面から探す）で進める。クイズは理解度チェック・各道場のバンク・技術道場の14テーマなど、実務はタブごとの読み物。", "Work in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Find by situation): quizzes are the comprehension checks, dojo banks and the 14 technical themes; practice is each tab\u2019s reading."],
     pace: ["クイズ＋実務コンテンツ（用語辞典は辞書として別枠）。問題数・項目数は Mastery Track の各行が各バンクから数え、日付は資格・Consulting の計画とは別の暦で1日のペースから割り当てる。", "Quizzes + practice content (the glossary stays a reference). Counts come from the banks via the Mastery Track rows; dates come from a daily pace on a calendar separate from the certs and Consulting plan."],
-    mile: [{ k: "c1", label: ["論点〜提案", "Issue to offer"] }, { k: "c2", label: ["技術を設計する", "Design the system"] }, { k: "c3", label: ["守り・業務の変革", "Controls & change"] }, { k: "c4", label: ["練習・動向・調べもの・PLAYBOOK", "Practice, trends, reference & Playbook"] }],
+    mile: [{ k: "c1", label: ["論点〜提案", "Issue to offer"] }, { k: "c2", label: ["技術を設計する", "Design the system"] }, { k: "c3", label: ["守り・業務の変革", "Controls & change"] }, { k: "c4", label: ["練習・動向・調べもの・場面", "Practice, trends, reference & situations"] }],
     plan: [["論点〜提案", "戦略・論点・全体像・定量データ、実務論点マップ、AGI・ASI、AX診断・AX手法箱・業界別、価値ドライバー・提案の型・エージェント棚", "Strategy, issues, service map and factbook; practice issue map; AGI/ASI; assessment, toolbox and industries; value drivers, proposal kit and agent shelf"], ["技術を設計する", "AIスタック、技術道場（14テーマ・Key Numbers・開発・クラウド・アーキテクチャ演習・SA面接ほか）、AIアーキテクト道場、開発の基礎、AI駆動開発 資料", "AI stack; technical dojo (14 themes, Key Numbers, dev, cloud, architecture drills, SA interview, others); architect academy; dev basics; AI-driven dev library"], ["守り・業務の変革", "セキュリティ・ガバナンス道場（学習の順路・10の考え方・判定演習・設計レビュー・攻撃試験・77の論点・成果物と口頭試問・毎月の事故分解）、ITセキュリティ基盤、AI出力品質、業務再設計（BPR）、暗黙知の形式知化、変革の実務", "Security & governance dojo (learning path, ten principles, drills, design review, attack tests, 77 issues, deliverables and oral exam, monthly incidents), IT security, AI output quality, process redesign, tacit knowledge, transformation practice"], ["練習・動向・調べもの・PLAYBOOK", "理解度チェック、商談実戦、AIフォーサイト、先端メニュー、AIツール活用方法、AIツール・AIエージェント、事例（アーキテクチャ・グローバル・失敗学）、企業研究・ファーム実務・Slalom変革道場、PLAYBOOK 8本", "Comprehension checks, deal practice, AI foresight, frontier menu, how to use AI tools, AI tools and agents, cases (architecture, global, postmortems), companies, firm practice, Slalom dojo, 8 playbooks"]],
     udemy: ["○未: Amazon Bedrock 生成AIウェブアプリ構築（RAG編/エージェント編）", "○未: Google Cloud Vertex AI ML/MLOps入門"], books: ["○未: LangChain/LangGraphによるRAG・AIエージェント実践入門", "○未: 世界一やさしいRAG構築入門（Azure OpenAI）", "○未: AIエージェントの教科書"] },
   { id: "HUB-CONSULTING", isHub: true, hub: "consulting", s: 1, e: 7, label: ["Consulting Hub", "Consulting Hub"], sub: [`${MQCC.domains.length}ドメイン＋用語・ケース＋コンサルタント地図・スキル体系・アウトプット集＋実務の型＋事業転換の事例集`, `${MQCC.domains.length} domains + glossary, cases, consultant map, skills & deliverables + practice patterns + turning-point cases`],
@@ -1024,21 +1024,21 @@ const BOOTCAMP_QUEST = {
     { id: "Q-M11", name: ["ガバナンス", "Governance"], ...mqRow("ガバナンス"), s: 4, e: 4, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 10 },
     { id: "Q-M12", name: ["AI導入戦略", "Adoption Strategy"], ...mqRow("AI導入戦略"), s: 4, e: 4, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 11 },
     { id: "Q-M13", name: ["Expertise", "Expertise"], ...mqRow("Expertise"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 12 },
-    { id: "Q-M14", name: ["最新動向", "Latest Trends"], ...mqRow("最新動向"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 13 },
-    { id: "Q-MK", name: ["Key Numbers", "Key Numbers"], ...mqRow("Key numbers"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE },
-    { id: "Q-MDEV", name: ["開発・言語道場​（DEV_QUIZ）", "Dev & languages dojo"], qn: MQC.dev, s: 5, e: 6, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 8 },
-    { id: "Q-MBANK", name: ["クラウド開発クイズ​（BANK）", "Cloud/dev quiz"], qn: MQC.bank, s: 6, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 7 },
-    { id: "Q-MARCH", name: ["アーキテクチャ演習​（ARCH）", "Architecture exercises"], qn: MQC.arch, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
-    { id: "Q-MACAD", name: ["AIアーキテクト道場​（ACAD）", "Architect academy"], qn: MQC.acad, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
-    { id: "Q-MGOV", name: ["セキュリティ・​ガバナンス道場", "Sec & Gov dojo"], qn: MQC.govdojo, s: 7, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 9 },
-    { id: "Q-MITSEC", name: ["ITセキュリティ基盤​（クイズ）", "IT security foundations quiz"], qn: MQC.itsec, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 9 },
-    { id: "Q-MGOVS", name: ["道場シナリオ", "Dojo scenarios"], qn: MQC.govScen, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 10 },
-    { id: "Q-MSAINT", name: ["SA面接Q&A", "SA interview Q&A"], qn: MQC.saint, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
+    { id: "Q-M14", name: ["動向・新技術", "Trends & new techniques"], ...mqRow("最新動向"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 13 },
+    { id: "Q-MK", name: ["Key numbers", "Key numbers"], ...mqRow("Key numbers"), s: 5, e: 5, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE },
+    { id: "Q-MDEV", name: ["開発・言語道場", "Dev & Languages"], qn: MQC.dev, s: 5, e: 6, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 8 },
+    { id: "Q-MBANK", name: ["クラウド道場", "Cloud Dojo"], qn: MQC.bank, s: 6, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 7 },
+    { id: "Q-MARCH", name: ["アーキクイズ", "Arch Quiz"], qn: MQC.arch, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
+    { id: "Q-MACAD", name: ["確認クイズ・実測ドリル", "Quizzes and measured drills"], qn: MQC.acad, s: 7, e: 7, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
+    { id: "Q-MGOV", name: ["判定演習", "Drills"], qn: MQC.govdojo, s: 7, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 9 },
+    { id: "Q-MITSEC", name: ["判定演習", "Drills"], qn: MQC.itsec, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 9 },
+    { id: "Q-MGOVS", name: ["シナリオ", "Scenarios"], qn: MQC.govScen, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 10 },
+    { id: "Q-MSAINT", name: ["面接道場（SA面接Q&A）", "Interview Dojo (SA interview Q&A)"], qn: MQC.saint, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, mk: "mega", mi: 6 },
     { id: "Q-MOTHER", name: ["その他ドリル・演習​・資格クイズ", "Other drills & cert quizzes"], qn: 236, s: 8, e: 8, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE },
-    { id: "Q-MNOTE", name: ["実務論点マップ​（論点クイズ）", "Practice issue map quiz"], qn: MQC.noteIssue.n, s: 9, e: 9, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.noteIssue) },
-    { id: "Q-MSLQ", name: ["Slalom変革道場​（スキルクイズ）", "Slalom dojo skill quiz"], qn: MQC.slalom.n, s: 11, e: 12, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.slalom) },
+    { id: "Q-MNOTE", name: ["論点クイズ", "Issue quiz"], qn: MQC.noteIssue.n, s: 9, e: 9, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.noteIssue) },
+    { id: "Q-MSLQ", name: ["スキルクイズ", "Skill quiz"], qn: MQC.slalom.n, s: 11, e: 12, hub: "megatech", qmile: true, mile: BOOTCAMP_QMILE, cats: mqDoms(MQC.slalom) },
   ],
-  practice: [{"id": "Q-P25", "name": ["AI駆動開発 資料", "AI-Driven Dev Library"], "qn": 3, "unit": 1, "s": 15, "e": 16, "hub": "megatech", "cats": [{"n": ["示唆6観点", "Six insights"], "q": 1}, {"n": ["テーマ×形式の俯瞰", "Theme × format overview"], "q": 1}, {"n": [`資料${AIDD_LIB.items.length}件の通読`, `Read the ${AIDD_LIB.items.length} documents`], "q": 1}]}, {"id": "Q-P1", "name": ["基礎", "Core Reading"], "qn": 4, "unit": 1, "s": 9, "e": 9, "hub": "megatech", "cats": [{"n": ["戦略", "Strategy"], "q": 1}, {"n": ["論点", "Issues"], "q": 1}, {"n": ["全体像（サービスマップ）", "Service Map"], "q": 1}, {"n": ["定量データ（ファクトブック）", "Factbook"], "q": 1}]}, {"id": "Q-P10", "name": ["暗黙知の形式知化", "Tacit → Explicit"], "qn": 9, "unit": 1, "s": 9, "e": 10, "hub": "megatech", "cats": [{"n": ["I 学問的土台 SECI×CTA", "I SECI x CTA"], "q": 1}, {"n": ["II 表出化の4特徴", "II Externalization"], "q": 1}, {"n": ["III 3+1 Step", "III 3+1 Steps"], "q": 1}, {"n": ["IV 8視点フレーム", "IV 8 Viewpoints"], "q": 1}, {"n": ["V CTA 5技法マッピング", "V CTA Techniques"], "q": 1}, {"n": ["VI OK&NG問答集", "VI OK & NG"], "q": 1}, {"n": ["VII 世界の関連手法13", "VII World Catalog"], "q": 1}, {"n": ["VIII 手法の選び方", "VIII Method Picker"], "q": 1}, {"n": ["IX 実装難易度スコアラー", "IX Difficulty Scorer"], "q": 1}]}, {"id": "Q-P11", "name": ["AX手法箱", "Method Toolbox"], "qn": 6, "unit": 1, "s": 10, "e": 11, "hub": "megatech", "cats": [{"n": ["I 業務可視化の記法5", "I Process Notations"], "q": 1}, {"n": ["II 発掘・優先順位付け", "II Discovery & Scoring"], "q": 1}, {"n": ["III PoC設計・効果測定", "III PoC & Benefits"], "q": 1}, {"n": ["IV Evals設計", "IV Evals Design"], "q": 1}, {"n": ["V データレディネス評価", "V Data Readiness"], "q": 1}, {"n": ["VI 進行ゲートと設計キャンバス", "VI Project gates & design canvas"], "q": 1}]}, {"id": "Q-P2", "name": ["価値と診断", "Value & Assessment"], "qn": 4, "unit": 1, "s": 9, "e": 10, "hub": "megatech", "cats": [{"n": ["価値ドライバー", "Value Drivers"], "q": 1}, {"n": ["AX成熟度診断", "Maturity Assessment"], "q": 1}, {"n": ["ADOPT DESIGN（定着の設計図）", "Adoption Design"], "q": 1}, {"n": ["効果不振の診断ツリー", "Underperformance Triage"], "q": 1}]}, {"id": "Q-P3", "name": ["提案の型 I〜XII", "Proposal Kit I-XII"], "qn": 12, "unit": 1, "s": 10, "e": 11, "hub": "megatech", "cats": [{"n": ["I 骨子7ステップ", "I Skeleton"], "q": 1}, {"n": ["II 案件検査10項目", "II Deal Check"], "q": 1}, {"n": ["III CFOに耐える計算", "III CFO Math"], "q": 1}, {"n": ["IV バトルカード", "IV Battlecards"], "q": 1}, {"n": ["V 想定問答12", "V Objections"], "q": 1}, {"n": ["VI 契約形態の型", "VI Contract Forms"], "q": 1}, {"n": ["VII フル提案書12P", "VII Sample Deck"], "q": 1}, {"n": ["VIII GOV GATE", "VIII GOV GATE"], "q": 1}, {"n": ["IX FIN GATE", "IX FIN GATE"], "q": 1}, {"n": ["X LAYER MAP", "X Layer Map"], "q": 1}, {"n": ["XI 契約・ステークホルダー", "XI Contracts & Stakeholders"], "q": 1}, {"n": ["XII 財務3表への着地", "XII Landing on the three statements"], "q": 1}]}, {"id": "Q-P4", "name": ["商談実戦", "Deal Practice"], "qn": 5, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["商談ドリル10", "Sales Drills"], "q": 1}, {"n": ["ディスカバリー質問8業種", "Discovery Questions"], "q": 1}, {"n": ["ケース演習10（AI採点）", "Case Work"], "q": 1}, {"n": ["模擬商談LIVE 5ペルソナ", "Live Deal Dojo"], "q": 1}, {"n": ["書く演習5本", "Five writing drills"], "q": 1}]}, {"id": "Q-P5", "name": ["業界別（深掘り＋ツール）", "Industry Maps"], "qn": 8, "unit": 1, "s": 13, "e": 14, "hub": "megatech", "cats": [{"n": ["製造", "Manufacturing"], "q": 1}, {"n": ["金融", "Finance"], "q": 1}, {"n": ["小売・消費財", "Retail"], "q": 1}, {"n": ["物流・運輸", "Logistics"], "q": 1}, {"n": ["ヘルスケア・製薬", "Pharma"], "q": 1}, {"n": ["公共・自治体", "Public"], "q": 1}, {"n": ["エネルギー・公益", "Energy"], "q": 1}, {"n": ["建設・不動産", "Construction"], "q": 1}]}, {"id": "Q-P6", "name": ["エージェント棚", "Agent Shelf"], "qn": 4, "unit": 1, "s": 14, "e": 14, "hub": "megatech", "cats": [{"n": ["金融・保険", "Finance & Insurance"], "q": 1}, {"n": ["製造・建設・インフラ", "Mfg & Infra"], "q": 1}, {"n": ["小売・流通", "Retail & Dist."], "q": 1}, {"n": ["サービス・IT", "Service & IT"], "q": 1}]}, {"id": "Q-P24", "name": ["アーキテクチャ事例", "Architecture cases"], "qn": 14, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["I 構成パターン", "I Architecture patterns"], "q": 1}, {"n": ["II 構成ツール早見表", "II Component map"], "q": 1}, {"n": ["III AIエージェントの実装事例", "III Agent systems"], "q": 1}, {"n": ["IV クラウド公式事例", "IV Cloud vendors' cases"], "q": 1}, {"n": ["V その他の公開事例", "V Other public cases"], "q": 1}, {"n": ["VI 事例を横断して現れるもの", "VI What repeats across cases"], "q": 1}, {"n": ["VII 実測", "VII Measured"], "q": 1}, {"n": ["VIII 事例エクスプローラ", "VIII Case explorer"], "q": 1}, {"n": ["IX 2社を並べて読む", "IX Side by side"], "q": 1}, {"n": ["X 選定の分岐点", "X Decision forks"], "q": 1}, {"n": ["XI 導入後", "XI After adoption"], "q": 1}, {"n": ["XII 本番系の宿題", "XII Still unsolved"], "q": 1}, {"n": ["XIII 横断記事の要点", "XIII Cross-company digests"], "q": 1}, {"n": ["XIV 商談での使い方", "XIV Using it in a meeting"], "q": 1}]}, {"id": "Q-P7", "name": ["先端メニュー 15ドメイン", "Frontier Menu"], "qn": 15, "unit": 1, "s": 15, "e": 16, "hub": "megatech", "cats": [{"n": ["エージェントハーネス", "Agent Harness"], "q": 1}, {"n": ["エッジ・軽量化", "Edge & Quantization"], "q": 1}, {"n": ["トークン最適化", "Token Optimization"], "q": 1}, {"n": ["暗黙知の顕在化", "Tacit Knowledge"], "q": 1}, {"n": ["AI駆動開発", "AI-driven Dev"], "q": 1}, {"n": ["AgentOps・運用", "AgentOps"], "q": 1}, {"n": ["Physical AI", "Physical AI"], "q": 1}, {"n": ["Spatial AI", "Spatial AI"], "q": 1}, {"n": ["ロボット活用", "Robotics"], "q": 1}, {"n": ["データセンター・GPU", "DC & GPU"], "q": 1}, {"n": ["音声AI・対話", "Voice AI"], "q": 1}, {"n": ["ドキュメントAI・IDP", "Document AI"], "q": 1}, {"n": ["ドメイン特化モデル", "Custom Models"], "q": 1}, {"n": ["クリエイティブ・マーケAI", "Creative AI"], "q": 1}, {"n": ["AIサービス事業化", "AI Service Biz"], "q": 1}]}, {"id": "Q-P12", "name": ["統制の実務", "Governance Practice"], "qn": 16, "unit": 1, "s": 16, "e": 16, "hub": "megatech", "cats": [{"n": ["概要", "Overview"], "q": 1}, {"n": ["ユースケースから引く", "By use case"], "q": 1}, {"n": ["図解", "Diagrams"], "q": 1}, {"n": ["インシデント事例", "Incidents"], "q": 1}, {"n": ["リスク評価実務（8行シート）", "Risk Sheet Practice"], "q": 1}, {"n": ["規制マップ", "Regulation map"], "q": 1}, {"n": ["業界別チェック", "Industry checks"], "q": 1}, {"n": ["ひな形", "Templates"], "q": 1}, {"n": ["ローコード統制", "Low-code governance"], "q": 1}, {"n": ["実務キット", "Practice kits"], "q": 1}, {"n": ["論点体系 S11×G16", "Issue Taxonomy S/G"], "q": 1}, {"n": ["AIツールの統制", "Controls by AI tool"], "q": 1}, {"n": ["自社チェック表", "Company checklist"], "q": 1}, {"n": ["模試", "Mock exam"], "q": 1}, {"n": ["育成プログラム", "Training program"], "q": 1}, {"n": ["講師用ワークショップ", "Workshop kit"], "q": 1}]}, {"id": "Q-P13", "name": ["変革の実務", "Transformation Practice"], "qn": 6, "unit": 1, "s": 11, "e": 11, "hub": "megatech", "cats": [{"n": ["I 役割の正体（3つの帽子）", "I Three Hats"], "q": 1}, {"n": ["II オペレーティングモデル6要素", "II Operating Model"], "q": 1}, {"n": ["III ADKAR 定着診断", "III ADKAR"], "q": 1}, {"n": ["IV デリバリーリードの5習慣", "IV Delivery Habits"], "q": 1}, {"n": ["V ベネフィット実現", "V Benefit Realization"], "q": 1}, {"n": ["VI データ人材の再設計", "VI Data Talent"], "q": 1}]}, {"id": "Q-P19", "name": ["ITセキュリティ基盤", "IT Security Foundations"], "qn": 8, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["エンドポイント", "Endpoint"], "q": 1}, {"n": ["ID・アクセス", "Identity"], "q": 1}, {"n": ["ネットワーク境界", "Network"], "q": 1}, {"n": ["クラウドアクセス・SASE", "SASE"], "q": 1}, {"n": ["クラウド基盤", "Cloud"], "q": 1}, {"n": ["データ保護", "Data"], "q": 1}, {"n": ["監視・運用", "Operations"], "q": 1}, {"n": ["ガバナンス・フレームワーク", "Frameworks"], "q": 1}]}, {"id": "Q-P18", "name": ["業務再設計（BPR）", "Process Redesign (BPR)"], "qn": 7, "unit": 1, "s": 11, "e": 11, "hub": "megatech", "cats": [{"n": ["I 改善ロードマップ", "I Roadmap"], "q": 1}, {"n": ["II 消せる仕事10類型", "II Removable Work"], "q": 1}, {"n": ["III システム化の判定", "III System or Excel"], "q": 1}, {"n": ["IV 定着の構造", "IV Adoption"], "q": 1}, {"n": ["V KPIの付け替え", "V KPI Swap"], "q": 1}, {"n": ["VI 着手前の関門", "VI Gates"], "q": 1}, {"n": ["VII 横断8論点", "VII Eight Shifts"], "q": 1}]}, {"id": "Q-P14", "name": ["ファーム実務", "Global Firm Practice"], "qn": 4, "unit": 1, "s": 11, "e": 12, "hub": "megatech", "cats": [{"n": ["I 案件の入口2型", "I Deal Origination"], "q": 1}, {"n": ["II ラダーと昇進", "II Ladder & Promotion"], "q": 1}, {"n": ["III 面接想定問答5", "III Interview Q&A"], "q": 1}, {"n": ["IV 最初の90日", "IV First 90 Days"], "q": 1}]}, {"id": "Q-P15", "name": ["グローバル事例", "Global Cases"], "qn": 8, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["I 事例11件（課題・打ち手・指標）", "I Eleven Cases"], "q": 1}, {"n": ["II 4つの型", "II Four Patterns"], "q": 1}, {"n": ["III 日本法人", "III The Japan Entity"], "q": 1}, {"n": ["IV 直近12か月の動き", "IV The last twelve months"], "q": 1}, {"n": ["V 会社そのもの（事実と出所）", "V The firm itself"], "q": 1}, {"n": ["VI 調査数値の扱い", "VI Handling Survey Figures"], "q": 1}, {"n": ["VII どの事例をどの問いに当てるか", "VII Which case answers which question"], "q": 1}, {"n": ["VIII 日本への翻訳の落とし穴", "VIII Translating to Japan"], "q": 1}]}, {"id": "Q-P16", "name": ["Slalom変革道場", "Slalom Dojo"], "qn": 5, "unit": 1, "s": 11, "e": 12, "hub": "megatech", "cats": [{"n": ["求められるスキル", "Skills"], "q": 1}, {"n": ["会社とTransformation", "Firm & practice"], "q": 1}, {"n": ["Slalomの事例", "Slalom cases"], "q": 1}, {"n": ["場面演習", "Scenario drills"], "q": 1}, {"n": ["90日計画・自己評価", "90 days & self-check"], "q": 1}]}, {"id": "Q-P17", "name": ["実務論点マップ", "Practice Issue Map"], "qn": 4, "unit": 1, "s": 9, "e": 9, "hub": "megatech", "cats": [{"n": ["論点マップ", "Issue map"], "q": 1}, {"n": ["統治の論点", "Governance"], "q": 1}, {"n": ["一次ソースと検証", "Sources & checks"], "q": 1}, {"n": ["記事エクスプローラ", "Articles"], "q": 1}]}, {"id": "Q-P8", "name": ["失敗学・事象", "Postmortems & Phenomena"], "qn": 13, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["事象ファイル24", "Phenomena File"], "q": 1}, {"n": ["Zillow", "Zillow"], "q": 1}, {"n": ["Watson Health", "Watson Health"], "q": 1}, {"n": ["Air Canada", "Air Canada"], "q": 1}, {"n": ["McDonald's", "McDonald's"], "q": 1}, {"n": ["NYC MyCity", "NYC MyCity"], "q": 1}, {"n": ["Samsung", "Samsung"], "q": 1}, {"n": ["Amazon採用AI", "Amazon HR"], "q": 1}, {"n": ["英A-level", "UK A-levels"], "q": 1}, {"n": ["Avianca判例", "Avianca"], "q": 1}, {"n": ["Klarna", "Klarna"], "q": 1}, {"n": ["Bardデモ", "Bard demo"], "q": 1}, {"n": ["Deloitte豪", "Deloitte AU"], "q": 1}]}, {"id": "Q-P23", "name": ["AI出力品質", "AI Output Quality"], "qn": 14, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["エグゼクティブサマリー", "Executive summary"], "q": 1}, {"n": ["分類フレーム", "Classification frame"], "q": 1}, {"n": ["領域別の特徴と事例", "Domains & cases"], "q": 1}, {"n": ["学習のどこで生まれるか", "Where it arises in training"], "q": 1}, {"n": ["人は見抜けるか", "Can people tell"], "q": 1}, {"n": ["時間変化（消える・残る・うつる）", "Change over time"], "q": 1}, {"n": ["参考動画と論文の検証", "Video vs. papers"], "q": 1}, {"n": ["社会・ビジネスの受け止め", "Public & business reaction"], "q": 1}, {"n": ["規制と検出技術", "Regulation & detection"], "q": 1}, {"n": ["他業界の事例", "Other industries"], "q": 1}, {"n": ["コンサルティングワーク", "Consulting work"], "q": 1}, {"n": ["成果物に残るAIの指紋", "AI fingerprints in deliverables"], "q": 1}, {"n": ["多レンズ評議", "Multi-lens council"], "q": 1}, {"n": ["企業への示唆", "Implications for firms"], "q": 1}]}, {"id": "Q-P9", "name": ["企業研究", "Company research"], "qn": 8, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": [`企業研究${MQC.companies}社`, `${MQC.companies} Companies`], "q": 1}, {"n": ["比較表", "Compare"], "q": 1}, {"n": ["職種別攻略", "Roles"], "q": 1}, {"n": ["実装事例", "Cases"], "q": 1}, {"n": ["面接準備", "Interview"], "q": 1}, {"n": ["逆質問", "Ask them"], "q": 1}, {"n": ["日本市場ビュー", "JP Market"], "q": 1}, {"n": ["提供モデルの型", "Delivery Models"], "q": 1}]}, {"id": "Q-P20", "name": ["AGI・ASI", "AGI/ASI"], "qn": 5, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": ["近未来レーダー", "Near-future Radar"], "q": 1}, {"n": ["I 変化の仮説8軸", "I Eight axes of change"], "q": 1}, {"n": ["II 仮説思考ドリル15問", "II Fifteen hypothesis drills"], "q": 1}, {"n": ["III シナリオマトリクス", "III Scenario matrix"], "q": 1}, {"n": ["IV 後悔しない6手", "IV Six no-regret moves"], "q": 1}]}, {"id": "Q-P22", "name": ["AIフォーサイト", "AI foresight"], "qn": 7, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": ["マクロ・技術", "Macro & Technology"], "q": 1}, {"n": ["市場・エコシステム", "Market & Ecosystem"], "q": 1}, {"n": ["経営アジェンダ", "Client Agenda"], "q": 1}, {"n": ["フォーサイト技法", "Foresight Craft"], "q": 1}, {"n": ["情報源ライブラリ", "Source Library"], "q": 1}, {"n": ["月次メンテナンス", "Monthly Refresh"], "q": 1}, {"n": ["コレクション", "Collection"], "q": 1}]}, {"id": "Q-P21", "name": ["PLAYBOOK", "Playbook"], "qn": 8, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": ["FIRST CALL", "FIRST CALL"], "q": 1}, {"n": ["PROPOSAL", "PROPOSAL"], "q": 1}, {"n": ["EXEC PITCH", "EXEC PITCH"], "q": 1}, {"n": ["ONBOARD 90", "ONBOARD 90"], "q": 1}, {"n": ["DAILY LOOP", "DAILY LOOP"], "q": 1}, {"n": ["POC DESIGN", "POC DESIGN"], "q": 1}, {"n": ["ADOPT 90", "ADOPT 90"], "q": 1}, {"n": ["POV", "POV"], "q": 1}]}, {"id": "Q-P26", "name": ["学習の順路（3段階）", "Learning path (3 stages)"], ...mqSec(MQC.sec.path), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P27", "name": ["エージェント時代の10の考え方", "Ten principles for the agent era"], ...mqSec(MQC.sec.agent), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P28", "name": ["設計レビュー（構成図の穴を探す）", "Design review (find the gaps)"], ...mqSec(MQC.sec.review), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P29", "name": ["攻撃試験と試験の道具", "Attack tests and testing tools"], ...mqSec(MQC.sec.test), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P30", "name": ["77の論点に自分の言葉で答える", "Answer the 77 issues in your own words"], ...mqSec(MQC.sec.qa), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P31", "name": ["成果物8種と口頭試問", "Eight deliverables and oral exam"], ...mqSec(MQC.sec.works), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P32", "name": ["毎月の事故分解", "Monthly incident breakdown"], ...mqSec(MQC.sec.breaks), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P33", "name": ["AIツール活用方法", "How to use AI tools"], ...mqSec([["目的から選ぶ", "Choose by purpose"], ...MQC.howto, ["頼み方の型", "Prompt patterns"], ["動画生成AIの選び方・費用・ルール", "Video AI: choice, cost and rules"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P34", "name": ["AIツール・エージェントの動向", "AI tools and agents: what is new"], ...mqSec([["AIツール：主なモデルと生成ツール", "AI tools: main models and generators"], ["AIエージェント：種類と使いこなしの道具", "AI agents: kinds and helper tools"], ["関連：公開モデルと周りのツール", "Related: open models and surrounding tools"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P35", "name": ["開発の基礎", "Dev Basics"], ...mqSec(MQC.devbasics), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}],
+  practice: [{"id": "Q-P25", "name": ["AI駆動開発 資料", "AI-Driven Dev Library"], "qn": 3, "unit": 1, "s": 15, "e": 16, "hub": "megatech", "cats": [{"n": ["示唆6観点", "Six insights"], "q": 1}, {"n": ["テーマ×形式の俯瞰", "Theme × format overview"], "q": 1}, {"n": [`資料${AIDD_LIB.items.length}件の通読`, `Read the ${AIDD_LIB.items.length} documents`], "q": 1}]}, {"id": "Q-P1", "name": ["戦略", "Strategy"], "qn": 1, "unit": 1, "s": 9, "e": 9, "hub": "megatech", "cats": [{"n": ["9つの能力の自己評価と次の一手", "Rate the nine abilities and pick the next step"], "q": 1}]}, {"id": "Q-P10", "name": ["暗黙知の形式知化", "Tacit → Explicit"], "qn": 9, "unit": 1, "s": 9, "e": 10, "hub": "megatech", "cats": [{"n": ["I 学問的土台 SECI×CTA", "I SECI x CTA"], "q": 1}, {"n": ["II 表出化の4特徴", "II Externalization"], "q": 1}, {"n": ["III 3+1 Step", "III 3+1 Steps"], "q": 1}, {"n": ["IV 8視点フレーム", "IV 8 Viewpoints"], "q": 1}, {"n": ["V CTA 5技法マッピング", "V CTA Techniques"], "q": 1}, {"n": ["VI OK&NG問答集", "VI OK & NG"], "q": 1}, {"n": ["VII 世界の関連手法13", "VII World Catalog"], "q": 1}, {"n": ["VIII 手法の選び方", "VIII Method Picker"], "q": 1}, {"n": ["IX 実装難易度スコアラー", "IX Difficulty Scorer"], "q": 1}]}, {"id": "Q-P11", "name": ["AX手法箱", "Method Toolbox"], "qn": 6, "unit": 1, "s": 10, "e": 11, "hub": "megatech", "cats": [{"n": ["I 業務可視化の記法5", "I Process Notations"], "q": 1}, {"n": ["II 発掘・優先順位付け", "II Discovery & Scoring"], "q": 1}, {"n": ["III PoC設計・効果測定", "III PoC & Benefits"], "q": 1}, {"n": ["IV Evals設計", "IV Evals Design"], "q": 1}, {"n": ["V データレディネス評価", "V Data Readiness"], "q": 1}, {"n": ["VI 進行ゲートと設計キャンバス", "VI Project gates & design canvas"], "q": 1}]}, {"id": "Q-P2", "name": ["AX診断", "AX Assessment"], "qn": 3, "unit": 1, "s": 9, "e": 10, "hub": "megatech", "cats": [{"n": ["AX成熟度診断", "Maturity Assessment"], "q": 1}, {"n": ["ADOPT DESIGN（定着の設計図）", "Adoption Design"], "q": 1}, {"n": ["効果不振の診断ツリー", "Underperformance Triage"], "q": 1}]}, {"id": "Q-P3", "name": ["提案の型 I〜XII", "Proposal Kit I-XII"], "qn": 12, "unit": 1, "s": 10, "e": 11, "hub": "megatech", "cats": [{"n": ["I 骨子7ステップ", "I Skeleton"], "q": 1}, {"n": ["II 案件検査10項目", "II Deal Check"], "q": 1}, {"n": ["III CFOに耐える計算", "III CFO Math"], "q": 1}, {"n": ["IV バトルカード", "IV Battlecards"], "q": 1}, {"n": ["V 想定問答12", "V Objections"], "q": 1}, {"n": ["VI 契約形態の型", "VI Contract Forms"], "q": 1}, {"n": ["VII フル提案書12P", "VII Sample Deck"], "q": 1}, {"n": ["VIII GOV GATE", "VIII GOV GATE"], "q": 1}, {"n": ["IX FIN GATE", "IX FIN GATE"], "q": 1}, {"n": ["X LAYER MAP", "X Layer Map"], "q": 1}, {"n": ["XI 契約・ステークホルダー", "XI Contracts & Stakeholders"], "q": 1}, {"n": ["XII 財務3表への着地", "XII Landing on the three statements"], "q": 1}]}, {"id": "Q-P4", "name": ["商談ドリル", "Sales Drills"], "qn": 2, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["商談ドリル10", "Sales Drills"], "q": 1}, {"n": ["ディスカバリー質問8業種", "Discovery Questions"], "q": 1}]}, {"id": "Q-P5", "name": ["業界別（深掘り＋ツール）", "Industry Maps"], "qn": 8, "unit": 1, "s": 13, "e": 14, "hub": "megatech", "cats": [{"n": ["製造", "Manufacturing"], "q": 1}, {"n": ["金融", "Finance"], "q": 1}, {"n": ["小売・消費財", "Retail"], "q": 1}, {"n": ["物流・運輸", "Logistics"], "q": 1}, {"n": ["ヘルスケア・製薬", "Pharma"], "q": 1}, {"n": ["公共・自治体", "Public"], "q": 1}, {"n": ["エネルギー・公益", "Energy"], "q": 1}, {"n": ["建設・不動産", "Construction"], "q": 1}]}, {"id": "Q-P6", "name": ["エージェント棚", "Agent Shelf"], "qn": 4, "unit": 1, "s": 14, "e": 14, "hub": "megatech", "cats": [{"n": ["金融・保険", "Finance & Insurance"], "q": 1}, {"n": ["製造・建設・インフラ", "Mfg & Infra"], "q": 1}, {"n": ["小売・流通", "Retail & Dist."], "q": 1}, {"n": ["サービス・IT", "Service & IT"], "q": 1}]}, {"id": "Q-P24", "name": ["アーキテクチャ事例", "Architecture cases"], "qn": 14, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["I 構成パターン", "I Architecture patterns"], "q": 1}, {"n": ["II 構成ツール早見表", "II Component map"], "q": 1}, {"n": ["III AIエージェントの実装事例", "III Agent systems"], "q": 1}, {"n": ["IV クラウド公式事例", "IV Cloud vendors' cases"], "q": 1}, {"n": ["V その他の公開事例", "V Other public cases"], "q": 1}, {"n": ["VI 事例を横断して現れるもの", "VI What repeats across cases"], "q": 1}, {"n": ["VII 実測", "VII Measured"], "q": 1}, {"n": ["VIII 事例エクスプローラ", "VIII Case explorer"], "q": 1}, {"n": ["IX 2社を並べて読む", "IX Side by side"], "q": 1}, {"n": ["X 選定の分岐点", "X Decision forks"], "q": 1}, {"n": ["XI 導入後", "XI After adoption"], "q": 1}, {"n": ["XII 本番系の宿題", "XII Still unsolved"], "q": 1}, {"n": ["XIII 横断記事の要点", "XIII Cross-company digests"], "q": 1}, {"n": ["XIV 商談での使い方", "XIV Using it in a meeting"], "q": 1}]}, {"id": "Q-P7", "name": ["先端メニュー 15ドメイン", "Frontier Menu"], "qn": 15, "unit": 1, "s": 15, "e": 16, "hub": "megatech", "cats": [{"n": ["エージェントハーネス", "Agent Harness"], "q": 1}, {"n": ["エッジ・軽量化", "Edge & Quantization"], "q": 1}, {"n": ["トークン最適化", "Token Optimization"], "q": 1}, {"n": ["暗黙知の顕在化", "Tacit Knowledge"], "q": 1}, {"n": ["AI駆動開発", "AI-driven Dev"], "q": 1}, {"n": ["AgentOps・運用", "AgentOps"], "q": 1}, {"n": ["Physical AI", "Physical AI"], "q": 1}, {"n": ["Spatial AI", "Spatial AI"], "q": 1}, {"n": ["ロボット活用", "Robotics"], "q": 1}, {"n": ["データセンター・GPU", "DC & GPU"], "q": 1}, {"n": ["音声AI・対話", "Voice AI"], "q": 1}, {"n": ["ドキュメントAI・IDP", "Document AI"], "q": 1}, {"n": ["ドメイン特化モデル", "Custom Models"], "q": 1}, {"n": ["クリエイティブ・マーケAI", "Creative AI"], "q": 1}, {"n": ["AIサービス事業化", "AI Service Biz"], "q": 1}]}, {"id": "Q-P12", "name": ["そのほかの画面（引く・使う）", "Other screens (look up and use)"], "qn": 15, "unit": 1, "s": 16, "e": 16, "hub": "megatech", "cats": [{"n": ["概要", "Overview"], "q": 1}, {"n": ["ユースケースから引く", "By use case"], "q": 1}, {"n": ["図解", "Diagrams"], "q": 1}, {"n": ["インシデント事例", "Incidents"], "q": 1}, {"n": ["リスク評価実務（8行シート）", "Risk Sheet Practice"], "q": 1}, {"n": ["規制マップ", "Regulation map"], "q": 1}, {"n": ["業界別チェック", "Industry checks"], "q": 1}, {"n": ["ひな形", "Templates"], "q": 1}, {"n": ["ローコード統制", "Low-code governance"], "q": 1}, {"n": ["実務キット", "Practice kits"], "q": 1}, {"n": ["論点体系 S11×G16", "Issue Taxonomy S/G"], "q": 1}, {"n": ["自社チェック表", "Company checklist"], "q": 1}, {"n": ["模試", "Mock exam"], "q": 1}, {"n": ["育成プログラム", "Training program"], "q": 1}, {"n": ["講師用ワークショップ", "Workshop kit"], "q": 1}]}, {"id": "Q-P13", "name": ["変革の実務", "Transformation Practice"], "qn": 6, "unit": 1, "s": 11, "e": 11, "hub": "megatech", "cats": [{"n": ["I 役割の正体（3つの帽子）", "I Three Hats"], "q": 1}, {"n": ["II オペレーティングモデル6要素", "II Operating Model"], "q": 1}, {"n": ["III ADKAR 定着診断", "III ADKAR"], "q": 1}, {"n": ["IV デリバリーリードの5習慣", "IV Delivery Habits"], "q": 1}, {"n": ["V ベネフィット実現", "V Benefit Realization"], "q": 1}, {"n": ["VI データ人材の再設計", "VI Data Talent"], "q": 1}]}, {"id": "Q-P19", "name": ["8つの領域", "Eight areas"], "qn": 8, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["エンドポイント", "Endpoint"], "q": 1}, {"n": ["ID・アクセス", "Identity"], "q": 1}, {"n": ["ネットワーク境界", "Network"], "q": 1}, {"n": ["クラウドアクセス・SASE", "SASE"], "q": 1}, {"n": ["クラウド基盤", "Cloud"], "q": 1}, {"n": ["データ保護", "Data"], "q": 1}, {"n": ["監視・運用", "Operations"], "q": 1}, {"n": ["ガバナンス・フレームワーク", "Frameworks"], "q": 1}]}, {"id": "Q-P18", "name": ["業務再設計（BPR）", "Process Redesign (BPR)"], "qn": 7, "unit": 1, "s": 11, "e": 11, "hub": "megatech", "cats": [{"n": ["I 改善ロードマップ", "I Roadmap"], "q": 1}, {"n": ["II 消せる仕事10類型", "II Removable Work"], "q": 1}, {"n": ["III システム化の判定", "III System or Excel"], "q": 1}, {"n": ["IV 定着の構造", "IV Adoption"], "q": 1}, {"n": ["V KPIの付け替え", "V KPI Swap"], "q": 1}, {"n": ["VI 着手前の関門", "VI Gates"], "q": 1}, {"n": ["VII 横断8論点", "VII Eight Shifts"], "q": 1}]}, {"id": "Q-P14", "name": ["ファーム実務", "Global Firm Practice"], "qn": 4, "unit": 1, "s": 11, "e": 12, "hub": "megatech", "cats": [{"n": ["I 案件の入口2型", "I Deal Origination"], "q": 1}, {"n": ["II ラダーと昇進", "II Ladder & Promotion"], "q": 1}, {"n": ["III 面接想定問答5", "III Interview Q&A"], "q": 1}, {"n": ["IV 最初の90日", "IV First 90 Days"], "q": 1}]}, {"id": "Q-P15", "name": ["グローバル事例", "Global Cases"], "qn": 8, "unit": 1, "s": 12, "e": 12, "hub": "megatech", "cats": [{"n": ["I 事例11件（課題・打ち手・指標）", "I Eleven Cases"], "q": 1}, {"n": ["II 4つの型", "II Four Patterns"], "q": 1}, {"n": ["III 日本法人", "III The Japan Entity"], "q": 1}, {"n": ["IV 直近12か月の動き", "IV The last twelve months"], "q": 1}, {"n": ["V 会社そのもの（事実と出所）", "V The firm itself"], "q": 1}, {"n": ["VI 調査数値の扱い", "VI Handling Survey Figures"], "q": 1}, {"n": ["VII どの事例をどの問いに当てるか", "VII Which case answers which question"], "q": 1}, {"n": ["VIII 日本への翻訳の落とし穴", "VIII Translating to Japan"], "q": 1}]}, {"id": "Q-P16", "name": ["読む・場面演習", "Read and scenario drills"], "qn": 5, "unit": 1, "s": 11, "e": 12, "hub": "megatech", "cats": [{"n": ["求められるスキル", "Skills"], "q": 1}, {"n": ["会社とTransformation", "Firm & practice"], "q": 1}, {"n": ["Slalomの事例", "Slalom cases"], "q": 1}, {"n": ["場面演習", "Scenario drills"], "q": 1}, {"n": ["90日計画・自己評価", "90 days & self-check"], "q": 1}]}, {"id": "Q-P17", "name": ["読む", "Read"], "qn": 4, "unit": 1, "s": 9, "e": 9, "hub": "megatech", "cats": [{"n": ["論点マップ", "Issue map"], "q": 1}, {"n": ["統治の論点", "Governance"], "q": 1}, {"n": ["一次ソースと検証", "Sources & checks"], "q": 1}, {"n": ["記事エクスプローラ", "Articles"], "q": 1}]}, {"id": "Q-P8", "name": ["失敗学・事象", "Postmortems & Phenomena"], "qn": 13, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["事象ファイル24", "Phenomena File"], "q": 1}, {"n": ["Zillow", "Zillow"], "q": 1}, {"n": ["Watson Health", "Watson Health"], "q": 1}, {"n": ["Air Canada", "Air Canada"], "q": 1}, {"n": ["McDonald's", "McDonald's"], "q": 1}, {"n": ["NYC MyCity", "NYC MyCity"], "q": 1}, {"n": ["Samsung", "Samsung"], "q": 1}, {"n": ["Amazon採用AI", "Amazon HR"], "q": 1}, {"n": ["英A-level", "UK A-levels"], "q": 1}, {"n": ["Avianca判例", "Avianca"], "q": 1}, {"n": ["Klarna", "Klarna"], "q": 1}, {"n": ["Bardデモ", "Bard demo"], "q": 1}, {"n": ["Deloitte豪", "Deloitte AU"], "q": 1}]}, {"id": "Q-P23", "name": ["AI出力品質", "AI Output Quality"], "qn": 14, "unit": 1, "s": 17, "e": 17, "hub": "megatech", "cats": [{"n": ["エグゼクティブサマリー", "Executive summary"], "q": 1}, {"n": ["分類フレーム", "Classification frame"], "q": 1}, {"n": ["領域別の特徴と事例", "Domains & cases"], "q": 1}, {"n": ["学習のどこで生まれるか", "Where it arises in training"], "q": 1}, {"n": ["人は見抜けるか", "Can people tell"], "q": 1}, {"n": ["時間変化（消える・残る・うつる）", "Change over time"], "q": 1}, {"n": ["参考動画と論文の検証", "Video vs. papers"], "q": 1}, {"n": ["社会・ビジネスの受け止め", "Public & business reaction"], "q": 1}, {"n": ["規制と検出技術", "Regulation & detection"], "q": 1}, {"n": ["他業界の事例", "Other industries"], "q": 1}, {"n": ["コンサルティングワーク", "Consulting work"], "q": 1}, {"n": ["成果物に残るAIの指紋", "AI fingerprints in deliverables"], "q": 1}, {"n": ["多レンズ評議", "Multi-lens council"], "q": 1}, {"n": ["企業への示唆", "Implications for firms"], "q": 1}]}, {"id": "Q-P9", "name": ["企業研究", "Company research"], "qn": 8, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": [`企業研究${MQC.companies}社`, `${MQC.companies} Companies`], "q": 1}, {"n": ["比較表", "Compare"], "q": 1}, {"n": ["職種別攻略", "Roles"], "q": 1}, {"n": ["実装事例", "Cases"], "q": 1}, {"n": ["面接準備", "Interview"], "q": 1}, {"n": ["逆質問", "Ask them"], "q": 1}, {"n": ["日本市場ビュー", "JP Market"], "q": 1}, {"n": ["提供モデルの型", "Delivery Models"], "q": 1}]}, {"id": "Q-P20", "name": ["AGI・ASI", "AGI/ASI"], "qn": 5, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": ["近未来レーダー", "Near-future Radar"], "q": 1}, {"n": ["I 変化の仮説8軸", "I Eight axes of change"], "q": 1}, {"n": ["II 仮説思考ドリル15問", "II Fifteen hypothesis drills"], "q": 1}, {"n": ["III シナリオマトリクス", "III Scenario matrix"], "q": 1}, {"n": ["IV 後悔しない6手", "IV Six no-regret moves"], "q": 1}]}, {"id": "Q-P22", "name": ["マクロ・技術", "Macro & Technology"], "qn": 1, "unit": 1, "s": 18, "e": 19, "hub": "megatech", "cats": [{"n": ["マクロ・技術", "Macro & Technology"], "q": 1}]}, {"id": "Q-P21", "name": ["場面から探す", "Find by situation"], ...mqSec(MQC.rows.scenes), "unit": 1, "s": 18, "e": 19, "hub": "megatech"}, {"id": "Q-P26", "name": ["学習の順路", "Learning path"], ...mqSec(MQC.sec.path), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P27", "name": ["エージェント・セキュリティ（10の考え方）", "Agent security (ten principles)"], ...mqSec(MQC.sec.agent), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P28", "name": ["設計レビュー", "Design review"], ...mqSec(MQC.sec.review), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P29", "name": ["攻撃試験", "Attack testing"], ...mqSec(MQC.sec.test), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P30", "name": ["問いに答える（77の問い）", "Answer the question (77 questions)"], ...mqSec(MQC.sec.qa), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P31", "name": ["成果物と口頭試問", "Deliverables and oral exam"], ...mqSec(MQC.sec.works), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P32", "name": ["インシデント事例：毎月の分解", "Incidents: monthly breakdown"], ...mqSec(MQC.sec.breaks), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P33", "name": ["AIツール活用方法", "How to use AI tools"], ...mqSec([["目的から選ぶ", "Choose by purpose"], ...MQC.howto, ["頼み方の型", "Prompt patterns"], ["動画生成AIの選び方・費用・ルール", "Video AI: choice, cost and rules"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P34", "name": ["AIツール", "AI tools"], ...mqSec([["主なモデルと生成ツール", "Main models and generators"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P35", "name": ["開発の基礎", "Dev Basics"], ...mqSec(MQC.devbasics), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P36", "name": ["論点", "Issues"], ...mqSec(MQC.rows.issues), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P37", "name": ["全体像", "Service map"], ...mqSec(MQC.rows.consult), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P38", "name": ["価値ドライバー", "Value drivers"], ...mqSec(MQC.rows.value), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P39", "name": ["読む", "Read"], ...mqSec(MQC.rows.architect), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P40", "name": ["AIツールの統制", "Controls by AI tool"], ...mqSec([["ツールごとの統制を1周読む", "Read the controls for each tool"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P41", "name": ["ケース演習", "Case work"], ...mqSec(MQC.rows.cases), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P42", "name": ["書く演習", "Writing drills"], ...mqSec(MQC.rows.wdrill), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P43", "name": ["模擬商談LIVE", "Live deal dojo"], ...mqSec(MQC.rows.live), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P44", "name": ["市場・エコシステム", "Market & ecosystem"], ...mqSec([["市場・エコシステム", "Market & Ecosystem"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P45", "name": ["経営アジェンダ", "Client agenda"], ...mqSec([["経営アジェンダ", "Client Agenda"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P46", "name": ["フォーサイト技法", "Foresight craft"], ...mqSec([["フォーサイト技法", "Foresight Craft"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P47", "name": ["情報源ライブラリ", "Source library"], ...mqSec([["情報源ライブラリ", "Source Library"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P48", "name": ["月次メンテナンス", "Monthly refresh"], ...mqSec([["月次メンテナンス", "Monthly Refresh"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P49", "name": ["コレクション", "Collection"], ...mqSec([["コレクション", "Collection"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P50", "name": ["AIエージェント", "AI agents"], ...mqSec([["種類と使いこなしの道具", "Kinds and helper tools"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P51", "name": ["関連", "Related"], ...mqSec([["公開モデルと周りのツール", "Open models and surrounding tools"]]), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P52", "name": ["用語辞典", "Lexicon"], ...mqSec(MQC.rows.lexicon), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}, {"id": "Q-P53", "name": ["定量データ", "Factbook"], ...mqSec(MQC.rows.factbook), "unit": 1, "s": 17, "e": 17, "hub": "megatech"}],
   cons: [
     { id: "Q-CG", name: ["基礎暗記・用語辞典", "Basics / glossary"], qn: MQCC.glossary, s: 1, e: 1, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, mk: "cons", mi: 7, cats: MQCC_SHORT.map((n, i) => ({ n, q: MQCC.domains[i].glossary })) },
     { id: "Q-C0", name: ["ロジカル​シンキング", "Logical Thinking"], ...mqcRow(0), s: 1, e: 1, hub: "consulting", qmile: true, mile: BOOTCAMP_QMILE, mk: "cons", mi: 0 },
@@ -1112,28 +1112,41 @@ const BOOTCAMP_OPTIONAL = [
     })() },
 ];
 const optLeaves = (row) => row.tasks.reduce((a, g) => a.concat(g.items), []);
-// TechHub の行は週を割り当てず、TechHub のタブ一覧の並び（219-THNAV.jsx の TH_ROOMS と同じ順・同じ名前）で上から進める。最後に PLAYBOOK。
+// TechHub の行は週を割り当てず、TechHub のタブ一覧と同じ分類・同じ順・同じ名前で上から進める。
+// 分類・順番・タブの名前は TechHub（219-THNAV.jsx の TH_ROOMS）から受け取る（MQC.tabs）。ここに書くのは、どのタブにどの行が入るかだけ。
+// 行が1つのタブは、行の名前にタブの名前をそのまま使う。最後は TechHub のタブ一覧にある「場面から探す」の8つ。
+// タブや行を足したらここに足す。もれ・重なりは validate-thnav.mjs（ビルドの前）と stale_scan.py が止める。
 // 各行の s/e は、¼刻みの記録（日数＝週数×7）を保つためだけに残している（バーの位置には使わない）。
-const MQ_TECH_ORDER = [
-  { g: ["出発点", "START"], ids: ["Q-P1"] },
-  { g: ["論点を立てる", "FRAME THE ISSUE"], ids: ["Q-P17", "Q-MNOTE", "Q-P20"] },
-  { g: ["現状を診る", "READ THE CLIENT"], ids: ["Q-P2", "Q-P11", "Q-P5"] },
-  { g: ["提案を組む", "BUILD THE OFFER"], ids: ["Q-P3", "Q-P6"] },
-  { g: ["技術を設計する", "DESIGN THE SYSTEM"], ids: ["Q-MSTACK", "Q-M1", "Q-M2", "Q-M3", "Q-M4", "Q-M5", "Q-M6", "Q-M7", "Q-M8", "Q-M9", "Q-M10", "Q-M11", "Q-M12", "Q-M13", "Q-M14", "Q-MK", "Q-MDEV", "Q-MBANK", "Q-MARCH", "Q-MSAINT", "Q-MOTHER", "Q-MACAD", "Q-P35", "Q-P25"] },
-  { g: ["守りを固める", "SET THE CONTROLS"], ids: ["Q-P26", "Q-P27", "Q-MGOV", "Q-MGOVS", "Q-P28", "Q-P29", "Q-P30", "Q-P31", "Q-P32", "Q-P12", "Q-MITSEC", "Q-P19", "Q-P23"] },
-  { g: ["業務を変える", "CHANGE THE WORK"], ids: ["Q-P18", "Q-P10", "Q-P13"] },
-  { g: ["練習する", "PRACTISE"], ids: ["Q-MCHKC", "Q-MCHKA", "Q-P4"] },
-  { g: ["動きを追う", "FOLLOW WHAT'S NEW"], ids: ["Q-P22", "Q-P7", "Q-P33", "Q-P34"] },
-  { g: ["調べる", "LOOK IT UP"], ids: ["Q-P24", "Q-P15", "Q-P8"] },
-  { g: ["会社を知る", "KNOW THE FIRMS"], ids: ["Q-P9", "Q-P14", "Q-P16", "Q-MSLQ"] },
-  { g: ["PLAYBOOK", "PLAYBOOK"], ids: ["Q-P21"] },
-];
+const MQ_TAB_ROWS = {
+  strategy: ["Q-P1"],
+  issues: ["Q-P36"], noteissues: ["Q-P17", "Q-MNOTE"], agi: ["Q-P20"],
+  consult: ["Q-P37"], assess: ["Q-P2"], toolbox: ["Q-P11"], industry: ["Q-P5"],
+  value: ["Q-P38"], proposal: ["Q-P3"], agentshelf: ["Q-P6"],
+  aistack: ["Q-MSTACK"],
+  dojo: ["Q-M1", "Q-M2", "Q-M3", "Q-M4", "Q-M5", "Q-M6", "Q-M7", "Q-M8", "Q-M9", "Q-M10", "Q-M11", "Q-M12", "Q-M13", "Q-M14", "Q-MK", "Q-MARCH", "Q-MSAINT", "Q-MDEV", "Q-MBANK", "Q-MOTHER"],
+  architect: ["Q-P39", "Q-MACAD"], devbasics: ["Q-P35"], aidd: ["Q-P25"],
+  govdojo: ["Q-P26", "Q-P27", "Q-P32", "Q-MGOV", "Q-MGOVS", "Q-P28", "Q-P29", "Q-P30", "Q-P31", "Q-P12"], itsec: ["Q-P19", "Q-MITSEC"], aisecurity: ["Q-P40"], aiquality: ["Q-P23"],
+  bpr: ["Q-P18"], tacit: ["Q-P10"], xform: ["Q-P13"],
+  checkcore: ["Q-MCHKC"], checkax: ["Q-MCHKA"], salesdojo: ["Q-P4"], casework: ["Q-P41"], wdrill: ["Q-P42"], livedojo: ["Q-P43"],
+  fs_macro: ["Q-P22"], fs_market: ["Q-P44"], fs_client: ["Q-P45"], frontier: ["Q-P7"], fs_craft: ["Q-P46"], fs_library: ["Q-P47"], fs_refresh: ["Q-P48"], fs_collection: ["Q-P49"],
+  howto: ["Q-P33"], aitools: ["Q-P34"], aiagents: ["Q-P50"], airelated: ["Q-P51"],
+  lexicon: ["Q-P52"], factbook: ["Q-P53"], sglobal: ["Q-P15"], archcase: ["Q-P24"], postmortem: ["Q-P8"],
+  companies: ["Q-P9"], gfirm: ["Q-P14"], slalom: ["Q-P16", "Q-MSLQ"],
+};
+// [{ g: 分類の名前, tabs: [{ id, name, rows }], rows: 分類の行ぜんぶ }]
 const MQ_TECH_GROUPS = (() => {
   const all = BOOTCAMP_QUEST.mega.concat(BOOTCAMP_QUEST.practice), byId = {}, used = {};
   all.forEach((r) => { byId[r.id] = r; });
-  const gs = MQ_TECH_ORDER.map((g) => ({ g: g.g, rows: g.ids.filter((id) => byId[id] && !used[id] && (used[id] = true)).map((id) => byId[id]) }));
-  const rest = all.filter((r) => !used[r.id]);   // 並びに書き忘れた行も消さずに最後へ（PLAYBOOK の下に紛れて見つけにくい。行を足したら MQ_TECH_ORDER にも足す。stale_scan.py が漏れを MISMATCH にする）
-  if (rest.length) gs[gs.length - 1].rows = gs[gs.length - 1].rows.concat(rest);
+  const take = (ids) => (ids || []).filter((id) => byId[id] && !used[id] && (used[id] = true)).map((id) => byId[id]);
+  const gs = MQC.tabs.map((g) => ({ g: g.g, tabs: g.tabs.map((x) => {
+    const rows = take(MQ_TAB_ROWS[x.id]);
+    if (rows.length === 1) rows[0].name = x.n;
+    return { id: x.id, name: x.n, rows };
+  }) }));
+  gs.push({ g: ["場面から探す", "Find by situation"], tabs: [{ id: "strategy", name: ["場面から探す", "Find by situation"], rows: take(["Q-P21"]) }] });
+  const rest = all.filter((r) => !used[r.id]);   // 書き忘れた行も消さずに最後へ
+  if (rest.length) gs.push({ g: ["そのほか", "Others"], tabs: [{ id: "strategy", name: ["そのほか", "Others"], rows: rest }] });
+  gs.forEach((g) => { g.rows = g.tabs.reduce((a, x) => a.concat(x.rows), []); });
   return gs;
 })();
 // 2ハブの目印（BOOTCAMP_HUBS の c1〜c4）は、Mastery Track の対応する行の進み具合から自動で付ける（目印ごとに行を同じ重みで平均）。
@@ -1147,7 +1160,7 @@ const HUB_MILE_ROWS = {
 // チェックは「行ID＋何番目の項目か（c0, c1, …）」で保存されているので、旧い並びの記録を一度だけ新しい位置へ移す。
 // 移し終えた記録には _mqLayout を付け、二度目以降は何もしない。新しく使い始めた端末は最初から _mqLayout 付き（初期値）なので移さない。
 // 値は「旧い位置 → 新しい位置」。書いていない位置はそのまま、-1 は該当する項目が無くなったので外す。
-const MQ_LAYOUT = 2;
+const MQ_LAYOUT = 3;
 const MQ_LAYOUT_MOVES = {
   "Q-P15": { 3: 5, 4: 7 },                                  // グローバル事例：IV・V・VII を足した
   "Q-P9": { 1: 7, 2: 6 },                                   // 企業研究：小タブの並び（比較表〜逆質問を足した）
@@ -1159,8 +1172,8 @@ const MQ_LAYOUT_MOVES = {
   "CCA-F": { 5: -1, 6: 5, 7: 6, 8: 7 },                     // 模試が4セット
 };
 const migrateMqLayout = (tasks) => {
-  if (!tasks || tasks._mqLayout >= MQ_LAYOUT) return tasks;
-  const next = { ...tasks, _mqLayout: MQ_LAYOUT };
+  if (!tasks || tasks._mqLayout >= 2) return tasks;
+  const next = { ...tasks, _mqLayout: 2 };
   Object.keys(MQ_LAYOUT_MOVES).forEach((id) => {
     const cur = tasks[id];
     if (!cur) return;
@@ -1183,10 +1196,43 @@ const migrateMqLayout = (tasks) => {
   }
   return next;
 };
+// 2026-12-25：TechHub の行をタブと1対1にした（「基礎」と「商談実戦」に、それぞれタブ4つ分が入っていたのを分けた）。付けた印を一度だけ新しい行へ移す。
+// 旧い行の区分 → [新しい行, 区分の位置（"*" はその行ぜんぶ）]
+const MQ_SPLIT = {
+  "Q-P1": { 0: ["Q-P1", 0], 1: ["Q-P36", "*"], 2: ["Q-P37", "*"], 3: ["Q-P53", "*"] },
+  "Q-P2": { 0: ["Q-P38", "*"], 1: ["Q-P2", 0], 2: ["Q-P2", 1], 3: ["Q-P2", 2] },
+  "Q-P4": { 0: ["Q-P4", 0], 1: ["Q-P4", 1], 2: ["Q-P41", "*"], 3: ["Q-P43", "*"], 4: ["Q-P42", "*"] },
+  "Q-P12": { 0: ["Q-P12", 0], 1: ["Q-P12", 1], 2: ["Q-P12", 2], 3: ["Q-P12", 3], 4: ["Q-P12", 4], 5: ["Q-P12", 5], 6: ["Q-P12", 6], 7: ["Q-P12", 7], 8: ["Q-P12", 8], 9: ["Q-P12", 9], 10: ["Q-P12", 10],
+    11: ["Q-P40", 0], 12: ["Q-P12", 11], 13: ["Q-P12", 12], 14: ["Q-P12", 13], 15: ["Q-P12", 14] },
+  "Q-P22": { 0: ["Q-P22", 0], 1: ["Q-P44", 0], 2: ["Q-P45", 0], 3: ["Q-P46", 0], 4: ["Q-P47", 0], 5: ["Q-P48", 0], 6: ["Q-P49", 0] },
+  "Q-P34": { 0: ["Q-P34", 0], 1: ["Q-P50", 0], 2: ["Q-P51", 0] },
+};
+const migrateMqSplit = (tasks) => {
+  if (!tasks || tasks._mqLayout >= MQ_LAYOUT) return tasks;
+  const next = { ...tasks, _mqLayout: MQ_LAYOUT };
+  Object.keys(MQ_SPLIT).forEach((id) => {
+    const cur = tasks[id];
+    if (!cur) return;
+    const keep = {};
+    Object.keys(cur).forEach((k) => { if (!/^c\d+$/.test(k)) keep[k] = cur[k]; });
+    next[id] = keep;
+  });
+  Object.keys(MQ_SPLIT).forEach((id) => {
+    const cur = tasks[id] || {};
+    Object.keys(MQ_SPLIT[id]).forEach((i) => {
+      if (!cur["c" + i]) return;
+      const [to, at] = MQ_SPLIT[id][i], row = MQ_ROW_BY_ID[to];
+      const t = { ...(next[to] || {}) };
+      if (at === "*") ((row && row.cats) || []).forEach((_, k) => { t["c" + k] = true; }); else t["c" + at] = true;
+      next[to] = t;
+    });
+  });
+  return next;
+};
 // 旧「リサーチ」行（Q-P9）の区分 c3「AGI・ASI仮説トレ」と c4「PLAYBOOK 5ガイド」を、新しい AGI・ASI（Q-P20）と PLAYBOOK（Q-P21）の行へ一度だけ移す。
 // PLAYBOOK の5ガイドは当時の FIRST CALL〜DAILY LOOP（新しい行の c0〜c4）。c3・c4 を消すので、二度目以降は何もしない。
 const migrateQuestRows = (tasks) => {
-  if (tasks && tasks._mqLayout >= MQ_LAYOUT) return tasks;   // 新しい並びの Q-P9 の c3・c4（実装事例・面接準備）を動かさない
+  if (tasks && tasks._mqLayout >= 2) return tasks;   // 新しい並びの Q-P9 の c3・c4（実装事例・面接準備）を動かさない
   const p9 = tasks && tasks["Q-P9"];
   if (!p9 || (!("c3" in p9) && !("c4" in p9))) return tasks;
   const next = { ...tasks }, np9 = { ...p9 };
@@ -1201,8 +1247,8 @@ const BOOTCAMP_QDAILY = {
     const sum = (rows) => rows.reduce((a, r) => a + r.qn, 0), f = (n) => n.toLocaleString();
     const cq = sum(BOOTCAMP_QUEST.cons), ce = Math.max(...BOOTCAMP_QUEST.cons.map((r) => r.e));
     const mq = sum(BOOTCAMP_QUEST.mega), pu = sum(BOOTCAMP_QUEST.practice);
-    return [`週の計画は資格と Consulting（クイズ${f(cq)}問）。TechHub のクイズ${f(mq)}問と実務コンテンツ${pu}項目は別の暦で、タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ、1日のペース（既定はクイズ95問・実務3項目）から日付を割り当てる。用語辞典${f(MQ_GLOSSARY)}問は辞書として随時参照・別枠。`,
-      `The week plan covers certs and Consulting (${f(cq)} quiz items). TechHub's ${f(mq)} quiz items and ${pu} practice items run on their own calendar: one row at a time in the order of TechHub's tab list (Start → the six stages of an engagement → Practise → Follow what's new → Look it up → Know the firms → Playbook), dated from a daily pace (default 95 Q and 3 practice items). The ${f(MQ_GLOSSARY)}-item glossary stays off-timeline.`];
+    return [`週の計画は資格と Consulting（クイズ${f(cq)}問）。TechHub のクイズ${f(mq)}問と実務コンテンツ${pu}項目は別の暦で、タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → 場面から探す）の順に1行ずつ、1日のペース（既定はクイズ95問・実務3項目）から日付を割り当てる。用語辞典${f(MQ_GLOSSARY)}問は辞書として随時参照・別枠。`,
+      `The week plan covers certs and Consulting (${f(cq)} quiz items). TechHub's ${f(mq)} quiz items and ${pu} practice items run on their own calendar: one row at a time in the order of TechHub's tab list (Start → the six stages of an engagement → Practise → Follow what's new → Look it up → Know the firms → Find by situation), dated from a daily pace (default 95 Q and 3 practice items). The ${f(MQ_GLOSSARY)}-item glossary stays off-timeline.`];
   })(),
   weekday: { h: ["平日 3時間（~95問）", "Weekday · 3h"], rows: [["当該バンクを消化", "120分", "~95問（大バンクは分割して数日）"], ["誤答の復習", "30分", "間違いだけ即日で回収"], ["資格", "30分", "当該週の資格を進める"]] },
   weekend: { h: ["休日 4時間（~145問）", "Weekend · 4h"], rows: [["まとめ消化", "180分", "~145問（平日の積み残し＋大バンク）"], ["弱点反復", "40分", "正答率の低い範囲を再挑戦"], ["資格の模試", "20分", "受験週の模試を回す"]] },
@@ -1474,13 +1520,19 @@ function PortalBootcamp({ lang, onResume }) {
       try { const rr = await window.storage.get("nova_bootcamp_res_v1"); if (rr && rr.value) setRes(JSON.parse(rr.value) || {}); } catch (e) {}
       try {
         const r = await window.storage.get("nova_bootcamp_v2");
-        if (r && r.value) { const o = JSON.parse(r.value) || {}; const tk = migrateMqLayout(migrateQuestRows(migrateOptBook(o.tasks || {}))); setState(tk); setStart(o.start || ""); if (tk !== o.tasks) persist(tk, o.start || ""); return; }
+        if (r && r.value) { const o = JSON.parse(r.value) || {}; const tk = migrateMqSplit(migrateMqLayout(migrateQuestRows(migrateOptBook(o.tasks || {})))); setState(tk); setStart(o.start || ""); if (tk !== o.tasks) persist(tk, o.start || ""); return; }
       } catch (e) {}
       try {
         const r1 = await window.storage.get("nova_bootcamp_v1");
         if (r1 && r1.value) { const c = JSON.parse(r1.value) || {}; const t = {}; Object.keys(c).forEach((k) => { if (c[k]) t[k] = { udemy: true, book: true, mock: true, booked: true, passed: true }; }); setState({ ...t, _mqLayout: MQ_LAYOUT }); }
       } catch (e) {}
     })();
+  }, []);
+  // Daily Plan が区分に印を付けたら読み直す
+  useEffect(() => {
+    const re = async () => { try { const r = await window.storage.get("nova_bootcamp_v2"); const v = r && r.value ? JSON.parse(r.value) : null; if (v && v.tasks) setState(v.tasks); } catch (e) {} };
+    window.addEventListener("nova-bootcamp", re);
+    return () => window.removeEventListener("nova-bootcamp", re);
   }, []);
   const persist = (tasks, st) => { try { window.storage.set("nova_bootcamp_v2", JSON.stringify({ tasks, start: st })); } catch (e) {} };
   const resIsDone = (title, def) => (Object.prototype.hasOwnProperty.call(res, title) ? res[title] : !!def);
@@ -1515,6 +1567,7 @@ function PortalBootcamp({ lang, onResume }) {
   const setAllTasks = (t, val) => setState((prev) => { const L = optLeaves(t).length; const cur = { ...(prev[t.id] || {}) }; for (let i = 0; i < L; i++) cur["t" + i] = val; const next = { ...prev, [t.id]: cur }; persist(next, start); return next; });
   const optDone = (t) => { const s = state[t.id] || {}; let n = 0; const L = optLeaves(t).length; for (let i = 0; i < L; i++) if (s["t" + i]) n++; return n; };
   const onStart = (v) => { setStart(v); persist(state, v); };
+  const goTab = (id) => { try { window.location.hash = "#megatech/" + id; } catch (e) {} };   // TechHub の行から、対応するタブへ
   const hubName = (h) => (NOVA_HUB_LABEL[h] ? NOVA_HUB_LABEL[h][en ? 1 : 0] : h);
   const statusColor = (t) => { const p = pctOf(t); if (isDone(t)) return "#158F6B"; if (p === 0) return NOVA.faint; return t.isHub ? (NOVA[t.hub] || NOVA.megatech) : NOVA.megatech; };
 
@@ -1539,10 +1592,13 @@ function PortalBootcamp({ lang, onResume }) {
   // TechHub の暦（行ごとの開始日・終了日。日数は開始日からの通し日）
   const techCal = (() => {
     let d = 0;
-    const groups = MQ_TECH_GROUPS.map((gr) => ({ g: gr.g, rows: gr.rows.map((row) => {
-      const per = row.unit ? mqPace.p : mqPace.q, len = Math.max(1, Math.ceil(row.qn / Math.max(0.5, per)));
-      const o = { row, d0: d, d1: d + len }; d += len; return o;
-    }) }));
+    const groups = MQ_TECH_GROUPS.map((gr) => {
+      const tabs = gr.tabs.map((x) => ({ id: x.id, name: x.name, rows: x.rows.map((row) => {
+        const per = row.unit ? mqPace.p : mqPace.q, len = Math.max(1, Math.ceil(row.qn / Math.max(0.5, per)));
+        const o = { row, d0: d, d1: d + len }; d += len; return o;
+      }) }));
+      return { g: gr.g, tabs, rows: tabs.reduce((a, x) => a.concat(x.rows), []) };
+    });
     const weeks = Math.max(1, Math.ceil(d / 7));
     const sd = start ? new Date(start + "T00:00:00") : null, ok = sd && !isNaN(sd.getTime());
     const at = (k) => { const x = new Date(sd.getTime()); x.setDate(x.getDate() + k); return x; };
@@ -1735,10 +1791,10 @@ function PortalBootcamp({ lang, onResume }) {
     return (
       <div key={row.id} style={{ borderBottom: `1px solid ${NOVA.line}` }}>
         <div onClick={() => setExpanded(exp ? null : row.id)} style={{ display: "flex", alignItems: "center", cursor: "pointer", minHeight: 28 }}>
-          <div style={{ width: LABELW, flexShrink: 0, display: "flex", alignItems: "center", gap: 5, paddingRight: 6, boxSizing: "border-box" }}>
+          <div style={{ width: LABELW, flexShrink: 0, display: "flex", alignItems: "center", gap: 5, paddingRight: 6, paddingLeft: cal && cal.sub ? 14 : 0, boxSizing: "border-box" }}>
             <span style={{ color: NOVA.faint, fontSize: 9, width: 8, flexShrink: 0 }}>{exp ? "▾" : "▸"}</span>
-            <span style={{ width: 7, height: 7, borderRadius: 2, background: NOVA[row.hub] || NOVA.accent, flexShrink: 0 }} />
-            <span style={{ flex: 1, minWidth: 0, fontSize: 10, fontWeight: 800, color: done ? "#158F6B" : NOVA.ink, lineHeight: 1.25, wordBreak: "keep-all", overflowWrap: "break-word" }}>{row.name[en ? 1 : 0]}</span>
+            {cal && cal.sub ? null : <span style={{ width: 7, height: 7, borderRadius: 2, background: NOVA[row.hub] || NOVA.accent, flexShrink: 0 }} />}
+            <span style={{ flex: 1, minWidth: 0, fontSize: 10, fontWeight: cal && cal.sub ? 600 : 800, color: done ? "#158F6B" : NOVA.ink, lineHeight: 1.25, wordBreak: "keep-all", overflowWrap: "break-word" }}>{row.name[en ? 1 : 0]}</span>
             <span style={{ fontSize: 9, color: NOVA.faint, flexShrink: 0 }}>{row.qn}</span>
           </div>
           <div style={{ flex: 1, position: "relative", height: 20, background: cal ? techBG : gridBG }}>
@@ -1754,6 +1810,7 @@ function PortalBootcamp({ lang, onResume }) {
             <div style={{ fontSize: 11, color: NOVA.sub, marginBottom: 6 }}>
               {row.name[en ? 1 : 0]}・{row.qn}{row.unit ? (en ? " items" : "項目") : (en ? " Q" : "問")}{cal ? `　${calRange(cal)}` : ""}
               {row.cats ? (en ? " — tick each section as you finish it" : " — 区分ごとに終えたらチェック") : (en ? " — check each quarter" : " — ¼ごとにチェック")}
+              {cal && cal.tab ? <button type="button" onClick={(ev) => { ev.stopPropagation(); goTab(cal.tab); }} style={{ marginLeft: 8, background: "transparent", border: "none", cursor: "pointer", padding: 0, fontSize: 10.5, fontWeight: 700, color: NOVA.megatech }}>{en ? "Open in TechHub →" : "TechHub で開く →"}</button> : null}
             </div>
             {row.cats ? (
               <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
@@ -1929,7 +1986,7 @@ function PortalBootcamp({ lang, onResume }) {
           {/* 各ハブ（TechHub / Consulting / Certificate）ごとに独立した横スクロール＋目盛りヘッダーを持たせる */}
           {grpHeader("mega", en ? `TECHHUB — QUIZ ${mega.tq.toLocaleString()} + PRACTICE ${practiceUnits}` : `TechHub — クイズ${mega.tq.toLocaleString()}問＋実務コンテンツ${practiceUnits}項目`, `${mega.dq.toLocaleString()} / ${mega.tq.toLocaleString()}${en ? " Q" : "問"}`)}
           {grpOpen.mega ? (<div>
-            <div style={{ fontSize: 10.5, color: NOVA.sub, lineHeight: 1.6, padding: "2px 0 6px" }}>{en ? "TechHub has its own calendar, separate from the certs and Consulting plan: rows run one after another in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Playbook), each sized by the daily pace below." : "TechHub は資格・Consulting の計画とは別の暦。タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → PLAYBOOK）の順に1行ずつ進め、各行の日数は下の1日のペースで決まる。"}</div>
+            <div style={{ fontSize: 10.5, color: NOVA.sub, lineHeight: 1.6, padding: "2px 0 6px" }}>{en ? "TechHub has its own calendar, separate from the certs and Consulting plan: rows run one after another in the order of TechHub\u2019s tab list (Start \u2192 the six stages of an engagement \u2192 Practise \u2192 Follow what\u2019s new \u2192 Look it up \u2192 Know the firms \u2192 Find by situation), each sized by the daily pace below." : "TechHub は資格・Consulting の計画とは別の暦。タブ一覧の並び（出発点 → 案件の流れ6段（論点を立てる〜業務を変える） → 練習する → 動きを追う → 調べる → 会社を知る → 場面から探す）の順に1行ずつ進め、各行の日数は下の1日のペースで決まる。"}</div>
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10, fontSize: 11, color: NOVA.sub, marginBottom: 8 }}>
               <label htmlFor="mq-pace-q" style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>{en ? "Quiz questions per day" : "1日に解くクイズ"}<input id="mq-pace-q" type="number" min="1" step="5" value={mqPace.q} onChange={(e) => onPace("q", e.target.value)} style={{ width: 58, border: `1px solid ${NOVA.line}`, borderRadius: 6, padding: "2px 6px", fontSize: 11, color: NOVA.ink }} />{en ? "Q" : "問"}</label>
               <label htmlFor="mq-pace-p" style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>{en ? "Practice items per day" : "1日に進める実務コンテンツ"}<input id="mq-pace-p" type="number" min="0.5" step="0.5" value={mqPace.p} onChange={(e) => onPace("p", e.target.value)} style={{ width: 52, border: `1px solid ${NOVA.line}`, borderRadius: 6, padding: "2px 6px", fontSize: 11, color: NOVA.ink }} />{en ? "items" : "項目"}</label>
@@ -1951,7 +2008,15 @@ function PortalBootcamp({ lang, onResume }) {
               </div>
               {techCal.groups.map((gr) => (<div key={gr.g[1]}>
                 <div style={{ fontSize: 9.5, fontWeight: 800, letterSpacing: 1.2, color: NOVA.megatech, padding: "10px 0 4px", borderBottom: `1px solid ${NOVA.line}` }}>{gr.g[en ? 1 : 0]}<span style={{ color: NOVA.faint, fontWeight: 600, letterSpacing: 0, marginLeft: 8 }}>{gr.rows.length}{en ? " rows" : "行"}{gr.rows.length ? `・${calRange({ d0: gr.rows[0].d0, d1: gr.rows[gr.rows.length - 1].d1 })}` : ""}</span></div>
-                {gr.rows.map((o) => renderQRow(o.row, { d0: o.d0, d1: o.d1 }))}
+                {gr.tabs.map((x) => (<React.Fragment key={x.id + x.name[1]}>
+                  {x.rows.length > 1 ? (
+                    <div style={{ display: "flex", alignItems: "baseline", gap: 8, fontSize: 10, fontWeight: 800, color: NOVA.ink, padding: "7px 0 4px 13px", borderBottom: `1px solid ${NOVA.line}` }}>
+                      <span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 2, background: NOVA.megatech, flexShrink: 0, marginRight: -3 }} />{x.name[en ? 1 : 0]}<span style={{ color: NOVA.sub, fontWeight: 600, fontSize: 9.5 }}>{x.rows.length}{en ? " rows" : "行"}・{calRange({ d0: x.rows[0].d0, d1: x.rows[x.rows.length - 1].d1 })}</span>
+                      <button type="button" onClick={() => goTab(x.id)} style={{ background: "transparent", border: "none", cursor: "pointer", padding: 0, fontSize: 10, fontWeight: 700, color: NOVA.megatech }}>{en ? "Open →" : "開く →"}</button>
+                    </div>
+                  ) : null}
+                  {x.rows.map((o) => renderQRow(o.row, { d0: o.d0, d1: o.d1, tab: x.id, sub: x.rows.length > 1 }))}
+                </React.Fragment>))}
               </div>))}
             </div></div>
           </div>) : null}
@@ -2540,6 +2605,7 @@ function PortalDaily({ lang, onResume }) {
   const md = (day) => { const p = day.split("-"); return Number(p[1]) + "/" + Number(p[2]); };
   const dToday = rec(today);
   const doneToday = novaDailyDoneIds(dToday).length;
+  const planCats = novaPlanCats(); // 今日の Daily Plan にある分類は、閉じた画面では重ねて出さない
   const dSel = rec(sel);
   const CHIP = {
     done: { bg: NOVA.accent, fg: "#FFFFFF", bd: NOVA.accent },
@@ -2565,8 +2631,8 @@ function PortalDaily({ lang, onResume }) {
   };
   // グループの見出し（グループ名・説明・その日の n/m）。押すと開閉する
   const catsOf = (g) => NOVA_DAILY_CATS.filter((c) => c.g === g.id);
-  const groupHead = (g, day) => {
-    const cats = catsOf(g);
+  const groupHead = (g, day, skip) => {
+    const cats = catsOf(g).filter((c) => !skip || !skip.includes(c.id));
     const dn = cats.filter((c) => novaDailyIsDone(rec(day), c.id)).length;
     const closed = !!gClosed[g.id];
     return (
@@ -2591,27 +2657,24 @@ function PortalDaily({ lang, onResume }) {
   const btn = { background: "#FFFFFF", border: "1px solid " + NOVA.line, color: NOVA.ink, borderRadius: 6, padding: "6px 11px", fontSize: 12, cursor: "pointer", fontFamily: NOVA_SANS, minHeight: 32 };
   return (
     <div style={{ margin: "22px 0 4px" }} data-nova-daily="">
-      <div role="button" tabIndex={0} aria-expanded={open} onClick={() => setOpen((v) => !v)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOpen((v) => !v); } }}
-        style={{ display: "flex", alignItems: "center", gap: 10, cursor: "pointer", padding: "2px 0" }}>
-        <span aria-hidden="true" style={{ color: NOVA.sub, fontSize: 10, width: 10, flexShrink: 0 }}>{open ? "▾" : "▸"}</span>
-        <span aria-hidden="true" style={{ width: 26, height: 26, borderRadius: 8, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: 13, color: "#fff", background: "linear-gradient(135deg,#1B4B8C,#3E8FD6)" }}>✓</span>
-        <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.2, minWidth: 0 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <span style={{ fontFamily: NOVA_SERIF, fontSize: 15.5, fontWeight: 700, color: NOVA.ink, letterSpacing: 0.2 }}>Daily Others</span>
-            <span style={{ fontSize: 8.5, fontWeight: 800, letterSpacing: 1.2, color: "#fff", background: NOVA.accent, borderRadius: 999, padding: "2px 8px" }}>{en ? "DAILY" : "日々の記録"}</span>
-          </div>
-          <span style={{ fontSize: 10.5, color: NOVA.sub, letterSpacing: 0.3 }}>{en ? NOVA_DAILY_CATS.length + " daily items in " + NOVA_DAILY_GROUPS.length + " groups · Nova activity counts automatically" : "毎日の" + NOVA_DAILY_CATS.length + "項目を" + NOVA_DAILY_GROUPS.length + "つのグループで記録・Nova での学習は自動で付く"}</span>
-        </div>
-        <span style={{ flex: 1 }} />
-        <span style={{ fontSize: 11.5, color: NOVA.sub, flexShrink: 0 }}>{en ? "Today" : "今日"} <b style={{ color: NOVA.accent }}>{doneToday}</b>/{NOVA_DAILY_CATS.length}</span>
-      </div>
-      <NovaRule margin="6px 0 10px" />
+      <NovaDailyHead open={open} onToggle={() => setOpen((v) => !v)} icon="✓" bg={"linear-gradient(135deg,#1B4B8C,#3E8FD6)"} title="Daily Others" badge={en ? "DAILY" : "日々の記録"}
+        sub={planCats.length
+          ? (en ? "Everything outside the Daily Plan. Open it for all " + NOVA_DAILY_CATS.length + " items, notes and the month" : "Daily Plan の外でやること。開くと" + NOVA_DAILY_CATS.length + "項目の記録・メモ・月の一覧")
+          : (en ? NOVA_DAILY_CATS.length + " daily items in " + NOVA_DAILY_GROUPS.length + " groups · Nova activity counts automatically" : "毎日の" + NOVA_DAILY_CATS.length + "項目を" + NOVA_DAILY_GROUPS.length + "つのグループで記録・Nova での学習は自動で付く")}
+        right={<>{en ? "Today" : "今日"} <b style={{ color: NOVA.accent }}>{doneToday}</b>/{NOVA_DAILY_CATS.length}</>} />
       {!open ? (
         <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-          {NOVA_DAILY_GROUPS.map((g) => (
+          {planCats.length ? (
+            <div style={{ fontSize: 12, color: NOVA.sub, lineHeight: 1.7, paddingLeft: 17 }}>
+              {en ? "Recorded from the Daily Plan above: " : "上の Daily Plan で記録："}
+              {NOVA_DAILY_CATS.filter((c) => planCats.includes(c.id)).map((c, i) => { const on = novaDailyIsDone(dToday, c.id); return <span key={c.id} style={{ whiteSpace: "nowrap" }}>{i ? (en ? ", " : "・") : ""}<span style={{ color: on ? nvInk(NOVA.accent, "#FFFFFF") : NOVA.sub, fontWeight: on ? 700 : 400 }}>{on ? "✓ " : ""}{c.name}</span></span>; })}
+              {en ? ` (${planCats.filter((c) => novaDailyIsDone(dToday, c)).length} of ${planCats.length} today)` : `（今日 ${planCats.filter((c) => novaDailyIsDone(dToday, c)).length}/${planCats.length}）`}
+            </div>
+          ) : null}
+          {NOVA_DAILY_GROUPS.filter((g) => catsOf(g).some((c) => !planCats.includes(c.id))).map((g) => (
             <div key={g.id}>
-              {groupHead(g, today)}
-              {!gClosed[g.id] ? <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 3, paddingLeft: 17 }}>{catsOf(g).map((c) => chip(today, c, false))}</div> : null}
+              {groupHead(g, today, planCats)}
+              {!gClosed[g.id] ? <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 3, paddingLeft: 17 }}>{catsOf(g).filter((c) => !planCats.includes(c.id)).map((c) => chip(today, c, false))}</div> : null}
             </div>
           ))}
         </div>
@@ -3293,6 +3356,7 @@ function ProjectNova() {
 
           <NovaSearch lang={lang} />
 
+          {/* Daily の4つ：Plan（3時間の中身）→ Review（解き直し）→ Others（3時間の外と12項目の記録）→ Daily-info */}
           <NovaPlan lang={lang} />
 
           <NovaToday lang={lang} />

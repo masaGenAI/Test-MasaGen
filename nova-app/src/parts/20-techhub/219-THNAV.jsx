@@ -1,7 +1,7 @@
 // @@nova-part 20-techhub/219-THNAV.jsx
 // ============ TechHub のタブ一覧 ============
-// TechHub の分類は TH_ROOMS（目的ごとの行）だけ。一覧・上の帯・Mastery Track（90-portal.jsx の MQ_TECH_ORDER）の並びと名前をこれにそろえる。
-// タブを足したら2か所にそろえて足す：TH_ROOMS（1タブは1か所だけ）・TH_TAB（やり方と1行の説明）。
+// TechHub の分類は TH_ROOMS（目的ごとの行）だけ。一覧・上の帯・Mastery Track（90-portal.jsx。MASTERY_COUNTS.tabs で受け取る）は、ここの並びと名前をそのまま使う。
+// タブを足したら3か所にそろえて足す：TH_ROOMS（1タブは1か所だけ）・TH_TAB（やり方と1行の説明）・90-portal.jsx の MQ_TAB_ROWS（Mastery Track の行）。
 // 名前は全部いつも見せる。点や折りたたみに隠さない（2026-12-24 に点の図解へ替えたところ、どこに何があるか分からなくなった）。
 // そろっているかは nova-app/scripts/validate-thnav.mjs がビルドの前に確かめる。
 

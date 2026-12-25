@@ -85,6 +85,27 @@ const A3 = lit(AQ, 'ARCH_QUIZ');
 for (const [k, name] of [['choice', '選択'], ['order', '並び順'], ['fill', '穴埋め']]) {
   look('アーキクイズ・' + name, A3[k].map((q, i) => archPerm(k, i, q.opts.length).indexOf(typeof q.a === 'number' ? q.a : q.opts.indexOf(q.a))));
 }
+// 中身を読まずに当たる手がかり：いちばん長い選択肢を選ぶ（同点は先頭）だけで何問当たるか。4択の偶然は25%。0% に近くても「最長を消す」手がかりになる
+const wlen = (s) => [...String(s).replace(/\s/g, '')].length;
+for (const [k, name] of [['choice', '四択判断'], ['fill', '空欄埋め']]) for (const [o, a, lg] of [['opts', 'a', '日'], ['optsEn', k === 'fill' ? 'aEn' : 'a', '英']]) {
+  const hit = A3[k].filter((q, i) => { const w = q[o].map(wlen), ok = typeof q[a] === 'number' ? q[a] : q[o].indexOf(q[a]); if (ok < 0 || new Set(q[o]).size !== q[o].length) { err.push(`アーキクイズ・${name}（${lg}）${i + 1}問目: 正解が選択肢に無いか、同じ選択肢が2つある`); return false; } return archPerm(k, i, w.length).map((x) => [x, w[x]]).sort((x, y) => y[1] - x[1])[0][0] === ok; }).length;
+  const r = hit / A3[k].length; console.log(`  アーキクイズ・${name}（${lg}）：最長を選ぶだけで当たる ${hit}/${A3[k].length}問（${(r * 100).toFixed(0)}%）`);
+  if (r < 0.1 || r > 0.42) err.push(`アーキクイズ・${name}（${lg}）: 最長の選択肢を選ぶだけで ${(r * 100).toFixed(0)}% 当たる（10〜42% に収める）`);
+}
+// アンチパターン：妥当な設計と問題がある設計が半分ずつ、固まらずに出て、周ごとに入れ替わること。文の長さだけでは見分けられないこと
+{
+  const anti = new Function(fn(T5, 'mulberry32') + '\n' + fn(T5, 'seededShuffle') + '\n' + (/^function archAntiBad\(.*$/m.exec(T5) || [stop('archAntiBad が見つからない')])[0] + '\nreturn archAntiBad;')();
+  const L4 = A3.anti, N = L4.length, v = [0, 1].map((lap) => L4.map((_, i) => anti(i, N, lap)));
+  L4.forEach((q, i) => { for (const k of ['scene', 'good', 'bad', 'why', 'fix', 'sceneEn', 'goodEn', 'badEn', 'whyEn', 'fixEn']) if (!String(q[k] || '').trim()) err.push(`アーキクイズ・アンチパターン ${i + 1}問目: ${k} が無い`); if (v[0][i] === v[1][i]) err.push(`アーキクイズ・アンチパターン ${i + 1}問目: 次の周で入れ替わらない`); });
+  const nb = v[0].filter(Boolean).length; let run = 1, mx = 1; for (let i = 1; i < N; i++) { run = v[0][i] === v[0][i - 1] ? run + 1 : 1; mx = Math.max(mx, run); }
+  if (Math.abs(nb - N / 2) > 1) err.push(`アーキクイズ・アンチパターン: 「問題がある」が ${nb}/${N} 問（半分にする）`);
+  if (mx > 6) err.push(`アーキクイズ・アンチパターン: 同じ答えが ${mx} 問続く（6問まで）`);
+  let worst = 0;
+  v.forEach((bad) => [['scene', 'good'], ['sceneEn', 'goodEn']].forEach(([b, g]) => { const w = L4.map((q, i) => wlen(bad[i] ? q[b] : q[g])); [...new Set(w)].forEach((th) => { const ok = w.filter((x, i) => (x >= th) === !bad[i]).length / N; worst = Math.max(worst, ok, 1 - ok); }); }));
+  console.log(`  アーキクイズ・アンチパターン：問題がある ${nb}・妥当 ${N - nb}、文の長さだけで当たる最大 ${(worst * 100).toFixed(0)}%`);
+  if (worst > 0.72) err.push(`アーキクイズ・アンチパターン: 文の長さだけで ${(worst * 100).toFixed(0)}% 当たる（72% まで。偶然でも60%前後にはなる）`);
+  need(T5, 'archAntiBad(idx, list.length, lap)', 'アーキクイズ（アンチパターン）の出し分け');
+}
 need(T5, 'archPerm(mode, idx, q.opts.length)', 'アーキクイズ（選択・並び順）'); need(T5, 'archPerm("fill", idx, q.opts.length)', 'アーキクイズ（穴埋め）');
 for (const [k, name] of [['CASE_DRILLS', 'ケース演習'], ['PLAYBOOK', 'プレイブック'], ['AIGP_QUIZ', '確認クイズ AIGP'], ['CISSP_QUIZ', '確認クイズ CISSP'], ['CC_QUIZ', '確認クイズ CC'], ['ISO42001F_QUIZ', '確認クイズ ISO 42001']]) {
   look(name, H.novaEvenOk(lit(T5, k).map((x) => (x.quiz || x).opts), 'th|' + k).map(okAt)); need(T5, `novaEvenOk(${k}.map(`, name);
